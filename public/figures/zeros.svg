@@ -3,7 +3,10 @@
 .plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
 .glint { color:var(--metal) }
 .trace { color:var(--engrave) }
-#cover:target ~ .plate { color:#afcbd9;--engrave:#e7f3f8;--metal:#e7c78d }
+#cover:target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
+@media(prefers-color-scheme:dark){
+  #cover:target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
+}
 #cover:target ~ .plate .ray circle { fill:var(--engrave) }
 @media(prefers-reduced-motion:no-preference){
   #play:target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){

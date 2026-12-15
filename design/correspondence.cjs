@@ -28,38 +28,32 @@ function ring(count, r, major, ink) {
   );
 }
 function scene(night) {
-  const ink = night ? '#b6cbda' : '#244660';
-  const foil = night ? '#e4bf80' : '#ab8050';
-  const light = night ? '#a9c5de' : '#fff';
+  const ink = night ? '#98afc3' : '#526f84';
+  const light = night ? '#96aec5' : '#ffffff';
+  const shade = night ? '#040c18' : '#445666';
   const rand = stream(5312);
   const drops = seq(
     4,
     (i) =>
-      `<filter id="blur${i}" x="-40%" y="-60%" width="200%" height="240%"><feGaussianBlur stdDeviation="${[2, 5, 11, 23][i]}"/></filter>`,
+      `<filter id="blur${i}" x="-40%" y="-60%" width="200%" height="240%"><feGaussianBlur stdDeviation="${[1.2, 3.5, 9, 22][i]}"/></filter>`,
   );
   const flap = 'M-526 -300H526L64 79Q0 129 -64 79Z';
   const folds = 'M-526 300L-86 5Q0 -47 86 5L526 300Z';
-  const edge =
-    seq(190, (i) => {
-      const a = (i * 2 * PI) / 190,
-        r = 83 + 2.5 * sin(3 * a) + 1.45 * cos(7 * a) + 1.3 * sin(15 * a) + rand() * 1.5;
-      return (i ? 'L' : 'M') + (cos(a) * r).toFixed(2) + ' ' + (sin(a) * r).toFixed(2);
-    }) + 'Z';
-  const map = `<g fill="none" stroke="${ink}" opacity=".42">
+  const map = `<g fill="none" stroke="${ink}" opacity=".32">
     ${seq(17, (i) => circle(75 + i * 23, ink, i % 4 ? 0.6 : 1.5, 0.66))}
     ${seq(36, (i) => '<path d="M0 32V-470" stroke-width=".6" opacity=".57" transform="rotate(' + i * 10 + ')"/>')}
     ${ring(360, 351, 10, ink)}${ring(120, 168, 10, ink)}
     <ellipse rx="390" ry="199" transform="rotate(24)" stroke-dasharray="6 4"/>
-    <path d="M-295 360Q-110 57 343 -118" stroke="${foil}" stroke-width="2"/>
+    <path d="M-295 360Q-110 57 343 -118" stroke="${ink}" stroke-width="1.2"/>
     ${seq(18, (i) => '<text fill="' + ink + '" stroke="none" font-family="Georgia,serif" font-size="11" text-anchor="middle" transform="rotate(' + i * 20 + ') translate(0 -371)">' + i * 20 + '°</text>')}
-  </g>${seq(165, () => {
+  </g>${seq(114, () => {
     const d = rand() * PI * 2,
       r = Math.sqrt(rand()) * 340;
     return (
       '<circle fill="' +
       ink +
       '" opacity="' +
-      (0.33 + 0.53 * rand()) +
+      (0.25 + 0.47 * rand()) +
       '" cx="' +
       r * cos(d) +
       '" cy="' +
@@ -88,86 +82,125 @@ function scene(night) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="3200" height="1040" viewBox="0 0 1600 520">
   <defs>
     ${drops}
-    ${gradient('stock', night ? '142133 25364b 192a41 132236' : 'dbd9d1 e7e5de eceae4 dddcd6')}
-    ${gradient('side', night ? '334862 22354b 17263c' : 'faf8f4 e9e6de dad6cc', true)}
-    ${gradient('leaf', night ? '1a2a40 293c53 1c2c43' : 'ebe8e1 e8e5df d6d3cb', true)}
-    ${gradient('fold', night ? '344960 2c4058 203248 16273d' : 'faf9f4 f3f1eb ece9e2 e1ddd5', true)}
-    ${gradient('seam', night ? 'a5bed4 516885 3c5369' : 'ffffff e6e0d5 f7f5f0')}
-    ${gradient('silver', '434b52 8b9292 fffcf1 989d9d 575d61 848a90 343741 1a222c 8a9294 dedfd3 484f52')}
-    ${gradient('barrel', '10151c 252d3a 667381 313c49 202b3a 1b2433 111927 080f1a 090f19 1b2129 060a0f')}
-    ${gradient('brass', '6e563b d9b57c ffecc2 c2955f 7e5c38 ddbb83 ffe9ba 705334')}
-    ${gradient('lip', '8193a2 405972 18304b 102137 091729', true)}
-    <radialGradient id="seal" cx=".39" cy=".29" r=".75"><stop stop-color="#475f78"/><stop offset=".55" stop-color="#2b425c"/><stop offset=".9" stop-color="#192d47"/><stop offset="1" stop-color="#102035"/></radialGradient>
-    <linearGradient id="foil" x2=".65" y2="1"><stop stop-color="#b38959"/><stop offset=".45" stop-color="#f5deb2"/><stop offset=".7" stop-color="#d2aa75"/><stop offset="1" stop-color="#987343"/></linearGradient>
+    ${gradient('stock', night ? '192430 202d3d 192634 14202d' : 'e6e9e9 e3e7ea e4e7e9 e9ecec')}
+    ${gradient('side', night ? '2e3d4d 222f3e 1b2837' : 'f7f8f7 eceeed e1e5e7', true)}
+    ${gradient('leaf', night ? '1c2939 263545 1e2a39' : 'edf0f2 f2f3f2 e7e9e9', true)}
+    ${gradient('fold', night ? '354555 2b3b4b 243343 202e3d' : 'fdfdfc f9faf8 f5f6f4 eeefef', true)}
     <clipPath id="cut"><path d="${flap}"/></clipPath>
-    <radialGradient id="v"><stop offset=".53" stop-color="#0d131e" stop-opacity="0"/><stop offset="1" stop-color="#050c16" stop-opacity="${night ? 0.32 : 0.085}"/></radialGradient>
   </defs>
   <rect width="1600" height="520" fill="url(#stock)"/>
-  <g transform="translate(67 324) rotate(-13)">${map}</g>
-  <g transform="translate(1532 1) rotate(23)">${map}</g>
-  <g transform="translate(777 211) rotate(-9)">
-    <rect x="-511" y="-272" width="1055" height="602" fill="#030c18" opacity=".43" filter="url(#blur3)"/>
-    <rect x="-525" y="-292" width="1056" height="605" fill="#070c17" opacity=".49" filter="url(#blur1)"/>
-    <rect x="-526" y="-300" width="1052" height="600" rx="3" fill="url(#side)" stroke="${light}" stroke-width="1.4"/>
-    <path d="${folds}" stroke="#0d1521" stroke-opacity=".55" stroke-width="4" filter="url(#blur0)"/>
-    <path d="${folds}" fill="url(#leaf)" stroke="${light}" stroke-opacity=".61" stroke-width="1.2"/>
-    <path d="M-501 282H501" stroke="${ink}" stroke-width=".85" opacity=".45"/>
-    <path d="M-501 287H501" stroke="${ink}" stroke-width=".7" opacity=".3"/>
-    <path d="${flap}" transform="translate(4 13)" stroke="#040e1c" fill="#040e1c" opacity=".4" filter="url(#blur2)"/>
-    <path d="${flap}" transform="translate(1 5)" stroke="#040e1c" fill="#040e1c" opacity=".56" filter="url(#blur0)"/>
-    <path d="${flap}" fill="url(#fold)" stroke="url(#seam)" stroke-width="2"/>
+  <g transform="translate(45 350) rotate(-13)" opacity=".77">${map}</g>
+  <g transform="translate(1552 112) rotate(64) scale(1.2)" opacity=".76">${map}</g>
+  <g transform="translate(777 223) rotate(-9)">
+    <rect x="-517" y="-276" width="1055" height="600" fill="${shade}" opacity=".26" filter="url(#blur3)"/>
+    <rect x="-524" y="-295" width="1054" height="602" fill="${shade}" opacity=".27" filter="url(#blur1)"/>
+    <rect x="-526" y="-300" width="1052" height="600" rx="3" fill="url(#side)" stroke="${light}" stroke-opacity=".39" stroke-width="1.3"/>
+    <path d="${folds}" stroke="${shade}" stroke-opacity=".43" stroke-width="3.2" filter="url(#blur0)"/>
+    <path d="${folds}" fill="url(#leaf)" stroke="${light}" stroke-opacity=".48" stroke-width="1.4"/>
+    <path d="${flap}" transform="translate(3 12)" fill="${shade}" opacity=".26" filter="url(#blur2)"/>
+    <path d="${flap}" transform="translate(0 3.5)" fill="${shade}" opacity=".32" filter="url(#blur0)"/>
+    <path d="${flap}" fill="url(#fold)" stroke="${light}" stroke-opacity=".57" stroke-width="1.6"/>
     <g clip-path="url(#cut)">
-      <g opacity=".75" transform="translate(0 41)">
-        ${[149, 155, 263, 282, 286, 378, 421, 428].map((r, i) => circle(r, i % 3 ? ink : foil, i % 3 ? 0.72 : 1.7, 0.57)).join('')}
-        ${ring(240, 268, 10, ink)}
-        ${seq(14, (i) => '<path transform="rotate(' + (i - 7) * 10 + ')" d="M0 -133V-415" stroke="' + ink + '" stroke-width=".72" stroke-opacity=".24" stroke-dasharray="3 5"/>')}
-        <path d="M-430 -240C-142 -312 100 -45 444 -229" fill="none" stroke="${foil}" stroke-width="1.7"/>
+      <g opacity=".46">
+        <g transform="translate(0 82)">
+          ${circle(146, ink, 1, 0.56)}${circle(152, ink, 0.8, 0.52)}
+        </g>
+        ${[244, 261, 265, 356, 401].map((r, i) => circle(r, ink, i === 1 ? 1.35 : 0.9, 0.58)).join('')}
+        ${ring(240, 249, 10, ink)}
+        <path d="M-430 -202C-142 -274 100 -16 444 -190" fill="none" stroke="${ink}" stroke-width="1.25"/>
         ${[
-          [-280, -233, 11],
-          [-116, -188, 16],
-          [89, -147, 11],
-          [255, -162, 13],
-          [17, -256, 8],
+          [-280, -184, 9],
+          [-116, -143, 15],
+          [89, -108, 10],
+          [255, -124, 13],
+          [17, -221, 8],
         ]
-          .map((v) => star(...v, foil))
+          .map((v) => star(...v, ink))
           .join('')}
       </g>
-      <path d="${flap}" transform="translate(0 -20)" fill="none" stroke="${foil}" stroke-width="1.8" opacity=".9"/>
-      <path d="${flap}" transform="translate(0 -26)" fill="none" stroke="${ink}" opacity=".48"/>
-    </g>
-    <g transform="translate(0 56) rotate(7)">
-      <path d="${edge}" transform="translate(6 13)" filter="url(#blur1)" fill="#07111f" opacity=".6"/>
-      <path d="${edge}" transform="translate(0 5)" fill="#0d1728"/>
-      <path d="${edge}" fill="url(#lip)" stroke="#121e2c" stroke-width="1"/>
-      <circle r="74" fill="url(#seal)" stroke="#566875" stroke-width="1.8"/>
-      ${circle(69, '#0d2038', 2)}${circle(66, '#c5d5df', 1, 0.53)}${circle(61, '#d2bc90', 1, 0.91)}${ring(72, 62, 6, '#bda775')}
-      <path transform="translate(-54 -58) scale(.085)" fill="url(#foil)" fill-rule="evenodd" d="${A}"/>
+      <path d="${flap}" transform="translate(0 -18)" fill="none" stroke="${ink}" stroke-width="1.2" opacity=".34"/>
     </g>
   </g>
-  <g transform="translate(1270 467) rotate(31)">
-    <path d="M10 17L-18 -104V-682H44V-96Z" filter="url(#blur2)" opacity=".58" fill="#050b15"/>
-    <path d="M0 0Q-12 -27 -26 -45L-15 -87H15L26 -45Q12 -27 0 0" fill="url(#silver)" stroke="#484845"/>
-    <path d="M0 0Q-9 -31 -21 -46L-11 -79H11L21 -46Q9 -31 0 0" fill="none" stroke="#d3b27c" stroke-width="2"/>
-    <path d="M0 0V-33" stroke="#151c22" stroke-width="1.7"/><circle cy="-33" r="3.2" fill="#171e25"/>
-    ${star(0, -55, 11, '#59472f')}
-    <path d="M-26 -75Q-20 -132 -31 -209H31Q20 -132 26 -75Z" fill="url(#barrel)"/>
-    <rect x="-31" y="-684" width="62" height="489" rx="4" fill="url(#barrel)"/>
-    ${[-81, -206, -222].map((y, i) => '<rect x="-32" y="' + y + '" width="64" height="' + (i === 1 ? 15 : 5) + '" rx="2" fill="url(#brass)"/>').join('')}
-    <rect x="-31" y="-188" width="62" height="3" fill="url(#silver)"/>
-  </g>
-  <rect width="1600" height="520" fill="url(#v)"/>
 </svg>`;
 }
+
+// The die leaves a flat impression. Excess wax forms a soft, uneven lip outside it.
+const clamp = (t) => Math.max(0, Math.min(1, t));
+const bell = (t) => Math.exp(-t * t);
+function edge(x, y) {
+  const a = Math.atan2(y, x);
+  return (
+    68 + 2.4 * sin(2 * a + 0.2) + 2 * cos(3 * a + 1.4) + 1.4 * sin(5 * a + 1.9) +
+    0.78 * cos(8 * a - 1) + 0.7 * sin(13 * a) + 0.32 * cos(22 * a + 1) + 0.17 * sin(29 * a)
+  );
+}
+async function seal(data, width, night) {
+  const scale = width / 1600;
+  const side = 216 * scale;
+  const center = side / 2;
+  // Seal the overlap, a little above the tip of the flap.
+  const start = 3 * ((304 * scale - center) * width + 790 * scale - center);
+  const wax = night ? [54, 70, 87] : [195, 202, 205];
+  const monogram = night ? [121, 148, 173] : [132, 157, 177];
+  const die = `<svg xmlns="http://www.w3.org/2000/svg" width="${side}" height="${side}" viewBox="-108 -108 216 216">
+    <path transform="rotate(-4) scale(.072) translate(-630 -670)" fill-rule="evenodd" d="${A}"/>
+  </svg>`;
+  const mark = await sharp(Buffer.from(die))
+    .blur(0.69 * scale)
+    .extractChannel('alpha')
+    .raw()
+    .toBuffer();
+  const height = new Float32Array(side * side);
+  for (let i = 0; i < height.length; i++) {
+    const x = ((i % side) - center) / scale;
+    const y = (Math.floor(i / side) - center) / scale;
+    const r = Math.hypot(x, y);
+    const lip = edge(x, y);
+    const t = clamp((r - 53) / (lip - 53));
+    const roll = Math.sqrt(4 * t * (1 - t));
+    const rim = 2.4 * clamp((r - 52.4) / 2.8) + 2.65 * roll - 4.9 * t ** 5.5;
+    const border = 0.67 * bell((r - 46) / 0.84) - bell((r - 51) / 1.8);
+    height[i] = 5 + rim + border + (3.1 * mark[i]) / 255;
+  }
+
+  // Tint the raised face, leaving the bevel to catch the same light as the surrounding wax.
+  for (let i = side; i < height.length - side; i++) {
+    const x = ((i % side) - center) / scale;
+    const y = (Math.floor(i / side) - center) / scale;
+    const r = Math.hypot(x, y);
+    if (r > 100) continue;
+    const coverage = clamp((edge(x, y) - r) * scale + 0.5);
+    const contact = clamp((edge(x, y - 3) - Math.hypot(x, y - 3) + 4) / 8);
+    const shadow = clamp((edge(x - 4, y - 9) - Math.hypot(x - 4, y - 9) + 16) / 32);
+    const dx = (height[i + 1] - height[i - 1]) * scale * 0.5;
+    const dy = (height[i + side] - height[i - side]) * scale * 0.5;
+    const light = (0.45 * dx + 0.72 * dy + 0.53) / Math.hypot(dx, dy, 1);
+    const glow = Math.max(0, (0.26 * dx + 0.41 * dy + 0.87) / Math.hypot(dx, dy, 1));
+    const shade =
+      (light - 0.53) * (night ? 46 : 53) - 0.05 * x - 0.09 * y - 12 * bell((r - 51) / 3.4) +
+      21 * glow ** 30;
+    const tint = (mark[i] / 255) ** 1.5;
+    const p = start + 3 * (Math.floor(i / side) * width + (i % side));
+    for (let c = 0; c < 3; c++) {
+      const paper = data[p + c] * (1 - 0.31 * contact - 0.13 * shadow ** 2);
+      const base = wax[c] + (monogram[c] - wax[c]) * tint;
+      const pigment = Math.max(0, Math.min(255, base + shade));
+      data[p + c] = Math.round(paper + (pigment - paper) * coverage);
+    }
+  }
+}
+
 async function write(night) {
   const { data, info } = await sharp(Buffer.from(scene(night)))
     .removeAlpha()
     .raw()
     .toBuffer({ resolveWithObject: true });
+  await seal(data, info.width, night);
   const random = stream(19351);
   // Short fibres share a little of their luminance with the adjacent pixel.
   let last = 0;
   for (let i = 0; i < data.length; i += 3) {
-    const grain = (random() + random() - 1) * 10;
+    const grain = (random() + random() - 1) * 7;
     const level = grain + 0.48 * last;
     for (let ch = 0; ch < 3; ch++)
       data[i + ch] = Math.max(0, Math.min(255, Math.round(data[i + ch] + level)));
