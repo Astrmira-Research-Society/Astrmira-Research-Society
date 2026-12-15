@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1774" height="887" viewBox="0 0 1774 887">
+  <!-- Transparent highlights in the coordinates of leaves.png. The three
+       groups of pinpoints follow the open spaces between successive leaves. -->
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#fff"/>
+      <stop offset=".20" stop-color="#fffcf0" stop-opacity=".62"/>
+      <stop offset=".52" stop-color="#fff4de" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#ffeac9" stop-opacity="0"/>
+    </radialGradient>
+    <!-- The stars share one optical axis, independent of the curve of the leaves. -->
+    <g id="glint" fill="url(#glow)" transform="rotate(4)">
+      <circle r="15" opacity=".42"/>
+      <circle r="7" opacity=".84"/>
+      <ellipse rx="1.15" ry="15.5"/>
+      <ellipse rx="11.5" ry="1.10"/>
+      <ellipse rx=".75" ry="8" transform="rotate(45)" opacity=".54"/>
+      <ellipse rx=".75" ry="8" transform="rotate(-45)" opacity=".54"/>
+      <circle r="4.2"/>
+      <circle r="1.48" fill="#fff"/>
+    </g>
+  </defs>
+  <g fill="url(#glow)">
+    <ellipse transform="translate(1264 402) rotate(-34)" rx="92" ry="6" opacity=".21"/>
+    <ellipse transform="translate(1413 296) rotate(-25)" rx="88" ry="10" opacity=".18"/>
+    <ellipse transform="translate(1497 340) rotate(-19)" rx="105" ry="14" opacity=".23"/>
+  </g>
+  <g fill="none" stroke="white" stroke-linecap="round">
+    <path stroke-width="0.76" opacity="0.55" d="M1179.3 462.4h0M1313.4 367.6h0M1184.0 458.1h0M1326.5 361.6h0M1226.7 433.4h0M1295.8 381.6h0M1231.6 427.4h0M1255.8 404.6h0M1364.6 340.7h0M1287.8 384.4h0M1435.8 302.2h0M1232.5 421.7h0M1240.0 422.4h0M1270.4 395.8h0M1236.7 416.4h0M1240.3 416.7h0M1162.0 476.3h0M1391.2 320.3h0M1185.5 463.5h0M1360.0 343.1h0M1346.5 346.7h0M1196.9 454.7h0M1333.1 356.7h0M1131.3 501.6h0M1218.8 438.7h0M1365.2 339.8h0M1205.3 437.4h0M1163.5 469.5h0M1284.7 387.2h0"/>
+    <path stroke-width="1.05" opacity="0.64" d="M1139.2 494.3h0M1273.2 396.0h0M1289.5 386.3h0M1147.1 490.3h0M1268.6 404.2h0M1216.6 436.5h0M1212.5 437.7h0M1339.3 359.3h0M1285.4 390.8h0M1264.3 406.4h0M1342.4 358.3h0M1260.9 407.8h0M1259.4 408.2h0M1361.2 344.1h0M1254.9 409.6h0M1277.6 393.3h0M1340.1 350.5h0"/>
+    <path stroke-width="1.48" opacity="0.84" d="M1146.2 495.4h0M1170.8 474.2h0M1359.6 338.1h0M1286.3 389.6h0M1320.4 371.0h0M1185.3 461.4h0M1345.8 355.3h0M1259.5 405.9h0M1223.3 432.4h0M1280.0 391.6h0M1198.9 448.9h0M1236.2 426.6h0M1403.2 319.6h0"/>
+    <path stroke-width="0.76" opacity="0.55" d="M1602.7 242.9h0M1439.6 269.7h0M1593.3 236.9h0M1412.9 294.0h0M1417.7 283.9h0M1500.5 254.5h0M1511.1 260.7h0M1523.0 240.5h0M1511.9 255.8h0M1541.0 236.9h0M1498.7 268.5h0M1441.8 286.8h0M1494.4 258.2h0M1536.3 250.0h0M1387.6 308.6h0M1462.8 269.1h0M1595.0 227.5h0M1580.8 242.0h0M1438.4 277.3h0M1482.1 268.8h0M1599.9 234.0h0M1452.6 272.6h0M1462.6 263.3h0M1561.4 247.1h0M1520.1 240.2h0M1502.6 267.3h0M1542.2 246.4h0M1548.1 240.5h0M1340.5 338.4h0M1535.6 250.4h0M1483.8 256.4h0M1591.5 231.3h0M1548.3 239.1h0M1512.1 251.5h0M1553.7 248.9h0M1535.3 249.5h0M1431.3 290.5h0M1585.8 235.8h0M1442.1 269.9h0M1520.0 241.6h0M1471.4 271.8h0M1412.9 291.0h0M1543.7 238.7h0"/>
+    <path stroke-width="1.05" opacity="0.64" d="M1621.2 232.8h0M1464.5 271.5h0M1612.8 237.1h0M1443.6 283.1h0M1463.1 275.2h0M1525.2 247.6h0M1450.0 280.1h0M1611.2 227.6h0M1441.6 271.3h0M1391.4 311.4h0M1481.9 258.3h0M1623.5 232.8h0M1465.0 260.8h0M1484.8 255.8h0M1461.8 263.5h0M1521.5 244.2h0M1537.9 239.6h0M1528.8 245.9h0M1489.5 269.0h0M1339.5 336.0h0"/>
+    <path stroke-width="1.48" opacity="0.84" d="M1475.2 266.9h0M1649.6 234.7h0M1486.5 259.9h0M1611.8 241.7h0M1437.7 291.5h0M1520.5 261.5h0M1491.8 267.0h0M1588.8 235.7h0M1568.8 236.9h0M1493.0 251.5h0M1418.3 288.9h0M1561.1 243.6h0M1397.5 291.4h0"/>
+    <path stroke-width="0.76" opacity="0.55" d="M1547.2 314.1h0M1444.9 362.0h0M1642.4 303.6h0M1330.4 408.1h0M1349.2 392.1h0M1422.9 359.0h0M1511.6 330.3h0M1391.9 377.0h0M1476.0 347.9h0M1637.8 293.1h0M1602.1 311.1h0M1462.2 356.7h0M1341.5 396.5h0M1508.0 326.5h0M1605.6 310.5h0M1572.9 311.1h0M1528.5 329.0h0M1400.0 375.8h0M1436.9 351.1h0M1386.8 373.2h0M1431.8 352.1h0M1538.5 316.8h0M1505.2 340.6h0M1375.8 380.2h0M1447.1 351.3h0M1366.0 386.9h0M1675.7 279.9h0M1624.4 298.9h0M1537.5 313.4h0M1503.2 342.0h0M1569.4 300.8h0M1512.7 328.6h0M1459.0 360.0h0M1405.3 364.7h0M1477.1 340.4h0M1349.8 403.5h0M1571.0 303.8h0M1532.3 312.4h0M1496.9 335.8h0M1376.7 376.8h0M1405.2 372.5h0M1459.6 356.9h0M1534.2 332.1h0M1429.1 356.3h0M1481.9 332.5h0M1457.8 354.2h0M1384.3 382.7h0M1325.6 412.7h0M1298.8 426.4h0M1374.0 386.5h0M1366.6 383.1h0M1513.4 324.4h0M1346.2 399.0h0M1431.1 353.2h0M1366.3 390.8h0M1493.9 335.0h0M1531.2 318.6h0M1450.3 343.4h0M1542.2 316.5h0M1567.7 310.8h0M1403.7 365.5h0M1573.5 308.1h0M1554.7 324.2h0M1420.7 363.7h0M1512.5 341.7h0M1588.4 322.6h0M1264.2 448.8h0M1566.7 327.4h0M1594.4 308.8h0M1512.7 321.5h0M1564.9 321.3h0M1578.9 319.9h0M1714.6 285.0h0M1287.0 436.1h0M1537.2 320.5h0"/>
+    <path stroke-width="1.05" opacity="0.64" d="M1421.5 361.4h0M1322.2 410.2h0M1407.5 375.7h0M1332.8 413.3h0M1500.5 335.0h0M1699.2 283.8h0M1449.1 355.8h0M1389.1 379.1h0M1646.6 304.0h0M1389.8 386.1h0M1411.8 365.0h0M1376.7 381.4h0M1514.3 335.0h0M1568.6 315.4h0M1476.7 335.8h0M1465.2 340.9h0M1619.2 315.0h0M1470.9 354.7h0M1450.9 361.6h0M1447.1 348.2h0M1367.2 386.9h0"/>
+    <path stroke-width="1.48" opacity="0.84" d="M1676.3 300.9h0M1483.2 342.4h0M1390.2 382.8h0M1405.1 363.2h0M1393.0 370.2h0M1479.1 338.2h0M1520.5 337.8h0M1621.4 314.0h0M1624.9 305.6h0M1480.9 335.5h0M1576.7 311.3h0M1557.2 317.5h0M1354.1 399.0h0M1326.7 414.6h0M1394.6 377.5h0M1284.9 436.2h0M1648.1 303.8h0M1473.1 351.8h0M1370.3 391.3h0M1516.6 320.7h0M1392.6 374.1h0"/>
+  </g>
+  <use href="#glint" transform="translate(1230 425) scale(.36)"/>
+  <use href="#glint" transform="translate(1308 374) scale(.51)"/>
+  <use href="#glint" transform="translate(1427 288) scale(.72)"/>
+  <use href="#glint" transform="translate(1511 259) scale(.3)"/>
+  <use href="#glint" transform="translate(1380 382) scale(.4)"/>
+  <use href="#glint" x="1494" y="340"/>
+  <use href="#glint" transform="translate(1573 314) scale(.35)"/>
+</svg>

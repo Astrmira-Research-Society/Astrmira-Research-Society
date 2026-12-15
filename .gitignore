@@ -1,0 +1,20 @@
+# Local dependencies, settings and logs
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Local screenshots and earlier avatar studies
+/design/*.jpg
+/design/astrmira-society-avatar.png
+/design/astrmira-society-avatar-plain.png
+/design/astrmira-society-avatar-round.png
+
+# Superseded artwork kept in the original working directory
+/assets/desk.png
+/assets/emblem.svg
+/assets/leaves.png
+/assets/leaves-small.png
