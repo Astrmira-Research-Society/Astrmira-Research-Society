@@ -25,6 +25,7 @@
     "library": "Bibliothèque"
   },
   "about": {
+    "trace": "Suivre le trait doré sur la carte du ciel",
     "purpose": "Notre vocation",
     "activities": "Nos activités",
     "vision": "Nos projets",

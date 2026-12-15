@@ -25,6 +25,7 @@
     "library": "Kütüphane"
   },
   "about": {
+    "trace": "Yıldız haritasındaki altın çizgiyi takip et",
     "purpose": "Amacımız",
     "activities": "Etkinlikler",
     "vision": "Gelecek planları",

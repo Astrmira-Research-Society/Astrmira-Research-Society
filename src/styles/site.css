@@ -319,10 +319,6 @@ nav a:hover:after {
   width: 18px;
   height: 18px;
 }
-[data-theme='light'] #theme svg:last-child,
-[data-theme='dark'] #theme svg:first-child {
-  display: none;
-}
 #language {
   font-size: 13px;
   gap: 7px;
@@ -378,6 +374,44 @@ nav .join-link {
 .mira:after {
   background-image: url('/assets/mira.svg');
   mix-blend-mode: screen;
+}
+.mira canvas, .atlas canvas, .atlas button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--x,32%) var(--y,50%);
+}
+.mira canvas {
+  opacity: 0;
+}
+.atlas button, .atlas canvas {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mira canvas.painted {
+    opacity: 1;
+    transition: opacity 680ms ease;
+  }
+  .mira.playing:after {
+    animation: starlight 7.5s ease-in-out infinite alternate;
+  }
+  @keyframes starlight {
+    from {opacity: .48;}
+    to {opacity: 1;}
+  }
+  html.js .atlas:not(.static) {
+    --spread: url('/assets/atlas-motion.webp');
+    --compact: url('/assets/atlas-motion-compact.webp');
+  }
+  html.js[data-theme='dark'] .atlas:not(.static) {
+    --spread: url('/assets/atlas-motion-night.webp');
+    --compact: url('/assets/atlas-motion-night-compact.webp');
+  }
+  html.js .atlas:not(.static) :is(canvas,button) {
+    display: block;
+  }
 }
 /* Use the prefiltered copy only where it covers the full paper layer. */
 @media (max-width: 580px) and (max-resolution: 1dppx) {
@@ -865,6 +899,7 @@ html:not(:lang(zh)) .person-row .person-title h3 {
 }
 /* Leave the binding and both centres of the engraving in the crop. */
 .atlas {
+  position: relative;
   --spread: image-set(url('/assets/atlas.webp') 1x, url('/assets/atlas@2x.webp') 2x);
   --compact: image-set(url('/assets/atlas-compact.webp') 1x, url('/assets/atlas-compact@2x.webp') 2x);
   aspect-ratio: 1600/520;
@@ -916,16 +951,6 @@ html:lang(zh) .about .chapter > p {
 }
 .up svg {
   transform: rotate(90deg);
-}
-@media (prefers-reduced-motion: no-preference) {
-  ::view-transition-group(*) {
-    animation-duration: 340ms;
-    animation-timing-function: cubic-bezier(0.23, 0.74, 0.3, 1);
-  }
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    animation-duration: 200ms;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -1097,7 +1122,7 @@ html:lang(zh) .about .chapter > p {
   .opened #menu span:last-child {
     transform: translateY(-3.75px) rotate(-45deg);
   }
-  .opened nav {
+  .js nav {
     position: absolute;
     display: grid;
     height: auto;
@@ -1109,6 +1134,16 @@ html:lang(zh) .about .chapter > p {
     background: var(--page);
     box-shadow: 0 25px 20px #1a303e0a;
     border-bottom: 1px solid var(--hair);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-9px);
+    pointer-events: none;
+  }
+  .js .opened nav {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
   }
   nav a {
     height: auto;
@@ -1673,10 +1708,5 @@ html:not(.js) :is(#theme, #menu) {
   html:not(:lang(zh)) .highlights .side .go {
     max-width: 45%;
     line-height: 1.35;
-  }
-}
-@media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
   }
 }

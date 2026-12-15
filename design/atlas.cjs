@@ -19,7 +19,7 @@ function randomStream(seed) {
 const ink="#f00", foil="#0f0", white="#00f";
 const fixed=n=>+n.toFixed(2);
 const polar=(x,y,r,a)=>[x+r*cos(a*rad),y+r*sin(a*rad)];
-function engraving(compact) {
+function engraving(compact, moving) {
   const draw=[], rand=randomStream(10321);
   // The same diagram is re-engraved at a coarser pitch on small displays.
   const weight=compact ? 1.64 : 1;
@@ -82,7 +82,7 @@ function engraving(compact) {
     const r=128+53*cos(2*a+2*PI*k)+10*cos(6*a-2*PI*k);
     return [cx+r*cos(a),cy+r*sin(a)];
   };
-  const turns=compact ? 20 : 32;
+  const turns=moving ? 0 : compact ? 20 : 32;
   for(let i=0;i<turns;i++) trace(336,t=>locus(t,i/turns),1.01,.73);
   const triangle=[11,131,251,11].map(t=>polar(cx,cy,207,t).map(fixed));
   path("M"+triangle.join("L"),.91,.69,foil);
@@ -147,10 +147,10 @@ function engraving(compact) {
   return draw.join("");
 }
 
-async function inkMap(scale,compact){
+async function inkMap(scale,compact,moving=false){
   const {x,y}=bounds;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${2*x*scale}" height="${2*y*scale}" viewBox="-${x} -${y} ${x*2} ${y*2}" fill="none">
-    <rect x="-${x}" y="-${y}" width="${x*2}" height="${y*2}" fill="#000"/>${engraving(compact)}</svg>`;
+    <rect x="-${x}" y="-${y}" width="${x*2}" height="${y*2}" fill="#000"/>${engraving(compact,moving)}</svg>`;
   return sharp(Buffer.from(svg)).removeAlpha().raw().toBuffer();
 }
 
@@ -284,4 +284,18 @@ async function exportAtlas() {
     }
   }
 }
-exportAtlas();
+// Keep the engraved grid, binding and star field fixed under the live curves.
+async function exportMotion(){
+  for(const compact of [true,false]){
+    const scale=compact ? 2 : 3;
+    const texture=await inkMap(scale,compact,true);
+    for(const night of [false,true]){
+      const name='atlas-motion'+(night?'-night':'')+(compact?'-compact':'')+'.webp';
+      await render(scale,night,texture).resize(compact?1120:2240)
+        .webp({quality:94,effort:5,smartSubsample:true})
+        .toFile(join(__dirname,'../public/assets',name));
+    }
+  }
+}
+if (process.argv.includes('--motion-only')) exportMotion();
+else exportAtlas().then(exportMotion);

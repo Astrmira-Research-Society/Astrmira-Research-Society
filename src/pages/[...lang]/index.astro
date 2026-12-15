@@ -12,7 +12,7 @@ const zh = chinese(lang);
 ---
 <Site lang={lang} section="home">
   <section class="front">
-    <div class="mira" aria-hidden="true"></div>
+    <div class="mira" aria-hidden="true"><canvas width="1774" height="887"></canvas></div>
     <div class="wrap hero">
       <div class="intro">
         <h1 dir="ltr">{zh ? (lang==='zh' ? '星芒学社' : '星芒學社') : <>Astrmira<br/>Research Society</>}</h1>
@@ -44,3 +44,6 @@ const zh = chinese(lang);
     </div>
   </section>
 </Site>
+<script>
+  import '../../scripts/illustrations/galaxy';
+</script>

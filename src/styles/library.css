@@ -190,9 +190,15 @@ html:not(.js) .library .ab-shelf {
 .library .ab-lid {
   position: absolute;
   inset: 0;
-  transform-style: preserve-3d;
   border-radius: inherit;
   transition-delay: 0.093s;
+}
+/* Keep the hinge in 3D until it closes. Flattening the resting cover
+   prevents Chromium clipping it to the viewport during long scrolls. */
+@supports (transition-behavior: allow-discrete) {
+  .library .ab-lid {
+    transition: transform .72s var(--hinge) .093s, transform-style 0s .813s allow-discrete;
+  }
 }
 .library .ab-lid:before,
 .library .ab-lid:after {
@@ -477,6 +483,7 @@ html:not(.js) .library .ab-shelf {
   background-size: 100% 100%;
 }
 .library .ab-volume.is-open .ab-lid {
+  transform-style: preserve-3d;
   transform: rotateY(-84.15deg);
   transition-delay: 0s;
 }
@@ -496,6 +503,10 @@ html:not(.js) .library .ab-shelf {
 }
 .library .ab-volume.is-open .ab-block {
   transform: translateY(-2px);
+}
+.library .ab-volume.restoring *,
+.library .ab-volume.restoring *::after {
+  transition: none !important;
 }
 @media (hover: hover) and (pointer: fine) {
   .library .ab-volume:not(.is-open):hover .ab-block {

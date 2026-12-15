@@ -1,6 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import { text, paperText, chinese, url, type Language } from '../data/site';
+import { text, paperText, chinese, languages, url, type Language } from '../data/site';
 import { doiLink, type Paper } from '../data/research';
 
 interface Props { lang: Language; paper: Paper }
@@ -10,10 +10,11 @@ const {title,brief} = paperText(lang,p);
 const cover = lang === 'zh' ? p.cover : undefined;
 const href = url(lang,'research/'+p.id);
 const figure = '/figures/'+(p.figure||'default')+'.svg';
-const words = [...new Set([...p.title,title]),p.doi,...p.authors.map(a=>a.name)].join(' ').toLowerCase();
+const titles = new Set(languages.map(code => paperText(code, p).title));
+const words = [...titles,p.doi,...p.authors.map(a=>a.name)].join(' ').toLowerCase();
 const long = !chinese(lang) && title.length>65;
 ---
-<article class="ab-volume" data-field={p.field} data-words={words} data-title={title}>
+<article class="ab-volume" data-id={p.id} style={'--study: study-'+p.id} data-field={p.field} data-words={words} data-title={title}>
   <div class="ab-block">
     <button class="ab-book" type="button" aria-expanded="false" aria-controls={'note-'+p.id}
       aria-label={book.open+' · '+title}></button>

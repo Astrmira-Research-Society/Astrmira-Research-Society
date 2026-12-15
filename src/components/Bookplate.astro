@@ -4,7 +4,7 @@ interface Props { member: Member }
 const { member } = Astro.props;
 const [count, angle, width] = member.motif ?? [24,0,10];
 ---
-<svg class="bookplate" viewBox="-52 -52 104 104" fill="none" stroke="currentColor" aria-hidden="true">
+<svg class="bookplate" style={'--study: member-'+member.slug} viewBox="-52 -52 104 104" fill="none" stroke="currentColor" aria-hidden="true">
   <circle cx="0" cy="0" r="50" stroke-width=".72" />
   <g stroke-width="1.05">
     {Array.from({length:count},(_,i) => <ellipse cx="0" cy="-17" rx={width} ry="29" transform={'rotate('+360*i/count+') rotate('+angle+' 0 -17)'} />)}

@@ -6,6 +6,10 @@ const {join} = require("node:path");
 const {min, max, floor, exp, hypot} = Math;
 const output = join(__dirname, "../public/assets");
 const width = 1774, height = 887;
+// A low-resolution optical map lets the browser replace the clouds in the
+// finished poster without repainting the individual leaves, stars or grain.
+const mapSize = {width, height, channels:4};
+const skyMap = Buffer.alloc(width*height*4);
 
 // Stations along the book. Each row is the top edge of ONE sheet from left
 // to right. A natural cubic spline through a row gives it a continuous bend.
@@ -220,7 +224,7 @@ function distantStars(u,v) {
   return (exp(-q/(.14+.73*flux))*300+exp(-q/5)*29)*flux;
 }
 
-function nightPixel(rgb,pos,p,u,v,sky,dither,t=0,rim=0,fibre=0) {
+function nightPixel(rgb,pos,p,u,v,sky,dither,t=0,rim=0,fibre=0,record=false) {
   const {rise,fill,core,blue,amber,tail,bulge}=sky;
   const shade=fill*bell((v-456)/511);
   let r=8+6*shade, g=14+11*shade, b=23+21*shade;
@@ -280,6 +284,18 @@ function nightPixel(rgb,pos,p,u,v,sky,dither,t=0,rim=0,fibre=0) {
     const bright=gas*cloud*transmission;
     const cool=gas*haze;
     const warm=hot*bright;
+    // Transmission, existing cool and warm emissions, signed distance to the arm.
+    if(record && u>640){
+      const j=(floor(v)*width+floor(u))*4;
+      if(Math.abs(h)<sky.width*2.15){
+        skyMap[j]=255*clamp(gas*transmission);
+        skyMap[j+1]=255*clamp(bright*.5);
+        skyMap[j+2]=255*clamp(warm);
+      }
+      // Extend the distance outside the active band to avoid a false edge
+      // when neighbouring texels are interpolated on a smaller screen.
+      skyMap[j+3]=255*clamp(.5+.2*h/sky.width);
+    }
     const sparks=skyDust(u,v)*(.3+.6*transmission)*gas*(.12*haze+.71*cloud);
     let stars=sparks+distantStars(u,v)*bell(h/302)*(.41+rise*.40)*smooth((u-625)/394)*(1-rim);
     for (const [x,y,size] of sky.nearby) {
@@ -322,7 +338,7 @@ async function render(scale, night=false) {
       const pos=(py*w+px)*3;
       let light, tint=0;
       if(!p || p.blank) {
-        if(night) { nightPixel(rgb,pos,p,u,v,sky,dither); continue; }
+        if(night) { nightPixel(rgb,pos,p,u,v,sky,dither,0,0,0,scale===1); continue; }
         light=environment+2*v/height+noise(u/2,v/2)*.92+noise((u+v)/31,v/9)*.57;
       } else {
         const y=v-p.top, d=y*p.cosine;
@@ -332,7 +348,7 @@ async function render(scale, night=false) {
           noise(u*.117,grainV*.57)*1.6+noise(u*.044,grainV*.12)*1.22;
         const tooth=grain*p.tooth*(.51+.9*(1-t));
         const line = 1-smooth(.5+(p.cosine*(y-p.rim)+.08*grain)/.86);
-        if(night) { nightPixel(rgb,pos,p,u,v,sky,dither,t,line,tooth); continue; }
+        if(night) { nightPixel(rgb,pos,p,u,v,sky,dither,t,line,tooth,scale===1); continue; }
         // Paper has a flat cut face followed by a broad matte surface.
         // Occlusion is strongest just before the next sheet.
         const darkening=mix(t*(1.88-.88*t),t*t,p.hard);
@@ -392,4 +408,10 @@ async function exportPaper() {
     }
   }
 }
-exportPaper();
+async function exportMotion() {
+  await render(1,true);
+  await sharp(skyMap,{raw:mapSize}).webp({lossless:true,effort:5})
+    .toFile(join(output,'folio-light.webp'));
+}
+if (process.argv.includes('--motion-only')) exportMotion();
+else exportPaper().then(exportMotion);

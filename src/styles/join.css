@@ -48,8 +48,6 @@
   width: 21px;
   height: 21px;
 }
-#copy-address:not(.done) svg:last-child,
-#copy-address.done svg:first-child,
 html:not(.js) #copy-address {
   display: none;
 }

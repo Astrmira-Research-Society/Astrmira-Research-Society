@@ -31,7 +31,7 @@ const schema={
     <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
     <div class="split detail-body">
       <aside>
-        <div class="detail-plate">
+        <div class="detail-plate" style={'--study: study-'+p.id}>
           {p.figure && <picture>
             <source media="(prefers-reduced-motion: reduce)" srcset={'/figures/'+p.figure+'.svg'} />
             <img alt={brief} src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />

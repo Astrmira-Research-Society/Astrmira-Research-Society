@@ -25,6 +25,7 @@
     "library": "Biblioteca"
   },
   "about": {
+    "trace": "Seguir a linha dourada no mapa estelar",
     "purpose": "Nosso propósito",
     "activities": "Atividades",
     "vision": "Perspectivas",

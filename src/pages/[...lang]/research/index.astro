@@ -38,6 +38,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       <div class="filters" role="group" aria-label={t.library.filter}>
         <button type="button" data-field="all" aria-pressed="true">{t.library.all}</button>
         {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{t.fields[key]}</button>)}
+        <span class="section-line" aria-hidden="true"></span>
       </div>
       <label class="lookup">
         <Icon name="search" />

@@ -10,6 +10,7 @@
     const valid = (value) => value === 'light' || value === 'dark';
     let temporary;
     let timer;
+    let transition;
 
     function remember(theme) {
       const choice = { theme, expiresAt: Date.now() + lifetime };
@@ -67,8 +68,22 @@
           url.searchParams.delete('theme');
           history.replaceState(history.state, '', url);
         }
-        remember(root.dataset.theme === 'dark' ? 'light' : 'dark');
-        sync();
+        const current = transition ? preference()?.theme : root.dataset.theme;
+        remember(current === 'dark' ? 'light' : 'dark');
+        if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          sync();
+          return;
+        }
+        transition?.skipTransition();
+        root.classList.add('switching-theme');
+        const swap = document.startViewTransition(sync);
+        transition = swap;
+        swap.ready.catch(() => {}); // Fast repeated toggles can skip a snapshot.
+        swap.finished.finally(() => {
+          if (swap !== transition) return;
+          transition = null;
+          root.classList.remove('switching-theme');
+        });
       });
     });
     system.addEventListener('change', sync);

@@ -25,6 +25,7 @@
     "library": "Research library"
   },
   "about": {
+    "trace": "Trace the golden line across the star chart",
     "purpose": "Our purpose",
     "activities": "Our activities",
     "vision": "Looking ahead",

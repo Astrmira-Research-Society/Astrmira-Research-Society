@@ -6,6 +6,7 @@ import Icon from '../components/Icon.astro';
 import Theme from '../components/Theme.astro';
 import '../styles/site.css';
 import '../styles/languages.css';
+import '../styles/motion.css';
 
 interface Props {
   lang: Language;
@@ -34,6 +35,11 @@ const ld = schema || (section === 'home' ? {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <style is:inline>
+      @media (prefers-reduced-motion: no-preference) {
+        @view-transition { navigation: auto; }
+      }
+    </style>
     <Locale missing={missing} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -65,6 +71,7 @@ const ld = schema || (section === 'home' ? {
           {sections.map(key => <a href={to(key === 'home' ? '' : key)} aria-current={section === key ? (slug ? 'location' : 'page') : undefined} class:list={[{ 'join-link': key === 'join' }]}>
             {nav[key]}{key === 'join' && <Icon name="diagonal" />}
           </a>)}
+          <span class="section-line" aria-hidden="true"></span>
         </nav>
         <div class="actions">
           <button type="button" id="theme" data-light={controls.light} data-dark={controls.dark} aria-label={controls.dark}><Icon name="moon" /><Icon name="sun" /></button>

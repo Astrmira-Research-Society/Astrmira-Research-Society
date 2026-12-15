@@ -8,7 +8,7 @@ const { lang, papers } = Astro.props;
 <ul class="paper-list">
   {papers.map(p => <li>
     <a class="paper-row" href={url(lang,'research/'+p.id)}>
-      <span class="mini"><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
+      <span class="mini" style={'--study: study-'+p.id}><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
       <div class="row-copy">
         <div class="notation"><span>{text(lang).fields[p.field]}</span><em></em>{text(lang).book.preprint}</div>
         <h3>{paperText(lang,p).title}</h3>

@@ -12,7 +12,10 @@ const chapters = ['purpose','activities','vision'] as const;
 <Site lang={lang} section="about">
   <div class="inside wrap about">
     <Intro lang={lang} heading={t.nav.about} english="About">{chinese(lang) ? <>{t.text.intro.slice(0,4)}（<span lang="en" class="phrase">{society}</span>）{t.text.intro.slice(4)}</> : t.text.intro}</Intro>
-    <div class="atlas" aria-hidden="true"></div>
+    <div class="atlas">
+      <canvas width="1600" height="520" aria-hidden="true"></canvas>
+      <button type="button" aria-label={t.about.trace}></button>
+    </div>
     {chapters.map(key=>
       <section class="split chapter"><h2>{t.about[key]}</h2><p>{t.chapters[key]}</p></section>
     )}
@@ -25,3 +28,6 @@ const chapters = ['purpose','activities','vision'] as const;
     </div>
   </div>
 </Site>
+<script>
+  import '../../scripts/illustrations/atlas';
+</script>
