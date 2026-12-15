@@ -2,20 +2,24 @@
 import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import Binding from '../../../components/Binding.astro';
-import { languagePaths, pick, type Language } from '../../../data/site';
+import { languagePaths, text, chinese, locales, type Language } from '../../../data/site';
 import { fields, papers } from '../../../data/research';
 import '../../../styles/library.css';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
-const en = lang==='en';
-const title = en?'Research Library':'研究文库';
-const description = en?'Browse preprints by members of Astrmira Research Society and their collaborators, with short illustrated reading notes.':'查阅星芒学社成员及合作者的预印本、研究导读与原理图示。';
+const t = text(lang);
+const {heading:title,description} = t.library;
+const tag = locales[lang].tag;
+const plurals = new Intl.PluralRules(tag);
+const counts = Array.from({length:papers.length+1},(_,n) =>
+  (t.counts[plurals.select(n)] ?? t.counts.other).replace('{n}',n.toLocaleString(tag))
+);
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
-const categories = Object.entries(fields).filter(([id])=>papers.some(p=>p.field===id));
+const categories = fields.filter(id=>papers.some(p=>p.field===id));
 ---
 <Site lang={lang} section="research" title={title} description={description}>
-  <div class="wrap inside library">
+  <div class="wrap inside library" data-open={t.book.open} data-close={t.book.close}>
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
     <defs>
       <clipPath id="ab-paper-profile" clipPathUnits="objectBoundingBox">
@@ -27,23 +31,23 @@ const categories = Object.entries(fields).filter(([id])=>papers.some(p=>p.field=
     </defs>
   </svg>
     <div class="library-title">
-      <h1>{title}</h1>{!en && <span class="side-en" lang="en">Research Library</span>}
-      <span class="result-count" aria-live="polite">{papers.length} {en?'preprints':'篇预印本'}</span>
+      <h1>{title}</h1>{chinese(lang) && <span class="side-en" lang="en">Research Library</span>}
+      <span class="result-count" aria-live="polite" data-counts={JSON.stringify(counts)}>{counts[papers.length]}</span>
     </div>
     <div class="tools">
-      <div class="filters" role="group" aria-label={en?'Filter by field':'按学科筛选'}>
-        <button type="button" data-field="all" aria-pressed="true">{en?'All':'全部'}</button>
-        {categories.map(([key,label])=><button type="button" data-field={key} aria-pressed="false">{pick(lang,label)}</button>)}
+      <div class="filters" role="group" aria-label={t.library.filter}>
+        <button type="button" data-field="all" aria-pressed="true">{t.library.all}</button>
+        {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{t.fields[key]}</button>)}
       </div>
       <label class="lookup">
         <Icon name="search" />
-        <input id="search" type="search" aria-label={en?'Search by title or author':'搜索题名或作者'} placeholder={en?'Title or author':'搜索题名或作者'} />
+        <input id="search" type="search" aria-label={t.library.search} placeholder={t.library.placeholder} />
       </label>
     </div>
     <div class="ab-shelf">{volumes.map(p=><Binding lang={lang} paper={p} />)}</div>
     <div class="empty" hidden>
-      <p>{en?'No matching research.':'没有符合条件的研究。'}</p>
-      <button class="go" type="button">{en?'Clear filters':'清除筛选'}<Icon name="arrow"/></button>
+      <p>{t.library.empty}</p>
+      <button class="go" type="button">{t.library.reset}<Icon name="arrow"/></button>
     </div>
   </div>
 </Site>

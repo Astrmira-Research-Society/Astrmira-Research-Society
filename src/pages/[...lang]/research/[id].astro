@@ -1,8 +1,8 @@
 ---
 import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, dateLabel, url, pick, type Language } from '../../../data/site';
-import { fields, papers, type Paper, doiLink } from '../../../data/research';
+import { languagePaths, dateLabel, url, text, paperText, type Language } from '../../../data/site';
+import { papers, type Paper, doiLink } from '../../../data/research';
 import { members } from '../../../data/members';
 export function getStaticPaths(){
   for(const paper of papers){
@@ -17,43 +17,43 @@ export function getStaticPaths(){
 }
 interface Props { lang: Language; paper: Paper }
 const { lang, paper:p } = Astro.props;
-const en = lang==='en';
+const t = text(lang);
 const next = papers[(papers.findIndex(item => item.id === p.id)+1)%papers.length];
-const title = pick(lang,p.title);
+const {title,brief,question,findings} = paperText(lang,p);
 const schema={
   '@context':'https://schema.org', '@type':'ScholarlyArticle',
   name:p.title[1], identifier:p.doi, url:doiLink(p), datePublished:p.date,
   author:p.authors.map(a=>({'@type':'Person', name:a.name, url:a.member?new URL(url(lang,'members/'+a.member),Astro.site).href:undefined})),
 };
 ---
-<Site lang={lang} section="research" slug={p.id} title={title} description={pick(lang,p.question)} schema={schema}>
+<Site lang={lang} section="research" slug={p.id} title={title} description={question} schema={schema}>
   <article class="inside wrap detail">
-    <Link type="return" href={url(lang,'research')}>{en?'Research library':'研究文库'}</Link>
+    <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
     <div class="split detail-body">
       <aside>
         <div class="detail-plate">
           {p.figure && <picture>
             <source media="(prefers-reduced-motion: reduce)" srcset={'/figures/'+p.figure+'.svg'} />
-            <img alt={pick(lang,p.brief)} src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />
+            <img alt={brief} src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />
           </picture>}
         </div>
-        <div class="legend">{pick(lang,fields[p.field])}</div>
-        <div class="date">{en?'Preprint':'预印本'} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
+        <div class="legend">{t.fields[p.field]}</div>
+        <div class="date">{t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
       </aside>
       <div class="prose">
         <h1>{title}</h1>
-        {!en&&<p lang="en" class="original">{p.title[1]}</p>}
-        <p class="authors">{p.authors.map((a,i)=><>{i>0?', ':''}{a.member?<a href={url(lang,'members/'+a.member)}>{a.name}</a>:a.name}</>)}</p>
-        <h2>{en?'Research question':'研究问题'}</h2><p>{pick(lang,p.question)}</p>
-        <h2>{en?'Approach and findings':'研究方法与发现'}</h2><p>{pick(lang,p.findings)}</p>
+        {title!==p.title[1] && <p lang="en" class="original" dir="ltr">{p.title[1]}</p>}
+        <p class="authors" dir="ltr">{p.authors.map((a,i)=><>{i>0?', ':''}{a.member?<a href={url(lang,'members/'+a.member)}>{a.name}</a>:a.name}</>)}</p>
+        <h2>{t.paper.question}</h2><p>{question}</p>
+        <h2>{t.paper.findings}</h2><p>{findings}</p>
         <div class="source">
-          <Link type="out" href={doiLink(p)}>{en?'Read the preprint':'阅读预印本原文'}</Link>
+          <Link type="out" href={doiLink(p)}>{t.paper.read}</Link>
           <span>DOI &nbsp;{p.doi}</span>
         </div>
       </div>
     </div>
     {next.id!==p.id&&<div class="split next">
-      <p>{en?'Next paper':'下一篇'}</p><Link href={url(lang,'research/'+next.id)}><span>{pick(lang,next.title)}</span></Link>
+      <p>{t.paper.next}</p><Link href={url(lang,'research/'+next.id)}><span>{paperText(lang,next).title}</span></Link>
     </div>}
   </article>
 </Site>

@@ -1,6 +1,12 @@
 # Astrmira Research Society
 
-The society's bilingual website is built with Astro and TypeScript. Chinese pages start at `/` and their English equivalents at `/en/`. Every public member and preprint has a separate static page.
+The society’s multilingual website is built with Astro and TypeScript. Every public member and preprint has a separate static page in each language.
+
+## Languages
+
+Unprefixed links such as `/` and `/research/` use the visitor’s last manual selection for 30 days, then try the browser’s language list in order. English is the fallback. Explicit links such as `/zh/`, `/zh-hant/`, `/en/` and `/ja/` always open in that language. Opening a link does not save a preference. The language menu can restore automatic selection.
+
+Each language has a [catalog](src/i18n). Register its path, language tag and native name in [site.ts](src/data/site.ts). Translations are rendered at build time. The browser does not contact a translation service.
 
 ## Local development
 
@@ -25,14 +31,13 @@ The build produces a self-contained `dist/` directory for static hosting. The br
 
 | Area | Source |
 | --- | --- |
-| Navigation, both languages and the shared contact address | [site.ts](src/data/site.ts) |
-| Introduction, invitation and membership email copy | [copy.ts](src/data/copy.ts) |
-| Society history, activities and goals | [about.ts](src/data/about.ts) |
+| Language registry and shared contact address | [site.ts](src/data/site.ts) |
+| Navigation, society pages, interface text and translations | [Language catalogs](src/i18n) |
 | Research library and homepage selections | [research.ts](src/data/research.ts) |
 | Public academic profiles | [members.ts](src/data/members.ts) |
 | Cover, page and illustration design | [Design notes](design/notes.md) |
 
-Bilingual text pairs use Chinese first and English second. The membership page lets visitors open their email client or copy the contact address. There is no application form or automatic email delivery.
+Member and paper records keep the Chinese and English text in that order. For other languages, add an entry in `profiles` keyed by member slug or in `papers` keyed by preprint ID. New records use the English copy until a translation is available. The membership page lets visitors open their email client or copy the contact address.
 
 ### Research
 

@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "research": "Riset",
+    "members": "Anggota",
+    "about": "Tentang",
+    "join": "Bergabung"
+  },
+  "controls": {
+    "skip": "Ke isi utama",
+    "nav": "Navigasi utama",
+    "language": "Bahasa",
+    "automatic": "Gunakan bahasa peramban",
+    "menu": "Menu",
+    "top": "Kembali ke atas",
+    "light": "Gunakan mode terang",
+    "dark": "Gunakan mode gelap",
+    "missing": "Halaman tidak ditemukan"
+  },
+  "home": {
+    "about": "Tentang kami",
+    "selected": "Riset pilihan",
+    "members": "Anggota kami",
+    "directory": "Daftar anggota",
+    "library": "Pustaka riset"
+  },
+  "about": {
+    "purpose": "Tujuan kami",
+    "activities": "Kegiatan",
+    "vision": "Rencana ke depan",
+    "next": "Ikut serta"
+  },
+  "join": {
+    "heading": "Bergabung",
+    "write": "Hubungi kami",
+    "copy": "Salin alamat surel",
+    "copied": "Alamat disalin",
+    "fallback": "Alamat dipilih. Silakan salin secara manual."
+  },
+  "members": {
+    "intro": "Anggota memperkenalkan minat, publikasi, dan riset yang sedang mereka kerjakan.",
+    "directory": "Daftar anggota",
+    "note": "Hanya anggota yang bersedia ditampilkan di sini.",
+    "join": "Keanggotaan",
+    "website": "Situs pribadi",
+    "interests": "Minat riset",
+    "projects": "Proyek berjalan",
+    "questions": "Pertanyaan terbuka",
+    "collaborate": "Kolaborasi",
+    "works": "Hasil riset"
+  },
+  "library": {
+    "heading": "Pustaka riset",
+    "description": "Pracetak karya anggota dan rekan mereka disertai catatan singkat bergambar.",
+    "filter": "Saring menurut bidang",
+    "all": "Semua",
+    "search": "Cari judul atau penulis",
+    "placeholder": "Judul atau penulis",
+    "empty": "Tidak ada hasil yang sesuai.",
+    "reset": "Hapus filter"
+  },
+  "fields": {
+    "physics": "Fisika statistik",
+    "maths": "Matematika",
+    "cs": "Ilmu komputer teoretis"
+  },
+  "book": {
+    "open": "Buka",
+    "close": "Tutup",
+    "note": "Catatan bacaan",
+    "more": "Catatan",
+    "original": "Baca naskah asli",
+    "source": "Naskah",
+    "preprint": "Pracetak"
+  },
+  "paper": {
+    "question": "Pertanyaan riset",
+    "findings": "Metode dan hasil",
+    "read": "Baca pracetak",
+    "next": "Artikel berikutnya"
+  },
+  "counts": {
+    "other": "{n} pracetak"
+  },
+  "text": {
+    "welcome": "Komunitas nirlaba yang terbuka untuk semua disiplin ilmu. Peneliti independen dan rekan dari universitas serta lembaga riset bertukar gagasan, saling membaca draf, dan bekerja bersama.",
+    "intro": "Astrmira Research Society adalah perkumpulan ilmiah nirlaba yang didirikan oleh peneliti untuk mendukung dialog dan kerja sama lintas bidang dan latar belakang.",
+    "membership": "Semua bidang ilmu mendapat tempat di Astrmira. Kami ingin peneliti independen dan peneliti di lembaga akademik dapat berjumpa dengan rekan yang memiliki minat serupa."
+  },
+  "chapters": {
+    "purpose": "Kami memberi perhatian khusus pada kehidupan akademik peneliti independen. Setiap orang seharusnya dapat berdiskusi dan meneliti bersama rekan sebidang, dengan atau tanpa afiliasi kelembagaan.",
+    "activities": "Saat ini kami mengutamakan pertukaran ilmiah dan dukungan antaranggota. Kami membahas pertanyaan, bertukar draf, dan berbagi pengalaman. Minat yang sama juga bisa mengawali riset bersama.",
+    "vision": "Kami ingin tumbuh menjadi perkumpulan ilmiah internasional yang dihargai karena mutu risetnya sendiri. Kami berharap dapat mengadakan konferensi, menerbitkan jurnal, dan kelak menyediakan hibah riset."
+  },
+  "letter": {
+    "invitation": "Kami menyambut peneliti dari segala bidang dan latar belakang.",
+    "body": "Untuk bergabung, kirim surel kepada kami. Ceritakan minat, pekerjaan saat ini, atau pertanyaan yang ingin Anda bahas dengan rekan lain. Anda juga boleh menyertakan tautan ke profil akademik atau karya yang ingin dibagikan.",
+    "reply": "Kami membaca setiap pesan dengan saksama dan membalas melalui surel."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Geometri komputasional, proses stokastik, dan sistem data",
+      "bio": "Pracetaknya membahas inferensi statistik dari pengamatan terbatas, geometri graf yang dapat dinavigasi, dan pengaruh kuantisasi pada keputusan pencarian vektor."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Batas suseptibilitas untuk nol Lee–Yang",
+      "brief": "Jika suseptibilitas tiap spin dibatasi, seberapa dekat pasangan nol pertama ke sumbu real positif?",
+      "question": "Dalam feromagnet Ising berhingga dengan batas atas seragam pada suseptibilitas tiap spin di medan nol, seberapa dekat nol pertama ke titik asal?",
+      "findings": "Studi ini menemukan infimum tepat dalam medan seragam dan membandingkan pengaruh ukuran sistem saat maksimum lokal atau rata-rata spasial dibatasi."
+    },
+    "25162256": {
+      "title": "Celah integralitas pada graf Euklides yang dapat dinavigasi",
+      "brief": "Tujuh sasaran di lingkaran. Satu sisi dari pusat mendekati paling banyak tiga sasaran. Perlu sedikitnya tiga sisi.",
+      "question": "Berapa sisi diperlukan agar dari setiap titik kita dapat menuju tetangga yang lebih dekat ke tujuan?",
+      "findings": "Memilih pecahan sisi dalam program linear dapat meremehkan jumlah yang dibutuhkan. Peneliti mengkaji celah terbesar saat dimensi dan jumlah titik tumbuh bersama."
+    },
+    "25203245": {
+      "title": "Peringkat minimum dalam semigrup matriks tak tereduksi",
+      "brief": "Kisi menyusut menjadi garis dan peringkat turun dari dua ke satu. Bisakah peringkat minimum hasil kali ditentukan?",
+      "question": "Dua matriks membangkitkan seluruh aljabar matriks tanpa hasil kali nol. Apa peringkat terendah hasil perkaliannya dalam urutan apa pun?",
+      "findings": "Untuk dua matriks bilangan bulat 4 × 4 dengan sifat ini, tidak ada algoritme umum untuk membedakan peringkat minimum satu dan dua. Hasilnya diperluas ke peringkat positif lain."
+    },
+    "25203293": {
+      "title": "Keputusan berjendela hingga pada model Markov tersembunyi",
+      "brief": "Dua rekaman berawal berbeda tetapi berakhir sama. Apakah pengamatan terakhir cukup untuk keputusan yang sama?",
+      "question": "Berapa banyak riwayat yang diperlukan untuk menilai apakah peluang kejadian tersembunyi melewati ambang? Apakah cepat hilangnya pengaruh keadaan awal sudah cukup?",
+      "findings": "Model tetap dan hanya ambang rasional yang berubah. Sekalipun rantai melupakan distribusi awal setelah tiga langkah tanpa pengamatan, keberadaan jendela berhingga bisa tidak dapat diputuskan secara algoritmis."
+    },
+    "25203347": {
+      "title": "Berapa variabel yang berganti tanda saat waktu dibalik?",
+      "brief": "Jika gerak diputar mundur, kecepatan di posisi yang sama berlawanan arah. Berapa koordinat harus demikian?",
+      "question": "Bagaimana simetri waktu pada lintasan teramati dapat dipulihkan dalam keadaan tersembunyi?",
+      "findings": "Model Gaussian linear waktu kontinu mereproduksi posisi pada selang waktu sama dan varians kecepatan. Studi ini membandingkan keseimbangan tepat dengan kondisi saat arah waktu sedikit dapat dibedakan."
+    },
+    "25203424": {
+      "title": "Menghitung kecepatan tersembunyi dari satu lintasan",
+      "brief": "Perpindahan sebelum dan sesudah pengamatan memberi petunjuk tentang kecepatan tersembunyi meski lintasan tampak sama saat dibalik.",
+      "question": "Dari satu lintasan Gaussian skalar stasioner, berapa variabel dalam model keseimbangan yang harus berganti tanda saat waktu dibalik?",
+      "findings": "Perbandingan kenaikan di kedua sisi pengamatan memberikan batas kepercayaan bawah untuk sampel berhingga. Jendela boleh bertumpang tindih dan waktu pencampuran tidak perlu diketahui."
+    }
+  }
+}

@@ -2,27 +2,26 @@
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
 import Icon from '../../components/Icon.astro';
-import { languagePaths, contact, pick, type Language } from '../../data/site';
-import { joinText } from '../../data/copy';
+import { languagePaths, contact, chinese, text, type Language } from '../../data/site';
 import '../../styles/join.css';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
-const en = lang==='en';
+const {join,letter} = text(lang);
 ---
-<Site lang={lang} section="join" description={pick(lang,joinText[0])}>
+<Site lang={lang} section="join" description={letter.invitation}>
   <div class="inside wrap join">
-    <Intro lang={lang} heading={['加入学社','Join the Society']}>{pick(lang,joinText[0])}</Intro>
+    <Intro lang={lang} heading={join.heading} english="Join the Society">{letter.invitation}</Intro>
     <div class="split correspondence">
-      <div class="side"><h2>{en?'Write to us':'来信'}</h2>{!en&&<div class="side-en" lang="en">Write to us</div>}</div>
+      <div class="side"><h2>{join.write}</h2>{chinese(lang)&&<div class="side-en" lang="en">Write to us</div>}</div>
       <div class="letter">
-        <p>{pick(lang,joinText[1])}</p>
-        <p>{pick(lang,joinText[2])}</p>
-        <div class="address">
+        <p>{letter.body}</p>
+        <p>{letter.reply}</p>
+        <div class="address" dir="ltr">
           <a href={'mailto:'+contact} id="join-address">{contact}</a>
-          <button type="button" id="copy-address" aria-label={en?'Copy email address':'复制邮箱地址'} title={en?'Copy email address':'复制邮箱地址'}><Icon name="copy"/><Icon name="check"/></button>
+          <button type="button" id="copy-address" aria-label={join.copy} title={join.copy}><Icon name="copy"/><Icon name="check"/></button>
         </div>
-        <div role="status" class="copied" data-success={en?'Email address copied':'邮箱地址已复制'} data-fallback={en?'Address selected. Please copy it manually.':'已选中邮箱地址，请手动复制。'}></div>
+        <div role="status" class="copied" data-success={join.copied} data-fallback={join.fallback}></div>
       </div>
     </div>
     <div class="stationery" aria-hidden="true"></div>

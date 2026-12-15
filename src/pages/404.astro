@@ -1,13 +1,54 @@
 ---
 import Site from '../layouts/Site.astro';
 import Link from '../components/Link.astro';
+import { languages, locales, text } from '../data/site';
+// The static host serves the same 404.html at every unknown URL.
+const labels = Object.fromEntries(languages.map(code => {
+  const { nav, controls } = text(code);
+  return [code, { ...locales[code], nav, controls }];
+}));
 ---
 <Site lang="en" section="missing">
   <div class="wrap inside split">
     <div class="side"><h1>404</h1></div>
     <div class="invitation">
-      <p>Page not found</p>
-      <div class="ways"><Link href="/">Astrmira</Link><Link href="/en/">English homepage</Link></div>
+      <p id="missing">{text('en').controls.missing}</p>
+      <div class="ways"><Link href="/en/">{text('en').nav.home}</Link></div>
     </div>
   </div>
+  <script is:inline define:vars={{ labels }}>
+    const root = document.documentElement;
+    const code = root.dataset.errorLanguage || 'en';
+    const { tag, name, short, nav, controls } = labels[code];
+    root.lang = tag;
+    root.dir = code === 'ar' ? 'rtl' : 'ltr';
+    document.title = '404 · ' + controls.missing + ' · Astrmira';
+    document.getElementById('missing').textContent = controls.missing;
+    document.querySelector('.skip').textContent = controls.skip;
+    document.querySelector('nav').setAttribute('aria-label', controls.nav);
+    document.getElementById('menu').setAttribute('aria-label', controls.menu);
+    const theme = document.getElementById('theme');
+    theme.dataset.light = controls.light;
+    theme.dataset.dark = controls.dark;
+    const selector = document.getElementById('language');
+    selector.title = controls.language;
+    selector.setAttribute('aria-label', controls.language + ' · ' + name);
+    selector.querySelector('span').textContent = short;
+    const selected = document.querySelector('[data-language][aria-current]');
+    selected.removeAttribute('aria-current');
+    const active = document.querySelector('[data-language="' + code + '"]');
+    active.setAttribute('aria-current', 'page');
+    active.append(selected.querySelector('svg'));
+    document.querySelector('.automatic').lastChild.textContent = controls.automatic;
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelector('.up').setAttribute('aria-label', controls.top);
+      for (const link of document.querySelectorAll('a[href^="/en/"]:not([data-language])')) {
+        const section = link.pathname.split('/')[2] || 'home';
+        link.pathname = link.pathname.replace('/en/', '/' + code + '/');
+        if (link.matches('nav a, .go, .join-link, .foot-links a')) {
+          link.firstChild.textContent = nav[section];
+        }
+      }
+    });
+  </script>
 </Site>

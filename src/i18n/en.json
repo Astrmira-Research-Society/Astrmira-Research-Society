@@ -1,0 +1,101 @@
+{
+  "nav": {
+    "home": "Home",
+    "research": "Research",
+    "members": "Members",
+    "about": "About",
+    "join": "Join us"
+  },
+  "controls": {
+    "skip": "Skip to content",
+    "nav": "Main navigation",
+    "language": "Language",
+    "automatic": "Use browser language",
+    "menu": "Menu",
+    "top": "Back to top",
+    "light": "Switch to light mode",
+    "dark": "Switch to dark mode",
+    "missing": "Page not found"
+  },
+  "home": {
+    "about": "About the society",
+    "selected": "Selected research",
+    "members": "Our members",
+    "directory": "Member directory",
+    "library": "Research library"
+  },
+  "about": {
+    "purpose": "Our purpose",
+    "activities": "Our activities",
+    "vision": "Looking ahead",
+    "next": "Get involved"
+  },
+  "join": {
+    "heading": "Join the Society",
+    "write": "Write to us",
+    "copy": "Copy email address",
+    "copied": "Email address copied",
+    "fallback": "Address selected. Please copy it manually."
+  },
+  "members": {
+    "intro": "Members who choose to share their work here write about their research interests and current projects.",
+    "directory": "Directory",
+    "note": "Members are listed here by request.",
+    "join": "Membership",
+    "website": "Website",
+    "interests": "Research interests",
+    "projects": "Current projects",
+    "questions": "Open questions",
+    "collaborate": "Collaboration",
+    "works": "Research"
+  },
+  "library": {
+    "heading": "Research Library",
+    "description": "Browse preprints by members of Astrmira Research Society and their collaborators, with short illustrated reading notes.",
+    "filter": "Filter by field",
+    "all": "All",
+    "search": "Search by title or author",
+    "placeholder": "Title or author",
+    "empty": "No matching research.",
+    "reset": "Clear filters"
+  },
+  "fields": {
+    "physics": "Statistical physics",
+    "maths": "Mathematics",
+    "cs": "Theoretical computer science"
+  },
+  "book": {
+    "open": "Open",
+    "close": "Close",
+    "note": "Reading note",
+    "more": "Read more",
+    "original": "Read original",
+    "source": "Preprint",
+    "preprint": "Preprint"
+  },
+  "paper": {
+    "question": "Research question",
+    "findings": "Approach and findings",
+    "read": "Read the preprint",
+    "next": "Next paper"
+  },
+  "counts": {
+    "other": "{n} preprints",
+    "one": "{n} preprint"
+  },
+  "text": {
+    "welcome": "A nonprofit community open to every discipline. Independent researchers and colleagues at universities and research institutes exchange ideas, read each other’s drafts and work together.",
+    "intro": "Astrmira Research Society is a nonprofit scholarly association founded by researchers to foster dialogue and collaboration among scholars from different disciplines and backgrounds.",
+    "membership": "Astrmira welcomes researchers from all disciplines. We hope independent researchers and scholars at universities and research institutes will get to know one another and exchange ideas here."
+  },
+  "chapters": {
+    "purpose": "We take a particular interest in the scholarly lives of independent researchers. Everyone should have the opportunity to exchange ideas and pursue research with peers who share their interests, whether or not they are affiliated with a university or research institute.",
+    "activities": "At present, the society focuses on scholarly exchange and mutual support among members. Members discuss their research, exchange drafts and share what they have learned. They may also collaborate on questions of common interest.",
+    "vision": "We hope Astrmira will grow into an international scholarly society respected for the quality of its work and able to conduct research of its own. We aspire to host academic conferences, publish scholarly journals and, when resources permit, offer research grants."
+  },
+  "letter": {
+    "invitation": "Astrmira welcomes researchers from all disciplines and backgrounds.",
+    "body": "If you would like to join, please write to us. You might tell us about your research interests, your current work or a question you would like to discuss with colleagues. Feel free to include a link to your academic profile or any work you would like to share.",
+    "reply": "We read each letter carefully and will reply by email."
+  }
+}

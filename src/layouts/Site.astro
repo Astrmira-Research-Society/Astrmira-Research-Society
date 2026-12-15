@@ -1,9 +1,11 @@
 ---
-import { type Language, type Section, nav, pick, society, url, contact } from '../data/site';
-import { intro } from '../data/copy';
+import { type Language, type Section, languages, locales, chinese, text, society, url, contact } from '../data/site';
+import Locale from '../components/Locale.astro';
+import LanguageMenu from '../components/LanguageMenu.astro';
 import Icon from '../components/Icon.astro';
 import Theme from '../components/Theme.astro';
 import '../styles/site.css';
+import '../styles/languages.css';
 
 interface Props {
   lang: Language;
@@ -13,15 +15,14 @@ interface Props {
   slug?: string;
   schema?: Record<string, unknown>;
 }
-const { lang, section, title, description = pick(lang, intro), slug, schema } = Astro.props;
-const en = lang === 'en';
+const { lang, section, title, description = text(lang).text.intro, slug, schema } = Astro.props;
+const { nav, controls } = text(lang);
 const missing = section === 'missing';
 const current = section === 'home' || missing ? '' : section + (slug ? '/' + slug : '');
-const docTitle = title || (missing ? '404' : section === 'home' ? '星芒学社' : pick(lang, nav[section]));
-const fullTitle = (section === 'home' && en) ? society : docTitle + ' · ' + society;
+const docTitle = title || (missing ? '404' : section === 'home' ? (lang==='zh-hant' ? '星芒學社' : '星芒学社') : nav[section]);
+const fullTitle = (section === 'home' && !chinese(lang)) ? society : docTitle + ' · ' + society;
 const to = (path = '') => url(lang, path);
-const absolute = (l: Language) => new URL(url(l, current), Astro.site).href;
-const alternate = en ? 'zh' : 'en';
+const absolute = (l: Language | null) => new URL(url(l, current), Astro.site).href;
 const sections = ['home', 'research', 'members', 'about', 'join'] as const;
 const ld = schema || (section === 'home' ? {
   '@context': 'https://schema.org', '@type': 'Organization',
@@ -29,17 +30,17 @@ const ld = schema || (section === 'home' ? {
 } : null);
 ---
 <!doctype html>
-<html lang={en ? 'en' : 'zh-CN'}>
+<html lang={locales[lang].tag} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <Locale missing={missing} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {missing ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={absolute(lang)} />
-      <link rel="alternate" hreflang="zh-CN" href={absolute('zh')} />
-      <link rel="alternate" hreflang="en" href={absolute('en')} />
-      <link rel="alternate" hreflang="x-default" href={absolute('zh')} />
+      {languages.map(code => <link rel="alternate" hreflang={locales[code].tag} href={absolute(code)} />)}
+      <link rel="alternate" hreflang="x-default" href={absolute(null)} />
       <meta property="og:url" content={absolute(lang)} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
@@ -54,35 +55,35 @@ const ld = schema || (section === 'home' ? {
     <Theme />
   </head>
   <body data-page={section} id="top">
-    <a class="skip" href="#content">{en ? 'Skip to content' : '跳至正文'}</a>
+    <a class="skip" href="#content">{controls.skip}</a>
     <header id="masthead">
       <div class="wrap head-inner">
-        <a href={to()} class="brand" aria-label={society}>
+        <a href={to()} class="brand" dir="ltr" aria-label={society}>
           <span lang="en" class="wordmark">Astrmira<small>Research Society</small></span>
         </a>
-        <nav id="navigation" aria-label={en ? 'Main navigation' : '主导航'}>
+        <nav id="navigation" aria-label={controls.nav}>
           {sections.map(key => <a href={to(key === 'home' ? '' : key)} aria-current={section === key ? (slug ? 'location' : 'page') : undefined} class:list={[{ 'join-link': key === 'join' }]}>
-            {pick(lang,nav[key])}{key === 'join' && <Icon name="diagonal" />}
+            {nav[key]}{key === 'join' && <Icon name="diagonal" />}
           </a>)}
         </nav>
         <div class="actions">
-          <button type="button" id="theme" aria-label={en ? 'Switch theme' : '切换主题'}><Icon name="moon" /><Icon name="sun" /></button>
-          <a href={url(alternate,current)} id="language" hreflang={en?'zh-CN':'en'} aria-label={en ? 'Switch to Chinese' : 'Switch to English'}><Icon name="globe" />{en?'ZH':'EN'}</a>
-          <a href={to('join')} class="join-link" aria-current={section==='join' ? 'page' : undefined}>{pick(lang,nav.join)}<Icon name="diagonal" /></a>
-          <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label={en?'Menu':'菜单'}><span></span><span></span></button>
+          <button type="button" id="theme" data-light={controls.light} data-dark={controls.dark} aria-label={controls.dark}><Icon name="moon" /><Icon name="sun" /></button>
+          <LanguageMenu lang={lang} current={current} />
+          <a href={to('join')} class="join-link" aria-current={section==='join' ? 'page' : undefined}>{nav.join}<Icon name="diagonal" /></a>
+          <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label={controls.menu}><span></span><span></span></button>
         </div>
       </div>
     </header>
     <main id="content" tabindex="-1"><slot /></main>
     <footer id="colophon">
       <div class="wrap foot-inner">
-        <a href={to()} class="foot-brand" lang="en"><span>{society}</span></a>
+        <a href={to()} class="foot-brand" dir="ltr" lang="en"><span>{society}</span></a>
         <div class="foot-links">
-          <a href={'mailto:'+contact}>{contact}</a>
-          <a href={to('about')}>{pick(lang,nav.about)}</a>
-          <a class="join-link" href={to('join')}>{pick(lang,nav.join)}<Icon name="diagonal" /></a>
+          <a dir="ltr" href={'mailto:'+contact}>{contact}</a>
+          <a href={to('about')}>{nav.about}</a>
+          <a class="join-link" href={to('join')}>{nav.join}<Icon name="diagonal" /></a>
         </div>
-        <a class="up" href="#top" aria-label={en?'Back to top':'回到顶部'}><Icon name="back" /></a>
+        <a class="up" href="#top" aria-label={controls.top}><Icon name="back" /></a>
       </div>
     </footer>
     <script>

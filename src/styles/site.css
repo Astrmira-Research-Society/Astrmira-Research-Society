@@ -339,8 +339,8 @@ nav a:hover:after {
   height: 16px;
 }
 .actions .join-link {
-  padding-left: 24px;
-  border-left: 1px solid rgba(31, 49, 65, 0.26);
+  padding-inline-start: 24px;
+  border-inline-start: 1px solid rgba(31, 49, 65, 0.26);
   line-height: 1.2;
 }
 #menu,
@@ -442,20 +442,20 @@ nav .join-link {
 .intro .go:after {
   bottom: -1px;
 }
-html[lang='en'] .intro h1 {
+html:not(:lang(zh)) .intro h1 {
   font-size: clamp(48px, 4.85vw, 83px);
   line-height: 1.02;
   letter-spacing: -0.045em;
   margin: 0;
   font-weight: 410;
 }
-html[lang='en'] .welcome {
+html:not(:lang(zh)) .welcome {
   max-width: 26em;
   font-size: clamp(16px, 1.18vw, 20px);
   line-height: 1.7;
   letter-spacing: 0;
 }
-html[lang='en']
+html:not(:lang(zh))
   :is(
     nav a,
     .actions,
@@ -578,14 +578,14 @@ time {
   height: 22px;
   color: var(--blue);
 }
-html[lang='en'] h3 {
+html:not(:lang(zh)) h3 {
   font-size: clamp(23px, 1.98vw, 34px);
   line-height: 1.24;
   letter-spacing: -0.018em;
   font-weight: 430;
   margin: 10px 0 8px;
 }
-html[lang='en'] :is(.side h2, .chapter h2, .page-title h1) {
+html:not(:lang(zh)) :is(.side h2, .chapter h2, .page-title h1) {
   letter-spacing: -0.025em;
   line-height: 1.13;
 }
@@ -603,10 +603,10 @@ html[lang='en'] :is(.side h2, .chapter h2, .page-title h1) {
 .invitation .ways {
   margin-top: 28px;
 }
-html[lang='zh-CN'] .invitation p {
+html:lang(zh) .invitation p {
   text-wrap: balance;
 }
-html[lang='en'] .invitation p {
+html:not(:lang(zh)) .invitation p {
   font-size: clamp(27px, 2.3vw, 36px);
   line-height: 1.48;
   letter-spacing: -0.012em;
@@ -645,11 +645,11 @@ html[lang='en'] .invitation p {
   max-width: 31em;
   text-wrap: balance;
 }
-html[lang='en'] :is(.page-title p, .chapter > p, .letter > p, .prose > p:not(.original, .authors)) {
+html:not(:lang(zh)) :is(.page-title p, .chapter > p, .letter > p, .prose > p:not(.original, .authors)) {
   letter-spacing: 0;
   line-height: 1.75;
 }
-html[lang='en'] .page-title p {
+html:not(:lang(zh)) .page-title p {
   font-size: clamp(22px, 1.9vw, 32px);
   line-height: 1.45;
 }
@@ -751,7 +751,7 @@ html[lang='en'] .page-title p {
   letter-spacing: 0.025em;
   line-height: 1.45;
 }
-html[lang='en'] .prose h1,
+html:not(:lang(zh)) .prose h1,
 .profile .prose h1 {
   font-size: clamp(41px, 4vw, 66px);
   font-weight: 430;
@@ -850,7 +850,7 @@ html[lang='en'] .prose h1,
   gap: 16px;
 }
 html .person-row .person-title h3,
-html[lang='en'] .person-row .person-title h3 {
+html:not(:lang(zh)) .person-row .person-title h3 {
   margin: 0;
   font-size: clamp(24px, 2.05vw, 37px);
   font-weight: 440;
@@ -882,7 +882,7 @@ html[lang='en'] .person-row .person-title h3 {
 .about .next {
   margin-top: 0;
 }
-html[lang='zh-CN'] .about .chapter > p {
+html:lang(zh) .about .chapter > p {
   text-wrap: balance;
 }
 /* Colophon */
@@ -899,7 +899,7 @@ html[lang='zh-CN'] .about .chapter > p {
   font: 420 21px/1.25 var(--serif);
   letter-spacing: -0.02em;
   gap: 12px;
-  margin-right: auto;
+  margin-inline-end: auto;
 }
 .foot-brand:before {
   height: 30px;
@@ -955,7 +955,7 @@ html[lang='zh-CN'] .about .chapter > p {
     gap: 16px;
   }
   .actions .join-link {
-    padding-left: 17px;
+    padding-inline-start: 17px;
   }
   .brand .wordmark {
     font-size: 29px;
@@ -1045,7 +1045,7 @@ html[lang='zh-CN'] .about .chapter > p {
   .letter {
     min-width: 0;
   }
-  html[lang='en'] .intro .welcome {
+  html:not(:lang(zh)) .intro .welcome {
     max-width: 22em;
   }
 }
@@ -1365,17 +1365,17 @@ html[lang='zh-CN'] .about .chapter > p {
     margin-top: 24px;
     max-width: 24em;
   }
-  html[lang='en'] .intro h1 {
+  html:not(:lang(zh)) .intro h1 {
     font-size: clamp(35px, 10vw, 51px);
   }
   .intro .go {
     margin-top: 20px;
     gap: 18px;
   }
-  html[lang='en'] .intro .welcome {
+  html:not(:lang(zh)) .intro .welcome {
     max-width: 26em;
   }
-  html[lang='en'] .intro {
+  html:not(:lang(zh)) .intro {
     padding-bottom: 47vw;
   }
   .side h2 {
@@ -1412,7 +1412,7 @@ html[lang='zh-CN'] .about .chapter > p {
   .person-title h3 {
     font-size: 23px;
   }
-  html[lang='en'] h3 {
+  html:not(:lang(zh)) h3 {
     font-size: 20px;
     margin: 6px 0;
   }
@@ -1466,30 +1466,30 @@ html[lang='zh-CN'] .about .chapter > p {
   .profile-research .side h2 {
     font-size: 23px;
   }
-  html[lang='en'] .highlights .side h2 {
+  html:not(:lang(zh)) .highlights .side h2 {
     max-width: 49%;
     font-size: 27px;
   }
-  html[lang='en'] .notation {
+  html:not(:lang(zh)) .notation {
     flex-wrap: wrap;
     gap: 2px 7px;
   }
-  html[lang='en'] .notation em {
+  html:not(:lang(zh)) .notation em {
     display: none;
   }
-  html[lang='en'] .notation span {
+  html:not(:lang(zh)) .notation span {
     width: 100%;
   }
-  html[lang='en'] .prose h1 {
+  html:not(:lang(zh)) .prose h1 {
     font-size: 35px;
   }
 }
 @media (max-width: 380px) {
-  html[lang='zh-CN'] .about .page-title .phrase {
+  html:lang(zh) .about .page-title .phrase {
     font-size: clamp(14px, 7.5vw - 10px, 18px);
     letter-spacing: 0;
   }
-  html[lang='zh-CN'] .welcome {
+  html:lang(zh) .welcome {
     font-size: clamp(13px, 4.25vw, 15px);
     letter-spacing: 0;
   }
@@ -1670,7 +1670,7 @@ html:not(.js) :is(#theme, #menu) {
   html:not(.js) .hero {
     padding-top: 0;
   }
-  html[lang='en'] .highlights .side .go {
+  html:not(:lang(zh)) .highlights .side .go {
     max-width: 45%;
     line-height: 1.35;
   }

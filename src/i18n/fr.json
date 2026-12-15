@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "research": "Recherche",
+    "members": "Membres",
+    "about": "La société",
+    "join": "Nous rejoindre"
+  },
+  "controls": {
+    "skip": "Aller au contenu",
+    "nav": "Navigation principale",
+    "language": "Langue",
+    "automatic": "Utiliser la langue du navigateur",
+    "menu": "Menu",
+    "top": "Haut de page",
+    "light": "Passer au mode clair",
+    "dark": "Passer au mode sombre",
+    "missing": "Page introuvable"
+  },
+  "home": {
+    "about": "Découvrir la société",
+    "selected": "Travaux choisis",
+    "members": "Nos membres",
+    "directory": "Annuaire",
+    "library": "Bibliothèque"
+  },
+  "about": {
+    "purpose": "Notre vocation",
+    "activities": "Nos activités",
+    "vision": "Nos projets",
+    "next": "Participer"
+  },
+  "join": {
+    "heading": "Nous rejoindre",
+    "write": "Nous écrire",
+    "copy": "Copier l’adresse e-mail",
+    "copied": "Adresse copiée",
+    "fallback": "Adresse sélectionnée. Copiez-la manuellement."
+  },
+  "members": {
+    "intro": "Les membres présentent ici leurs sujets de recherche, leurs publications et leurs travaux en cours.",
+    "directory": "Annuaire",
+    "note": "Seuls les membres qui le souhaitent figurent dans cet annuaire.",
+    "join": "Adhésion",
+    "website": "Site personnel",
+    "interests": "Thèmes de recherche",
+    "projects": "Projets en cours",
+    "questions": "Questions ouvertes",
+    "collaborate": "Collaborations",
+    "works": "Travaux"
+  },
+  "library": {
+    "heading": "Bibliothèque",
+    "description": "Les prépublications de nos membres et de leurs collègues, accompagnées de notes de lecture illustrées.",
+    "filter": "Filtrer par discipline",
+    "all": "Tout",
+    "search": "Rechercher par titre ou auteur",
+    "placeholder": "Titre ou auteur",
+    "empty": "Aucun résultat.",
+    "reset": "Effacer les filtres"
+  },
+  "fields": {
+    "physics": "Physique statistique",
+    "maths": "Mathématiques",
+    "cs": "Informatique théorique"
+  },
+  "book": {
+    "open": "Ouvrir",
+    "close": "Fermer",
+    "note": "Note de lecture",
+    "more": "La note",
+    "original": "Lire l’original",
+    "source": "Original",
+    "preprint": "Prépublication"
+  },
+  "paper": {
+    "question": "Question de recherche",
+    "findings": "Méthode et résultats",
+    "read": "Lire la prépublication",
+    "next": "Article suivant"
+  },
+  "counts": {
+    "other": "{n} prépublications",
+    "one": "{n} prépublication"
+  },
+  "text": {
+    "welcome": "Notre association à but non lucratif est ouverte à toutes les disciplines. Chercheurs indépendants et collègues des universités et des instituts y échangent des idées, relisent leurs manuscrits et travaillent ensemble.",
+    "intro": "Astrmira Research Society est une association à but non lucratif créée par des chercheurs pour favoriser les échanges et les collaborations entre disciplines et parcours différents.",
+    "membership": "Astrmira accueille toutes les disciplines. Nous souhaitons que les chercheurs indépendants et ceux qui travaillent en établissement puissent y rencontrer des collègues qui partagent leurs intérêts."
+  },
+  "chapters": {
+    "purpose": "Nous sommes particulièrement attentifs aux conditions de travail des chercheurs indépendants. Chacun devrait pouvoir discuter de ses idées et mener des recherches avec ses pairs, avec ou sans rattachement à un établissement.",
+    "activities": "Pour le moment, l’entraide entre membres est au cœur de nos activités. Nous discutons de nos travaux, échangeons des manuscrits et partageons nos expériences. Une question commune peut donner lieu à une collaboration.",
+    "vision": "Nous souhaitons devenir une société savante internationale reconnue pour ses propres recherches. À terme, nous aimerions organiser des colloques, publier des revues et, lorsque nos moyens le permettront, financer des recherches."
+  },
+  "letter": {
+    "invitation": "Astrmira accueille les chercheurs de toutes disciplines et de tous horizons.",
+    "body": "Pour nous rejoindre, écrivez-nous quelques mots sur vos intérêts, vos travaux en cours ou une question que vous aimeriez soumettre à vos collègues. Vous pouvez joindre un lien vers votre page personnelle ou des travaux que vous souhaitez partager.",
+    "reply": "Nous lisons chaque message avec attention et vous répondons par courriel."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Géométrie algorithmique, processus stochastiques et systèmes de données",
+      "bio": "Ses prépublications portent sur l’inférence statistique à partir d’observations limitées, la géométrie des graphes navigables et les effets de la quantification sur la recherche vectorielle."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Susceptibilité et bornes optimales sur les zéros de Lee–Yang",
+      "brief": "À quelle distance de l’axe réel positif peut se trouver la première paire de zéros si la susceptibilité est bornée ?",
+      "question": "Dans un ferromagnétique d’Ising fini, chaque susceptibilité locale à champ nul est majorée. Jusqu’où le premier zéro peut-il approcher l’origine ?",
+      "findings": "Les auteurs trouvent la borne inférieure exacte en champ uniforme et comparent l’effet de la taille du système selon que la borne porte sur le maximum local ou la moyenne spatiale."
+    },
+    "25162256": {
+      "title": "Écarts d’intégralité des graphes navigables euclidiens",
+      "brief": "Sept cibles sur un cercle. Une arête partant du centre rapproche d’au plus trois cibles. Il en faut au moins trois.",
+      "question": "Combien d’arêtes faut-il pour que, de tout sommet, un voisin soit plus proche de la destination choisie ?",
+      "findings": "Autoriser des fractions d’arête en programmation linéaire peut sous-estimer le coût. Les auteurs étudient l’écart maximal quand la dimension et le nombre de points augmentent ensemble."
+    },
+    "25203245": {
+      "title": "Rang minimal dans les semi-groupes irréductibles de matrices",
+      "brief": "La grille se réduit à une droite. Le rang passe de deux à un. Peut-on déterminer le rang minimal de tous les produits ?",
+      "question": "On multiplie deux matrices dans un ordre quelconque. Quel rang minimal peut-on atteindre si elles engendrent toute l’algèbre des matrices sans produit nul ?",
+      "findings": "Pour deux matrices entières de taille 4 × 4 sous ces hypothèses, distinguer le rang minimal un du rang deux est indécidable. Le résultat s’étend à d’autres rangs positifs."
+    },
+    "25203293": {
+      "title": "Décision à fenêtre finie dans les modèles de Markov cachés",
+      "brief": "Deux séries commencent différemment et se terminent de la même façon. Leur fin suffit-elle pour décider ?",
+      "question": "Quel historique conserver pour savoir si la probabilité d’un événement caché dépasse un seuil ? L’oubli rapide de l’état initial suffit-il ?",
+      "findings": "À modèle fixé, seul le seuil rationnel varie. Même si la chaîne oublie sa loi initiale après trois pas sans observation, l’existence d’une fenêtre finie peut être indécidable."
+    },
+    "25203347": {
+      "title": "Combien de variables changent de signe si le temps s’inverse ?",
+      "brief": "En inversant le film, la vitesse à chaque position change de signe. Combien de coordonnées doivent en faire autant ?",
+      "question": "Comment reproduire dans l’état caché la symétrie temporelle observée sur la trajectoire ?",
+      "findings": "Des modèles gaussiens linéaires en temps continu reproduisent des positions à intervalles réguliers et une variance de vitesse. Les auteurs comparent l’équilibre exact au cas où le sens du temps reste légèrement discernable."
+    },
+    "25203424": {
+      "title": "Compter les vitesses cachées à partir d’une trajectoire",
+      "brief": "Comparer les déplacements avant et après chaque mesure révèle des vitesses cachées, même si le mouvement semble réversible.",
+      "question": "Combien de variables changent de signe par renversement du temps dans un modèle d’équilibre compatible avec une seule trajectoire gaussienne scalaire stationnaire ?",
+      "findings": "Les accroissements de part et d’autre de chaque observation donnent une borne de confiance inférieure à échantillon fini. Les fenêtres peuvent se chevaucher et le temps de mélange peut être inconnu."
+    }
+  }
+}

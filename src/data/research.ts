@@ -1,12 +1,8 @@
 import type { Pair } from './site';
 
-export const fields = {
-  physics: ['统计物理', 'Statistical physics'],
-  maths: ['数学', 'Mathematics'],
-  cs: ['理论计算机科学', 'Theoretical computer science'],
-} satisfies Record<string, Pair>;
+export const fields = ['physics', 'maths', 'cs'] as const;
 
-export type Field = keyof typeof fields;
+export type Field = (typeof fields)[number];
 export interface Paper {
   id: string;
   date: string;

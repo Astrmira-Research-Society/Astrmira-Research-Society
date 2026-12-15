@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "research": "Araştırma",
+    "members": "Üyeler",
+    "about": "Hakkımızda",
+    "join": "Katılın"
+  },
+  "controls": {
+    "skip": "İçeriğe geç",
+    "nav": "Ana gezinti",
+    "language": "Dil",
+    "automatic": "Tarayıcı dilini kullan",
+    "menu": "Menü",
+    "top": "Başa dön",
+    "light": "Açık temaya geç",
+    "dark": "Koyu temaya geç",
+    "missing": "Sayfa bulunamadı"
+  },
+  "home": {
+    "about": "Topluluk hakkında",
+    "selected": "Seçme çalışmalar",
+    "members": "Üyelerimiz",
+    "directory": "Üye dizini",
+    "library": "Kütüphane"
+  },
+  "about": {
+    "purpose": "Amacımız",
+    "activities": "Etkinlikler",
+    "vision": "Gelecek planları",
+    "next": "Katılım"
+  },
+  "join": {
+    "heading": "Bize katılın",
+    "write": "Bize yazın",
+    "copy": "E-posta adresini kopyala",
+    "copied": "Adres kopyalandı",
+    "fallback": "Adres seçildi. Lütfen elle kopyalayın."
+  },
+  "members": {
+    "intro": "Üyelerimiz ilgi alanlarını, yayınlarını ve devam eden çalışmalarını burada tanıtıyor.",
+    "directory": "Üye dizini",
+    "note": "Yalnızca bilgilerini paylaşmayı seçen üyeler listelenir.",
+    "join": "Üyelik",
+    "website": "Kişisel site",
+    "interests": "Araştırma alanları",
+    "projects": "Güncel projeler",
+    "questions": "Açık sorular",
+    "collaborate": "İş birliği",
+    "works": "Çalışmalar"
+  },
+  "library": {
+    "heading": "Kütüphane",
+    "description": "Üyelerin ve çalışma arkadaşlarının ön baskıları ile kısa, görsel açıklamalar.",
+    "filter": "Alana göre süz",
+    "all": "Tümü",
+    "search": "Başlık veya yazar ara",
+    "placeholder": "Başlık veya yazar",
+    "empty": "Eşleşen çalışma yok.",
+    "reset": "Filtreleri temizle"
+  },
+  "fields": {
+    "physics": "İstatistiksel fizik",
+    "maths": "Matematik",
+    "cs": "Kuramsal bilgisayar bilimi"
+  },
+  "book": {
+    "open": "Aç",
+    "close": "Kapat",
+    "note": "Okuma notu",
+    "more": "Notlar",
+    "original": "Aslını oku",
+    "source": "Metin",
+    "preprint": "Ön baskı"
+  },
+  "paper": {
+    "question": "Araştırma sorusu",
+    "findings": "Yöntem ve bulgular",
+    "read": "Ön baskıyı oku",
+    "next": "Sonraki makale"
+  },
+  "counts": {
+    "other": "{n} ön baskı"
+  },
+  "text": {
+    "welcome": "Tüm disiplinlere açık, kâr amacı gütmeyen bir bilim topluluğuyuz. Bağımsız araştırmacılar ile üniversite ve enstitülerdeki meslektaşları fikir alışverişinde bulunur, birbirlerinin taslaklarını okur ve birlikte çalışır.",
+    "intro": "Astrmira Research Society, farklı alanlardan ve geçmişlerden gelen araştırmacıların iletişim ve iş birliği kurması için araştırmacılar tarafından kurulmuş, kâr amacı gütmeyen bir bilim topluluğudur.",
+    "membership": "Astrmira tüm disiplinlerden araştırmacılara açıktır. Bağımsız araştırmacıların ve akademik kurumlarda çalışanların benzer konulara ilgi duyan meslektaşlarıyla tanışmasını istiyoruz."
+  },
+  "chapters": {
+    "purpose": "Bağımsız araştırmacıların akademik yaşamına özellikle önem veriyoruz. Bir kuruma bağlı olsun ya da olmasın herkesin meslektaşlarıyla tartışma ve ortak araştırma yapma fırsatı olmalı.",
+    "activities": "Şu anda üyeler arası bilimsel paylaşım ve dayanışmaya odaklanıyoruz. Sorularımızı tartışıyor, taslakları ve deneyimlerimizi paylaşıyoruz. Ortak bir soru yeni bir çalışmaya dönüşebiliyor.",
+    "vision": "Kendi araştırmalarının niteliğiyle saygınlık kazanan uluslararası bir bilim topluluğu olmayı amaçlıyoruz. Konferanslar düzenlemek, akademik dergiler yayımlamak ve imkânlarımız elverdiğinde araştırma desteği vermek istiyoruz."
+  },
+  "letter": {
+    "invitation": "Her alandan ve farklı geçmişlerden araştırmacıları bekliyoruz.",
+    "body": "Katılmak isterseniz bize yazın. İlgi alanlarınızdan, güncel çalışmalarınızdan veya tartışmak istediğiniz bir sorudan söz edebilirsiniz. Dilerseniz akademik profilinize ya da bir çalışmanıza bağlantı ekleyin.",
+    "reply": "Her iletiyi dikkatle okuyup e-postayla yanıtlıyoruz."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Hesaplamalı geometri, stokastik süreçler ve veri sistemleri",
+      "bio": "Ön baskılar sınırlı gözlemlerden istatistiksel çıkarımı, gezilebilir grafların geometrisini ve nicemlemenin vektör arama kararlarına etkisini inceliyor."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Lee–Yang sıfırları için manyetik alınganlık sınırları",
+      "brief": "Her spinin alınganlığı sınırlıysa ilk sıfır çifti pozitif reel eksene ne kadar yaklaşabilir?",
+      "question": "Sonlu bir Ising ferromıknatısında sıfır alandaki yerel alınganlıklar aynı üst sınırı taşırsa ilk sıfır orijine ne kadar yaklaşabilir?",
+      "findings": "Düzgün alanda kesin alt sınır bulunuyor. Yerel maksimum veya uzamsal ortalama sınırlandığında sistem büyüklüğünün etkisi karşılaştırılıyor."
+    },
+    "25162256": {
+      "title": "Gezilebilir Öklid graflarında tamsayılılık farkı",
+      "brief": "Çemberde yedi hedef var. Merkezden bir kenar en çok üç hedefe yaklaştırır. En az üç kenar gerekir.",
+      "question": "Her noktadan seçilen hedefe daha yakın bir komşuya geçilebilmesi için kaç kenar gerekli?",
+      "findings": "Doğrusal programda kesirli kenarlara izin vermek gerekli sayıyı düşük gösterebilir. Nokta sayısı ve boyut birlikte arttığında oluşabilecek en büyük fark inceleniyor."
+    },
+    "25203245": {
+      "title": "İndirgenemez matris yarıgruplarında en küçük rank",
+      "brief": "Izgara çizgiye dönüşünce rank ikiden bire iner. Tüm çarpımların en küçük rankı belirlenebilir mi?",
+      "question": "İki matris tüm matris cebirini üretiyor ve hiçbir çarpım sıfır değil. Her sırada çarpıldıklarında en küçük rank nedir?",
+      "findings": "Bu koşullardaki iki 4 × 4 tamsayı matrisi için en küçük rankın bir mi iki mi olduğu algoritmik olarak belirlenemez. Sonuç başka pozitif ranklara da genişletilir."
+    },
+    "25203293": {
+      "title": "Gizli Markov modellerinde sonlu pencereyle karar verme",
+      "brief": "İki kayıt farklı başlayıp aynı bitiyor. Yalnızca son gözlemlerle her zaman aynı kararı verebilir miyiz?",
+      "question": "Gizli bir olayın olasılığının eşiği geçip geçmediğini anlamak için ne kadar geçmiş gerekli? İlk durumun çabuk unutulması yeterli mi?",
+      "findings": "Model sabitken yalnızca rasyonel eşik değişiyor. Zincir üç gözlemsiz adımda ilk dağılımını unutsa bile sonlu bir pencerenin varlığı karar verilemez bir problem olabiliyor."
+    },
+    "25203347": {
+      "title": "Zaman tersine döndüğünde kaç değişken işaret değiştirir?",
+      "brief": "Hareketi geri sarınca aynı konumda hız tersine döner. Kaç koordinat böyle davranmalı?",
+      "question": "Gözlenen yörüngedeki zaman simetrisi gizli durumda nasıl yeniden elde edilir?",
+      "findings": "Sürekli zamanlı doğrusal Gauss modelleri eşit aralıklı konumları ve hız varyansını yeniden üretir. Tam denge ile zaman yönünün az da olsa ayırt edilebildiği durum karşılaştırılır."
+    },
+    "25203424": {
+      "title": "Tek bir yörüngeden gizli hızların sayısını bulmak",
+      "brief": "Hareket tersine çevrildiğinde aynı görünse bile ölçüm öncesi ve sonrası yer değiştirmeler gizli hızları ele verebilir.",
+      "question": "Tek bir durağan skaler Gauss yörüngesi için kurulan denge modelinde zaman tersine döndüğünde kaç değişken hız gibi işaret değiştirmeli?",
+      "findings": "Gözlemin iki yanındaki artışlar karşılaştırılarak sonlu örneklem için alt güven sınırı bulunuyor. Pencereler örtüşebilir ve karışma süresini bilmek gerekmez."
+    }
+  }
+}

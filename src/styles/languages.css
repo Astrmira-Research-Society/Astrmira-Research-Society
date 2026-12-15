@@ -1,0 +1,143 @@
+/* Keep the language picker within the same grid as the masthead. */
+.language-picker summary {
+  list-style: none;
+  cursor: pointer;
+  color: var(--ink);
+}
+.language-picker summary::-webkit-details-marker {
+  display: none;
+}
+.language-picker[open] summary, .language-picker summary:hover {
+  color: var(--blue);
+}
+.language-panel {
+  position: absolute;
+  z-index: 11;
+  inset-inline-end: 0;
+  top: 100%;
+  width: min(352px, 100%);
+  max-height: calc(100dvh - var(--bar) - 18px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 16px 6px;
+  background: var(--page);
+  border: 1px solid var(--hair);
+  box-shadow: 0 16px 36px #08182914;
+  font-size: 14px;
+  letter-spacing: 0;
+}
+.language-panel ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 0 12px;
+}
+.language-panel a {
+  display: flex;
+  align-items: center;
+  min-height: 41px;
+  padding-inline: 8px;
+  gap: 6px;
+}
+.language-panel .icon {
+  width: 16px;
+  height: 16px;
+}
+.language-panel a[aria-current] {
+  color: var(--blue);
+  font-weight: 600;
+  justify-content: space-between;
+}
+.language-panel a:is(:hover,:focus-visible) {
+  background: color-mix(in srgb, var(--blue) 7%, transparent);
+}
+.language-panel .automatic {
+  margin-top: 10px;
+  border-top: 1px solid var(--hair);
+  min-height: 48px;
+  font-size: 13px;
+  color: var(--secondary);
+}
+html:not(.js) .automatic { display: none; }
+@media (max-width: 380px) {
+  .language-panel { padding-inline: 8px; font-size: 13px; }
+  .language-panel ul { column-gap: 3px; }
+}
+
+html:lang(zh-Hant) {
+  --serif: Newsreader, 'Noto Serif CJK TC', 'Songti TC', 'Yu Mincho', 'Batang', serif;
+  --sans: Inter, system-ui, sans-serif;
+}
+html:is(:lang(ja),:lang(ko),:lang(ar),:lang(hi)) {
+  --serif: Newsreader, serif;
+  --sans: Inter, system-ui, sans-serif;
+}
+html:not(:lang(zh),:lang(en)) :is(.side, .chapter, .page-title, .prose, .row-copy, .library-title, .next) {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+html:not(:lang(zh),:lang(en)) .page-title h1 {
+  font-size: clamp(30px, 3.1vw, 52px);
+}
+html:not(:lang(zh),:lang(en)) .intro .welcome { max-width: 27em; }
+html:not(:lang(zh),:lang(en)) .library .ab-title {
+  font-size: 8.15cqw;
+  line-height: 1.14;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+html:not(:lang(zh),:lang(en)) .library .ab-title.long { font-size: 7.05cqw; }
+html:not(:lang(zh),:lang(en)) .library .ab-brief {
+  font-size: clamp(13px, 5.16cqw, 18px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) :is(h1,h2,h3,p,.library .ab-title):not(.intro h1) {
+  letter-spacing: normal;
+  line-height: 1.55;
+}
+html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-title {
+  font-size: 7.25cqw;
+  line-height: 1.4;
+}
+html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-brief { font-size: 4.9cqw; }
+.library .ab-front .ab-top span { min-width: 0; overflow-wrap: anywhere; }
+.library .ab-front .ab-drawing { min-height: 23cqw; }
+.library .ab-inside .ab-source { gap: 3px; }
+.library .filters { flex-wrap: wrap; row-gap: 0; }
+@media (min-width: 761px) and (max-width: 1100px) {
+  html:not(:lang(zh),:lang(en)) nav { gap: 1.7vw; }
+  html:not(:lang(zh),:lang(en)) :is(nav a, .actions .join-link) { font-size: 13px; }
+  .foot-inner { gap: 20px; }
+  .foot-links { flex-wrap: wrap; justify-content: end; }
+}
+@media (max-width: 760px) {
+  html:not(:lang(zh),:lang(en)) .highlights .side {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  html:not(:lang(zh),:lang(en)) .highlights .side .go { position: static; }
+}
+@media (max-width: 580px) {
+  html:not(:lang(zh),:lang(en)) .library-title { display: flex; gap: 12px; }
+  html:not(:lang(zh),:lang(en)) .library-title h1 { font-size: 28px; }
+  html:not(:lang(zh),:lang(en)) .invitation p { font-size: 23px; }
+  html:not(:lang(zh),:lang(en)) .welcome { font-size: 15px; }
+}
+
+/* The artwork and the binding keep their physical orientation. */
+[dir='rtl'] :is(.mira, .front:after) { transform: scaleX(-1); }
+[dir='rtl'] .intro h1 { text-align: right; }
+[dir='rtl'] :is(.go,.return,.paper-row,.person-row) > .icon { scale: -1 1; }
+[dir='rtl'] .ab-block { direction: ltr; }
+[dir='rtl'] .library :is(.ab-inside, .ab-front) { direction: rtl; text-align: start; }
+[dir='rtl'] .library .ab-imprint span:first-child { direction: ltr; }
+[dir='rtl'] :is(.byline,.authors,.original,.ab-by) { text-align: right; }
+[dir='rtl'] .foot-brand { margin-inline: auto 0; }
+[dir='rtl'] .ab-source:first-child .icon { scale: -1 1; }
+@media (max-width: 940px) {
+  [dir='rtl'] .person-title > span { left: auto; right: 0; }
+  [dir='rtl'] :is(.person-title h3,.person-row p) { padding-left: 0; padding-right: 62px; }
+}

@@ -16,6 +16,7 @@ characters = {
     ord(c)
     for file in (root / "src").rglob("*")
     if file.suffix in {".ts", ".astro", ".md", ".json"}
+    if file.parent.name != "i18n" or file.name == "zh.json"
     for c in file.read_text(encoding="utf8")
     if 0x3000 <= ord(c) <= 0x9FFF or 0xFF00 <= ord(c) <= 0xFFEF
 }

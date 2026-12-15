@@ -1,0 +1,145 @@
+{
+  "nav": {
+    "home": "Início",
+    "research": "Pesquisa",
+    "members": "Membros",
+    "about": "A sociedade",
+    "join": "Participe"
+  },
+  "controls": {
+    "skip": "Ir para o conteúdo",
+    "nav": "Navegação principal",
+    "language": "Idioma",
+    "automatic": "Usar o idioma do navegador",
+    "menu": "Menu",
+    "top": "Voltar ao topo",
+    "light": "Ativar modo claro",
+    "dark": "Ativar modo escuro",
+    "missing": "Página não encontrada"
+  },
+  "home": {
+    "about": "Conheça a sociedade",
+    "selected": "Pesquisas em destaque",
+    "members": "Nossos membros",
+    "directory": "Diretório",
+    "library": "Biblioteca"
+  },
+  "about": {
+    "purpose": "Nosso propósito",
+    "activities": "Atividades",
+    "vision": "Perspectivas",
+    "next": "Participe"
+  },
+  "join": {
+    "heading": "Faça parte",
+    "write": "Escreva para nós",
+    "copy": "Copiar endereço de e-mail",
+    "copied": "Endereço copiado",
+    "fallback": "Endereço selecionado. Copie-o manualmente."
+  },
+  "members": {
+    "intro": "Aqui os membros apresentam seus interesses, trabalhos publicados e projetos em andamento.",
+    "directory": "Diretório",
+    "note": "Só aparecem aqui os membros que solicitaram a inclusão.",
+    "join": "Adesão",
+    "website": "Site pessoal",
+    "interests": "Interesses de pesquisa",
+    "projects": "Projetos em andamento",
+    "questions": "Questões abertas",
+    "collaborate": "Colaboração",
+    "works": "Pesquisas"
+  },
+  "library": {
+    "heading": "Biblioteca",
+    "description": "Preprints de membros da Astrmira e colaboradores com breves notas de leitura ilustradas.",
+    "filter": "Filtrar por área",
+    "all": "Todas",
+    "search": "Buscar por título ou autor",
+    "placeholder": "Título ou autor",
+    "empty": "Nenhum trabalho encontrado.",
+    "reset": "Limpar filtros"
+  },
+  "fields": {
+    "physics": "Física estatística",
+    "maths": "Matemática",
+    "cs": "Computação teórica"
+  },
+  "book": {
+    "open": "Abrir",
+    "close": "Fechar",
+    "note": "Nota de leitura",
+    "more": "Ler nota",
+    "original": "Ler original",
+    "source": "Original",
+    "preprint": "Preprint"
+  },
+  "paper": {
+    "question": "Questão de pesquisa",
+    "findings": "Método e resultados",
+    "read": "Ler o preprint",
+    "next": "Próximo artigo"
+  },
+  "counts": {
+    "other": "{n} preprints",
+    "one": "{n} preprint"
+  },
+  "text": {
+    "welcome": "Uma associação sem fins lucrativos aberta a todas as áreas. Pesquisadores independentes e colegas de universidades e institutos trocam ideias, leem os textos uns dos outros e trabalham juntos.",
+    "intro": "A Astrmira Research Society é uma associação sem fins lucrativos fundada por pesquisadores para promover o diálogo e a colaboração entre pessoas de diferentes áreas e trajetórias.",
+    "membership": "A Astrmira acolhe todas as áreas do conhecimento. Queremos que pesquisadores independentes e colegas de instituições acadêmicas possam conhecer pessoas com interesses em comum."
+  },
+  "chapters": {
+    "purpose": "Damos atenção especial à vida acadêmica de quem pesquisa de forma independente. Todos devem poder discutir ideias e trabalhar com colegas que tenham interesses semelhantes, com ou sem vínculo institucional.",
+    "activities": "Hoje, nossas atividades se concentram na troca de experiências e no apoio mútuo. Os membros discutem problemas, compartilham manuscritos e podem iniciar pesquisas sobre temas de interesse comum.",
+    "vision": "Queremos nos tornar uma sociedade científica internacional reconhecida pela qualidade de sua própria pesquisa. Pretendemos organizar congressos, publicar periódicos e, quando houver recursos, financiar projetos de pesquisa."
+  },
+  "letter": {
+    "invitation": "Recebemos pesquisadores de todas as áreas e trajetórias.",
+    "body": "Para participar, escreva para nós. Conte um pouco sobre seus interesses, seu trabalho atual ou uma questão que gostaria de discutir com colegas. Se quiser, inclua um link para seu perfil acadêmico ou para algum trabalho que deseje compartilhar.",
+    "reply": "Lemos cada mensagem com atenção e respondemos por e-mail."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Geometria computacional, processos estocásticos e sistemas de dados",
+      "bio": "Os preprints tratam da inferência estatística com observações limitadas, da geometria de grafos navegáveis e dos efeitos da quantização nas decisões de busca vetorial."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Suscetibilidade e limites ótimos para os zeros de Lee–Yang",
+      "brief": "Com a suscetibilidade de cada spin limitada, até onde o primeiro par de zeros se aproxima do eixo real positivo?",
+      "question": "Num ferromagneto de Ising finito, qual é a menor distância do primeiro zero à origem sob um limite comum para as suscetibilidades locais em campo nulo?",
+      "findings": "Os autores obtêm o ínfimo exato em campo uniforme e comparam o efeito do tamanho do sistema ao limitar o máximo local ou a média espacial."
+    },
+    "25162256": {
+      "title": "Lacunas de integralidade em grafos euclidianos navegáveis",
+      "brief": "Sete destinos estão num círculo. Uma aresta a partir do centro aproxima de no máximo três deles. São necessárias pelo menos três arestas.",
+      "question": "Quantas arestas garantem que, de qualquer ponto, se possa avançar a um vizinho mais próximo do destino?",
+      "findings": "Uma relaxação linear que admite frações de arestas pode subestimar a quantidade necessária. O estudo examina a maior lacuna possível quando a dimensão e o número de pontos crescem juntos."
+    },
+    "25203245": {
+      "title": "Posto mínimo em semigrupos irredutíveis de matrizes",
+      "brief": "A malha se reduz a uma reta e o posto cai de dois para um. Podemos determinar o menor posto de todos os produtos?",
+      "question": "Duas matrizes geram toda a álgebra de matrizes sem produtos nulos. Qual é o menor posto possível ao multiplicá-las em qualquer ordem?",
+      "findings": "Para duas matrizes inteiras de ordem quatro com essas propriedades, decidir se o posto mínimo é um ou dois é indecidível. O resultado se estende a outros postos positivos."
+    },
+    "25203293": {
+      "title": "Decisão com janela finita em modelos ocultos de Markov",
+      "brief": "Dois registros começam de forma diferente e terminam da mesma maneira. O trecho final basta para decidir?",
+      "question": "Quanto do histórico é preciso guardar para saber se a probabilidade de um evento oculto supera um limiar? Basta esquecer rapidamente o estado inicial?",
+      "findings": "O modelo é fixo e apenas o limiar racional varia. Mesmo que a cadeia esqueça a distribuição inicial após três passos sem observação, a existência de uma janela finita pode ser indecidível."
+    },
+    "25203347": {
+      "title": "Quantas variáveis mudam de sinal na reversão temporal?",
+      "brief": "No movimento inverso, a velocidade em cada posição troca de sinal. Quantas coordenadas precisam fazer o mesmo?",
+      "question": "Como reproduzir no estado oculto a simetria temporal observada na trajetória?",
+      "findings": "Modelos gaussianos lineares em tempo contínuo reproduzem posições a intervalos iguais e a variância da velocidade. O estudo compara o equilíbrio exato com uma direção do tempo ligeiramente perceptível."
+    },
+    "25203424": {
+      "title": "Quantas velocidades ocultas uma trajetória revela?",
+      "brief": "Os deslocamentos antes e depois de cada medida podem revelar velocidades ocultas, mesmo numa trajetória reversível.",
+      "question": "Dada uma única trajetória gaussiana escalar estacionária, quantas variáveis de um modelo de equilíbrio precisam mudar de sinal com a inversão do tempo?",
+      "findings": "A comparação dos incrementos dá um limite inferior de confiança para amostras finitas. As janelas podem se sobrepor e não é preciso conhecer o tempo de mistura."
+    }
+  }
+}

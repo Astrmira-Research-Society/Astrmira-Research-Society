@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Home",
+    "research": "Ricerca",
+    "members": "Soci",
+    "about": "Chi siamo",
+    "join": "Partecipa"
+  },
+  "controls": {
+    "skip": "Vai al contenuto",
+    "nav": "Navigazione principale",
+    "language": "Lingua",
+    "automatic": "Usa la lingua del browser",
+    "menu": "Menu",
+    "top": "Torna in alto",
+    "light": "Attiva il tema chiaro",
+    "dark": "Attiva il tema scuro",
+    "missing": "Pagina non trovata"
+  },
+  "home": {
+    "about": "Conosci la società",
+    "selected": "Ricerche scelte",
+    "members": "I nostri soci",
+    "directory": "Elenco dei soci",
+    "library": "Biblioteca"
+  },
+  "about": {
+    "purpose": "Finalità",
+    "activities": "Attività",
+    "vision": "Prospettive",
+    "next": "Partecipa"
+  },
+  "join": {
+    "heading": "Diventa socio",
+    "write": "Scrivici",
+    "copy": "Copia l’indirizzo email",
+    "copied": "Indirizzo copiato",
+    "fallback": "Indirizzo selezionato. Copialo manualmente."
+  },
+  "members": {
+    "intro": "I soci presentano i loro interessi di ricerca, le pubblicazioni e i progetti in corso.",
+    "directory": "Elenco dei soci",
+    "note": "Compaiono solo i soci che lo desiderano.",
+    "join": "Adesione",
+    "website": "Sito personale",
+    "interests": "Interessi di ricerca",
+    "projects": "Progetti in corso",
+    "questions": "Questioni aperte",
+    "collaborate": "Collaborazioni",
+    "works": "Ricerche"
+  },
+  "library": {
+    "heading": "Biblioteca",
+    "description": "Preprint dei soci e dei loro collaboratori, con brevi note di lettura illustrate.",
+    "filter": "Filtra per disciplina",
+    "all": "Tutte",
+    "search": "Cerca per titolo o autore",
+    "placeholder": "Titolo o autore",
+    "empty": "Nessun risultato.",
+    "reset": "Azzera filtri"
+  },
+  "fields": {
+    "physics": "Fisica statistica",
+    "maths": "Matematica",
+    "cs": "Informatica teorica"
+  },
+  "book": {
+    "open": "Apri",
+    "close": "Chiudi",
+    "note": "Nota di lettura",
+    "more": "Nota",
+    "original": "Leggi l’originale",
+    "source": "Originale",
+    "preprint": "Preprint"
+  },
+  "paper": {
+    "question": "Domanda di ricerca",
+    "findings": "Metodo e risultati",
+    "read": "Leggi il preprint",
+    "next": "Articolo successivo"
+  },
+  "counts": {
+    "other": "{n} preprint"
+  },
+  "text": {
+    "welcome": "Un’associazione senza scopo di lucro aperta a tutte le discipline. Ricercatori indipendenti e colleghi di università e istituti si scambiano idee, leggono le rispettive bozze e lavorano insieme.",
+    "intro": "Astrmira Research Society è un’associazione senza scopo di lucro fondata da ricercatori per favorire il dialogo e la collaborazione tra persone di diverse discipline e percorsi.",
+    "membership": "Astrmira accoglie tutte le discipline. Ci auguriamo che chi fa ricerca in autonomia e chi lavora in un ateneo o in un istituto possa incontrare colleghi con interessi comuni."
+  },
+  "chapters": {
+    "purpose": "Abbiamo particolarmente a cuore la vita accademica dei ricercatori indipendenti. Tutti dovrebbero poter discutere idee e fare ricerca con i propri pari, anche senza affiliazione istituzionale.",
+    "activities": "Al momento ci dedichiamo allo scambio di idee e al sostegno reciproco. I soci si confrontano sui propri studi, si scambiano bozze e condividono esperienze. Da una domanda comune può nascere una collaborazione.",
+    "vision": "Vogliamo diventare una società scientifica internazionale stimata per la qualità delle proprie ricerche. Ci proponiamo di organizzare convegni, pubblicare riviste e, quando le risorse lo consentiranno, finanziare la ricerca."
+  },
+  "letter": {
+    "invitation": "Astrmira accoglie ricercatori di ogni disciplina e provenienza.",
+    "body": "Se vuoi partecipare, scrivici. Raccontaci cosa ti interessa, a cosa stai lavorando o quale domanda vorresti discutere con altri ricercatori. Se vuoi, aggiungi un link al tuo profilo accademico o a un lavoro che desideri condividere.",
+    "reply": "Leggiamo ogni messaggio con attenzione e rispondiamo per email."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Geometria computazionale, processi stocastici e sistemi di dati",
+      "bio": "I preprint riguardano l’inferenza statistica con osservazioni limitate, la geometria dei grafi navigabili e l’effetto della quantizzazione sulla ricerca vettoriale."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Suscettività e limiti ottimali per gli zeri di Lee–Yang",
+      "brief": "Con la suscettività di ogni spin limitata, quanto si avvicina la prima coppia di zeri al semiasse reale positivo?",
+      "question": "In un ferromagnete di Ising finito con un limite comune alle suscettività locali a campo nullo, quanto può avvicinarsi il primo zero all’origine?",
+      "findings": "Il lavoro ricava l’estremo inferiore esatto in campo uniforme e confronta l’effetto della dimensione del sistema limitando il massimo locale o la media spaziale."
+    },
+    "25162256": {
+      "title": "Divari di integralità nei grafi euclidei navigabili",
+      "brief": "Sette mete su un cerchio. Dal centro un arco avvicina al massimo a tre mete. Servono almeno tre archi.",
+      "question": "Quanti archi servono perché da ogni punto si possa raggiungere un vicino più prossimo alla meta?",
+      "findings": "Il rilassamento lineare ammette frazioni di arco e può sottostimare il numero necessario. Si studia il divario massimo al crescere della dimensione e del numero di punti."
+    },
+    "25203245": {
+      "title": "Rango minimo nei semigruppi irriducibili di matrici",
+      "brief": "La griglia si riduce a una retta e il rango scende da due a uno. Si può determinare il rango minimo dei prodotti?",
+      "question": "Due matrici generano l’intera algebra delle matrici senza prodotti nulli. Qual è il rango minimo ottenibile moltiplicandole in qualsiasi ordine?",
+      "findings": "Per due matrici intere di ordine quattro con queste proprietà è indecidibile se il rango minimo sia uno o due. Il risultato si estende ad altri ranghi positivi."
+    },
+    "25203293": {
+      "title": "Decisioni a finestra finita nei modelli di Markov nascosti",
+      "brief": "Due sequenze iniziano diversamente e finiscono allo stesso modo. Basta la parte finale per decidere?",
+      "question": "Quanta storia serve per stabilire se la probabilità di un evento nascosto supera una soglia? Basta dimenticare presto lo stato iniziale?",
+      "findings": "A modello fisso varia solo la soglia razionale. Anche se la catena dimentica la distribuzione iniziale dopo tre passi non osservati, l’esistenza di una finestra finita può essere indecidibile."
+    },
+    "25203347": {
+      "title": "Quante variabili cambiano segno invertendo il tempo?",
+      "brief": "A ritroso, la velocità cambia segno in ogni posizione. Quante coordinate devono fare altrettanto?",
+      "question": "Come si può riprodurre nello stato nascosto la simmetria temporale osservata lungo la traiettoria?",
+      "findings": "Modelli gaussiani lineari a tempo continuo riproducono le posizioni a intervalli regolari e la varianza della velocità. Si confrontano l’equilibrio esatto e il caso di una direzione del tempo appena distinguibile."
+    },
+    "25203424": {
+      "title": "Contare le velocità nascoste da una sola traiettoria",
+      "brief": "Gli spostamenti prima e dopo ogni misura possono rivelare velocità nascoste, anche se il moto appare reversibile.",
+      "question": "Data una sola traiettoria gaussiana scalare stazionaria, quante variabili di un modello di equilibrio devono cambiare segno invertendo il tempo?",
+      "findings": "Il confronto degli incrementi dà un limite inferiore di confidenza per campioni finiti. Le finestre possono sovrapporsi e non serve conoscere il tempo di mescolamento."
+    }
+  }
+}

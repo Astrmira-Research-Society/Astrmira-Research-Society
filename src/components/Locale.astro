@@ -1,0 +1,74 @@
+---
+import { languages } from '../data/site';
+const prefix = Astro.params.lang || '';
+const { missing = false } = Astro.props;
+---
+<script is:inline define:vars={{ languages, prefix, missing }}>
+  (() => {
+    const key = 'astrmira-language';
+    const url = new URL(location.href);
+    function match(tag) {
+      const parts = tag.toLowerCase().replaceAll('_', '-').split('-');
+      const base = parts[0];
+      if (base === 'yue') return 'zh-hant';
+      if (base === 'zh') {
+        if (parts.includes('hans')) return 'zh';
+        return parts.some(v => ['hant', 'hk', 'mo', 'tw'].includes(v)) ? 'zh-hant' : 'zh';
+      }
+      if (base === 'in') return 'id';
+      return languages.includes(base) ? base : undefined;
+    }
+    function preferred() {
+      try {
+        const choice = JSON.parse(localStorage.getItem(key));
+        if (languages.includes(choice?.lang) && choice.expiresAt > Date.now()) return choice.lang;
+        if (choice) localStorage.removeItem(key);
+      } catch {}
+      for (const tag of [...(navigator.languages || []), navigator.language]) {
+        const code = tag && match(tag);
+        if (code) return code;
+      }
+      return 'en';
+    }
+
+    // Old bookmarks may contain a language query and a single-page section hash.
+    const requested = match(url.searchParams.get('lang') || '');
+    const path = url.pathname.slice(prefix ? prefix.length + 2 : 1);
+    const legacy = !path && url.hash.match(/^#(home|members|research|join|about)(?:\/([a-z0-9-]+))?$/);
+    if (missing) {
+      const first = url.pathname.split('/')[1];
+      document.documentElement.dataset.errorLanguage = languages.includes(first) ? first : preferred();
+    } else if (!prefix || requested || legacy) {
+      const lang = requested || prefix || preferred();
+      let target = path;
+      if (legacy) {
+        const id = legacy[2] === 'cao' ? 'xu-cao' : legacy[2];
+        target = legacy[1] === 'home' ? '' : legacy[1] + '/' + (id ? id + '/' : '');
+        url.hash = '';
+      }
+      url.pathname = '/' + lang + '/' + target;
+      url.searchParams.delete('lang');
+      if (url.href !== location.href) {
+        location.replace(url.href);
+        return;
+      }
+    }
+
+    // Following a shared link never changes the visitor's preference.
+    document.addEventListener('click', (event) => {
+      const link = event.target instanceof Element && event.target.closest('a[data-language]');
+      if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      const lang = link.dataset.language;
+      try {
+        if (lang) localStorage.setItem(key, JSON.stringify({ lang, expiresAt: Date.now() + 30 * 86400000 }));
+        else localStorage.removeItem(key);
+      } catch {}
+      if (!lang) {
+        event.preventDefault();
+        const target = new URL(link.href);
+        target.pathname = '/' + preferred() + target.pathname;
+        location.assign(target.href);
+      }
+    });
+  })();
+</script>

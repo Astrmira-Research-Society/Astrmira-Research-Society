@@ -1,11 +1,11 @@
 const section = document.querySelector<HTMLElement>('.library')!;
-const en = document.documentElement.lang === 'en';
 const search = section.querySelector<HTMLInputElement>('#search')!;
 const fields = Array.from(section.querySelectorAll<HTMLButtonElement>('.filters button'));
 const volumes = Array.from(section.querySelectorAll<HTMLElement>('.ab-volume'));
 const counter = section.querySelector<HTMLElement>('.result-count')!;
 const none = section.querySelector<HTMLElement>('.empty')!;
-const language = document.querySelector<HTMLAnchorElement>('#language')!;
+const counts: string[] = JSON.parse(counter.dataset.counts!);
+const languageLinks = document.querySelectorAll<HTMLAnchorElement>('a[data-language]');
 let field = 'all';
 let opened: HTMLElement | null = null;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -26,7 +26,7 @@ function setBook(book: HTMLElement, open: boolean) {
   const inside = book.querySelector<HTMLElement>('.ab-inside')!;
   if (!open && inside.contains(document.activeElement)) button.focus({ preventScroll: true });
   button.setAttribute('aria-expanded', String(open));
-  const action = open ? (en ? 'Close' : '合上') : en ? 'Open' : '翻阅';
+  const action = open ? section.dataset.close : section.dataset.open;
   button.setAttribute('aria-label', action + ' · ' + book.dataset.title);
   inside.inert = !open;
   book.querySelector('.ab-lid')!.setAttribute('aria-hidden', String(open));
@@ -60,7 +60,7 @@ function filter() {
   fields.forEach((button) =>
     button.setAttribute('aria-pressed', String(button.dataset.field === field)),
   );
-  counter.textContent = count + (en ? (count === 1 ? ' preprint' : ' preprints') : ' 篇预印本');
+  counter.textContent = counts[count];
   none.hidden = count !== 0;
 
   const page = new URL(location.href);
@@ -70,7 +70,7 @@ function filter() {
   else page.searchParams.delete('q');
   if (page.href !== location.href) history.replaceState(history.state, '', page);
   page.searchParams.delete('theme');
-  language.search = page.search;
+  languageLinks.forEach(link => { link.search = page.search; });
 }
 function restore() {
   const params = new URLSearchParams(location.search);

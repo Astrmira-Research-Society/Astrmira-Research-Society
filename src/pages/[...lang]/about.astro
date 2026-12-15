@@ -2,26 +2,25 @@
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
 import Link from '../../components/Link.astro';
-import { languagePaths, nav, society, url, pick, type Language } from '../../data/site';
-import { chapters } from '../../data/about';
-import { intro } from '../../data/copy';
+import { languagePaths, chinese, text, society, url, type Language } from '../../data/site';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
-const en = lang === 'en';
+const t = text(lang);
+const chapters = ['purpose','activities','vision'] as const;
 ---
 <Site lang={lang} section="about">
   <div class="inside wrap about">
-    <Intro lang={lang} heading={nav.about}>{en?intro[1]:<>星芒学社（<span lang="en" class="phrase">{society}</span>）{intro[0].slice('星芒学社'.length)}</>}</Intro>
+    <Intro lang={lang} heading={t.nav.about} english="About">{chinese(lang) ? <>{t.text.intro.slice(0,4)}（<span lang="en" class="phrase">{society}</span>）{t.text.intro.slice(4)}</> : t.text.intro}</Intro>
     <div class="atlas" aria-hidden="true"></div>
-    {chapters.map(([heading,text])=>
-      <section class="split chapter"><h2>{pick(lang,heading)}</h2><p>{pick(lang,text)}</p></section>
+    {chapters.map(key=>
+      <section class="split chapter"><h2>{t.about[key]}</h2><p>{t.chapters[key]}</p></section>
     )}
     <div class="next split">
-      <p>{en?'Get involved':'相互认识'}</p>
+      <p>{t.about.next}</p>
       <div class="ways">
-        <Link href={url(lang,'members')}>{pick(lang,nav.members)}</Link>
-        <Link href={url(lang,'join')}>{pick(lang,nav.join)}</Link>
+        <Link href={url(lang,'members')}>{t.nav.members}</Link>
+        <Link href={url(lang,'join')}>{t.nav.join}</Link>
       </div>
     </div>
   </div>

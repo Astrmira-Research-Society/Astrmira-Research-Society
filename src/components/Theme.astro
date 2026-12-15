@@ -53,9 +53,7 @@
       color.content = dark ? '#0c131d' : '#fcfcfb';
       const button = document.getElementById('theme');
       if (!button) return;
-      button.title = root.lang === 'en'
-        ? (dark ? 'Switch to light mode' : 'Switch to dark mode')
-        : (dark ? '切换到浅色模式' : '切换到暗色模式');
+      button.title = dark ? button.dataset.light : button.dataset.dark;
       button.setAttribute('aria-label', button.title);
     }
 

@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "research": "Nghiên cứu",
+    "members": "Thành viên",
+    "about": "Giới thiệu",
+    "join": "Tham gia"
+  },
+  "controls": {
+    "skip": "Đến nội dung",
+    "nav": "Điều hướng chính",
+    "language": "Ngôn ngữ",
+    "automatic": "Theo ngôn ngữ trình duyệt",
+    "menu": "Trình đơn",
+    "top": "Về đầu trang",
+    "light": "Chuyển sang giao diện sáng",
+    "dark": "Chuyển sang giao diện tối",
+    "missing": "Không tìm thấy trang"
+  },
+  "home": {
+    "about": "Về hội",
+    "selected": "Nghiên cứu chọn lọc",
+    "members": "Thành viên",
+    "directory": "Danh sách thành viên",
+    "library": "Thư viện"
+  },
+  "about": {
+    "purpose": "Mục đích",
+    "activities": "Hoạt động",
+    "vision": "Định hướng",
+    "next": "Tham gia"
+  },
+  "join": {
+    "heading": "Tham gia hội",
+    "write": "Viết cho chúng tôi",
+    "copy": "Sao chép địa chỉ email",
+    "copied": "Đã sao chép địa chỉ",
+    "fallback": "Đã chọn địa chỉ. Vui lòng sao chép thủ công."
+  },
+  "members": {
+    "intro": "Thành viên giới thiệu lĩnh vực quan tâm, công trình đã công bố và các dự án đang thực hiện.",
+    "directory": "Danh sách",
+    "note": "Chỉ những thành viên muốn công khai thông tin mới có tên ở đây.",
+    "join": "Gia nhập hội",
+    "website": "Trang cá nhân",
+    "interests": "Hướng nghiên cứu",
+    "projects": "Dự án hiện tại",
+    "questions": "Câu hỏi mở",
+    "collaborate": "Hợp tác",
+    "works": "Công trình"
+  },
+  "library": {
+    "heading": "Thư viện",
+    "description": "Bản thảo trước xuất bản của thành viên và cộng sự, kèm phần giới thiệu ngắn có hình minh họa.",
+    "filter": "Lọc theo lĩnh vực",
+    "all": "Tất cả",
+    "search": "Tìm theo tiêu đề hoặc tác giả",
+    "placeholder": "Tiêu đề hoặc tác giả",
+    "empty": "Không có kết quả phù hợp.",
+    "reset": "Xóa bộ lọc"
+  },
+  "fields": {
+    "physics": "Vật lý thống kê",
+    "maths": "Toán học",
+    "cs": "Khoa học máy tính lý thuyết"
+  },
+  "book": {
+    "open": "Mở",
+    "close": "Đóng",
+    "note": "Giới thiệu nghiên cứu",
+    "more": "Đọc thêm",
+    "original": "Đọc bản gốc",
+    "source": "Bản gốc",
+    "preprint": "Bản thảo"
+  },
+  "paper": {
+    "question": "Câu hỏi nghiên cứu",
+    "findings": "Phương pháp và kết quả",
+    "read": "Đọc bản thảo",
+    "next": "Bài tiếp theo"
+  },
+  "counts": {
+    "other": "{n} bản thảo"
+  },
+  "text": {
+    "welcome": "Một cộng đồng học thuật phi lợi nhuận dành cho mọi ngành. Các nhà nghiên cứu độc lập và đồng nghiệp tại trường đại học, viện nghiên cứu cùng trao đổi ý tưởng, đọc bản thảo của nhau và hợp tác nghiên cứu.",
+    "intro": "Astrmira Research Society là hội học thuật phi lợi nhuận do các nhà nghiên cứu thành lập nhằm thúc đẩy trao đổi và hợp tác giữa những người có chuyên môn và xuất thân khác nhau.",
+    "membership": "Astrmira chào đón mọi ngành. Chúng tôi mong các nhà nghiên cứu độc lập và đồng nghiệp tại các cơ sở học thuật có thể gặp gỡ những người cùng mối quan tâm."
+  },
+  "chapters": {
+    "purpose": "Chúng tôi đặc biệt quan tâm đến đời sống học thuật của các nhà nghiên cứu độc lập. Dù có thuộc một tổ chức hay không, mọi người đều cần có cơ hội trao đổi và nghiên cứu cùng đồng nghiệp.",
+    "activities": "Hiện nay, hội tập trung vào trao đổi học thuật và hỗ trợ lẫn nhau. Thành viên thảo luận câu hỏi nghiên cứu, trao đổi bản thảo và chia sẻ kinh nghiệm. Một câu hỏi chung có thể mở đầu cho sự hợp tác.",
+    "vision": "Chúng tôi mong xây dựng một hội khoa học quốc tế có uy tín nhờ chất lượng nghiên cứu độc lập. Trong tương lai, hội hướng tới tổ chức hội nghị, xuất bản tạp chí và tài trợ nghiên cứu khi có điều kiện."
+  },
+  "letter": {
+    "invitation": "Chúng tôi chào đón các nhà nghiên cứu thuộc mọi lĩnh vực và hoàn cảnh.",
+    "body": "Nếu muốn tham gia, bạn hãy viết cho chúng tôi về mối quan tâm, công việc hiện tại hoặc một câu hỏi muốn thảo luận cùng đồng nghiệp. Bạn có thể gửi kèm liên kết đến hồ sơ học thuật hoặc công trình muốn chia sẻ.",
+    "reply": "Chúng tôi đọc kỹ từng thư và trả lời qua email."
+  },
+  "profiles": {
+    "xu-cao": {
+      "interests": "Hình học tính toán, quá trình ngẫu nhiên và hệ thống dữ liệu",
+      "bio": "Các bản thảo nghiên cứu suy luận thống kê từ quan sát hạn chế, hình học của đồ thị có thể định hướng và ảnh hưởng của lượng tử hóa đến quyết định tìm kiếm vectơ."
+    }
+  },
+  "papers": {
+    "25156159": {
+      "title": "Giới hạn cho nghiệm Lee–Yang từ độ cảm từ",
+      "brief": "Nếu độ cảm từ của mỗi spin bị chặn, cặp nghiệm đầu tiên có thể tới gần trục thực dương đến đâu?",
+      "question": "Trong hệ sắt từ Ising hữu hạn với cùng cận trên cho độ cảm từ từng spin ở trường bằng không, nghiệm đầu tiên có thể gần gốc tọa độ đến đâu?",
+      "findings": "Nghiên cứu xác định cận dưới đúng trong trường đều và so sánh ảnh hưởng của kích thước hệ khi giới hạn cực đại cục bộ hoặc trung bình không gian."
+    },
+    "25162256": {
+      "title": "Khoảng cách nguyên trên đồ thị Euclid có thể định hướng",
+      "brief": "Bảy đích trên đường tròn. Một cạnh từ tâm chỉ đưa ta gần tối đa ba đích. Cần ít nhất ba cạnh.",
+      "question": "Cần bao nhiêu cạnh để từ mỗi điểm đều có thể đi đến một điểm kề gần đích đã chọn hơn?",
+      "findings": "Cho phép chọn một phần cạnh trong quy hoạch tuyến tính có thể đánh giá thấp số cạnh thực cần. Nghiên cứu xét chênh lệch lớn nhất khi số chiều và số điểm cùng tăng."
+    },
+    "25203245": {
+      "title": "Hạng nhỏ nhất trong nửa nhóm ma trận bất khả quy",
+      "brief": "Lưới co thành một đường thẳng khi hạng giảm từ hai xuống một. Có xác định được hạng nhỏ nhất của mọi tích không?",
+      "question": "Hai ma trận sinh toàn bộ đại số ma trận và không có tích nào bằng không. Hạng nhỏ nhất khi nhân chúng theo thứ tự bất kỳ là bao nhiêu?",
+      "findings": "Với hai ma trận nguyên 4 × 4 thỏa các điều kiện trên, bài toán phân biệt hạng nhỏ nhất là một hay hai là bất khả quyết. Kết quả được mở rộng cho các hạng nguyên dương khác."
+    },
+    "25203293": {
+      "title": "Quyết định với cửa sổ hữu hạn trong mô hình Markov ẩn",
+      "brief": "Hai chuỗi có phần đầu khác nhau nhưng kết thúc giống nhau. Chỉ nhìn đoạn cuối có đủ để đưa ra cùng quyết định?",
+      "question": "Cần nhớ bao nhiêu quan sát để biết xác suất của một biến cố ẩn vượt ngưỡng hay không? Quên nhanh trạng thái ban đầu có đủ không?",
+      "findings": "Giữ mô hình cố định và chỉ thay đổi ngưỡng hữu tỉ. Dù chuỗi quên phân phối ban đầu sau ba bước không quan sát, bài toán tồn tại cửa sổ hữu hạn vẫn có thể bất khả quyết."
+    },
+    "25203347": {
+      "title": "Bao nhiêu biến phải đổi dấu khi đảo thời gian?",
+      "brief": "Khi phát ngược chuyển động, vận tốc tại cùng vị trí đổi dấu. Mô hình cần bao nhiêu tọa độ như vậy?",
+      "question": "Làm sao tái tạo tính đối xứng đảo thời gian của quỹ đạo quan sát được trong trạng thái ẩn?",
+      "findings": "Các mô hình Gauss tuyến tính thời gian liên tục tái tạo vị trí cách đều theo thời gian và phương sai vận tốc. Nghiên cứu so sánh cân bằng chính xác với trường hợp có thể phân biệt nhẹ chiều thời gian."
+    },
+    "25203424": {
+      "title": "Đếm vận tốc ẩn từ một quỹ đạo",
+      "brief": "So sánh độ dịch chuyển trước và sau mỗi quan sát có thể hé lộ vận tốc ẩn dù quỹ đạo trông như nhau khi đảo thời gian.",
+      "question": "Từ một quỹ đạo Gauss vô hướng dừng, có thể suy ra mô hình cân bằng cần ít nhất bao nhiêu biến đổi dấu như vận tốc khi đảo thời gian?",
+      "findings": "So sánh số gia ở hai phía của mỗi quan sát cho cận tin cậy dưới với mẫu hữu hạn. Các cửa sổ có thể chồng lấn và không cần biết trước thời gian trộn."
+    }
+  }
+}

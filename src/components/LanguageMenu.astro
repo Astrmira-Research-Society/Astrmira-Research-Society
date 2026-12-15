@@ -1,0 +1,23 @@
+---
+import { type Language, languages, locales, text, url } from '../data/site';
+import Icon from './Icon.astro';
+interface Props { lang: Language; current: string }
+const { lang, current } = Astro.props;
+const { controls } = text(lang);
+---
+<details class="language-picker">
+  <summary id="language" aria-label={controls.language + ' · ' + locales[lang].name} title={controls.language}>
+    <Icon name="globe" /><span>{locales[lang].short}</span>
+  </summary>
+  <div class="language-panel">
+    <ul>
+      {languages.map(code => <li>
+        <a href={url(code,current)} data-language={code} lang={locales[code].tag} hreflang={locales[code].tag}
+           aria-current={code === lang ? 'page' : undefined}>
+          <span dir="auto">{locales[code].name}</span>{code === lang && <Icon name="check"/>}
+        </a>
+      </li>)}
+    </ul>
+    <a class="automatic" data-language="" href={url(null,current)}><Icon name="globe"/>{controls.automatic}</a>
+  </div>
+</details>
