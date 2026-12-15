@@ -1,0 +1,36 @@
+---
+import Site from '../../../layouts/Site.astro';
+import Intro from '../../../components/Intro.astro';
+import Link from '../../../components/Link.astro';
+import Icon from '../../../components/Icon.astro';
+import Bookplate from '../../../components/Bookplate.astro';
+import { languagePaths, nav, url, pick, type Language } from '../../../data/site';
+import { members } from '../../../data/members';
+import { membership } from '../../../data/copy';
+export const getStaticPaths = languagePaths;
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const en = lang === 'en';
+---
+<Site lang={lang} section="members" description={pick(lang,membership)}>
+  <div class="inside wrap">
+    <Intro lang={lang} heading={nav.members}>{en?'Members who choose to share their work here write about their research interests and current projects.':'成员可以在这里介绍自己的研究兴趣，分享已发表的成果和正在开展的工作。'}</Intro>
+    <section class="split directory">
+      <div class="side">
+        <h2 class="directory-label">{en?'Directory':'成员名录'}</h2>
+        <p class="proof">{en?'Members are listed here by request.':'名录仅收录自愿公开资料的成员。'}</p>
+      </div>
+      <ul>
+        {members.map(m=><li>
+          <a class="person-row" href={url(lang,'members/'+m.slug)}>
+            <div class="person-title"><span><Bookplate member={m} /></span><h3>{pick(lang,m.name)}</h3></div>
+            <p>{pick(lang,m.interests)}</p><Icon name="arrow" />
+          </a>
+        </li>)}
+      </ul>
+    </section>
+    <div class="next split"><p>{en?'Membership':'成为一员'}</p>
+      <div class="ways"><Link href={url(lang,'join')}>{pick(lang,nav.join)}</Link></div>
+    </div>
+  </div>
+</Site>

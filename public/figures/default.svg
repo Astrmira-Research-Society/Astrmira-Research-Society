@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+  <style>g{color:#667d8c}#cover:target + g{color:#dcc8a6}</style>
+  <g id="cover"/><g fill="none" stroke="currentColor" transform="translate(120 75)">
+    <circle r="51"/><circle r="58" stroke-dasharray="1 4"/>
+    <ellipse rx="88" ry="28" transform="rotate(-30)"/><ellipse rx="88" ry="28" transform="rotate(30)"/>
+    <path d="M0 -44Q0 0 36 0Q0 0 0 44Q0 0 -36 0Q0 0 0 -44" fill="currentColor"/>
+  </g>
+</svg>

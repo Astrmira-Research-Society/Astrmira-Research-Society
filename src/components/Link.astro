@@ -1,0 +1,8 @@
+---
+import Icon from './Icon.astro';
+interface Props { href: string; type?: 'go' | 'out' | 'return' }
+const { href, type = 'go' } = Astro.props;
+---
+<a class={type} href={href} target={type === 'out' ? '_blank' : undefined} rel={type === 'out' ? 'noopener noreferrer' : undefined}>
+  {type === 'return' && <Icon name="back" />}<slot />{type !== 'return' && <Icon name={type === 'out' ? 'diagonal' : 'arrow'} />}
+</a>

@@ -1,0 +1,48 @@
+---
+import Icon from './Icon.astro';
+import { pick, url, type Language } from '../data/site';
+import { fields, doiLink, type Paper } from '../data/research';
+
+interface Props { lang: Language; paper: Paper }
+const { lang, paper:p } = Astro.props;
+const en = lang === 'en';
+const title = pick(lang,p.title);
+const href = url(lang,'research/'+p.id);
+const figure = '/figures/'+(p.figure||'default')+'.svg';
+const words = [...p.title,p.doi,...p.authors.map(a=>a.name)].join(' ').toLowerCase();
+const long = en && title.length>65;
+---
+<article class="ab-volume" data-field={p.field} data-words={words} data-title={title}>
+  <div class="ab-block">
+    <button class="ab-book" type="button" aria-expanded="false" aria-controls={'note-'+p.id}
+      aria-label={(en?'Open':'翻阅')+' · '+title}></button>
+    <noscript><a href={href} class="ab-fallback" aria-label={title}></a></noscript>
+    <span class="ab-back" aria-hidden="true"></span>
+    <span class="ab-cut" aria-hidden="true">
+      {[1,.89,.74,.64,.50,.42,.28,.16,.065,0].map(n=><i style={'--level:'+n}></i>)}
+    </span>
+    <section id={'note-'+p.id} class="ab-inside" inert>
+      <span class="ab-folio" aria-hidden="true"></span>
+      <div class="ab-top">
+        <a class="ab-source" href={href} aria-label={(en?'Reading note':'研究导读')+' · '+title}>{en?'Read more':'研究导读'}<Icon name="arrow" /></a><i></i>
+        <a class="ab-source" href={doiLink(p)} target="_blank" rel="noopener noreferrer"
+          aria-label={(en?'Read original':'阅读原文')+' · '+p.title[1]}>{en?'Preprint':'阅读原文'}<Icon name="diagonal" /></a>
+      </div>
+      <div class="ab-drawing"><img src={figure+'#cover'} alt="" loading="lazy" width="240" height="150" /></div>
+      <p class="ab-brief">{pick(lang,p.brief)}</p>
+    </section>
+    <span class="ab-fly" aria-hidden="true"></span>
+    <span class="ab-fly ab-endpaper" aria-hidden="true"></span>
+    <div class="ab-lid">
+      <div class="ab-front">
+        <div class="ab-top"><span>{pick(lang,fields[p.field])}</span><time datetime={p.date}>{p.date.replaceAll('-','.')}</time></div>
+        <h2 class:list={['ab-title', {long, wide:!en && p.cover?.some(line=>line.length>=10)}]}>
+          {en||!p.cover ? title : p.cover.map(line=><span>{line}</span>)}
+        </h2>
+        <p class:list={['ab-by',{long:p.authors.length>=3}]} lang="en">{p.authors.map((author,i)=><>{i>0?' · ':''}<span>{author.name}</span></>)}</p>
+        <div class="ab-drawing"><img src={figure+'#cover'} alt="" loading="lazy" width="240" height="150" /></div>
+        <div class="ab-imprint"><span lang="en"><i></i>Astrmira</span><span>{en?'Preprint':'预印本'}</span></div>
+      </div>
+    </div>
+  </div>
+</article>

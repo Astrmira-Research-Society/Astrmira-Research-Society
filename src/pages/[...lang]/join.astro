@@ -1,0 +1,56 @@
+---
+import Site from '../../layouts/Site.astro';
+import Intro from '../../components/Intro.astro';
+import Icon from '../../components/Icon.astro';
+import { languagePaths, contact, pick, type Language } from '../../data/site';
+import { joinText } from '../../data/copy';
+import '../../styles/join.css';
+export const getStaticPaths = languagePaths;
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const en = lang==='en';
+---
+<Site lang={lang} section="join" description={pick(lang,joinText[0])}>
+  <div class="inside wrap join">
+    <Intro lang={lang} heading={['加入学社','Join the Society']}>{pick(lang,joinText[0])}</Intro>
+    <div class="split correspondence">
+      <div class="side"><h2>{en?'Write to us':'来信'}</h2>{!en&&<div class="side-en" lang="en">Write to us</div>}</div>
+      <div class="letter">
+        <p>{pick(lang,joinText[1])}</p>
+        <p>{pick(lang,joinText[2])}</p>
+        <div class="address">
+          <a href={'mailto:'+contact} id="join-address">{contact}</a>
+          <button type="button" id="copy-address" aria-label={en?'Copy email address':'复制邮箱地址'} title={en?'Copy email address':'复制邮箱地址'}><Icon name="copy"/><Icon name="check"/></button>
+        </div>
+        <div role="status" class="copied" data-success={en?'Email address copied':'邮箱地址已复制'} data-fallback={en?'Address selected. Please copy it manually.':'已选中邮箱地址，请手动复制。'}></div>
+      </div>
+    </div>
+    <div class="stationery" aria-hidden="true"></div>
+  </div>
+</Site>
+<script>
+  const address = document.querySelector<HTMLAnchorElement>('#join-address')!;
+  const button = document.querySelector<HTMLButtonElement>('#copy-address')!;
+  const status = document.querySelector<HTMLElement>('.copied')!;
+  let timer: number;
+  button.addEventListener('click', async () => {
+    window.clearTimeout(timer);
+    try {
+      await navigator.clipboard.writeText(address.textContent.trim());
+      button.classList.add('done');
+      status.textContent = status.dataset.success!;
+    } catch {
+      button.classList.remove('done');
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      const selection = window.getSelection();
+      selection?.removeAllRanges();
+      selection?.addRange(range);
+      status.textContent = status.dataset.fallback!;
+    }
+    timer = window.setTimeout(() => {
+      status.textContent = '';
+      button.classList.remove('done');
+    }, 3200);
+  });
+</script>

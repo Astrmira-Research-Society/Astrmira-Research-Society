@@ -279,7 +279,7 @@ async function exportAtlas() {
         const file=stem+(density===2?"@2x":"")+".webp";
         await art.clone().resize((compact ? 720 : 1440)*density)
           .webp({quality:95,effort:5,smartSubsample:true})
-          .toFile(join(__dirname,"../assets",file));
+          .toFile(join(__dirname,"../public/assets",file));
       }
     }
   }

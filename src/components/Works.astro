@@ -1,0 +1,20 @@
+---
+import { dateLabel, pick, url, type Language } from '../data/site';
+import { fields, type Paper } from '../data/research';
+import Icon from './Icon.astro';
+interface Props { lang: Language; papers: Paper[] }
+const { lang, papers } = Astro.props;
+---
+<ul class="paper-list">
+  {papers.map(p => <li>
+    <a class="paper-row" href={url(lang,'research/'+p.id)}>
+      <span class="mini"><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
+      <div class="row-copy">
+        <div class="notation"><span>{pick(lang,fields[p.field])}</span><em></em>{lang==='en'?'Preprint':'预印本'}</div>
+        <h3>{pick(lang,p.title)}</h3>
+        <div class="byline">{p.authors.map(a=>a.name).join(', ')}</div>
+      </div>
+      <time datetime={p.date}>{dateLabel(lang,p.date)}</time><Icon name="arrow" />
+    </a>
+  </li>)}
+</ul>

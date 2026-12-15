@@ -4,7 +4,7 @@
 const sharp = require("sharp");
 const {join} = require("node:path");
 const {min, max, floor, exp, hypot} = Math;
-const output = join(__dirname, "../assets");
+const output = join(__dirname, "../public/assets");
 const width = 1774, height = 887;
 
 // Stations along the book. Each row is the top edge of ONE sheet from left

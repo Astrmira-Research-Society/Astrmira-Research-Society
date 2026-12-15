@@ -1,5 +1,9 @@
 # Local dependencies, settings and logs
 node_modules/
+.astro/
+dist/
+/artifacts/
+/design/previews/
 .env
 .env.*
 !.env.example

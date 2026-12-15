@@ -1,0 +1,67 @@
+---
+import Site from '../../../layouts/Site.astro';
+import Bookplate from '../../../components/Bookplate.astro';
+import Works from '../../../components/Works.astro';
+import Link from '../../../components/Link.astro';
+import { languagePaths, nav, pick, url, type Language } from '../../../data/site';
+import { members, type Member } from '../../../data/members';
+import { worksOf } from '../../../data/research';
+export function getStaticPaths() {
+  return languagePaths().flatMap(({params,props})=>members.map(member=>({
+    params:{...params,slug:member.slug},props:{...props,member}
+  })));
+}
+interface Props { lang: Language; member: Member }
+const { lang, member: m } = Astro.props;
+const en = lang === 'en';
+const title = pick(lang,m.name);
+const papers = worksOf(m.slug);
+const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
+const schema = {
+  '@context':'https://schema.org', '@type':'Person', name:title,
+  url:new URL(Astro.url.pathname,Astro.site).href,
+  sameAs:[orcid, m.website].filter(Boolean),
+  description:pick(lang,m.bio || m.interests),
+};
+---
+<Site lang={lang} section="members" slug={m.slug} title={title} schema={schema} description={pick(lang,m.bio||m.interests)}>
+  <article class="inside wrap detail">
+    <Link type="return" href={url(lang,'members')}>{pick(lang,nav.members)}</Link>
+    <div class="split detail-body profile">
+      <aside><div><Bookplate member={m} /></div></aside>
+      <div class="prose">
+        <h1>{title}</h1>
+        {m.affiliation && <p class="affiliation">{pick(lang,m.affiliation)}</p>}
+        {(orcid || m.website || m.email) && <div class="author-link ways">
+          {orcid && <Link type="out" href={orcid}>ORCID &nbsp;{m.orcid}</Link>}
+          {m.website && <Link type="out" href={m.website}>{en?'Website':'个人网站'}</Link>}
+          {m.email && <a href={'mailto:'+m.email}>{m.email}</a>}
+        </div>}
+        <h2>{en?'Research interests':'研究兴趣'}</h2>
+        <p>{pick(lang,m.interests)}</p>
+        {m.bio && <p>{pick(lang,m.bio)}</p>}
+        {m.projects?.length ? <>
+          <h2>{en?'Current projects':'在研项目'}</h2>
+          {m.projects.map(project=><section class="project">
+            <h3>{project.href ? <Link type="out" href={project.href}>{pick(lang,project.title)}</Link> : pick(lang,project.title)}</h3>
+            <p>{pick(lang,project.text)}</p>
+          </section>)}
+        </> : null}
+        {m.questions?.length ? <>
+          <h2>{en?'Open questions':'开放问题'}</h2>
+          {m.questions.map(question=><p>{pick(lang,question)}</p>)}
+        </> : null}
+        {m.collaboration && <>
+          <h2>{en?'Collaboration':'合作意向'}</h2><p>{pick(lang,m.collaboration)}</p>
+        </>}
+      </div>
+    </div>
+    {papers.length>0 && <section class="split profile-research">
+      <div class="side">
+        <h2>{en?'Research':'研究成果'}</h2>
+        <Link href={url(lang,'research')}>{en?'Research library':'研究文库'}</Link>
+      </div>
+      <Works lang={lang} papers={papers} />
+    </section>}
+  </article>
+</Site>

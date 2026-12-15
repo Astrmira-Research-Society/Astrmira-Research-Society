@@ -1,0 +1,28 @@
+---
+import Site from '../../layouts/Site.astro';
+import Intro from '../../components/Intro.astro';
+import Link from '../../components/Link.astro';
+import { languagePaths, nav, society, url, pick, type Language } from '../../data/site';
+import { chapters } from '../../data/about';
+import { intro } from '../../data/copy';
+export const getStaticPaths = languagePaths;
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const en = lang === 'en';
+---
+<Site lang={lang} section="about">
+  <div class="inside wrap about">
+    <Intro lang={lang} heading={nav.about}>{en?intro[1]:<>星芒学社（<span lang="en" class="phrase">{society}</span>）{intro[0].slice('星芒学社'.length)}</>}</Intro>
+    <div class="atlas" aria-hidden="true"></div>
+    {chapters.map(([heading,text])=>
+      <section class="split chapter"><h2>{pick(lang,heading)}</h2><p>{pick(lang,text)}</p></section>
+    )}
+    <div class="next split">
+      <p>{en?'Get involved':'相互认识'}</p>
+      <div class="ways">
+        <Link href={url(lang,'members')}>{pick(lang,nav.members)}</Link>
+        <Link href={url(lang,'join')}>{pick(lang,nav.join)}</Link>
+      </div>
+    </div>
+  </div>
+</Site>

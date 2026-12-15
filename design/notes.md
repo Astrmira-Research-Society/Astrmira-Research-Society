@@ -1,35 +1,33 @@
-# 星芒学社 · Astrmira Research Society
+# 星芒学社官网维护
 
-这是一份可离线浏览的中英双语设计稿。在项目根目录双击 index.html 即可浏览，不依赖接口、框架或远程字体。文件需要保持当前相对位置。
+网站由 Astro 生成静态页面。日常修改内容只需更新 [src/data](../src/data) 中的资料。运行 `npm run dev` 在本机预览。正式输出位于 `dist/`，目录中不包含本文件、插画脚本和设计过程稿。
 
-## 页面与内容
+## 书库
 
-- 首页 · #home　研究目录 · #research　成员名录 · #members　关于学社 · #about　加入学社 · #join
-- 中文名「星芒学社」、文案与栏目由这版设计暂拟。英文名沿用项目名称。
-- collection.js 收录 [Xu Cao 的 ORCID](https://orcid.org/0009-0003-3054-2054) 中的六条预印本，按 [DataCite](https://api.datacite.org/) 中对应版本的署名与日期展示。点击题名进入导读，页尾可前往原文。中英文导读及中文标题为编辑撰写，学科为浏览分类。作品归原作者，展示为成员的既有研究。
-- 成员 Mika Ito、林乔、Clara da Silva 均为虚构排版样例，名录与详情已标注。示例成员不关联真实论文。Xu Cao 的研究兴趣概述根据公开成果整理。
-- 加入页只在当前页面内存中起草文字。按复制会把短笺写入系统剪贴板。没有收件地址或提交接口。网页已标注不供搜索引擎索引，未发布。
+[Binding.astro](../src/components/Binding.astro) 让所有研究使用同一套封面、书脊、封板、扉页和书芯。[library.css](../src/styles/library.css) 控制装帧和翻页。打开一本书后可以点击内页左上角的导读，或从右上角访问原文。再次点击或按 Esc 合上。
 
-## 视觉系统
+每篇研究只需一份原理示意图。现有六份由 [figures.cjs](figures.cjs) 绘制，运行 `node design/figures.cjs` 可重新生成。图示帮助说明概念，文库记录中保留预印本原始题名、版本 DOI 和完整署名。
 
-- 字标、导航、正文、图注共用页面边距。内容区左栏用于标题或书目信息，右栏用于阅读，窄屏按阅读顺序排列。
-- 页头和页脚沿用 Astrmira 的 A 形星轨标志。浅色页的 assets/astrmira-ink.png 取自黑色星弧字母标志，使用墨蓝 #193d56。暗色页的 assets/astrmira-silver.png 取自白色星轨 A 形标志，使用银白 #dae7f2。标签页图标按浏览器的明暗偏好选色。
-- plates.js 绘制的几何纹样用于辨识文章和成员，均为装饰性图案，无研究数据含义。列表与详情共享纹样，系统要求减少动态时直接切换。
-- 西文衬线字体 [Newsreader](https://fontsource.org/fonts/newsreader)，无衬线字体 [Inter](https://fontsource.org/fonts/inter)，中文为 [Noto Serif SC 与 Noto Sans SC](https://github.com/notofonts/noto-cjk) 的本地字形子集。授权随字体放在 assets/fonts。新增中文超出子集时使用系统后备字体。
-- [主题切换](../theme.js) 默认跟随系统。页首的月亮或太阳可以手动切换，浏览器允许本地存储时会记住选择。可用 `?lang=en&theme=dark` 直接预览英文暗色版，或用 `?theme=light` 预览中文浅色版。
-- 首页的书由 [folio.cjs](folio.cjs) 绘制。浅色图为 assets/folio.webp，暗色图为 assets/folio-night.webp，两者都导出带 -small 后缀的小尺寸副本。assets/mira.svg 绘制较亮的星芒，与书页共用 1774 × 887 的坐标系和同一裁切位置。
+若添加独立的插图，在 [public/figures](../public/figures) 下放置自有的 SVG 文件，推荐画幅 240 × 150。在研究资料中填写不带扩展名的 `figure`，省略时使用通用图。也可以直接使用不含动画的 SVG。
 
-### 修改首页书页
+- 默认状态用于浅色纸面。书封使用 `#cover` 标识切换为浅色线条。
+- 翻开书和阅读详情时使用 `?motion#play`，动画在图中自行循环。查询参数让浏览器能区分静帧和动画资源。使用系统减少动态效果时显示静帧。
+- 研究资料的 `brief` 是内页短导读，`question` 和 `findings` 构成独立的研究页面。上传前请核对原文和图示的适用范围。
 
-在项目根目录使用 Node.js 24 和 sharp 0.35.6 可重新导出。首次准备绘制环境时运行 `npm install --prefix design --no-save --no-package-lock sharp@0.35.6`，之后运行 `node design/folio.cjs`。浏览网站无需安装依赖。
+## 视觉素材
 
-- `pages` 记录每张纸经过各横坐标时的高度，`pairs` 在部分纸页之间增加一张与两边曲率相关的薄页。修改起伏时，保持每组高度按页序递增。导出时脚本检查页边和相邻纸面的间距。
-- `fly` 描述后方翻起的薄页，`finish` 调整切边、暗部和反光。修改书页曲线时，同步检查 assets/mira.svg 中的星位。
-- 暗色版沿用浅色版的书页轮廓。整道银河共用一条独立的弧线 `galacticPlane`。`nightSky` 控制宽度和亮心位置，`nightPixel` 按页边与纸面的透光差异绘制星云。外围的星光由 `distantStars` 和 `featureStars` 控制。修改后运行同一条导出命令即可。
-- 旧版书页和书桌底图已停用。
+- 首页由 [folio.cjs](folio.cjs) 绘制。每条样条线对应一张纸的边缘，暗色版沿纸页弧线绘制银河。额外星芒在 [mira.svg](../public/assets/mira.svg)，画幅与底图一致。
+- 关于页的跨页星图由 [atlas.cjs](atlas.cjs) 绘制。小屏版本减少了线条密度，并针对像素密度导出两种尺寸。
+- 加入页的图纸、信笺、钢笔和封印由 [correspondence.cjs](correspondence.cjs) 绘制，封印取自 [学社标志](astrmira-society-avatar-full.svg)。
+- 运行 `npm run art` 重新生成整组插画，也可单独运行有关的脚本。仓库已包含生成后的资源，构建站点时不需要重画。
+- 正常浏览跟随系统主题，也可用页眉切换。可在网址末尾加 `?theme=light` 或 `?theme=dark` 预览指定主题。
 
-### 关于页 · 跨页星图
+## 字体
 
-[atlas.cjs](atlas.cjs) 在平面上用坐标绘制刻度、曲线和星图，随后按书页弧长投影到摊开的书上，计算纸纹、投影和中缝的线装细节。左页图形和右页星群均为装饰插画，星位不对应观测数据。
+西文使用 Newsreader 和 Inter，中文使用 Noto Serif SC 与 Noto Sans SC 的本地字形子集。授权文件在 [public/assets/fonts](../public/assets/fonts)。新增汉字会由系统字体补充。如要更新子集，在本地准备 Python、`fonttools[woff]` 和对应的 Noto 可变字体文件，然后运行以下命令。
 
-使用和首页相同的 Node.js 环境，在项目根目录运行 `node design/atlas.cjs` 即可导出 assets/atlas.webp、assets/atlas-night.webp 及对应的小屏和高像素密度副本。明暗两版共用线稿，分别计算纸张、油墨与金线。带 -compact 的小屏版减少了曲线数量，并加粗线条。society.css 中的 .atlas 控制选图与裁切。
+```sh
+python design/fonts.py /path/to/NotoSansSC-VF.ttf /path/to/NotoSerifSC-VF.ttf
+```
+
+[字体脚本](fonts.py) 会保留原有字形，并从源码中补齐新增汉字。

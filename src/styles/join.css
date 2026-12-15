@@ -1,0 +1,73 @@
+.stationery {
+  aspect-ratio: 40 / 13;
+  background: url('/assets/letter.webp') center / cover no-repeat;
+  margin-top: clamp(28px, 3vw, 58px);
+}
+[data-theme='dark'] .stationery {
+  background-image: url('/assets/letter-night.webp');
+}
+.join .page-title {
+  padding-bottom: clamp(24px, 2.6vw, 42px);
+}
+.correspondence {
+  padding-top: clamp(21px, 2.6vw, 42px);
+  border-top: 1px solid var(--hair);
+}
+.correspondence .side h2 {
+  font-size: clamp(22px, 1.85vw, 30px);
+}
+.letter {
+  max-width: 46em;
+}
+.letter p + p {
+  margin-top: 1.1em;
+}
+.address {
+  display: inline-flex;
+  align-items: center;
+  margin-top: clamp(28px, 3.2vw, 54px);
+  gap: 14px;
+  border-bottom: 1px solid var(--hair);
+  padding-bottom: 7px;
+  color: var(--blue);
+}
+.address a {
+  font: 430 clamp(26px, 2.65vw, 40px)/1.1 var(--serif);
+  padding-top: 0.19em;
+  letter-spacing: -0.025em;
+  user-select: all;
+}
+#copy-address {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  margin-right: -10px;
+}
+#copy-address .icon {
+  width: 21px;
+  height: 21px;
+}
+#copy-address:not(.done) svg:last-child,
+#copy-address.done svg:first-child,
+html:not(.js) #copy-address {
+  display: none;
+}
+.copied {
+  min-height: 2em;
+  margin-top: 10px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .address a {
+    font-size: clamp(20px, 6.85vw, 30px);
+  }
+  .stationery {
+    aspect-ratio: 2.1;
+    background-position: 60% center;
+  }
+  .correspondence .side {
+    margin-bottom: 20px;
+  }
+}

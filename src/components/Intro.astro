@@ -1,0 +1,9 @@
+---
+import type { Language, Pair } from '../data/site';
+interface Props { lang: Language; heading: Pair }
+const { lang, heading } = Astro.props;
+---
+<div class="page-title split">
+  <div><h1>{heading[lang==='en'?1:0]}</h1>{lang==='zh' && <div class="side-en" lang="en">{heading[1]}</div>}</div>
+  <p><slot /></p>
+</div>

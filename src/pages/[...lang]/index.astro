@@ -1,0 +1,64 @@
+---
+import Site from '../../layouts/Site.astro';
+import { languagePaths, nav, pick, url, type Language } from '../../data/site';
+import { membership } from '../../data/copy';
+import { selection } from '../../data/research';
+import Works from '../../components/Works.astro';
+import Link from '../../components/Link.astro';
+export const getStaticPaths = languagePaths;
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const en = lang === 'en';
+---
+<Site lang={lang} section="home">
+  <script is:inline>
+    // Retain links from the first single-page design.
+    (() => {
+      const dest = new URL(location.href);
+      const match = dest.hash.match(/^#(home|members|research|join|about)(?:\/([a-z0-9-]+))?$/);
+      const language = dest.searchParams.get('lang');
+      if (!match && !language) return;
+      const en = language ? language === 'en' : document.documentElement.lang === 'en';
+      const section = match?.[1] || 'home';
+      const id = match?.[2] === 'cao' ? 'xu-cao' : match?.[2];
+      dest.pathname = (en ? '/en/' : '/') + (section === 'home' ? '' : section + '/') + (id ? id+'/' : '');
+      dest.searchParams.delete('lang');
+      if (match) dest.hash = '';
+      if (dest.href !== location.href) location.replace(dest.href);
+    })();
+  </script>
+  <section class="front">
+    <div class="mira" aria-hidden="true"></div>
+    <div class="wrap hero">
+      <div class="intro">
+        <h1>{en ? <>Astrmira<br/>Research Society</> : '星芒学社'}</h1>
+        {!en && <p class="subtitle" lang="en">Astrmira Research Society</p>}
+        <p class="welcome">{en ?
+          'A nonprofit community open to every discipline. Independent researchers and colleagues at universities and research institutes exchange ideas, read each other’s drafts and work together.' :
+          <>一个向所有学科开放的非营利学术社群。<br/>独立研究者与高校、科研机构的同行<br/>在这里交流想法、互读草稿、合作研究。</>}</p>
+        <Link href={url(lang,'about')}>{en?'About the society':'认识学社'}</Link>
+      </div>
+    </div>
+  </section>
+  <section class="wrap split highlights">
+    <div class="side">
+      <h2>{en?'Selected research':'研究选读'}</h2>
+      {!en && <p class="side-en" lang="en">Selected research</p>}
+      <Link href={url(lang,'research')}>{en?'Research library':'研究文库'}</Link>
+    </div>
+    <Works lang={lang} papers={selection} />
+  </section>
+  <section class="wrap split company">
+    <div class="side">
+      <h2>{en?'Our members':'学社成员'}</h2>
+      {!en && <p class="side-en" lang="en">Our members</p>}
+    </div>
+    <div class="invitation">
+      <p>{en ? membership[1] : membership[0].split(/(研究者加入。|任职于|能够)/).map((part,i) => i%2 ? <span class="phrase">{part}</span> : part)}</p>
+      <div class="ways">
+        <Link href={url(lang,'members')}>{en?'Member directory':'成员名录'}</Link>
+        <Link href={url(lang,'join')}>{pick(lang,nav.join)}</Link>
+      </div>
+    </div>
+  </section>
+</Site>

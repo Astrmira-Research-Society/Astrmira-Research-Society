@@ -1,31 +1,47 @@
 # Astrmira Research Society
 
-The society’s website introduces its members and their research in Chinese and English. The site is built with HTML, CSS and JavaScript. It includes the fonts and illustrations needed for offline reading.
+The society's bilingual website is built with Astro and TypeScript. Chinese pages start at `/` and their English equivalents at `/en/`. Every public member and preprint has a separate static page.
 
-## Preview
+## Local development
 
-Open [index.html](index.html) in a browser. No installation or build step is required.
-
-To preview the site over HTTP, run the following command from the repository root with Python 3 installed.
+Use Node.js 24 and npm. Run these commands from the repository root.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+npm ci
+npm run dev
 ```
 
-Open the [Chinese homepage](http://127.0.0.1:8000/) or the [English homepage in dark mode](http://127.0.0.1:8000/?lang=en&theme=dark#home).
+Open the local address printed by Astro. To check the source and preview the generated site, run the following commands.
 
-## Editing the site
+```sh
+npm run check
+npm run build
+npm run preview
+```
 
-| File | Contents |
+The build produces a self-contained `dist/` directory for static hosting. The browser loads the website's own fonts and artwork. The site does not require a server runtime, an API or a hosted database.
+
+## Editing content
+
+| Area | Source |
 | --- | --- |
-| [collection.js](collection.js) | Member profiles, preprints, author credits and reading notes |
-| [society.js](society.js) | Bilingual page copy, navigation and search |
-| [society.css](society.css) and [theme.js](theme.js) | Typography, responsive layouts and theme preferences |
-| [plates.js](plates.js) | Geometric illustrations for publications and members |
-| [assets/](assets/) | Site images, icons, local fonts and font licenses |
+| Navigation, both languages and the shared contact address | [site.ts](src/data/site.ts) |
+| Introduction, invitation and membership email copy | [copy.ts](src/data/copy.ts) |
+| Society history, activities and goals | [about.ts](src/data/about.ts) |
+| Research library and homepage selections | [research.ts](src/data/research.ts) |
+| Public academic profiles | [members.ts](src/data/members.ts) |
+| Cover, page and illustration design | [Design notes](design/notes.md) |
 
-The [design notes](design/notes.md) describe how to regenerate the book and star atlas illustrations. The rendered images are included in the repository.
+Bilingual text pairs use Chinese first and English second. The membership page lets visitors open their email client or copy the contact address. There is no application form or automatic email delivery.
 
-## Preview status
+### Research
 
-Profiles marked “Sample” are fictional. The membership page lets visitors draft and copy an introduction locally. It does not send applications. The site currently requests that search engines skip indexing it.
+Add a record to `papers` with a stable URL identifier, version-specific DOI, original title, publication date, ordered authors, subject, short illustrated note, research question and findings. Use the optional `cover` array to choose line breaks in the Chinese book title. Select entries on the homepage by editing the ordered `selection` IDs. Entries in the library are sorted by date.
+
+A plain author name preserves the original byline. Add a `member` slug only when the author has a public profile. This also lists the work on that profile. Keep personal preprints credited to the authors.
+
+### Members
+
+Publish only information the researcher approves for public release. A member needs a stable slug, name and research interests. Affiliation, ORCID, website, email, current projects, open questions and collaboration interests are optional. Omitted sections stay hidden.
+
+The repository is public. Keep membership correspondence and unpublished material outside it.
