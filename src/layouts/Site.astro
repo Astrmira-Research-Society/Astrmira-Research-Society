@@ -2,6 +2,7 @@
 import { type Language, type Section, nav, pick, society, url, contact } from '../data/site';
 import { intro } from '../data/copy';
 import Icon from '../components/Icon.astro';
+import Theme from '../components/Theme.astro';
 import '../styles/site.css';
 
 interface Props {
@@ -34,7 +35,6 @@ const ld = schema || (section === 'home' ? {
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#fcfcfb" />
     {missing ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={absolute(lang)} />
       <link rel="alternate" hreflang="zh-CN" href={absolute('zh')} />
@@ -51,19 +51,7 @@ const ld = schema || (section === 'home' ? {
     <link rel="icon" href="/assets/icon-silver.png" type="image/png" sizes="64x64" media="(prefers-color-scheme: dark)" />
     <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin />
     {ld && <script type="application/ld+json" set:html={JSON.stringify(ld).replaceAll('<', '\\u003c')} />}
-    <script is:inline>
-      (() => {
-        const root = document.documentElement;
-        root.classList.add('js');
-        let theme = new URLSearchParams(location.search).get('theme');
-        try {
-          if (theme === 'light' || theme === 'dark') localStorage.setItem('astrmira-theme', theme);
-          else theme = localStorage.getItem('astrmira-theme');
-        } catch {}
-        root.dataset.theme = ['light', 'dark'].includes(theme) ? theme :
-          (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-      })();
-    </script>
+    <Theme />
   </head>
   <body data-page={section} id="top">
     <a class="skip" href="#content">{en ? 'Skip to content' : '跳至正文'}</a>

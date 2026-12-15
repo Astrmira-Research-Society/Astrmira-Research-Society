@@ -69,6 +69,7 @@ function filter() {
   if (q) page.searchParams.set('q', search.value.trim());
   else page.searchParams.delete('q');
   if (page.href !== location.href) history.replaceState(history.state, '', page);
+  page.searchParams.delete('theme');
   language.search = page.search;
 }
 function restore() {

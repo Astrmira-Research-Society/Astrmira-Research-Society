@@ -1,0 +1,87 @@
+<meta name="theme-color" content="#fcfcfb" />
+<script is:inline>
+  (() => {
+    const root = document.documentElement;
+    root.classList.add('js');
+    const system = matchMedia('(prefers-color-scheme: dark)');
+    const color = document.querySelector('meta[name="theme-color"]');
+    const key = 'astrmira-theme';
+    const lifetime = 30 * 24 * 60 * 60 * 1000;
+    const valid = (value) => value === 'light' || value === 'dark';
+    let temporary;
+    let timer;
+
+    function remember(theme) {
+      const choice = { theme, expiresAt: Date.now() + lifetime };
+      try {
+        localStorage.setItem(key, JSON.stringify(choice));
+        temporary = null;
+      } catch {
+        temporary = choice;
+      }
+      return choice;
+    }
+
+    function preference() {
+      if (temporary) return temporary;
+      try {
+        const saved = localStorage.getItem(key);
+        // Earlier versions saved only the theme. Start its first 30-day period once.
+        if (valid(saved)) return remember(saved);
+        return JSON.parse(saved);
+      } catch {
+        return null;
+      }
+    }
+
+    function sync() {
+      clearTimeout(timer);
+      const choice = preference();
+      const preview = new URLSearchParams(location.search).get('theme');
+      let theme = system.matches ? 'dark' : 'light';
+      const remaining = choice?.expiresAt - Date.now();
+      if (valid(choice?.theme) && Number.isFinite(choice.expiresAt) && remaining > 0) {
+        theme = choice.theme;
+        // Thirty days exceeds the maximum delay of a single browser timer.
+        timer = setTimeout(sync, Math.min(remaining, 2_147_483_647));
+      } else if (choice) {
+        temporary = null;
+        try { localStorage.removeItem(key); } catch {}
+      }
+      root.dataset.theme = valid(preview) ? preview : theme;
+      const dark = root.dataset.theme === 'dark';
+      color.content = dark ? '#0c131d' : '#fcfcfb';
+      const button = document.getElementById('theme');
+      if (!button) return;
+      button.title = root.lang === 'en'
+        ? (dark ? 'Switch to light mode' : 'Switch to dark mode')
+        : (dark ? '切换到浅色模式' : '切换到暗色模式');
+      button.setAttribute('aria-label', button.title);
+    }
+
+    // Apply before the body paints, then wire up the header once it exists.
+    sync();
+    document.addEventListener('DOMContentLoaded', () => {
+      sync();
+      document.getElementById('theme').addEventListener('click', () => {
+        const url = new URL(location.href);
+        if (url.searchParams.has('theme')) {
+          url.searchParams.delete('theme');
+          history.replaceState(history.state, '', url);
+        }
+        remember(root.dataset.theme === 'dark' ? 'light' : 'dark');
+        sync();
+      });
+    });
+    system.addEventListener('change', sync);
+    window.addEventListener('storage', (event) => {
+      if (event.key === key || event.key === null) sync();
+    });
+    window.addEventListener('pageshow', (event) => {
+      if (event.persisted) sync();
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) sync();
+    });
+  })();
+</script>
