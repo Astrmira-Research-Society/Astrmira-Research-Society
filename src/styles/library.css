@@ -50,15 +50,37 @@ html:not(.js) .library .ab-shelf {
   margin-top: 34px;
 }
 .library .ab-shelf {
-  max-width: 1250px;
-  margin-inline: auto;
-}
-.library .ab-shelf {
+  --columns: 1;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: clamp(28px, 5cqw, 62px);
-  row-gap: clamp(36px, 5.3cqw, 66px);
-  padding: 0 clamp(11px, 1.4cqw, 17px) 10px 0;
+  grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+  column-gap: clamp(26px, 2.75cqw, 40px);
+  row-gap: clamp(35px, 3.1cqw, 46px);
+  padding: 0 clamp(12px, 1.25cqw, 15px) 10px 0;
+  margin-inline: auto;
+  max-width: 306px;
+}
+/* Leave room for the page block beyond the right edge of each cover. */
+@container shelf (min-width: 490px) {
+  .library .ab-shelf {
+    --columns: 2;
+    max-width: 660px;
+  }
+}
+@container shelf (min-width: 750px) {
+  .library .ab-shelf {
+    --columns: 3;
+    max-width: none;
+  }
+}
+@container shelf (min-width: 1000px) {
+  .library .ab-shelf {
+    --columns: 4;
+  }
+}
+@container shelf (min-width: 1280px) {
+  .library .ab-shelf {
+    --columns: 5;
+  }
 }
 .library .ab-volume {
   min-width: 0;
@@ -604,19 +626,7 @@ html:not(:lang(zh)) .library .ab-title.long {
   line-height: 1.13;
   margin-top: 6.3cqw;
 }
-@container shelf (max-width:775px) {
-  .library .ab-shelf {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 5.8cqw;
-  }
-}
 @container shelf (max-width:480px) {
-  .library .ab-shelf {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 350px;
-    row-gap: 37px;
-    padding-right: 16px;
-  }
   .library .library-title {
     display: grid;
     grid-template-columns: minmax(0, 1fr);

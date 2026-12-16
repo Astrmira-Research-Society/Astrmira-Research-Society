@@ -121,6 +121,12 @@ let bodies: Record<string, string> | undefined,
 let page = 1,
   view = 'shelf',
   matches = volumes;
+function shelfPageSize() {
+  const columns = Number(getComputedStyle(shelf).getPropertyValue('--columns'));
+  return Math.max(12, columns * 3);
+}
+let shelfSize = shelfPageSize();
+const pageSize = () => view === 'list' ? 18 : shelfSize;
 let lastSort = '';
 async function prepare() {
   if (!allText.checked || bodies || loading) return;
@@ -143,7 +149,7 @@ function render(animate = true, bookId?: string) {
   if (animate && !reduced.matches)
     for (const b of volumes) if (!b.hidden) prior.set(b, b.getBoundingClientRect());
   const list = view === 'list';
-  const size = list ? 18 : 12;
+  const size = pageSize();
   const words = normal(search.value.trim()).split(' ').filter(Boolean);
   const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
   matches = volumes.filter((b) => {
@@ -318,7 +324,7 @@ search.addEventListener('compositionend', update);
 allText.addEventListener('change', update);
 views.forEach((b) =>
   b.addEventListener('click', () => {
-    const first = opened || matches[(page - 1) * (view === 'list' ? 18 : 12)];
+    const first = opened || matches[(page - 1) * pageSize()];
     view = b.dataset.view!;
     try {
       localStorage.setItem('astrmira-view', view);
@@ -348,6 +354,17 @@ for (const button of [reset, none.querySelector('button')!])
     update();
     search.focus();
   });
+// Keep the open volume, or the first result, on the current page across layouts.
+new ResizeObserver(() => {
+  const size = shelfPageSize();
+  if (size === shelfSize) return;
+  const first = opened || matches[(page - 1) * shelfSize];
+  shelfSize = size;
+  if (view !== 'shelf' || !section.classList.contains('ready')) return;
+  render(false, first?.dataset.id);
+  syncURL();
+  if (opened) revealPage(opened, false);
+}).observe(section);
 window.addEventListener('pageshow', (e) => {
   if (e.persisted) restore();
 });
