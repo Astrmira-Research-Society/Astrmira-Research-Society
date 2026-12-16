@@ -136,7 +136,12 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
               <p id={'text-body-'+(i+1)}>{page.trim().replace(/([^\n])\n(?!\n)/g,'$1 ')}</p>
             </section>)}
           </section>}
-          <div class="endnote">{citations(p).plain} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Web edition with adapted layout and illustrations.</div>
+          <div class="endnote">
+            <span class="source-citation">{citations(p).plain}</span>
+            {p.family!==p.doi && <> · <a href={'https://doi.org/'+p.family}>All versions</a></>}
+            {' · '}<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+            {' · '}{p.html ? 'Web edition with adapted layout and illustrations.' : 'Text extracted from the original PDF.'}
+          </div>
         </article>
         <div id="facsimile" hidden></div>
         <noscript><a href="paper.pdf">Read the complete PDF</a></noscript>

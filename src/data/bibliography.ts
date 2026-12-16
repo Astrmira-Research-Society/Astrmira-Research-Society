@@ -112,6 +112,11 @@ export function schema(p: Paper) {
     '@type': 'ScholarlyArticle',
     '@id': 'https://doi.org/' + p.doi,
     identifier: p.doi,
+    // A Zenodo concept DOI identifies the work across releases. Keep the
+    // version DOI as the article identifier and as the citation target.
+    exampleOfWork: row.conceptDoi
+      ? { '@type': 'CreativeWork', '@id': 'https://doi.org/' + row.conceptDoi, identifier: row.conceptDoi }
+      : undefined,
     url: row.url,
     mainEntityOfPage: row.url,
     isAccessibleForFree: true,

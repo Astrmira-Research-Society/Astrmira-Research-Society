@@ -74,6 +74,7 @@ const cites=citations(p);
         </section>
         <details class="files" open>
           <summary>{u.versions}</summary>
+          {p.family!==p.doi && <a dir="ltr" href={'https://doi.org/'+p.family}><bdi>{u.allVersions}</bdi> · {p.family}</a>}
           {p.versions.length?p.versions.map(v=><a dir="ltr" href={v.url}><time>{v.date}</time> v{v.version} · {v.doi}{v.title!==p.original&&<small>{v.title}</small>}</a>):<a dir="ltr" href={p.sourceUrl}>{p.source} · {p.date}</a>}
           {p.also.map(v=><a href={'https://doi.org/'+v}>Preprints.org · {v}</a>)}
           {p.license==='cc-by-4.0'&&<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>}

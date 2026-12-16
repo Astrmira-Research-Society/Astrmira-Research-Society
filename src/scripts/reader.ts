@@ -1058,7 +1058,7 @@ toolbar.onclick = async (e) => {
   if (action === 'copy') await copy(item.quote!);
   else if (action === 'link') await copy(deepLink(item.place.id));
   else if (action === 'cite')
-    await copy('“' + item.quote + '” — ' + el('.endnote').textContent!.split(' · CC')[0]);
+    await copy('“' + item.quote + '” — ' + el('.source-citation').textContent);
   else {
     if (action === 'note') {
       const area = el<HTMLTextAreaElement>('textarea', draft);
