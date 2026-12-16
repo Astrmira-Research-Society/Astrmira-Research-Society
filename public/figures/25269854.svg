@@ -1,69 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
 <style><![CDATA[
-.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
-.glint { color:var(--metal) }
-.trace { color:var(--engrave) }
-:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
-@media(prefers-color-scheme:dark){
-  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
-}
-:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
-    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
-    transform-origin:120px 75px
-  }
-  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
-  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
-  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
-  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
-  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
-  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
-  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
-  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
-  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
-  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
-  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
-  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
-  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+@keyframes m0{0%{opacity:1}25%{opacity:0}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{opacity:1}25%{opacity:0}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s ease-in-out -1.5s infinite}
+@keyframes m2{0%{opacity:1}25%{opacity:0}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m2{animation:m2 6s ease-in-out -3s infinite}
 }
-@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
-@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
-@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
-@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
-@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
-@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
-@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
-@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
-@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
-@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
-@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
 ]]></style>
-<g id="cover"/><g id="play"/><g id="preview"/>
+<g id="cover"/><g id="preview"/><g id="play"/>
 <g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M209.91 75.00L152.81 118.30L62.90 118.30L30.09 75.00L87.19 31.70L177.10 31.70L209.91 75.00" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M209.29 81.47L152.58 121.53L63.30 115.07L30.71 68.53L87.42 28.47L176.70 34.93L209.29 81.47" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M207.42 85.46L151.90 123.53L64.48 113.07L32.58 64.54L88.10 26.47L175.52 36.93L207.42 85.46" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M204.34 85.46L150.78 123.53L66.44 113.07L35.66 64.54L89.22 26.47L173.56 36.93L204.34 85.46" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M200.08 81.47L149.22 121.53L69.14 115.07L39.92 68.53L90.78 28.47L170.86 34.93L200.08 81.47" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M194.71 75.00L147.26 118.30L72.55 118.30L45.29 75.00L92.74 31.70L167.45 31.70L194.71 75.00" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M188.30 68.53L144.93 115.07L76.62 121.53L51.70 81.47L95.07 34.93L163.38 28.47L188.30 68.53" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M180.94 64.54L142.24 113.07L81.30 123.53L59.06 85.46L97.76 36.93L158.70 26.47L180.94 64.54" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M172.74 64.54L139.25 113.07L86.51 123.53L67.26 85.46L100.75 36.93L153.49 26.47L172.74 64.54" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<path d="M163.80 68.53L135.98 115.07L92.18 121.53L76.20 81.47L104.02 34.93L147.82 28.47L163.80 68.53" class="" stroke-width="0.7" opacity="0.55" pathLength="1"/>
-<circle cx="209.91" cy="75.00" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M209.91 75.00L86.51 123.53" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<circle cx="152.81" cy="118.30" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M152.81 118.30L67.26 85.46" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<circle cx="62.90" cy="118.30" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M62.90 118.30L100.75 36.93" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<circle cx="30.09" cy="75.00" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M30.09 75.00L153.49 26.47" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<circle cx="87.19" cy="31.70" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M87.19 31.70L172.74 64.54" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<circle cx="177.10" cy="31.70" r="2.5" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M177.10 31.70L139.25 113.07" class="" stroke-width="0.8" opacity="0.6" pathLength="1"/>
-<path d="M171.01 65.05L138.61 113.32L87.61 123.28L68.99 84.95L101.39 36.68L152.39 26.72L171.01 65.05" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
-<path d="M171.01 65.05L138.61 113.32L87.61 123.28L68.99 84.95L101.39 36.68L152.39 26.72L171.01 65.05" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
+<path d="M36,33 78,33" class="i" opacity="0.75" stroke-width="1.15"/><path d="M36,33 36,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M78,33 120,33" class="i" opacity="0.75" stroke-width="1.15"/><path d="M78,33 78,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M120,33 162,33" class="i" opacity="0.75" stroke-width="1.15"/><path d="M120,33 120,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M162,33 204,33" class="i" opacity="0.75" stroke-width="1.15"/><path d="M162,33 162,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M204,33 204,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M36,75 78,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M36,75 36,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M78,75 120,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M78,75 78,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M120,75 162,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M120,75 120,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M162,75 204,75" class="i" opacity="0.75" stroke-width="1.15"/><path d="M162,75 162,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M204,75 204,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M36,117 78,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M78,117 120,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M120,117 162,117" class="i" opacity="0.75" stroke-width="1.15"/><path d="M162,117 204,117" class="i" opacity="0.75" stroke-width="1.15"/><ellipse cx="36" cy="33" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="78" cy="33" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="120" cy="33" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="162" cy="33" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="204" cy="33" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="36" cy="75" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="78" cy="75" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="120" cy="75" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="162" cy="75" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="204" cy="75" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="36" cy="117" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="78" cy="117" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="120" cy="117" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="162" cy="117" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><ellipse cx="204" cy="117" rx="6" ry="6" class="f" opacity="0.86" stroke-width="0.8"/><path d="M36,33h0M78,33h0M120,33h0M162,33h0M204,33h0M36,75h0M78,75h0M120,75h0M162,75h0M204,75h0M36,117h0M78,117h0M120,117h0M162,117h0M204,117h0" class="i" stroke-width="5.6"/><ellipse cx="78" cy="75" rx="7" ry="7" class="g" opacity="0.8"/><circle cx="78" cy="75" r="4" class="g" stroke="none" fill="currentColor"/><ellipse cx="78" cy="75" rx="12" ry="12" class="g" stroke-width="1.2"/><g class="m0" opacity="0"><ellipse cx="162" cy="33" rx="12" ry="12" class="g" stroke-width="1.25"/><ellipse cx="162" cy="33" rx="7" ry="7" class="g" opacity="0.8"/><circle cx="162" cy="33" r="4" class="g" stroke="none" fill="currentColor"/></g><g class="m1" opacity="1"><ellipse cx="162" cy="75" rx="12" ry="12" class="g" stroke-width="1.25"/><ellipse cx="162" cy="75" rx="7" ry="7" class="g" opacity="0.8"/><circle cx="162" cy="75" r="4" class="g" stroke="none" fill="currentColor"/></g><g class="m2" opacity="0"><ellipse cx="162" cy="117" rx="12" ry="12" class="g" stroke-width="1.25"/><ellipse cx="162" cy="117" rx="7" ry="7" class="g" opacity="0.8"/><circle cx="162" cy="117" r="4" class="g" stroke="none" fill="currentColor"/></g>
 </g>
 </svg>

@@ -1,86 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
 <style><![CDATA[
-.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
-.glint { color:var(--metal) }
-.trace { color:var(--engrave) }
-:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
-@media(prefers-color-scheme:dark){
-  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
-}
-:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
-    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
-    transform-origin:120px 75px
-  }
-  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
-  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
-  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
-  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
-  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
-  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
-  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
-  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
-  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
-  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
-  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
-  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
-  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
 }
-@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
-@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
-@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
-@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
-@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
-@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
-@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
-@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
-@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
-@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
-@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
 ]]></style>
-<g id="cover"/><g id="play"/><g id="preview"/>
+<g id="cover"/><g id="preview"/><g id="play"/>
 <g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M15.00 20.00L15.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="15.00" cy="96.03" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M29.00 20.00L29.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="29.00" cy="112.45" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M43.00 20.00L43.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="43.00" cy="86.97" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M57.00 20.00L57.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="57.00" cy="30.53" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M71.00 20.00L71.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="71.00" cy="58.79" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M85.00 20.00L85.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="85.00" cy="103.00" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M99.00 20.00L99.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="99.00" cy="109.98" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M113.00 20.00L113.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="113.00" cy="77.97" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M127.00 20.00L127.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="127.00" cy="28.48" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M141.00 20.00L141.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="141.00" cy="66.91" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M155.00 20.00L155.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="155.00" cy="108.74" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M169.00 20.00L169.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="169.00" cy="105.78" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M183.00 20.00L183.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="183.00" cy="69.25" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M197.00 20.00L197.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="197.00" cy="28.36" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M211.00 20.00L211.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="211.00" cy="75.74" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M225.00 20.00L225.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
-<circle cx="225.00" cy="112.95" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
-<path d="M29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L29.00 112.45L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L29.00 112.45L43.00 86.97L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
-<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
-<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
+<path d="M23,30 25.31,33.68 27.63,37.21 29.94,40.56 32.25,43.72 34.56,46.67 36.88,49.39 39.19,51.87 41.5,54.1 43.81,56.06 46.13,57.76 48.44,59.2 50.75,60.36 53.06,61.28 55.38,61.94 57.69,62.37 60,62.59 62.31,62.62 64.63,62.47 66.94,62.18 69.25,61.78 71.56,61.28 73.88,60.73 76.19,60.15 78.5,59.58 80.81,59.03 83.13,58.55 85.44,58.14 87.75,57.85 90.06,57.68 92.38,57.65 94.69,57.77 97,58.06 99.31,58.51 101.63,59.14 103.94,59.92 106.25,60.87 108.56,61.96 110.88,63.18 113.19,64.51 115.5,65.93 117.81,67.42 120.13,68.96 122.44,70.51 124.75,72.05 127.06,73.55 129.38,74.99 131.69,76.34 134,77.57" class="i" opacity="0.75"/><circle cx="23" cy="30" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,45 25.31,47.89 27.63,50.67 29.94,53.31 32.25,55.8 34.56,58.11 36.88,60.23 39.19,62.14 41.5,63.82 43.81,65.28 46.13,66.49 48.44,67.46 50.75,68.19 53.06,68.69 55.38,68.97 57.69,69.03 60,68.9 62.31,68.59 64.63,68.13 66.94,67.54 69.25,66.85 71.56,66.09 73.88,65.29 76.19,64.47 78.5,63.67 80.81,62.91 83.13,62.22 85.44,61.62 87.75,61.14 90.06,60.79 92.38,60.6 94.69,60.57 97,60.71 99.31,61.02 101.63,61.51 103.94,62.18 106.25,63 108.56,63.98 110.88,65.09 113.19,66.32 115.5,67.65 117.81,69.05 120.13,70.5 122.44,71.97 124.75,73.43 127.06,74.86 129.38,76.23 131.69,77.51 134,78.68" class="i" opacity="0.75"/><circle cx="23" cy="45" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,60 25.31,62.1 27.63,64.13 29.94,66.06 32.25,67.88 34.56,69.56 36.88,71.07 39.19,72.41 41.5,73.55 43.81,74.49 46.13,75.22 48.44,75.73 50.75,76.03 53.06,76.11 55.38,75.99 57.69,75.69 60,75.2 62.31,74.56 64.63,73.79 66.94,72.9 69.25,71.93 71.56,70.9 73.88,69.84 76.19,68.79 78.5,67.75 80.81,66.78 83.13,65.88 85.44,65.09 87.75,64.43 90.06,63.91 92.38,63.55 94.69,63.37 97,63.36 99.31,63.53 101.63,63.89 103.94,64.43 106.25,65.14 108.56,66 110.88,67.01 113.19,68.14 115.5,69.37 117.81,70.68 120.13,72.04 122.44,73.43 124.75,74.81 127.06,76.17 129.38,77.47 131.69,78.69 134,79.8" class="i" opacity="0.75"/><circle cx="23" cy="60" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,75 25.31,76.31 27.63,77.59 29.94,78.81 32.25,79.96 34.56,81 36.88,81.91 39.19,82.67 41.5,83.28 43.81,83.7 46.13,83.94 48.44,83.99 50.75,83.86 53.06,83.53 55.38,83.02 57.69,82.34 60,81.51 62.31,80.54 64.63,79.45 66.94,78.26 69.25,77.01 71.56,75.71 73.88,74.4 76.19,73.1 78.5,71.84 80.81,70.65 83.13,69.55 85.44,68.57 87.75,67.72 90.06,67.03 92.38,66.51 94.69,66.16 97,66.01 99.31,66.05 101.63,66.27 103.94,66.68 106.25,67.27 108.56,68.02 110.88,68.92 113.19,69.95 115.5,71.09 117.81,72.31 120.13,73.58 122.44,74.89 124.75,76.2 127.06,77.48 129.38,78.71 131.69,79.86 134,80.91" class="i" opacity="0.75"/><circle cx="23" cy="75" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,90 25.31,90.52 27.63,91.05 29.94,91.56 32.25,92.04 34.56,92.44 36.88,92.75 39.19,92.94 41.5,93 43.81,92.91 46.13,92.67 48.44,92.26 50.75,91.69 53.06,90.95 55.38,90.05 57.69,89 60,87.81 62.31,86.51 64.63,85.1 66.94,83.62 69.25,82.08 71.56,80.52 73.88,78.96 76.19,77.42 78.5,75.93 80.81,74.52 83.13,73.22 85.44,72.04 87.75,71.01 90.06,70.15 92.38,69.46 94.69,68.96 97,68.66 99.31,68.56 101.63,68.65 103.94,68.93 106.25,69.4 108.56,70.04 110.88,70.84 113.19,71.76 115.5,72.8 117.81,73.93 120.13,75.12 122.44,76.35 124.75,77.58 127.06,78.79 129.38,79.95 131.69,81.04 134,82.03" class="i" opacity="0.75"/><circle cx="23" cy="90" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,105 25.31,104.73 27.63,104.51 29.94,104.31 32.25,104.11 34.56,103.88 36.88,103.58 39.19,103.21 41.5,102.73 43.81,102.13 46.13,101.4 48.44,100.53 50.75,99.52 53.06,98.36 55.38,97.07 57.69,95.65 60,94.12 62.31,92.48 64.63,90.76 66.94,88.98 69.25,87.16 71.56,85.33 73.88,83.51 76.19,81.73 78.5,80.02 80.81,78.4 83.13,76.89 85.44,75.52 87.75,74.31 90.06,73.27 92.38,72.41 94.69,71.76 97,71.31 99.31,71.07 101.63,71.03 103.94,71.19 106.25,71.54 108.56,72.06 110.88,72.75 113.19,73.58 115.5,74.52 117.81,75.56 120.13,76.67 122.44,77.81 124.75,78.97 127.06,80.1 129.38,81.2 131.69,82.22 134,83.14" class="i" opacity="0.75"/><circle cx="23" cy="105" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M23,120 25.31,118.94 27.63,117.97 29.94,117.06 32.25,116.19 34.56,115.32 36.88,114.42 39.19,113.47 41.5,112.45 43.81,111.34 46.13,110.12 48.44,108.79 50.75,107.35 53.06,105.78 55.38,104.1 57.69,102.31 60,100.42 62.31,98.45 64.63,96.42 66.94,94.34 69.25,92.24 71.56,90.14 73.88,88.07 76.19,86.05 78.5,84.11 80.81,82.27 83.13,80.56 85.44,78.99 87.75,77.6 90.06,76.38 92.38,75.37 94.69,74.56 97,73.96 99.31,73.58 101.63,73.41 103.94,73.44 106.25,73.67 108.56,74.09 110.88,74.67 113.19,75.39 115.5,76.24 117.81,77.19 120.13,78.21 122.44,79.27 124.75,80.35 127.06,81.41 129.38,82.44 131.69,83.39 134,84.26" class="i" opacity="0.75"/><circle cx="23" cy="120" r="2.4" class="i" stroke="none" fill="currentColor"/><path d="M134,18 134,131" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M134,80.91 135.71,81.59 137.42,82.19 139.13,82.71 140.83,83.15 142.54,83.51 144.25,83.77 145.96,83.93 147.67,84 149.38,83.97 151.08,83.84 152.79,83.62 154.5,83.3 156.21,82.9 157.92,82.41 159.63,81.83 161.33,81.19 163.04,80.47 164.75,79.7 166.46,78.88 168.17,78.01 169.88,77.12 171.58,76.19 173.29,75.26 175,74.32 176.71,73.39 178.42,72.48 180.13,71.6 181.83,70.75 183.54,69.95 185.25,69.2 186.96,68.52 188.67,67.9 190.38,67.37 192.08,66.91 193.79,66.54 195.5,66.27 197.21,66.09 198.92,66.01 200.63,66.02 202.33,66.13 204.04,66.34 205.75,66.64 207.46,67.03 209.17,67.51 210.88,68.07 212.58,68.7 214.29,69.41 216,70.17" class="i" stroke-width="1.5"/><path d="M134,74.91 135.71,75.59 137.42,76.19 139.13,76.71 140.83,77.15 142.54,77.51 144.25,77.77 145.96,77.93 147.67,78 149.38,77.97 151.08,77.84 152.79,77.62 154.5,77.3 156.21,76.9 157.92,76.41 159.63,75.83 161.33,75.19 163.04,74.47 164.75,73.7 166.46,72.88 168.17,72.01 169.88,71.12 171.58,70.19 173.29,69.26 175,68.32 176.71,67.39 178.42,66.48 180.13,65.6 181.83,64.75 183.54,63.95 185.25,63.2 186.96,62.52 188.67,61.9 190.38,61.37 192.08,60.91 193.79,60.54 195.5,60.27 197.21,60.09 198.92,60.01 200.63,60.02 202.33,60.13 204.04,60.34 205.75,60.64 207.46,61.03 209.17,61.51 210.88,62.07 212.58,62.7 214.29,63.41 216,64.17" class="f" opacity="0.75" stroke-width="0.8"/><path d="M134,86.91 135.71,87.59 137.42,88.19 139.13,88.71 140.83,89.15 142.54,89.51 144.25,89.77 145.96,89.93 147.67,90 149.38,89.97 151.08,89.84 152.79,89.62 154.5,89.3 156.21,88.9 157.92,88.41 159.63,87.83 161.33,87.19 163.04,86.47 164.75,85.7 166.46,84.88 168.17,84.01 169.88,83.12 171.58,82.19 173.29,81.26 175,80.32 176.71,79.39 178.42,78.48 180.13,77.6 181.83,76.75 183.54,75.95 185.25,75.2 186.96,74.52 188.67,73.9 190.38,73.37 192.08,72.91 193.79,72.54 195.5,72.27 197.21,72.09 198.92,72.01 200.63,72.02 202.33,72.13 204.04,72.34 205.75,72.64 207.46,73.03 209.17,73.51 210.88,74.07 212.58,74.7 214.29,75.41 216,76.17" class="f" opacity="0.75" stroke-width="0.8"/><g class="m0" stroke-dasharray="100 101"><path d="M23,75 25.31,76.31 27.63,77.59 29.94,78.81 32.25,79.96 34.56,81 36.88,81.91 39.19,82.67 41.5,83.28 43.81,83.7 46.13,83.94 48.44,83.99 50.75,83.86 53.06,83.53 55.38,83.02 57.69,82.34 60,81.51 62.31,80.54 64.63,79.45 66.94,78.26 69.25,77.01 71.56,75.71 73.88,74.4 76.19,73.1 78.5,71.84 80.81,70.65 83.13,69.55 85.44,68.57 87.75,67.72 90.06,67.03 92.38,66.51 94.69,66.16 97,66.01 99.31,66.05 101.63,66.27 103.94,66.68 106.25,67.27 108.56,68.02 110.88,68.92 113.19,69.95 115.5,71.09 117.81,72.31 120.13,73.58 122.44,74.89 124.75,76.2 127.06,77.48 129.38,78.71 131.69,79.86 134,80.91 134,80.91 135.71,81.59 137.42,82.19 139.13,82.71 140.83,83.15 142.54,83.51 144.25,83.77 145.96,83.93 147.67,84 149.38,83.97 151.08,83.84 152.79,83.62 154.5,83.3 156.21,82.9 157.92,82.41 159.63,81.83 161.33,81.19 163.04,80.47 164.75,79.7 166.46,78.88 168.17,78.01 169.88,77.12 171.58,76.19 173.29,75.26 175,74.32 176.71,73.39 178.42,72.48 180.13,71.6 181.83,70.75 183.54,69.95 185.25,69.2 186.96,68.52 188.67,67.9 190.38,67.37 192.08,66.91 193.79,66.54 195.5,66.27 197.21,66.09 198.92,66.01 200.63,66.02 202.33,66.13 204.04,66.34 205.75,66.64 207.46,67.03 209.17,67.51 210.88,68.07 212.58,68.7 214.29,69.41 216,70.17" class="g" stroke-width="2.1" pathLength="100"/></g><ellipse cx="134" cy="80.91" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="134" cy="80.91" r="3" class="g" stroke="none" fill="currentColor"/>
 </g>
 </svg>

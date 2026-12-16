@@ -1,0 +1,8 @@
+---
+interface Props { figure: string }
+const src = '/figures/' + Astro.props.figure + '.svg';
+---
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset={src} />
+  <img alt="" src={src + '?motion#play'} width="240" height="150" />
+</picture>

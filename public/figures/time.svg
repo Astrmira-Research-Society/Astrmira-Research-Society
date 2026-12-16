@@ -1,71 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
 <style><![CDATA[
-.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
-.glint { color:var(--metal) }
-.trace { color:var(--engrave) }
-:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
-@media(prefers-color-scheme:dark){
-  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
-}
-:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
-    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
-    transform-origin:120px 75px
-  }
-  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
-  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
-  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
-  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
-  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
-  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
-  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
-  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
-  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
-  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
-  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
-  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
-  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+@keyframes m0{0%{transform:translate(0px,0px)}2.5%{transform:translate(13.45px,-0.52px)}5%{transform:translate(26.58px,-2.06px)}7.5%{transform:translate(39.04px,-4.58px)}10%{transform:translate(50.55px,-8.02px)}12.5%{transform:translate(60.81px,-12.3px)}15%{transform:translate(69.58px,-17.31px)}17.5%{transform:translate(76.63px,-22.93px)}20%{transform:translate(81.79px,-29.02px)}22.5%{transform:translate(84.94px,-35.43px)}25%{transform:translate(86px,-42px)}27.5%{transform:translate(84.94px,-48.57px)}30%{transform:translate(81.79px,-54.98px)}32.5%{transform:translate(76.63px,-61.07px)}35%{transform:translate(69.58px,-66.69px)}37.5%{transform:translate(60.81px,-71.7px)}40%{transform:translate(50.55px,-75.98px)}42.5%{transform:translate(39.04px,-79.42px)}45%{transform:translate(26.58px,-81.94px)}47.5%{transform:translate(13.45px,-83.48px)}50%{transform:translate(0px,-84px)}52.5%{transform:translate(-13.45px,-83.48px)}55%{transform:translate(-26.58px,-81.94px)}57.5%{transform:translate(-39.04px,-79.42px)}60%{transform:translate(-50.55px,-75.98px)}62.5%{transform:translate(-60.81px,-71.7px)}65%{transform:translate(-69.58px,-66.69px)}67.5%{transform:translate(-76.63px,-61.07px)}70%{transform:translate(-81.79px,-54.98px)}72.5%{transform:translate(-84.94px,-48.57px)}75%{transform:translate(-86px,-42px)}77.5%{transform:translate(-84.94px,-35.43px)}80%{transform:translate(-81.79px,-29.02px)}82.5%{transform:translate(-76.63px,-22.93px)}85%{transform:translate(-69.58px,-17.31px)}87.5%{transform:translate(-60.81px,-12.3px)}90%{transform:translate(-50.55px,-8.02px)}92.5%{transform:translate(-39.04px,-4.58px)}95%{transform:translate(-26.58px,-2.06px)}97.5%{transform:translate(-13.45px,-0.52px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m0{animation:m0 7s linear 0s infinite}
+@keyframes m1{0%{transform:translate(0px,0px)}2.5%{transform:translate(13.45px,0.52px)}5%{transform:translate(26.58px,2.06px)}7.5%{transform:translate(39.04px,4.58px)}10%{transform:translate(50.55px,8.02px)}12.5%{transform:translate(60.81px,12.3px)}15%{transform:translate(69.58px,17.31px)}17.5%{transform:translate(76.63px,22.93px)}20%{transform:translate(81.79px,29.02px)}22.5%{transform:translate(84.94px,35.43px)}25%{transform:translate(86px,42px)}27.5%{transform:translate(84.94px,48.57px)}30%{transform:translate(81.79px,54.98px)}32.5%{transform:translate(76.63px,61.07px)}35%{transform:translate(69.58px,66.69px)}37.5%{transform:translate(60.81px,71.7px)}40%{transform:translate(50.55px,75.98px)}42.5%{transform:translate(39.04px,79.42px)}45%{transform:translate(26.58px,81.94px)}47.5%{transform:translate(13.45px,83.48px)}50%{transform:translate(0px,84px)}52.5%{transform:translate(-13.45px,83.48px)}55%{transform:translate(-26.58px,81.94px)}57.5%{transform:translate(-39.04px,79.42px)}60%{transform:translate(-50.55px,75.98px)}62.5%{transform:translate(-60.81px,71.7px)}65%{transform:translate(-69.58px,66.69px)}67.5%{transform:translate(-76.63px,61.07px)}70%{transform:translate(-81.79px,54.98px)}72.5%{transform:translate(-84.94px,48.57px)}75%{transform:translate(-86px,42px)}77.5%{transform:translate(-84.94px,35.43px)}80%{transform:translate(-81.79px,29.02px)}82.5%{transform:translate(-76.63px,22.93px)}85%{transform:translate(-69.58px,17.31px)}87.5%{transform:translate(-60.81px,12.3px)}90%{transform:translate(-50.55px,8.02px)}92.5%{transform:translate(-39.04px,4.58px)}95%{transform:translate(-26.58px,2.06px)}97.5%{transform:translate(-13.45px,0.52px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m1{animation:m1 7s linear 0s infinite}
+@keyframes m2{0%{transform:scaleY(1)}2.5%{transform:scaleY(0.988)}5%{transform:scaleY(0.951)}7.5%{transform:scaleY(0.891)}10%{transform:scaleY(0.809)}12.5%{transform:scaleY(0.707)}15%{transform:scaleY(0.588)}17.5%{transform:scaleY(0.454)}20%{transform:scaleY(0.309)}22.5%{transform:scaleY(0.156)}25%{transform:scaleY(0)}27.5%{transform:scaleY(0.156)}30%{transform:scaleY(0.309)}32.5%{transform:scaleY(0.454)}35%{transform:scaleY(0.588)}37.5%{transform:scaleY(0.707)}40%{transform:scaleY(0.809)}42.5%{transform:scaleY(0.891)}45%{transform:scaleY(0.951)}47.5%{transform:scaleY(0.988)}50%{transform:scaleY(1)}52.5%{transform:scaleY(0.988)}55%{transform:scaleY(0.951)}57.5%{transform:scaleY(0.891)}60%{transform:scaleY(0.809)}62.5%{transform:scaleY(0.707)}65%{transform:scaleY(0.588)}67.5%{transform:scaleY(0.454)}70%{transform:scaleY(0.309)}72.5%{transform:scaleY(0.156)}75%{transform:scaleY(0)}77.5%{transform:scaleY(0.156)}80%{transform:scaleY(0.309)}82.5%{transform:scaleY(0.454)}85%{transform:scaleY(0.588)}87.5%{transform:scaleY(0.707)}90%{transform:scaleY(0.809)}92.5%{transform:scaleY(0.891)}95%{transform:scaleY(0.951)}97.5%{transform:scaleY(0.988)}100%{transform:scaleY(1)}}
+:is(#preview,#play):target~.plate .m2{animation:m2 7s linear 0s infinite}
+@keyframes m3{0%{transform:translate(0px,0px)}2.5%{transform:translate(13.45px,0px)}5%{transform:translate(26.58px,0px)}7.5%{transform:translate(39.04px,0px)}10%{transform:translate(50.55px,0px)}12.5%{transform:translate(60.81px,0px)}15%{transform:translate(69.58px,0px)}17.5%{transform:translate(76.63px,0px)}20%{transform:translate(81.79px,0px)}22.5%{transform:translate(84.94px,0px)}25%{transform:translate(86px,0px)}27.5%{transform:translate(84.94px,0px)}30%{transform:translate(81.79px,0px)}32.5%{transform:translate(76.63px,0px)}35%{transform:translate(69.58px,0px)}37.5%{transform:translate(60.81px,0px)}40%{transform:translate(50.55px,0px)}42.5%{transform:translate(39.04px,0px)}45%{transform:translate(26.58px,0px)}47.5%{transform:translate(13.45px,0px)}50%{transform:translate(0px,0px)}52.5%{transform:translate(-13.45px,0px)}55%{transform:translate(-26.58px,0px)}57.5%{transform:translate(-39.04px,0px)}60%{transform:translate(-50.55px,0px)}62.5%{transform:translate(-60.81px,0px)}65%{transform:translate(-69.58px,0px)}67.5%{transform:translate(-76.63px,0px)}70%{transform:translate(-81.79px,0px)}72.5%{transform:translate(-84.94px,0px)}75%{transform:translate(-86px,0px)}77.5%{transform:translate(-84.94px,0px)}80%{transform:translate(-81.79px,0px)}82.5%{transform:translate(-76.63px,0px)}85%{transform:translate(-69.58px,0px)}87.5%{transform:translate(-60.81px,0px)}90%{transform:translate(-50.55px,0px)}92.5%{transform:translate(-39.04px,0px)}95%{transform:translate(-26.58px,0px)}97.5%{transform:translate(-13.45px,0px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m3{animation:m3 7s linear 0s infinite}
 }
-@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
-@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
-@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
-@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
-@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
-@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
-@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
-@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
-@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
-@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
-@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
 ]]></style>
-<g id="cover"/><g id="play"/><g id="preview"/>
+<g id="cover"/><g id="preview"/><g id="play"/>
 <g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M10 75H230M120 6V144" class="" stroke-width="0.65" opacity="0.56" pathLength="1"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-29.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-26 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-22.75 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-19.5 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-16.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-13 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-9.75 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-6.5 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(-3.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(0 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(3.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(6.5 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(9.75 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(13 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(16.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(19.5 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(22.75 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(26 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" stroke-width=".72" opacity=".55" transform="rotate(29.25 120 75)"/>
-<ellipse cx="120" cy="75" rx="90" ry="39" class="glint" stroke-width="1.45"/>
-<g class="timemark">
-<path d="M120 36V114M115 42L120 36L125 42M115 108L120 114L125 108" class="glint" stroke-width="1.2" opacity="1" pathLength="1"/>
-<circle cx="120" cy="36" r="3.4" stroke="none" fill="currentColor" opacity="1" class="glint"/>
-<circle cx="120" cy="114" r="3.4" stroke="none" fill="currentColor" opacity="1" class="glint"/>
-</g>
+<path d="M18,75 222,75" class="f" opacity="0.65" stroke-width="0.9"/><path d="M120,13 120,137" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><ellipse cx="120" cy="75" rx="86" ry="12" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="17" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="22" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="27" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="32" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="37" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="42" class="f" opacity="0.58" stroke-width="0.78"/><ellipse cx="120" cy="75" rx="86" ry="42" class="i" stroke-width="1.4"/><g class="m0" ><circle cx="120" cy="117" r="3.6" class="g" stroke="none" fill="currentColor"/></g><g class="m1" ><circle cx="120" cy="33" r="3.6" class="g" stroke="none" fill="currentColor"/></g><g class="m3" ><circle cx="120" cy="75" r="2.6" class="i" stroke="none" fill="currentColor"/><g class="m2" style="transform-origin:0 75px"><path d="M120,33 120,117" class="g" stroke-width="1.5"/></g></g>
 </g>
 </svg>

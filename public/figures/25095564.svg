@@ -1,65 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
 <style><![CDATA[
-.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
-.glint { color:var(--metal) }
-.trace { color:var(--engrave) }
-:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
-@media(prefers-color-scheme:dark){
-  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
-}
-:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
-    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
-    transform-origin:120px 75px
-  }
-  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
-  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
-  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
-  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
-  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
-  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
-  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
-  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
-  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
-  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
-  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
-  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
-  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+@keyframes m0{0%{opacity:1}11.11%{opacity:1}22.22%{opacity:0}33.33%{opacity:0}44.44%{opacity:0}55.56%{opacity:0}66.67%{opacity:0}77.78%{opacity:0}88.89%{opacity:1}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m0{animation:m0 7.5s ease-in-out 0s infinite}
+@keyframes m1{0%{opacity:1}11.11%{opacity:1}22.22%{opacity:0}33.33%{opacity:0}44.44%{opacity:0}55.56%{opacity:0}66.67%{opacity:0}77.78%{opacity:0}88.89%{opacity:1}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m1{animation:m1 7.5s ease-in-out -2.5s infinite}
+@keyframes m2{0%{opacity:1}11.11%{opacity:1}22.22%{opacity:0}33.33%{opacity:0}44.44%{opacity:0}55.56%{opacity:0}66.67%{opacity:0}77.78%{opacity:0}88.89%{opacity:1}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m2{animation:m2 7.5s ease-in-out -5s infinite}
 }
-@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
-@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
-@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
-@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
-@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
-@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
-@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
-@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
-@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
-@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
-@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
 ]]></style>
-<g id="cover"/><g id="play"/><g id="preview"/>
+<g id="cover"/><g id="preview"/><g id="play"/>
 <g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
-<path d="M20.00 22.00h133.3357466712301v100h-133.3357466712301Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M23.00 25.13h131.58154815601742v97.3h-131.58154815601742Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M26.00 28.25h129.42815813780032v94.6h-129.42815813780032Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M29.00 31.38h126.90917954759323v91.9h-126.90917954759323Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M32.00 34.50h124.06392020380204v89.2h-124.06392020380204Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M35.00 37.63h120.93677942686504v86.5h-120.93677942686504Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M38.00 40.75h117.57655520270701v83.8h-117.57655520270701Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M41.00 43.88h114.03568270648987v81.1h-114.03568270648987Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M44.00 47.00h110.3694160692416v78.4h-110.3694160692416Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M47.00 50.13h106.63496615562185v75.7h-106.63496615562185Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M50.00 53.25h102.89060780751355v73h-102.89060780751355Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M53.00 56.38h99.19477048460585v70.3h-99.19477048460585Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M56.00 59.50h95.60512649221796v67.6h-95.60512649221796Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M59.00 62.63h92.17769102426357v64.9h-92.17769102426357Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M62.00 65.75h88.96594806488461v62.199999999999996h-88.96594806488461Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M65.00 68.88h86.020015788767v59.5h-86.020015788767Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
-<path d="M46 41H205V119H46Z" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
-<path d="M46 41H205V119H46Z" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
-<circle cx="46" cy="41" r="3" stroke="none" fill="currentColor" opacity="1" class="glint"/>
-<circle cx="205" cy="119" r="3" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M22,19 22,131M36,19 36,131M50,19 50,131M64,19 64,131M78,19 78,131M92,19 92,131M106,19 106,131M120,19 120,131M134,19 134,131M148,19 148,131M162,19 162,131M176,19 176,131M190,19 190,131M204,19 204,131M218,19 218,131M22,19 218,19M22,33 218,33M22,47 218,47M22,61 218,61M22,75 218,75M22,89 218,89M22,103 218,103M22,117 218,117M22,131 218,131" class="f" opacity="0.4" stroke-width="0.7"/><path d="M50,47 176,47 176,103 50,103Z" class="i" opacity="0.6" stroke-width="0.95"/><g class="m0" opacity="1"><path d="M50,47 176,47 176,103 50,103Z" class="g" opacity="0.12" fill="currentColor" stroke="none"/><path d="M50,47 176,47 176,103 50,103Z" class="g" stroke-width="1.9"/><path d="M50,47h0M176,103h0" class="g" stroke-width="6"/></g><path d="M78,33 162,33 162,117 78,117Z" class="i" opacity="0.6" stroke-width="0.95"/><g class="m1" opacity="0"><path d="M78,33 162,33 162,117 78,117Z" class="g" opacity="0.12" fill="currentColor" stroke="none"/><path d="M78,33 162,33 162,117 78,117Z" class="g" stroke-width="1.9"/><path d="M78,33h0M162,117h0" class="g" stroke-width="6"/></g><path d="M36,47 204,47 204,89 36,89Z" class="i" opacity="0.6" stroke-width="0.95"/><g class="m2" opacity="0"><path d="M36,47 204,47 204,89 36,89Z" class="g" opacity="0.12" fill="currentColor" stroke="none"/><path d="M36,47 204,47 204,89 36,89Z" class="g" stroke-width="1.9"/><path d="M36,47h0M204,89h0" class="g" stroke-width="6"/></g>
 </g>
 </svg>

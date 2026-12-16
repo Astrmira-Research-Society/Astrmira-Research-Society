@@ -1,91 +1,69 @@
 {
   "24263064": {
-    "topic": "systems",
-    "plate": "cut"
+    "topic": "systems"
   },
   "24263537": {
-    "topic": "recovery",
-    "plate": "cut"
+    "topic": "recovery"
   },
   "24264350": {
-    "topic": "logic",
-    "plate": "signal"
+    "topic": "logic"
   },
   "24264578": {
-    "topic": "recovery",
-    "plate": "wave"
+    "topic": "recovery"
   },
   "24264760": {
-    "topic": "regret",
-    "plate": "box"
+    "topic": "regret"
   },
   "25094585": {
-    "topic": "regret",
-    "plate": "box"
+    "topic": "regret"
   },
   "25094848": {
-    "topic": "systems",
-    "plate": "pairs"
+    "topic": "systems"
   },
   "25094920": {
-    "topic": "regret",
-    "plate": "cut"
+    "topic": "regret"
   },
   "25095057": {
-    "topic": "recovery",
-    "plate": "wave"
+    "topic": "recovery"
   },
   "25095128": {
-    "topic": "recovery",
-    "plate": "wave"
+    "topic": "recovery"
   },
   "25095184": {
-    "topic": "recovery",
-    "plate": "wave"
+    "topic": "recovery"
   },
   "25095290": {
-    "topic": "regret",
-    "plate": "box"
+    "topic": "regret"
   },
   "25095336": {
-    "topic": "logic",
-    "plate": "signal"
+    "topic": "logic"
   },
   "25095431": {
-    "topic": "recovery",
-    "plate": "cut"
+    "topic": "recovery"
   },
   "25095456": {
-    "topic": "systems",
-    "plate": "signal"
+    "topic": "systems"
   },
   "25095500": {
-    "topic": "recovery",
-    "plate": "poly"
+    "topic": "recovery"
   },
   "25095540": {
-    "topic": "recovery",
-    "plate": "poly"
+    "topic": "recovery"
   },
   "25095564": {
-    "topic": "regret",
-    "plate": "box"
+    "topic": "regret"
   },
   "25095593": {
-    "topic": "regret",
-    "plate": "poly"
+    "topic": "regret"
   },
   "25095618": {
-    "topic": "systems",
-    "plate": "signal"
+    "topic": "systems"
   },
   "25156008": {
-    "topic": "ising",
-    "plate": "zero"
+    "topic": "ising"
   },
   "25156092": {
-    "topic": "ising",
-    "plate": "zero"
+    "topic": "ising"
   },
   "25156159": {
     "topic": "ising",
@@ -96,20 +74,16 @@
     ]
   },
   "25156188": {
-    "topic": "ising",
-    "plate": "network"
+    "topic": "ising"
   },
   "25156221": {
-    "topic": "ising",
-    "plate": "pairs"
+    "topic": "ising"
   },
   "25162227": {
-    "topic": "geometry",
-    "plate": "poly"
+    "topic": "geometry"
   },
   "25162252": {
-    "topic": "geometry",
-    "plate": "cut"
+    "topic": "geometry"
   },
   "25162256": {
     "topic": "geometry",
@@ -120,20 +94,16 @@
     ]
   },
   "25162261": {
-    "topic": "geometry",
-    "plate": "wave"
+    "topic": "geometry"
   },
   "25202792": {
-    "topic": "logic",
-    "plate": "pairs"
+    "topic": "logic"
   },
   "25203113": {
-    "topic": "logic",
-    "plate": "signal"
+    "topic": "logic"
   },
   "25203182": {
-    "topic": "logic",
-    "plate": "fractal"
+    "topic": "logic"
   },
   "25203245": {
     "topic": "logic",
@@ -160,8 +130,7 @@
     ]
   },
   "25203395": {
-    "topic": "motion",
-    "plate": "wave"
+    "topic": "motion"
   },
   "25203424": {
     "topic": "motion",
@@ -172,103 +141,78 @@
     ]
   },
   "25235851": {
-    "topic": "orders",
-    "plate": "cycle"
+    "topic": "orders"
   },
   "25235967": {
-    "topic": "fourier",
-    "plate": "zero"
+    "topic": "fourier"
   },
   "25235987": {
-    "topic": "fourier",
-    "plate": "torus"
+    "topic": "fourier"
   },
   "25236092": {
-    "topic": "fourier",
-    "plate": "wave"
+    "topic": "fourier"
   },
   "25236228": {
-    "topic": "motion",
-    "plate": "wave"
+    "topic": "motion"
   },
   "25236253": {
-    "topic": "fourier",
-    "plate": "wave"
+    "topic": "fourier"
   },
   "25236351": {
-    "topic": "motion",
-    "plate": "signal"
+    "topic": "motion"
   },
   "25242533": {
-    "topic": "geometry",
-    "plate": "cut"
+    "topic": "geometry"
   },
   "25269660": {
-    "topic": "ising",
-    "plate": "zero"
+    "topic": "ising"
   },
   "25269854": {
-    "topic": "ising",
-    "plate": "network"
+    "topic": "ising"
   },
   "25269881": {
-    "topic": "ising",
-    "plate": "pairs"
+    "topic": "ising"
   },
   "25270017": {
-    "topic": "ising",
-    "plate": "lift"
+    "topic": "ising"
   },
   "25270058": {
-    "topic": "ising",
-    "plate": "zero"
+    "topic": "ising"
   },
   "25275109": {
-    "topic": "motion",
-    "plate": "signal"
+    "topic": "motion"
   },
   "25275233": {
-    "topic": "orders",
-    "plate": "turn"
+    "topic": "orders"
   },
   "25275260": {
-    "topic": "orders",
-    "plate": "cycle"
+    "topic": "orders"
   },
   "25275281": {
-    "topic": "orders",
-    "plate": "cycle"
+    "topic": "orders"
   },
   "25275316": {
-    "topic": "orders",
-    "plate": "cut"
+    "topic": "orders"
   },
   "25275332": {
-    "topic": "motion",
-    "plate": "branch"
+    "topic": "motion"
   },
   "2612-11517": {
-    "topic": "systems",
-    "plate": "network"
+    "topic": "systems"
   },
   "2611-22159": {
-    "topic": "systems",
-    "plate": "network"
+    "topic": "systems"
   },
   "rs-11536138": {
-    "topic": "quant",
-    "plate": "network"
+    "topic": "quant"
   },
   "2610-22771": {
-    "topic": "quant",
-    "plate": "signal"
+    "topic": "quant"
   },
   "2609-09867": {
-    "topic": "quant",
-    "plate": "pairs"
+    "topic": "quant"
   },
   "2609-09854": {
-    "topic": "quant",
-    "plate": "network"
+    "topic": "quant"
   }
 }

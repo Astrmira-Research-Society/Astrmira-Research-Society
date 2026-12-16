@@ -4,15 +4,14 @@
 
 ## 书库
 
-[Binding.astro](../src/components/Binding.astro) 让所有研究使用同一套封面、书脊、封板、扉页和书芯。[library.css](../src/styles/library.css) 控制装帧和翻页。打开一本书后可以点击内页左上角的导读，或从右上角访问原文。再次点击或按 Esc 合上。
+[Binding.astro](../src/components/Binding.astro) 让所有研究使用同一套封面、书脊、封板、扉页和书芯。[library.css](../src/styles/library.css) 控制装帧和翻页。翻开后点击内页插图或标题查看论文详情，右下角进入全文或原文。再次点击封面或按 Esc 合上。
 
-每篇研究只需一份原理示意图。现有六份由 [figures.cjs](figures.cjs) 绘制，运行 `node design/figures.cjs` 可重新生成。图示帮助说明概念，文库记录中保留预印本原始题名、版本 DOI 和完整署名。
+每篇论文共用一份 SVG 作为封面图、内页和详情页插图。[plates](plates) 按专题存放绘图函数，以论文 ID 为键。[collection.cjs](collection.cjs) 提供几何图元和动画，运行 `node design/figures.cjs` 可重新生成图稿。静帧保留完整的图意，动画演示一个变化。图中的示例点和曲线用于说明原理。
 
-若添加独立的插图，在 [public/figures](../public/figures) 下放置自有的 SVG 文件，推荐画幅 240 × 150。在研究资料中填写不带扩展名的 `figure`，省略时使用通用图。也可以直接使用不含动画的 SVG。
+也可以在 [public/figures](../public/figures) 下直接放一份独立的 SVG，推荐画幅 240 × 150。文件名默认为论文 ID，另取文件名时在 [covers.json](../src/data/covers.json) 中填写不带扩展名的 `figure`。
 
 - 默认状态用于浅色纸面。书封使用 `#cover` 标识。图中的 `prefers-color-scheme` 跟随页面设定的 `color-scheme`，在浅色书封上用深色线条，在暗色书封上用浅色线条。
 - 书封悬停使用 `?hover#preview`，沿用封面配色。翻开书和阅读详情时使用 `?motion#play`，动画在图中自行循环。查询参数让浏览器能区分静帧和动画资源。使用系统减少动态效果时显示静帧。
-- 研究资料的 `brief` 是内页短导读，`question` 和 `findings` 构成独立的研究页面。上传前请核对原文和图示的适用范围。
 
 ## 视觉素材
 

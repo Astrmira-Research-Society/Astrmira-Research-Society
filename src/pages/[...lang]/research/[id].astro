@@ -4,6 +4,7 @@ import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
+import PaperFigure from '../../../components/PaperFigure.astro';
 import Works from '../../../components/Works.astro';
 import Icon from '../../../components/Icon.astro';
 import '../../../styles/study.css';
@@ -40,10 +41,7 @@ const cites=citations(p);
     <div class="split detail-body">
       <aside>
         <div class="detail-plate" style={'--study: study-'+p.id}>
-          <picture>
-            <source media="(prefers-reduced-motion: reduce)" srcset={'/figures/'+p.figure+'.svg'} />
-            <img alt="" src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />
-          </picture>
+          <PaperFigure figure={p.figure} />
         </div>
         <div class="legend">{t.fields[p.field]}</div>
         <div class="date">{p.venue || t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
