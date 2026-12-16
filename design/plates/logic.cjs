@@ -22,11 +22,66 @@ const {
   axis,
   target,
   move,
+  fade,
   scaleY,
   draw,
 } = require('../collection.cjs');
 
 module.exports = {
+  // (001,0), (10,0), (001,110001) concatenate to 00110001 on both
+  // lines. The unmatched suffix grows, then disappears on the last tile.
+  25297734() {
+    const words = ['00110001', '00110001'];
+    const bounds = [
+      [0, 3, 5, 8],
+      [0, 1, 2, 8],
+    ];
+    const lengths = [
+      [3, 1],
+      [5, 2],
+      [8, 8],
+    ];
+    const x = (i) => 24 + 24 * i;
+    const row = (i, count) => {
+      const y = i ? 103 : 47;
+      return (
+        each(bounds[i].slice(0, count), (j, k) =>
+          box(x(j) + 1, y - 16, 24 * (bounds[i][k + 1] - j) - 2, 32, gold, 1.55),
+        ) + many(bounds[i][count], (j) => dot([x(j + 0.5), y], words[i][j] === '1' ? 3.8 : 1.85, gold))
+      );
+    };
+    return (
+      many(8, (j) => guide([x(j + 0.5), 63], [x(j + 0.5), 87])) +
+      many(2, (i) =>
+        each([...words[i]], (v, j) => {
+          const p = [x(j + 0.5), i ? 103 : 47];
+          return v === '1' ? dot(p, 3.8) : ring(p, 3.7, ink, 1.3);
+        }),
+      ) +
+      each(lengths, ([top, bottom], k) =>
+        fade(
+          row(0, k + 1) +
+            row(1, k + 1) +
+            (top === bottom
+              ? line([x(top), 63], [x(top), 87], gold, 1.8)
+              : poly(
+                  [
+                    [x(bottom), 87],
+                    [x(bottom), 75],
+                    [x(top), 75],
+                    [x(top), 63],
+                  ],
+                  gold,
+                  1.6,
+                )),
+          [1, 1, 0, 0, 0, 0, 0, 0, 1, 1],
+          6.6,
+          -2.2 * ((3 - k) % 3),
+          k === 2 ? 1 : 0,
+        ),
+      )
+    );
+  },
   // Different histories with an identical three-bit suffix.
   25203293() {
     const pts = [

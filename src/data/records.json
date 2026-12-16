@@ -1,5 +1,376 @@
 [
   {
+    "id": "25298006",
+    "date": "2026-12-16",
+    "original": "How Few Perfect Matchings Can a Regular Bipartite Graph Have?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25298006",
+    "family": "10.5281/zenodo.25298005",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25298006",
+    "license": "cc-by-4.0",
+    "abstract": "A cubic bipartite graph on n+n vertices has at least (4/3)^n perfect matchings by Schrijver's theorem. We show that the minimum has order (4/3)^n √(n/log n). More generally the correction to the exponential bound for every d ≥ 3 has order √(n/(1+log_{d−1} n)), with absolute comparison constants. The lower bound follows from a weighted inequality for fractional perfect matchings whose entries stay below 1/2 by a fixed margin. We integrate an entropy gain forced by near-returns of alternating paths. For the upper bound we estimate first and second moments after conditioning a regular configuration to avoid short cycles.",
+    "keywords": [
+      "perfect matchings",
+      "regular bipartite graphs",
+      "permanent inequalities",
+      "Bethe entropy",
+      "high-girth graphs"
+    ],
+    "versions": [
+      {
+        "title": "How Few Perfect Matchings Can a Regular Bipartite Graph Have?",
+        "doi": "10.5281/zenodo.25298006",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25298006"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "minimum-perfect-matchings-source.zip",
+        "url": "https://zenodo.org/records/25298006/files/minimum-perfect-matchings-source.zip"
+      },
+      {
+        "name": "minimum-perfect-matchings-checks.zip",
+        "url": "https://zenodo.org/records/25298006/files/minimum-perfect-matchings-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 20,
+    "html": true
+  },
+  {
+    "id": "25297997",
+    "date": "2026-12-16",
+    "original": "The Cost of a Spectral Peak in Dissipation and States",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25297997",
+    "family": "10.5281/zenodo.25297996",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25297997",
+    "license": "cc-by-4.0",
+    "abstract": "For a stationary Markov jump process, how large a power spectrum can one bounded signal produce at a specified frequency? With all states even under time reversal, |f| ≤ 1, and entropy production rate σ, we prove that the supremum of ω S(ω)/2 at fixed s = σ/ω is 1/2 + 4s/π². This gives the sharp intercept in Goel's conjecture. For every fixed s > 0, restricting the process to at most N states lowers the supremum by (9/4)^(1/3) s N^(−2/3)(1+o(1)). We identify the crossover as the optimal active fraction reaches one and determine the leading peak at arbitrarily large costs. A planar contraction certificate controls dissipation. Its slack distinguishes the cost of occupying the active states from that of driving current around them.",
+    "keywords": [
+      "stochastic thermodynamics",
+      "entropy production",
+      "Markov jump processes",
+      "power spectral density",
+      "stochastic clocks"
+    ],
+    "versions": [
+      {
+        "title": "The Cost of a Spectral Peak in Dissipation and States",
+        "doi": "10.5281/zenodo.25297997",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297997"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "spectral-peak-cost-source.zip",
+        "url": "https://zenodo.org/records/25297997/files/spectral-peak-cost-source.zip"
+      },
+      {
+        "name": "spectral-peak-cost-checks.zip",
+        "url": "https://zenodo.org/records/25297997/files/spectral-peak-cost-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25297946",
+    "date": "2026-12-16",
+    "original": "The Two Exceptions to the Godsil–McKay Conjecture on Latin Rectangles",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25297946",
+    "family": "10.5281/zenodo.25297945",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25297946",
+    "license": "cc-by-4.0",
+    "abstract": "Which Latin rectangles admit the largest number of choices for the next row? When the width is a multiple of the height, Godsil and McKay proposed a disjoint-block pattern. Two exceptions were known. We prove the corrected conjecture of McKay and Wanless. The exceptions are exactly the rectangles of dimensions 2 × 6 and 3 × 9. For both remaining block counts, three and four, we obtain explicit lower bounds on the loss in terms of the number of missing four-cycles in the forbidden board. The computer-assisted proof combines moment comparisons for path trees, signed integration of rook polynomials and rational certificates.",
+    "keywords": [
+      "Latin rectangles",
+      "permanents",
+      "matching polynomials",
+      "extremal combinatorics",
+      "computer-assisted proof"
+    ],
+    "versions": [
+      {
+        "title": "The Two Exceptions to the Godsil–McKay Conjecture on Latin Rectangles",
+        "doi": "10.5281/zenodo.25297946",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297946"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "latin-rectangle-extensions-source.zip",
+        "url": "https://zenodo.org/records/25297946/files/latin-rectangle-extensions-source.zip"
+      },
+      {
+        "name": "latin-rectangle-extensions-checks.zip",
+        "url": "https://zenodo.org/records/25297946/files/latin-rectangle-extensions-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 13,
+    "html": true
+  },
+  {
+    "id": "25297919",
+    "date": "2026-12-16",
+    "original": "The Birthday Paradox for Nonbacktracking Walks",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25297919",
+    "family": "10.5281/zenodo.25297918",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25297919",
+    "license": "cc-by-4.0",
+    "abstract": "On a simple graph with n vertices and minimum degree at least three, a nonbacktracking walk of k steps avoids its past with probability at most exp(−ck²/n) for k ≥ C log³ n. The constants are absolute and the first directed edge is arbitrary. This gives the birthday bound conjectured by Alon and Peres and an O(√n) bound on the expected first repetition time. On regular graphs we determine the sharp worst-case exponent. For log n = o(k) and k = o(n) its coefficient is (d−2)/(2d), attained asymptotically even on simple bipartite graphs when d = o(n) and n is even. The proof partitions vertices by conditional occupation per incident edge and counts returns by joining two short excursions.",
+    "keywords": [
+      "nonbacktracking random walks",
+      "birthday paradox",
+      "self-intersection time",
+      "regular graphs",
+      "entropy"
+    ],
+    "versions": [
+      {
+        "title": "The Birthday Paradox for Nonbacktracking Walks",
+        "doi": "10.5281/zenodo.25297919",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297919"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "nonbacktracking-birthday-source.zip",
+        "url": "https://zenodo.org/records/25297919/files/nonbacktracking-birthday-source.zip"
+      },
+      {
+        "name": "nonbacktracking-birthday-checks.zip",
+        "url": "https://zenodo.org/records/25297919/files/nonbacktracking-birthday-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.24295064"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25297877",
+    "date": "2026-12-16",
+    "original": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25297877",
+    "family": "10.5281/zenodo.25297876",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25297877",
+    "license": "cc-by-4.0",
+    "abstract": "There is an absolute ε > 0 such that for all positive integers a,b,c,d with a+b=c+d and {a,b} ≠ {c,d}, every sufficiently large N admits a set of at least N^(1/2+ε) integers in [1,N] on which ax+by=cz+dw forces x=y=z=w. We obtain ε = 8 × 10⁻¹² by a computer-assisted proof. The exponent is uniform in the coefficients. The threshold for N may depend on them. At primes that erase one or two variables we recover the missing digits at later positions. The remaining divisibilities form a graph on four vertices. A spacing argument reduces the graph to five finite lists, where three obstructions to the convex construction admit explicit five-digit certificates.",
+    "keywords": [
+      "additive combinatorics",
+      "invariant equations",
+      "solution-free sets",
+      "combinatorial degenerations",
+      "lattice geometry"
+    ],
+    "versions": [
+      {
+        "title": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
+        "doi": "10.5281/zenodo.25297877",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297877"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "invariant-four-square-root-source.zip",
+        "url": "https://zenodo.org/records/25297877/files/invariant-four-square-root-source.zip"
+      },
+      {
+        "name": "invariant-four-square-root-checks.zip",
+        "url": "https://zenodo.org/records/25297877/files/invariant-four-square-root-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ITCS.2022.48"
+      }
+    ],
+    "pages": 45,
+    "html": true
+  },
+  {
+    "id": "25297734",
+    "date": "2026-12-16",
+    "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25297734",
+    "family": "10.5281/zenodo.25297733",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25297734",
+    "license": "cc-by-4.0",
+    "abstract": "We prove that the Post correspondence problem is undecidable for three distinct pairs of nonempty binary words. Together with decidability for two pairs this determines the exact threshold. Undecidability already holds for the triples (U,0), (V,0), (U,W). To close a finite match we give a segment of the output two readings of equal extent. A simulated halt enables the second reading, which changes the phase of subsequent writes and allows the remaining length difference to be exhausted. We give an injective primitive-recursive reduction, formalized in Lean. The length of any match for a compiled instance bounds the fuel needed to evaluate the original program.",
+    "keywords": [
+      "Post correspondence problem",
+      "computability theory",
+      "undecidability",
+      "Lean theorem prover",
+      "formal verification"
+    ],
+    "versions": [
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25297734",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297734"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "finite-pcp-three-pairs-source.zip",
+        "url": "https://zenodo.org/records/25297734/files/finite-pcp-three-pairs-source.zip"
+      },
+      {
+        "name": "finite-pcp-three-pairs-checks.zip",
+        "url": "https://zenodo.org/records/25297734/files/finite-pcp-three-pairs-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(89)90080-7"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25202792"
+      }
+    ],
+    "pages": 17,
+    "html": true
+  },
+  {
     "id": "25275281",
     "date": "2026-12-16",
     "original": "Entropy of Random Permutation Orders Below and Across the Shannon Point",

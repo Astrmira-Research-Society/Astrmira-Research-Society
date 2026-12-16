@@ -196,6 +196,17 @@ export function stack(
     }
     return leaves[lo];
   }
+  // Resolve the same point on a return trip as the one used to position a formula.
+  const focusOffset = () => viewport.clientHeight * 0.22;
+  function readingPoint() {
+    const focus = viewport.getBoundingClientRect().top + focusOffset();
+    const leaf = pageAt(focus);
+    const bounds = leaf.getBoundingClientRect();
+    return {
+      page: Number(leaf.dataset.page),
+      y: Math.max(0, (focus - bounds.top) / Math.max(1, bounds.height)),
+    };
+  }
   function go(n: number, y = 0, mark = false) {
     const leaf = leaves[n - 1];
     if (!leaf) return;
@@ -203,7 +214,7 @@ export function stack(
     const dy =
       bounds.top -
       viewport.getBoundingClientRect().top +
-      (y ? y * bounds.height - viewport.clientHeight * 0.22 : -15);
+      (y ? y * bounds.height - focusOffset() : -15);
     scroller.scrollTop += dy;
     if (mark) {
       const flag = document.createElement('div');
@@ -216,6 +227,7 @@ export function stack(
   return {
     go,
     pageAt,
+    readingPoint,
     stop() {
       if (stopped) return;
       stopped = true;

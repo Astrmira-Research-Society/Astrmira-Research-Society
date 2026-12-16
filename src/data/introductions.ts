@@ -39,4 +39,8 @@ export const introductions = {
     '压缩模型或向量之后，平均误差更小并不保证最靠前的几个候选保持原来的次序。这里把表示误差和最后一次检索、分类或选择联系起来。',
     'Compression can improve an average error measure while reversing a close decision. These papers connect changes in representation to rankings, retrieval and model outputs.',
   ],
+  graphs: [
+    '给拉丁矩形添一行，有多少种填法？把列和可填的符号分别放在二分图的两侧，每一种填法就对应一个完美匹配。图上的另一类计数问题是，一条不立即折返的路能走多远才会重访旧点？',
+    'How many rows can extend a Latin rectangle? Put columns on one side of a bipartite graph and symbols on the other. Each valid row gives a perfect matching. A different counting question asks how long a walk that never immediately reverses an edge can avoid revisiting a vertex.',
+  ],
 } as const;

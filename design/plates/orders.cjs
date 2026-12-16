@@ -29,6 +29,49 @@ const {
 } = require('../collection.cjs');
 
 module.exports = {
+  // The five digits modulo 23 in the (119,1,-85,-35) example. At right
+  // each column lists the four signed potentials. Their sum is zero.
+  25297877() {
+    const circle = orbit([68, 75], 47, 23);
+    const digits = [0, 1, 2, 4, 15];
+    const potentials = [
+      [-3, -2, 3, 2],
+      [1, 0, 2, -3],
+      [2, 0, -3, 1],
+      [-1, -1, 0, 2],
+      [0, -1, -2, 3],
+    ];
+    const bars = (values, c, w) =>
+      each(values, (v, j) => {
+        const x = 145 + 22 * j;
+        return line([x, 75], [x, 75 - 14 * v], c, w) + dot([x, 75 - 14 * v], 3.1, c);
+      });
+    return (
+      ring([68, 75], 47, ink, 1.1) +
+      ring([68, 75], 55, fine, 0.8, 0.7) +
+      dots(circle, 1.9) +
+      loop(
+        digits.map((i) => circle[i]),
+        fine,
+        1.05,
+        0.8,
+      ) +
+      axis(133, 75, 90) +
+      many(4, (i) => line([145 + 22 * i, 24], [145 + 22 * i, 126], fine, 0.8, 0.5)) +
+      each(
+        digits,
+        (i, k) =>
+          dot(circle[i], 3.4, gold) +
+          fade(
+            ring(circle[i], 6.5, gold, 1.5) + bars(potentials[k], gold, 2.3),
+            [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+            9,
+            -1.8 * ((5 - k) % 5),
+            k === 0 ? 1 : 0,
+          ),
+      )
+    );
+  },
   // Disjoint cycles of lengths 6, 4 and 3. The first joint return is step 12.
   25275281() {
     return each(

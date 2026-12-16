@@ -11,7 +11,7 @@ const title = paperTitle(lang,p);
 // Prefer a natural break between two short Chinese phrases on both leaves.
 const phrases = chinese(lang) ? title.split(/(?<=[与與，、])/u) : [];
 const lines = phrases.length === 2 && phrases.every(s => s.length <= 9) ? phrases : undefined;
-const cover = lang === 'zh' && p.cover?.join('') === title ? p.cover : lines;
+const cover = lang === 'zh' && p.cover?.join('').replaceAll(' ', '') === title.replaceAll(' ', '') ? p.cover : lines;
 const href = url(lang,'research/'+p.id);
 const figure = '/figures/'+(p.figure||'default')+'.svg';
 const titles = new Set(languages.map(code => paperTitle(code, p)));
@@ -47,7 +47,7 @@ const long = !chinese(lang) && title.length>65;
     <div class="ab-lid">
       <div class="ab-front">
         <div class="ab-top"><span>{fields[p.field]}</span><time dir="ltr" datetime={p.date}>{p.date.replaceAll('-','.')}</time></div>
-        <h2 dir="auto" lang={title===p.original?'en':undefined} class:list={['ab-title', {long, dense:title.length>108, wide:cover?.some(line=>line.length>=10)}]}>
+        <h2 dir="auto" lang={title===p.original?'en':undefined} class:list={['ab-title', {long, medium:lang==='en'&&!long&&title.length>50, dense:title.length>108, wide:cover?.some(line=>line.length>=10)}]}>
           {!cover ? title : cover.map(line=><span>{line}</span>)}
         </h2>
         <p class:list={['ab-by',{long:p.authors.length>=3}]} lang="en" dir="ltr">{p.authors.map((author,i)=><>{i>0?' · ':''}<span>{author.name}</span></>)}</p>

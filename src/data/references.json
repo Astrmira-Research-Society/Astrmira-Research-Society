@@ -1,4 +1,124 @@
 {
+  "25298006": [
+    {
+      "page": 20,
+      "text": "A. Schrijver. Counting 1-factors in regular bipartite graphs. J. Combin. Theory Ser. B 72 (1998), 122–135."
+    },
+    {
+      "page": 20,
+      "text": "L. Gurvits. Unleashing the power of Schrijver’s permanental inequality with the help of the Bethe approximation. arXiv:1106.2844."
+    },
+    {
+      "page": 20,
+      "text": "B. D. McKay, N. C. Wormald and B. Wysocka. Short cycles in random regular graphs. Electron. J. Combin. 11 (2004), R66."
+    },
+    {
+      "page": 20,
+      "text": "L. Lu and L. A. Székely. A new asymptotic enumeration technique, the Lovász local lemma. arXiv:0905.3983."
+    },
+    {
+      "page": 20,
+      "text": "T. Johnson and E. Paquette. Quantitative small subgraph conditioning. arXiv:1307.4858."
+    },
+    {
+      "page": 20,
+      "text": "C. Greenhill, M. Hasheminezhad, I. Iliffe and B. D. McKay. Asymptotic enumeration of constrained bipartite, directed and oriented graphs by degree sequence. arXiv:2601.04822."
+    }
+  ],
+  "25297997": [
+    {
+      "page": 12,
+      "text": "D. Goel. One real signal reveals the sharp thermodynamic cost of stochastic clocks. Preprint, version 1, December 2026."
+    },
+    {
+      "page": 12,
+      "text": "A. Dechant. Thermodynamic constraints on the power spectral density in and out of equilibrium. arXiv:2306.00417."
+    },
+    {
+      "page": 12,
+      "text": "N. Ohga, S. Ito and A. Kolchinsky. Thermodynamic bound on the asymmetry of cross-correlations. arXiv:2303.13116."
+    },
+    {
+      "page": 12,
+      "text": "H. Ma, W. Zhang and J. Gu. Inferring entropy production from correlation asymmetry. arXiv:2611.38858."
+    }
+  ],
+  "25297946": [
+    {
+      "page": 13,
+      "text": "C. D. Godsil and B. D. McKay. Asymptotic enumeration of Latin rectangles. J. Combin. Theory Ser. B 48 (1990), 19–44."
+    },
+    {
+      "page": 13,
+      "text": "B. D. McKay and I. M. Wanless. Maximising the permanent of \\((0,1)\\)-matrices and the number of extensions of Latin rectangles. Electron. J. Combin. 5 (1998), R11."
+    },
+    {
+      "page": 13,
+      "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
+    }
+  ],
+  "25297919": [
+    {
+      "page": 9,
+      "text": "F. Bencs, L. A. Goldberg, M. Jenssen, M. Jerrum, G. Pete, G. Regts and Y. Yin. On the self-intersection time of non-backtracking random walks. arXiv:2608.09729."
+    },
+    {
+      "page": 9,
+      "text": "B. Dozier. The birthday paradox for non-backtracking walks on regular graphs. arXiv:2608.26321."
+    },
+    {
+      "page": 9,
+      "text": "Y. Shmalo. A birthday bound for non-backtracking walks on graphs of bounded degree ratio. doi:10.5281/zenodo.24295064."
+    },
+    {
+      "page": 9,
+      "text": "B. Dozier and J. Sapir. Simple vs non-simple loops on random regular graphs. arXiv:2209.11218."
+    }
+  ],
+  "25297877": [
+    {
+      "page": 45,
+      "text": "I. Z. Ruzsa. Solving a linear equation in a set of integers I. Acta Arith. 65 (1993), 259–282."
+    },
+    {
+      "page": 45,
+      "text": "P. Hametner and J. Solymosi. Large solution-free sets via combinatorial degenerations. arXiv:2609.13972."
+    },
+    {
+      "page": 45,
+      "text": "M. Christandl, O. Fawzi, H. Ta and J. Zuiddam. Larger corner-free sets from combinatorial degenerations. ITCS (2022), article 48. doi:10.4230/LIPIcs.ITCS.2022.48."
+    },
+    {
+      "page": 45,
+      "text": "P. Hametner and F. Tyrrell. Beating product constructions for linear equations over finite fields. arXiv:2606.12194."
+    }
+  ],
+  "25297734": [
+    {
+      "page": 17,
+      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+    },
+    {
+      "page": 17,
+      "text": "A. Ehrenfeucht, J. Karhumäki and G. Rozenberg. The (generalized) Post correspondence problem with lists consisting of two words is decidable. Theoret. Comput. Sci. 21 (1982), 119–144. doi:10.1016/0304-3975(89)90080-7."
+    },
+    {
+      "page": 17,
+      "text": "V. Halava, T. Harju and M. Hirvensalo. Binary (generalized) Post correspondence problem. Theoret. Comput. Sci. (2002). doi:10.1016/S0304-3975(01)00157-8."
+    },
+    {
+      "page": 17,
+      "text": "V. Halava and V. Salo. The Post correspondence problem with four pairs. arXiv:2612.09469."
+    },
+    {
+      "page": 17,
+      "text": "D. Larchey-Wendling and Y. Forster. Hilbert’s tenth problem in Coq. arXiv:2003.04604, §6."
+    },
+    {
+      "page": 17,
+      "text": "X. Cao and W. Xiao. The exact decidability threshold for the infinite Post correspondence problem. doi:10.5281/zenodo.25202792."
+    }
+  ],
   "25275281": [
     {
       "page": 7,

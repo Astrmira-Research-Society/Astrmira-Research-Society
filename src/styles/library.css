@@ -621,6 +621,10 @@ html:not(:lang(zh)) .library .ab-title {
   text-wrap: balance;
   letter-spacing: -0.023em;
 }
+html:lang(en) .library .ab-title.medium {
+  font-size: 8.1cqw;
+  margin-top: 6.9cqw;
+}
 html:not(:lang(zh)) .library .ab-title.long {
   font-size: 7.25cqw;
   line-height: 1.13;

@@ -41,6 +41,35 @@ function record(values, y, dy = 15) {
   );
 }
 module.exports = {
+  // The leading deficit is the lower envelope of p/2 + x³/(4p²).
+  // The minimizer reaches full occupancy at x = 1 (Figure 1).
+  25297997() {
+    const xy = (x, y) => [26 + 100 * x, 125 - 50 * y];
+    const curves = each([0.16, 0.3, 0.46, 0.62, 0.8, 1], (p) => {
+      const end = Math.min(1.85, Math.cbrt(4 * p * p * (2.16 - p / 2)));
+      return poly(
+        sample((t) => xy(t * end, p / 2 + (t * end) ** 3 / (4 * p * p))),
+        fine,
+        1,
+        0.8,
+      );
+    });
+    const envelope = sample((t) => {
+      const x = t * 1.85;
+      return xy(x, x <= 1 ? 0.75 * x : 0.5 + 0.25 * x ** 3);
+    }, 74);
+    const joint = xy(1, 0.75);
+    return (
+      axis(26, 125, 190) +
+      line([26, 125], [26, 15], fine, 1, 0.72) +
+      curves +
+      guide([26, joint[1]], joint) +
+      guide([126, 125], joint) +
+      poly(envelope, gold, 2) +
+      target(joint, ink, 2.7) +
+      trace(envelope, 6.8, 3.8)
+    );
+  },
   // Three observations of a two-valued record, with the joint window below.
   25275109() {
     const bits = [0, 0, 1, 1, 0, 1, 1, 1, 0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0];

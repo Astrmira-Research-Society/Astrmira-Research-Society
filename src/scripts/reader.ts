@@ -569,7 +569,7 @@ let pdfPlace: Place | undefined;
 async function jumpMode(id?: string) {
   const before = remember();
   if (!flow && before.pdf) pdfPlace = before;
-  const to = atPdf(id ?? before.id);
+  const to = before.pdf && flow && mainPdf ? mainPdf.readingPoint() : atPdf(id ?? before.id);
   await mode(!before.pdf);
   if (pdf === before.pdf) return;
   if (pdf && !flow && pdfPlace && atPdf(pdfPlace.id).page === to.page) {
@@ -578,7 +578,7 @@ async function jumpMode(id?: string) {
     tick();
     return;
   }
-  const textId = !flow && to.page === 1 ? 'start' : atWeb(to.page, Math.max(0, before.fraction));
+  const textId = !flow && to.page === 1 ? 'start' : atWeb(to.page, to.y);
   go(pdf ? 'page-' + to.page : textId, false, to.y);
 }
 el('#mode').onclick = () => jumpMode();

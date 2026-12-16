@@ -9,6 +9,7 @@ export const topics = {
   fourier: ['maths', '傅里叶分析与极值问题', 'Fourier analysis and extrema'],
   orders: ['maths', '排列与加性组合', 'Permutations and additive combinatorics'],
   recovery: ['maths', '矩问题与最优恢复', 'Moments and optimal recovery'],
+  graphs: ['maths', '图论与组合计数', 'Graph theory and enumeration'],
   logic: ['cs', '可判定性与有限记忆', 'Decidability and finite memory'],
   systems: ['cs', '数据系统与检索', 'Data systems and retrieval'],
   regret: ['cs', '最小最大遗憾', 'Minimax regret'],

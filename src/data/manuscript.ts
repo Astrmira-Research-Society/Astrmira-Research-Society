@@ -13,6 +13,33 @@ export function pages(p: Paper): Original {
 export function manuscript(p: Paper) {
   return p.html ? readFileSync('content/' + p.id + '/article.html', 'utf8') : '';
 }
+// Preserve row and column relationships in the plain tables produced by Pandoc.
+function markdownTable(table: string) {
+  if (/\b(?:rowspan|colspan)=/.test(table)) return table;
+  const rows = Array.from(table.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g), ([, row]) =>
+    Array.from(row.matchAll(/<t[hd]\b[^>]*>([\s\S]*?)<\/t[hd]>/g), ([, cell]) =>
+      cell
+        .replace(/<[^>]*>/g, '')
+        .trim()
+        .replace(/\s+/g, ' ')
+        .replaceAll('|', '\\|'),
+    ),
+  );
+  const header = rows[0];
+  if (!header?.length || !table.includes('<thead>') || rows.some((r) => r.length !== header.length))
+    return table;
+  const caption = table.match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/)?.[1];
+  rows.splice(
+    1,
+    0,
+    header.map(() => '---'),
+  );
+  return (
+    (caption ? caption + '\n\n' : '\n\n') +
+    rows.map((row) => '| ' + row.join(' | ') + ' |').join('\n') +
+    '\n\n'
+  );
+}
 export function markdown(p: Paper) {
   const row = metadata(p);
   const heading = [
@@ -61,7 +88,8 @@ export function markdown(p: Paper) {
         /<a [^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g,
         (_, href, label) => '[' + label + '](' + new URL(href, row.url).href + ')',
       )
-      .replace(/<\/(?:p|h[2-6]|tr|div)>/g, '\n\n')
+      .replace(/<table>[\s\S]*?<\/table>/g, markdownTable)
+      .replace(/<\/(?:p|h[2-6]|tr|div|figcaption)>/g, '\n\n')
       .replace(/<li[^>]*>/g, '\n- ')
       .replace(/<\/td>/g, ' | ')
       .replace(/<[^>]*>/g, '')
