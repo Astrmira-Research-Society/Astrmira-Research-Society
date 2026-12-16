@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Research Library",
-    "description": "Browse preprints by members of Astrmira Research Society and their collaborators, with short illustrated reading notes.",
+    "description": "Browse preprints by members of Astrmira Research Society and their collaborators.",
     "filter": "Filter by field",
     "all": "All",
     "search": "Search by title or author",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Open",
     "close": "Close",
-    "note": "Reading note",
-    "more": "Read more",
-    "original": "Read original",
-    "source": "Preprint",
+    "details": "Paper details",
     "preprint": "Preprint"
   },
   "paper": {
-    "question": "Research question",
-    "findings": "Approach and findings",
-    "read": "Read the preprint",
     "next": "Next paper"
   },
   "counts": {

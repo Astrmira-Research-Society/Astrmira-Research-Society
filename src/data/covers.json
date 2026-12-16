@@ -1,0 +1,274 @@
+{
+  "24263064": {
+    "topic": "systems",
+    "plate": "cut"
+  },
+  "24263537": {
+    "topic": "recovery",
+    "plate": "cut"
+  },
+  "24264350": {
+    "topic": "logic",
+    "plate": "signal"
+  },
+  "24264578": {
+    "topic": "recovery",
+    "plate": "wave"
+  },
+  "24264760": {
+    "topic": "regret",
+    "plate": "box"
+  },
+  "25094585": {
+    "topic": "regret",
+    "plate": "box"
+  },
+  "25094848": {
+    "topic": "systems",
+    "plate": "pairs"
+  },
+  "25094920": {
+    "topic": "regret",
+    "plate": "cut"
+  },
+  "25095057": {
+    "topic": "recovery",
+    "plate": "wave"
+  },
+  "25095128": {
+    "topic": "recovery",
+    "plate": "wave"
+  },
+  "25095184": {
+    "topic": "recovery",
+    "plate": "wave"
+  },
+  "25095290": {
+    "topic": "regret",
+    "plate": "box"
+  },
+  "25095336": {
+    "topic": "logic",
+    "plate": "signal"
+  },
+  "25095431": {
+    "topic": "recovery",
+    "plate": "cut"
+  },
+  "25095456": {
+    "topic": "systems",
+    "plate": "signal"
+  },
+  "25095500": {
+    "topic": "recovery",
+    "plate": "poly"
+  },
+  "25095540": {
+    "topic": "recovery",
+    "plate": "poly"
+  },
+  "25095564": {
+    "topic": "regret",
+    "plate": "box"
+  },
+  "25095593": {
+    "topic": "regret",
+    "plate": "poly"
+  },
+  "25095618": {
+    "topic": "systems",
+    "plate": "signal"
+  },
+  "25156008": {
+    "topic": "ising",
+    "plate": "zero"
+  },
+  "25156092": {
+    "topic": "ising",
+    "plate": "zero"
+  },
+  "25156159": {
+    "topic": "ising",
+    "figure": "zeros",
+    "cover": [
+      "磁化率对李–杨零点",
+      "的精确约束"
+    ]
+  },
+  "25156188": {
+    "topic": "ising",
+    "plate": "network"
+  },
+  "25156221": {
+    "topic": "ising",
+    "plate": "pairs"
+  },
+  "25162227": {
+    "topic": "geometry",
+    "plate": "poly"
+  },
+  "25162252": {
+    "topic": "geometry",
+    "plate": "cut"
+  },
+  "25162256": {
+    "topic": "geometry",
+    "figure": "graph",
+    "cover": [
+      "欧氏可导航图的",
+      "线性规划整数间隙"
+    ]
+  },
+  "25162261": {
+    "topic": "geometry",
+    "plate": "wave"
+  },
+  "25202792": {
+    "topic": "logic",
+    "plate": "pairs"
+  },
+  "25203113": {
+    "topic": "logic",
+    "plate": "signal"
+  },
+  "25203182": {
+    "topic": "logic",
+    "plate": "fractal"
+  },
+  "25203245": {
+    "topic": "logic",
+    "figure": "ranks",
+    "cover": [
+      "不可约矩阵半群",
+      "中的最小秩"
+    ]
+  },
+  "25203293": {
+    "topic": "logic",
+    "figure": "window",
+    "cover": [
+      "隐马尔可夫模型中",
+      "有限窗口决策的复杂性"
+    ]
+  },
+  "25203347": {
+    "topic": "motion",
+    "figure": "time",
+    "cover": [
+      "时间反演时，有多少",
+      "变量必须变号？"
+    ]
+  },
+  "25203395": {
+    "topic": "motion",
+    "plate": "wave"
+  },
+  "25203424": {
+    "topic": "motion",
+    "figure": "paths",
+    "cover": [
+      "从一条轨迹中",
+      "估计隐藏速度的数量"
+    ]
+  },
+  "25235851": {
+    "topic": "orders",
+    "plate": "cycle"
+  },
+  "25235967": {
+    "topic": "fourier",
+    "plate": "zero"
+  },
+  "25235987": {
+    "topic": "fourier",
+    "plate": "torus"
+  },
+  "25236092": {
+    "topic": "fourier",
+    "plate": "wave"
+  },
+  "25236228": {
+    "topic": "motion",
+    "plate": "wave"
+  },
+  "25236253": {
+    "topic": "fourier",
+    "plate": "wave"
+  },
+  "25236351": {
+    "topic": "motion",
+    "plate": "signal"
+  },
+  "25242533": {
+    "topic": "geometry",
+    "plate": "cut"
+  },
+  "25269660": {
+    "topic": "ising",
+    "plate": "zero"
+  },
+  "25269854": {
+    "topic": "ising",
+    "plate": "network"
+  },
+  "25269881": {
+    "topic": "ising",
+    "plate": "pairs"
+  },
+  "25270017": {
+    "topic": "ising",
+    "plate": "lift"
+  },
+  "25270058": {
+    "topic": "ising",
+    "plate": "zero"
+  },
+  "25275109": {
+    "topic": "motion",
+    "plate": "signal"
+  },
+  "25275233": {
+    "topic": "orders",
+    "plate": "turn"
+  },
+  "25275260": {
+    "topic": "orders",
+    "plate": "cycle"
+  },
+  "25275281": {
+    "topic": "orders",
+    "plate": "cycle"
+  },
+  "25275316": {
+    "topic": "orders",
+    "plate": "cut"
+  },
+  "25275332": {
+    "topic": "motion",
+    "plate": "branch"
+  },
+  "2612-11517": {
+    "topic": "systems",
+    "plate": "network"
+  },
+  "2611-22159": {
+    "topic": "systems",
+    "plate": "network"
+  },
+  "rs-11536138": {
+    "topic": "quant",
+    "plate": "network"
+  },
+  "2610-22771": {
+    "topic": "quant",
+    "plate": "signal"
+  },
+  "2609-09867": {
+    "topic": "quant",
+    "plate": "pairs"
+  },
+  "2609-09854": {
+    "topic": "quant",
+    "plate": "network"
+  }
+}

@@ -73,10 +73,16 @@
 #overview {
   display: flex;
   align-items: center;
+  min-height: 44px;
   gap: 7px;
   font: 500 24px/1 var(--serif);
   letter-spacing: -1px;
   padding-top: 4px;
+}
+#overview .icon {
+  width: 19px;
+  height: 19px;
+  margin: -4px 3px 0 0;
 }
 #overview span {
   display: block;
@@ -1165,7 +1171,11 @@
   }
 }
 @media (max-width: 490px) {
+  #overview span {
+    display: none;
+  }
   #overview {
+    min-width: 32px;
     font-size: 0;
     gap: 0;
   }

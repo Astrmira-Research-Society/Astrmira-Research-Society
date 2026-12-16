@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Biblioteca",
-    "description": "Prepublicaciones de nuestros miembros y colaboradores con breves notas ilustradas.",
+    "description": "Prepublicaciones de los miembros de la sociedad y sus colaboradores.",
     "filter": "Filtrar por disciplina",
     "all": "Todo",
     "search": "Buscar por título o autor",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Abrir",
     "close": "Cerrar",
-    "note": "Nota de lectura",
-    "more": "Nota",
-    "original": "Leer el original",
-    "source": "Original",
+    "details": "Detalles del artículo",
     "preprint": "Preprint"
   },
   "paper": {
-    "question": "Pregunta de investigación",
-    "findings": "Método y resultados",
-    "read": "Leer la prepublicación",
     "next": "Siguiente trabajo"
   },
   "counts": {
@@ -105,42 +99,12 @@
       "bio": "Sus prepublicaciones estudian la inferencia estadística con observaciones limitadas, la geometría de los grafos navegables y el efecto de la cuantización en la búsqueda vectorial."
     }
   },
-  "papers": {
-    "25156159": {
-      "title": "Susceptibilidad y cotas óptimas para los ceros de Lee–Yang",
-      "brief": "Con la susceptibilidad de cada espín acotada, ¿cuánto se acerca el primer par de ceros al eje real positivo?",
-      "question": "En un ferromagneto de Ising finito, ¿cuánto se acerca el primer cero al origen si las susceptibilidades locales a campo nulo comparten una cota superior?",
-      "findings": "El estudio halla el ínfimo exacto en un campo uniforme y compara el efecto del tamaño del sistema al limitar el máximo local o la media espacial."
-    },
-    "25162256": {
-      "title": "Brechas de integralidad en grafos euclídeos navegables",
-      "brief": "Hay siete destinos en una circunferencia. Cada arista desde el centro acerca a tres como máximo. Se necesitan al menos tres aristas.",
-      "question": "¿Cuántas aristas garantizan que desde cualquier punto se pueda avanzar a un vecino más próximo al destino?",
-      "findings": "Permitir fracciones de aristas en un programa lineal puede subestimar el número real. Se estudia la mayor diferencia posible al crecer la dimensión y el número de puntos."
-    },
-    "25203245": {
-      "title": "Rango mínimo en semigrupos irreducibles de matrices",
-      "brief": "La cuadrícula se reduce a una recta y el rango pasa de dos a uno. ¿Podemos hallar el menor rango de todos los productos?",
-      "question": "Dos matrices generan el álgebra matricial completa sin productos nulos. ¿Qué rango mínimo se alcanza al multiplicarlas en cualquier orden?",
-      "findings": "Para dos matrices enteras de 4 × 4 con estas propiedades es indecidible distinguir entre rango mínimo uno y dos. El resultado se extiende a otros rangos positivos."
-    },
-    "25203293": {
-      "title": "Decisiones con ventana finita en modelos ocultos de Márkov",
-      "brief": "Dos registros empiezan de forma distinta y terminan igual. ¿Basta el final para decidir como lo haríamos con todo el registro?",
-      "question": "¿Qué parte del historial permite saber si la probabilidad de un suceso oculto supera un umbral? ¿Basta con olvidar pronto el estado inicial?",
-      "findings": "El modelo queda fijo y solo varía el umbral racional. Aunque la cadena olvide su distribución inicial tras tres pasos sin observación, decidir si existe una ventana finita puede ser indecidible."
-    },
-    "25203347": {
-      "title": "¿Cuántas variables cambian de signo al invertir el tiempo?",
-      "brief": "Al invertir el movimiento, la velocidad cambia de signo en cada posición. ¿Cuántas coordenadas deben hacerlo?",
-      "question": "¿Cómo se reproduce en el estado oculto la simetría temporal de la trayectoria observada?",
-      "findings": "Modelos gaussianos lineales en tiempo continuo reproducen posiciones a intervalos iguales y la varianza de la velocidad. Se compara el equilibrio exacto con una dirección temporal apenas perceptible."
-    },
-    "25203424": {
-      "title": "Cuántas velocidades ocultas revela una trayectoria",
-      "brief": "Los desplazamientos antes y después de cada medición pueden revelar velocidades ocultas incluso si la trayectoria parece reversible.",
-      "question": "¿Cuántas variables que cambian de signo al invertir el tiempo exige un modelo de equilibrio para una sola trayectoria gaussiana escalar estacionaria?",
-      "findings": "La comparación de los incrementos da una cota inferior de confianza para muestras finitas. Las ventanas pueden solaparse y no hace falta conocer el tiempo de mezcla."
-    }
+  "titles": {
+    "25156159": "Susceptibilidad y cotas óptimas para los ceros de Lee–Yang",
+    "25162256": "Brechas de integralidad en grafos euclídeos navegables",
+    "25203245": "Rango mínimo en semigrupos irreducibles de matrices",
+    "25203293": "Decisiones con ventana finita en modelos ocultos de Márkov",
+    "25203347": "¿Cuántas variables cambian de signo al invertir el tiempo?",
+    "25203424": "Cuántas velocidades ocultas revela una trayectoria"
   }
 }

@@ -1,4 +1,5 @@
 import ui from '../i18n/reader.json';
+import { linkToLibrary } from './linkToLibrary';
 import type { Original } from '../data/manuscript';
 import type { stack } from './pdf';
 
@@ -39,7 +40,10 @@ const requested = params.get('lang') || document.referrer.split('/')[3] || '';
 const browser = navigator.language.toLowerCase().split('-')[0];
 const lang = validLang(requested) ? requested : validLang(browser) ? browser : 'en',
   u = ui[lang];
-el<HTMLAnchorElement>('#overview').href = '/' + lang + '/research/' + study + '/';
+const libraryPath = '/' + lang + '/research/';
+const overview = el<HTMLAnchorElement>('#overview');
+overview.href = el<HTMLAnchorElement>('.running').href = libraryPath + study + '/';
+linkToLibrary(overview, libraryPath);
 for (const node of many('[data-ui]')) node.textContent = u[node.dataset.ui as keyof typeof u];
 for (const node of many('[data-title]')) {
   const label = u[node.dataset.title as keyof typeof u];

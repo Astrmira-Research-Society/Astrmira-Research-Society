@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Bibliothek",
-    "description": "Preprints unserer Mitglieder und ihrer Forschungspartner mit kurzen illustrierten Erläuterungen.",
+    "description": "Preprints der Mitglieder und ihrer Forschungspartner.",
     "filter": "Nach Fachgebiet filtern",
     "all": "Alle",
     "search": "Nach Titel oder Autor suchen",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Öffnen",
     "close": "Schließen",
-    "note": "Erläuterung",
-    "more": "Zum Text",
-    "original": "Original lesen",
-    "source": "Original",
+    "details": "Zur Arbeit",
     "preprint": "Preprint"
   },
   "paper": {
-    "question": "Fragestellung",
-    "findings": "Vorgehen und Ergebnisse",
-    "read": "Preprint lesen",
     "next": "Nächste Arbeit"
   },
   "counts": {
@@ -105,42 +99,12 @@
       "bio": "Die Preprints behandeln statistische Inferenz bei begrenzten Beobachtungen, die Geometrie navigierbarer Graphen und den Einfluss der Quantisierung auf Entscheidungen bei der Vektorsuche."
     }
   },
-  "papers": {
-    "25156159": {
-      "title": "Schranken für Lee–Yang-Nullstellen aus der Suszeptibilität",
-      "brief": "Wie nah kommt das erste Nullstellenpaar der positiven reellen Achse, wenn die Suszeptibilität je Spin beschränkt ist?",
-      "question": "Wie nah am Ursprung liegt die erste Nullstelle eines endlichen Ising-Ferromagneten bei gemeinsamer oberer Schranke für alle lokalen Nullfeldsuszeptibilitäten?",
-      "findings": "Für ein gleichförmiges Feld ergibt sich ein exaktes Infimum. Die Arbeit vergleicht die Größenabhängigkeit bei beschränktem lokalem Maximum und bei beschränktem räumlichem Mittel."
-    },
-    "25162256": {
-      "title": "Ganzzahligkeitslücken für navigierbare euklidische Graphen",
-      "brief": "Sieben Ziele liegen auf einem Kreis. Eine Kante vom Zentrum nähert sich höchstens drei Zielen. Man braucht mindestens drei Kanten.",
-      "question": "Wie viele Kanten braucht ein Netz, damit man von jedem Startpunkt zu einem Nachbarn gelangt, der dem Ziel näher ist?",
-      "findings": "Die lineare Relaxation erlaubt gebrochene Kantenanteile und kann die nötige Kantenzahl unterschätzen. Untersucht wird die größte Lücke bei wachsender Dimension und Punktzahl."
-    },
-    "25203245": {
-      "title": "Minimaler Rang in irreduziblen Matrizenhalbgruppen",
-      "brief": "Das Gitter fällt auf eine Gerade zusammen. Der Rang sinkt von zwei auf eins. Lässt sich der kleinste Produktrang bestimmen?",
-      "question": "Zwei Matrizen erzeugen die gesamte Matrizenalgebra und kein Produkt ist null. Welchen minimalen Rang erreicht man durch beliebige Produkte?",
-      "findings": "Für zwei ganzzahlige 4×4-Matrizen ist unter diesen Bedingungen unentscheidbar, ob der minimale Rang eins oder zwei ist. Die Aussage wird auf weitere positive Zielränge erweitert."
-    },
-    "25203293": {
-      "title": "Entscheidungen mit endlichem Fenster in Hidden-Markov-Modellen",
-      "brief": "Zwei Folgen enden gleich, beginnen aber anders. Reichen die letzten Messungen für dieselbe Entscheidung wie die ganze Folge?",
-      "question": "Wie viel Vorgeschichte braucht man, um die Wahrscheinlichkeit eines verborgenen Ereignisses mit einem Schwellenwert zu vergleichen? Genügt rasches Vergessen des Anfangszustands?",
-      "findings": "Bei festem Modell variiert nur die rationale Schwelle. Selbst wenn die Kette nach drei unbeobachteten Schritten ihre Anfangsverteilung vergisst, kann die Existenz eines endlichen Fensters unentscheidbar sein."
-    },
-    "25203347": {
-      "title": "Wie viele Variablen wechseln bei Zeitumkehr das Vorzeichen?",
-      "brief": "Rückwärts betrachtet kehrt sich die Geschwindigkeit am selben Ort um. Wie viele Koordinaten müssen sich so verhalten?",
-      "question": "Wie lässt sich die statistische Zeitumkehrsymmetrie der beobachteten Bahn im verborgenen Zustand wiedergeben?",
-      "findings": "Lineare gaußsche Modelle in stetiger Zeit bilden äquidistante Ortsmessungen und die Geschwindigkeitsvarianz ab. Die Arbeit vergleicht exaktes Gleichgewicht mit einer schwach erkennbaren Zeitrichtung."
-    },
-    "25203424": {
-      "title": "Verborgene Geschwindigkeiten aus einer Bahnkurve zählen",
-      "brief": "Die Verschiebungen vor und nach jeder Messung verraten etwas über verborgene Geschwindigkeiten, selbst bei Zeitumkehrsymmetrie.",
-      "question": "Wie viele Variablen müssen in einem Gleichgewichtsmodell für eine einzelne stationäre skalare gaußsche Trajektorie bei Zeitumkehr ihr Vorzeichen wechseln?",
-      "findings": "Der Vergleich der Zuwächse liefert eine untere Konfidenzgrenze für endliche Stichproben. Die Fenster dürfen überlappen. Die Mischzeit muss nicht bekannt sein."
-    }
+  "titles": {
+    "25156159": "Schranken für Lee–Yang-Nullstellen aus der Suszeptibilität",
+    "25162256": "Ganzzahligkeitslücken für navigierbare euklidische Graphen",
+    "25203245": "Minimaler Rang in irreduziblen Matrizenhalbgruppen",
+    "25203293": "Entscheidungen mit endlichem Fenster in Hidden-Markov-Modellen",
+    "25203347": "Wie viele Variablen wechseln bei Zeitumkehr das Vorzeichen?",
+    "25203424": "Verborgene Geschwindigkeiten aus einer Bahnkurve zählen"
   }
 }

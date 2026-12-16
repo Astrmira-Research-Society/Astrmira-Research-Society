@@ -38,11 +38,10 @@ export const locales = {
 export type Language = keyof typeof locales;
 export type Section = keyof typeof en.nav;
 export type Pair = readonly [zh: string, en: string];
-type PaperText = { title: string; brief: string; question: string; findings: string };
 type Profile = { interests: string; bio?: string; name?: string; affiliation?: string };
-type Messages = typeof zh & {
+type Messages = Omit<typeof zh, 'titles'> & {
   counts: Record<string, string>;
-  papers?: Record<string, PaperText>;
+  titles?: Record<string, string>;
   profiles?: Record<string, Profile>;
 };
 
@@ -65,13 +64,8 @@ export const url = (lang: Language | null, path = '') =>
   (lang ? '/' + lang + '/' : '/') + (path ? path + '/' : '');
 
 export const pick = (lang: Language, value: Pair) => value[lang === 'zh' ? 0 : 1];
-export const paperText = (lang: Language, paper: Paper): PaperText =>
-  text(lang).papers?.[paper.id] ?? {
-    title: pick(lang, paper.title),
-    brief: pick(lang, paper.brief),
-    question: pick(lang, paper.question),
-    findings: pick(lang, paper.findings),
-  };
+export const paperTitle = (lang: Language, paper: Paper) =>
+  text(lang).titles?.[paper.id] ?? paper.original;
 
 export function profileText(lang: Language, member: Member) {
   const profile = text(lang).profiles?.[member.slug];

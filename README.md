@@ -37,13 +37,13 @@ The build produces a self-contained `dist/` directory for static hosting. The br
 | Public academic profiles | [members.ts](src/data/members.ts) |
 | Cover, page and illustration design | [Design notes](design/notes.md) |
 
-Member and paper records keep the Chinese and English text in that order. For other languages, add an entry in `profiles` keyed by member slug or in `papers` keyed by preprint ID. New records use the English copy until a translation is available. The membership page lets visitors open their email client or copy the contact address.
+Member records keep the Chinese and English text in that order. For other languages, add an entry in `profiles` keyed by member slug. New records use the English copy until a translation is available. The membership page lets visitors open their email client or copy the contact address.
 
 ### Research
 
 [Records](src/data/records.json) store stable slugs, ordered authors, publication dates, DOIs, licences, version links, archive materials and abstracts. A new release can change the DOI without changing the slug. The external source and its licence govern redistribution. For a record without a local copy, set `pages` to zero and `html` to false. The library then links directly to the repository.
 
-[Editorial notes](src/data/notes.json) contain translated titles, the research question and the guide in Chinese and English. The original six studies retain their longer bilingual guides in [research.ts](src/data/research.ts). That module also chooses the homepage selection and defines the subject groups. The map reads the declared relationships. Other works on the same topic can appear under related studies without adding edges to the map.
+[Covers](src/data/covers.json) assign a topic and an illustration to each work. The cover shows the record’s optional `venue` (a short journal or conference name), defaulting to the localized preprint label. Opening a book reveals its title and links to the paper details and full text. Optional translated titles live under `titles` in each language catalog, keyed by work ID. The original title is the fallback. Abstracts come directly from the records. [Research](src/data/research.ts) selects the homepage highlights and groups works by subject. The map reads the declared relationships.
 
 The static reader uses these files for each work with a local edition.
 

@@ -1,0 +1,25 @@
+---
+import Icon from './Icon.astro';
+import { paperPath, type Paper } from '../data/research';
+import { paperTitle, type Language } from '../data/site';
+import ui from '../i18n/reader.json';
+
+interface Props { lang: Language; paper: Paper }
+const { lang, paper } = Astro.props;
+const local = paper.pages > 0;
+const href = local ? paperPath(paper) + '?lang=' + lang : paper.sourceUrl;
+const label = local ? ui[lang].read : paper.source;
+---
+<a class="read-paper" href={href} aria-label={label+' · '+paperTitle(lang, paper)}
+  target={local ? undefined : '_blank'} rel={local ? undefined : 'noopener noreferrer'}>
+  {label}<Icon name={local ? 'arrow' : 'diagonal'} />
+</a>
+<style>
+  .read-paper {display:inline-flex;gap:.5em;align-items:center;min-height:44px;font-weight:500}
+  .read-paper :global(.icon) {width:1.15em;height:1.15em;flex:none}
+  [dir=rtl] .read-paper :global(.icon) {scale:-1 1}
+  @media(hover:hover) and (prefers-reduced-motion:no-preference) {
+    .read-paper:hover :global(.icon) {translate:2px 0}
+    [dir=rtl] .read-paper:hover :global(.icon) {translate:-2px 0}
+  }
+</style>

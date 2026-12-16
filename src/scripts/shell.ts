@@ -1,3 +1,4 @@
+import { linkToLibrary } from './linkToLibrary';
 import { indicator } from './indicator';
 
 const masthead = document.querySelector<HTMLElement>('#masthead')!;
@@ -97,22 +98,4 @@ if (motion.matches && 'IntersectionObserver' in window) {
 
 // On a direct visit the article's parent link stays a plain library URL.
 const returnLink = document.querySelector<HTMLAnchorElement>('[data-page="research"] .detail > .return');
-if (returnLink && document.referrer) {
-  const from = new URL(document.referrer);
-  if (from.origin === location.origin && from.pathname === returnLink.pathname) {
-    const target = new URL(returnLink.href);
-    for (const key of ['q','field','book','topic','author','month','sort','full','view','page']) {
-      const value = from.searchParams.get(key);
-      if (value) target.searchParams.set(key, value);
-    }
-    returnLink.href = target.href;
-    returnLink.addEventListener('click', (event) => {
-      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button !== 0) return;
-      const nav = window.navigation;
-      if (nav?.currentEntry && nav.entries()[nav.currentEntry.index - 1]?.url === from.href) {
-        event.preventDefault();
-        history.back();
-      }
-    });
-  }
-}
+if (returnLink) linkToLibrary(returnLink, returnLink.pathname);

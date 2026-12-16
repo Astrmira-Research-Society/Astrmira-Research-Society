@@ -2,7 +2,7 @@
 import Site from '../../../../layouts/Site.astro';
 import Link from '../../../../components/Link.astro';
 import words from '../../../../i18n/reader.json';
-import {languagePaths,url,type Language,text,paperText} from '../../../../data/site';
+import {languagePaths,url,type Language,text,paperTitle} from '../../../../data/site';
 import {categories,papers,topics,paperByDoi} from '../../../../data/research';
 export const getStaticPaths=languagePaths;
 interface Props{lang:Language}
@@ -37,7 +37,7 @@ const edges=stars.flatMap(s=>s.p.relations.filter(r=>r.kind!=='issourceof').map(
        })}
       </g>
       {edges.map(({from,to})=>to&&<line data-link={from.p.id+' '+to.p.id} x1={from.x} y1={from.y} x2={to.x} y2={to.y} stroke="currentColor" opacity=".5" stroke-width="1" />)}
-      {stars.map(({p,i,x,y},j)=><a style={`transform:translate(${x}px,${y}px)`} data-work={p.id} data-group={i} data-name={paperText(lang,p).title} href={url(lang,'research/'+p.id)} aria-label={paperText(lang,p).title}>
+      {stars.map(({p,i,x,y},j)=><a style={`transform:translate(${x}px,${y}px)`} data-work={p.id} data-group={i} data-name={paperTitle(lang,p)} href={url(lang,'research/'+p.id)} aria-label={paperTitle(lang,p)}>
         <circle r="16" fill="url(#glow)"/><circle r="3.1" fill="currentColor"/>
         {stars.findIndex(s=>s.i===i)===j&&<><path d="M0 -15L1.6 -2 12 0 2 1.5 0 15 -1.6 2 -12 0 -2 -1.5Z" fill="currentColor"/><text x="10" y="-10" font-family="Newsreader" font-size="17" fill="currentColor">{String(i+1).padStart(2,'0')}</text></>}
       </a>)}

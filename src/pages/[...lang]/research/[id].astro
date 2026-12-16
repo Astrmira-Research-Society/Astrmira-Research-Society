@@ -3,12 +3,13 @@ import {paperPath,topics,related} from '../../../data/research';
 import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
+import ReadPaper from '../../../components/ReadPaper.astro';
 import Works from '../../../components/Works.astro';
 import Icon from '../../../components/Icon.astro';
 import '../../../styles/study.css';
 import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, dateLabel, url, text, paperText, type Language } from '../../../data/site';
+import { languagePaths, dateLabel, url, text, paperTitle, type Language } from '../../../data/site';
 import { papers, type Paper, doiLink } from '../../../data/research';
 import { members } from '../../../data/members';
 export function getStaticPaths(){
@@ -26,13 +27,13 @@ interface Props { lang: Language; paper: Paper }
 const { lang, paper:p } = Astro.props;
 const t = text(lang);
 const next = papers[(papers.findIndex(item => item.id === p.id)+1)%papers.length];
-const {title,brief,question,findings} = paperText(lang,p);
+const title = paperTitle(lang,p);
 const u=ui[lang];
 const base=paperPath(p),topic=topics[p.topic][lang==='zh'?1:2];
 const ride=related(p);
 const cites=citations(p);
 ---
-<Site lang={lang} section="research" slug={p.id} title={title} description={question} schema={schema(p)}>
+<Site lang={lang} section="research" slug={p.id} title={title} description={p.abstract || p.original} schema={schema(p)}>
   <CitationHead slot="head" paper={p}/>
   <article class="inside wrap detail study">
     <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
@@ -41,11 +42,11 @@ const cites=citations(p);
         <div class="detail-plate" style={'--study: study-'+p.id}>
           <picture>
             <source media="(prefers-reduced-motion: reduce)" srcset={'/figures/'+p.figure+'.svg'} />
-            <img alt={brief} src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />
+            <img alt="" src={'/figures/'+p.figure+'.svg?motion#play'} width="240" height="150" />
           </picture>
         </div>
         <div class="legend">{t.fields[p.field]}</div>
-        <div class="date">{t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
+        <div class="date">{p.venue || t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
         <a class="topic-ref" href={url(lang,'research/topics/'+p.topic)}>{topic}<Icon name="arrow"/></a>
       </aside>
       <div class="prose">
@@ -53,15 +54,14 @@ const cites=citations(p);
         {title!==p.original && <p lang="en" class="original" dir="ltr">{p.original}</p>}
         <p class="authors" dir="ltr">{p.authors.map((a,i)=><>{i>0?', ':''}{a.member?<a href={url(lang,'members/'+a.member)}>{a.name}</a>:a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
         <div class="study-actions">
-          {p.pages>0?<><Link href={base+'?lang='+lang}>{u.read}</Link><Link type="out" href={base+'paper.pdf'}>PDF</Link></>:<Link type="out" href={p.sourceUrl}>{u.read}</Link>}
+          <ReadPaper lang={lang} paper={p} />
+          {p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
           <a href="#cite">{u.cite}</a>
           {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · {lang==='zh'?'时间反演演示':'Time reversal'}</a>}
           <a href={doiLink(p)} dir="ltr" class="doi">{p.doi}</a>
         </div>
         {p.abstract&&<section class="abstract"><h2>{u.abstract}</h2><p lang="en" dir="ltr">{p.abstract}</p></section>}
-        <h2>{t.paper.question}</h2><p dir="auto">{question}</p>
-        <h2>{t.paper.findings}</h2><p dir="auto">{findings}</p>
-        <div class="terms">{p.keywords.map(s=><a href={url(lang,'research')+'?q='+encodeURIComponent(s)}>{s}</a>)}</div>
+        {p.keywords.length>0&&<div class="terms">{p.keywords.map(s=><a href={url(lang,'research')+'?q='+encodeURIComponent(s)}>{s}</a>)}</div>}
         <section class="citation" id="cite">
           <h2>{u.cite}</h2>
           <div class="formats" dir="ltr">
@@ -89,7 +89,7 @@ const cites=citations(p);
     </div>
     {ride.length>0&&<section class="split profile-research"><div class="side"><h2>{u.related}</h2><Link href={url(lang,'research/topics/'+p.topic)}>{topic}</Link></div><Works papers={ride.slice(0,4)} lang={lang}/></section>}
     {next.id!==p.id&&<div class="split next">
-      <p>{t.paper.next}</p><Link href={url(lang,'research/'+next.id)}><span>{paperText(lang,next).title}</span></Link>
+      <p>{t.paper.next}</p><Link href={url(lang,'research/'+next.id)}><span>{paperTitle(lang,next)}</span></Link>
     </div>}
   </article>
 </Site>

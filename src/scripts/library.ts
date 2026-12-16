@@ -40,11 +40,22 @@ function setBook(book: HTMLElement, open: boolean) {
 function close() {
   if (opened) setBook(opened, false);
 }
+function revealPage(book: HTMLElement, animate: boolean) {
+  const rect = book.getBoundingClientRect();
+  if (rect.top >= 0 && rect.bottom <= innerHeight) return;
+  book.scrollIntoView({
+    block: rect.height > innerHeight ? 'end' : 'nearest',
+    behavior: animate && !reduced.matches ? 'smooth' : 'instant',
+  });
+}
 for (const book of volumes) {
   book.querySelector('.ab-book')!.addEventListener('click', () => {
     const same = book === opened;
     close();
-    if (!same) setBook(book, true);
+    if (!same) {
+      setBook(book, true);
+      revealPage(book, true);
+    }
     syncURL();
   });
 }
@@ -89,13 +100,11 @@ async function prepare() {
     if (!res.ok) throw Error();
     bodies = await res.json();
     status.value = '';
-    render(false);
   } catch {
     status.value = section.dataset.error!;
     allText.checked = false;
   } finally {
     loading = false;
-    syncURL();
   }
 }
 function render(animate = true, bookId?: string) {
@@ -190,7 +199,12 @@ function render(animate = true, bookId?: string) {
         );
     });
   }
-  prepare();
+  if (allText.checked && !bodies && !loading) {
+    prepare().then(() => {
+      render(false, opened?.dataset.id);
+      syncURL();
+    });
+  }
 }
 function syncURL() {
   const target = new URL(location.href);
@@ -207,7 +221,7 @@ function syncURL() {
   target.searchParams.delete('theme');
   languageLinks.forEach((l) => (l.search = target.search));
 }
-function restore() {
+async function restore() {
   const args = new URLSearchParams(location.search);
   field = fields.find((b) => b.dataset.field === args.get('field'))?.dataset.field || 'all';
   search.value = args.get('q') || '';
@@ -224,6 +238,14 @@ function restore() {
   if (view !== 'list' || args.has('book')) view = 'shelf';
   page = Math.floor(Number(args.get('page'))) || 1;
   const id = args.get('book') || '';
+  // A full-text match may be missing from the title and abstract. Don't
+  // discard the selected volume or its page before the text is available.
+  if (allText.checked && search.value.trim() && !bodies) {
+    const originalURL = location.href;
+    shelf.hidden = true;
+    await prepare();
+    if (location.href !== originalURL) return;
+  }
   render(false, id);
   const b = volumes.find((b) => !b.hidden && b.dataset.id === id);
   if (b !== opened) {
@@ -234,8 +256,7 @@ function restore() {
       requestAnimationFrame(() =>
         requestAnimationFrame(() => {
           b.classList.remove('restoring');
-          const r = b.getBoundingClientRect();
-          if (r.top >= innerHeight || r.bottom <= 0) b.scrollIntoView({ block: 'center' });
+          if (opened === b) revealPage(b, false);
         }),
       );
     }

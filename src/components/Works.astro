@@ -1,5 +1,5 @@
 ---
-import { dateLabel, paperText, text, url, type Language } from '../data/site';
+import { dateLabel, paperTitle, text, url, type Language } from '../data/site';
 import { type Paper } from '../data/research';
 import Icon from './Icon.astro';
 interface Props { lang: Language; papers: Paper[] }
@@ -10,8 +10,8 @@ const { lang, papers } = Astro.props;
     <a class="paper-row" href={url(lang,'research/'+p.id)}>
       <span class="mini" style={'--study: study-'+p.id}><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
       <div class="row-copy">
-        <div class="notation"><span>{text(lang).fields[p.field]}</span><em></em>{text(lang).book.preprint}</div>
-        <h3>{paperText(lang,p).title}</h3>
+        <div class="notation"><span>{text(lang).fields[p.field]}</span><em></em>{p.venue || text(lang).book.preprint}</div>
+        <h3>{paperTitle(lang,p)}</h3>
         <div class="byline" dir="ltr">{p.authors.map(a=>a.name).join(', ')}</div>
       </div>
       <time datetime={p.date}>{dateLabel(lang,p.date)}</time><Icon name="arrow" />

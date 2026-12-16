@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Kütüphane",
-    "description": "Üyelerin ve çalışma arkadaşlarının ön baskıları ile kısa, görsel açıklamalar.",
+    "description": "Üyelerin ve çalışma arkadaşlarının ön baskıları.",
     "filter": "Alana göre süz",
     "all": "Tümü",
     "search": "Başlık veya yazar ara",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Aç",
     "close": "Kapat",
-    "note": "Okuma notu",
-    "more": "Notlar",
-    "original": "Aslını oku",
-    "source": "Metin",
+    "details": "Makale bilgileri",
     "preprint": "Ön baskı"
   },
   "paper": {
-    "question": "Araştırma sorusu",
-    "findings": "Yöntem ve bulgular",
-    "read": "Ön baskıyı oku",
     "next": "Sonraki makale"
   },
   "counts": {
@@ -104,42 +98,12 @@
       "bio": "Ön baskılar sınırlı gözlemlerden istatistiksel çıkarımı, gezilebilir grafların geometrisini ve nicemlemenin vektör arama kararlarına etkisini inceliyor."
     }
   },
-  "papers": {
-    "25156159": {
-      "title": "Lee–Yang sıfırları için manyetik alınganlık sınırları",
-      "brief": "Her spinin alınganlığı sınırlıysa ilk sıfır çifti pozitif reel eksene ne kadar yaklaşabilir?",
-      "question": "Sonlu bir Ising ferromıknatısında sıfır alandaki yerel alınganlıklar aynı üst sınırı taşırsa ilk sıfır orijine ne kadar yaklaşabilir?",
-      "findings": "Düzgün alanda kesin alt sınır bulunuyor. Yerel maksimum veya uzamsal ortalama sınırlandığında sistem büyüklüğünün etkisi karşılaştırılıyor."
-    },
-    "25162256": {
-      "title": "Gezilebilir Öklid graflarında tamsayılılık farkı",
-      "brief": "Çemberde yedi hedef var. Merkezden bir kenar en çok üç hedefe yaklaştırır. En az üç kenar gerekir.",
-      "question": "Her noktadan seçilen hedefe daha yakın bir komşuya geçilebilmesi için kaç kenar gerekli?",
-      "findings": "Doğrusal programda kesirli kenarlara izin vermek gerekli sayıyı düşük gösterebilir. Nokta sayısı ve boyut birlikte arttığında oluşabilecek en büyük fark inceleniyor."
-    },
-    "25203245": {
-      "title": "İndirgenemez matris yarıgruplarında en küçük rank",
-      "brief": "Izgara çizgiye dönüşünce rank ikiden bire iner. Tüm çarpımların en küçük rankı belirlenebilir mi?",
-      "question": "İki matris tüm matris cebirini üretiyor ve hiçbir çarpım sıfır değil. Her sırada çarpıldıklarında en küçük rank nedir?",
-      "findings": "Bu koşullardaki iki 4 × 4 tamsayı matrisi için en küçük rankın bir mi iki mi olduğu algoritmik olarak belirlenemez. Sonuç başka pozitif ranklara da genişletilir."
-    },
-    "25203293": {
-      "title": "Gizli Markov modellerinde sonlu pencereyle karar verme",
-      "brief": "İki kayıt farklı başlayıp aynı bitiyor. Yalnızca son gözlemlerle her zaman aynı kararı verebilir miyiz?",
-      "question": "Gizli bir olayın olasılığının eşiği geçip geçmediğini anlamak için ne kadar geçmiş gerekli? İlk durumun çabuk unutulması yeterli mi?",
-      "findings": "Model sabitken yalnızca rasyonel eşik değişiyor. Zincir üç gözlemsiz adımda ilk dağılımını unutsa bile sonlu bir pencerenin varlığı karar verilemez bir problem olabiliyor."
-    },
-    "25203347": {
-      "title": "Zaman tersine döndüğünde kaç değişken işaret değiştirir?",
-      "brief": "Hareketi geri sarınca aynı konumda hız tersine döner. Kaç koordinat böyle davranmalı?",
-      "question": "Gözlenen yörüngedeki zaman simetrisi gizli durumda nasıl yeniden elde edilir?",
-      "findings": "Sürekli zamanlı doğrusal Gauss modelleri eşit aralıklı konumları ve hız varyansını yeniden üretir. Tam denge ile zaman yönünün az da olsa ayırt edilebildiği durum karşılaştırılır."
-    },
-    "25203424": {
-      "title": "Tek bir yörüngeden gizli hızların sayısını bulmak",
-      "brief": "Hareket tersine çevrildiğinde aynı görünse bile ölçüm öncesi ve sonrası yer değiştirmeler gizli hızları ele verebilir.",
-      "question": "Tek bir durağan skaler Gauss yörüngesi için kurulan denge modelinde zaman tersine döndüğünde kaç değişken hız gibi işaret değiştirmeli?",
-      "findings": "Gözlemin iki yanındaki artışlar karşılaştırılarak sonlu örneklem için alt güven sınırı bulunuyor. Pencereler örtüşebilir ve karışma süresini bilmek gerekmez."
-    }
+  "titles": {
+    "25156159": "Lee–Yang sıfırları için manyetik alınganlık sınırları",
+    "25162256": "Gezilebilir Öklid graflarında tamsayılılık farkı",
+    "25203245": "İndirgenemez matris yarıgruplarında en küçük rank",
+    "25203293": "Gizli Markov modellerinde sonlu pencereyle karar verme",
+    "25203347": "Zaman tersine döndüğünde kaç değişken işaret değiştirir?",
+    "25203424": "Tek bir yörüngeden gizli hızların sayısını bulmak"
   }
 }

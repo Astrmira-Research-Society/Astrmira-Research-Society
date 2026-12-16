@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Biblioteca",
-    "description": "Preprints de membros da Astrmira e colaboradores com breves notas de leitura ilustradas.",
+    "description": "Preprints dos membros da sociedade e de seus colaboradores.",
     "filter": "Filtrar por área",
     "all": "Todas",
     "search": "Buscar por título ou autor",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Abrir",
     "close": "Fechar",
-    "note": "Nota de leitura",
-    "more": "Ler nota",
-    "original": "Ler original",
-    "source": "Original",
+    "details": "Detalhes do artigo",
     "preprint": "Preprint"
   },
   "paper": {
-    "question": "Questão de pesquisa",
-    "findings": "Método e resultados",
-    "read": "Ler o preprint",
     "next": "Próximo artigo"
   },
   "counts": {
@@ -105,42 +99,12 @@
       "bio": "Os preprints tratam da inferência estatística com observações limitadas, da geometria de grafos navegáveis e dos efeitos da quantização nas decisões de busca vetorial."
     }
   },
-  "papers": {
-    "25156159": {
-      "title": "Suscetibilidade e limites ótimos para os zeros de Lee–Yang",
-      "brief": "Com a suscetibilidade de cada spin limitada, até onde o primeiro par de zeros se aproxima do eixo real positivo?",
-      "question": "Num ferromagneto de Ising finito, qual é a menor distância do primeiro zero à origem sob um limite comum para as suscetibilidades locais em campo nulo?",
-      "findings": "Os autores obtêm o ínfimo exato em campo uniforme e comparam o efeito do tamanho do sistema ao limitar o máximo local ou a média espacial."
-    },
-    "25162256": {
-      "title": "Lacunas de integralidade em grafos euclidianos navegáveis",
-      "brief": "Sete destinos estão num círculo. Uma aresta a partir do centro aproxima de no máximo três deles. São necessárias pelo menos três arestas.",
-      "question": "Quantas arestas garantem que, de qualquer ponto, se possa avançar a um vizinho mais próximo do destino?",
-      "findings": "Uma relaxação linear que admite frações de arestas pode subestimar a quantidade necessária. O estudo examina a maior lacuna possível quando a dimensão e o número de pontos crescem juntos."
-    },
-    "25203245": {
-      "title": "Posto mínimo em semigrupos irredutíveis de matrizes",
-      "brief": "A malha se reduz a uma reta e o posto cai de dois para um. Podemos determinar o menor posto de todos os produtos?",
-      "question": "Duas matrizes geram toda a álgebra de matrizes sem produtos nulos. Qual é o menor posto possível ao multiplicá-las em qualquer ordem?",
-      "findings": "Para duas matrizes inteiras de ordem quatro com essas propriedades, decidir se o posto mínimo é um ou dois é indecidível. O resultado se estende a outros postos positivos."
-    },
-    "25203293": {
-      "title": "Decisão com janela finita em modelos ocultos de Markov",
-      "brief": "Dois registros começam de forma diferente e terminam da mesma maneira. O trecho final basta para decidir?",
-      "question": "Quanto do histórico é preciso guardar para saber se a probabilidade de um evento oculto supera um limiar? Basta esquecer rapidamente o estado inicial?",
-      "findings": "O modelo é fixo e apenas o limiar racional varia. Mesmo que a cadeia esqueça a distribuição inicial após três passos sem observação, a existência de uma janela finita pode ser indecidível."
-    },
-    "25203347": {
-      "title": "Quantas variáveis mudam de sinal na reversão temporal?",
-      "brief": "No movimento inverso, a velocidade em cada posição troca de sinal. Quantas coordenadas precisam fazer o mesmo?",
-      "question": "Como reproduzir no estado oculto a simetria temporal observada na trajetória?",
-      "findings": "Modelos gaussianos lineares em tempo contínuo reproduzem posições a intervalos iguais e a variância da velocidade. O estudo compara o equilíbrio exato com uma direção do tempo ligeiramente perceptível."
-    },
-    "25203424": {
-      "title": "Quantas velocidades ocultas uma trajetória revela?",
-      "brief": "Os deslocamentos antes e depois de cada medida podem revelar velocidades ocultas, mesmo numa trajetória reversível.",
-      "question": "Dada uma única trajetória gaussiana escalar estacionária, quantas variáveis de um modelo de equilíbrio precisam mudar de sinal com a inversão do tempo?",
-      "findings": "A comparação dos incrementos dá um limite inferior de confiança para amostras finitas. As janelas podem se sobrepor e não é preciso conhecer o tempo de mistura."
-    }
+  "titles": {
+    "25156159": "Suscetibilidade e limites ótimos para os zeros de Lee–Yang",
+    "25162256": "Lacunas de integralidade em grafos euclidianos navegáveis",
+    "25203245": "Posto mínimo em semigrupos irredutíveis de matrizes",
+    "25203293": "Decisão com janela finita em modelos ocultos de Markov",
+    "25203347": "Quantas variáveis mudam de sinal na reversão temporal?",
+    "25203424": "Quantas velocidades ocultas uma trajetória revela?"
   }
 }

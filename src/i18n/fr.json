@@ -52,7 +52,7 @@
   },
   "library": {
     "heading": "Bibliothèque",
-    "description": "Les prépublications de nos membres et de leurs collègues, accompagnées de notes de lecture illustrées.",
+    "description": "Les prépublications des membres de la société et de leurs collaborateurs.",
     "filter": "Filtrer par discipline",
     "all": "Tout",
     "search": "Rechercher par titre ou auteur",
@@ -68,16 +68,10 @@
   "book": {
     "open": "Ouvrir",
     "close": "Fermer",
-    "note": "Note de lecture",
-    "more": "La note",
-    "original": "Lire l’original",
-    "source": "Original",
+    "details": "Détails de l’article",
     "preprint": "Prépublication"
   },
   "paper": {
-    "question": "Question de recherche",
-    "findings": "Méthode et résultats",
-    "read": "Lire la prépublication",
     "next": "Article suivant"
   },
   "counts": {
@@ -105,42 +99,12 @@
       "bio": "Ses prépublications portent sur l’inférence statistique à partir d’observations limitées, la géométrie des graphes navigables et les effets de la quantification sur la recherche vectorielle."
     }
   },
-  "papers": {
-    "25156159": {
-      "title": "Susceptibilité et bornes optimales sur les zéros de Lee–Yang",
-      "brief": "À quelle distance de l’axe réel positif peut se trouver la première paire de zéros si la susceptibilité est bornée ?",
-      "question": "Dans un ferromagnétique d’Ising fini, chaque susceptibilité locale à champ nul est majorée. Jusqu’où le premier zéro peut-il approcher l’origine ?",
-      "findings": "Les auteurs trouvent la borne inférieure exacte en champ uniforme et comparent l’effet de la taille du système selon que la borne porte sur le maximum local ou la moyenne spatiale."
-    },
-    "25162256": {
-      "title": "Écarts d’intégralité des graphes navigables euclidiens",
-      "brief": "Sept cibles sur un cercle. Une arête partant du centre rapproche d’au plus trois cibles. Il en faut au moins trois.",
-      "question": "Combien d’arêtes faut-il pour que, de tout sommet, un voisin soit plus proche de la destination choisie ?",
-      "findings": "Autoriser des fractions d’arête en programmation linéaire peut sous-estimer le coût. Les auteurs étudient l’écart maximal quand la dimension et le nombre de points augmentent ensemble."
-    },
-    "25203245": {
-      "title": "Rang minimal dans les semi-groupes irréductibles de matrices",
-      "brief": "La grille se réduit à une droite. Le rang passe de deux à un. Peut-on déterminer le rang minimal de tous les produits ?",
-      "question": "On multiplie deux matrices dans un ordre quelconque. Quel rang minimal peut-on atteindre si elles engendrent toute l’algèbre des matrices sans produit nul ?",
-      "findings": "Pour deux matrices entières de taille 4 × 4 sous ces hypothèses, distinguer le rang minimal un du rang deux est indécidable. Le résultat s’étend à d’autres rangs positifs."
-    },
-    "25203293": {
-      "title": "Décision à fenêtre finie dans les modèles de Markov cachés",
-      "brief": "Deux séries commencent différemment et se terminent de la même façon. Leur fin suffit-elle pour décider ?",
-      "question": "Quel historique conserver pour savoir si la probabilité d’un événement caché dépasse un seuil ? L’oubli rapide de l’état initial suffit-il ?",
-      "findings": "À modèle fixé, seul le seuil rationnel varie. Même si la chaîne oublie sa loi initiale après trois pas sans observation, l’existence d’une fenêtre finie peut être indécidable."
-    },
-    "25203347": {
-      "title": "Combien de variables changent de signe si le temps s’inverse ?",
-      "brief": "En inversant le film, la vitesse à chaque position change de signe. Combien de coordonnées doivent en faire autant ?",
-      "question": "Comment reproduire dans l’état caché la symétrie temporelle observée sur la trajectoire ?",
-      "findings": "Des modèles gaussiens linéaires en temps continu reproduisent des positions à intervalles réguliers et une variance de vitesse. Les auteurs comparent l’équilibre exact au cas où le sens du temps reste légèrement discernable."
-    },
-    "25203424": {
-      "title": "Compter les vitesses cachées à partir d’une trajectoire",
-      "brief": "Comparer les déplacements avant et après chaque mesure révèle des vitesses cachées, même si le mouvement semble réversible.",
-      "question": "Combien de variables changent de signe par renversement du temps dans un modèle d’équilibre compatible avec une seule trajectoire gaussienne scalaire stationnaire ?",
-      "findings": "Les accroissements de part et d’autre de chaque observation donnent une borne de confiance inférieure à échantillon fini. Les fenêtres peuvent se chevaucher et le temps de mélange peut être inconnu."
-    }
+  "titles": {
+    "25156159": "Susceptibilité et bornes optimales sur les zéros de Lee–Yang",
+    "25162256": "Écarts d’intégralité des graphes navigables euclidiens",
+    "25203245": "Rang minimal dans les semi-groupes irréductibles de matrices",
+    "25203293": "Décision à fenêtre finie dans les modèles de Markov cachés",
+    "25203347": "Combien de variables changent de signe si le temps s’inverse ?",
+    "25203424": "Compter les vitesses cachées à partir d’une trajectoire"
   }
 }

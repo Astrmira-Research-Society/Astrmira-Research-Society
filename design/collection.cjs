@@ -1,8 +1,8 @@
 // Covers for the additional studies. Lines are normalized to the same 240 × 150 plate.
-const notes = require('../src/data/notes.json');
+const covers = require('../src/data/covers.json');
 module.exports = function collection({ seq, pair, pt, path, circle, dot, dial, tau }) {
   return Object.fromEntries(
-    Object.entries(notes).map(([id, note]) => [
+    Object.entries(covers).filter(([, cover]) => cover.plate).map(([id, {plate}]) => [
       id,
       () => {
         const seed = Number(id.replace(/\D/g, '')) % 947;
@@ -134,7 +134,7 @@ module.exports = function collection({ seq, pair, pt, path, circle, dot, dial, t
             focus('218 75')
           );
         }
-        switch (note.plate) {
+        switch (plate) {
           case 'cycle':
             return (
               dial() +
@@ -224,7 +224,7 @@ module.exports = function collection({ seq, pair, pt, path, circle, dot, dial, t
               seq(7, (i) =>
                 path('M' + pts.filter((_, j) => j % 5 !== i % 5).join('L'), '', 0.64, 0.38),
               ) +
-              highlight('M' + pts.filter((_, j) => note.plate === 'signal' || j % 3 !== 1).join('L'))
+              highlight('M' + pts.filter((_, j) => plate === 'signal' || j % 3 !== 1).join('L'))
             );
           }
           case 'zero':
@@ -341,7 +341,7 @@ module.exports = function collection({ seq, pair, pt, path, circle, dot, dial, t
             );
           }
           default:
-            throw Error(note.plate);
+            throw Error(plate);
         }
       },
     ]),

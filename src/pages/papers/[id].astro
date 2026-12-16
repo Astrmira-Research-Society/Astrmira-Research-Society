@@ -47,8 +47,8 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
 </head>
 <body class="reader" data-study={p.id} data-pages={p.pages} data-flow={p.html?'yes':'no'}>
   <header class="reader-bar">
-    <a id="overview" href={'/en/research/'+p.id+'/'}><span></span>Astrmira</a>
-    <div class="running">{p.original}</div>
+    <a id="overview" href={'/en/research/'+p.id+'/'} data-title="back"><Icon name="back"/><span></span>Astrmira</a>
+    <a class="running" href={'/en/research/'+p.id+'/'}>{p.original}</a>
     <div class="utilities">
       <button data-panel="toc" data-title="contents"><Icon name="list"/></button>
       <button data-panel="search" data-title="find"><Icon name="search"/></button>

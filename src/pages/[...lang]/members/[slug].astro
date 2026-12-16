@@ -3,7 +3,7 @@ import Site from '../../../layouts/Site.astro';
 import Bookplate from '../../../components/Bookplate.astro';
 import Works from '../../../components/Works.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, profileText, text, pick, url, paperText, type Language } from '../../../data/site';
+import { languagePaths, profileText, text, pick, url, paperTitle, type Language } from '../../../data/site';
 import { members, type Member } from '../../../data/members';
 import { worksOf, topics, selection } from '../../../data/research';
 import ui from '../../../i18n/reader.json';
@@ -72,7 +72,7 @@ const schema = {
         <h2>{t.members.works}</h2>
         <Link href={url(lang,'research')+'?view=list&author='+encodeURIComponent(m.name[1])}>{ui[lang].list} · {papers.length}</Link>
       </div>
-      <div class="profile-works">{papers.map(p=><a href={url(lang,'research/'+p.id)}><time>{p.date}</time><span dir="auto">{paperText(lang,p).title}</span></a>)}</div>
+      <div class="profile-works">{papers.map(p=><a href={url(lang,'research/'+p.id)}><time>{p.date}</time><span dir="auto">{paperTitle(lang,p)}</span></a>)}</div>
     </section>}
   </article>
 </Site>

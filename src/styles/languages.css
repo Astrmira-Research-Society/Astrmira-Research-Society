@@ -86,12 +86,6 @@ html:not(:lang(zh),:lang(en)) .library .ab-title {
   hyphens: auto;
 }
 html:not(:lang(zh),:lang(en)) .library .ab-title.long { font-size: 7.05cqw; }
-html:not(:lang(zh),:lang(en)) .library .ab-brief {
-  font-size: clamp(13px, 5.16cqw, 18px);
-  line-height: 1.4;
-  overflow-wrap: anywhere;
-  hyphens: auto;
-}
 html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) :is(h1,h2,h3,p,.library .ab-title):not(.intro h1) {
   letter-spacing: normal;
   line-height: 1.55;
@@ -100,10 +94,8 @@ html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-title {
   font-size: 7.25cqw;
   line-height: 1.4;
 }
-html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-brief { font-size: 4.9cqw; }
 .library .ab-front .ab-top span { min-width: 0; overflow-wrap: anywhere; }
-.library .ab-front .ab-drawing { min-height: 23cqw; }
-.library .ab-inside .ab-source { gap: 3px; }
+.library .ab-front .ab-drawing { min-height: 16cqw; }
 .library .filters { flex-wrap: wrap; row-gap: 0; }
 @media (min-width: 761px) and (max-width: 1100px) {
   html:not(:lang(zh),:lang(en)) nav { gap: 1.7vw; }
@@ -136,7 +128,6 @@ html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-brief { font-size:
 [dir='rtl'] .library .ab-imprint span:first-child { direction: ltr; }
 [dir='rtl'] :is(.byline,.authors,.original,.ab-by) { text-align: right; }
 [dir='rtl'] .foot-brand { margin-inline: auto 0; }
-[dir='rtl'] .ab-source:first-child .icon { scale: -1 1; }
 @media (max-width: 940px) {
   [dir='rtl'] .person-title > span { left: auto; right: 0; }
   [dir='rtl'] :is(.person-title h3,.person-row p) { padding-left: 0; padding-right: 62px; }
