@@ -1,0 +1,730 @@
+{
+  "24263064": {
+    "topic": "systems",
+    "plate": "cut",
+    "title": "精确 Top-k 检索的排名认证与共享读取",
+    "question": [
+      "多个查询都要核验同一条候选向量，怎样减少重复的外存读取？",
+      "Which reads can several queries share while certifying exact top-k answers?"
+    ],
+    "findings": [
+      "文章区分不同排名保证的要求，研究中间精度表示和共享读取对实际传输量的影响。",
+      "The authors compare ranking contracts and intermediate representations to account for shared and private reads."
+    ]
+  },
+  "24263537": {
+    "topic": "recovery",
+    "plate": "cut",
+    "title": "高斯学习中的海森矩阵与决策反转",
+    "question": [
+      "一个更贴近真实曲率的近似，是否一定能选出更好的下一步？",
+      "Does a more faithful Hessian always select a better next step?"
+    ],
+    "findings": [
+      "研究在潜高斯模型中比较局部曲率、有限步决策和实际目标值，刻画近似精度与行动收益的差异。",
+      "The authors examine reversals between curvature accuracy and the realized objective in latent Gaussian precision learning."
+    ]
+  },
+  "24264350": {
+    "topic": "logic",
+    "plate": "signal",
+    "title": "有限状态贝叶斯滤波的有限后缀证书",
+    "question": [
+      "只保存最近的一段输入，能否在重启后保证下一次决策可靠？",
+      "Can the recent suffix of a record certify a decision after a filter restarts?"
+    ],
+    "findings": [
+      "研究区分恢复后验与证明当前动作两种要求，比较模型确定和存在不确定性时所需的记忆。",
+      "The analysis distinguishes a certificate for one action from posterior recovery and explores the effect of model uncertainty."
+    ]
+  },
+  "24264578": {
+    "topic": "recovery",
+    "plate": "wave",
+    "title": "衰减过程的累计产量最优恢复",
+    "question": [
+      "产物会流失，测量也有误差。怎样从有限次存量读数推回累计产量？",
+      "How precisely can cumulative production be recovered from noisy measurements of a decaying stock?"
+    ],
+    "findings": [
+      "研究比较瞬时和窗口观测，分析采样时机、存活率与校准误差给估计精度带来的限制。",
+      "The authors compare point and window observations and study how calibration and observation times limit accuracy."
+    ]
+  },
+  "24264760": {
+    "topic": "regret",
+    "plate": "box",
+    "title": "共享边界与耦合通量下的矩形选择",
+    "question": [
+      "要计算每个矩形的遗憾，和只找出最优矩形，计算代价相差多大？",
+      "How does the cost of reporting every regret differ from finding a single best rectangle?"
+    ],
+    "findings": [
+      "作者改变输出内容及不确定量的耦合方式，比较算法的时间、空间和条件下界。",
+      "The paper varies output requirements and coupling between uncertain fluxes to trace time and space tradeoffs."
+    ]
+  },
+  "25094585": {
+    "topic": "regret",
+    "plate": "box",
+    "title": "共享边界抵消与最大通量矩形",
+    "question": [
+      "面对通量的不确定性，怎样选一个即使事后比较也不会落后太多的矩形？",
+      "How can one choose a rectangle when its boundary flux is uncertain?"
+    ],
+    "findings": [
+      "两个矩形共享的边界贡献可以相消。作者利用这一性质构造精确算法，并分析计算与存储开销。",
+      "Shared boundary contributions cancel when alternatives are compared. The paper uses that cancellation to build an exact minimax algorithm."
+    ]
+  },
+  "25094848": {
+    "topic": "systems",
+    "plate": "pairs",
+    "title": "数据系统中正确性判据的实验研究",
+    "question": [
+      "一条查询得到两份答案，该比较哈希、逐项比较，还是允许误差？",
+      "When two query results disagree, which comparisons detect a genuine error?"
+    ],
+    "findings": [
+      "研究把比较结果的判据本身作为实验对象，分析不同判据怎样误报正确结果或漏过错误。",
+      "The authors test the comparison rules themselves, including hashes, exact differences and tolerances, against cases with known outcomes."
+    ]
+  },
+  "25094920": {
+    "topic": "regret",
+    "plate": "cut",
+    "title": "不确定用户的遗憾最小化与维数",
+    "question": [
+      "只展示少数候选项，怎样让不同偏好的用户都能找到接近最优的选择？",
+      "Can a short list offer a near-optimal choice to every user with uncertain preferences?"
+    ],
+    "findings": [
+      "作者研究偏好存在不确定性时的候选集，按空间维数比较问题的几何结构和求解难度。",
+      "The study separates the selection problem into three dimensional regimes and compares geometric covering methods."
+    ]
+  },
+  "25095057": {
+    "topic": "recovery",
+    "plate": "wave",
+    "title": "衰减过程的序贯观测设计",
+    "question": [
+      "上一次读数能否帮助决定下一次何时采样，进而降低最坏估计误差？",
+      "Does choosing each observation after seeing the previous one improve worst-case accuracy?"
+    ],
+    "findings": [
+      "作者比较固定采样与逐次决策，利用低维凸问题研究衰减条件下两者的误差界限。",
+      "A convex reduction compares fixed and sequential observation schedules under decay and studies when their errors coincide."
+    ]
+  },
+  "25095128": {
+    "topic": "recovery",
+    "plate": "wave",
+    "title": "衰减恢复中的观测窗口与相位限制",
+    "question": [
+      "把瞬时观测换成一段时间的累计读数，会失去哪部分产量信息？",
+      "Which features of production remain identifiable through observation windows?"
+    ],
+    "findings": [
+      "作者考察窗口通道的可辨识性，分析速率限制与观测相位如何共同影响最坏恢复误差。",
+      "The analysis links window placement, survival and rate constraints to limits on worst-case recovery."
+    ]
+  },
+  "25095184": {
+    "topic": "recovery",
+    "plate": "wave",
+    "title": "不确定衰减下的集合恢复",
+    "question": [
+      "物质一边产生一边衰减。只知道几次存量和衰减范围，累计产量可能是多少？",
+      "What total production is consistent with measured stocks when decay is uncertain?"
+    ],
+    "findings": [
+      "论文通过损失通量表示刻画可行产量集合，并分析观测容差和约束耦合带来的计算难度。",
+      "The study gives a loss-flux formulation for the feasible set and examines the computational effect of coupled constraints and tolerances."
+    ]
+  },
+  "25095290": {
+    "topic": "regret",
+    "plate": "box",
+    "title": "通量守恒与矩形选择中的耦合模式",
+    "question": [
+      "网格中多个面的通量一起变化，会怎样影响最坏情形下的矩形选择？",
+      "Which coupled flux changes can alter the ranking of grid rectangles?"
+    ],
+    "findings": [
+      "文章比较守恒条件和不同耦合模式，分析哪些通量自由度会改变候选矩形的相对表现。",
+      "The analysis isolates the effect of conservation constraints and shared modes on worst-case regret."
+    ]
+  },
+  "25095336": {
+    "topic": "logic",
+    "plate": "signal",
+    "title": "有限状态贝叶斯滤波器的恢复与交接",
+    "question": [
+      "滤波器重启后，什么时候能够停止保存旧状态的恢复信息？",
+      "After a Bayesian filter restarts, when can recovery data be discarded?"
+    ],
+    "findings": [
+      "研究在有限精度条件下，怎样用可检验的准则判断后验是否足够接近，以及何时交接状态。",
+      "The paper studies posterior certificates under finite precision and the conditions under which a scalar handoff is justified."
+    ]
+  },
+  "25095431": {
+    "topic": "recovery",
+    "plate": "cut",
+    "title": "任意外部极点重数下的有理矩优化",
+    "question": [
+      "只知道有限个矩，带重复极点的有理函数积分还能取哪些值？",
+      "How do repeated poles outside an interval affect the range of a rational integral?"
+    ],
+    "findings": [
+      "论文研究紧区间上非负测度的极值积分与联合取值范围，以及达到边界所需的原子数。",
+      "The authors study joint ranges over measures with given moments and characterize discrete representations at extremal values."
+    ]
+  },
+  "25095456": {
+    "topic": "systems",
+    "plate": "signal",
+    "title": "Adler-32 校验和与指定字节恢复",
+    "question": [
+      "已知校验和及哪些字节缺失，是否能唯一确定其中指定的一个字节？",
+      "Can the checksum determine one particular missing byte even when the entire message is ambiguous?"
+    ],
+    "findings": [
+      "作者把校验和拆成字节和与位置加权和，刻画擦除引起的歧义、饱和阈值及单字节恢复条件。",
+      "The two residues of Adler-32 yield conditions for erasure ambiguity, saturation and recovery of a nominated byte."
+    ]
+  },
+  "25095500": {
+    "topic": "recovery",
+    "plate": "poly",
+    "title": "双线性矩阵束的谱面体投影",
+    "question": [
+      "两个双线性约束共同确定的锥，何时可以用半正定矩阵投影表示？",
+      "When can the cone defined by a pair of bilinear constraints be described by a semidefinite projection?"
+    ],
+    "findings": [
+      "作者对实矩阵对的乘积投影锥分类，并把判定问题化为代数运算和秩的计算。",
+      "The authors classify real two-pairing pencils and reduce the decision to algebraic evaluations and ranks."
+    ]
+  },
+  "25095540": {
+    "topic": "recovery",
+    "plate": "poly",
+    "title": "二次归一化下的物理配额矩表示",
+    "question": [
+      "给定若干归一化后的观测量，至少需要多少个离散质量点来表示它们？",
+      "How many point masses are necessary to represent normalized moment observations?"
+    ],
+    "findings": [
+      "研究二次因子及其重数怎样影响精确的原子表示，并构造可认证的可行区域。",
+      "The authors connect multiplicities of quadratic factors to the number of atoms and give certified inner regions for the quotas."
+    ]
+  },
+  "25095564": {
+    "topic": "regret",
+    "plate": "box",
+    "title": "形状与面积受限的最小遗憾矩形选择",
+    "question": [
+      "限制矩形的长宽比、面积，或同时比较多个阶次，会怎样改变最优选择？",
+      "How do aspect ratio and area constraints change minimax-regret rectangle selection?"
+    ],
+    "findings": [
+      "文章从共享边界抵消出发，分别分析带几何约束的精确算法、近似方法和难度界限。",
+      "The paper extends shared-boundary cancellation to constrained rectangles and compares exact algorithms, approximations and hardness results."
+    ]
+  },
+  "25095593": {
+    "topic": "regret",
+    "plate": "poly",
+    "title": "四维定价遗憾集的几何与成本边界",
+    "question": [
+      "当候选项成本各不相同，有限预算下如何兼顾偏好不同的用户？",
+      "Which items should be offered when each has a price and users score them differently?"
+    ],
+    "findings": [
+      "论文将四维几何、多个候选等级和席位成本放到同一选择问题中，研究可行边界。",
+      "The paper analyzes the geometry of four-dimensional priced sets, including multiple lines of choices and tradeoffs between seats and prices."
+    ]
+  },
+  "25095618": {
+    "topic": "systems",
+    "plate": "signal",
+    "title": "事务端点凭据与 SQL 分页快照一致性",
+    "question": [
+      "逐页检查查询结果都正确，能否保证所有页面来自同一个快照？",
+      "Can individually correct pages still belong to incompatible snapshots?"
+    ],
+    "findings": [
+      "文章把单次结果比较扩展到事务历史和分页过程，研究哪些端点信息足以在线检验一致性。",
+      "The paper follows queries across transaction histories and pagination transcripts to determine what an online certificate must retain."
+    ]
+  },
+  "25156008": {
+    "topic": "ising",
+    "plate": "zero",
+    "title": "方差与拉普拉斯变换的最近零点",
+    "question": [
+      "一个有界随机变量的方差，能把最近的复零点限制在多大范围内？",
+      "How far from the origin can the nearest zero lie when the variance is known?"
+    ],
+    "findings": [
+      "论文给出最近零点距离与方差乘积的上界，并刻画何时达到等号。",
+      "For bounded variables the paper bounds the product of variance and distance by a multiple of the support width and identifies the equality cases."
+    ]
+  },
+  "25156092": {
+    "topic": "ising",
+    "plate": "zero",
+    "title": "用样本与矩估计无零圆盘和条带",
+    "question": [
+      "只看到一些随机样本，能否推断拉普拉斯变换在哪些区域内没有零点？",
+      "Can samples reveal a region where the Laplace transform has no zeros?"
+    ],
+    "findings": [
+      "作者分别考察零点到原点、到实轴的距离，研究样本和有限阶矩能支持怎样的一致估计。",
+      "The paper compares estimation of the distance to the origin with estimation of the distance to the real axis using observations and moments."
+    ]
+  },
+  "25156188": {
+    "topic": "ising",
+    "plate": "network",
+    "title": "铁磁体与横场伊辛模型的最小能隙",
+    "question": [
+      "允许改变边的符号、耦合强度和纵场，怎样让最低的两个能级最接近？",
+      "Which choices of signs, couplings and longitudinal fields bring the two lowest energy levels closest together?"
+    ],
+    "findings": [
+      "给定各边耦合强度上界和横场幅值下界后，作者找出达到最小全谱能隙的铁磁模型。",
+      "With separate bounds on the couplings and transverse fields, the paper identifies a ferromagnetic model attaining the minimum gap."
+    ]
+  },
+  "25156221": {
+    "topic": "ising",
+    "plate": "pairs",
+    "title": "匹配多项式幂的行列式表示",
+    "question": [
+      "用矩阵描述一个锥，与用行列式表示对应的多项式，需要一样大的矩阵吗？",
+      "Must a determinant representing a power of a matching polynomial be as small as a matrix describing its cone?"
+    ],
+    "findings": [
+      "研究完全二部图的匹配多项式，给出定厄米矩阵束大小的下界，揭示两种表示的规模差距。",
+      "For a family of complete bipartite graphs the paper separates a quadratic cone description from an exponential lower bound on a definite Hermitian representation."
+    ]
+  },
+  "25162227": {
+    "topic": "geometry",
+    "plate": "poly",
+    "title": "内接四维多胞体的面横截",
+    "question": [
+      "选出一些顶点，要求每个小四面体至少碰到一个。能省下多少顶点？",
+      "How many vertices must be chosen to meet every tetrahedron in a triangulation?"
+    ],
+    "findings": [
+      "作者在四面体内构造 Delaunay 剖分，使任何满足条件的选择都要包含几乎所有顶点。",
+      "The paper constructs Delaunay triangulations where almost every vertex is needed and relates them to facets in dimension four."
+    ]
+  },
+  "25162252": {
+    "topic": "geometry",
+    "plate": "cut",
+    "title": "半空间与球的强 ε 网的精确渐近",
+    "question": [
+      "怎样从给定点集中挑出尽量少的点，同时命中每个足够大的半空间或球？",
+      "How many of the original points suffice to hit every sufficiently populated halfspace or ball?"
+    ],
+    "findings": [
+      "文章比较不同维数和命中阈值给出的极端情形，确定强网最小规模的渐近行为。",
+      "The authors obtain sharp asymptotics for worst-case strong nets as dimension and the population threshold vary."
+    ]
+  },
+  "25162261": {
+    "topic": "geometry",
+    "plate": "wave",
+    "title": "三次多项式下包络与椭圆强 ε 网",
+    "question": [
+      "把多条三次曲线叠在一起，沿最下方走过时要换多少次曲线？",
+      "How often can the lowest of several cubic curves change along the line?"
+    ],
+    "findings": [
+      "文章构造复杂度达到相应上界量级的下包络，并将构造用于坐标轴平行椭圆的强 ε 网。",
+      "The construction attains the order of the Davenport–Schinzel bound and also gives strong epsilon nets for axis-parallel ellipses."
+    ]
+  },
+  "25202792": {
+    "topic": "logic",
+    "plate": "pairs",
+    "title": "无限波斯特对应问题的可判定性阈值",
+    "question": [
+      "两列词块按相同编号依次拼接，能否得到完全相同的无限序列？",
+      "Can the same sequence of choices produce identical infinite words on two tracks?"
+    ],
+    "findings": [
+      "两个词对时单侧无限问题可判定。文章证明即使词块都只由二进制符号组成，三个词对就能达到不可判定的情形。",
+      "The paper places the boundary between two pairs and three, even with nonempty binary words."
+    ]
+  },
+  "25203113": {
+    "topic": "logic",
+    "plate": "signal",
+    "title": "损失函数如何影响记忆指数的可计算性",
+    "question": [
+      "把较早的观测丢掉，预测的代价按什么速度下降？换一种衡量误差的方法，答案还能算出来吗？",
+      "Can changing the loss change whether the rate of forgetting is computable?"
+    ],
+    "findings": [
+      "作者用具有有理转移概率和发射概率的隐马尔可夫过程，比较不同损失下记忆指数的可计算性。",
+      "A finite hidden Markov process with rational probabilities lets the authors compare the computability of memory exponents under different losses."
+    ]
+  },
+  "25203182": {
+    "topic": "logic",
+    "plate": "fractal",
+    "title": "平面自仿射集的通用切片",
+    "question": [
+      "沿着平行直线切开同一幅分形，截面能呈现多少种不同的拓扑结构？",
+      "How many different topologies can parallel slices of one planar fractal exhibit?"
+    ],
+    "findings": [
+      "作者用两个有理仿射压缩构造一个平面吸引子，使康托空间的每个闭子集都能在切片中找到同胚副本。",
+      "Two rational affine contractions suffice for an attractor whose parallel slices realize every closed subset of Cantor space up to homeomorphism."
+    ]
+  },
+  "25203395": {
+    "topic": "motion",
+    "plate": "wave",
+    "title": "分辨高斯运动记忆的代价",
+    "question": [
+      "在同样长的时间里提高采样率，需要多少隐藏速度才能重现粒子的运动？",
+      "How many hidden velocities are needed as the frame rate increases?"
+    ],
+    "findings": [
+      "研究固定观测时长，分析采样变密时隐藏维度、记忆效应与相对熵率之间的关系。",
+      "At fixed recording duration the paper studies the tradeoff between hidden coordinates and relative entropy rate in a fractional trap."
+    ]
+  },
+  "25235851": {
+    "topic": "orders",
+    "plate": "cycle",
+    "title": "有限阿贝尔群中的唯一多重集和",
+    "question": [
+      "在有限群里给元素贴上标签，允许重复选取。一个和什么时候只有一种表示？",
+      "When is a sum of labels uniquely representable if repetitions are allowed?"
+    ],
+    "findings": [
+      "文章按群的阶及结构分类，刻画元素总数小于所有子集数量时，哪些群容许这种唯一表示。",
+      "Below the number of subsets the authors classify the finite abelian groups that admit such labels and characterize the possible group orders."
+    ]
+  },
+  "25235967": {
+    "topic": "fourier",
+    "plate": "zero",
+    "title": "极值多项式的零点与圆周上的点值估计",
+    "question": [
+      "一个多项式在圆周某一点的峰值，最多能比整圈平均值高多少？",
+      "How far above its circular mean can a polynomial peak at a single point?"
+    ],
+    "findings": [
+      "文章研究次数受限多项式的峰值与均值之比，利用极值多项式的零点位置改进线性上界。",
+      "The study relates the zeros of extremal polynomials to improvements in a linear bound for the peak-to-mean ratio."
+    ]
+  },
+  "25235987": {
+    "topic": "fourier",
+    "plate": "torus",
+    "title": "扩张环面上的伯恩斯坦–尼科尔斯基常数",
+    "question": [
+      "不断放大一个周期区域，最优不等式常数怎样接近欧氏空间中的值？",
+      "How closely can a large torus reproduce the sharp Euclidean inequality for bandlimited functions?"
+    ],
+    "findings": [
+      "研究限制频率范围的函数及齐次常系数微分算子，分析环面到欧氏空间极限中的尖锐常数。",
+      "For centrally symmetric frequency bodies the paper studies how the best constants for homogeneous differential operators pass to the Euclidean limit."
+    ]
+  },
+  "25236092": {
+    "topic": "fourier",
+    "plate": "wave",
+    "title": "高维尼科尔斯基常数首项修正的变号",
+    "question": [
+      "当空间维数不断升高，最优常数从哪一侧靠近极限？",
+      "From which side does the sharp constant approach its high-dimensional limit?"
+    ],
+    "findings": [
+      "对傅里叶支撑在单位球内的函数，作者研究首个修正项，指出它在指数越过 2 时变号。",
+      "The first correction for functions with spectrum in the unit ball changes sign as the exponent crosses two."
+    ]
+  },
+  "25236228": {
+    "topic": "motion",
+    "plate": "wave",
+    "title": "有记忆的高斯运动中的检验与逼近",
+    "question": [
+      "一段有噪声的粒子轨迹，能迫使我们在模型中保留多少隐藏状态？",
+      "How many hidden states does one noisy record of a trapped particle force us to retain?"
+    ],
+    "findings": [
+      "作者比较从样本检验状态维数和从已知分布逼近过程，研究两种问题共有的维数阈值。",
+      "The authors compare a statistical test on one trajectory with approximation of its known law and identify a shared dimension threshold."
+    ]
+  },
+  "25236253": {
+    "topic": "fourier",
+    "plate": "wave",
+    "title": "区间上傅里叶平衡测度的形状与衰减",
+    "question": [
+      "在一段区间上怎样分布质量，才能使傅里叶变换的加权能量最小？",
+      "Which distribution of mass on an interval minimizes the weighted energy of its Fourier transform?"
+    ],
+    "findings": [
+      "作者把极值整函数与概率测度联系起来，由此研究测度靠近端点时的形状和变换的衰减。",
+      "The authors relate the extremal entire function to a probability measure and study endpoint concentration and decay."
+    ]
+  },
+  "25236351": {
+    "topic": "motion",
+    "plate": "signal",
+    "title": "验证高斯序列最后一个隐藏维度的代价",
+    "question": [
+      "只有首尾两个读数相关时，需要重复观测多少次才能排除少一个状态的模型？",
+      "If only the endpoints are correlated, how many records certify the final hidden dimension?"
+    ],
+    "findings": [
+      "作者固定端点相关性，分析独立记录的数量如何影响对最后一个隐藏维度的检验。",
+      "A Gaussian family with a known minimal realization isolates the statistical cost of ruling out models with one fewer state."
+    ]
+  },
+  "25242533": {
+    "topic": "geometry",
+    "plate": "cut",
+    "title": "不同尺度下的几何横截与可导航图",
+    "question": [
+      "一组点中，怎样用少量样本命中每一个包含足够多点的区域？",
+      "How small can a sample be while still meeting every range containing a prescribed fraction of the points?"
+    ],
+    "findings": [
+      "论文研究三维球和平面椭圆的强 ε 网，把横截问题与多面体的面以及可导航图的选边联系起来。",
+      "The paper studies strong epsilon nets for balls and ellipses alongside facet transversals and edge selection in navigable graphs."
+    ]
+  },
+  "25269660": {
+    "topic": "ising",
+    "plate": "zero",
+    "title": "首个零点之后的李–杨零点运动",
+    "question": [
+      "耦合增强时，首个零点靠向原点。第二个零点会一直朝同一方向移动吗？",
+      "Can the second Lee–Yang zero reverse course as the common coupling grows?"
+    ],
+    "findings": [
+      "作者在简单正则图上构造第二个零点反复转向的情形。所需转向次数可以事先指定。",
+      "The paper constructs regular graphs on which the second zero changes direction arbitrarily many times."
+    ]
+  },
+  "25269854": {
+    "topic": "ising",
+    "plate": "network",
+    "title": "从一个或两个格点反推李–杨问题",
+    "question": [
+      "只改变一个或两个格点上的外场，能从首个零点还原自旋之间的连接吗？",
+      "How much of the interaction graph can one recover by changing the field at one or two sites?"
+    ],
+    "findings": [
+      "在连通且边活度为代数数的模型中，作者给出逐对格点读数确定耦合的方法，并与单点观测比较。",
+      "For connected systems with algebraic edge activities the authors show how one reading per pair determines the couplings."
+    ]
+  },
+  "25269881": {
+    "topic": "ising",
+    "plate": "pairs",
+    "title": "有李–杨间隙的伊辛分布及其方差界",
+    "question": [
+      "如果首个零点与原点之间留有一段空隙，自旋总和的波动会受到怎样的限制？",
+      "How does a gap before the first Lee–Yang zero constrain spin fluctuations?"
+    ],
+    "findings": [
+      "论文刻画这类零场分布的闭凸包。其顶点由锁定的自旋块与块间配对构成，由此可求方差的精确界。",
+      "The closed convex hull of the admissible laws has explicit vertices built from locked blocks of spins and their pairings. These give sharp variance bounds."
+    ]
+  },
+  "25270017": {
+    "topic": "ising",
+    "plate": "lift",
+    "title": "随机提升图的伊辛累积量与首个李–杨零点",
+    "question": [
+      "把图的每个顶点复制多份，重新连接各层。局部相互作用相同，高阶相关性会怎样变化？",
+      "A graph lift preserves local interactions. How much can higher correlations change?"
+    ],
+    "findings": [
+      "文章比较随机提升图和基图上的有根累积量，将概率估计与首个李–杨零点的位置联系起来。",
+      "The authors compare rooted cumulants on random lifts with those on the base graph and study the implications for the first Lee–Yang zero."
+    ]
+  },
+  "25270058": {
+    "topic": "ising",
+    "plate": "zero",
+    "title": "随机提升图中李–杨零点的共同漂移",
+    "question": [
+      "换一张随机提升图，最靠前的几个零点会各自移动，还是一起偏移？",
+      "On changing the random lift, do the first zeros fluctuate separately or together?"
+    ],
+    "findings": [
+      "作者研究临界附近直到 Airy 边缘的尺度变化，找出多个零点在不同随机样本间共有的位移。",
+      "The analysis follows the zeros from the critical regime towards the Airy edge and identifies a common random shift."
+    ]
+  },
+  "25275109": {
+    "topic": "motion",
+    "plate": "signal",
+    "title": "探测隐藏耗散需要多少次观测",
+    "question": [
+      "一段二值记录倒放也看不出区别。把若干时刻放在一起看，能否发现背后的耗散？",
+      "How many readings of a reversible binary record are needed to detect hidden dissipation?"
+    ],
+    "findings": [
+      "作者构造了一族记录，在任意少于 L 个时刻上都与参照过程吻合，并求出实现这种隐藏所需的最少状态数。",
+      "The construction agrees with a reference process at every choice of fewer than L times. The paper also establishes the minimum number of hidden states needed for this agreement."
+    ]
+  },
+  "25275233": {
+    "topic": "orders",
+    "plate": "turn",
+    "title": "转向次数受限的子序列有多长",
+    "question": [
+      "从一列数中挑出几项，允许它们时升时降。若只许转向几次，至少能保留多少项？",
+      "How long a subsequence can we keep if it can switch between rising and falling only a few times?"
+    ],
+    "findings": [
+      "文章逐个长度计算保证值。允许至多六次转向时，已有的取整下界恰好达到保证值。从七次起，无穷多个长度上相差一项。",
+      "The rounded lower bound is exact through six turns. From seven onward the authors identify infinitely many lengths at which it misses by one."
+    ]
+  },
+  "25275260": {
+    "topic": "orders",
+    "plate": "cycle",
+    "title": "奇数阶完美西顿集与五阶分类",
+    "question": [
+      "允许重复取元素，要求每个和都恰好出现一次。五阶时集合还能有多大？",
+      "How many elements can a perfect Sidon set of order five contain?"
+    ],
+    "findings": [
+      "论文证明有限阿贝尔群中的完美 B₅ 集最多有三个元素，三种正大小都可以实现，并讨论相应的格铺砌。",
+      "The authors give a three-element ceiling for finite abelian groups, realize each positive size and connect the classification to lattice tilings."
+    ]
+  },
+  "25275281": {
+    "topic": "orders",
+    "plate": "cycle",
+    "title": "置换阶的熵与香农点附近的过渡",
+    "question": [
+      "随机打乱一副牌，重复同一次洗牌直到复原。要记录这个次数，需要多少信息？",
+      "Repeat the same shuffle until a deck returns to its starting order. How much information does that count carry?"
+    ],
+    "findings": [
+      "论文从循环长度的最小公倍数出发，给出不同阶数的 Rényi 熵主项，并描述它在香农点两侧如何过渡。",
+      "The authors group cycle types by their least common multiple and derive the leading Rényi entropy and a transition law on both sides of the Shannon point."
+    ]
+  },
+  "25275316": {
+    "topic": "orders",
+    "plate": "cut",
+    "title": "多个半空间判定需要多少独立性",
+    "question": [
+      "把随机输入分到几条边界的两侧。局部独立到什么程度，才能让联合判定接近完全独立时的结果？",
+      "When do partly independent inputs give the same joint threshold decisions as independent inputs?"
+    ],
+    "findings": [
+      "研究衡量多个阈值判定的联合符号分布，给出最坏总变差误差随半空间数量和独立阶数变化的上下界。",
+      "The worst total variation error for the joint signs scales as the number of halfspaces divided by the square root of the independence order, up to saturation."
+    ]
+  },
+  "25275332": {
+    "topic": "motion",
+    "plate": "branch",
+    "title": "一个岔口与任意多个最优重置速率",
+    "question": [
+      "扩散粒子不时回到起点。路径上多出一个岔口，会有多少种同样快的重置节奏？",
+      "How many resetting rates can minimize the time to reach a target on a branched path?"
+    ],
+    "findings": [
+      "文中先分析一端吸收、一端反射的区间，再构造带有单个岔口的网络，展示最优重置速率的个数怎样增加。",
+      "The paper starts with the unique optimum on an interval and constructs networks where adding a single junction admits arbitrarily many optimal rates."
+    ]
+  },
+  "2612-11517": {
+    "topic": "systems",
+    "plate": "network",
+    "title": "TriviumDB 智能体的嵌入式多模存储",
+    "question": [
+      "在有限内存中，一个长期运行的智能体如何一起查询向量、文档和关系？",
+      "How can a long-running agent search vectors, documents and relations within one memory budget?"
+    ],
+    "findings": [
+      "研究将多种检索需求放进同一个嵌入式存储系统，在内存受限及多个实例并行时评估查询开销。",
+      "TriviumDB combines multiple access paths in an embedded store. The evaluation examines query latency and private memory across colocated stores."
+    ]
+  },
+  "2611-22159": {
+    "topic": "systems",
+    "plate": "network",
+    "title": "Pelorus 双曲向量搜索的图索引",
+    "question": [
+      "表示层级关系的向量处在双曲空间，怎样用有限内存快速找到近邻？",
+      "How can a graph index follow hyperbolic distances while keeping memory bounded?"
+    ],
+    "findings": [
+      "Pelorus 利用空间的翘曲积结构组织图索引，通过不同数据分布研究召回率及其局限。",
+      "Pelorus exploits warped-product geometry and tests retrieval across datasets and stress cases with different radial profiles."
+    ]
+  },
+  "rs-11536138": {
+    "topic": "quant",
+    "plate": "network",
+    "title": "离线教师信息的检索价值",
+    "question": [
+      "把教师模型的信息提前存下来，能给压缩检索模型带来多大帮助？",
+      "What can a compressed retriever gain from teacher information stored offline?"
+    ],
+    "findings": [
+      "文章区分离线保留的信息与在线计算的贡献，研究哪些信息会真正改变检索决策。",
+      "The work separates stored information from online computation and examines how each affects retrieval decisions."
+    ]
+  },
+  "2610-22771": {
+    "topic": "quant",
+    "plate": "signal",
+    "title": "低比特大模型中尺度校准的跨精度迁移",
+    "question": [
+      "一个量化精度下校准的尺度，换到另一个精度时还适用吗？",
+      "Can scales calibrated at one bit depth transfer to another?"
+    ],
+    "findings": [
+      "研究固定整数编码和零点，考察尺度调整的跨精度迁移、局部性及读出方式的影响。",
+      "With codes and zero points fixed, the study examines locality, transfer between precisions and the role of the readout."
+    ]
+  },
+  "2609-09867": {
+    "topic": "quant",
+    "plate": "pairs",
+    "title": "极低比特量化中替换操作的上下文效应",
+    "question": [
+      "逐一测量每次权重替换的效果，能预测它们合起来的表现吗？",
+      "Do measurements on isolated weight replacements predict their combined effect?"
+    ],
+    "findings": [
+      "研究比较单独替换与联合替换，分析上下文如何影响量化模型的最终表现。",
+      "The study compares individual and joint replacements to measure the dependence of a quantization decision on its context."
+    ]
+  },
+  "2609-09854": {
+    "topic": "quant",
+    "plate": "network",
+    "title": "低比特量化何时保留向量检索决策",
+    "question": [
+      "量化后的距离整体更准，为什么最近邻的次序反而更容易互换？",
+      "Why can a better distance ranking lead to more nearest-neighbor mistakes?"
+    ],
+    "findings": [
+      "作者比较距离排序相关性、近邻判定与建图后的检索表现，考察表示变换改变搜索结果的途径。",
+      "The authors follow changes in pairwise decisions through graph construction and retrieval to compare ranking accuracy with search quality."
+    ]
+  }
+}

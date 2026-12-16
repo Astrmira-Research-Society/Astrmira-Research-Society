@@ -63,7 +63,7 @@
   "fields": {
     "physics": "Physique statistique",
     "maths": "Mathématiques",
-    "cs": "Informatique théorique"
+    "cs": "Informatique"
   },
   "book": {
     "open": "Ouvrir",

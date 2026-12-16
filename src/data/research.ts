@@ -1,33 +1,37 @@
 import type { Pair } from './site';
-
+import records from './records.json';
+import notes from './notes.json';
 export const fields = ['physics', 'maths', 'cs'] as const;
-
 export type Field = (typeof fields)[number];
-export interface Paper {
-  id: string;
-  date: string;
-  field: Field;
+export const topics = {
+  motion: ['physics', '时间反演与隐藏动力学', 'Time reversal and hidden dynamics'],
+  ising: ['physics', '伊辛模型与复零点', 'Ising models and complex zeros'],
+  geometry: ['maths', '几何横截与导航', 'Geometric transversals and navigation'],
+  fourier: ['maths', '傅里叶分析与极值问题', 'Fourier analysis and extrema'],
+  orders: ['maths', '排列与加性组合', 'Permutations and additive combinatorics'],
+  recovery: ['maths', '矩问题与最优恢复', 'Moments and optimal recovery'],
+  logic: ['cs', '可判定性与有限记忆', 'Decidability and finite memory'],
+  systems: ['cs', '数据系统与检索', 'Data systems and retrieval'],
+  regret: ['cs', '最小最大遗憾', 'Minimax regret'],
+  quant: ['cs', '量化与检索决策', 'Quantization and retrieval decisions'],
+} as const;
+export type Topic = keyof typeof topics;
+export const categories = Object.keys(topics) as Topic[];
+interface Note {
   title: Pair;
   cover?: string[];
-  authors: { name: string; member?: string }[];
-  doi: string;
-  figure?: string;
+  figure: string;
   brief: Pair;
   question: Pair;
   findings: Pair;
 }
-
-// Each record refers to a specific preprint version. Chinese titles and notes are editorial.
-export const papers: Paper[] = [
-  {
-    id: '25203424',
-    date: '2026-12-15',
-    field: 'physics',
+export type Paper = (typeof records)[number] & Note & { field: Field; topic: Topic };
+const illustrated: Record<string, Note & { topic: Topic }> = {
+  '25203424': {
+    topic: 'motion',
     figure: 'paths',
     title: ['从一条轨迹中估计隐藏速度的数量', 'Counting hidden velocities from a single trajectory'],
     cover: ['从一条轨迹中', '估计隐藏速度的数量'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }],
-    doi: '10.5281/zenodo.25203424',
     brief: [
       '在一条轨迹上选定时刻，比较它前后的位移。即使正放和倒放的统计规律相同，这些位移仍能提供隐藏速度的线索。',
       'Compare displacements just before and after each observation. Even if a trajectory looks the same in reverse, its increments can reveal traces of hidden velocities.',
@@ -41,18 +45,14 @@ export const papers: Paper[] = [
       'The authors compare increments on either side of an observation to construct a lower confidence bound from a finite sample. The windows may overlap, and the test does not require a known mixing time.',
     ],
   },
-  {
-    id: '25203293',
-    date: '2026-12-15',
-    field: 'cs',
+  '25203293': {
+    topic: 'logic',
     figure: 'window',
     title: [
       '隐马尔可夫模型中有限窗口决策的复杂性',
       'Forgetting Is Not Enough: The Complexity of Finite-Window Decisions in Hidden Markov Models',
     ],
     cover: ['隐马尔可夫模型中', '有限窗口决策的复杂性'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }],
-    doi: '10.5281/zenodo.25203293',
     brief: [
       '两段观测有相同的结尾，却有不同的开头。只看最近几次观测，能否始终作出与看完整段记录相同的判断？',
       'Two records end with the same observations but begin differently. Can a decision based only on recent observations always match one based on the full record?',
@@ -66,18 +66,14 @@ export const papers: Paper[] = [
       'The model stays fixed while the rational decision threshold varies. In the constructions presented here, even a hidden chain that forgets its starting distribution after three unobserved steps can give rise to an undecidable window-existence problem.',
     ],
   },
-  {
-    id: '25203347',
-    date: '2026-12-15',
-    field: 'physics',
+  '25203347': {
+    topic: 'motion',
     figure: 'time',
     title: [
       '时间反演时，有多少变量必须变号？',
       'How many variables must change sign under time reversal?',
     ],
     cover: ['时间反演时，有多少', '变量必须变号？'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }],
-    doi: '10.5281/zenodo.25203347',
     brief: [
       '正放和倒放同一段运动，经过同一位置时，速度方向相反。重建观测轨迹的模型中，至少要有多少个变量这样变号？',
       'Play a motion backwards. At the same position, the velocity now has the opposite sign. How many coordinates in a model must reverse in this way?',
@@ -91,15 +87,11 @@ export const papers: Paper[] = [
       'Continuous-time linear Gaussian models are fitted to equally spaced positions and a velocity variance. The paper compares exact equilibrium with a weaker condition allowing an observer a small advantage in telling time directions apart.',
     ],
   },
-  {
-    id: '25203245',
-    date: '2026-12-15',
-    field: 'maths',
+  '25203245': {
+    topic: 'logic',
     figure: 'ranks',
     title: ['不可约矩阵半群中的最小秩', 'Minimum Rank in Irreducible Matrix Semigroups'],
     cover: ['不可约矩阵半群', '中的最小秩'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }],
-    doi: '10.5281/zenodo.25203245',
     brief: [
       '图中的网格从平面压缩成一条线，秩从二降到一。反复相乘两个给定矩阵，能否判定所有乘积中最低的秩？',
       'A grid collapses onto a line as the rank falls from two to one. Given two matrices, can we determine the smallest rank of any product they generate?',
@@ -113,18 +105,14 @@ export const papers: Paper[] = [
       'For two four-by-four integer matrices under these conditions, the authors prove that deciding between minimum ranks one and two is undecidable. They extend the result to arbitrary positive target ranks.',
     ],
   },
-  {
-    id: '25162256',
-    date: '2026-12-14',
-    field: 'maths',
+  '25162256': {
+    topic: 'geometry',
     figure: 'graph',
     title: [
       '欧氏可导航图的线性规划整数间隙',
       'Sharp LP Integrality Gaps for Euclidean Navigable Graphs',
     ],
     cover: ['欧氏可导航图的', '线性规划整数间隙'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }, { name: 'Wenrui Zhao' }],
-    doi: '10.5281/zenodo.25162256',
     brief: [
       '七个目标均匀分布在圆周上。从圆心出发，一条边最多能让你靠近其中三个目标。要兼顾所有方向，至少得连三条边。',
       'Seven targets lie on a circle. One edge from the centre can bring you closer to at most three of them. At least three edges are needed to cover all seven.',
@@ -138,15 +126,11 @@ export const papers: Paper[] = [
       'Allowing fractional edges in a linear program can underestimate the number actually needed. The authors study the largest possible gap as both dimension and the number of sites grow.',
     ],
   },
-  {
-    id: '25156159',
-    date: '2026-12-13',
-    field: 'physics',
+  '25156159': {
+    topic: 'ising',
     figure: 'zeros',
     title: ['磁化率对李–杨零点的精确约束', 'Sharp susceptibility bounds for Lee–Yang zeros'],
     cover: ['磁化率对李–杨零点', '的精确约束'],
-    authors: [{ name: 'Xu Cao', member: 'xu-cao' }, { name: 'Wenxuan Xiao' }],
-    doi: '10.5281/zenodo.25156159',
     brief: [
       '在复平面上，寻找最靠近正实轴的一对零点。限制每个自旋的磁化率后，这对零点还能靠得多近？',
       'In the complex plane, look for the pair of zeros nearest the positive real axis. How close can they get when each spin’s susceptibility is bounded?',
@@ -160,8 +144,43 @@ export const papers: Paper[] = [
       'The paper identifies the infimum in a uniform field and compares the scaling of the first zero under bounds on maximum susceptibility and on its spatial mean.',
     ],
   },
-];
-
+};
+const editorial: Record<string, (typeof notes)[keyof typeof notes]> = notes;
+export const papers: Paper[] = records.map((r) => {
+  const entry = illustrated[r.id];
+  if (entry) return { ...r, ...entry, field: topics[entry.topic][0] };
+  const n = editorial[r.id];
+  if (!n || !(n.topic in topics)) throw new Error('Missing study note ' + r.id);
+  const topic = n.topic as Topic;
+  const question: Pair = [n.question[0], n.question[1]];
+  return {
+    ...r,
+    topic,
+    field: topics[topic][0],
+    figure: r.id,
+    title: [n.title, r.original] as Pair,
+    brief: question,
+    question,
+    findings: [n.findings[0], n.findings[1]] as Pair,
+  };
+});
+export const paperPath = (p: Paper) => '/papers/' + p.id + '/';
+export const paperByDoi = new Map(
+  papers.flatMap((p) =>
+    [p.doi, p.family, ...p.also, ...p.versions.map((v) => v.doi)].map(
+      (key) => [key.toLowerCase(), p] as const,
+    ),
+  ),
+);
+export function related(p: Paper) {
+  const direct = p.relations
+    .map((r) => paperByDoi.get(r.id.toLowerCase()))
+    .filter((x): x is Paper => !!x);
+  const inward = papers.filter((q) => q.relations.some((r) => paperByDoi.get(r.id.toLowerCase()) === p));
+  return Array.from(
+    new Set([...direct, ...inward, ...papers.filter((q) => q.topic === p.topic)]),
+  ).filter((q) => q !== p);
+}
 export const selection = ['25203424', '25162256', '25203293'].map((id) => {
   const paper = papers.find((p) => p.id === id);
   if (!paper) throw new Error('Unknown featured paper ' + id);

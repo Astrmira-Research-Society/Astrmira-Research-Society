@@ -2,24 +2,28 @@
 import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import Binding from '../../../components/Binding.astro';
-import { languagePaths, text, chinese, locales, type Language } from '../../../data/site';
-import { fields, papers } from '../../../data/research';
+import { languagePaths, text, chinese, locales, url, paperText, type Language } from '../../../data/site';
+import words from '../../../i18n/reader.json';
+import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
 import '../../../styles/library.css';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
 const t = text(lang);
 const {heading:title,description} = t.library;
+const u=words[lang];
 const tag = locales[lang].tag;
 const plurals = new Intl.PluralRules(tag);
 const counts = Array.from({length:papers.length+1},(_,n) =>
   (t.counts[plurals.select(n)] ?? t.counts.other).replace('{n}',n.toLocaleString(tag))
 );
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
+const months=[...new Set(volumes.map(p=>p.date.slice(0,7)))];
+const people=[...new Set(volumes.flatMap(p=>p.authors.map(a=>a.name)))];
 const categories = fields.filter(id=>papers.some(p=>p.field===id));
 ---
 <Site lang={lang} section="research" title={title} description={description}>
-  <div class="wrap inside library" data-open={t.book.open} data-close={t.book.close}>
+  <div class="wrap inside library" data-open={t.book.open} data-close={t.book.close} data-loading={u.loading} data-error={u.error}>
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
     <defs>
       <clipPath id="ab-paper-profile" clipPathUnits="objectBoundingBox">
@@ -33,6 +37,10 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
     <div class="library-title">
       <h1>{title}</h1>{chinese(lang) && <span class="side-en" lang="en">Research Library</span>}
       <span class="result-count" aria-live="polite" data-counts={JSON.stringify(counts)}>{counts[papers.length]}</span>
+      <div class="switches">
+        {(['shelf','list'] as const).map(v=><button type="button" data-view={v} aria-pressed={v==='shelf'} title={u[v]} aria-label={u[v]}><Icon name={v}/><span>{u[v]}</span></button>)}
+        <a href={url(lang,'research/topics')} aria-label={u.map} title={u.map}><Icon name="map"/><span>{u.map}</span></a>
+      </div>
     </div>
     <div class="tools">
       <div class="filters" role="group" aria-label={t.library.filter}>
@@ -42,10 +50,38 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       </div>
       <label class="lookup">
         <Icon name="search" />
-        <input id="search" type="search" aria-label={t.library.search} placeholder={t.library.placeholder} />
+        <input id="search" type="search" aria-label={u.search} placeholder={u.search} />
       </label>
     </div>
+    <div class="facet">
+      <select data-param="topic" aria-label={u.topics}><option value="">{u.topics}</option>{subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}</select>
+      <select data-param="author" aria-label={u.author}><option value="">{u.author}</option>{people.map(a=><option>{a}</option>)}</select>
+      <select data-param="month" aria-label={u.month}><option value="">{u.month}</option>{months.map(m=><option>{m}</option>)}</select>
+      <select data-param="sort" aria-label={u.newest}><option value="">{u.newest}</option><option value="asc">{u.oldest}</option><option value="az">{u.az}</option></select>
+      <label><input type="checkbox" id="whole" />{u.full}</label>
+      <output id="index-status"></output>
+      <button type="button" class="reset" hidden>{t.library.reset}</button>
+    </div>
     <div class="ab-shelf">{volumes.map(p=><Binding lang={lang} paper={p} />)}</div>
+    <div class="catalogue">{volumes.map(p=>{
+      const entry=paperText(lang,p);
+      const href=url(lang,'research/'+p.id)
+      return <article data-item={p.id}>
+        <a class="thumb" href={href} aria-label={entry.title}><img alt="" loading="lazy" width="240" height="150" src={'/figures/'+p.figure+'.svg'}/></a>
+        <div class="cat-copy">
+          <div class="cat-meta"><span>{t.fields[p.field]}</span> <time dir="ltr">{p.date}</time></div>
+          <h2><a dir="auto" href={href}>{entry.title}</a></h2>
+          <div class="cat-by" dir="ltr">{p.authors.map(a=>a.name).join(' · ')}</div>
+          <details><summary>{u.abstract}</summary><p lang="en" dir="ltr">{p.abstract||p.findings[1]}</p></details>
+        </div>
+        <div class="cat-links">
+          <a href={p.pages?paperPath(p)+'?lang='+lang:p.sourceUrl}>{u.read} <Icon name="arrow"/></a>
+          {p.pages>0&&<a href={paperPath(p)+'paper.pdf'}>PDF <Icon name="diagonal"/></a>}
+          <a href={href+'#cite'}>{u.cite}</a>
+        </div>
+      </article>
+    })}</div>
+    <div role="navigation" class="paging" aria-label={u.page} hidden><button type="button" data-page="-1"><Icon name="back"/>{u.previous}</button><span></span><button type="button" data-page="1">{u.next}<Icon name="arrow"/></button></div>
     <div class="empty" hidden>
       <p>{t.library.empty}</p>
       <button class="go" type="button">{t.library.reset}<Icon name="arrow"/></button>

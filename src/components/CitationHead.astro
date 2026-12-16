@@ -1,0 +1,15 @@
+---
+import {type Paper,paperPath} from '../data/research';
+import {origin} from '../data/bibliography';
+interface Props {paper: Paper}
+const {paper:p}=Astro.props;
+---
+<meta name="citation_title" content={p.original}/>
+{p.authors.map(a=><><meta name="citation_author" content={a.name}/>{a.orcid&&<meta name="citation_author_orcid" content={'https://orcid.org/'+a.orcid}/>}{'affiliation' in a&&a.affiliation&&<meta name="citation_author_institution" content={a.affiliation}/>}</>)}
+<meta name="citation_publication_date" content={p.date.replaceAll('-','/')}/>
+<meta name="citation_doi" content={p.doi}/>
+<meta name="citation_language" content="en"/>
+<meta name="citation_abstract_html_url" content={origin+(p.pages?paperPath(p):'/en/research/'+p.id+'/')}/>
+{p.pages>0&&<meta name="citation_pdf_url" content={origin+paperPath(p)+'paper.pdf'}/>}
+{p.keywords.map(key=><meta name="citation_keywords" content={key}/>)}
+<link rel="alternate" type="application/json" href={paperPath(p)+'metadata.json'}/>

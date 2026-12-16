@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "25275281",
+    "date": "2026-12-16",
+    "original": "Entropy of Random Permutation Orders Below and Across the Shannon Point",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275281",
+    "family": "10.5281/zenodo.25275280",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275281",
+    "license": "cc-by-4.0",
+    "abstract": "For a uniform permutation on n letters, we determine the Rényi entropy of its order at every fixed 0 < q < 1, including the leading constant. It grows as n^((1−q)/(2−q)) (log n)^(−1/(2−q)) times an explicit function of q. We also obtain a two-sided transition law. At q = 1 − t/log n the entropy divided by (log n)² tends uniformly on compact intervals to (eᵗ − 1 − t)/t², with value 1/2 at zero. The transition law also gives the large-deviation rate of the self-information of the observed order. The first proof groups multiples of a large prime before taking fractional powers. The second encodes the cycle types that share an order and bounds the information lost in merging them.",
+    "keywords": [
+      "random permutations",
+      "Rényi entropy",
+      "Shannon entropy",
+      "permutation order",
+      "large deviations",
+      "probabilistic number theory"
+    ],
+    "versions": [
+      {
+        "title": "Entropy of Random Permutation Orders Below and Across the Shannon Point",
+        "doi": "10.5281/zenodo.25275281",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275281"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "permutation-order-entropy-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275281/files/permutation-order-entropy-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25275233",
+    "date": "2026-12-16",
+    "original": "Exact Lengths and Sharp Weights for Subsequences with Bounded Turns",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275233",
+    "family": "10.5281/zenodo.25275232",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275233",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the exact length guaranteed for a subsequence with at most k changes of direction in any permutation of length n. Xu's rounded lower bound is exact at every length through six turns. From seven turns onward it misses by one infinitely often, on an explicitly described set of density zero for each fixed k. Assigning separate prices to peaks and valleys gives an exact inverse in terms of packing squares in a diagonal strip. The same construction gives exact weighted values at infinitely many lengths and the sharp uniform expansion √((2k+1)/n) − k/(2n) + O((k/n)^(3/2)) when n/k → ∞, including the problem in which the values themselves are the weights.",
+    "keywords": [
+      "k-modal subsequences",
+      "extremal combinatorics",
+      "Erdős–Szekeres theorem",
+      "permutations",
+      "weighted subsequences",
+      "square packing"
+    ],
+    "versions": [
+      {
+        "title": "Exact Lengths and Sharp Weights for Subsequences with Bounded Turns",
+        "doi": "10.5281/zenodo.25275233",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275233"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "modal-subsequences-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275233/files/modal-subsequences-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25275109",
+    "date": "2026-12-16",
+    "original": "How Many Observations Does It Take to Detect Hidden Dissipation?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275109",
+    "family": "10.5281/zenodo.25275108",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275109",
+    "license": "cc-by-4.0",
+    "abstract": "A reversible binary record can conceal dissipation from every joint law of fewer than L readings, even if their times are arbitrary. For every L ≥ 3 we construct such a record on exactly 2L − 2 hidden states and prove this state count minimal for agreement with a symmetric telegraph reference. At every fixed spacing, the L-frame law forces positive entropy production uniformly over compatible finite Markov models. For our family we also determine the number of independent records required to reject the entire equilibrium class up to constants depending only on the two error levels. A weighted reflection statistic achieves this rate at the spacing that maximizes the chi-squared separation from the reference.",
+    "keywords": [
+      "hidden dissipation",
+      "entropy production",
+      "Markov chains",
+      "time reversibility",
+      "telegraph process",
+      "hypothesis testing"
+    ],
+    "versions": [
+      {
+        "title": "How Many Observations Does It Take to Detect Hidden Dissipation?",
+        "doi": "10.5281/zenodo.25275109",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275109"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "telegraph-dissipation-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275109/files/telegraph-dissipation-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
+    "id": "25275316",
+    "date": "2026-12-16",
+    "original": "How Much Independence Fools Multiple Halfspaces?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275316",
+    "family": "10.5281/zenodo.25275315",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275316",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the amount of independence required to fool an arbitrary Boolean function of d halfspaces. If every set of at most k input rows has its product law, the worst total variation error in the joint signs is Θ(min{1, d/√k}). This holds for arbitrary vector-valued row contributions, including distributions with atoms or without a first moment, and retains equality as a separate outcome. For finite inputs we obtain matching bounds on the degree needed for pointwise upper and lower approximations with small mean gap. The matching example uses parallel cuts of a parity-conditioned bit sum. The upper bound retests only scores near their thresholds and compares all fixed retest schedules before summing over them. This yields the sharp Θ(d²/ε²) independence requirement for small error ε.",
+    "keywords": [
+      "bounded independence",
+      "halfspaces",
+      "pseudorandomness",
+      "total variation distance",
+      "threshold functions",
+      "sandwiching polynomials"
+    ],
+    "versions": [
+      {
+        "title": "How Much Independence Fools Multiple Halfspaces?",
+        "doi": "10.5281/zenodo.25275316",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275316"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bounded-independence-thresholds-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275316/files/bounded-independence-thresholds-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25270017",
+    "date": "2026-12-16",
+    "original": "Ising cumulants and the first Lee–Yang zero on random lifts",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25270017",
+    "family": "10.5281/zenodo.25270016",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25270017",
+    "license": "cc-by-4.0",
+    "abstract": "A graph cover preserves every local interaction but can change correlations at every order. For a fixed connected graph of cycle rank at least two, we prove that a random m-lift satisfies Watanabe's rooted cumulant comparison with probability 1 − O_G(1/m). The inequality is strict simultaneously at every lifted vertex, for all even orders, all lists of sites including repetitions, and all positive ferromagnetic couplings. It suffices that each ball of a fixed radius contain at most one cycle. We prove coefficientwise domination by the free tree of self-avoiding paths and develop a separate comparison that retains a short cycle when paths meet. For every cyclic base, the probability that strict first-zero comparison fails for some couplings and some nonnegative field direction is exp[−Θ_G(m log m)]. The first zero converges to the lower edge of the universal cover. We give a finite convex program for this edge and determine when it vanishes.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "random lifts",
+      "graph covers",
+      "cumulants",
+      "self-avoiding walks"
+    ],
+    "versions": [
+      {
+        "title": "Ising cumulants and the first Lee–Yang zero on random lifts",
+        "doi": "10.5281/zenodo.25270017",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25270017"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-cumulants-on-random-lifts-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25270017/files/ising-cumulants-on-random-lifts-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 19,
+    "html": true
+  },
+  {
+    "id": "25269881",
+    "date": "2026-12-16",
+    "original": "Ising laws with a Lee–Yang gap: exact mixtures and sharp variance bounds",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25269881",
+    "family": "10.5281/zenodo.25269880",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25269881",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the closed convex hull of finite zero-field ferromagnetic Ising laws whose first Lee–Yang zero in a prescribed positive direction is at least h. Its vertices are explicit. Lock spins into blocks, pair some of the blocks, and make the pairs and remaining blocks independent. The zero constraint fixes each paired correlation. Taking h equal to the law's first zero preserves that zero in every term. In a uniform field this gives the sharp magnetization variance at every size by an integer recurrence. Two explicit group sizes suffice to compute the limiting variance per spin, with a unique transition whenever the sizes differ. We classify finite attainment, characterize which interaction graphs reach the universal supremum, and compute the exact optimum on stars. At fixed gap the excess variance above independence is comparable to the matching number of the interaction graph. For selected pair correlations there is an exact complexity transition. At h ≥ π/4 weighted matching suffices. At every fixed h < π/4, deciding whether a set of pairs captures the optimal limiting yield is NP-complete.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "magnetization",
+      "variance bounds",
+      "convex hulls",
+      "graph matching"
+    ],
+    "versions": [
+      {
+        "title": "Ising laws with a Lee–Yang gap: exact mixtures and sharp variance bounds",
+        "doi": "10.5281/zenodo.25269881",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25269881"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-laws-with-a-lee-yang-gap-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25269881/files/ising-laws-with-a-lee-yang-gap-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 21,
+    "html": true
+  },
+  {
+    "id": "25270058",
+    "date": "2026-12-16",
+    "original": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25270058",
+    "family": "10.5281/zenodo.25270057",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25270058",
+    "license": "cc-by-4.0",
+    "abstract": "Consider a ferromagnetic Ising model on a random m-sheeted lift of a fixed graph, with a separate coupling for each edge type. At the critical nonbacktracking threshold the first Lee–Yang zeros are of order m^(−3/4). We identify their sample-to-sample fluctuations. After centering at the zeros of the averaged partition function, every fixed rank and every nonnegative field direction has the same random correction, up to an explicit deterministic factor, at order m^(−5/4). This holds jointly throughout the bounded critical window. On leaving the window on the subcritical side, the deterministic spacings follow the Airy zeros. The same random variable now translates all fixed ranks by an equal amount to first order. We also obtain Airy asymptotics at fixed subcritical parameters sufficiently close to the threshold. The common shift is a non-Gaussian sum of compensated Poisson cycle counts with an everywhere positive analytic density. It also describes the first random correction to the full lattice law of the fibre magnetizations in total variation. The proof identifies a smooth random function of the prescribed magnetizations by a two-copy calculation. Its value cancels under Gibbs normalization. Its curvature survives.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "random lifts",
+      "critical phenomena",
+      "Airy function",
+      "finite-size scaling",
+      "Poisson fluctuations"
+    ],
+    "versions": [
+      {
+        "title": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
+        "doi": "10.5281/zenodo.25270058",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25270058"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "a-common-random-shift-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25270058/files/a-common-random-shift-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 26,
+    "html": true
+  },
+  {
+    "id": "25275332",
+    "date": "2026-12-16",
+    "original": "One Junction Suffices for Arbitrarily Many Optimal Resetting Rates",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275332",
+    "family": "10.5281/zenodo.25275331",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275332",
+    "license": "cc-by-4.0",
+    "abstract": "For Poisson resetting to the starting point, a regular diffusion on a compact interval with one absorbing and one reflecting endpoint has a unique optimal rate. It is positive exactly when the unreset hitting time has coefficient of variation above one. Adding one branch point changes the conclusion completely. On a smooth Y-shaped metric tree we prescribe any finite nonempty set of positive globally optimal rates and any common mean, with a single reset point, one target and no vertex holding. The finite chain used at coexistence has the minimum possible size, 2k+3 states for k prescribed positive rates and zero. A smooth perturbation switches the global optimum from zero to the prescribed set while zero remains a strict local minimum. The proof combines a spectral comparison on intervals with rational interpolation on a reversible tree and exact retuning after smoothing.",
+    "keywords": [
+      "stochastic resetting",
+      "first-passage times",
+      "diffusion on metric graphs",
+      "optimal restart",
+      "reversible Markov chains",
+      "spectral theory"
+    ],
+    "versions": [
+      {
+        "title": "One Junction Suffices for Arbitrarily Many Optimal Resetting Rates",
+        "doi": "10.5281/zenodo.25275332",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275332"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "resetting-on-a-junction-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275332/files/resetting-on-a-junction-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25269854",
+    "date": "2026-12-16",
+    "original": "One site versus two in the inverse Lee–Yang problem",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25269854",
+    "family": "10.5281/zenodo.25269853",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25269854",
+    "license": "cc-by-4.0",
+    "abstract": "Can the first Lee–Yang zero reveal the interaction graph of a ferromagnet? Run an imaginary field at rate 1 + √2 on one or two chosen sites and at rate one elsewhere. For connected systems with algebraic edge activities, one reading per pair determines every coupling. One reading per site determines the entire family of one-site partition functions at that temperature, yet even this family at all temperatures leaves exponentially many nonisomorphic cubic bipartite expanders indistinguishable. With equal bonds the smallest connected examples have eight vertices, with the same twenty pairs at every positive temperature. The recovery proof combines transcendence with a quadratic whose discriminant at zero field is minus the pair correlation after normalization. For general ferromagnetic couplings we give a stable two-rate design and determine the sharp exponential cost of strong bonds.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "inverse Ising problem",
+      "graph reconstruction",
+      "identifiability",
+      "expander graphs",
+      "pair correlations"
+    ],
+    "versions": [
+      {
+        "title": "One site versus two in the inverse Lee–Yang problem",
+        "doi": "10.5281/zenodo.25269854",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25269854"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "one-site-versus-two-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25269854/files/one-site-versus-two-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 18,
+    "html": true
+  },
+  {
+    "id": "25275260",
+    "date": "2026-12-16",
+    "original": "Perfect Sidon Sets of Odd Order and the Classification at Order Five",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25275260",
+    "family": "10.5281/zenodo.25275259",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25275260",
+    "license": "cc-by-4.0",
+    "abstract": "A perfect B₅ set in a finite abelian group has at most three elements, and all three positive sizes occur. Equivalently, Δ₃ⁿ − Δ₂ⁿ tiles by a lattice precisely in positive ranks one and two. We also make the finiteness theorem for every fixed odd order 2r − 1 ≥ 3 effective. The key step counts multiplied shifts in two quotients. A nonzero image forces a common repeated letter throughout a fiber, which bounds the order of the image for large alphabets. For order five a character calculation on the elementary three-quotient and an integer sieve reduce the classification to eight prime-quotient tests.",
+    "keywords": [
+      "Sidon sets",
+      "additive combinatorics",
+      "finite abelian groups",
+      "lattice tilings",
+      "character sums",
+      "effective finiteness"
+    ],
+    "versions": [
+      {
+        "title": "Perfect Sidon Sets of Odd Order and the Classification at Order Five",
+        "doi": "10.5281/zenodo.25275260",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275260"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "perfect-odd-sidon-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25275260/files/perfect-odd-sidon-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25269660",
+    "date": "2026-12-16",
+    "original": "Programmable motion of Lee–Yang zeros beyond the first",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25269660",
+    "family": "10.5281/zenodo.25269659",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25269660",
+    "license": "cc-by-4.0",
+    "abstract": "As the common coupling of an Ising ferromagnet increases, the first Lee–Yang zero moves toward the origin. The second can change direction arbitrarily many times even on simple 32-regular graphs whose minimum cuts all isolate single vertices. This answers two questions of Kang. More generally, at any finite set of prescribed positive couplings, one regular graph can realize independent signs for the displacements from the zero-temperature limits and for any finite number of derivatives of any finite list of higher zeros. On translated low-temperature intervals we prove smooth approximation of arbitrary trajectories up to a common amplitude, with the degree fixed in advance. The proof separates local spin defects from reversals of large blocks. We also determine the sharp joint region of higher displacements relative to the first near complete alignment.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "ferromagnetism",
+      "regular graphs",
+      "low-temperature expansion",
+      "zero trajectories"
+    ],
+    "versions": [
+      {
+        "title": "Programmable motion of Lee–Yang zeros beyond the first",
+        "doi": "10.5281/zenodo.25269660",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25269660"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "programmable-lee-yang-zeros-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25269660/files/programmable-lee-yang-zeros-source-and-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25203424",
+    "date": "2026-12-15",
+    "original": "Counting hidden velocities from a single trajectory",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203424",
+    "family": "10.5281/zenodo.25203423",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203424",
+    "license": "cc-by-4.0",
+    "abstract": "A stationary scalar Gaussian trajectory has the same law in either direction of time. Can one record nevertheless rule out equilibrium models with too few velocity-like coordinates? We give a finite-sample lower confidence bound on the number of state directions that change sign under time reversal. The test compares increments on either side of each observation, permits overlapping windows and requires no mixing time or bound on the even dimension. For models away from equilibrium we bound the relative entropy rate of the hidden path at each proposed count. In a three-axis optical-trap calibration, a prespecified analysis gives a 99% lower bound of eight under instantaneous readout and a single additive drive. A retrospective analysis allows multiple tones, a short symmetric response and a different unknown causal pole on each axis. Four directions remain necessary at a one-sample response half-width. These bounds concern the proposed recording model, including any dynamics assigned to the detector.",
+    "keywords": [
+      "Time reversal",
+      "Gaussian processes",
+      "Finite-sample inference",
+      "Confidence bounds",
+      "Optical trapping",
+      "Hidden Markov states",
+      "Relative entropy rate"
+    ],
+    "versions": [
+      {
+        "title": "Counting hidden velocities from a single trajectory",
+        "doi": "10.5281/zenodo.25203424",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203424"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "hidden-velocities-source.zip",
+        "url": "https://zenodo.org/records/25203424/files/hidden-velocities-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203347"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203395"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.14726586"
+      }
+    ],
+    "pages": 21,
+    "html": true
+  },
+  {
+    "id": "25203293",
+    "date": "2026-12-15",
+    "original": "Forgetting Is Not Enough: The Complexity of Finite-Window Decisions in Hidden Markov Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203293",
+    "family": "10.5281/zenodo.25203292",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203293",
+    "license": "cc-by-4.0",
+    "abstract": "How many observations must a monitor retain to decide whether the probability of a hidden event exceeds a threshold? We fix one strictly positive rational hidden Markov model, one hidden state to predict and a stream of independent fair bits. Only the rational threshold varies. Existence of a suffix window valid from every prior is Σ⁰₁-complete. From the stationary prior, existence of a window and existence of any exact deterministic finite automaton are both Σ⁰₂-complete. The hidden chain forgets its initial distribution exactly after three unobserved steps. Two steps give a different bound. For each fixed binary model with two-step mixing and stationary fair independent observations, stationary window existence is recursively enumerable. A seven-state model attains this bound. In both constructions all probabilities can be arbitrarily close to uniform. Without the mixing-time constraint four states of transition rank three suffice for undecidability. At rank two we give an equivalence with rational membership in interval Möbius attractors.",
+    "keywords": [
+      "hidden Markov models",
+      "probabilistic automata",
+      "definite languages",
+      "runtime monitoring",
+      "undecidability",
+      "iterated function systems",
+      "Hilbert metric"
+    ],
+    "versions": [
+      {
+        "title": "Forgetting Is Not Enough: The Complexity of Finite-Window Decisions in Hidden Markov Models",
+        "doi": "10.5281/zenodo.25203293",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203293"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "finite-window-companion.zip",
+        "url": "https://zenodo.org/records/25203293/files/finite-window-companion.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203113"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203182"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203245"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.24264350"
+      }
+    ],
+    "pages": 24,
+    "html": false
+  },
+  {
+    "id": "25242533",
+    "date": "2026-12-15",
+    "original": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25242533",
+    "family": "10.5281/zenodo.25147505",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25242533",
+    "license": "cc-by-4.0",
+    "abstract": "How many sample points suffice to meet every range containing an ε fraction of a finite sample? Write R = 1/ε. For three-dimensional balls and planar axis-parallel ellipses the worst minimum size is asymptotic to R ln R. Unit balls with a common point already attain this bound. Sites on m concentric spheres give sharp order R min{m, 1 + ln R}. For separated tests on the spherical lift we determine sharp residual thresholds for two through thirteen moving orthonormal quadratic equations. For ellipses we determine the joint dependence of primal and dual strong nets on the number and span of the axis ratios and on the number of axis-parallel lines carrying the centers. On any fixed ratio interval with distinct positive finite endpoints, the primal, dual and weak orders are R α(R), R ln(2 + α(R)) and R, respectively. Here α is the inverse Ackermann function. The construction uses integer cubics with O(log n)-bit coefficients and Θ(n α(n)) envelope changes. At threshold r on N sites, the worst strong net size for three-dimensional balls is asymptotic to N(1 − exp(−ln(N/r)/r)) as N/r tends to infinity. We then ask how many samples are needed to attain a constant fraction of the optimum at every threshold. One rational sequence suffices for four-dimensional unit balls. For covering deep points by input rectangles, the sharp number of families is of order ln N. We construct inscribed simplicial four-polytopes whose facet transversals contain a fraction 1 − o(1) of the vertices. In dimensions at least six we attain the same limit without simplex facets. On integer sites in the plane, the undirected edge budget for strict navigation is strongly NP-complete. We determine the leading navigation cover gap in growing dimension and distinguish sum-of-squares optimization from budget refutation. This third version contains a 291-page main edition and a 440-page expanded edition. The expanded edition develops the longer arguments within the same 19 chapters and four appendices. Chapter 11 gives sharp residual thresholds for moving quadratic equations and treats numerical rank, paired projections and mean residuals. Theorem 19.5 proves strong NP-completeness for the undirected edge budget on integer sites in the Euclidean plane. It permits distance ties and requires strict progress at each step. The reduction gives exact integer and fractional optima. The two PDFs are available separately. The materials archive (tar.xz) includes TeX sources, Lean 4 proof projects, finite certificates, verification programs and a bilingual guide to 86 statements. Open index.html after extraction. The guide distinguishes proved results, bounds, individual examples and conditional statements, and specifies the scope of formal verification.",
+    "keywords": [
+      "computational geometry",
+      "strong epsilon-nets",
+      "three-dimensional balls",
+      "axis-parallel ellipses",
+      "geometric transversals",
+      "polytope facets",
+      "navigable graphs",
+      "integrality gaps",
+      "sum of squares",
+      "weak epsilon-nets",
+      "Lean 4",
+      "strong NP-completeness",
+      "quadratic residuals",
+      "numerical rank",
+      "Davenport–Schinzel sequences",
+      "Delaunay tetrahedra",
+      "sign rank",
+      "discrete geometry",
+      "power margin",
+      "convex polytopes"
+    ],
+    "versions": [
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25242533",
+        "date": "2026-12-15",
+        "version": "3",
+        "url": "https://zenodo.org/records/25242533"
+      },
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25160343",
+        "date": "2026-12-14",
+        "version": "2",
+        "url": "https://zenodo.org/records/25160343"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "Geometric-Transversals-v3-Expanded.pdf",
+        "url": "https://zenodo.org/records/25242533/files/Geometric-Transversals-v3-Expanded.pdf"
+      },
+      {
+        "name": "Geometric-Transversals-v3-Materials.tar.xz",
+        "url": "https://zenodo.org/records/25242533/files/Geometric-Transversals-v3-Materials.tar.xz"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "references",
+        "id": "https://github.com/Astrmira/strong-epsilon-nets-3d-balls"
+      }
+    ],
+    "pages": 291,
+    "html": false
+  },
+  {
+    "id": "25203347",
+    "date": "2026-12-15",
+    "original": "How many variables must change sign under time reversal?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203347",
+    "family": "10.5281/zenodo.25203346",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203347",
+    "license": "cc-by-4.0",
+    "abstract": "A stationary scalar Gaussian trajectory looks the same in either direction of time. We ask how many coordinates of a hidden Markov state must change sign for the same to hold at the level of the state. Consider continuous-time linear Gaussian models that reproduce the joint law of N equally spaced positions in a fractional trap and the variance of the velocity. Exact equilibrium requires N/2 + O(1) odd coordinates. Allowing an optimal observer of the entire state path to guess its direction with probability at most 1/2 + 1/N reduces the minimum to Θ((log N)²). Below this scale the observer succeeds with probability tending to one, even in models whose relative entropy rate tends to zero. All three regimes can occur with the same continuous position law and N/2 + o(N) states in total. We determine how the separation depends on the accuracy of the position law.",
+    "keywords": [
+      "Time reversal",
+      "Gaussian processes",
+      "Markovian realizations",
+      "Detailed balance",
+      "Fractional Langevin equation",
+      "Relative entropy rate"
+    ],
+    "versions": [
+      {
+        "title": "How many variables must change sign under time reversal?",
+        "doi": "10.5281/zenodo.25203347",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203347"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "odd-dimension-source.zip",
+        "url": "https://zenodo.org/records/25203347/files/odd-dimension-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 26,
+    "html": true
+  },
+  {
+    "id": "25203245",
+    "date": "2026-12-15",
+    "original": "Minimum Rank in Irreducible Matrix Semigroups",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203245",
+    "family": "10.5281/zenodo.25203244",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203245",
+    "license": "cc-by-4.0",
+    "abstract": "Given two integer matrices of order four that generate the full matrix algebra and have no zero product, it is undecidable whether their minimum product rank is one or two. We prove the corresponding result for every positive target rank r. With two generators it holds in every dimension d ≥ r + 3, and with three generators in every dimension d ≥ r + 2. All products have rank at least r, and a word of length at most two attains rank r + 1. Only one generator need vary. Over the rationals a single diagonal entry suffices, even on a geometric sequence transformed by a fixed fractional linear map. The remaining two-generator problem in dimension r + 2 is equivalent, without promises, to the Skolem problem of order at most r + 2. This gives the exact decidability thresholds for rank one. The construction protects r directions modulo a prime while allowing the generators to mix all directions over the rationals.",
+    "keywords": [
+      "Matrix semigroups",
+      "Minimum rank",
+      "Undecidability",
+      "Skolem problem",
+      "Linear recurrence sequences",
+      "Irreducibility"
+    ],
+    "versions": [
+      {
+        "title": "Minimum Rank in Irreducible Matrix Semigroups",
+        "doi": "10.5281/zenodo.25203245",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203245"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "minimum-rank-companion.zip",
+        "url": "https://zenodo.org/records/25203245/files/minimum-rank-companion.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203113"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203182"
+      }
+    ],
+    "pages": 16,
+    "html": false
+  },
+  {
+    "id": "25236253",
+    "date": "2026-12-15",
+    "original": "Shape and Sharp Decay of Fourier Equilibrium Measures on an Interval",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25236253",
+    "family": "10.5281/zenodo.25236252",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25236253",
+    "license": "cc-by-4.0",
+    "abstract": "Which probability measure on an interval minimizes the weighted L^p energy of its Fourier transform? Put β = (a+2)/p for the weight |t|^a. We prove that the minimizer among all normalized entire functions of type at most π is the centered transform of a probability density whenever p > 1 and −1 < a ≤ min(4p−2, 5p−4). Its transform has a cosine asymptotic of exact order t^(−β), and the density is asymptotic to an explicit multiple of x^(β−1) at the left endpoint. This resolves Vergara’s decay attainment question throughout its stated range. For p ≥ 2 the density passes from strictly convex to uniform to strictly concave as β passes through one and increases to two. We determine the signs of all its derivatives in these regimes. The proof combines a weighted conformal comparison with a second positivity argument based on interlacing. For 1 < β ≤ 3 the density is a probability mixture of 1 − cos(2πnx).",
+    "keywords": [
+      "Fourier energy",
+      "Equilibrium measures",
+      "Fourier decay",
+      "Paley–Wiener spaces",
+      "Interlacing of zeros",
+      "Convex order"
+    ],
+    "versions": [
+      {
+        "title": "Shape and Sharp Decay of Fourier Equilibrium Measures on an Interval",
+        "doi": "10.5281/zenodo.25236253",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25236253"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "interval-fourier-equilibria-companion.zip",
+        "url": "https://zenodo.org/records/25236253/files/interval-fourier-equilibria-companion.zip"
+      },
+      {
+        "name": "interval-fourier-equilibria-source.zip",
+        "url": "https://zenodo.org/records/25236253/files/interval-fourier-equilibria-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25236092"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25235967"
+      }
+    ],
+    "pages": 21,
+    "html": true
+  },
+  {
+    "id": "25235987",
+    "date": "2026-12-15",
+    "original": "Sharp Bernstein–Nikolskii Constants on Expanding Tori",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25235987",
+    "family": "10.5281/zenodo.25235986",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25235987",
+    "license": "cc-by-4.0",
+    "abstract": "How well does a large torus approximate Euclidean space in a sharp inequality for bandlimited functions? For a centrally symmetric convex frequency body and a homogeneous constant-coefficient differential operator, we prove Ganzburg’s finite-output conjecture. Whenever 0 < p < q ≤ ∞, the sharp L^p-to-L^q constants differ by at most a constant times the inverse period. This order is optimal in general. After translation, every normalized extremizing sequence in this range has a strongly convergent subsequence. Around a maximum of the output, the input p-mass outside radius R is O(Δ + R⁻¹), where Δ is the deficit. A window flat at the origin and at the other lattice points makes this estimate possible even when q < 1. For p = q < ∞ we obtain a one-sided quantitative limit by averaging over translations of a smaller cell.",
+    "keywords": [
+      "Bernstein–Nikolskii inequalities",
+      "Bandlimited functions",
+      "Sharp constants",
+      "Trigonometric polynomials",
+      "Concentration compactness"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Bernstein–Nikolskii Constants on Expanding Tori",
+        "doi": "10.5281/zenodo.25235987",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25235987"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bernstein-nikolskii-transference-companion.zip",
+        "url": "https://zenodo.org/records/25235987/files/bernstein-nikolskii-transference-companion.zip"
+      },
+      {
+        "name": "bernstein-nikolskii-transference-source.zip",
+        "url": "https://zenodo.org/records/25235987/files/bernstein-nikolskii-transference-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 16,
+    "html": true
+  },
+  {
+    "id": "25236228",
+    "date": "2026-12-15",
+    "original": "Testing and approximation share a sharp dimension threshold in Gaussian motion with memory",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25236228",
+    "family": "10.5281/zenodo.25236227",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25236228",
+    "license": "cc-by-4.0",
+    "abstract": "How many hidden states can a single trajectory force us to retain? We study a trapped Gaussian particle with fractional friction, sampled at N equally spaced times with independent white readout noise. Given the law, we ask for the smallest linear Gaussian Markov state dimension needed to approximate the full record at a fixed total variation tolerance. For an observer with one trajectory, we ask how large a state dimension can be certified against all smaller models at fixed error probabilities. We prove that the two dimensions have the same leading term, including its constant. The threshold also counts directions that reverse sign in equilibrium, with no bound on the other directions. A multiscale test and a positive quadrature construction give opposite sides of one area formula. For Basset friction at fixed spacing the threshold is (log N)²/(8π²) to first order. With fixed positive noise per sample the optimal uniform sampling frequency grows as N^(7/57+o(1)). For 111 noiseless positions in a unit Basset trap at unit spacing, exact discrete equilibrium matching takes 55 reversing directions, while the optimal single-record count at 1% size and 90% power is one.",
+    "keywords": [
+      "Gaussian processes",
+      "Time reversal",
+      "Statistical hypothesis testing",
+      "Fractional friction",
+      "State-space models",
+      "Sampling design"
+    ],
+    "versions": [
+      {
+        "title": "Testing and approximation share a sharp dimension threshold in Gaussian motion with memory",
+        "doi": "10.5281/zenodo.25236228",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25236228"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "dimension-threshold-source.zip",
+        "url": "https://zenodo.org/records/25236228/files/dimension-threshold-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203347"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203395"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203424"
+      }
+    ],
+    "pages": 24,
+    "html": true
+  },
+  {
+    "id": "25203113",
+    "date": "2026-12-15",
+    "original": "The Computability of Memory Exponents Depends on the Loss",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203113",
+    "family": "10.5281/zenodo.25203112",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203113",
+    "license": "cc-by-4.0",
+    "abstract": "How fast does the cost of forgetting the past decay? We construct a stationary binary process with a 48-state hidden Markov presentation, strictly positive rational transition and emission probabilities, and a four-bit word that determines all future predictions. Every positive moment of the error in forecasting the next-bit probability has an explicit exponential rate. Yet the excess probability of a wrong next-bit guess has an exponent that exists and is a noncomputable real. Both optimal error probabilities being compared are computable. On this same process, a family of bounded strongly proper losses has a noncomputable critical power at which the exponent becomes constant. Changing one rational parameter preserves every moment exponent and makes this same power the threshold for existence of a loss exponent. The distinction comes from counting histories on which older information can change a decision. We also compute all positive moment exponents for finite rational hidden Markov models with positive transitions. This gives the common exponent for squared and logarithmic loss, including the rate at which conditional entropies converge to the entropy rate.",
+    "keywords": [
+      "Hidden Markov models",
+      "Prediction error",
+      "Computability theory",
+      "Proper scoring rules",
+      "Entropy rate",
+      "Memory exponents"
+    ],
+    "versions": [
+      {
+        "title": "The Computability of Memory Exponents Depends on the Loss",
+        "doi": "10.5281/zenodo.25203113",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203113"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "memory-exponents-companion.zip",
+        "url": "https://zenodo.org/records/25203113/files/memory-exponents-companion.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 25,
+    "html": false
+  },
+  {
+    "id": "25236351",
+    "date": "2026-12-15",
+    "original": "The cost of certifying the last hidden dimension in a Gaussian time series",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25236351",
+    "family": "10.5281/zenodo.25236350",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25236351",
+    "license": "cc-by-4.0",
+    "abstract": "A stationary Gaussian record of length p+1 has unit variance and only one correlated pair, its endpoints, with fixed correlation t, 0 < |t| < 1. Its smallest linear Gaussian Markov realization requires p states. How many independent records establish this dimension against all smaller models? At fixed testing errors, any fixed fraction below one can be certified with a number of records bounded independently of p. Certifying all p states requires exp{2√(2p log(1/|t|)) + O(log p)} records. More generally, when the models to exclude lack at least p^(γ+o(1)) states, we obtain 1 + log M = p^(min{1/2, 1−γ} + o(1)) for the minimum number M of records, 0 ≤ γ ≤ 1. The same law holds for the number of directions that change sign under equilibrium time reversal, with no restriction on the number of even coordinates. We prove the upper bounds with a single pair of lower confidence bounds. For the converse we construct stable lower-dimensional models that keep the endpoint correlation exact. The construction quantifies the distance to a change of order in partial stochastic realization.",
+    "keywords": [
+      "Gaussian time series",
+      "Stochastic realization",
+      "State dimension",
+      "Sample complexity",
+      "Time reversal",
+      "Lower confidence bounds"
+    ],
+    "versions": [
+      {
+        "title": "The cost of certifying the last hidden dimension in a Gaussian time series",
+        "doi": "10.5281/zenodo.25236351",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25236351"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "last-dimension-source.zip",
+        "url": "https://zenodo.org/records/25236351/files/last-dimension-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25236228"
+      }
+    ],
+    "pages": 20,
+    "html": true
+  },
+  {
+    "id": "25203395",
+    "date": "2026-12-15",
+    "original": "The cost of resolving memory in Gaussian motion",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203395",
+    "family": "10.5281/zenodo.25203394",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203395",
+    "license": "cc-by-4.0",
+    "abstract": "How many hidden velocities are needed to reproduce a particle’s motion as the frame rate increases? We fix the observation time and vary the sampling rate N. The position is a reversible Gaussian process in a fractional trap. We minimize the relative entropy rate of the entire continuous Markov state under time reversal, allowing arbitrarily many even coordinates. For Basset memory and q sign-changing coordinates, the minimum has order R^(1/(1 − 3^(−q))) at fixed q. The effective resolution R is N for exact sampling and of order N^(1/3) at fixed positive read noise and fixed positive tolerance in the joint law. In the latter experiment, a rate budget proportional to R requires log₃ log R + O(1) odd coordinates. A bounded budget requires order (log R)². The corresponding models can have identical continuous position laws. With calibrated velocity variance, a budget proportional to N requires order (log log N)² odd coordinates at exact sampling and only order log log N at fixed positive tolerance without read noise.",
+    "keywords": [
+      "Gaussian processes",
+      "Time reversal",
+      "Basset memory",
+      "Relative entropy rate",
+      "High-frequency sampling",
+      "Measurement noise",
+      "Fractional Langevin equation"
+    ],
+    "versions": [
+      {
+        "title": "The cost of resolving memory in Gaussian motion",
+        "doi": "10.5281/zenodo.25203395",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203395"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "resolving-memory-source.zip",
+        "url": "https://zenodo.org/records/25203395/files/resolving-memory-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203347"
+      }
+    ],
+    "pages": 34,
+    "html": true
+  },
+  {
+    "id": "25202792",
+    "date": "2026-12-15",
+    "original": "The Exact Decidability Threshold for the Infinite Post Correspondence Problem",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25202792",
+    "family": "10.5281/zenodo.25202791",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25202792",
+    "license": "cc-by-4.0",
+    "abstract": "The one-sided infinite Post correspondence problem is decidable for two pairs of words. We prove that it is Π⁰₁-complete for three. The words are nonempty and binary, and the same unrestricted one-sided sequence of indices is used on both sides. In fact there are fixed binary words t, u, X, Y for which the three pairs (t, 0), (u, 0), (t, XYⁿ) have an infinite match for a Π⁰₁-complete set of integers n. Increasing the input by one simply appends one more copy of Y. No member of the family admits a nonempty finite match. Whenever an infinite match exists, it is unique, and both the index sequence and the common output fail to be ultimately periodic. The construction uses the spacing between successive occurrences of one tile to select a move, and a second length scale to choose which part of that tile will be read. A separate Lean formalization verifies the three-pair classification and completeness with five fixed words.",
+    "keywords": [
+      "Infinite Post correspondence problem",
+      "Decidability",
+      "Computability theory",
+      "Infinite words",
+      "Cyclic tag systems",
+      "Lean theorem prover"
+    ],
+    "versions": [
+      {
+        "title": "The Exact Decidability Threshold for the Infinite Post Correspondence Problem",
+        "doi": "10.5281/zenodo.25202792",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25202792"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "infinite-pcp-companion.zip",
+        "url": "https://zenodo.org/records/25202792/files/infinite-pcp-companion.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 15,
+    "html": false
+  },
+  {
+    "id": "25236092",
+    "date": "2026-12-15",
+    "original": "The First Correction to High-Dimensional Nikolskii Constants Changes Sign at p = 2",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25236092",
+    "family": "10.5281/zenodo.25236091",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25236092",
+    "license": "cc-by-4.0",
+    "abstract": "For functions with Fourier support in the Euclidean unit ball we determine the first correction to the sharp L^p-to-L^∞ constant as the dimension d tends to infinity. At p = 1 we prove Gorbachev’s conjecture and enclose the coefficient of the d^(−1/3) deficit between 0.8031 and 0.8032. At p = 2 the normalized constant is exactly one. The first correction crosses zero there with positive slope, and its sign persists for exponents approaching two at any rate. The normalized logarithm has an expansion in odd powers of d^(−1/3), uniform with all fixed exponent derivatives on compact subintervals of [1, ∞). We obtain it by reducing a weighted extremal problem to two conformal corners. Complementary Dirichlet bounds at one and a regularized Airy integral at two give the two numerical enclosures by interval arithmetic.",
+    "keywords": [
+      "Nikolskii inequalities",
+      "High-dimensional asymptotics",
+      "Bandlimited functions",
+      "Airy functions",
+      "Interval arithmetic"
+    ],
+    "versions": [
+      {
+        "title": "The First Correction to High-Dimensional Nikolskii Constants Changes Sign at p = 2",
+        "doi": "10.5281/zenodo.25236092",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25236092"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "high-dimensional-nikolskii-companion.zip",
+        "url": "https://zenodo.org/records/25236092/files/high-dimensional-nikolskii-companion.zip"
+      },
+      {
+        "name": "high-dimensional-nikolskii-source.zip",
+        "url": "https://zenodo.org/records/25236092/files/high-dimensional-nikolskii-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 22,
+    "html": true
+  },
+  {
+    "id": "25235851",
+    "date": "2026-12-15",
+    "original": "Unique Multiset Sums Below the Subset Count: A Classification of Finite Abelian Groups",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25235851",
+    "family": "10.5281/zenodo.25235850",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25235851",
+    "license": "cc-by-4.0",
+    "abstract": "When is the sum of n labels in a finite abelian group uniquely representable by n terms from the list, allowing repetitions? We classify the groups of order less than 2^n that admit such labels. Their orders are exactly 2^n − 2^j, 0 ≤ j < n. At such an order the odd part must be cyclic, and the Sylow 2-subgroup must have Davenport constant at most n. These conditions suffice. We extend Renneson’s cyclic argument by showing that successive quotients at equal doubles always terminate in a cyclic group. In the reverse direction, doubling organizes the additional labels into rooted trees. Their heights determine the maximum length reached by reversing carries. We resolve Genkin’s Conjectures 22–24, classify the groups reachable by his two constructions from cyclic seeds, and count the affine classes at the second admissible order. The proof uses exact finite certificates.",
+    "keywords": [
+      "Additive combinatorics",
+      "Finite abelian groups",
+      "Unique multiset sums",
+      "Davenport constant",
+      "Zero-sum theory"
+    ],
+    "versions": [
+      {
+        "title": "Unique Multiset Sums Below the Subset Count: A Classification of Finite Abelian Groups",
+        "doi": "10.5281/zenodo.25235851",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25235851"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "unique-multiset-sums-companion.zip",
+        "url": "https://zenodo.org/records/25235851/files/unique-multiset-sums-companion.zip"
+      },
+      {
+        "name": "unique-multiset-sums-source.zip",
+        "url": "https://zenodo.org/records/25235851/files/unique-multiset-sums-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 22,
+    "html": true
+  },
+  {
+    "id": "25203182",
+    "date": "2026-12-15",
+    "original": "Universal Slices of a Planar Self-Affine Set",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25203182",
+    "family": "10.5281/zenodo.25203181",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25203182",
+    "license": "cc-by-4.0",
+    "abstract": "Two invertible rational affine contractions of the plane suffice to realize every closed subset of Cantor space, up to homeomorphism, in parallel slices of their attractor. The two pieces are disjoint and the upper box dimension can be arbitrarily small. On the same attractor a Cantor family of slices varies bi-Lipschitz continuously in the Hausdorff metric. The covering numbers of any two members have ratio tending uniformly to one. All have Hausdorff dimension zero and the same positive upper box dimension. Packing dimension is either zero or that upper box dimension. Distinguishing the two cases is complete analytic, and lightface Σ¹₁-complete on rational lines even with uniformly computable finite nets. A countable union of sets of packing dimension zero accounts for asymptotically all of each covering number. The remaining part determines the packing dimension.",
+    "keywords": [
+      "Self-affine sets",
+      "Fractal geometry",
+      "Packing dimension",
+      "Box dimension",
+      "Descriptive set theory",
+      "Computable analysis",
+      "Cantor space"
+    ],
+    "versions": [
+      {
+        "title": "Universal Slices of a Planar Self-Affine Set",
+        "doi": "10.5281/zenodo.25203182",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25203182"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "affine-slices-companion.zip",
+        "url": "https://zenodo.org/records/25203182/files/affine-slices-companion.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203113"
+      }
+    ],
+    "pages": 22,
+    "html": false
+  },
+  {
+    "id": "25235967",
+    "date": "2026-12-15",
+    "original": "Zeros of Extremal Polynomials and Point Evaluation on the Circle",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25235967",
+    "family": "10.5281/zenodo.25235966",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25235967",
+    "license": "cc-by-4.0",
+    "abstract": "Let C_{d,p} be the largest ratio of the maximum of |P|^p on the unit circle to its mean, over polynomials of degree at most d. We prove the linear bound conjectured by Instanes, with the uniform improvement C_{d,p} ≤ 1 + dp/2 − d(p−2)/80 for every d ≥ 1 and p ≥ 2. The proof locates every zero of the extremizer by varying a weight while keeping p fixed. The two comparison polynomials are a cosine and a normalized geometric sum. We also determine the first two relative corrections to the cosine bound as p → ∞, uniformly in d. The logarithmic coefficient (1−d⁻²)/3 is the sum of the costs of lowering the secondary peaks. These costs also determine the displacement of the zeros and the next term in the Paley–Wiener limit.",
+    "keywords": [
+      "Extremal polynomials",
+      "Point evaluation",
+      "Unit circle",
+      "Nikolskii inequalities",
+      "Paley–Wiener spaces"
+    ],
+    "versions": [
+      {
+        "title": "Zeros of Extremal Polynomials and Point Evaluation on the Circle",
+        "doi": "10.5281/zenodo.25235967",
+        "date": "2026-12-15",
+        "version": "1",
+        "url": "https://zenodo.org/records/25235967"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "circle-point-evaluation-companion.zip",
+        "url": "https://zenodo.org/records/25235967/files/circle-point-evaluation-companion.zip"
+      },
+      {
+        "name": "circle-point-evaluation-source.zip",
+        "url": "https://zenodo.org/records/25235967/files/circle-point-evaluation-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 16,
+    "html": true
+  },
+  {
+    "id": "25162261",
+    "date": "2026-12-14",
+    "original": "Envelopes of Cubic Polynomials and Strong Epsilon-Nets for Axis-Parallel Ellipses",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25162261",
+    "family": "10.5281/zenodo.25162260",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25162261",
+    "license": "cc-by-4.0",
+    "abstract": "We construct n cubic polynomials whose lower envelope on the real line has Ω(nα(n)) pieces, where α is the inverse Ackermann function. This attains the order-three Davenport–Schinzel bound and answers a question of Wiernik and Sharir from 1988. The same construction forces superlinear strong ε-nets even for axis-parallel ellipses arbitrarily close to circles. Write R = 1/ε and restrict the horizontal-to-vertical semiaxis ratio to [1/c, c]. To hit every heavy ellipse one needs Θ(R[α(R) + min{ln R, ln(1 + ln c)}]) input points in the worst case. To cover every deep point one needs Θ(R[ln(2 + α(R)) + min{ln R, ln c}]) input ellipses. The constants are uniform for R ≥ 2 and c > 1. At c = 1 both bounds drop to Θ(R). For example, when c = R the primal bound grows as R ln ln R and the dual bound as R ln R. With at most s distinct ratios and no restriction on their span, the worst dual size is Θ(R min{s, ln R}). For each fixed c > 1 the sharp union complexity is Θ(nα(n)), even when all ellipses contain the origin. The accompanying supplement contains Lean 4 proofs of selected results, Python checks for finite examples, and instructions in anc/README.md.",
+    "keywords": [
+      "Computational geometry",
+      "Strong epsilon-nets",
+      "Axis-parallel ellipses",
+      "Davenport-Schinzel sequences",
+      "Lower envelopes"
+    ],
+    "versions": [
+      {
+        "title": "Envelopes of Cubic Polynomials and Strong Epsilon-Nets for Axis-Parallel Ellipses",
+        "doi": "10.5281/zenodo.25162261",
+        "date": "2026-12-14",
+        "version": "1",
+        "url": "https://zenodo.org/records/25162261"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ellipse-nets-supplement.zip",
+        "url": "https://zenodo.org/records/25162261/files/ellipse-nets-supplement.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 24,
+    "html": false
+  },
+  {
+    "id": "25162227",
+    "date": "2026-12-14",
+    "original": "Hitting Every Facet of an Inscribed 4-Polytope Can Require Almost Every Vertex",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25162227",
+    "family": "10.5281/zenodo.25162226",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25162227",
+    "license": "cc-by-4.0",
+    "abstract": "Half the vertices of a planar triangulation suffice to meet every triangle. For every sufficiently large n we construct a Delaunay triangulation of any prescribed tetrahedron in which meeting every tetrahedron requires n − o(n) of the n vertices. In particular, no fixed number of vertex colors suffices to avoid a monochromatic tetrahedron. Inverse stereographic projection gives inscribed simplicial 4-polytopes with facet transversal ratio tending to one, proving a conjecture of Dobbins and Lee. In both settings the number of vertices one can omit is at most (1 + o(1)) n √(ln ln n / (2 ln n)) in our examples. We assign a pair of labels to each level of a tree. The first level separating two leaves specifies four sites that we place on a strictly empty sphere. In every fixed dimension d ≥ 5, a different construction gives inscribed simplicial polytopes for which one can omit only O_d(n^(1 − 1/((d − 1)² + 1)) (ln n)²) vertices. For d ≥ 6 we also construct polytopes with transversal ratio arbitrarily close to one and no simplex facets. The accompanying supplement contains Lean 4 proofs of the qualitative existence results, Python checks for finite examples, and instructions in anc/README.md.",
+    "keywords": [
+      "Discrete geometry",
+      "Delaunay triangulations",
+      "Inscribed polytopes",
+      "Facet transversals"
+    ],
+    "versions": [
+      {
+        "title": "Hitting Every Facet of an Inscribed 4-Polytope Can Require Almost Every Vertex",
+        "doi": "10.5281/zenodo.25162227",
+        "date": "2026-12-14",
+        "version": "1",
+        "url": "https://zenodo.org/records/25162227"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "facet-transversals-supplement.zip",
+        "url": "https://zenodo.org/records/25162227/files/facet-transversals-supplement.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 17,
+    "html": false
+  },
+  {
+    "id": "25162252",
+    "date": "2026-12-14",
+    "original": "Sharp Asymptotics for Strong Epsilon-Nets of Halfspaces and Balls",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25162252",
+    "family": "10.5281/zenodo.25162251",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25162252",
+    "license": "cc-by-4.0",
+    "abstract": "How many points of an N-point set must one select to meet every halfspace containing at least r points? Write R = N/r and b = ⌊D/2⌋ − 1. We prove that the worst-case minimum in D-dimensional Euclidean space is asymptotic to N(1 − exp(−b ln R / r)) as R tends to infinity, uniformly in D ≥ 4. The same formula holds for balls in dimension D − 1, even for unit balls containing the origin. In the plane it holds for axis-parallel ellipses with b = 1. With no restriction on the sample size, the sharp leading term for halfspace strong ε-nets is b ε⁻¹ ln(1/ε). This determines the coefficient asked about by Mustafa and Varadarajan. For each fixed relative accuracy the halfspace lower bound needs only logarithmically many bits per coordinate. At the transition r ∼ cb ln R, one sample attains the limiting fraction 1 − exp(−1/c) throughout any fixed compact interval of positive c. The lower bounds use random permutations of digits. A query can collect an interval of labels in one step, and a uniform estimate over starting positions lets several copies use a common coordinate. The accompanying supplement contains Lean 4 proofs of selected results, Python checks for finite examples, and instructions in anc/README.md.",
+    "keywords": [
+      "Discrete geometry",
+      "Strong epsilon-nets",
+      "Halfspaces",
+      "Euclidean balls"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Asymptotics for Strong Epsilon-Nets of Halfspaces and Balls",
+        "doi": "10.5281/zenodo.25162252",
+        "date": "2026-12-14",
+        "version": "1",
+        "url": "https://zenodo.org/records/25162252"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "strong-net-asymptotics-supplement.zip",
+        "url": "https://zenodo.org/records/25162252/files/strong-net-asymptotics-supplement.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 23,
+    "html": false
+  },
+  {
+    "id": "25162256",
+    "date": "2026-12-14",
+    "original": "Sharp LP Integrality Gaps for Euclidean Navigable Graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25162256",
+    "family": "10.5281/zenodo.25162255",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25162256",
+    "license": "cc-by-4.0",
+    "abstract": "A graph on N sites is navigable if, from every site and toward every other site, some neighbor is strictly closer to the destination. How much can the natural linear programming (LP) relaxation underestimate the number of edges needed for navigation? For sites in Euclidean d-space we prove that the worst integrality gap is (1 + o(1)) min{ln N, (d/2) ln κ(d)}, where κ(d) is the kissing number and both d and N tend to infinity. The same point sets attain this bound for directed edges, undirected edges and the neighbors of a designated source. Thus dimension of order √(ln N) already suffices for the full logarithmic gap. At any fixed relative accuracy, integer coordinates of O(log N) bits suffice. Two forms of sharing are essential. We round undirected edges once for both endpoints and repair missed halfspace traces locally. For the lower bound we place a hard covering instance in the tangent spaces of a spherical code. Its directions keep different groups of targets apart while their tangent coordinates encode the covering constraints. If we bound the fractional optimum of a designated source by w, the minimum gains a third term, (d/2) ln w, as d, N, w tend to infinity. The single-source formula holds even when all pairwise distances are distinct. The accompanying supplement contains Lean 4 proofs of selected results, Python checks for finite examples, and instructions in anc/README.md.",
+    "keywords": [
+      "Computational geometry",
+      "Navigable graphs",
+      "Integrality gaps",
+      "Linear programming"
+    ],
+    "versions": [
+      {
+        "title": "Sharp LP Integrality Gaps for Euclidean Navigable Graphs",
+        "doi": "10.5281/zenodo.25162256",
+        "date": "2026-12-14",
+        "version": "1",
+        "url": "https://zenodo.org/records/25162256"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "navigation-lp-supplement.zip",
+        "url": "https://zenodo.org/records/25162256/files/navigation-lp-supplement.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 20,
+    "html": false
+  },
+  {
+    "id": "25156221",
+    "date": "2026-12-13",
+    "original": "Determinantal powers of matching polynomials",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25156221",
+    "family": "10.5281/zenodo.25156220",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25156221",
+    "license": "cc-by-4.0",
+    "abstract": "A quadratic-size matrix describes the hyperbolicity cone of the matching polynomial of K_{2,m}. Yet a definite Hermitian pencil whose determinant is a power of that polynomial must have size at least (m + 2)·2^⌊(m − 1)/2⌋, even at unit weights. We characterize the graphs for which such a power exists at every positive weighting by two forbidden minors. The same obstructions apply to coefficient limits with unbounded exponents. On the allowed graphs we determine all feasible powers by a real Gram matrix reduction and a binary form on the cycle space. On k tetrahedra sharing an edge, deciding feasibility of 2^(k − 1) is NP-complete when only the k opposite weights vary and all other weights are prescribed. With independent edge variables in a single pencil, the only forbidden minor is K₄.",
+    "keywords": [
+      "Matching polynomials",
+      "Determinantal representations",
+      "Hyperbolic polynomials",
+      "Graph minors",
+      "Spectrahedra",
+      "Computational complexity"
+    ],
+    "versions": [
+      {
+        "title": "Determinantal powers of matching polynomials",
+        "doi": "10.5281/zenodo.25156221",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156221"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1647.v1"
+    ],
+    "resources": [
+      {
+        "name": "determinantal-powers-of-matching-polynomials-checks.zip",
+        "url": "https://zenodo.org/records/25156221/files/determinantal-powers-of-matching-polynomials-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 22,
+    "html": false
+  },
+  {
+    "id": "25156092",
+    "date": "2026-12-13",
+    "original": "Estimating zero-free disks and strips from samples and moments",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25156092",
+    "family": "10.5281/zenodo.25156091",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25156092",
+    "license": "cc-by-4.0",
+    "abstract": "How accurately can one infer the first complex zero of a Laplace transform from independent observations? On a known unit interval with variance at least v > 0, the distance to the origin is uniformly estimable. The distance to the real axis is uniformly estimable exactly for v ≥ 1/16, or v ≥ 1/32 under reflection symmetry. Below threshold we identify the interval of strip widths hidden near each law. Requiring consistency at every law doubles the optimal limiting worst absolute error. Even finitely many adaptive exact analytic measurements leave an irreducible error. Inside a bounded disk the difficulty comes from colliding zeros. We determine the minimax rates, including a gain from symmetry at odd multiplicity thresholds and a logarithmic cost of adaptation. At the strip threshold exact moments give exponential accuracy, while for the disk the error decays at a factorial rate.",
+    "keywords": [
+      "Laplace transforms",
+      "Zero-free regions",
+      "Minimax estimation",
+      "Moment problems",
+      "Adaptive inference",
+      "Lee–Yang zeros"
+    ],
+    "versions": [
+      {
+        "title": "Estimating zero-free disks and strips from samples and moments",
+        "doi": "10.5281/zenodo.25156092",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156092"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1584.v1"
+    ],
+    "resources": [
+      {
+        "name": "estimating-zero-free-disks-and-strips-checks.zip",
+        "url": "https://zenodo.org/records/25156092/files/estimating-zero-free-disks-and-strips-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25156008"
+      }
+    ],
+    "pages": 31,
+    "html": false
+  },
+  {
+    "id": "25156188",
+    "date": "2026-12-13",
+    "original": "Ferromagnets minimize the transverse-field Ising gap",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25156188",
+    "family": "10.5281/zenodo.25156187",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25156188",
+    "license": "cc-by-4.0",
+    "abstract": "On any finite graph, impose separate upper bounds on the absolute Ising couplings and positive lower bounds on the transverse field magnitudes. The smallest full spectral gap over all bond signs, allowed strengths and real longitudinal fields is attained by the zero-longitudinal-field ferromagnet with every bound saturated. Two amplitudes at imaginary time t locate the minimum in an interval of width at most 2 log(n)/t on n sites. A signed extension of the Ding–Song–Sun inequality yields a comparison of all boundary cross ratios, and hence of eigenvalue and singular-value ratios for ordered products. In the connected reference system the first excitation is odd and the lowest even excitation lies strictly above twice the full gap. Odd dominance persists for products of different ferromagnets with connected union. A frustrated four-spin model reverses the factor-two inequality.",
+    "keywords": [
+      "Transverse-field Ising model",
+      "Spectral gap",
+      "Ferromagnetism",
+      "Quantum spin systems",
+      "Correlation inequalities",
+      "Transfer matrices"
+    ],
+    "versions": [
+      {
+        "title": "Ferromagnets minimize the transverse-field Ising gap",
+        "doi": "10.5281/zenodo.25156188",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156188"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1660.v1"
+    ],
+    "resources": [
+      {
+        "name": "minimum-transverse-field-ising-gap-checks.zip",
+        "url": "https://zenodo.org/records/25156188/files/minimum-transverse-field-ising-gap-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 20,
+    "html": false
+  },
+  {
+    "id": "25156159",
+    "date": "2026-12-13",
+    "original": "Sharp susceptibility bounds for Lee–Yang zeros",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25156159",
+    "family": "10.5281/zenodo.25156158",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25156159",
+    "license": "cc-by-4.0",
+    "abstract": "How close to zero can the first Lee–Yang zero of a finite Ising ferromagnet lie if every spin has zero-field susceptibility at most χ > 1? The exact infimum in a uniform field is arcsin(1/√χ) − √(χ − 1)/χ. Curie–Weiss models approach it. Fixing the actual maximum gives a sharp opposite endpoint, approached by locking spins together. Every intermediate angle occurs on a connected graph. At fixed χ the smallest excess of the kth zero above the lower endpoint on n sites has order (k/n)^(2/3). Controlling the spatial mean instead changes the scale completely. At mean susceptibility at most L > 1, the smallest first zero is asymptotic to π/(2√(n(L − 1))), as realized by a star. We characterize near equality by the size of the largest random cluster and determine the decay exponents for all spatial moments.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "Magnetic susceptibility",
+      "Curie–Weiss model",
+      "Finite-size scaling",
+      "Random-cluster model"
+    ],
+    "versions": [
+      {
+        "title": "Sharp susceptibility bounds for Lee–Yang zeros",
+        "doi": "10.5281/zenodo.25156159",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156159"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1650.v1"
+    ],
+    "resources": [
+      {
+        "name": "susceptibility-and-lee-yang-zeros-checks.zip",
+        "url": "https://zenodo.org/records/25156159/files/susceptibility-and-lee-yang-zeros-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 24,
+    "html": false
+  },
+  {
+    "id": "25156008",
+    "date": "2026-12-13",
+    "original": "Variance and the nearest zero of a Laplace transform",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25156008",
+    "family": "10.5281/zenodo.25156007",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25156008",
+    "license": "cc-by-4.0",
+    "abstract": "For a bounded, nonconstant real random variable X, how far from the origin can the nearest zero of E[e^{zX}] lie? Its distance R satisfies R Var(X) ≤ πW/4, where W is the support width. Only affine images of fair binomials attain equality. We locate a zero in a smaller parabolic region with sharp curvature. For symmetric laws we also determine the infimum of R at every admissible variance and width. For variance 1/n and endpoints −1, 1, the possible radii fill [√(π² + arcosh²(n − 1)), πn/2] for every integer n ≥ 7. The lower extremizer has no imaginary zeros. Our decomposition of the tilted variance gives a sharp two-field inequality and stability uniform in the binomial order. A computer-assisted argument gives the sharp upper bound at prescribed mean.",
+    "keywords": [
+      "Laplace transforms",
+      "Lee–Yang zeros",
+      "Variance bounds",
+      "Entire functions",
+      "Zero localization",
+      "Extremal probability"
+    ],
+    "versions": [
+      {
+        "title": "Variance and the nearest zero of a Laplace transform",
+        "doi": "10.5281/zenodo.25156008",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156008"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1611.v1"
+    ],
+    "resources": [
+      {
+        "name": "variance-and-the-nearest-zero-checks.zip",
+        "url": "https://zenodo.org/records/25156008/files/variance-and-the-nearest-zero-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 23,
+    "html": false
+  },
+  {
+    "id": "25095564",
+    "date": "2026-12-11",
+    "original": "Aspect-Constrained, Area-Capped, and Simultaneous-Order Minimax-Regret Rectangle Selection",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095564",
+    "family": "10.5281/zenodo.25095563",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095564",
+    "license": "cc-by-4.0",
+    "abstract": "We establish exact algorithms, approximation schemes, and computational-hardness separations extending the shared-boundary-cancellation framework for minimax-regret rectangle selection across three orthogonal fronts. First, for signed sparse-patch rectangle objectives on an n x n integer grid with k edits (K = k + 2), we prove parity-affine translation-chart reductions across all four physical origin classes: exact rational aspect ratios w:h = p:q are solved exactly in O(K^3 log K) arithmetic operations independent of n, p, q (with an optional area band L <= wh <= U adding only two exact integer square-root bounds); positive-slope affine couplings qh = pw + t under a hard area cap wh <= U are solved exactly in polynomial bit time; and full rational aspect-ratio intervals l <= w/h <= r reduce to O(K^4) planar integer quadratic programs, yielding exact polynomial-bit optimization via Del Pia and Weismantel's planar IQP theorem. Second, for hard area caps wh <= U, we prove a sharp complexity separation: even without edits on a uniform positive-density field, exact area-capped optimization reduces integer factorization, and with five signed patches and a zero-scoring eligible incumbent, any fixed positive multiplicative approximation ratio alpha > 0 (or additive error < 2) factors integers. On the positive side, pure area bands decompose into Q = O(sqrt(U) + sqrt(L) + 1) exact quotient blocks; general signed instances admit a zero-violation additive eps*U*W approximation in O((1 + log(U + 1))/eps) independent span-band calls; and detached nonnegative fields under a simultaneous rational aspect-ratio interval and hard area cap admit a zero-violation absolute-score FPTAS built on exact Euclidean floor-sum lattice search, robust to arbitrarily wide integer-width holes. Third, inside canonical factored score rectangles without materializing any N x N pair matrix, we give deterministic exact algorithms that simultaneously discover anti-Monge source and query orders from raw factor lists: width-(1, k) multichain discovery in O_D(N + k^4 N log(N + 2)) arithmetic for double-centered mixed rank <= 2; arbitrary-rank unique double-star candidate discovery paired with O_D(N log(N + 2)) projective normal-fan verification for mixed rank <= 3; and O_D(N log(N + 2)) deterministic verification for mixed rank <= 4 via certified symbolic-scale perturbation, six planar polar direction charts of a bounded 3D dual polytope, and exact AVL vertical sweep. Finally, when uncertainty concentrates on k active unit-face radii, given the best nominal score b(v) per active sign state v in {-1, 0, 1}^k (computed separately from the geometric family), a separable ternary (max, +) transform computes exact minimax regret in O(k 3^k) arithmetic operations and O(3^k) space with an explicit additive certificate for omitted residual radii. Five standalone exact-arithmetic verification suites are archived in anc/.",
+    "keywords": [
+      "minimax regret",
+      "aspect ratio constraints",
+      "integer optimization",
+      "anti-Monge matrices",
+      "approximation schemes"
+    ],
+    "versions": [
+      {
+        "title": "Aspect-Constrained, Area-Capped, and Simultaneous-Order Minimax-Regret Rectangle Selection",
+        "doi": "10.5281/zenodo.25095564",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095564"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "continues",
+        "id": "10.5281/zenodo.25094585"
+      }
+    ],
+    "pages": 19,
+    "html": false
+  },
+  {
+    "id": "25095456",
+    "date": "2026-12-11",
+    "original": "Exact Erasure Ambiguity, Saturation Thresholds, and Nominated-Byte Recovery for the Adler-32 Checksum",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095456",
+    "family": "10.5281/zenodo.25095455",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095456",
+    "license": "cc-by-4.0",
+    "abstract": "The RFC 1950 Adler-32 checksum records two linear residues modulo the prime p = 65,521: the unweighted byte sum and the position-weighted byte moment over the bounded octet alphabet {0,...,255}. Over an unconstrained field F_p, two linear checks leave a full degree of freedom whenever three symbols are erased. Because the byte cap A = 255 satisfies A^2 = 65,025 < p, however, the bounded alphabet creates sharp lattice-geometric and additive-combinatorial thresholds given a trusted Adler-32 trailer, exact decoded length, known erased offsets, and decoded complement. First, universal three-byte recovery begins at exact minimum span 256 (128 odd middle offsets), while >= 4 erasures never admit universal recovery; across all p - 2 = 65,519 genuine three-erasure relative layouts, exactly 6,062 are universally recoverable and 59,457 = 3 sum_{r=2}^{255} phi(r) are ambiguous, with unique primitive ambiguity directions, exact fiber counts N_{l-1} - 2 N_l + N_{l+1} (max size 128), and uniform ambiguity probability 80,408,760,213 / 274,806,603,776 (approx 29.26%, applying verbatim to any prime p > A^2 with 3A < p). Second, combining greedy integer-moment intervals with the multiplicity-bounded prime-field sumset theorem of Monopoli (2015), we determine exact syndrome saturation lengths: 258 for arithmetic progressions (257 fails) and 259 for arbitrary distinct offset residues modulo p, with exact classifications of single-omission (18/259) and two-omission (2,228/33,670) punctured layouts. Third, we separate whole-tuple recovery from partial-coordinate guarantees, proving the exact minimax worst-case list-size curve for one nominated byte (1 for n <= 2, floor((n-1)^2/4) for 3 <= n <= 30, anomalous drops 224 at n = 31 and 255 at n = 33, 240 at n = 32, and 256 for n >= 34) and determining every joint saturation threshold m*(r) across the full range 1 <= r <= 126 (including m*(70) = 77, m*(126) = 130, and m*(33) = 47). Finally, in a distinct repeated-residue model, we characterize per-class uniqueness and exact two-class thresholds (256 vs. 257 per class). All constructions, exhaustive sweeps, and native zlib witnesses are archived in anc/.",
+    "keywords": [
+      "Adler-32",
+      "erasure recovery",
+      "additive combinatorics",
+      "checksum",
+      "bounded alphabets"
+    ],
+    "versions": [
+      {
+        "title": "Exact Erasure Ambiguity, Saturation Thresholds, and Nominated-Byte Recovery for the Adler-32 Checksum",
+        "doi": "10.5281/zenodo.25095456",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095456"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 14,
+    "html": false
+  },
+  {
+    "id": "25095593",
+    "date": "2026-12-11",
+    "original": "Exact Geometry, Multi-Line Hierarchies, and Seat-Price Frontiers for Four-Dimensional Priced Regret-Minimizing Sets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095593",
+    "family": "10.5281/zenodo.25095592",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095593",
+    "license": "cc-by-4.0",
+    "abstract": "Classical k-regret minimizing sets select a small cardinality-bounded subset of items in R^d_{>=0} guaranteeing every nonnegative linear utility function a prescribed fraction of its r-th highest score. While our companion study established the unweighted cardinality approximation trichotomy across dimensions, practical procurement and robust menu design impose arbitrary nonnegative item prices, simultaneous hard budget and seat caps, unbuyable benchmark items, and prepaid baseline holdings over the full continuous direction simplex Delta in R^4_{>=0}. We develop an exact polyhedral and geometric theory for four-dimensional priced literal-rank-r regret-minimizing sets. First, we prove an exact rank-sensitive dimensional reduction: evaluating any fixed roster reduces to the edge skeleton for rank r = 2 (where any strict improvement below the vertex bound achieves its minimum at a unique two-label interior crossover per edge), to two-dimensional winner faces for r = 3, and to faces plus a finite O_r(n^2) Clarkson-Shor bank of independent four-way benchmark ties for r >= 4; across all rosters of a K-vector whitelist, intersecting co-anchored tie planes (p - q) . u = (p - q') . u = 0 and simplex boundaries yields O(K^3) shared physical lines carrying exact O(n)-piece continuous rank-2 fibers. Second, every physical line admits a locally ideal O(K^2)-state, O(K^3)-arc envelope-path extended formulation whose projection equals the exact convex hull of uncapped integer line-covering rosters, strictly separating two whole-line cuts from the intersection of all original direction point inequalities on Delta. Third, via a deterministic polynomial-bit moment-curve embedding with coordinate-box guards preventing any physical line from meeting three edge regions, we prove an exact q-line polytope identity and an unbounded strict hierarchy: for every q >= 1, two disjoint (2q + 1)-cycles defeat all exact q-line integer-capped hulls (already defeating every single-line hull at q = 1), and an embedded K_6 defeats all two-line integer-capped hulls together with all graph odd-cycle cuts, while compatible strict slope orders across fixed q lines admit an exact O(K^(2q)(b + 1)) synchronous-product dynamic program. Fourth, on frequency-at-most-two residual cap ledgers, an exact-cardinality complement reduction to weighted unit-edge b-matching yields discrete-convex seat-price frontiers, certified min-plus block-occupancy bounds, and fixed-basket cap transport preserving both hard price and hard seat caps relative to a declared proxy bank. We close with exact continuous full-simplex certifications on the 569-row 4D WDBC numeric dataset and the 1,503-row UCI Airfoil benchmark. All six self-contained exact-rational verification suites (including the pinned WDBC and UCI Airfoil data files) are archived in anc/.",
+    "keywords": [
+      "regret-minimizing sets",
+      "priced item selection",
+      "geometric optimization",
+      "extended formulations",
+      "b-matching"
+    ],
+    "versions": [
+      {
+        "title": "Exact Geometry, Multi-Line Hierarchies, and Seat-Price Frontiers for Four-Dimensional Priced Regret-Minimizing Sets",
+        "doi": "10.5281/zenodo.25095593",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095593"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "continues",
+        "id": "10.5281/zenodo.25094920"
+      }
+    ],
+    "pages": 13,
+    "html": false
+  },
+  {
+    "id": "25094585",
+    "date": "2026-12-11",
+    "original": "Minimax Regret for Free: Robust Maximum-Flux Rectangles via Shared-Boundary Cancellation",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25094585",
+    "family": "10.5281/zenodo.25094584",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25094585",
+    "license": "cc-by-4.0",
+    "abstract": "Under interval data, minimax-regret versions of polynomially solvable problems are typically NP-hard, as for shortest paths and spanning trees, and even with polynomially many candidates, comparing every candidate with every competitor squares the work. Selecting an axis-parallel rectangle of maximum boundary flux in an n x n grid (maximum subarray on cell divergences) asymptotically matches the nominal distance-product complexity up to a near-quadratic additive term. When every face flux lies in an independent interval, the minimax-regret rectangle and its value take O(T_MP(n) + n^2 log^4(n+1)) time, where T_MP(n) is the time of an n x n (min, +) product (under standard regularity of T_MP(n), using O(1) product calls rather than a single call, against Theta(n^8) direct pairwise evaluation; no empirical speedup is claimed on small grids). This yields O(n^3) time in O(n^2) space with naive products and truly subcubic time via recent APSP algorithms. Value, minimizer, and linear certificate are each equivalent to APSP under subcubic reductions; forbidden cells are supported, and the value reduction needs only one uncertain face. Geometrically, boundary segments shared by a candidate and competitor with the same orientation cancel according solely to endpoint order, so O(n) competitors simultaneously certify every rectangle (Theta(n) tight even at unit radii; Theta(n^(d-1)) for d-dimensional boxes). The same certificate compresses all regrets into an O(n^2)-word O(1)-query index (space-optimal on the polynomial-integer word RAM) and streams the complete map in O(n^4) time and O(n^2) space for membership-query families, where Theta(n^4) queries are necessary even for the value. For independent interval cell weights instead (robust maximum subarray), the minimax-regret box in d dimensions takes O_d(n^(2d-1) log(n+1)) time, matching classical Kadane scanning up to a logarithm, embeds nominal d-dimensional signed maximum subarray at unit radii, and uses O_d(n^d) space when widths are uniform or form a single axis product with O(n) distinct contiguous sums per axis; in two dimensions, sums of two nonnegative axis products also admit an O(n^2)-word O(log(n+1))-query worst-response index without restricting distinct contiguous sums, solving the minimax problem in O(n^3 log^2(n+1)) time and O(n^2) space.",
+    "keywords": [
+      "minimax regret",
+      "robust optimization",
+      "interval data",
+      "axis-parallel rectangles",
+      "maximum subarray",
+      "all-pairs shortest paths",
+      "min-plus product",
+      "range searching"
+    ],
+    "versions": [
+      {
+        "title": "Minimax Regret for Free: Robust Maximum-Flux Rectangles via Shared-Boundary Cancellation",
+        "doi": "10.5281/zenodo.25094585",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25094585"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264760"
+      }
+    ],
+    "pages": 33,
+    "html": false
+  },
+  {
+    "id": "25095290",
+    "date": "2026-12-11",
+    "original": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095290",
+    "family": "10.5281/zenodo.25095289",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095290",
+    "license": "cc-by-4.0",
+    "abstract": "When axis-parallel rectangles on an n x n grid are scored by discrete outward boundary flux under uncertain face-flux realizations, minimax-regret selection behaves fundamentally differently once uncertainty is coupled through physical conservation laws or shared low-rank flux modes rather than independent face intervals. We establish three structural and algorithmic results for this coupled regime. First, under exact discrete steady conservation, or under globally nonnegative cell balances whenever the full grid is admissible (no forbidden cells blocking Omega, or an admissible rectangle dominates all candidates), every admissible rectangle reduces to its interior source balance and minimax regret collapses identically to zero (G = 0), whereas constitutive transient finite-volume diffusion escapes collapse on a 2 x 2 witness (Reg = 4 < 5) as a fixed unit diffusion operator (kappa = 1) acts on uncertain initial concentrations to produce signed cell storage-loss balances across scenarios. Second, for k coupled affine flux modes Z_k = {f + sum_{r=1}^k theta_r g_r : theta in [-1,1]^k} with arbitrary forbidden-cell masks, we design exact algorithms running in O(n^3 log(n+1)) time for k = 1, O(n^3 log^2(n+1)) time for k = 2, and 2^{O(k^2)} n^3 log^{k+1}(n+1) time for fixed k via cylindrical spatial decomposition and multidimensional orthogonal range structures, together with sharp structural lower barriers showing that scalarization heuristics fail to beat factor 2, all 2^k vertex scenarios can be essential for the value, and even k = 1 reduces from minimum-absolute-weight colored four-cycle (for polynomially bounded integer inputs). Third, we introduce exact and approximate mode quotients: merging a block of modes into a signed sum preserves the full pairwise payoff map H if and only if their rectangle score vectors form a finite comonotone chain after sign flips (testable in output-sensitive time), yet minimizing the number of exact payoff-preserving quotient blocks is strongly NP-complete already for three blocks (which does not prove hardness of preserving only the scalar optimum G); for arbitrary partitions and sign assignments, a weighted residual norm yields certified one-sided additive regret brackets (0 <= Reg - Reg' <= E(a)) with O(k n^2 log(k n^2)) optimal weight selection, complemented by O(n^6) residual envelopes for non-affine finite-volume remainders and interface observability audits of MethaneAIR, Clawpack amrclaw, and smartcrop.js.",
+    "keywords": [
+      "minimax regret",
+      "conservation laws",
+      "coupled flux",
+      "robust optimization"
+    ],
+    "versions": [
+      {
+        "title": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
+        "doi": "10.5281/zenodo.25095290",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095290"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264760"
+      }
+    ],
+    "pages": 24,
+    "html": false
+  },
+  {
+    "id": "25095540",
+    "date": "2026-12-11",
+    "original": "Physical-Quota Moment Representations under Quadratic Normalizers: Exact Multiplicity Atom Laws, Monodromy Secants, and Certified Rational Inner Boxes",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095540",
+    "family": "10.5281/zenodo.25095539",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095540",
+    "license": "cc-by-4.0",
+    "abstract": "Let g(t) = prod_{i=1}^s q_i(t)^{m_i} be a real polynomial factored into s pairwise nonproportional positive-definite real quadratics q_i with total multiplicity r = sum_{i=1}^s m_i >= 1. Consider nonnegative Borel measures on c >= 1 disjoint nondegenerate compact real intervals I_1,...,I_c subject to prescribed positive physical quotas int_{I_j} g(t) dmu(t) = alpha_j > 0 together with prescribed aggregate coefficient moments int t^k dmu(t) = y_k through degree d in {2r, 2r+1}. We determine the exact worst-case minimal atomic support size K* for every quadratic multiplicity profile (m_1,...,m_s), every component count c >= 1, and both parities of d. First, lifting by an auxiliary analytic functional h' = 1/q_1 and counting positive-to-negative sign changes of the derivative numerator proves that K* <= c + r + s - 1 for even order d = 2r and K* <= c + r + s for odd order d = 2r + 1 whenever c >= 2 (retaining r + 1 at c = 1), showing that higher quadratic multiplicity strictly discounts the worst-case atom count from c + 2r - 1 down to c + r + s - 1. Second, using a saturated secondary interval with s localized negative wells tuned simultaneously via the Poincare-Miranda theorem, we prove that both bounds are exact for every multiplicity partition (m_1,...,m_s) already at c = 2, alongside a tuning-free rational-factor construction via Borchardt's squared-Cauchy identity when c >= s (d = 2r) or c >= s + 1 (d = 2r + 1), and an S_d-monodromy level-secant construction for simple normalizers. Third, we prove that K* is attained not only at isolated exposed boundary points, but throughout a nonempty relatively open affine box inside the quota hyperplane at fixed rational quadratic factors, fixed rational intervals, and rational quotas. Finally, we introduce Sturm-certified missing-neighborhood polynomial duals and minimal support completion (adding exactly d + c - K* rational points), certifying full-dimensional rational inner boxes of max-norm radii 2^-31 (even degree 6, profile (2,1), exact 6 atoms) and 2^-22 (odd degree 5, profile (2), exact 5 atoms), as well as simultaneous joint boxes admitting +/-25% independent quota perturbations with residual radii 2^-32 and 2^-28. All symbolic and Sturm-certified checks are archived in anc/.",
+    "keywords": [
+      "truncated moments",
+      "quadratic normalizers",
+      "atomic representations",
+      "physical quotas",
+      "Sturm certificates"
+    ],
+    "versions": [
+      {
+        "title": "Physical-Quota Moment Representations under Quadratic Normalizers: Exact Multiplicity Atom Laws, Monodromy Secants, and Certified Rational Inner Boxes",
+        "doi": "10.5281/zenodo.25095540",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095540"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 10,
+    "html": false
+  },
+  {
+    "id": "25095431",
+    "date": "2026-12-11",
+    "original": "Rational Moment Optimization under Arbitrary Exterior-Pole Multiplicities: Projective Multidegrees, Dense Real Attainment, Exposed Faces, and Confluent Gram Compression",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095431",
+    "family": "10.5281/zenodo.25095430",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095431",
+    "license": "cc-by-4.0",
+    "abstract": "We study extremal rational integrals int_I (P/G) dmu and joint rational readout bodies over nonnegative Borel measures mu on a compact real interval I = [L, U] with prescribed moments through degree M, where the reduced denominator G(x) = prod_{i=1}^d (x - r_i)^{m_i} has total exterior-pole order p = sum_{i=1}^d m_i at d distinct sites r_i not in I with arbitrary multiplicities. First, over an algebraically closed field of characteristic zero, let A = prod_{i=1}^d k[t]/(t^{m_i}) and let Gamma in P(A) x P(A) be the graph closure of the inverse-power map [X] -> [X^{-s}] on projective units (s >= 1). We prove by bilinear jet elimination and codimension-two boundary exclusion that the projective multidegree polynomial of Gamma is exactly sum_{j=0}^{p-1} delta_j z^j = (1+z)^{p-d}(1+sz)^{d-1}. For moment contact certificates (s = 2), every exterior Hermite-unisolvent contact space W of dimension r in {1,...,p} cuts Gamma entirely inside its smooth affine unit locus with exact scheme length D_r = [z^{r-1}](1+z)^{p-d}(1+2z)^{d-1}. Second, via generic Q(t) eliminant specialization, every rational moment optimum (including non-generic numerators, positive-dimensional base loci, and non-strict boundary moment tuples) has algebraic degree at most max_{1<=r<=p} D_r <= max_{1<=r<=p} 2^{r-1} binom(p-1, r-1). Third, using an open positive real quadrature chart, envelope-theorem primitivity, and Hilbert irreducibility, we prove that for every feasible contact shape (g, n) with r = 2n + deg(g) - M, rational numerators whose real optimal score has algebraic degree exactly D_r are dense in a nonempty real open coefficient set; in particular, max_{1<=r<=p} D_r is sharp across every pole partition whenever M >= p - 2. Fourth, fixing an interior old-moment vector of degree n, we prove that the p-dimensional joint exterior-pole readout body has maximum proper exposed-face dimension exactly max(0, floor((p-n)/2)), every proper face is exposed, every boundary readout has a unique representing measure, and every interior readout has infinitely many. Finally, in the Hermite cardinal (CRT) basis of Q[x]/(D), generalized Schur reduction compresses simultaneous truncated-Hausdorff positivity and exact minimal atom counts to at most three affine matrix blocks of size at most p, independent of the supplied moment order n.",
+    "keywords": [
+      "moment optimization",
+      "algebraic geometry",
+      "projective multidegrees",
+      "quadrature",
+      "Gram matrices"
+    ],
+    "versions": [
+      {
+        "title": "Rational Moment Optimization under Arbitrary Exterior-Pole Multiplicities: Projective Multidegrees, Dense Real Attainment, Exposed Faces, and Confluent Gram Compression",
+        "doi": "10.5281/zenodo.25095431",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095431"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 21,
+    "html": false
+  },
+  {
+    "id": "25094920",
+    "date": "2026-12-11",
+    "original": "Regret-Minimizing Sets for Uncertain Users: A Dimension Trichotomy",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25094920",
+    "family": "10.5281/zenodo.25094919",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25094920",
+    "license": "cc-by-4.0",
+    "abstract": "A regret-minimizing set is a small subset of m items in R^d such that every user, scoring items by a linear function, finds an item within a prescribed regret epsilon of her best one; let OPT_epsilon denote the minimum cardinality of such a set over the full utility domain. Computing OPT_epsilon is polynomial for d = 2 and NP-hard for d >= 3, and prior approximations achieve constant factors in R^3 and logarithmic factors beyond. We show that the dimension d governs the approximability of OPT_epsilon for both classical regret-minimizing sets and a robust model of uncertain users, where each user is an unknown mixture of reference users from a given polytope with offsets and must reach a utility threshold at every admissible mixture. In R^4, classical 1-regret minimizing sets in R^4_{>0} are APX-hard at the target tolerance epsilon = Omega(m^(-12)) with polynomial-magnitude positive rational coordinates; under relaxed regret, finding |S| <= (1 + delta) * OPT_epsilon with ratio regret at most lambda * epsilon over R^4_{>=0} (at exponentially small epsilon, or additive regret lambda on a single tetrahedron) remains NP-hard for lambda = 2 - 2^(-poly(m)) (the relaxation limit of that reduction), while under a fixed budget |S| <= k at inverse-polynomial epsilon distinguishing ratio regret epsilon from > 2.606*epsilon over R^4_{>=0} is NP-hard with OPT_epsilon = OPT_{2.606*epsilon}; all four-dimensional hardness results lift to every fixed d >= 4. In R^3 (at fixed ambient feature dimension r, or after rational projection onto the d-dimensional item span), combining an explicit finite type reduction for uncertain users with the known halfspace equivalence and geometric approximation schemes yields a cardinality PTAS (including classical k-regret sets) and a weighted QPTAS; the number of distinct types is Theta(m^2) for a continuum under k = 1 maximum-utility additive or ratio regret (distinct from nonconvex general top-k order statistics) and Theta(m^3) for uncertain users. In R^2, every uncertain user reduces via O(m) linear programs (combinatorially for capped mixtures) to at most m points, a tight bound, reducing the problem to lower-halfplane covering, whereas the natural covering LP has integrality gap at least 2 - 2/m (approaching 2).",
+    "keywords": [
+      "regret-minimizing sets",
+      "k-regret queries",
+      "geometric hitting set",
+      "halfspaces",
+      "approximation schemes",
+      "APX-hardness",
+      "robust optimization"
+    ],
+    "versions": [
+      {
+        "title": "Regret-Minimizing Sets for Uncertain Users: A Dimension Trichotomy",
+        "doi": "10.5281/zenodo.25094920",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25094920"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 28,
+    "html": false
+  },
+  {
+    "id": "25095336",
+    "date": "2026-12-11",
+    "original": "Retirable Recovery State, Scalar Handoff, and Guard-Feasibility Boundaries for Finite-State Bayesian Filters",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095336",
+    "family": "10.5281/zenodo.25095335",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095336",
+    "license": "cc-by-4.0",
+    "abstract": "When a finite-state Bayesian filter restarts without its historical prior, runtime recovery state must certify posterior closeness under finite-precision arithmetic rather than idealized exact recursions. We distinguish explicitly between two operational guarantees: an infinite-horizon posterior total-variation (TV) guarantee holding uniformly for all future times and forgotten priors (the target of this paper), and step-by-step current-action sign certification with abstention. For a known post-restart model with strictly positive length-L observation products, block Hilbert contraction rho < 1, local implementation error q, and numerical vertex-bank envelope E = L q / (1 - rho), we prove that permanently deleting an all-prior vertex bank once the observable guard D_{t_*} + E + (L - 1)q <= r holds certifies posterior total-variation error at most tau = r/4 for every future time t >= t_* and every forgotten prior. A phase-reset bank-to-scalar handoff retains adaptive bounds in a single scalar register, and the hardware-word inequality q(L/(1 - rho) + L - 1) <= r is necessary for these sufficient guards to be feasible. Across 32 matched episodes (8,192 predictions) of the four-state original4 benchmark, the delayed retained hybrid matches all 7,946 permanent-bank current-action certificates (97.00%) in a 16 B serialized recovery payload with 65.54% fewer kernel calls, while full deletion yields 7,938 action certificates in 10 B (the persistent posterior TV guarantee applies across the 6,669 post-event prediction positions). A recorded-likelihood HMM-MOS voxel replay certifies 313/313 decisions with 47/64 bank retirements, complemented by conditional dynamic-set synchronization and closed-frame Q_n continuation contracts across 26 scene restart boundaries (1,188 byte-exact checks). Finally, under imperfect channel calibration around eta_0 = 1/5 on the fixed 24-bit, block-length L = 8 original4 configuration, we prove that the selected L = 8 projective bounded-drift retirement guard becomes mathematically infeasible above epsilon_* approx 8.9031e-6 (enclosed by exact rational bounds; increasing the block length L at the same bit width raises this floor above 1e-5 at the cost of larger per-word dictionaries), while 33 narrow ([0.19, 0.21]) and 763 wide ([0.10, 0.30]) nominal certificates admit opposite-sign endpoint/prior witnesses (including 26 and 573 post-deletion positions). Guard infeasibility is a boundary of this fixed-L = 8 sufficient retirement guard, not an intrinsic calibration limit of the channel or a general impossibility result for posterior recovery.",
+    "keywords": [
+      "Bayesian filtering",
+      "bounded memory",
+      "total variation",
+      "finite precision"
+    ],
+    "versions": [
+      {
+        "title": "Retirable Recovery State, Scalar Handoff, and Guard-Feasibility Boundaries for Finite-State Bayesian Filters",
+        "doi": "10.5281/zenodo.25095336",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095336"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264350"
+      }
+    ],
+    "pages": 25,
+    "html": false
+  },
+  {
+    "id": "25095057",
+    "date": "2026-12-11",
+    "original": "Sequential Minimax Observation Design under Decay: Adaptive Equivalence, Low-Dimensional Convex Reduction, and Regularity Boundaries",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095057",
+    "family": "10.5281/zenodo.25095056",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095057",
+    "license": "cc-by-4.0",
+    "abstract": "For noiseless integration of bounded monotone functions, sequential adaptation provides no worst-case advantage over fixed queries (Kiefer 1957). Under known nonnegative integrable survival decay r(t) and bounded anchored state errors |err| <= epsilon (with an exact terminal reading, a delayed exact terminal reading under a prior transformed-mass cap, or a noisy terminal reading under a prior cap), reciprocal noise amplification epsilon/r(t_i) and asymmetric monotone path fibers break standard central-symmetry arguments, while unreduced survival schedules have indefinite Hessians. We prove that sequential adaptation nonetheless confers zero minimax advantage over fixed advance schedules across all budgets n >= 1 under unrestricted nonnegative synthesis (including zero-loss plateaus). Eliminating the n-1 intermediate nodes collapses n-step design into three distinct guarantees: (1) a one-dimensional C^1 strictly convex program over the final survival coordinate v = r_n for exact or prior-capped delayed terminal readings (with an equal-additive-gap prefix followed by a geometric survival tail below saturation, rather than a universal pure geometric grid); (2) a two-dimensional convex polygon program over (b, v) under joint interior and terminal noise characterizing the optimal infimal value and near-optimal legal schedules (which may approach an open boundary without internal attainment); and (3) fifteen fixed rational benchmark certifications (nine exact primal-dual equalities on legal-chain linear programs and six residual-bounded intervals within 1.0127e-11 B for values and 2.9601e-8 B for legal schedules). To delineate sharpness within information-based complexity, we complement the primary reduction with a compact convex monotone pyramid separating fixed and adaptive diameters by factor 2 (D_fix = 1/21 vs. D_ad = 1/42; 2 + 4*eps vs. 1 + 6*eps under noise), finite-C^r jet-pasting rigidity and vanishing-Wronskian AC block-product criteria, and balanced-core multiplicative adaptive stability e_{fix,n}/e_{ad,n} <= 1/rho across thin multi-lobe bottlenecks.",
+    "keywords": [
+      "minimax observation design",
+      "optimal recovery",
+      "information-based complexity",
+      "convex optimization"
+    ],
+    "versions": [
+      {
+        "title": "Sequential Minimax Observation Design under Decay: Adaptive Equivalence, Low-Dimensional Convex Reduction, and Regularity Boundaries",
+        "doi": "10.5281/zenodo.25095057",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095057"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264578"
+      }
+    ],
+    "pages": 41,
+    "html": false
+  },
+  {
+    "id": "25095184",
+    "date": "2026-12-11",
+    "original": "Set-Membership Recovery under Uncertain Decay: Loss-Flux Convexification, Ordered Sweeps, Tolerance-Stable Gaps, and Calibrated NP-Completeness",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095184",
+    "family": "10.5281/zenodo.25095183",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095184",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the exact worst-case feasible set Q of cumulative production Q = int_0^T R(t) dt for a positive scalar linear compartment x'(t) = R(t) - lambda(t) x(t) with bounded synthesis 0 <= R(t) <= C(t), knot-state observations, and uncertain per-capita decay lambda(t). Pointwise decay bands ell(t) <= lambda(t) <= u(t) convexify without gap via the loss-flux lift d = lambda x, and match cellwise-constant decay whenever each cell's decay bounds and synthesis cap are constant and unknown constant rates are chosen independently per cell. Pointwise-ordered L^1-continuous one-parameter decay families {ell_theta} collapse to two O(m)-stage endpoint sweeps [p(alpha), q(beta)] requiring no outer objective optimization once the feasible parameter endpoints alpha, beta are isolated (distinct from the bit cost of root isolation or integration), whereas non-ordered families can disconnect Q; for rational proportional profiles ell_theta(t) = s_i * theta, Lindemann-Weierstrass and Hermite-Lindemann sign tests yield unconditional symbolic-rational empty/singleton/interval classification of the feasible parameter set I without Schanuel's conjecture. Under cellwise cumulative-loss constraints Lambda_j = int_{t_{j-1}}^{t_j} lambda(t) dt, independent intervals Lambda_j in [L_j, H_j] preserve finite convex programming, whereas explicit cross-cell linear couplings create projected nonconvexity (11^3 > 2^10), a strictly excluded interior production gap [701/4, 733/4] in seven cells, and all-rational 6m-cell SUBSET SUM weak NP-completeness for both grid membership and single-halfspace Q_min, Q_max thresholds under strictly positive caps and independent positive-width knot boxes. Finally, relaxing exact cross-cell calibration equalities to positive absolute residuals <= rho preserves both phenomena: the full seven-cell gap [701/4, 733/4] survives for every 0 <= epsilon, rho <= 1/6000 (while full-interval exclusion fails at rho = 3/5, where the midpoint 717/4 becomes attainable), and template weak NP-completeness persists under polynomial-bit tolerance rho = 1/(10000 S).",
+    "keywords": [
+      "set-membership recovery",
+      "uncertain decay",
+      "convex optimization",
+      "computational complexity"
+    ],
+    "versions": [
+      {
+        "title": "Set-Membership Recovery under Uncertain Decay: Loss-Flux Convexification, Ordered Sweeps, Tolerance-Stable Gaps, and Calibrated NP-Completeness",
+        "doi": "10.5281/zenodo.25095184",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095184"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264578"
+      }
+    ],
+    "pages": 32,
+    "html": false
+  },
+  {
+    "id": "25095500",
+    "date": "2026-12-11",
+    "original": "Spectrahedral Shadows of Real Two-Pairing Bilinear Pencils: Complete Classification, Rational Trace Descent, and Exact Decision",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095500",
+    "family": "10.5281/zenodo.25095499",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095500",
+    "license": "cc-by-4.0",
+    "abstract": "For real m x n matrices A, B, consider the full real joint product-projector cone K(A, B) = cone{(x tensor y)(x tensor y)^T : x in R^m, y in R^n, x^T A y = x^T B y = 0}. We give a complete classification of when K(A, B) is a spectrahedral shadow (admits an exact finite real semidefinite programming lift) across all dimensions m, n >= 1 and all regular, singular, and rectangular linearly independent real matrix pencils (A, B). First, whenever min(m, n) <= 2, K(A_1,...,A_k) admits an explicit finite SDP lift for any finite number of bilinear constraints via projective adjugate charts and the matrix-valued interval moment theorem. For one pairing A, K(A) is a spectrahedral shadow if and only if min(m, n) <= 2 or (m, n) = (3, 3) with rank(A) = 1. For two linearly independent pairings (A, B) with min(m, n) >= 3: (i) if span(A, B) contains a nonzero rank-one matrix f g^T, then K(A, B) is a spectrahedral shadow if and only if (m, n) = (3, 3), or (m, n) = (3, 4) with rank(C|_{g^perp}) = 1 for an independent C in span(A, B) (or its transpose); (ii) if span(A, B) has normal rank at least 3 and no rank-one member, then K(A, B) is never a spectrahedral shadow (closing all four negative 3 x 3 regular Jordan types via Scheiderer's local jet obstruction, every normalized n >= 4 pencil via invariant or oblique 3 x 3 exposed-face compressions, and all singular normal-rank-3 extensions via Schur/trace coupling); (iii) if span(A, B) has normal rank 2 and no rank-one member, liftability is determined completely by its nonzero real Kronecker blocks: regular 2 x 2 conjugate pair (m, n <= 4), single right minimal block L_2 ((3,3), (4,3) and transposes), balanced L_1 + L_1^T ((3,3) only, via Hilbert's ternary-quartic theorem), and L_1 + L_1 (never), with the three minimal negative 3 x 4 shapes ruled out by explicit bilinear realizations of the non-SOS Choi-Lam quartic. Finally, we prove that for rational (A, B), existence of any real finite SDP lift implies an explicit rational-coefficient SDP lift via quadratic trace descent, and give an exact rational decision algorithm requiring only five evaluations, one degree <= 2 univariate gcd, and rank lookups, without computing eigenvalues or Kronecker canonical form.",
+    "keywords": [
+      "spectrahedral shadows",
+      "bilinear pencils",
+      "semidefinite programming",
+      "Kronecker blocks",
+      "real algebraic geometry"
+    ],
+    "versions": [
+      {
+        "title": "Spectrahedral Shadows of Real Two-Pairing Bilinear Pencils: Complete Classification, Rational Trace Descent, and Exact Decision",
+        "doi": "10.5281/zenodo.25095500",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095500"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 13,
+    "html": false
+  },
+  {
+    "id": "25094848",
+    "date": "2026-12-11",
+    "original": "Stricter Is Not Safer: An Experimental Study of Correctness Oracles in Data Systems",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25094848",
+    "family": "10.5281/zenodo.25094847",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25094848",
+    "license": "cc-by-4.0",
+    "abstract": "Every test of a data system ends in a comparison (hash, golden answer, multiset diff, tolerance, or row count), yet these oracles are rarely tested themselves. We model an oracle as an execution observation paired with a comparison relation. A relation finer than legality rejects correct answers and a coarser one accepts wrong ones; an observation hiding the state or intent making an execution wrong is blind, so no comparison separates it from a matching legal execution. Stricter is therefore not safer. We measure these failures on six SQL benchmarks (305 queries), a spreadsheet benchmark, 16 tool configurations, real data up to 317M rows and 29 natural release pairs, labeling every execution before scoring. Only 1 of 85 TPC top-k windows splits ties, whereas on 100M-row ClickBench 7 of 43 queries return different legal multisets at one vs. eight threads, and its fixed 43-query runner never checks results. On ClickBench stress arms, relative tolerance rejects 9 of 10 legal outputs while accepting 10 of 19 corrupted ones; switching DataComPy from positional to natural-key alignment removes all 7 of 19 corrupted-key false accepts (0 of 18) yet leaves 7 of 8 legal rejects, and every value-comparing configuration rejects at least half of representable legal arms. A public TPC-DS comparator accepts a key changed by one; the H2O checksum misses swapped join partners. Row counts miss 25 of 29 visible natural release pairs (all flagged by exact comparison), and no configuration, alone or combined, catches collapsed write intent, yet a plain Python assert or dbt test given the same witnesses matches our 42/42 verdict, separating relation from observation fixes. Casting one UserID join side through float64 loses 97.6% of 2.25B matches. Within declared contracts, fixed candidate relations and atomic interface witnesses, legal families and witness checks close these gaps on our cohorts, with specialized check-only or replacement costs under 2x (specialized O3 serial totals 2.36-2.86x, general AST validator median 2.17x / p90 3.80x, filtered geometry 1.20x replacement; full digests 18.3x added). We release ObsEq (benchmark, adapters, and a SQL validator deciding tie-aware top-k legality over a fixed candidate relation, complete sort keys and supported SQL).",
+    "keywords": [
+      "correctness oracles",
+      "database testing",
+      "SQL benchmarks",
+      "data systems",
+      "reproducibility"
+    ],
+    "versions": [
+      {
+        "title": "Stricter Is Not Safer: An Experimental Study of Correctness Oracles in Data Systems",
+        "doi": "10.5281/zenodo.25094848",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25094848"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 13,
+    "html": false
+  },
+  {
+    "id": "25095618",
+    "date": "2026-12-11",
+    "original": "Transactional Endpoint Receipts, Online History Certificates, and Snapshot Coherence for Native SQL Pagination",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095618",
+    "family": "10.5281/zenodo.25095617",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095618",
+    "license": "cc-by-4.0",
+    "abstract": "Correctness oracles for static single-snapshot query results cannot certify multi-epoch transactional histories, cross-file snapshots, or pagination transcripts observed across concurrent commits. We establish a collection of transactional endpoint receipt protocols, online history certificates, sublinear historical page equality structures, and information-theoretic probe and fence lower bounds, validated natively on SQLite WAL and DuckDB. First, we demonstrate a real two-file SQLite WAL ATTACH JOIN fractured view inside a single read transaction, give an exact log-cut interval criterion, and prove that without a global commit log, m - 1 fresh post-anchor rechecks are both sufficient and worst-case necessary for certifying coexistence under a passive first-pass/fresh-only interface. Second, for same-file endpoint capture, we formalize atomic BEGIN IMMEDIATE receipt logging via SQLite Session (proving that intra-commit folding is sound whereas cross-commit changeset concatenation is unsound for interval preservation), replace Session with a single preupdate_hook dirty-set adapter (D <= 2H dirty identities, <= 2D endpoint point lookups) to handle SQLite Session's documented nullable-key omission alongside WITHOUT ROWID, triggers, foreign-key cascades, and REPLACE, and decouple durable logical interval leases from physical WAL checkpoint marks across SIGKILL compaction crashes. Third, we construct an online arbitrary-OFFSET all-epoch preservation oracle requiring neither query pre-registration nor quadratic Gram tables: a persistent implicit segment tree of non-commutative 5x5 integer linear transforms coupled with a canonical dyadic payload-moment trie audits any compiled future nonempty LIMIT/OFFSET page over any epoch interval in O(log U) exact integer operations with zero probabilistic collision assumptions (while also noting a simpler O(log U) persistent last-change baseline when only boolean preservation is required). Fourth, for native keyset pagination bundles (with has_more tail flags), we compile fixed-row guard intervals and tightest existence tails for O(log(2g)) incremental epoch reconciliation and prove a sharp revision-probe dichotomy: even with an oracle exposing full logical tables and strictly incrementing per-row revision counters, deciding joint feasibility across L hideable interior mutable revisions (total length L + 4) requires Omega(L) deterministic (L/3 randomized expected) probes, whereas immutable append-only histories drop to O(log L) probes via two binary searches. Fifth, we prove exact historical page equality without reading payload bytes via a w-bit canonical compressed persistent trie (O(w) metadata probes for keyed slices) and a canonical maximal-run Cartesian treap (expected O(1 + mu log(2 + R) + R^3/2^256) probes for payload-only slices across hidden-key edits, exact under arbitrary priority collisions). Finally, for multi-statement transactions (O5), we prove that ordered per-statement counts are minimal sufficient fences over flat row chronology, with exact conditional ambiguity m! / prod(r_j!) forcing at least ceil(log_2(m! / prod(r_j!))) deterministic fence bits, verified identically on SQLite and DuckDB. Four cross-platform standard-library SQLite verification suites are archived in anc/.",
+    "keywords": [
+      "database correctness",
+      "transaction histories",
+      "snapshot coherence",
+      "SQL pagination",
+      "SQLite WAL"
+    ],
+    "versions": [
+      {
+        "title": "Transactional Endpoint Receipts, Online History Certificates, and Snapshot Coherence for Native SQL Pagination",
+        "doi": "10.5281/zenodo.25095618",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095618"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "continues",
+        "id": "10.5281/zenodo.25094848"
+      }
+    ],
+    "pages": 13,
+    "html": false
+  },
+  {
+    "id": "25095128",
+    "date": "2026-12-11",
+    "original": "Window-Channel Identifiability and Rate-Capped Phase Limits in Minimax Recovery under Decay",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25095128",
+    "family": "10.5281/zenodo.25095127",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25095128",
+    "license": "cc-by-4.0",
+    "abstract": "We study deterministic worst-case recovery of cumulative unweighted production Q = int_{(0,T]} r(t) dF(t) under known per-capita survival r(t) and terminal transformed mass F(T) = M when observations consist of a prescribed fixed collection of pulse-window increments L(u_i, v_i) = r(v_i)[F(v_i) - F(u_i)] with bounded harvest errors epsilon_i >= 0. Without a synthesis rate cap, the worst-case recovery diameter reduces to a finite compatible-pair linear program admitting an explicit strong-dual minimax affine estimator (verified with zero primal-dual gap across ten rational cases). Noiseless identification of discrete cell masses holds if and only if the endpoint incidence graph G (augmented with the horizon edge (0,T)) is connected, rather than merely covering (0,T] (8/25 versus 4/25 across small configurations). Consequently, disjoint exact partial-duty pulse sequences pool all unpulsed gaps into a single blind mass driving the worst-case diameter D_n(d) to the zero-measurement ceiling M[r(0)-r(T)] even as the pulse count grows without bound, whereas pairing pulses with anchored total-state prefixes F(v_j) reconnects G and restores consistency. Under an integrable physical synthesis cap 0 <= a(t) <= R(t) (capacity measure dnu = (R/r) dt), worst-case diameter is attained by a concave bathtub program; uniform interior noiseless identification holds if and only if r lies in span{1, 1_{W_i}} in L^2(nu) (impossible for strictly decreasing continuous survival). For exact (epsilon_i = 0) dense partial-duty pulses (n -> infinity), D_n(M) converges to the exact three-phase bathtub limit alpha*K(min{M, B-M, alpha*B/2}/alpha) (strictly positive on 0 < M < B whenever r is strictly decreasing and R/r > 0 a.e., vanishing at M in {0, B} or constant r), with non-commuting outer capacity (rho -> infinity) and duty (d -> 1-) limits over the common inner limit n -> infinity; by contrast, under any fixed positive window half-error epsilon > 0, dense pulses eventually collapse back to the unmeasured ceiling K(M) even at full duty d = 1. Finally, thirteen exact radical and outward-rounded rational brackets certify non-monotone refinement (D_2 > D_1) between non-nested exact pulse grids.",
+    "keywords": [
+      "optimal recovery",
+      "window observations",
+      "identifiability",
+      "minimax estimation"
+    ],
+    "versions": [
+      {
+        "title": "Window-Channel Identifiability and Rate-Capped Phase Limits in Minimax Recovery under Decay",
+        "doi": "10.5281/zenodo.25095128",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095128"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264578"
+      }
+    ],
+    "pages": 21,
+    "html": false
+  },
+  {
+    "id": "2612-11517",
+    "date": "2026-12-07",
+    "original": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      },
+      {
+        "name": "Chengcheng Li",
+        "family": "Li",
+        "given": "Chengcheng"
+      }
+    ],
+    "doi": "10.48550/arxiv.2612.11517",
+    "family": "10.48550/arxiv.2612.11517",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2612.11517",
+    "license": "cc-by-4.0",
+    "abstract": "Long-running autonomous agents maintain evolving memory across dense embeddings, document attributes, sparse text, and entity-relationship graphs. When an application coordinates separate vector, document, and graph stores, each retrieval stage crosses an API boundary and each store manages its own recovery and memory budget. We present TriviumDB, an embedded Rust storage engine that unifies vector, graph, sparse-text, and document storage under a single NodeId identity, a shared write-ahead log, and a 64 KiB-aligned index container. TriviumDB pairs hot QuIVer SM-L2 routing and optional centered-INT8 SSD reranking with TQL pipelines, a bounded Cascades physical planner, atomic file-group checkpoints, and a shared ResourceRuntime that reserves maintenance memory across co-located stores. Evaluated on Cohere-100K (768d) and LongMemEval-S using held-out queries and Linux cgroup v2 caps, TriviumDB reaches 30.9 kQPS on eight-client vector search (6.67x relational PostgreSQL 17+pgvector), achieves zero torn cross-modal states across 120 ext4 SIGKILL trials, sustains 10.58x lower P95 latency than PostgreSQL at 384 MiB RAM where DuckDB+VSS OOMs, and cuts per-agent private RAM by 6.2x across 50 co-located stores.",
+    "keywords": [],
+    "versions": [
+      {
+        "title": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
+        "date": "2026-12-07",
+        "url": "https://arxiv.org/abs/2612.11517v1",
+        "doi": "10.48550/arxiv.2612.11517",
+        "version": "1"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "2611-22159",
+    "date": "2026-11-17",
+    "original": "Pelorus: Warped-Product Graph Indexing for Hyperbolic Vector Search",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      }
+    ],
+    "doi": "10.48550/arxiv.2611.22159",
+    "family": "10.48550/arxiv.2611.22159",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2611.22159",
+    "license": "cc-by-4.0",
+    "abstract": "Hyperbolic embeddings capture hierarchical relations, but million-scale approximate nearest neighbor search must reconcile geodesic fidelity with memory efficiency. Flat inner-product indices distort order across radial shells, while native hyperbolic graphs repeatedly access full-precision vectors or quantize coordinates with singular conformal scales. We present Pelorus, a warped-product proximity-graph index for hyperbolic vector search. Pelorus separates unquantized FP32 radial and conformal scalars from scale-invariant 2-bit spherical directional codes and defers full-vector FP64 evaluation to a compact reranking tail. A conformal distortion analysis motivates orthogonal-projection debiasing, purity-gated tangent-cone residuals, and Conformal Jacobian gating. QuadriPrune allocates edges across geodesic fibers, same-shell rings, and radial elevators, with spanning-tree chord swaps restoring entry reachability. A single-page record layout and carry-save AVX2 kernel accelerate traversal. Across eight real and synthetic benchmarks on AMD EPYC 9654, Pelorus builds Cohere-1M indices 5.44x faster than full-precision polar graphs on 32 threads, reducing hot navigation memory to 517.0 MB. At 99% Recall@10, it improves Cohere-1M throughput by 4.30x on one thread and 6.31x on 24 threads, and delivers 53,483 QPS on MERU-1M. On clustered narrow shells, tangent-cone residuals raise recall from 34.22% to 99.385%, while isotropic narrow-shell stress tests expose remaining recall limits.",
+    "keywords": [],
+    "versions": [
+      {
+        "title": "Pelorus: Warped-Product Graph Indexing for Hyperbolic Vector Search",
+        "date": "2026-11-17",
+        "url": "https://arxiv.org/abs/2611.22159v1",
+        "doi": "10.48550/arxiv.2611.22159",
+        "version": "1"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 28,
+    "html": true
+  },
+  {
+    "id": "24263064",
+    "date": "2026-11-16",
+    "original": "Certify the Ranking, Share the Read: Output Contracts, Ownership Boundaries, and Shared-Read I/O for Exact Top-k Retrieval",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech"
+      }
+    ],
+    "doi": "10.5281/zenodo.24263064",
+    "family": "10.5281/zenodo.24198965",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/24263064",
+    "license": "cc-by-4.0",
+    "abstract": "Certifying an exact top-k answer over external-memory vector corpora combines resident interval bounds, optional intermediate sidecar refinements, and exact full-precision vectors stored on paged solid-state media. Classical threshold and selection-with-uncertainty models price item probes additively and treat top-k verification as independent per-record refinement. We show that real paged storage and retrieval APIs violate this separable picture along two fundamental axes: physical page and gap-bridged request coalescing couples acquisition prices across records, and the downstream output contract makes optimization complexity non-monotone while minimum certificate I/O cost is nondecreasing. Modeling single-batch SSD reads with affine request-plus-page tariffs (α, β) via expanded half-open intervals J_i = [βp_i, β(q_i + 1) + α) compiled in O(n log n + Λ) time, we establish a sharp output-contract trichotomy. Certifying an unordered top-k ID set uses at most 2k monotone or single-file coverage evaluations (≤ 3k two-file s–t min-cuts); certifying ordered top-k IDs admits an O(2^⌈k/2⌉) deterministic upper bound under monotone and physical single-file coverage costs (≤ 2^⌈k/2⌉ calls, or 2^⌊k/2⌋ when k = n, and ≤ 3^⌈k/2⌉ two-file min-cuts), matching a deterministic 2^⌈k/2⌉ − 1 lower bound in the general black-box monotone cost-oracle model (while fixed-k lower bounds restricted to explicit 1D physical coverage remain open); and requiring ordered (ID, exact score) pairs collapses hindsight optimization to a single global min-cut per query while imposing a +27.46% modeled physical I/O tax (2.024 vs. 1.588 modeled ms on SciFact, inflating selected raw row actions 21.1× from 1.50 to 31.63 rows/query). Keeping tariff-modeled SciFact costs strictly separated from measured O_DIRECT wall-clock latencies, we show on eight full-corpus SciFact traces that 94.97% of the 24.05% modeled gap from multi-round cascade execution (2.091 modeled ms) to the offline optimum (1.588 modeled ms) is captured simply by single-batch request coalescing of the exact same fetched rows (97.80% after deduplicating redundant half reads), with residual cross-file reallocation adding 0.69% over that coalesced deduplicated baseline—yet within single-batch planning, shared-block min-cut allocation saves 22.54% over standalone-cheapest file selection (1.588 vs. 2.050 modeled ms, 39 strict precision reversals), and an exact O(N + EL²) path–star dynamic program collapses ternary cuts from 59,049 to 1.625 cuts/query (3^m vs. 4^m on P₄^m). Across (k, L, ownership) and multi-query batch models, we prove NP-hardness for variable-k 4096 B layouts and for L = 3 arbitrary block-ownership hypergraphs at k = 1, contrasted against (L + 1)^k-conditioned nested-tree dynamic programs (7-approximate power-of-two blocks), common-order Priority Line Cover, exact separations across ex-post union, causal sequential syscall, and offline coalesced batch pricing, and 2-/8- and 4-/16-competitive online witnesses with (2 + ε)-robust metered guidance. Measured single-thread O_DIRECT experiments on 118,287-vector COCO, ArguAna, and NFCorpus diagnose when unselective host arithmetic absorbs raw byte savings (−89.47% bytes yielding −0.19% wall time) and isolate a paired same-behavior, same-I/O (12.820 MB) ablation where selective sidecar gating cuts process CPU by 33.86% and wall time by 27.05%, complemented by zero-extra-RAM joint sign-plus-projection geometry (−39.09% bytes on 128/128 queries, −13.09% wall time).",
+    "keywords": [
+      "Exact top-k retrieval",
+      "Retrieval certificates",
+      "SSD page coalescing",
+      "Block ownership",
+      "Submodular coverage",
+      "Minimum cut",
+      "External-memory vector search",
+      "Online competitive algorithms",
+      "Shared-read I/O"
+    ],
+    "versions": [
+      {
+        "title": "Certify the Ranking, Share the Read: Output Contracts, Ownership Boundaries, and Shared-Read I/O for Exact Top-k Retrieval",
+        "doi": "10.5281/zenodo.24263064",
+        "date": "2026-11-16",
+        "version": "2",
+        "url": "https://zenodo.org/records/24263064"
+      },
+      {
+        "title": "The Acquisition Complexity of Exact Ordered Top-k Retrieval",
+        "doi": "10.5281/zenodo.24198966",
+        "date": "2026-11-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/24198966"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 38,
+    "html": false
+  },
+  {
+    "id": "24264350",
+    "date": "2026-11-16",
+    "original": "From Retirable Recovery State to Finite-Suffix Certificates: Bounded-Memory Assurance and Model-Uncertainty Boundaries for Finite-State Bayesian Filters",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech"
+      }
+    ],
+    "doi": "10.5281/zenodo.24264350",
+    "family": "10.5281/zenodo.24264349",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/24264350",
+    "license": "cc-by-4.0",
+    "abstract": "Finite-state Bayesian filters can provide different bounded-memory guarantees depending on the model and the assurance target. For a known post-restart model with positive length-L observation products, block Hilbert contraction ρ < 1, local implementation error q, and bank envelope E = Lq/(1 − ρ), deleting an all-prior vertex bank once D_t* + E + (L − 1)q ≤ r preserves posterior total-variation error at most τ = r/4 for every future time and forgotten prior. A phase-reset scalar handoff retains adaptive bounds; q(L/(1 − ρ) + L − 1) ≤ r is a necessary feasibility condition for these sufficient guards. Across 32 matched episodes (8,192 predictions) of the four-state original4 filter, the retained hybrid matches all 7,946 permanent-bank current-action certificates (97.00%) with 65.54% fewer kernel calls and a 16 B final per-stream serialized payload; full deletion yields 7,938 action certificates in 10 B. These action counts include the active-bank phase; the persistent posterior guarantee applies after the retirement gate. A recorded-likelihood HMM-MOS replay yields 313 certificates, alongside conditional dynamic-set synchronization and sufficient Q_n continuation contracts. Under parameter uncertainty around η_0 = 1/5, the selected bounded-drift retirement guard is infeasible above ε* ≈ 8.9031 × 10⁻⁶; this is not a general impossibility threshold. Across the same episodes, 33 nominal certificates on [0.19, 0.21] and 763 on [0.10, 0.30] admit opposite-sign endpoint/prior witnesses, including 26 and 573 post-deletion positions. As an alternative assurance target, exact scaled-Bernstein suffix tables through depth K = 12 classify all 24,573 contexts with zero unresolved slack. Complement symmetry halves the raw output table from 2,048 to 1,024 B ROM with 2 B suffix RAM, smaller than the 2,011–2,220 B bit-packed minimal Moore layouts. Multiaffine endpoint reduction shows that fixed-parameter certificates do not automatically remain sound under within-suffix drift. On the frozen trajectories, fixed-interval K = 12 action coverage is 87.79% narrow and 71.85% wide; drift-qualified K = 8 coverage is 66.53% and 26.71%. These exact finite-trace counts compare current-action availability, not posterior-recovery rates or native application performance.",
+    "keywords": [
+      "Finite-state Bayesian filtering",
+      "Hidden Markov models",
+      "Bounded-memory recovery",
+      "Posterior stability",
+      "Hilbert metric contraction",
+      "Certified state retirement",
+      "Model uncertainty",
+      "Finite-suffix certificates",
+      "Bernstein polynomials",
+      "Robust decision certification"
+    ],
+    "versions": [
+      {
+        "title": "From Retirable Recovery State to Finite-Suffix Certificates: Bounded-Memory Assurance and Model-Uncertainty Boundaries for Finite-State Bayesian Filters",
+        "doi": "10.5281/zenodo.24264350",
+        "date": "2026-11-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/24264350"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25095336"
+      }
+    ],
+    "pages": 35,
+    "html": false
+  },
+  {
+    "id": "24264760",
+    "date": "2026-11-16",
+    "original": "Minimax-Regret Rectangle Selection under Shared Boundaries and Coupled Flux Modes: Time–Space Algorithms, APSP Reductions, and Conservation Boundaries",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech"
+      }
+    ],
+    "doi": "10.5281/zenodo.24264760",
+    "family": "10.5281/zenodo.24264759",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/24264760",
+    "license": "cc-by-4.0",
+    "abstract": "On the same axis-aligned rectangle family A of an n × n rectilinear grid, changing either (a) the output contract (a full Θ(n⁴) regret map vs. a scalar minimax decision) or (b) the retained physical field dependence (shared-boundary cancellation in signed outward fluxes vs. coupled interior conservation laws) fundamentally transforms both algorithmic tractability and worst-case regret min_{R∈A} max_{z∈Z} max_{S∈A} (q_S(z) − q_R(z)). Whereas explicit pair evaluation costs Θ(n⁸) time across Θ(n⁴) rectangles, we establish a unified algorithmic, reduction, and conservation framework for two uncertainty models and their output/time–space trade-offs. First, under independent signed-face intervals, marginal score boxes ignore same-oriented boundary cancellation and overestimate regret by max{0, 2M − δ} on two overlapping rectangles. Partitioning each coordinate into Allen's 13 interval relations splits all pairs into 169 endpoint-ownership classes, yielding an output-optimal O(n⁴)-time complete regret map (plus an O(n³)-workspace row-streamed variant), a combinatorial O(n³)-time, O(n³)-space masked single-decision selector, and a tight 2-competitive two-stream certification policy with randomized boundary control L_N = 2 − 2N/((N + 1)H_N) → 2. A moat gadget reduces n × n maximum-weight subarray to the unmasked (n + 2) × (n + 2) scalar minimax value with a single uncertain face, transferring any O(N^(3−δ)) value speedup to O(n^(3−δ/10)) weighted directed All-Pairs Shortest Paths (APSP). This exponent implication is not a cubic lower bound: truly subcubic APSP algorithms are now known, and the construction supplies no reverse reduction from general rectangle regret to APSP. Second, inside O(n³) time under forbidden cells, we compress live workspace via √n checkpointing to O(n^(5/2)) words, via a shared suffix normal form, separable mask penalties, and tiled Chan–Williams distance products to O(n²√log(n + 1)) cells, and to O(n²) space through one internal transverse horizontal uncertain line (26 recipes). Third, a mathematical conservation dichotomy proves that steady fixed-source and nonnegative-balance ensembles collapse to zero regret whereas an insulated 2 × 2 transient diffusion system escapes collapse (Reg = 4 < 5) with strict residual-envelope looseness on 7/9 rectangles; we give exact O(n³ log(n + 1)) (k = 1), CDQ-free O(n³ log²(n + 1)) (k = 2), and sub-quartic O(2^k n³ log^(2^k−1)(n + 1)) (fixed k ≥ 3) coupled-mode solvers, O(n⁶) residual brackets, and three interface observability audits with boundary controls.",
+    "keywords": [
+      "Minimax regret",
+      "Rectangle selection",
+      "Robust optimization",
+      "Shared-boundary cancellation",
+      "Computational geometry",
+      "Algorithmic complexity",
+      "All-pairs shortest paths",
+      "Time-space tradeoffs",
+      "Uncertain flux fields",
+      "Conservation laws"
+    ],
+    "versions": [
+      {
+        "title": "Minimax-Regret Rectangle Selection under Shared Boundaries and Coupled Flux Modes: Time–Space Algorithms, APSP Reductions, and Conservation Boundaries",
+        "doi": "10.5281/zenodo.24264760",
+        "date": "2026-11-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/24264760"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25094585"
+      },
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25095290"
+      }
+    ],
+    "pages": 46,
+    "html": false
+  },
+  {
+    "id": "24264578",
+    "date": "2026-11-16",
+    "original": "Optimal Recovery of Cumulative Production under Decay: Sequential Convex Reduction, Window-Channel Contrasts, and Calibration Boundaries",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech"
+      }
+    ],
+    "doi": "10.5281/zenodo.24264578",
+    "family": "10.5281/zenodo.24264577",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/24264578",
+    "license": "cc-by-4.0",
+    "abstract": "Recovering cumulative unweighted production Q of a decaying species from finitely many noisy state readings requires balancing reciprocal survival amplification against time-ordering constraints. Although adaptive chronological policies range over infinite-dimensional trees of report-dependent query times on asymmetric monotone fibers—and even fixed survival schedules have indefinite survival-ratio Hessians—we prove that sequential adaptation confers zero worst-case advantage over fixed advance schedules under arbitrary known nonnegative integrable decay (including zero-loss plateaus) and unrestricted nonnegative synthesis. Eliminating the n − 1 intermediate nodes in closed form collapses n-step minimax design to a one-dimensional C¹ strictly convex program over the final survival coordinate v = rₙ for exact or prior-capped terminal readings (attained below saturation by an equal-additive-gap survival prefix plus a geometric survival tail), and to a two-dimensional convex polygon program over (b, v) under simultaneous interior and terminal errors (globally certified on fifteen rational instances within 1.0127 × 10⁻¹¹ B for program values and 2.9601 × 10⁻⁸ B for strictly legal schedules). Two targeted structural contrasts then delineate what breaks when either core hypothesis of this primary reduction is relaxed. First, replacing anchored state prefixes F(vᵢ) by prescribed pulse-window increments F(vᵢ) − F(uᵢ) breaks dense-sampling consistency without a synthesis cap—pooling unpulsed gaps into one blind mass unless the endpoint incidence graph is connected—while imposing a physical synthesis cap induces a three-phase dense-pulse bathtub limit, non-commuting capacity and duty limits, and certified non-monotone refinement (D₂ > D₁). Second, relaxing known decay to uncertain λ(t) preserves finite convex programs under pointwise bands or independent cell losses and O(m)-stage sweeps under pointwise-ordered families (with unconditional Lindemann–Weierstrass and Hermite–Lindemann sign certificates), whereas cross-cell cumulative-loss couplings create interior production gaps and all-rational SUBSET SUM NP-completeness.",
+    "keywords": [
+      "Optimal recovery",
+      "Minimax observation design",
+      "Cumulative production",
+      "Decay dynamics",
+      "Sequential sampling",
+      "Convex optimization",
+      "Pulse-window sensing",
+      "Identifiability",
+      "Uncertain decay calibration",
+      "Inverse problems"
+    ],
+    "versions": [
+      {
+        "title": "Optimal Recovery of Cumulative Production under Decay: Sequential Convex Reduction, Window-Channel Contrasts, and Calibration Boundaries",
+        "doi": "10.5281/zenodo.24264578",
+        "date": "2026-11-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/24264578"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25095057"
+      },
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25095128"
+      },
+      {
+        "kind": "issourceof",
+        "id": "10.5281/zenodo.25095184"
+      }
+    ],
+    "pages": 81,
+    "html": false
+  },
+  {
+    "id": "24263537",
+    "date": "2026-11-16",
+    "original": "When Hessian Fidelity Fails: Finite-Action Reversals, Readout Rank, and Action-Scale Laws in Latent Gaussian Learning",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech"
+      }
+    ],
+    "doi": "10.5281/zenodo.24263537",
+    "family": "10.5281/zenodo.24199541",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/24263537",
+    "license": "cc-by-4.0",
+    "abstract": "Empirical Bayes precision estimation in latent Gaussian models—spanning spatial Gaussian Markov random fields, sparse Bayesian learning, graph Laplacian inference, and population-genetic migration surfaces—relies heavily on majorization–minimization (MM), expectation–maximization (EM), and second-order trust-region surrogates. We ask which information retained at a single anchor suffices to rank finite candidate steps, beyond local value, gradient, Hessian, and scalar remainder bounds. For Gaussian marginal log-likelihoods parameterized through shared precision designs w(θ) = a + Φθ, we show that single-anchor local jets fail both qualitatively and quantitatively, and characterize the exact anchor information and scale geometry governing finite precision actions. First, we construct an explicit rational four-dimensional Gaussian precision pair sharing identical anchor log-evidence, gradient, exact marginal-likelihood Hessian, and surrogate Hessian at θ₀ that nevertheless ranks finite positive candidate steps in strictly opposite order on both the coupled reciprocal minorizer G_edge and the true marginal log-likelihood Δℓ; we complement this single-anchor impossibility witness with permanent boundary lock-out of parameter-separated MM bounds G_group at θ_j = 0 and a lossless reduction to K normalized affine denominator classes (48.36% compression on California Housing, 19.12% on Airfoil) with a sharp rank barrier rank(S) ≥ K for fixed linear readouts over an open SPD-noise family, even under nonlinear decoding. Second, we prove an order-sharp Θ(T⁻¹) finite-action scale law: matching G_edge through third order at the anchor under a global scalar remainder bound R ≤ R̃ ≤ 2R can capture at most O(T⁻¹) of optimal gain over relative precision ratio T (matching a surrogate-normalized converse [1 + (κ − 1)T]⁻¹), whereas a two-statistic slope-cell endpoint minorizer restores uniform scale-free additive error Σ_g A_g(h_g/l_g − 1)²/54 across unbounded rays T = ∞. Third, we situate G_edge and G_group alongside exact low-rank subspace Bayesian model reduction and a zero-extra-solve observation-volume concave log-lift G_log ≥ G_edge across four concrete anchor-retention interfaces. Finally, computer-assisted dyadic-rational and outward-rounded interval proofs on natural graphs certify single-step gains 2.46×–2.90× above the global supremum of separated surrogates, and 16-step trajectories with certified exits from the classical EM auxiliary ascent region (G_EM < 0 on 8/16 steps with Δℓ > 0). Separate floating-point spatial-genetics decompositions and held-out predictive diagnostics show that tighter lower bounds certify training ℓ(w) optimization rather than out-of-sample generalization.",
+    "keywords": [
+      "Latent Gaussian models",
+      "Empirical Bayes",
+      "Gaussian precision learning",
+      "Hessian fidelity",
+      "Finite-action reversals",
+      "Reciprocal minorization",
+      "Readout rank",
+      "Action-scale laws",
+      "Scale-free approximation",
+      "Certified optimization"
+    ],
+    "versions": [
+      {
+        "title": "When Hessian Fidelity Fails: Finite-Action Reversals, Readout Rank, and Action-Scale Laws in Latent Gaussian Learning",
+        "doi": "10.5281/zenodo.24263537",
+        "date": "2026-11-16",
+        "version": "2",
+        "url": "https://zenodo.org/records/24263537"
+      },
+      {
+        "title": "Beyond Gradient Fidelity in Gaussian Precision Learning",
+        "doi": "10.5281/zenodo.24199542",
+        "date": "2026-11-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/24199542"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 37,
+    "html": false
+  },
+  {
+    "id": "rs-11536138",
+    "date": "2026-11-02",
+    "original": "Beyond Alignment: The Retrieval Value of Offline Teacher Information",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      }
+    ],
+    "doi": "10.21203/rs.3.rs-11536138/v1",
+    "family": "10.21203/rs.3.rs-11536138/v1",
+    "source": "Research Square",
+    "sourceUrl": "https://www.researchsquare.com/article/rs-11536138/v1",
+    "license": "cc-by-4.0",
+    "abstract": "A compressed retriever can gain substantial retrieval quality from teacher information that its alignment examples never constrain. We isolate this resource by changing only teacher-token responses outside the support of 2,048 fitting queries. Source features, cross-validation and fitted coefficients remain identical, while retrieval improves. Across two encoder settings and three tasks, the full teacher table exceeds the champion of a separate 30-configuration source-only affine, kernel and neighbor search in each encoder setting by .05165 ArguAna, .01334 NFCorpus and .08793 Android nDCG@10. The selected nonlinear completions improve source-coordinate reconstruction yet lose target relevance relative to the original affine rule. Revealing more exact teacher rows can likewise lower retrieval quality along a fixed acquisition order. These interventions separate information accuracy from retrieval value: a response matters through the query–document decisions it changes after pooling and readout. Retained priors provide a complementary source-null witness, and matched-readout comparisons show substantial remaining value in deep full-query computation above the offline table. The resulting account of query compression connects inherited information and offline teacher acquisition to the relevance earned by online computation. It motivates selecting teacher information for its effect on retrieval decisions.",
+    "keywords": [],
+    "versions": [],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 80,
+    "html": false
+  },
+  {
+    "id": "2610-22771",
+    "date": "2026-10-16",
+    "original": "Cross-Precision Transfer, Non-Local Context, and Capacity-Readout Boundaries of Scale Calibration in Low-Bit LLMs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      }
+    ],
+    "doi": "10.48550/arxiv.2610.22771",
+    "family": "10.48550/arxiv.2610.22771",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2610.22771",
+    "license": "cc-by-4.0",
+    "abstract": "Low-bit post-training quantization freezes integer codes and zero points, leaving groupwise scales as a compact adaptation interface. We study cross-precision transfer, non-local context, optimizer capacity, and readout behavior on Qwen3-1.7B and Llama-3.2-3B. First, transferring relative scale gains between floating-point and INT3 Qwen models with zero recipient training retains 76.9%-90.5% of self-calibration NLL reductions on fresh WikiText and C4, alongside resolved own-source preferences. Group permutation destroys transfer, and norm-matched layer withdrawal degrades all 16 layer-domain comparisons. A Llama control with identical initial tensors at all calibrated projections isolates preferences induced by surrounding network context. Second, expanding Llama calibration from 4 to 196 projections (0.79M to 22.02M scales) makes learning rate 0.01 win a 50-step training-loss pilot. Continuing to 200 steps memorizes the 28-block WikiText pool, inflates unseen perplexity by 2.06-2.28 times relative to 4-site calibration, and degrades mixed-action PIQA accuracy; learning rate 0.001 prevents memorization and restores accuracy. Third, across 24 Qwen ARC readout endpoints, advancing from 200 to 600 steps worsens INT3 teacher KL on plain-text readouts yet improves it under chat wrapping. Cross-fitted four-parameter static option bias explains 71.4%-75.4% of quantized Chat-Space score-shift SSE, versus less than 2.3% on floating point. Subtracting this bias raises INT3 chat teacher agreement from 33.3%-33.9% to 56.6%-57.5% and cuts KL from 4.15-4.42 to 1.18-1.24 nats.",
+    "keywords": [],
+    "versions": [
+      {
+        "title": "Cross-Precision Transfer, Non-Local Context, and Capacity-Readout Boundaries of Scale Calibration in Low-Bit LLMs",
+        "date": "2026-11-15",
+        "url": "https://arxiv.org/abs/2610.22771v2",
+        "doi": "10.48550/arxiv.2610.22771",
+        "version": "2"
+      },
+      {
+        "title": "Reusing Calibration Gains across Model Representations",
+        "date": "2026-10-16",
+        "url": "https://arxiv.org/abs/2610.22771v1",
+        "doi": "10.48550/arxiv.2610.22771",
+        "version": "1"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 26,
+    "html": true
+  },
+  {
+    "id": "2609-09867",
+    "date": "2026-09-09",
+    "original": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      }
+    ],
+    "doi": "10.48550/arxiv.2609.09867",
+    "family": "10.48550/arxiv.2609.09867",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2609.09867",
+    "license": "arxiv-nonexclusive-distrib-1.0",
+    "abstract": "",
+    "keywords": [],
+    "versions": [
+      {
+        "title": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+        "date": "2026-10-16",
+        "url": "https://arxiv.org/abs/2609.09867v2",
+        "doi": "10.48550/arxiv.2609.09867",
+        "version": "2"
+      },
+      {
+        "title": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+        "date": "2026-09-09",
+        "url": "https://arxiv.org/abs/2609.09867v1",
+        "doi": "10.48550/arxiv.2609.09867",
+        "version": "1"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 0,
+    "html": false
+  },
+  {
+    "id": "2609-09854",
+    "date": "2026-09-09",
+    "original": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan"
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054"
+      }
+    ],
+    "doi": "10.48550/arxiv.2609.09854",
+    "family": "10.48550/arxiv.2609.09854",
+    "source": "arXiv",
+    "sourceUrl": "https://arxiv.org/abs/2609.09854",
+    "license": "cc-by-4.0",
+    "abstract": "An orthogonal rotation improves the distance rank correlation of two-bit Cohere codes from 0.75 to 0.91, yet increases nearest-neighbour comparison flips by 51%. We analyse quantization through the comparisons made by graph search. A comparison changes only when its quantization error exceeds its exact margin, giving a flip bound that separates close calls from large errors. Shared endpoints induce correlated distance errors that partly cancel within a comparison. An exact replay identity connects candidate-level actions to the output of neighbour selection. A Gaussian model gives coordinate-code errors in closed form, and a rare-spike construction exposes heavy tails in the population-radius error. Held-out blocks give model-free certificates for acceptance rules based on exact or quantized margins. Across 24 dataset-code configurations, calibration-estimated risk correlates with held-out ranking and pruning flips at 0.97 and 0.99, compared with 0.91 and 0.99 for a margin-to-noise summary and 0.74 and 0.05 for distance rank correlation. Paired builds of 200,000-vector graphs connect rotation, query scoring, and topology to end-to-end recall and search work.",
+    "keywords": [],
+    "versions": [
+      {
+        "title": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
+        "date": "2026-11-11",
+        "url": "https://arxiv.org/abs/2609.09854v2",
+        "doi": "10.48550/arxiv.2609.09854",
+        "version": "2"
+      },
+      {
+        "title": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
+        "date": "2026-09-09",
+        "url": "https://arxiv.org/abs/2609.09854v1",
+        "doi": "10.48550/arxiv.2609.09854",
+        "version": "1"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 51,
+    "html": true
+  }
+]

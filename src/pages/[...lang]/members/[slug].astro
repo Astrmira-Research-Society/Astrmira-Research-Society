@@ -3,9 +3,10 @@ import Site from '../../../layouts/Site.astro';
 import Bookplate from '../../../components/Bookplate.astro';
 import Works from '../../../components/Works.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, profileText, text, pick, url, type Language } from '../../../data/site';
+import { languagePaths, profileText, text, pick, url, paperText, type Language } from '../../../data/site';
 import { members, type Member } from '../../../data/members';
-import { worksOf } from '../../../data/research';
+import { worksOf, topics, selection } from '../../../data/research';
+import ui from '../../../i18n/reader.json';
 export function getStaticPaths() {
   return languagePaths().flatMap(({params,props})=>members.map(member=>({
     params:{...params,slug:member.slug},props:{...props,member}
@@ -16,12 +17,15 @@ const { lang, member: m } = Astro.props;
 const t = text(lang);
 const {name:title,interests,bio,affiliation} = profileText(lang,m);
 const papers = worksOf(m.slug);
+const featured=selection.filter(p=>papers.includes(p));
+const subjects=Array.from(new Set(papers.map(p=>p.topic)));
+const colleagues=Array.from(new Set(papers.flatMap(p=>p.authors.filter(a=>a.member!==m.slug).map(a=>a.name))));
 const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
 const schema = {
   '@context':'https://schema.org', '@type':'Person', name:title,
   url:new URL(Astro.url.pathname,Astro.site).href,
   sameAs:[orcid, m.website].filter(Boolean),
-  description:bio || interests,
+  description:bio || interests,knowsAbout:subjects.map(s=>topics[s][2]),
 };
 ---
 <Site lang={lang} section="members" slug={m.slug} title={title} schema={schema} description={bio || interests}>
@@ -56,12 +60,27 @@ const schema = {
         </>}
       </div>
     </div>
+    {featured.length>0&&<section class="split profile-research">
+      <div class="side"><h2>{t.home.selected}</h2>
+        <div class="profile-links">{subjects.map(s=><a href={url(lang,'research/topics/'+s)}>{topics[s][lang==='zh'?1:2]}</a>)}</div>
+        <p class="profile-peers" dir="ltr">{colleagues.join(' · ')}</p>
+      </div>
+      <Works lang={lang} papers={featured}/>
+    </section>}
     {papers.length>0 && <section class="split profile-research">
       <div class="side">
         <h2>{t.members.works}</h2>
-        <Link href={url(lang,'research')}>{t.home.library}</Link>
+        <Link href={url(lang,'research')+'?view=list&author='+encodeURIComponent(m.name[1])}>{ui[lang].list} · {papers.length}</Link>
       </div>
-      <Works lang={lang} papers={papers} />
+      <div class="profile-works">{papers.map(p=><a href={url(lang,'research/'+p.id)}><time>{p.date}</time><span dir="auto">{paperText(lang,p).title}</span></a>)}</div>
     </section>}
   </article>
 </Site>
+<style>
+.profile-links{display:grid;gap:9px;margin-top:30px;color:var(--blue);font-size:14px}
+.profile-links a:hover,.profile-works a:hover{text-decoration:underline;text-underline-offset:4px}
+.profile-peers{font:italic 17px/1.55 var(--serif);color:var(--secondary);margin-top:22px}
+.profile-works a{display:grid;grid-template-columns:120px 1fr;gap:10px;padding:18px 0;font:440 clamp(19px,1.65vw,26px)/1.32 var(--serif);border-bottom:1px solid var(--hair)}
+.profile-works time{color:var(--secondary);font:13px/1.8 var(--sans)}
+@media(max-width:720px){.profile-works a{grid-template-columns:1fr}.profile-links{display:flex;gap:8px 16px;flex-wrap:wrap}}
+</style>

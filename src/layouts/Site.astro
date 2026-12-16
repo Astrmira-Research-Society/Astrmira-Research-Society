@@ -35,6 +35,8 @@ const ld = schema || (section === 'home' ? {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
+    {import.meta.env.GOOGLE_SITE_VERIFICATION&&<meta name="google-site-verification" content={import.meta.env.GOOGLE_SITE_VERIFICATION}/>}
+    {import.meta.env.BING_SITE_VERIFICATION&&<meta name="msvalidate.01" content={import.meta.env.BING_SITE_VERIFICATION}/>}
     <style is:inline>
       @media (prefers-reduced-motion: no-preference) {
         @view-transition { navigation: auto; }
@@ -43,6 +45,8 @@ const ld = schema || (section === 'home' ? {
     <Locale missing={missing} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="alternate" type="application/rss+xml" title="Astrmira Research Library" href="/feed.xml" />
+    <slot name="head" />
     {missing ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={absolute(lang)} />
       {languages.map(code => <link rel="alternate" hreflang={locales[code].tag} href={absolute(code)} />)}

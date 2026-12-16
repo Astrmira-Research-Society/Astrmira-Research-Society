@@ -1,0 +1,156 @@
+---
+import 'katex/dist/katex.min.css';
+import katex from 'katex';
+import '../../styles/site.css';
+import '../../styles/motion.css';
+import '../../styles/reader.css';
+import '../../styles/trajectory.css';
+import { papers, paperPath, type Paper } from '../../data/research';
+import { manuscript } from '../../data/manuscript';
+import { origin,schema,citations } from '../../data/bibliography';
+import Theme from '../../components/Theme.astro';
+import Icon from '../../components/Icon.astro';
+import CitationHead from '../../components/CitationHead.astro';
+export function getStaticPaths(){return papers.filter(p=>p.pages).map(p=>({params:{id:p.id},props:{p}}))}
+interface Props {p:Paper}
+const {p}=Astro.props;
+const canonical=origin+paperPath(p);
+const source=manuscript(p).replace(/<math\b[^>]*>[\s\S]*?<\/math>/g,math=>'<span class="native-equation">'+math+'</span>').replace(/<span class="math (inline|display)"([^>]*)>([^<]*)<\/span>/g,(_,kind,attrs,raw)=>{
+ const tex=raw.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&');
+ const math=katex.renderToString(tex,{displayMode:kind==='display',strict:false,throwOnError:true});
+ const n=attrs.match(/data-eq="([^"]+)"/)?.[1];
+ const btn=n?'<button type="button" class="eq-no" data-original="'+attrs.match(/id="([^"]+)"/)?.[1]+'">('+n+')</button>':'';
+ return '<span class="math '+kind+'"'+attrs+'>'+math+btn+'</span>';
+});
+const alternatives=papers.filter(x=>x.pages>0&&x!==p);
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <style is:inline>@media (prefers-reduced-motion:no-preference){ @view-transition { navigation: auto; } }</style>
+  <title>{p.original} · Astrmira</title>
+  <meta name="description" content={p.abstract}/>
+  <link rel="icon" href="/assets/icon-ink.png"/>
+  <link rel="canonical" href={canonical}/>
+  <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin/>
+  <CitationHead paper={p}/>
+  <script type="application/ld+json" set:html={JSON.stringify(schema(p)).replaceAll('<','\\u003c')}/>
+  <Theme/>
+  <script is:inline>
+    try {
+      const pref=JSON.parse(localStorage.getItem('ars-reading')||'{}');
+      if(pref.stock==='warm')document.documentElement.dataset.stock='warm';
+      if(window.parent!==window)document.documentElement.classList.add('embedded');
+    } catch {}
+  </script>
+</head>
+<body class="reader" data-study={p.id} data-pages={p.pages} data-flow={p.html?'yes':'no'}>
+  <header class="reader-bar">
+    <a id="overview" href={'/en/research/'+p.id+'/'}><span></span>Astrmira</a>
+    <div class="running">{p.original}</div>
+    <div class="utilities">
+      <button data-panel="toc" data-title="contents"><Icon name="list"/></button>
+      <button data-panel="search" data-title="find"><Icon name="search"/></button>
+      <button data-panel="annotations" data-title="notes"><Icon name="notes"/></button>
+      <button id="reader-type" data-panel="settings" data-title="settings">Aa</button>
+      <button id="compare" data-title="compare" aria-pressed="false"><Icon name="compare"/></button>
+      <button id="mode" data-title="original"><Icon name="file"/><span data-ui="original">Original</span></button>
+      <button id="theme" data-light="Light" data-dark="Dark"><Icon name="moon"/><Icon name="sun"/></button>
+    </div>
+  </header>
+  <main class="desk">
+    <aside class="drawer" hidden>
+      <div class="drawer-head"><h2></h2><button data-title="close"><Icon name="close"/></button></div>
+      <div role="navigation" id="toc" hidden></div>
+      <div id="search" hidden>
+        <input type="search" id="find-text" data-title="find" placeholder="Find in paper"/>
+        <output></output><div class="hits"></div>
+      </div>
+      <div id="annotations" hidden>
+        <button class="add-place"><Icon name="bookmark"/><span data-ui="bookmark"></span></button>
+        <div class="marks"></div>
+      </div>
+      <div id="settings" hidden>
+        <div class="stocks">{['light','warm','dark'].map(s=><button data-stock={s} data-ui={s} data-title={s}></button>)}</div>
+        <label><span data-ui="size"></span><output></output><input type="range" data-pref="size" min="15" max="30"/></label>
+        <label><span data-ui="width"></span><output></output><input type="range" data-pref="width" min="510" max="1100" step="10"/></label>
+        <label><span data-ui="spacing"></span><output></output><input type="range" data-pref="spacing" min="1.3" max="2.15" step="0.05"/></label>
+        <label><span data-ui="font"></span><select data-pref="font"><option>Newsreader</option><option>Georgia</option><option>Inter</option></select></label>
+        <button id="expand"><Icon name="focus"/><span data-ui="focus">Focus</span></button>
+      </div>
+    </aside>
+    <section id="primary" aria-label="Paper">
+      <article class="reading" id="transcript">
+        <div class="opening" id="start">
+          <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint</div>
+          <h1>{p.original}</h1>
+          <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
+          <div class="reading-access">
+            <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
+            <a href="citation.bib" download>BibTeX</a>
+            <a href={p.sourceUrl}>{p.doi}</a>
+          </div>
+          <h2 id="abstract">Abstract</h2>
+          <p id="summary">{p.abstract}</p>
+        </div>
+        <div id="typeset" set:html={source}></div>
+        <div class="endnote">{citations(p).plain} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Web edition with adapted layout and illustrations.</div>
+      </article>
+      <div id="facsimile" hidden></div>
+      <noscript><a href="paper.pdf">Read the complete PDF</a></noscript>
+    </section>
+    <div id="divider" hidden></div>
+    <div class="pdf-zoom" hidden><button aria-label="−">−</button><output>100%</output><button aria-label="+">+</button></div>
+    <section id="comparison" hidden>
+      <div class="comp-bar">
+        <select id="paired" data-title="compare">
+          {p.html&&<option value="pdf" data-ui="original">Original</option>}
+          <option value="same">{p.original}</option>
+          {alternatives.map(a=><option value={a.id}>{a.original}</option>)}
+        </select>
+        <button id="lock" data-ui="sync" aria-pressed="true">Sync</button>
+        <button id="swap" aria-label="⇄">⇄</button>
+        <button id="close-comparison" data-title="close"><Icon name="close"/></button>
+      </div>
+      <div id="paired-view"></div>
+    </section>
+    <aside class="margin" hidden>
+      <div class="drawer-head">
+        <button id="pin"><Icon name="pin"/><span data-ui="pin"></span></button>
+        <button class="open-at" data-title="open"><Icon name="arrow"/></button>
+        <button id="dismiss" data-title="close"><Icon name="close"/></button>
+      </div>
+      <div class="pins"></div>
+      <div class="preview"></div>
+    </aside>
+    <div class="ruler"><div class="graduations"></div>
+      <input type="range" data-title="contents" min="0" max="1000" value="0" aria-orientation="vertical"/>
+      <span class="needle">✦</span><output hidden></output>
+    </div>
+  </main>
+  <div class="footline">
+    <button id="retrace" hidden><Icon name="back"/><span data-ui="back"></span></button>
+    <button id="chapter" data-panel="toc"></button>
+    <a class="read-doi" href={p.sourceUrl}>{p.doi}</a>
+    <div class="read-tools">
+      <button data-title="bookmark" id="bookmark"><Icon name="bookmark"/></button>
+      <button id="copy-position" data-title="link"><Icon name="diagonal"/></button>
+      <a href="paper.pdf" data-title="download" download>PDF</a>
+      <button id="focus-mode" data-title="focus"><Icon name="focus"/></button>
+    </div>
+    <span class="read-progress"></span>
+  </div>
+  <div class="selection" hidden><button data-ui="copy"></button><button data-ui="highlight"></button><button data-ui="note"></button><button data-ui="link"></button><button data-ui="cite"></button></div>
+  <dialog id="draft"><form method="dialog">
+    <textarea rows="5" data-title="note"></textarea>
+    <button value="cancel" data-ui="close"></button><button value="save" data-ui="save"></button>
+  </form></dialog>
+  <dialog id="image-view"><button data-title="close"><Icon name="close"/></button><img alt=""/></dialog>
+  <output class="toast" hidden></output>
+  <script>
+    import '../../scripts/reader';
+    if(document.querySelector('#ars-reading'))import('../../scripts/illustrations/trajectory.js');
+  </script>
+</body>
+</html>

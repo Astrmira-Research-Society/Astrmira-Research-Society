@@ -275,6 +275,7 @@ const styles = `
 @keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
 @keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
 `;
+Object.assign(drawings, require('./collection.cjs')({seq,pair,pt,path,circle,dot,dial,tau}));
 for (const [key, draw] of Object.entries(drawings)) {
   const image = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
 <style><![CDATA[${styles}]]></style>

@@ -1,0 +1,520 @@
+<h2 data-at="0.4351" data-num="1" data-page="1" id="how-many-spins-must-be-addressed-together">How many spins must be addressed together?</h2>
+<p id="para-1">The two graphs in Figure <a href="#fig:pair">1</a> have diameters three and five. Give every edge the same ferromagnetic interaction. A probe may choose a temperature, set a uniform field and change the field at any one named vertex. It may read the entire partition function exactly and repeat with another choice. No such experiment can tell the graphs apart. A single suitably chosen pair of vertices can.</p>
+<p id="para-2">To compare these experiments with the same type of readout, consider two field rates, <span class="math inline">1</span> and <span class="math inline">1+\sqrt2</span>. For each vertex in turn, run that vertex at the higher rate, all others at the lower rate, and record the first imaginary-field zero. Now repeat with two vertices at the higher rate. The two experiments differ only in the number of simultaneously distinguished sites. At a single explicit temperature the first experiment retains the ambiguity above, whereas the second identifies every connected graph.</p>
+<h3 data-at="0.6848" data-num="1.1" data-page="1" id="experiments-and-main-results">Experiments and main results</h3>
+<p id="para-3">Let <span class="math inline">V=[n]</span> be a fixed set of labels, <span class="math inline">n\ge2</span>. A symmetric array <span class="math inline">J=(J_{ij})_{i&lt;j}</span> of finite nonnegative couplings has connected positive support. We absorb inverse temperature into <span class="math inline">J</span> and write <span class="math display" data-at="0.772" data-eq="1.1" data-page="1" id="eq:Z">Z_J(h)=\sum_{\sigma\in\{-1,1\}^V}
+ \exp\!\left(\sum_{i&lt;j}J_{ij}\sigma_i\sigma_j+\sum_i h_i\sigma_i\right),
+ \qquad q_{ij}=\mathrm e^{-2J_{ij}} .</span> A missing edge has activity one. The <em>one-site data</em> are the labeled functions <span class="math display">\mathcal D_1(J)=\big(Z_J(h\mathbf{1}+u e_i): h,u\in\mathbb R\big)_{i\in V}.</span> They determine their complex extensions. For a direction <span class="math inline">\lambda</span> with nonnegative coordinates, not all zero, write <span class="math inline">\tau_J(\lambda)</span> for the first positive <span class="math inline">t</span> with <span class="math inline">Z_J(\mathrm it\lambda)=0</span>. A set <span class="math inline">S</span> of addressed sites and an increment <span class="math inline">s&gt;0</span> give the reading <span class="math display">\tau_J(S;s)=\tau_J(\mathbf{1}+s\mathbf{1}_S),\qquad
+ \mathcal T_k(J;s)=\big(\tau_J(S;s)\big)_{|S|=k}.</span> All fields in this experiment are nonzero for <span class="math inline">t&gt;0</span>. The data use one fixed labeling across measurements. When comparing unlabeled graphs we allow one common bijection for the whole experiment.</p>
+<div class="theorem statement" data-at="0.2147" data-page="2" id="th:one-two">
+<p id="para-4"><strong>Theorem 1.1</strong> (One site versus two).  <em>Suppose the edge activities of both models are algebraic. Fix any positive algebraic irrational <span class="math inline">s</span>, for instance <span class="math inline">\sqrt2</span>.</em></p>
+<ol>
+<li><p id="para-5"><em><span class="math inline">\mathcal T_1(J;s)=\mathcal T_1(J';s)</span> if and only if <span class="math inline">\mathcal D_1(J)=\mathcal D_1(J')</span>.</em></p></li>
+<li><p id="para-6"><em>Equality of the readings for just one pair <span class="math inline">\{i,j\}</span> implies equality of its zero-field correlations <span class="math inline">\mathbb E_J\sigma_i\sigma_j=\mathbb E_{J'}\sigma_i\sigma_j</span>. In particular <span class="math inline">\mathcal T_2(J;s)</span> uniquely determines <span class="math inline">J</span>.</em></p></li>
+</ol>
+<p id="para-7"><em>For arbitrary real ferromagnetic couplings the same conclusions hold using any <span class="math inline">n-1</span> distinct increments per site in part 1 and any <span class="math inline">2n+1</span> distinct increments per pair in part 2.</em></p>
+</div>
+<p id="para-8">For an unweighted graph <span class="math inline">G</span> use <span class="math inline">J_{ij}=K\mathbf{1}_{\{ij\in E(G)\}}</span> with common dimensionless coupling <span class="math inline">K&gt;0</span>. Taking <span class="math inline">K=(\log 2)/2</span> makes every present activity <span class="math inline">1/2</span>. The theorem then uses just two fixed rates, independent of the order or degree. The algebraic hypothesis is on the activities, not on <span class="math inline">K</span>. The proof uses exact real data. Section <a href="#sec:stable">6</a> gives a separate conditioning theorem.</p>
+<div class="theorem statement" data-at="0.4655" data-page="2" id="th:eight">
+<p id="para-9"><strong>Theorem 1.2</strong> (The first ambiguity).  <em>Fix any <span class="math inline">K&gt;0</span>. Among connected simple graphs with common coupling <span class="math inline">K</span> the smallest order with a collision of <span class="math inline">\mathcal D_1</span> up to isomorphism is eight. There are exactly twenty unordered pairs of nonisomorphic graphs at that order. The list is independent of <span class="math inline">K</span>, and each pair admits a single bijection valid for every <span class="math inline">K&gt;0</span>.</em></p>
+</div>
+<p id="para-10">The lower bound and the full list use finite exact enumeration. The upper bound has a short hand certificate in Section <a href="#sec:eight">3</a>. Neither exceptional temperatures nor relabeling the vertices separately at each temperature can produce an earlier collision.</p>
+<div class="theorem statement" data-at="0.6099" data-page="2" id="th:exp">
+<p id="para-11"><strong>Theorem 1.3</strong> (Exponential ambiguity).  <em>Along an infinite sequence of orders <span class="math inline">n</span> there are families of at least <span class="math display">2^{\,n/41-o(n)}</span> pairwise nonisomorphic simple cubic bipartite graphs with uniform positive edge expansion, girth at least eight and cyclic edge connectivity exactly seven, all with identical <span class="math inline">\mathcal D_1</span> for every <span class="math inline">K&gt;0</span> under fixed labels. In fact the labels admit a common partition into groups of size <span class="math inline">41</span>. Arbitrary simultaneous extra fields within any <em>one</em> chosen group give identical partition functions. A separate planar family of maximum degree three has size at least <span class="math inline">2^{\,n/9-o(n)}</span>.</em></p>
+</div>
+<p id="para-12">Cyclic edge connectivity is the least size of an edge cut with a cycle on each side. The graph in Theorem <a href="#th:exp">1.3</a> may be unknown even after observing every one of its labeled sites. Conversely, equality under fields on a given group gives all pair readings <em>within</em> that group. The distinguishing pairs must straddle groups.</p>
+<h3 data-at="0.0918" data-num="1.2" data-page="3" id="context-and-strategy">Context and strategy</h3>
+<p id="para-13">The bivariate Ising polynomial counts configurations by magnetization and cut size. Andrén and Markström <span class="citation" data-cites="AM"><a href="#cite.AM">[1]</a></span> constructed large families with equal such polynomials using rotors. Law <span class="citation" data-cites="Law"><a href="#cite.Law">[7]</a></span> studied equality at a specified root and its preservation under attachment. Rooted constructions also occur in the appendix of Gonzalez Izquierdo et al. <span class="citation" data-cites="GZMH"><a href="#cite.GZMH">[6]</a></span>. Our invariant requires a match at <em>every</em> vertex under one bijection. At order seven, 36 nonisomorphic pairs have a matching root, yet none matches the full list. Markström’s two-state homomorphism polynomial <span class="citation" data-cites="Mark"><a href="#cite.Mark">[9]</a></span> retains both within-color edge counts. Its collisions and ours are disjoint at order eight. Examples of distinguishing classically co-Ising graphs by other observables include <span class="citation" data-cites="Vinci GZMH"><a href="#cite.Vinci">[10]</a> <a href="#cite.GZMH">[6]</a></span>.</p>
+<p id="para-14">The inverse Ising problem often starts with sampled spin configurations <span class="citation" data-cites="Bresler"><a href="#cite.Bresler">[4]</a></span> or with the means of the sufficient statistics <span class="citation" data-cites="WJ"><a href="#cite.WJ">[11]</a></span>. We ask what information survives the restriction to first zeros. The circle theorem <span class="citation" data-cites="LY"><a href="#cite.LY">[8]</a></span> and monotonicity in field directions <span class="citation" data-cites="Wat"><a href="#cite.Wat">[12]</a></span> let us compare distinct field ratios. The Gelfond–Schneider theorem <span class="citation" data-cites="Baker"><a href="#cite.Baker">[2]</a></span> replaces an interpolation grid by a single irrational increment for algebraic activities. On the negative side we exploit a difference between two symmetries. A permutation of terminals can preserve the weight of each binary boundary assignment without extending to any automorphism. We combine this local fact with translations of a host graph, so even an intervention inside one module can be moved intact.</p>
+<h2 data-at="0.4328" data-num="2" data-page="3" id="sec:read">Recovering polynomials from first zeros</h2>
+<p id="para-15">For a minus-spin set <span class="math inline">A</span> let <span class="math inline">w_J(A)=\prod_{i\in A,j\notin A}q_{ij}</span>. With <span class="math inline">S</span> addressed, introduce two indeterminates <span class="math display" data-at="0.5047" data-eq="2.1" data-page="3" id="eq:poly">P_S(z,v)=\sum_{A\subseteq V}w_J(A)z^{|A|}v^{|A\cap S|},
+ \qquad U(z)=P_S(z,1).</span> The model subscript will be suppressed. For the field in <span class="math inline">\mathcal D_1</span> or its multi-site extension, <span class="math display" data-at="0.5761" data-eq="2.2" data-page="3" id="eq:prefactor">Z_J(h\mathbf{1}+u\mathbf{1}_S)=\mathrm e^{\sum_{i&lt;j}J_{ij}+nh+|S|u}
+                     P_S(\mathrm e^{-2h},\mathrm e^{-2u}).</span> The all-plus coefficient of <span class="math inline">U</span> is one. The first-zero measurement therefore provides one point on <span class="math inline">P_S=0</span>, <span class="math display" data-at="0.6412" data-eq="2.3" data-page="3" id="eq:point">z=\mathrm e^{-2\mathrm it},\qquad v=\mathrm e^{-2\mathrm is t},
+              \qquad t=\tau_J(S;s).</span></p>
+<h3 data-at="0.6811" data-num="2.1" data-page="3" id="why-the-point-is-informative">Why the point is informative</h3>
+<p id="para-16">We record the direction comparison used below, a special case of <span class="citation" data-cites="Wat"><a href="#cite.Wat">[12]</a></span>, with a direct phase proof.</p>
+<div class="lemma statement" data-at="0.7537" data-page="3" id="lem:angle">
+<p id="para-17"><strong>Lemma 2.1</strong>.  <em>The first zero is simple and strictly decreases when any one rate is increased, for a connected system and nonnegative, nonzero direction. In <a href="#eq:point">(2.3)</a>, <span class="math inline">0&lt;t&lt;\pi/2</span> and <span class="math inline">U(z)\ne0</span>. Distinct positive increments for a fixed nonempty <span class="math inline">S</span> give distinct points <span class="math inline">z</span> in the open lower unit semicircle.</em></p>
+</div>
+<div class="proof" id="para-18">
+<p id="para-19"><em>Proof.</em> For the multivariate version <span class="math inline">\mathcal P(\mathbf z)=\sum_A w_J(A)\prod_{i\in A}z_i</span>, recall the strict disk property. On the closed unit polydisk it does not vanish if one coordinate has modulus less than one. Indeed write <span class="math inline">\mathcal P=A_i+z_i B_i</span>. In <span class="math inline">A_i</span> the spin at <span class="math inline">i</span> is plus, so the polynomial on <span class="math inline">G-i</span> has the neighbor variables multiplied by <span class="math inline">q_{ij}&lt;1</span>. Each component receives such a neighbor. Induction from <span class="math inline">1+z</span> makes <span class="math inline">A_i</span> nonzero on the closed polydisk of the remaining variables. On its distinguished torus <span class="math inline">|B_i|=|A_i|</span> by spin flip. The maximum modulus principle applied successively to <span class="math inline">B_i/A_i</span> proves the assertion for <span class="math inline">|z_i|&lt;1</span>.</p>
+<p id="para-20">In imaginary fields <span class="math inline">y</span>, write <span class="math inline">C_i(y)</span> for the sum with spin <span class="math inline">i</span> fixed plus, omitting the factor <span class="math inline">\mathrm e^{\mathrm iy_i}</span>. It never vanishes by the property of <span class="math inline">A_i</span>. In each variable <span class="math inline">y_j</span>, <span class="math inline">j\ne i</span>, this sum has the form <span class="math inline">a\mathrm e^{\mathrm iy_j}+b\mathrm e^{-\mathrm iy_j}</span> with <span class="math inline">|a|&gt;|b|</span>, again by nonvanishing of <span class="math inline">A_i</span> for <span class="math inline">|z_j|\le1</span>. Its argument has derivative <span class="math inline">(|a|^2-|b|^2)/|C_i|^2&gt;0</span>. Thus the phase of <span class="math inline">\mathrm e^{\mathrm it\lambda_i}C_i(t\lambda)</span>, lifted continuously from zero, increases strictly and at speed at least <span class="math inline">\lambda_i</span>. Choose <span class="math inline">i</span> with <span class="math inline">\lambda_i&gt;0</span>. Twice the real part is the full partition function, so its first zero occurs simply at phase <span class="math inline">\pi/2</span>. Increasing a rate increases this phase at every positive time, proving strict comparison. The uniform first zero is at most <span class="math inline">\pi/2</span> and the addressed one is earlier. This also proves <span class="math inline">U(z)\ne0</span> and the last assertion. ◻</p>
+</div>
+<div class="lemma statement" data-at="0.2901" data-page="4" id="lem:trans">
+<p id="para-21"><strong>Lemma 2.2</strong> (One exact point).  <em>For algebraic activities and positive algebraic irrational <span class="math inline">s</span>, the coordinate <span class="math inline">z</span> in <a href="#eq:point">(2.3)</a> is transcendental.</em></p>
+</div>
+<div class="proof" id="para-22">
+<p id="para-23"><em>Proof.</em> If <span class="math inline">z</span> were algebraic, <span class="math inline">P_S(z,\cdot)</span> would be a polynomial over the algebraic numbers, nonzero since it takes value <span class="math inline">U(z)\ne0</span> at <span class="math inline">1</span>. Its root <span class="math inline">v</span> would be algebraic. But <span class="math inline">v</span> is a value of <span class="math inline">z^s</span> and <span class="math inline">z\ne0,1</span>. Every such value is transcendental by Gelfond–Schneider <span class="citation" data-cites="Baker"><a href="#cite.Baker">[2]</a></span>. ◻</p>
+</div>
+<p id="para-24">A common reading from two models therefore annihilates any elimination polynomial in <span class="math inline">z</span> at a transcendental point. We next identify what it means for that elimination polynomial to vanish identically. Use a tilde for the second model.</p>
+<h3 data-at="0.4755" data-num="2.2" data-page="4" id="one-site-gives-a-rational-function">One site gives a rational function</h3>
+<p id="para-25">Write <span class="math inline">P_{\{i\}}=U+(v-1)T_i</span> with <span class="math inline">T_i(z)=\sum_{A\ni i}w_J(A)z^{|A|}</span>. At a common reading, <span class="math display">H_i=T_i\widetilde U-\widetilde T_i U</span> vanishes at <span class="math inline">z</span> since <span class="math inline">v\ne1</span>. In the algebraic setting Lemma <a href="#lem:trans">2.2</a> forces <span class="math inline">H_i\equiv0</span>. For arbitrary activities, <span class="math inline">H_i</span> has degree at most <span class="math inline">2n-1</span> by cancellation at the top, and vanishes at <span class="math inline">0</span>. Spin flip gives <span class="math inline">T_i(z)+z^n T_i(1/z)=U(z)</span> and <span class="math inline">z^n U(1/z)=U(z)</span>. Thus <span class="math inline">H_i(z)=-z^{2n}H_i(1/z)</span>, giving the two further roots <span class="math inline">1,-1</span>. Each common reading supplies two more roots by conjugation, all distinct by Lemma <a href="#lem:angle">2.1</a>. Already <span class="math inline">n-1</span> readings suffice.</p>
+<p id="para-26">We now have <span class="math inline">T_i/U=\widetilde T_i/\widetilde U</span> as rational functions at every vertex. Summing recovers <span class="math display" data-at="0.6863" data-eq="2.4" data-page="4" id="eq:log">\sum_i T_i/U=z\,U'(z)/U(z).</span> Since <span class="math inline">U(0)=\widetilde U(0)=1</span>, equality of logarithmic derivatives identifies <span class="math inline">U</span> and hence every <span class="math inline">T_i</span>. Even the prefactor in <a href="#eq:prefactor">(2.2)</a> is determined, since <span class="math display">\prod_i [z]T_i=\prod_i w_J(\{i\})
+                            =\mathrm e^{-4\sum_{i&lt;j}J_{ij}} .</span> The converse follows from analytic continuation of <a href="#eq:prefactor">(2.2)</a>. This proves the one-site assertion of Theorem <a href="#th:one-two">1.1</a>.</p>
+<h3 data-at="0.0918" data-num="2.3" data-page="5" id="two-sites-give-an-irreducible-quadratic">Two sites give an irreducible quadratic</h3>
+<p id="para-27">For <span class="math inline">S=\{i,j\}</span> write <span class="math inline">P_S=A+Bv+Cv^2</span>. At <span class="math inline">z=1</span>, with <span class="math inline">\rho_{ij}=\mathbb E_J\sigma_i\sigma_j</span> at zero field, spin flip gives <span class="math display" data-at="0.1573" data-eq="2.5" data-page="5" id="eq:quad">\frac{P_S(1,v)}{U(1)}
+   =\frac{1+\rho_{ij}}4(1+v^2)+\frac{1-\rho_{ij}}2 v .</span> The discriminant is <span class="math inline">-\rho_{ij}&lt;0</span>. For strict positivity, expand each interaction as <span class="math inline">\cosh J_{ab}(1+\sigma_a\sigma_b\tanh J_{ab})</span>. After summing over spins the denominator counts even edge sets with positive weights and the numerator counts edge sets with just <span class="math inline">i,j</span> odd. A path exists by connectedness. In particular the polynomial <span class="math inline">B^2-4AC</span> is negative on a real neighborhood of <span class="math inline">1</span> and cannot be a square in <span class="math inline">\mathbb R(z)</span>. Thus <span class="math inline">P_S</span> is irreducible as a quadratic in <span class="math inline">v</span> over <span class="math inline">\mathbb R(z)</span>.</p>
+<p id="para-28">At a common reading the resultant <span class="math inline">\operatorname{Res}_v(P_S,\widetilde P_S)</span> vanishes. Its <span class="math inline">4\times4</span> Sylvester determinant has degree at most <span class="math inline">4n</span> in <span class="math inline">z</span>. For algebraic activities one common reading makes it identically zero by Lemma <a href="#lem:trans">2.2</a>. In general <span class="math inline">2n+1</span> increments supply more than <span class="math inline">4n</span> roots by conjugation. The quadratics must therefore have a common factor over <span class="math inline">\mathbb R(z)</span> and, by irreducibility, be proportional. Normalization at <span class="math inline">v=1</span> yields <span class="math display" data-at="0.3768" data-eq="2.6" data-page="5" id="eq:rat">P_S/U=\widetilde P_S/\widetilde U .</span> Evaluation at <span class="math inline">z=1</span> proves equality of correlations by <a href="#eq:quad">(2.5)</a>. No separate one-site readings were used.</p>
+<p id="para-29">For completeness, the standard moment-map argument <span class="citation" data-cites="WJ"><a href="#cite.WJ">[11]</a></span> concludes the proof. The Hessian of <span class="math inline">\log Z_J(0)</span> with respect to the unordered couplings is the covariance matrix of <span class="math inline">(\sigma_i\sigma_j)_{i&lt;j}</span>. It is positive definite because the law has full support and distinct degree-two Walsh monomials are linearly independent modulo constants. Integrating the Hessian on the segment between two models gives strict monotonicity of the gradient, the vector of pair correlations. This proves Theorem <a href="#th:one-two">1.1</a>.</p>
+<h4 id="an-alternative-direct-recovery.">An alternative direct recovery.</h4>
+<p id="para-30">The identities <a href="#eq:rat">(2.6)</a> carry more than the correlations. Put <span class="math inline">b_i=w_J(\{i\})</span>. The coefficient of <span class="math inline">zv</span> in <span class="math inline">P_{\{i,j\}}/U</span> is <span class="math inline">b_i+b_j</span>. For <span class="math inline">n\ge3</span> the pair sums give all <span class="math inline">b_i</span> by taking triples. The coefficient of <span class="math inline">z^2v^2</span> is <span class="math inline">b_i b_j/q_{ij}^2</span>, giving the individual activities. For <span class="math inline">n=2</span> the two <span class="math inline">b_i</span> are equal. These are identities of exact observables. The transcendence argument gives uniqueness without a precision bound for extracting a polynomial from one point.</p>
+<div class="corollary statement" data-at="0.6648" data-page="5" id="cor:witness">
+<p id="para-31"><strong>Corollary 2.3</strong>.  <em>Suppose two models with algebraic activities agree on all one-site data. Every pair with different coupling is a witness: its first zero differs at the same fixed algebraic irrational increment.</em></p>
+</div>
+<div class="proof" id="para-32">
+<p id="para-33"><em>Proof.</em> The one-site data fix all <span class="math inline">b_i</span>. Equality of the pair reading would fix <span class="math inline">b_i b_j/q_{ij}^2</span> by <a href="#eq:rat">(2.6)</a>, hence <span class="math inline">q_{ij}</span>. ◻</p>
+</div>
+<h4 id="generic-increments.">Generic increments.</h4>
+<p id="para-34">For a fixed pair of different models, if their site data differ then at most <span class="math inline">n-2</span> increments can give identical site lists. For different interactions at most <span class="math inline">2n</span> can give identical pair lists. Thus for any fixed countable class of connected models, outside a countable set of increments a single common increment gives both conclusions. The algebraic version names a specific choice that works for every order.</p>
+<h2 data-at="0.0918" data-num="3" data-page="6" id="sec:eight">The first collision</h2>
+<p id="para-35">Return to common coupling <span class="math inline">K</span> on each edge and put <span class="math inline">q=\mathrm e^{-2K}</span>. Let <span class="math inline">\partial_G A</span> be the edge boundary of <span class="math inline">A</span>. We write <span class="math inline">U(z,q)</span> and <span class="math inline">T_i(z,q)</span> to keep both variables visible. The coefficients from Section <a href="#sec:read">2</a> count sets by size and boundary size: <span class="math display">T_{i,k}(q)=[z^k]T_i(z,q)=
+ \sum_{\substack{|A|=k\\i\in A}} q^{|\partial_G A|}.</span> At a given <span class="math inline">q</span>, matching the polynomials in <span class="math inline">z</span> for all <span class="math inline">i</span> determines <span class="math inline">U</span> by <span class="math inline">\sum_i T_i=zU'</span> and the normalization at zero. For all temperatures one matches integer coefficient arrays in both variables. In either case one bijection must match every row of every vertex.</p>
+<h3 data-at="0.3054" data-num="3.1" data-page="6" id="an-eight-vertex-certificate">An eight-vertex certificate</h3>
+<figure data-at="0.3393" data-latex-placement="htbp" data-page="6" id="fig:pair"><img alt="Figure 1" loading="lazy" src="/papers/25269854/figure-1.png" width="1601" height="558"/><figcaption>Figure 1. Two planar graphs of maximum degree three with identical one-site partition functions under the displayed labels. Color indicates the three rows of Table <a href="#tab:small">1</a>. Edge <span class="math inline">05</span> is present only on the left.</figcaption></figure>
+<p id="para-37">Using labels <span class="math inline">0,\ldots,7</span>, take the following edge lists: <span class="math display">\begin{aligned}
+ G &amp;: 03,\ 05,\ 06,\ 14,\ 16,\ 17,\ 25,\ 46,\ 47,\ 57 ,\\
+ H &amp;: 01,\ 02,\ 06,\ 16,\ 17,\ 35,\ 45,\ 46,\ 47,\ 57 .
+\end{aligned}</span> The diameter of <span class="math inline">G</span> is three, whereas the leaves <span class="math inline">2,3</span> of <span class="math inline">H</span> are at distance five. Even treewidth differs. Removing the leaves of <span class="math inline">G</span> gives a subdivision of <span class="math inline">K_4</span>. For <span class="math inline">H</span> after leaf removal a width-two path decomposition has bags <span class="math inline">\{0,1,6\},\{1,6,7\},\{6,7,4\},\{7,4,5\}</span>, and there is a triangle. The leaves can be added back in bags of size two.</p>
+<div data-at="0.751" data-page="6" id="tab:small">
+<div class="data-table"><table>
+<caption>Table 1. The same rooted coefficients in both graphs.</caption>
+<thead>
+<tr>
+<th style="text-align: left;">Labels <span class="math inline">i</span></th>
+<th style="text-align: center;"><span class="math inline">T_{i,1}</span></th>
+<th style="text-align: center;"><span class="math inline">T_{i,2}</span></th>
+<th style="text-align: center;"><span class="math inline">T_{i,3}</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="math inline">0,5</span></td>
+<td style="text-align: center;"><span class="math inline">q^3</span></td>
+<td style="text-align: center;"><span class="math inline">q^2+3q^4+3q^6</span></td>
+<td style="text-align: center;"><span class="math inline">4q^3+8q^5+9q^7</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">1,4,6,7</span></td>
+<td style="text-align: center;"><span class="math inline">q^3</span></td>
+<td style="text-align: center;"><span class="math inline">5q^4+2q^6</span></td>
+<td style="text-align: center;"><span class="math inline">2q^3+12q^5+7q^7</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">2,3</span></td>
+<td style="text-align: center;"><span class="math inline">q</span></td>
+<td style="text-align: center;"><span class="math inline">2q^2+5q^4</span></td>
+<td style="text-align: center;"><span class="math inline">4q^3+13q^5+4q^7</span></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-38">For both graphs every fourth coefficient is <span class="math inline">q^2+8q^4+21q^6+5q^8</span>. These entries follow by counting subsets containing <span class="math inline">i</span> with boundary <span class="math inline">\sum_{a\in A}\deg(a)-2|E(A)|</span>. For <span class="math inline">k&gt;4</span> take complements, giving <span class="math inline">T_{i,k}=[z^{8-k}]U-T_{i,8-k}</span>. This verifies equality at every site and temperature. The two-site coefficient for <span class="math inline">05</span> already detects a difference, <span class="math inline">q^4</span> versus <span class="math inline">q^6</span> for the event that these are the only two minus spins.</p>
+<h4 id="a-single-threshold-separates-the-two-graphs.">A single threshold separates the two graphs.</h4>
+<p id="para-39">At <span class="math inline">q=1/2</span> give sites <span class="math inline">0,5</span> rate <span class="math inline">1+\sqrt2</span> and the others rate one. Write <span class="math inline">f(t)</span> for the partition function divided by its zero-field value. At <span class="math inline">t_*=0.288</span> the left graph gives <span class="math inline">-0.015&lt;f_G(t_*)&lt;-0.014</span> and the right graph gives <span class="math inline">0.017&lt;f_H(t_*)&lt;0.019</span>. These inequalities can be certified by summing the 256 terms with <span class="math inline">q^{|\partial A|}</span> weights, replacing <span class="math inline">\sqrt2</span> by <span class="math inline">1.41421356</span> and using the degree-20 cosine polynomial. The error in either normalized sum is at most <span class="math inline">2t_*10^{-8}+\pi^{22}/22!</span>. Since <span class="math inline">(8+2\sqrt2)t_*&lt;\pi</span>, each cosine is nonincreasing up to <span class="math inline">t_*</span> and the aligned term strictly decreases. Thus the two <em>first</em> zeros straddle <span class="math inline">t_*</span>.</p>
+<figure data-at="0.3066" data-latex-placement="htbp" data-page="7" id="fig:angles"><img alt="Figure 2" loading="lazy" src="/papers/25269854/figure-2.png" width="1601" height="558"/><figcaption>Figure 2. Zero-field normalized spin sums at <span class="math inline">q=1/2</span>. The curves coincide when only vertex <span class="math inline">0</span> is addressed. Addressing vertex <span class="math inline">5</span> as well separates the first zeros. The dotted vertical in the right panel is the certified threshold.</figcaption></figure>
+<h3 data-at="0.6046" data-num="3.2" data-page="7" id="exact-enumeration-at-and-below-eight-vertices">Exact enumeration at and below eight vertices</h3>
+<p id="para-41">We give the finite part of the proof of Theorem <a href="#th:eight">1.2</a> in detail. In Table <a href="#tab:census">2</a> the one-root column allows any one matching vertex in each graph. The all-roots column compares the whole multiset of vertex tables. Both tests use integer coefficients before specializing <span class="math inline">q</span>.</p>
+<div data-at="0.6936" data-page="7" id="tab:census">
+<div class="data-table"><table>
+<caption>Table 2. Unordered pairs among connected graphs. The last two columns count additional ordinary coincidences at some <span class="math inline">0&lt;q&lt;1</span> within degree classes, and all pairs surviving the one-site test at some such <span class="math inline">q</span>.</caption>
+<thead>
+<tr>
+<th style="text-align: center;">Order</th>
+<th style="text-align: right;">Graphs</th>
+<th style="text-align: right;">Ordinary</th>
+<th style="text-align: right;">One root</th>
+<th style="text-align: right;">All roots</th>
+<th style="text-align: right;">Extra ordinary</th>
+<th style="text-align: right;">Survive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="math inline">1</span>–<span class="math inline">6</span></td>
+<td style="text-align: right;">143</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">7</span></td>
+<td style="text-align: right;">853</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="math inline">8</span></td>
+<td style="text-align: right;">11,117</td>
+<td style="text-align: right;">1,224</td>
+<td style="text-align: right;">1,122</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h4 id="enumeration-and-the-all-temperature-test.">Enumeration and the all-temperature test.</h4>
+<p id="para-42">Start with the graph on one vertex. Extend each representative by one new vertex with every possible neighborhood, retaining disconnected graphs in the recursion. This reaches every graph by deleting its last vertex. To canonicalize, start with one color and refine by current color and neighbor counts in each color, ranking the signatures lexicographically. Minimize an adjacency bit string over all permutations within final color classes, in color order. Isomorphisms preserve the refinement and identical strings give an explicit isomorphism. For all 13,598 resulting representatives through order eight, enumerate every subset and count both the ordinary and rooted arrays. Group by ordinary array and sorted list of rooted arrays using exact equality. All twenty nontrivial classes have size two and are connected. For each pair the checker additionally minimizes over all <span class="math inline">8!</span> permutations without color refinement.</p>
+<p id="para-43">The distinction from the two-state homomorphism polynomial <span class="math inline">P_2</span> in <span class="citation" data-cites="Mark"><a href="#cite.Mark">[9]</a></span> can be checked in the same loop. Its counts record <span class="math inline">(|A|,|E(A)|,|E(V\setminus A)|)</span>, which also determine the crossing count given the number of edges. The enumeration recovers 29 nontrivial <span class="math inline">P_2</span> classes on eight vertices among all simple graphs. None of our twenty pairs has equal <span class="math inline">P_2</span>. Thus neither invariant determines the other on general graphs. On regular graphs both within-shore counts are already determined by the size and boundary of the shore.</p>
+<h4 id="specialization-to-any-one-temperature.">Specialization to any one temperature.</h4>
+<p id="para-44">Equality at fixed <span class="math inline">q</span> implies matched degrees since <span class="math inline">T_{i,1}=q^{\deg i}</span>. Among connected graphs, compare the 3,125 degree-matched pairs through order seven and the 293,364 pairs at order eight. For each pair take the polynomial greatest common divisor over <span class="math inline">\mathbb Q[q]</span> of the differences of all ordinary coefficients. Zero means no restriction. Remove factors <span class="math inline">q</span> and <span class="math inline">q-1</span> throughout. A nonzero remaining polynomial is admissible exactly when it has a root in <span class="math inline">(0,1)</span>, tested by Sturm variations at zero and one. A constant fails the test.</p>
+<p id="para-45">For each possible degree-preserving match <span class="math inline">i\mapsto j</span>, intersect the admissible set with the common zeros of all rooted row differences for this match, again by greatest common divisor. Search for a bijection, keeping the used labels and the running greatest common divisor. Admit a step only if a common temperature still exists. By induction the running zero set consists exactly of the temperatures compatible with the partial bijection. This excludes using different temperatures for different roots.</p>
+<p id="para-46">At order seven the extra ordinary tie occurs at <span class="math inline">q=1/3</span>. At order eight the extra candidates occur at the roots in <span class="math inline">(0,1)</span> of <span class="math display">3q-1,\qquad q^2+2q-1,\qquad q^2+q-1,\qquad q^3+q^2+q-1.</span> None survives a simultaneous root matching. The exhaustive search and the all-temperature comparison give the same twenty pairs, proving Theorem <a href="#th:eight">1.2</a>. The programs in Appendix <a href="#sec:checks">A</a> generate their own catalogs.</p>
+<div class="corollary statement" data-at="0.7244" data-page="8" id="cor:unlabelled">
+<p id="para-47"><strong>Corollary 3.1</strong> (Forgetting the addresses).  <em>At <span class="math inline">q=1/2</span> and <span class="math inline">s=\sqrt2</span>, two separate multisets of first zeros, one over sites and one over pairs, identify every connected simple graph through eight vertices up to isomorphism. No correspondence between the two lists is needed.</em></p>
+</div>
+<div class="proof" id="para-48">
+<p id="para-49"><em>Proof.</em> Sort the site readings and align equal entries. By Theorem <a href="#th:one-two">1.1</a> and Theorem <a href="#th:eight">1.2</a>, the only remaining cases are the twenty pairs. For each graph in these pairs, compute all 28 correlations by summing integer weights <span class="math inline">2^{|E|-|\partial A|}</span> and dividing by their sum. The minimum over the twenty pairs of the sup distance between the two sorted correlation lists is <span class="math inline">28/1825</span>, by exact enumeration. Equality of any two pair readings forces equality of the corresponding correlations by the quadratic argument, which applies also after permuting the labels of a single pair. Thus the two multisets of pair readings cannot coincide. ◻</p>
+</div>
+<h3 data-at="0.0918" data-num="3.3" data-page="9" id="sec:cycle">From a single matched root to a planar family</h3>
+<p id="para-50">Only one root of two modules needs to match for the following amplification. Take vertex <span class="math inline">2</span> of each graph above. Attach one copy of <span class="math inline">G</span> or <span class="math inline">H</span> by a new edge from that root to each vertex of a cycle of even length <span class="math inline">m&gt;8</span>, using <span class="math inline">m/2</span> of each. All <span class="math inline">9m</span> vertices have degree at most three and the construction is planar. Each attachment is a bridge, so the original cycle is the only cycle of length <span class="math inline">m</span>. An isomorphism recovers the cycle and types up to a dihedral action. This gives at least <span class="math inline">\binom{m}{m/2}/(2m)</span> nonisomorphic graphs.</p>
+<p id="para-51">Name the cycle vertices by position. Give the copies of each type permanent distinct names, labeling their internal vertices locally. With the cycle spins fixed, the contribution of an unperturbed module depends only on its attached cycle spin and is the same for both types by the matched root. Thus fields on the entire cycle agree. If instead a named module carries arbitrary fields, rotate the cycle to bring its position in one assignment to its position in the other. Its own factor then agrees and every other module contributes the common unperturbed factor. This proves equality under one fixed label dictionary and completes the planar assertion. The same idea with seven ports will remove the bridges.</p>
+<h2 data-at="0.3813" data-num="4" data-page="9" id="sec:rotor">A reflection invisible to binary spins</h2>
+<p id="para-52">We need two ways to connect the same graph to seven external edges. They must look different as graphs and identical as functions of the seven incident spins. We give the construction and its finite cut certificate here. Section <a href="#sec:host">5</a> proves that the difference remains visible to graph isomorphism after assembly.</p>
+<h3 data-at="0.509" data-num="4.1" data-page="9" id="the-module">The module</h3>
+<p id="para-53">Let <span class="math inline">F</span> have four active ports <span class="math inline">P_g</span> indexed by <span class="math inline">g\in\mathbb Z/4</span>, three other ports <span class="math inline">F_0,F_1,F_2</span>, six vertices <span class="math inline">Q_{i,e}</span> with <span class="math inline">i\in\{0,1,2\}</span> and <span class="math inline">e\in\mathbb Z/2</span>, and seven layers <span class="math inline">U_{i,g}</span> with <span class="math inline">0\le i\le6</span> and <span class="math inline">g\in\mathbb Z/4</span>. Write <span class="math inline">\bar g</span> for parity. Join <span class="math inline">F_i</span> to <span class="math inline">Q_{i,0}</span> and <span class="math inline">Q_{i,1}</span>. For every <span class="math inline">g</span> add <span class="math display">P_g U_{3,g},\quad P_g U_{4,g},\quad Q_{0,\bar g} U_{0,g},
+ \quad Q_{1,\bar g} U_{3,g},\quad Q_{2,\bar g} U_{4,g}.</span> For each triple <span class="math inline">(i,j,a)</span> in the following list add <span class="math inline">U_{i,g}U_{j,g+a}</span> for all four <span class="math inline">g</span>: <span class="math display" data-at="0.6594" data-eq="4.1" data-page="9" id="eq:rotor">(0,5,0),\ (0,6,0),\ (1,4,0),\ (1,6,0),\ (1,6,1),\
+ (2,3,0),\ (2,5,0),\ (2,5,-1).</span> There are 41 vertices and 58 edges. The seven ports have degree two and every other vertex has degree three. One color class consists of the <span class="math inline">P_g</span>, <span class="math inline">F_0</span>, the <span class="math inline">Q_{1,e},Q_{2,e}</span> and layers <span class="math inline">U_0,U_1,U_2</span>. The other vertices form the opposite class.</p>
+<figure data-at="0.0833" data-latex-placement="htbp" data-page="10" id="fig:rotor"><img alt="Figure 3" loading="lazy" src="/papers/25269854/figure-3.png" width="1601" height="641"/><figcaption>Figure 3. The four active ports form a square of <em>positions</em>. The dashed sides indicate cyclic order, not edges. An actual reflection also swaps <span class="math inline">F_1,F_2</span>. With those ports fixed, the reflected binary pattern in the example can still be reached by a rotation.</figcaption></figure>
+<h3 data-at="0.7618" data-num="4.2" data-page="9" id="two-different-symmetry-groups">Two different symmetry groups</h3>
+<p id="para-55">Let <span class="math inline">\mu</span> send <span class="math inline">P_g</span> to <span class="math inline">P_{-g}</span> and fix all <span class="math inline">F_i</span>. A wiring identifies the seven external positions with the seven ports by either the identity or <span class="math inline">\mu</span>. For a binary assignment <span class="math inline">\xi</span> on the positions let <span class="math display">T(\xi;z,q)=\sum_{\substack{A\subseteq V(F)\\
+                  \mathbf{1}_A|_{\mathrm{ports}}=\xi}}
+                       z^{|A|}q^{|\partial_F A|}.</span> Port spins are included in the magnetization. Joining edges are charged separately.</p>
+<div class="lemma statement" data-at="0.4038" data-page="10" id="lem:reflect">
+<p id="para-56"><strong>Lemma 4.1</strong>.  <em>For every <span class="math inline">\xi</span>, <span class="math inline">T(\mu\xi;z,q)=T(\xi;z,q)</span>. Yet <span class="math inline">\mu</span> is not induced by an automorphism of <span class="math inline">F</span>. More precisely, in <span class="math inline">\mathcal K=D_4\times C_2</span> acting on the square and on the pair <span class="math inline">F_1,F_2</span>, the induced group <span class="math inline">\mathcal H</span> consists of rotations with the pair fixed and reflections with the pair swapped.</em></p>
+</div>
+<div class="proof" id="para-57">
+<p id="para-58"><em>Proof.</em> Rotation <span class="math inline">g\mapsto g+1</span> on all four-element layers and active ports exchanges the two branches at each <span class="math inline">F_i</span> and fixes the <span class="math inline">F_i</span> themselves. This is an automorphism by <a href="#eq:rotor">(4.1)</a>. Any binary coloring of the four active ports has its mirror in its rotation orbit. Take complements to reduce to at most two marked positions, and observe that two positions are adjacent or opposite. The appropriate rotation, which can depend on the coloring, gives a weight-preserving bijection of the summands.</p>
+<p id="para-59">To see why no single automorphism works for <span class="math inline">\mu</span>, first note the port distances, obtained by breadth-first search from each port. Two active ports are at distance four if opposite and six otherwise. Each is at distances <span class="math inline">6,3,3</span> from <span class="math inline">F_0,F_1,F_2</span>. The distances among the latter are <span class="math inline">7,7,6</span>, with <span class="math inline">F_1,F_2</span> the closest pair. Thus every induced permutation belongs to <span class="math inline">\mathcal K</span>. A reflection <span class="math inline">g\mapsto-g</span> together with the swaps of layers <span class="math inline">(1,2),(3,4),(5,6)</span> and the swap of <span class="math inline">F_1,F_2</span> and their branches preserves all the edges.</p>
+<p id="para-60">It remains to treat an automorphism fixing <span class="math inline">F_1,F_2</span> separately. Write <span class="math inline">f</span> for its map on active indices. The unique shortest paths from <span class="math inline">P_g</span> to <span class="math inline">F_1,F_2</span> force the indices of <span class="math inline">U_{3,g}</span> and <span class="math inline">U_{4,g}</span> to map to <span class="math inline">f(g)</span>. Their remaining neighbors identify <span class="math inline">U_{2,g}</span> and <span class="math inline">U_{1,g}</span> with the same index map. The distance-two neighbors of <span class="math inline">F_0</span> form <span class="math inline">U_0</span>. If <span class="math inline">U_{0,g}</span> maps to <span class="math inline">U_{0,a(g)}</span>, its neighbors in <span class="math inline">U_5,U_6</span> have this same index map, since their adjacencies to <span class="math inline">U_2,U_1</span> distinguish the layers. Reading the two pairs of edges at these neighbors gives <span class="math display">\{f(g),f(g+1)\}=\{a(g),a(g)+1\},\quad
+ \{f(g),f(g-1)\}=\{a(g),a(g)-1\}.</span> Intersection forces <span class="math inline">f(g)=a(g)</span> and then <span class="math inline">f(g+1)=f(g)+1</span>. This proves the group assertion. In particular <span class="math inline">\mathcal H</span> has index two and <span class="math inline">\mu</span> belongs to the other coset. ◻</p>
+</div>
+<h3 data-at="0.0918" data-num="4.3" data-page="11" id="local-cuts">Local cuts</h3>
+<p id="para-61">Write <span class="math inline">P</span> for all seven ports and <span class="math inline">c(A)=|\partial_F A|+|A\cap P|</span>. This is the boundary of <span class="math inline">A</span> when one extra vertex is joined to every port.</p>
+<div class="lemma statement" data-at="0.161" data-page="11" id="lem:local">
+<p id="para-62"><strong>Lemma 4.2</strong>.  <em>The module has girth at least eight and <span class="math inline">c(A)\ge7</span> whenever <span class="math inline">|A|\ge5</span>. Every nontrivial internal cut has at least two edges.</em></p>
+</div>
+<div class="proof" id="para-63">
+<p id="para-64"><em>Proof.</em> Here are the precise finite checks used for the first two statements. The vertex list and <a href="#eq:rotor">(4.1)</a> specify all inputs. In <span class="math inline">F</span> a breadth-first search from each vertex finds no cycle of length less than eight. Add a hub <span class="math inline">o</span> adjacent to <span class="math inline">P</span>. For each target set <span class="math inline">B</span> in the table, connect each of its vertices to a common sink with capacity <span class="math inline">k</span>. Give each original edge, including the hub edges, unit capacity in each direction. A search for augmenting paths from <span class="math inline">o</span> to the sink succeeds <span class="math inline">k</span> times in every case.</p>
+<div class="center">
+<div class="data-table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target <span class="math inline">B</span> in <span class="math inline">F</span></th>
+<th style="text-align: right;">Number of targets</th>
+<th style="text-align: right;"><span class="math inline">k</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">One vertex</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ends of one edge</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td style="text-align: left;">Connected five-vertex set</td>
+<td style="text-align: right;">570</td>
+<td style="text-align: right;">7</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-65">For the last row start with all singletons and four times extend each set by each neighbor outside it, removing duplicates after each round. The procedure reaches every connected five-set by a spanning tree ordering. See Appendix <a href="#sec:checks">A</a> for the verifier. A set containing <span class="math inline">B</span> has completed boundary at least <span class="math inline">k</span> by the flow bound. A connected set of size at least five contains such a five-set. A disconnected set containing an edge has completed boundary at least <span class="math inline">4+3</span>, and a set of five or more isolated vertices costs at least <span class="math inline">15</span>.</p>
+<p id="para-66">If both sides of an internal cut have size at least five, adding the two completed boundary inequalities gives <span class="math inline">2|\partial_F A|+7\ge14</span>. A smaller shore of size <span class="math inline">a\le4</span> is a forest and has completed boundary at least <span class="math inline">a+2</span> by the degrees. Subtracting at most <span class="math inline">a</span> ports proves the last assertion and, in particular, connectedness. ◻</p>
+</div>
+<h2 data-at="0.6077" data-num="5" data-page="11" id="sec:host">Exponentially many cubic expanders</h2>
+<p id="para-67">Let <span class="math inline">Q</span> be a simple 7-regular bipartite host on <span class="math inline">M</span> vertices with <span class="math display" data-at="0.675" data-eq="5.1" data-page="11" id="eq:host">|\partial_Q S|\ge12\qquad (2\le |S|\le M-2).</span> At each host vertex replace its seven edge positions by the ports of one copy of <span class="math inline">F</span>, with either wiring of Lemma <a href="#lem:reflect">4.1</a>. Use one joining edge per host edge. We first recover the modules from the resulting unlabeled graph, then choose hosts that have few admissible relabelings.</p>
+<h3 data-at="0.7777" data-num="5.1" data-page="11" id="recognizing-the-modules">Recognizing the modules</h3>
+<p id="para-68">Consider a cut of at most six edges. A module meeting both sides is mixed. By Lemma <a href="#lem:local">4.2</a> at most three modules are mixed. With no mixed module the host would have a cut of size at most six. Suppose there are <span class="math inline">k\in\{1,2,3\}</span> mixed modules and both colors of pure modules occur. At most <span class="math inline">6-2k</span> edges go directly between opposite pure colors. A singleton pure color would require at least <span class="math inline">7-k</span> such edges by simplicity. Otherwise the two pure color classes have host boundaries summing to at least <span class="math inline">24</span> by <a href="#eq:host">(5.1)</a>, but the sum is at most <span class="math inline">7k+2(6-2k)=12+3k&lt;24</span>.</p>
+<p id="para-69">Thus one shore consists of <span class="math inline">k</span> nonempty parts inside the mixed modules. Its boundary equals the sum of their completed boundaries minus twice the number of joining edges internal to the shore. The induced host on at most three vertices is a forest by bipartiteness, so at most <span class="math inline">k-1</span> such edges occur. If a part has size at least five, the boundary is at least <span class="math inline">7+3(k-1)-2(k-1)\ge7</span>. Otherwise the parts are forests and joining along a host forest leaves a forest. A nonempty forest of size <span class="math inline">a</span> in a cubic graph has boundary at least <span class="math inline">a+2</span>. Thus every cut of size at most six has a forest shore of at most four vertices.</p>
+<p id="para-70">Each full module has a seven-edge boundary and contains a cycle. Conversely a shore of exactly 41 vertices with boundary seven must be a module. If not, it has no full module, at most three mixed modules, and at least one part of size five or more. The preceding count gives at least <span class="math inline">7+(k-1)</span> boundary edges, forcing <span class="math inline">k=1</span>, which cannot hold for a proper part of size 41. Thus the module partition is intrinsic. The cyclic edge connectivity is exactly seven. When the final graph is bipartite its girth is at least eight, since a shorter cycle would give a cyclic shore with boundary at most six and a complement larger than four vertices.</p>
+<h3 data-at="0.352" data-num="5.2" data-page="12" id="hosts-with-translations-and-long-lines">Hosts with translations and long lines</h3>
+<p id="para-71">For odd primes <span class="math inline">p</span> tending to infinity, put <span class="math inline">\Gamma=\mathrm{SL}_2(\mathbb F_p)</span>. Use the reductions of <span class="math display">A=\begin{pmatrix}1&amp;2\\0&amp;1\end{pmatrix},\qquad
+ B=\begin{pmatrix}1&amp;0\\2&amp;1\end{pmatrix},\qquad
+ a=A^2,\quad b=B,\quad c=ABA^{-1}.</span> The undirected Cayley graph <span class="math inline">X</span> on <span class="math inline">\Gamma</span> with generators <span class="math inline">a,b,c</span> and their inverses is 6-regular for large <span class="math inline">p</span>. The generators have order <span class="math inline">p</span> and <span class="math inline">a,b</span> generate by elementary row operations. Its girth is <span class="math inline">\Omega(\log p)</span>. Indeed <span class="math inline">A,B</span> freely generate over the integers by ping-pong on the real projective line: nonzero powers of <span class="math inline">A</span> take <span class="math inline">|x|&lt;1</span> into <span class="math inline">|x|&gt;1</span>, and nonzero powers of <span class="math inline">B</span> do the reverse. To see freeness of <span class="math inline">a,b,c</span>, expand a reduced word, grouping powers of each letter. Between two runs of <span class="math inline">B</span> from different types <span class="math inline">b,c</span>, the intervening <span class="math inline">A</span> exponent is odd. Between runs of the same type it is a nonzero even integer. Thus a nontrivial word remains nontrivial. A word of length <span class="math inline">l</span> has integral matrix entries bounded by <span class="math inline">C^l</span> for some fixed <span class="math inline">C</span>, so cannot reduce to the identity when <span class="math inline">C^l+1&lt;p</span>. By the expansion theorem of Bourgain and Gamburd <span class="citation" data-cites="BG"><a href="#cite.BG">[3]</a></span>, <span class="math inline">X</span> has a uniform spectral gap below six.</p>
+<p id="para-72">Take two layers <span class="math inline">\Gamma\times\{0,1\}</span>, joining <span class="math inline">(g,0)</span> to <span class="math inline">(gs,1)</span> for <span class="math inline">s\in\{1,a,a^{-1},b,b^{-1},c,c^{-1}\}</span>. The biadjacency matrix of <span class="math inline">Q</span> is <span class="math inline">I+A_X</span>. The eigenvalues of the host adjacency are <span class="math inline">\pm(1+\lambda)</span> for eigenvalues <span class="math inline">\lambda</span> of <span class="math inline">A_X</span>. Since <span class="math inline">\lambda\ge-6</span>, the gap below seven is uniform. In particular, for some <span class="math inline">h_0&gt;0</span> the boundary of any shore is at least <span class="math inline">h_0</span> times its smaller size.</p>
+<p id="para-73">A violation of <a href="#eq:host">(5.1)</a> would have a smaller shore <span class="math inline">S</span> of bounded size. Project <span class="math inline">S</span> to <span class="math inline">r</span> elements of <span class="math inline">\Gamma</span> with <span class="math inline">b_0</span> having both copies in <span class="math inline">S</span>. The projection induces a forest in <span class="math inline">X</span> for large <span class="math inline">p</span>. Thus <span class="math inline">|S|=r+b_0</span> and the number of internal edges is at most <span class="math inline">2(r-1)+b_0</span>, giving <span class="math inline">|\partial_Q S|\ge3|S|+2b_0+4</span>. This is at least thirteen for <span class="math inline">|S|\ge3</span>. Two vertices have boundary at least twelve.</p>
+<p id="para-74">At layer zero assign the two opposite pairs on the square to <span class="math inline">(a,a^{-1})</span> and <span class="math inline">(b,b^{-1})</span>, the positions <span class="math inline">F_1,F_2</span> to <span class="math inline">(c,c^{-1})</span>, and <span class="math inline">F_0</span> to the identity. At layer one use the componentwise inverse list. Thus every host edge has the same position at its two ends. The two wirings preserve the port colors. Reverse the module coloring on layer one to obtain a bipartite cubic graph. Left translations preserve the position names and act transitively on each layer.</p>
+<p id="para-75">Expansion also passes to the final graph. If <span class="math inline">U</span> contains at most half its vertices, <span class="math inline">k</span> modules are mixed and its boundary has size <span class="math inline">D</span>, then <span class="math inline">D\ge k</span> and at least <span class="math inline">|U|/41-k</span> modules are entirely inside <span class="math inline">U</span>. There are at most <span class="math inline">M/2</span> such full modules. Their host boundary, less at most <span class="math inline">7k</span> edges to mixed modules, gives <span class="math display">D\ge h_0|U|/41-(h_0+7)k,\qquad
+ D\ge h_0 |U|/(41(h_0+8)).</span></p>
+<h3 data-at="0.1716" data-num="5.3" data-page="13" id="counting-graphs-and-matching-observations">Counting graphs and matching observations</h3>
+<p id="para-76">Choose exactly half of the modules in each layer to be reflected, rounding down. There are <span class="math inline">2^{M-o(M)}</span> assignments. An isomorphism induces a host map by intrinsic recognition. Every local permutation of positions belongs to <span class="math inline">\mathcal K</span>, since <span class="math inline">\mu</span> and the induced module automorphisms do. Hence the map preserves the identity matching and the three opposite pairs as a system. Following a nonmatching edge and then its opposite continues along a line of length <span class="math inline">2p</span>: each step multiplies by the same generator and exchanges layers. The generator has odd order <span class="math inline">p</span>. There are <span class="math inline">3M/(2p)</span> such lines.</p>
+<p id="para-77">There are at most <span class="math inline">M6^{3M/(2p)}</span> possible host maps. To see this, regard the lines and the matching edges as pieces. Their intersection graph is connected because they cover all edges of a connected graph. Choose the image of a starting vertex and visit the pieces in a spanning tree order. From a known image on a matching edge the other endpoint is forced. From a known image on a line there are at most six choices for the next edge, after which the opposite relation forces the rest. For each source assignment and host map, the target wiring at a vertex is unique if possible. Its two choices are distinguished by the two cosets of <span class="math inline">\mathcal H</span> in <span class="math inline">\mathcal K</span>. The bound on maps is <span class="math inline">2^{o(M)}</span>, proving the unlabelled count at <span class="math inline">n=41M</span>.</p>
+<p id="para-78">Finally give each module a permanent name specifying layer, wiring and copy number. Use the same local labels in each named copy across all assignments. Sum over the spins at the host edge positions. Each joining edge gives a factor <span class="math inline">q</span> if its bits disagree and one otherwise. Every unmarked module contributes the common tensor of Lemma <a href="#lem:reflect">4.1</a>. For arbitrary extra fields in one named module, a left translation takes its slot in the first assignment to its slot in the second. The marked factor is identical because its wiring and local labels agree. The translation matches all unmarked factors and joining edges. The all-plus factors also agree. This proves Theorem <a href="#th:exp">1.3</a>.</p>
+<p id="para-79">The translation used to sum the unobserved spins may depend on the marked module. The dictionary of physical labels does not. Two marked modules can have different relative positions, which is precisely where the argument stops.</p>
+<h2 data-at="0.6723" data-num="6" data-page="13" id="sec:stable">Accuracy and the cost of strong bonds</h2>
+<p id="para-80">Equality of transcendental numbers is a demanding observation model. We now give a second design using the same two rates at all pairs and a quantitative separation bound. Normalize directions by <span class="math inline">\sum_i\lambda_i=1</span> so that rescaling a field cannot artificially enlarge distances. Write <span class="math display">m=\binom n2,\quad B=\max_i\sum_{j\ne i}J_{ij},\qquad
+ \gamma_B=1-\tanh B=\frac{2}{1+\mathrm e^{2B}} .</span> When comparing two models take <span class="math inline">B</span> to bound both widths. Norms on unordered pairs are Euclidean unless indicated otherwise. Give the marked pair rate <span class="math inline">a=1+s</span> and the remaining sites rate one before normalization. Define <span class="math display" data-at="0.8874" data-eq="6.1" data-page="13" id="eq:rates">\epsilon=\frac{n-2}{a},\qquad
+ \lambda^{ij}=\frac{e_i+e_j+a^{-1}\sum_{k\ne i,j}e_k}{2+\epsilon},
+ \qquad T_{ij}(J)=\tau_J(\lambda^{ij}).</span> Thus <span class="math inline">T_{ij}=(2a+n-2)\tau_J(\{i,j\};a-1)</span>.</p>
+<div class="theorem statement" data-at="0.1168" data-page="14" id="th:stable">
+<p id="para-81"><strong>Theorem 6.1</strong> (Stable two-rate design).  <em>For arbitrary real ferromagnetic couplings, if <span class="math inline">a&gt;1</span> and <span class="math inline">\epsilon\le\gamma_B/(4\pi\sqrt m)</span>, then <span class="math display" data-at="0.1647" data-eq="6.2" data-page="14" id="eq:lipschitz">\|J-\widetilde J\|_2
+       \le 8\gamma_B^{-2}\|T(J)-T(\widetilde J)\|_2 .</span> One may instead choose <span class="math inline">a</span> using <span class="math inline">n</span> alone, replacing <span class="math inline">\gamma_B</span> in the condition on <span class="math inline">\epsilon</span> by <span class="math inline">1/(\sqrt m(m+1)^{(m+1)/2})</span>. The bound <a href="#eq:lipschitz">(6.2)</a> still uses the actual width bound. The count <span class="math inline">m</span> is minimal among continuous fixed scalar measurements for arbitrary positive couplings. The order <span class="math inline">\mathrm e^{4B}</span> of the inverse constant is necessary even with access to all normalized nonnegative directions.</em></p>
+</div>
+<h3 data-at="0.2859" data-num="6.1" data-page="14" id="a-covariance-floor">A covariance floor</h3>
+<p id="para-82">Let <span class="math inline">p_J</span> be the zero-field spin law, <span class="math inline">X=(\sigma_i\sigma_j)_{i&lt;j}</span> and <span class="math inline">\rho=\mathbb E_J X</span>. The derivative of <span class="math inline">\rho</span> is <span class="math inline">\operatorname{Cov}_J(X)</span>. We give a simultaneous isolation argument, related to the isolated spin method of Chang <span class="citation" data-cites="Chang"><a href="#cite.Chang">[5]</a></span>.</p>
+<div class="lemma statement" data-at="0.3763" data-page="14" id="lem:floor">
+<p id="para-83"><strong>Lemma 6.2</strong>.  <em>For every real coefficient vector <span class="math inline">c</span>, <span class="math display">\operatorname{Var}_J(c\cdot X)\ \ge\
+ \sum_{i&lt;j}c_{ij}^2(1-\tanh B_i)(1-\tanh B_j)
+ \ \ge\ \gamma_B^2\|c\|_2^2,\qquad B_i=\sum_{j\ne i}J_{ij}.</span></em></p>
+</div>
+<div class="proof" id="para-84">
+<p id="para-85"><em>Proof.</em> Expand each Boltzmann factor as <span class="math inline">\mathrm e^{-J_{ij}}+(\mathrm e^{J_{ij}}-\mathrm e^{-J_{ij}})
+\mathbf{1}_{\{\sigma_i=\sigma_j\}}</span>. Mark the second term active. Conditional on the active edges and the spins they touch, all untouched spins are independent fair signs. If <span class="math inline">i,j</span> are both untouched, the coefficient of their product in the conditional polynomial is still <span class="math inline">c_{ij}</span>. Orthogonality on the remaining cube bounds the conditional variance below by the sum of <span class="math inline">c_{ij}^2</span> over all such pairs.</p>
+<p id="para-86">The probability of leaving <span class="math inline">i</span> untouched is <span class="math inline">2\mathrm e^{-B_i} Z_{J-i}(0)/Z_J(0)</span>, where <span class="math inline">J-i</span> deletes the vertex and its incident edges. Summing first over <span class="math inline">\sigma_i</span> bounds the denominator by <span class="math inline">2\cosh(B_i)Z_{J-i}(0)</span>. Conditional on this isolation the other edges and spins have precisely the deletion law, and <span class="math inline">B_j</span> can only decrease. Multiplying the two lower bounds and using total variance proves the claim. ◻</p>
+</div>
+<p id="para-87">The uniform constant is sharp. With two independent edges <span class="math inline">12,34</span> of strength <span class="math inline">B</span>, the contrast <span class="math inline">(\sigma_1-\sigma_2)(\sigma_3-\sigma_4)</span> has variance <span class="math inline">4\gamma_B^2</span> and squared coefficient norm four. Connected graphs approach equality by weakening each edge slightly and adding a vanishing connecting bond.</p>
+<p id="para-88">Write <span class="math inline">\Delta</span> for differences between the two models. Integrating the covariance along their segment gives <span class="math display" data-at="0.7421" data-eq="6.3" data-page="14" id="eq:segment">\gamma_B^2\|\Delta J\|_2^2\le \Delta J\cdot\Delta\rho,\qquad
+ \|\Delta p\|_1\le\sqrt{\Delta J\cdot\Delta\rho}
+                  \le\gamma_B^{-1}\|\Delta\rho\|_2 .</span> For the middle bound, differentiate each probability along the segment. The sum of absolute derivatives is the mean absolute deviation of <span class="math inline">\Delta J\cdot X</span>, bounded by its standard deviation. Cauchy–Schwarz in the segment parameter proves the inequality.</p>
+<h3 data-at="0.8461" data-num="6.2" data-page="14" id="transferring-correlation-separation-to-first-zeros">Transferring correlation separation to first zeros</h3>
+<p id="para-89">Fix a pair and abbreviate <span class="math inline">T_{ij}(J)</span> by <span class="math inline">T</span>. Put <span class="math inline">x=T/(2+\epsilon)</span>. Since <span class="math inline">\lambda^{ij}</span> has total mass one, cosine positivity gives <span class="math inline">T\ge\pi/2</span>. Comparing with the direction supported at <span class="math inline">i</span> only, at its same rate, gives <span class="math inline">x\le\pi/2</span> by Lemma <a href="#lem:angle">2.1</a>. For <span class="math inline">\epsilon\le1</span> we have <span class="math inline">\pi/6\le x\le\pi/2</span>. At this angle the cosine for the full direction differs pointwise from <span class="math inline">\cos(x(\sigma_i+\sigma_j))</span> by at most <span class="math inline">\pi\epsilon/2</span>. The latter cosine has expectation <span class="math display" data-at="0.1399" data-eq="6.4" data-page="15" id="eq:pair">\cos^2 x-\rho_{ij}\sin^2 x .</span> At fixed <span class="math inline">T</span> the full expectation under the second law has magnitude at most <span class="math inline">|\Delta T_{ij}|</span>, since it vanishes at the second reading and its slope in the normalized variable is at most one. Subtracting the expectations at the <em>same</em> angle and using <span class="math inline">\sin^2 x\ge1/4</span> gives <span class="math display" data-at="0.2303" data-eq="6.5" data-page="15" id="eq:contam">|\Delta\rho_{ij}|
+       \le 4|\Delta T_{ij}|+2\pi\epsilon\|\Delta p\|_1 .</span> Taking Euclidean norms, the second term is at most <span class="math inline">\frac12\|\Delta\rho\|_2</span> under the first design condition, by <a href="#eq:segment">(6.3)</a>. This proves <a href="#eq:lipschitz">(6.2)</a>.</p>
+<p id="para-90">The same estimate separates unweighted graphs with a rate ratio linear in <span class="math inline">n</span> at fixed degree and temperature.</p>
+<div class="corollary statement" data-at="0.343" data-page="15" id="cor:gap">
+<p id="para-91"><strong>Corollary 6.3</strong>.  <em>For two distinct labeled graphs of maximum degree <span class="math inline">\Delta_0</span> and common coupling <span class="math inline">K&gt;0</span>, let <span class="math inline">B=K\Delta_0</span>. If <span class="math inline">\epsilon\le\min(1,K\gamma_B^2/(8\pi))</span>, then some pair with differing adjacency satisfies <span class="math display">|\Delta T_{ij}|\ge K\gamma_B^2/8 .</span></em></p>
+</div>
+<div class="proof" id="para-92">
+<p id="para-93"><em>Proof.</em> With <span class="math inline">l</span> differing edges the first inequality in <a href="#eq:segment">(6.3)</a> yields <span class="math inline">lK^2\gamma_B^2\le lK\max_{ij:\Delta J_{ij}\ne0}|\Delta\rho_{ij}|</span>. Apply <a href="#eq:contam">(6.5)</a> to a maximizing pair and use <span class="math inline">\|\Delta p\|_1\le2</span>. ◻</p>
+</div>
+<h3 data-at="0.4817" data-num="6.3" data-page="15" id="choosing-the-rates-without-a-width-bound">Choosing the rates without a width bound</h3>
+<p id="para-94">For any two finite models, <span class="math display" data-at="0.5398" data-eq="6.6" data-page="15" id="eq:separation">\|\Delta p\|_1\le C_m\|\Delta\rho\|_2,\qquad
+ C_m=\sqrt m(m+1)^{(m+1)/2}.</span> Indeed the sign of the likelihood difference is the sign of an affine function of <span class="math inline">X</span>, by taking log likelihood ratios. Assign ties to the positive side by a tiny intercept shift, and scale to obtain a unit margin on the finite cube. The feasible polyhedron of intercepts <span class="math inline">b</span> and slopes <span class="math inline">c</span>, with constraints <span class="math inline">\pm(b+c\cdot X)\ge1</span> using those signs, contains no line because <span class="math inline">1,X_{ij}</span> are linearly independent. It therefore has a vertex: starting at any feasible point, move in a direction annihilating its tight rows until another independent row becomes tight, choosing a sign that is bounded. Repeat until the tight rows span. Cramer’s rule at <span class="math inline">m+1</span> independent tight rows and Hadamard’s inequality give <span class="math inline">\|c\|_2\le C_m</span>, since the denominator is a nonzero integer and all entries in each numerator determinant are signs. Multiplying by <span class="math inline">\Delta p</span> and summing gives <span class="math inline">\|\Delta p\|_1\le c\cdot\Delta\rho</span>. Using <a href="#eq:separation">(6.6)</a> in <a href="#eq:contam">(6.5)</a> proves the second design claim. This may require very large rate ratios. For data corrupted by Euclidean error at most <span class="math inline">\eta</span>, a fit on the admissible class with residual at most <span class="math inline">\eta</span> has coupling error at most <span class="math inline">16\gamma_B^{-2}\eta</span> by the triangle inequality. This estimate does not require the fit to be unique and gives no bound on its computational cost.</p>
+<p id="para-95">On the open set of strictly positive couplings the <span class="math inline">m</span> readings are continuous by Lemma <a href="#lem:angle">2.1</a> and simplicity. Fewer than <span class="math inline">m</span> continuous real readings cannot be injective there: padding their vector by zeros contradicts invariance of domain in <span class="math inline">\mathbb R^m</span>. This dimension argument concerns a continuously varying interaction matrix, not the finite set of unweighted graphs at known <span class="math inline">K</span>.</p>
+<h3 data-at="0.0918" data-num="6.4" data-page="16" id="all-directions-can-be-exponentially-insensitive">All directions can be exponentially insensitive</h3>
+<p id="para-96">For <span class="math inline">B\ge3</span> take the following four-spin family indexed by <span class="math inline">0\le u\le1/2</span>: <span class="math display">J_{12}=J_{34}=B-1,\qquad J_{13}=J_{24}=u,\qquad
+ J_{14}=J_{23}=1-u .</span> The endpoint graphs are nonisomorphic, have width <span class="math inline">B</span> and differ by one in Euclidean norm. The derivative of the exponent is <span class="math inline">D=(\sigma_1-\sigma_2)(\sigma_3-\sigma_4)</span>, supported only where both strong pairs disagree internally. The two aligned states have exponent <span class="math inline">2B</span>, the two with aligned but opposed pairs have <span class="math inline">2B-4</span>, those with one broken pair have zero, and those with two broken pairs have at most <span class="math inline">-2B+4</span>. The last event therefore has probability at most <span class="math inline">2\mathrm e^{4-4B}</span> and <span class="math display">\|\partial_u p_J\|_1\le 2\mathbb E_J|D|\le16\mathrm e^{4-4B}.</span> The aligned states together have probability greater than <span class="math inline">0.96</span>. For every normalized nonnegative direction their cosine contribution is their mass times <span class="math inline">\cos t</span>. The whole expectation is positive before <span class="math inline">\pi/2</span>, negative at <span class="math inline">1.8</span>, and has derivative at most <span class="math inline">-0.96\sin(1.8)+0.04&lt;-0.89</span> in between. Implicit differentiation bounds the first-zero change by <span class="math inline">O(\mathrm e^{-4B})</span> uniformly over all these directions. This proves the final claim of Theorem <a href="#th:stable">6.1</a>.</p>
+<h2 data-at="0.4177" data-num="7" data-page="16" id="what-the-measurements-leave-open">What the measurements leave open</h2>
+<p id="para-97">At activity <span class="math inline">1/2</span>, on a known set of <span class="math inline">n</span> vertices, the one-site and two-site lists use the same field rates and the same observable. The change is from <span class="math inline">n</span> separate sweeps to <span class="math inline">\binom n2</span> pair sweeps. Repeating the first experiment with every possible rate and at all temperatures still fails on the families in Theorem <a href="#th:exp">1.3</a>. The result concerns the simultaneous support of the <em>change</em> to a uniform field. A fully patterned field can convey different information in a single sweep.</p>
+<p id="para-98">Three questions remain. First, does the ratio <span class="math inline">1+\sqrt2</span> identify every connected ferromagnet from pairs for arbitrary real activities? The proof for algebraic activities uses that the resultant has algebraic coefficients. Second, what precision is needed at this fixed ratio even on unweighted graphs of bounded degree? The stable design in Section <a href="#sec:stable">6</a> increases the ratio with <span class="math inline">n</span>. Third, can one-site ambiguity remain exponential in cubic expanders of growing girth? The seven-port module has bounded size and introduces short cycles.</p>
+<h2 data-at="0.0918" data-num="A" data-page="17" id="sec:checks">Finite verification</h2>
+<ul>
+<li><p id="para-99"><code>census.cpp</code> generates all simple graphs through order eight as in Section <a href="#sec:eight">3</a>, writes the connected representatives in graph6 format and reports Table <a href="#tab:pairs">3</a> (<code>pairs.tsv</code>). It compares complete integer arrays.</p></li>
+<li><p id="para-100"><code>temperature.py</code> reads these representatives. It uses integer pseudo-remainders with positive scaling for the Sturm chains. An empty coefficient vector denotes the identically zero polynomial. The search keeps an exact common root constraint throughout each partial label assignment.</p></li>
+<li><p id="para-101"><code>rotor.py</code> constructs the module from <a href="#eq:rotor">(4.1)</a>, checks port permutations, all 128 binary boundary masks and the unit-capacity flows of Lemma <a href="#lem:local">4.2</a>. It also checks one finite assembly and the generator lines at <span class="math inline">p=5</span>. The infinite family uses the expansion argument of Section <a href="#sec:host">5</a>.</p></li>
+<li><p id="para-102"><code>observations.py</code> checks the displayed graph pair, the rational sign bounds and the pair-polynomial identities. <code>conditioning.py</code> checks the covariance bound and compares first-zero data on finite systems. Numerical checks do not enter the inversion or stability proofs.</p></li>
+</ul>
+<div data-at="0.3378" data-page="17" id="tab:pairs">
+<div class="data-table"><table>
+<caption>Table 3. The twenty pairs at order eight in graph6 notation. The map lists the images of vertices <span class="math inline">0,\ldots,7</span> of the first graph in the second, and <span class="math inline">m</span> counts all matching label maps. The next two columns give diameters and vertex connectivities. The last column is the maximum absolute difference between the sorted correlation vectors at <span class="math inline">q=1/2</span>, used in Corollary <a href="#cor:unlabelled">3.1</a>.</caption>
+<thead>
+<tr>
+<th style="text-align: left;">First</th>
+<th style="text-align: left;">Second</th>
+<th style="text-align: center;">Map</th>
+<th style="text-align: right;"><span class="math inline">m</span></th>
+<th style="text-align: center;">Diam.</th>
+<th style="text-align: center;"><span class="math inline">\kappa</span></th>
+<th style="text-align: center;">Gap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>G@vfns</code></td>
+<td style="text-align: left;"><code>GKNNns</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">96</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">4,4</span></td>
+<td style="text-align: center;"><span class="math inline">72/4055</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GBfbv[</code></td>
+<td style="text-align: left;"><code>GHfRv[</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">36/1775</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GAYt~s</code></td>
+<td style="text-align: left;"><code>GB`l~s</code></td>
+<td style="text-align: center;"><code>01243567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">28/1825</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G_lrls</code></td>
+<td style="text-align: left;"><code>G`djls</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">36/1015</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G@ZTu{</code></td>
+<td style="text-align: left;"><code>GCXtu{</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">28/1035</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GHQ[~s</code></td>
+<td style="text-align: left;"><code>GH`[~s</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">9/520</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GKCm~[</code></td>
+<td style="text-align: left;"><code>G`Cm~[</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: center;"><span class="math inline">3,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,2</span></td>
+<td style="text-align: center;"><span class="math inline">14/535</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GB`l]s</code></td>
+<td style="text-align: left;"><code>GBJM\s</code></td>
+<td style="text-align: center;"><code>02134567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">3/100</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GAgun[</code></td>
+<td style="text-align: left;"><code>G_Kun[</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;"><span class="math inline">3,2</span></td>
+<td style="text-align: center;"><span class="math inline">3,2</span></td>
+<td style="text-align: center;"><span class="math inline">6/205</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G`Cm^c</code></td>
+<td style="text-align: left;"><code>G@YUnS</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">96</td>
+<td style="text-align: center;"><span class="math inline">2,3</span></td>
+<td style="text-align: center;"><span class="math inline">2,3</span></td>
+<td style="text-align: center;"><span class="math inline">1/20</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G?\tlo</code></td>
+<td style="text-align: left;"><code>G@Ujlo</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">96</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">504/12905</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>GADl\o</code></td>
+<td style="text-align: left;"><code>GAHk|o</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">24/865</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G?Ublo</code></td>
+<td style="text-align: left;"><code>G@QJlo</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">2,2</span></td>
+<td style="text-align: center;"><span class="math inline">14/265</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G@HZsw</code></td>
+<td style="text-align: left;"><code>G@LZSk</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">12/305</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G@SZLK</code></td>
+<td style="text-align: left;"><code>G@SrK[</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">6/185</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G@_ZZg</code></td>
+<td style="text-align: left;"><code>G@_qzW</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;"><span class="math inline">3,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">9/280</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G?L\Bc</code></td>
+<td style="text-align: left;"><code>G@LKJc</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;"><span class="math inline">4,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">6/115</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G?Kq|W</code></td>
+<td style="text-align: left;"><code>G?KylS</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">16</td>
+<td style="text-align: center;"><span class="math inline">4,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">4/65</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G?LPlS</code></td>
+<td style="text-align: left;"><code>G?LPtK</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="math inline">4,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">1/20</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>G@Ci\_</code></td>
+<td style="text-align: left;"><code>G?KydC</code></td>
+<td style="text-align: center;"><code>01234567</code></td>
+<td style="text-align: right;">96</td>
+<td style="text-align: center;"><span class="math inline">5,3</span></td>
+<td style="text-align: center;"><span class="math inline">1,1</span></td>
+<td style="text-align: center;"><span class="math inline">2/25</span></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h4 id="preparation.">Preparation.</h4>
+<p id="para-103">AI tools assisted with proof development, verification code, figures and manuscript preparation.</p>
+<h2 class="unnumbered" id="references">References</h2>
+<p class="bib" data-at="0.1163" data-page="18" id="cite.AM"><strong>[1]</strong> D. Andrén and K. Markström. The bivariate Ising polynomial of a graph. <em>Discrete Applied Mathematics</em> <strong>157</strong> (2009), 2515–2524. <a href="https://doi.org/10.1016/j.dam.2009.02.021" rel="noopener" target="_blank">doi:10.1016/j.dam.2009.02.021</a>.</p>
+<p class="bib" data-at="0.1572" data-page="18" id="cite.Baker"><strong>[2]</strong> A. Baker. <em>Transcendental Number Theory</em>. Cambridge University Press, Cambridge, 1975.</p>
+<p class="bib" data-at="0.1799" data-page="18" id="cite.BG"><strong>[3]</strong> J. Bourgain and A. Gamburd. Uniform expansion bounds for Cayley graphs of <span class="math inline">\mathrm{SL}_2(F_p)</span>. <em>Annals of Mathematics</em> <strong>167</strong> (2008), 625–642. <a href="https://doi.org/10.4007/annals.2008.167.625" rel="noopener" target="_blank">doi:10.4007/annals.2008.167.625</a>.</p>
+<p class="bib" data-at="0.2176" data-page="18" id="cite.Bresler"><strong>[4]</strong> G. Bresler. Efficiently learning Ising models on arbitrary graphs. <a href="https://arxiv.org/abs/1411.6156" rel="noopener" target="_blank">arXiv:1411.6156</a> (2014).</p>
+<p class="bib" data-at="0.2403" data-page="18" id="cite.Chang"><strong>[5]</strong> Y. Chang. Littlewood–Offord problems for Ising models. <a href="https://arxiv.org/abs/2408.05720" rel="noopener" target="_blank">arXiv:2408.05720</a> (2024).</p>
+<p class="bib" data-at="0.2629" data-page="18" id="cite.GZMH"><strong>[6]</strong> Z. Gonzalez Izquierdo, R. Zhou, K. Markström and I. Hen. Discriminating non-isomorphic graphs with an experimental quantum annealer. <a href="https://arxiv.org/abs/2005.01241" rel="noopener" target="_blank">arXiv:2005.01241</a> (2020).</p>
+<p class="bib" data-at="0.3006" data-page="18" id="cite.Law"><strong>[7]</strong> H. Law. <a href="https://ora.ox.ac.uk/objects/uuid:54190b51-cd9d-489e-a79e-82ecdf15b4c5" rel="noopener" target="_blank"><em>Trees and graphs: congestion, polynomials and reconstruction</em></a>. DPhil thesis, University of Oxford, 2011.</p>
+<p class="bib" data-at="0.3377" data-page="18" id="cite.LY"><strong>[8]</strong> T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. <em>Physical Review</em> <strong>87</strong> (1952), 410–419. <a href="https://doi.org/10.1103/PhysRev.87.410" rel="noopener" target="_blank">doi:10.1103/PhysRev.87.410</a>.</p>
+<p class="bib" data-at="0.3761" data-page="18" id="cite.Mark"><strong>[9]</strong> K. Markström. From the Ising and Potts models to the general graph homomorphism polynomial. <a href="https://arxiv.org/abs/1401.6335" rel="noopener" target="_blank">arXiv:1401.6335</a> (2014).</p>
+<p class="bib" data-at="0.4138" data-page="18" id="cite.Vinci"><strong>[10]</strong> W. Vinci, K. Markström, S. Boixo, A. Roy, F. M. Spedalieri, P. A. Warburton and S. Severini. Hearing the shape of the Ising model with a programmable superconducting-flux annealer. <em>Scientific Reports</em> <strong>4</strong> (2014), 5703. <a href="https://doi.org/10.1038/srep05703" rel="noopener" target="_blank">doi:10.1038/srep05703</a>.</p>
+<p class="bib" data-at="0.4667" data-page="18" id="cite.WJ"><strong>[11]</strong> M. J. Wainwright and M. I. Jordan. Graphical models, exponential families, and variational inference. <em>Foundations and Trends in Machine Learning</em> <strong>1</strong> (2008), 1–305. <a href="https://doi.org/10.1561/2200000001" rel="noopener" target="_blank">doi:10.1561/2200000001</a>.</p>
+<p class="bib" data-at="0.5044" data-page="18" id="cite.Wat"><strong>[12]</strong> Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. <a href="https://arxiv.org/abs/2612.02542v1" rel="noopener" target="_blank">arXiv:2612.02542v1</a> (2026).</p>

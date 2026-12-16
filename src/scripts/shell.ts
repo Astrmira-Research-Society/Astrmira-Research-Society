@@ -101,7 +101,7 @@ if (returnLink && document.referrer) {
   const from = new URL(document.referrer);
   if (from.origin === location.origin && from.pathname === returnLink.pathname) {
     const target = new URL(returnLink.href);
-    for (const key of ['q', 'field', 'book']) {
+    for (const key of ['q','field','book','topic','author','month','sort','full','view','page']) {
       const value = from.searchParams.get(key);
       if (value) target.searchParams.set(key, value);
     }

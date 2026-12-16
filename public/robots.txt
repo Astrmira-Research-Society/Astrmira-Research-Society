@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://astrmira.org/sitemap-index.xml
+Sitemap: https://astrmira.org/sitemap-papers.xml

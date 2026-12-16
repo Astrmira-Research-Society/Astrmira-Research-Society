@@ -1,0 +1,26 @@
+---
+import Site from '../../../../layouts/Site.astro';
+import Works from '../../../../components/Works.astro';
+import Link from '../../../../components/Link.astro';
+import words from '../../../../i18n/reader.json';
+import {introductions} from '../../../../data/introductions';
+import {languagePaths,url, type Language,text} from '../../../../data/site';
+import {papers,topics,categories,type Topic} from '../../../../data/research';
+export function getStaticPaths(){
+ return languagePaths().flatMap(({params,props})=>categories.map(topic=>({params:{...params,topic},props:{...props,topic}})));
+}
+interface Props {lang:Language;topic:Topic}
+const {lang,topic}=Astro.props,u=words[lang],title=topics[topic][lang==='zh'?1:2];
+const group=papers.filter(p=>p.topic===topic);
+const bylines=Array.from(new Set(group.flatMap(p=>p.authors.map(a=>a.name))));
+---
+<Site lang={lang} title={title} section="research" slug={'topics/'+topic} description={group.map(p=>p.original).slice(0,2).join(' · ')}>
+  <article class="wrap inside detail">
+    <Link type="return" href={url(lang,'research/topics')}>{u.map}</Link>
+    <div class="split detail-body">
+      <aside><div class="detail-plate"><img src={'/figures/'+group[0].figure+'.svg?motion#play'} alt="" width="240" height="150"/></div></aside>
+      <div class="prose"><h1 dir="auto">{title}</h1><p class="authors" dir="ltr">{bylines.join(' · ')}</p><p dir="auto">{introductions[topic][lang==='zh'?0:1]}</p></div>
+    </div>
+    <section class="split profile-research"><div class="side"><h2>{text(lang).members.works}</h2><Link href={url(lang,'research')+'?topic='+topic}>{u.shelf}</Link></div><Works lang={lang} papers={group}/></section>
+  </article>
+</Site>

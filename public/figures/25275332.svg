@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
+.glint { color:var(--metal) }
+.trace { color:var(--engrave) }
+:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
+@media(prefers-color-scheme:dark){
+  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
+}
+:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+@media(prefers-reduced-motion:no-preference){
+  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
+    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
+    transform-origin:120px 75px
+  }
+  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
+  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
+  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
+  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
+  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
+  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
+  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
+  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
+  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
+  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
+  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
+  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
+  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+}
+@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
+@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
+@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
+@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
+@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
+@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
+@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
+@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
+@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
+@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
+@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
+]]></style>
+<g id="cover"/><g id="play"/><g id="preview"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M37.00 75.00L86.00 75.00" class="glint" stroke-width="1.6" opacity="0.91" pathLength="1"/>
+<path d="M86.00 75.00L117.68 59.46" class="trace" stroke-width="1.35" opacity="0.75" pathLength="1"/>
+<path d="M117.68 59.46L133.23 39.38" class="trace" stroke-width="1.1" opacity="0.5900000000000001" pathLength="1"/>
+<path d="M133.23 39.38L136.91 21.46" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M136.91 21.46L133.61 8.72" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="133.61" cy="8.72" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M136.91 21.46L144.91 11.00" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="144.91" cy="11.00" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M133.23 39.38L149.60 31.23" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M149.60 31.23L157.60 20.77" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="157.60" cy="20.77" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M149.60 31.23L162.76 31.07" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="162.76" cy="31.07" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M117.68 59.46L143.08 59.31" class="trace" stroke-width="1.1" opacity="0.5900000000000001" pathLength="1"/>
+<path d="M143.08 59.31L159.45 51.16" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M159.45 51.16L167.45 40.70" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="167.45" cy="40.70" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M159.45 51.16L172.62 51.00" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="172.62" cy="51.00" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M143.08 59.31L159.59 67.17" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M159.59 67.17L172.76 67.01" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="172.76" cy="67.01" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M159.59 67.17L167.84 77.43" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="167.84" cy="77.43" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M86.00 75.00L117.77 90.35" class="trace" stroke-width="1.35" opacity="0.75" pathLength="1"/>
+<path d="M117.77 90.35L143.17 90.19" class="trace" stroke-width="1.1" opacity="0.5900000000000001" pathLength="1"/>
+<path d="M143.17 90.19L159.54 82.04" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M159.54 82.04L167.54 71.58" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="167.54" cy="71.58" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M159.54 82.04L172.71 81.88" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="172.71" cy="81.88" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M143.17 90.19L159.68 98.05" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M159.68 98.05L172.85 97.89" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="172.85" cy="97.89" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M159.68 98.05L167.93 108.32" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="167.93" cy="108.32" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M117.77 90.35L133.56 110.24" class="trace" stroke-width="1.1" opacity="0.5900000000000001" pathLength="1"/>
+<path d="M133.56 110.24L150.07 118.10" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M150.07 118.10L163.24 117.94" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="163.24" cy="117.94" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M150.07 118.10L158.32 128.37" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="158.32" cy="128.37" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M133.56 110.24L137.56 128.09" class="trace" stroke-width="0.85" opacity="0.43000000000000005" pathLength="1"/>
+<path d="M137.56 128.09L145.81 138.35" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="145.81" cy="138.35" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<path d="M137.56 128.09L134.57 140.91" class="trace" stroke-width="0.6" opacity="0.27" pathLength="1"/>
+<circle cx="134.57" cy="140.91" r="1.5" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+</g>
+</svg>

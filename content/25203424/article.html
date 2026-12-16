@@ -1,0 +1,660 @@
+<figure data-at="0.494" data-latex-placement="h" data-page="1" id="fig:count"><img alt="Figure 1" loading="lazy" src="/papers/25203424/figure-1.png" width="1547" height="516"/><figcaption>Figure 1. <strong>One acquisition at four sampling intervals.</strong> At each center read the past and future outwards. The two arms of a locally straight path have opposite slopes. The right panel gives lower confidence counts after allowing a common sinusoidal drive. Keeping fewer samples changes the test’s resolving power.</figcaption></figure>
+<p id="para-2">An observer who can see which way a particle is moving can predict its next displacement and its preceding displacement. Under reversal the two predictions exchange roles. A single hidden velocity can account for a difference along one direction in a large collection of such predictions. Our question is how many independent differences the data require.</p>
+<p id="para-3">The challenge is statistical. Every candidate model can hide its velocities in a different subspace. A direction chosen for its striking behavior in the observed record may be quite ordinary once the search is taken into account. We use the fraction of directions showing the effect to pay for that search.</p>
+<h2 data-at="0.0808" data-num="1" data-page="2" id="sec:question">A question about the generator of a record</h2>
+<p id="para-4">Consider two different tasks. One is to guess which way a recording was played. The other is to infer how many variables in a model of the recording must reverse sign when it is played backwards. The first task can be impossible while the answer to the second is arbitrarily large. We show this with an exactly solvable scalar example, then treat the finite-sample inference problem for noisy vector observations.</p>
+<h3 data-at="0.2097" data-num="1.1" data-page="2" id="statistical-experiment">Statistical experiment</h3>
+<p id="para-5">Observe <span class="math inline">Y_i\in\mathbb R^p</span> at <span class="math inline">N</span> regularly spaced times <span class="math inline">i\Delta</span>. The baseline model is <span class="math display" data-at="0.265" data-eq="1.1" data-page="2" id="eq:read">Y_i=C Z_i+\xi_i+f_i,\qquad CJ=C,\qquad
+        J=J^\top=J^{-1},\qquad
+        q=\mathop{\mathrm{rank}}\mathcal P_{\mathrm o},\quad \mathcal P_{\mathrm o}=(I-J)/2 .</span> The state <span class="math inline">Z</span> is a real finite-dimensional stationary linear Gaussian Markov process, centered and whitened on its support. It may be given at the sampling times or continuously and then sampled. Its one-time covariance is <span class="math inline">I</span>. The orthogonal involution <span class="math inline">J</span> leaves the even space fixed and negates the odd space. We call its <span class="math inline">q</span> odd directions hidden velocities. They may be linear combinations of many state coordinates. The even dimension is unrestricted. The independent Gaussian read noise <span class="math inline">\xi</span> is white in time with arbitrary cross-channel covariance. The additive mean <span class="math inline">f</span> is deterministic, or conditioned upon independently of the centered model.</p>
+<p id="para-6">At equilibrium the state process has the law of <span class="math inline">JZ_{-i}</span>. More generally write <span class="math inline">\sigma</span> for the relative entropy rate between the forward and parity-reversed state paths. Over a time interval of length <span class="math inline">\tau</span>, their Kullback–Leibler divergence is <span class="math inline">\tau\sigma</span> in nats. On a discrete mesh this follows by the Markov chain rule and invariance of the marginal. In continuous time, apply the same argument to refining dyadic meshes and use convergence of relative entropy on the increasing path sigma fields. Equivalently one may add the entropies on adjacent intervals conditional on their common state. Reversal is an involution so the reverse divergence has the same value. We permit infinite rates. In continuous time the charge includes all intervening motion.</p>
+<p id="para-7">We seek a lower confidence count <span class="math inline">\widehat q</span> such that for <em>every</em> equilibrium model in the specified class, <span class="math inline">\Pr(\widehat q&gt;q)\le\delta</span>. Away from equilibrium we seek a curve <span class="math inline">\widehat\sigma(q_0)</span> that, with probability at least <span class="math inline">1-\delta</span>, lies below the true rate for all <span class="math inline">q_0\ge q</span>. The model determines the dimension and the rate. No distribution over possible models is used.</p>
+<h3 data-at="0.6243" data-num="1.2" data-page="2" id="a-population-identity-and-its-statistical-obstacle">A population identity and its statistical obstacle</h3>
+<div id="ars-reading" data-plate="reader"><div id="para-8"><div class="ar-textrow">
+        <section class="ar-copy">
+          <p>Fix a radius <button type="button" class="ar-symbol" data-term="T"><span class="math inline">T</span></button> measured in sampling steps and a real linear map from <span class="math inline">T+1</span> multichannel readings to <span class="math inline">\mathbb{R}^d</span>. Apply the map to the two lists</p>
+          <div class="ar-lists ar-math">
+            <span class="ar-list ar-lhs"><span class="math inline">(Y_i, Y_{i-1}, \ldots, Y_{i-T}),</span></span>
+            <span class="ar-list ar-rhs"><span class="math inline">(Y_i, Y_{i+1}, \ldots, Y_{i+T})</span></span>
+          </div>
+          <p>to obtain <button type="button" class="ar-symbol arm-left" data-term="U"><span class="math inline">U_i</span></button>, <button type="button" class="ar-symbol arm-right" data-term="V"><span class="math inline">V_i</span></button>. The same coefficients are used on each arm.</p>
+        </section>
+        <aside class="ar-note" aria-live="polite">
+          <div class="ar-note-rule"><svg viewBox="0 0 30 30" fill="currentColor" aria-hidden="true"><path d="M15 0 16.4 12.5 24 6 17.5 13.6 30 15 17.5 16.4 24 24 16.4 17.5 15 30 13.6 17.5 6 24 12.5 16.4 0 15 12.5 13.6 6 6 13.6 12.5Z"/></svg></div>
+          <div class="ar-definition">
+            <h3><span class="ar-var ar-math"><i>T</i></span><span class="ar-term">Sampling radius</span></h3>
+            <p class="ar-explain">The number of steps on either side of the observation at <i>i</i>.</p>
+          </div>
+        </aside>
+      </div>
+      <figure class="ar-plate" id="trajectory" aria-label="Time reversal of a single illustrative trajectory">
+        <div class="ar-instrument">
+          <canvas class="ar-paper" aria-hidden="true"></canvas>
+          <div class="ar-drag">
+            <input class="ar-range" type="range" min="3" max="14" step="1" value="11" aria-label="Sampling radius, in steps">
+          </div>
+          <div class="ar-pole ar-begin" aria-hidden="true"><i>i</i> − <i>T</i></div>
+          <div class="ar-pole ar-end" aria-hidden="true"><i>i</i> + <i>T</i></div>
+          <div class="ar-pole ar-center" aria-hidden="true"><i>i</i></div>
+        </div>
+        <figcaption>
+          <span class="ar-fig-title"><em>Illustration</em><span>Two arms of a trajectory</span></span>
+          <div class="ar-fig-actions">
+            <span class="ar-lag ar-math"><i>T</i> = <output>11</output></span>
+            <button type="button" class="ar-reverse" aria-pressed="false">
+              <svg fill="none" stroke="currentColor" stroke-width="1.45" viewBox="0 0 24 24" stroke-linejoin="round" stroke-linecap="round"><path d="M2.5 10A9.7 9.7 0 0 1 19 5.2L21 8 M21 3V8H16 M21.5 14A9.7 9.7 0 0 1 5 18.8L3 16 M3 21V16H8"/></svg>
+              <span>Reverse time</span>
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+      <div class="ar-textrow ar-second">
+        <section class="ar-copy">
+          <p>For example the first outward increments are <span class="math inline">Y_{i-1}-Y_i</span> and <span class="math inline">Y_{i+1}-Y_i</span>. Use <span class="math inline">n=N-2T</span> valid centers. Define the half-sum <span class="ar-lock"><button type="button" class="ar-symbol" data-term="S"><span class="math inline">S_i</span></button> <span class="math inline">{}=(U_i+V_i)/2</span></span> and half-difference <span class="ar-lock"><button type="button" class="ar-symbol" data-term="D"><span class="math inline">D_i</span></button> <span class="math inline">{}=(U_i-V_i)/2</span></span>.</p>
+          <p class="ar-cont">For any column sequence <span class="math inline">A_i</span> put <span class="math inline">[A]=n^{-1}\sum_i A_i A_i^\top</span>. We test the sign of</p>
+          <div class="ar-equation" id="eq:matrix" data-eq="1.2" data-page="2" data-at="0.8082">
+            <div class="ar-original-equation"><span class="ar-f1"><button type="button" class="ar-symbol" data-term="M"><span class="math inline">M_c</span></button> <span class="math inline">{}=(1+c)[S]-(1-c)[D]</span></span>
+              <div class="ar-f2"><span><span class="math inline">{}=\dfrac1n\sum_i\!\Big(\operatorname{sym}(U_iV_i^\top)</span></span><span><span class="math inline">{}+\dfrac c2(U_iU_i^\top + V_iV_i^\top)\Big),\qquad 0&lt;c&lt;1,</span></span></div>
+            </div>
+            <button type="button" class="ar-eqid" data-original="eq:matrix" aria-label="Compare equation 1.2 with the original page">(1.2)</button>
+          </div>
+          <p>where <span class="math inline">\operatorname{sym}H=(H+H^\top)/2</span>. This statistic is unchanged by reversing the whole series with all its valid centers.</p>
+        </section>
+        <aside class="ar-result">
+          <div class="ar-rule"></div>
+          <div class="ar-example">
+            <div class="ar-label">At the center<span class="ar-orientation" aria-live="polite">Forward</span></div>
+            <div class="ar-balance">
+              <div><span class="ar-math"><i>S</i><sub>i</sub></span><div class="ar-axis"><i></i></div><output>0.00</output></div>
+              <div><span class="ar-math"><i>D</i><sub>i</sub></span><div class="ar-axis"><i></i></div><output>0.00</output></div>
+            </div>
+            <p>Sample increments at lag <i>T</i></p>
+          </div>
+          <div class="ar-bottom-def" hidden aria-live="polite"></div>
+        </aside>
+      </div>
+    </div></div>
+<p id="para-9">At equilibrium without a drive, absorb <span class="math inline">\xi_i</span> into an independent even state at the observation times. Conditional on that augmented state, the arms are independent with conditional means <span class="math inline">A Z_i</span> and <span class="math inline">A J Z_i</span> in a suitable order. Their population cross moment is therefore <span class="math inline">A J A^\top</span>. Its negative index, the number of strictly negative eigenvalues, is at most <span class="math inline">q</span>. The empirical cross moment alone lacks this guarantee. It can have spurious negative eigenvalues from sampling variation, even for an all-even model. The term proportional to <span class="math inline">c</span> in <a href="#eq:matrix">(1.2)</a> is a penalty in observed units. One problem is to calibrate it when all consecutive windows overlap. Another is to exploit negative directions when most eigenvalues are positive.</p>
+<h3 data-at="0.1949" data-num="1.3" data-page="3" id="relation-to-earlier-work">Relation to earlier work</h3>
+<p id="para-10">The ambiguity of equilibrium inference from a scalar Gaussian observable is well documented <span class="citation" data-cites="linear netz"><a href="#cite.linear">[1]</a> <a href="#cite.netz">[2]</a></span>. Hidden-state entropy bounds also arise in finite Markov networks <span class="citation" data-cites="ehrich aznagulov dobrynin"><a href="#cite.ehrich">[3]</a> <a href="#cite.aznagulov">[4]</a> <a href="#cite.dobrynin">[5]</a></span>. Time-antisymmetric correlation functions can bound entropy production <span class="citation" data-cites="raux"><a href="#cite.raux">[6]</a></span>. Our basic statistic is time-symmetric. A positive rate bound here requires a specified restriction on the odd space.</p>
+<p id="para-11">The signature of a reciprocal realization counts internal states of different parities <span class="citation" data-cites="hughes"><a href="#cite.hughes">[7]</a></span>. Stochastic realization theory relates past and future through a state of predictors <span class="citation" data-cites="lindquist"><a href="#cite.lindquist">[8]</a></span>, and finite-sample identification can estimate a realization from a single output trajectory <span class="citation" data-cites="tsiamis"><a href="#cite.tsiamis">[9]</a></span>. Our target is a one-sided bound on a part of that state, allowing an arbitrary number of other states. We do not estimate a transition matrix. Our two companion manuscripts <span class="citation" data-cites="first second"><a href="#cite.first">[10]</a> <a href="#cite.second">[11]</a></span> take a joint distribution as input and study the optimal dimension and rate for fractional memory. Here even the covariance is unknown, the record length is finite and no shape of the spectrum is imposed.</p>
+<h2 data-at="0.4382" data-num="2" data-page="3" id="sec:equilibrium">A confidence count from the negative spectrum</h2>
+<p id="para-12">Let <span class="math inline">d_i^-,d_i^+</span> denote the contributions of <span class="math inline">f</span> to the arms. Suppose <span class="math inline">\dim\operatorname{span}\{d_i^--d_i^+\}\le r</span>. Fix the coordinates of the probe space in advance. For the ordered eigenvalues <span class="math inline">\lambda_1\le\cdots\le\lambda_d</span> of <span class="math inline">M_c</span> put <span class="math display" data-at="0.5338" data-eq="2.1" data-page="3" id="eq:angle">B_j=\frac18\prod_{\lambda_l&gt;0}
+ \left(1+\frac{\lambda_l}{|\lambda_j|\cos^2(\pi/16)}\right)^{-1/2}
+                    \qquad(\lambda_j&lt;0).</span> Set <span class="math inline">B_j=0</span> for <span class="math inline">j&gt;d</span> or <span class="math inline">\lambda_j\ge0</span>. If the whole matrix is negative definite, take <span class="math inline">B_j=1</span> for every <span class="math inline">j\le d</span>. Write <span class="math inline">[x]_+=\max(x,0)</span>.</p>
+<div class="theorem statement" data-at="0.6122" data-page="3" id="thm:count">
+<p id="para-13"><strong>Theorem 1</strong> (One-record count).  <em>For the equilibrium model <a href="#eq:read">(1.1)</a>, with a fixed probe map and <span class="math inline">0&lt;c&lt;1</span>, the statistic <span class="math display" data-at="0.6589" data-eq="2.2" data-page="3" id="eq:qhat">\widehat q=\left[\max\big(\{j:B_j&gt;\delta^{-1}(1-c^2)^{n/(2T)}\}
+                    \cup\{0\}\big)-r\right]_+</span> satisfies <span class="math inline">\Pr(\widehat q&gt;q)\le\delta</span>. One may maximize the counts over a finite or countable family of settings at the cost of summing their error allocations. A setting includes the probe coordinates and the threshold <span class="math inline">c</span>. The search for a negative subspace within those coordinates is already covered.</em></p>
+</div>
+<p id="para-14">In particular, for a fixed <span class="math inline">d</span>-dimensional space, take <span class="math inline">c=\sqrt{1-\delta^{2T/n}}</span>. Strict negative definiteness alone then gives the count <span class="math inline">d-r</span> with error at most <span class="math inline">\delta</span>. This endpoint uses the strict scalar test below, avoiding equality in <a href="#eq:qhat">(2.2)</a>. It is invariant under changes of basis. For partial counts a metric matters because it changes the fraction of the sphere in the negative cone.</p>
+<h3 data-at="0.8537" data-num="2.1" data-page="3" id="two-conditional-likelihoods">Two conditional likelihoods</h3>
+<p id="para-15">Fix the true model. There is a fixed space <span class="math inline">E</span> of dimension at least <span class="math inline">d-q-r</span> on which the two conditional means agree at every center. Indeed remove the range of <span class="math inline">A(I-J)</span> and the span of the deterministic differences. For any fixed <span class="math inline">v\in E</span> the two scalar conditional variances are equal to a constant <span class="math inline">w</span> by equilibrium and Gaussianity. Each prediction is conditional on the full hidden past up to the center in the forward experiment and on the full hidden future from the center in the backward experiment. The common mean is measurable in both. The proof may use hidden variables although the statistic does not.</p>
+<p id="para-16">If <span class="math inline">w=0</span>, the projected arms coincide. Otherwise write <span class="math inline">u_i,v_i</span> for the two readings divided by <span class="math inline">\sqrt w</span> and <span class="math inline">a_i</span> for their common normalized prediction. Conditional on the past, compare the true density of <span class="math inline">v_i</span> to a Gaussian with mean <span class="math inline">(1-c)a_i-cu_i</span> and variance <span class="math inline">1-c^2</span>. The log alternative-to-true density ratio is <span class="math display">\ell_i^+=-\tfrac12\log(1-c^2)
+ -\frac{(v_i+cu_i-(1-c)a_i)^2}{2(1-c^2)}
+ +\frac{(v_i-a_i)^2}{2}.</span> For <span class="math inline">\ell_i^-</span> exchange the arms. The linear terms in the unknown means cancel exactly. <span class="math display" data-at="0.321" data-eq="2.3" data-page="4" id="eq:scalar">\frac{\ell_i^++\ell_i^-}{2}
+ =-\tfrac12\log(1-c^2)
+   -\frac{c}{1-c^2}\left(u_i v_i+c\frac{u_i^2+v_i^2}{2}\right)
+   +\frac{c}{1+c}a_i^2 .</span> Within each residue class of centers modulo <span class="math inline">T</span>, one likelihood ratio is fully observed by the next center in that direction. Iterated conditional expectation makes each product have mean one. Apply Hölder to the <span class="math inline">2T</span> products to obtain <span class="math display">\mathbb E\exp\left\{T^{-1}\sum_i(\ell_i^++\ell_i^-)/2\right\}\le1 .</span> The product inside the expectation exceeds <span class="math inline">(1-c^2)^{-n/(2T)}</span> when <span class="math inline">v^\top M_c v&lt;0</span>. Thus <span class="math display" data-at="0.4993" data-eq="2.4" data-page="4" id="eq:scalarprob">\Pr\{v^\top M_c v&lt;0\}\le(1-c^2)^{n/(2T)} .</span> The argument uses the order in which each arm becomes available. It never treats nearby windows as independent.</p>
+<h4 id="sharpness-at-radius-one.">Sharpness at radius one.</h4>
+<p id="para-17">Take independent standard normal observations and read only the two neighbors of each center. The log probability in <a href="#eq:scalarprob">(2.4)</a>, divided by <span class="math inline">n</span>, tends to <span class="math inline">\tfrac12\log(1-c^2)</span>. For the lower bound choose <span class="math inline">c&lt;b&lt;1</span>, start with two independent standard normals and generate <span class="math inline">Y_{i+2}=-bY_i+\sqrt{1-b^2}\,\xi_i</span> with fresh independent standard normals. Under this alternative the even and odd subsequences are stationary ergodic autoregressions. The statistic tends to <span class="math inline">c-b&lt;0</span> and the alternative-to-null log likelihood per center tends to <span class="math inline">-\tfrac12\log(1-b^2)</span> by the Gaussian transition density. Restrict to their joint typical event and change back to the null measure. Let <span class="math inline">b\downarrow c</span> to obtain the exponent.</p>
+<h3 data-at="0.7315" data-num="2.2" data-page="4" id="charging-for-the-direction-search">Charging for the direction search</h3>
+<div class="lemma statement" data-at="0.7578" data-page="4" id="lem:angle">
+<p id="para-18"><strong>Lemma 2</strong> (Angular mass).  <em>On every subspace of dimension <span class="math inline">d-j+1</span>, the uniform fraction of unit vectors <span class="math inline">v</span> with <span class="math inline">v^\top M_c v&lt;0</span> is at least <span class="math inline">B_j</span>.</em></p>
+</div>
+<div class="proof" id="para-19">
+<p id="para-20"><em>Proof.</em> By min–max the ordered eigenvalues of the compression are at most <span class="math inline">\lambda_j,\ldots,\lambda_d</span>. Use an isotropic standard Gaussian to sample the direction. Drop all negative terms except the first. It suffices that <span class="math inline">|\lambda_j|U^2&gt;\sum_{\lambda_l&gt;0}\lambda_l V_l^2</span> for independent standard normals. Introduce another independent normal <span class="math inline">U'</span>. The angle of <span class="math inline">(U,U')</span> lies within <span class="math inline">\pi/16</span> of either horizontal ray with probability <span class="math inline">1/8</span>. There <span class="math inline">U^2\ge\cos^2(\pi/16)(U^2+U'^2)</span>. The independent squared radius has tail <span class="math inline">\exp(-x/2)</span>. Integrating over the <span class="math inline">V_l</span> gives <a href="#eq:angle">(2.1)</a>. The fully negative case is immediate. ◻</p>
+</div>
+<div class="proof" id="para-21">
+<p id="para-22"><em>Proof of Theorem <a href="#thm:count">1</a>.</em> If <span class="math inline">q+r&lt;d</span>, take <span class="math inline">j=q+r+1</span> and any fixed <span class="math inline">(d-j+1)</span>-dimensional subspace of <span class="math inline">E</span>. Integrating <a href="#eq:scalarprob">(2.4)</a> over its sphere bounds the expected fraction of negative directions. That fraction dominates <span class="math inline">B_j</span> pathwise. The <span class="math inline">B_l</span> decrease with <span class="math inline">l</span>, so overstatement requires <span class="math inline">B_j</span> above the threshold. Markov’s inequality suffices. The same proof conditionally on an independent mean path gives the unconditional result. When <span class="math inline">q+r\ge d</span> the statistic cannot overstate the count. ◻</p>
+</div>
+<h3 data-at="0.1917" data-num="2.3" data-page="5" id="sec:movie">Exact recovery in a reversible scalar movie</h3>
+<p id="para-23">Here is an example in which the observed direction of time contains no information at all, yet a finite record recovers every hidden velocity. For an integer <span class="math inline">m\ge1</span>, let <span class="math inline">L=2m+1</span> and <span class="math display">Y_i=\sum_{k=1}^m\{A_k\cos(2\pi ki/L)+B_k\sin(2\pi ki/L)\}</span> with independent standard normal amplitudes. This is the position sum of <span class="math inline">m</span> undamped rotating pairs, each with one odd coordinate. Indeed each pair evolves by planar rotation and its reflection across the position axis conjugates the rotation to its inverse. An independent white read noise is unnecessary here. The scalar process is stationary, reversible and periodic.</p>
+<p id="para-24">Take <span class="math inline">T=L-1</span> and probe <span class="math inline">k</span> with weights <span class="math inline">\sin(2\pi kj/L)</span> at outward lags <span class="math inline">1\le j&lt;L</span>. Sine orthogonality gives <span class="math inline">S_i=0</span> and, up to an overall sign, <span class="math display">D_{ik}=\tfrac L2\{B_k\cos(2\pi ki/L)-A_k\sin(2\pi ki/L)\}.</span> For <span class="math inline">n\ge m</span> the first <span class="math inline">m</span> rows have full rank almost surely. Their determinant is a nonzero polynomial in the amplitudes. Indeed the coefficient obtained by taking the positive exponential in each column is a Vandermonde determinant at distinct points, in the invertible complex amplitude coordinates. Thus <span class="math inline">M_c\prec0</span> for every <span class="math inline">c&lt;1</span>. With <span class="math inline">N=5m</span> samples the endpoint test returns <span class="math inline">m</span> almost surely for every fixed error level. Consequently no equilibrium realization of that law in <a href="#eq:read">(1.1)</a> with <span class="math inline">f=0</span> can have fewer odd coordinates. This is a statement about these probes and this example, with no assertion of a minimal sample size. It also explains why a mixing hypothesis would exclude a useful limiting case.</p>
+<h2 data-at="0.5841" data-num="3" data-page="5" id="sec:active">Three force channels and an unknown drive</h2>
+<h3 data-at="0.6176" data-num="3.1" data-page="5" id="what-was-fixed-before-signal-access">What was fixed before signal access</h3>
+<p id="para-25">We use the LUMICKS Pylake force-calibration deposit <span class="citation" data-cites="data"><a href="#cite.data">[12]</a></span>. The tutorial describes a sinusoidally driven stage near a surface <span class="citation" data-cites="tutorial"><a href="#cite.tutorial">[13]</a></span>. The file <code>near_surface_active_calibration.h5</code> contains three high-frequency force channels starting together at 78,125 Hz. Their lengths are 764,373, 779,349 and 785,001. We use the full common prefix, about 9.78 seconds, in stored channel units. No nanostage trace, fitted frequency, detector correction or manual segment selection enters the primary analysis.</p>
+<p id="para-26">The active-file plan was committed before inspecting its signal values, after inspecting its metadata and analyzing other files from the same collection. The source supplement includes that protocol and the panel output. This is a within-collection test on a previously unexamined file. All extensions in Sections <a href="#sec:instrument">5</a> and <a href="#sec:causal">6</a> were developed after signal access. We keep their error calculations separate from the original decision rule.</p>
+<p id="para-27">The primary model is <a href="#eq:read">(1.1)</a> with equilibrium centered dynamics, instantaneous even readout, white Gaussian read noise, and an additive deterministic mean <span class="math inline">f_i=f_0+A\cos(\omega i)+B\sin(\omega i)</span>. The frequency is common and unknown. Amplitude and phase may vary across channels. At lag <span class="math inline">j</span> the mean on the future arm minus that on the past is <span class="math display">2\sin(\omega j)\{-A\sin(\omega i)+B\cos(\omega i)\}.</span> Stacking lags and applying a common probe map gives difference rank at most <span class="math inline">\min(2,p)</span> on <span class="math inline">p</span> selected channels, also after decimation. We thus remove two directions for a single frequency on three channels. The assumption concerns an additive drive. A drive that changes the random covariance requires a different model.</p>
+<h3 data-at="0.3256" data-num="3.2" data-page="6" id="the-prespecified-scan">The prespecified scan</h3>
+<p id="para-28">Keep every <span class="math inline">k</span>th sample from the first for <span class="math inline">k=1,2,4,8</span>, using all seven nonempty channel subsets and radii <span class="math display">T\in\{1,2,3,4,5,6,8,10,12,16,20,24,32,48,64\}.</span> For each arm <span class="math inline">(x_0,\ldots,x_T)</span> use positions relative to <span class="math inline">x_0</span>, successive outward increments, or their successive differences (curvature). Omit the empty curvature vector at <span class="math inline">T=1</span>. The first two systems span the same space with different angular measures. For each choice use <span class="math inline">n=N_k-2T</span> centers and <span class="math display">x\in\{16,24,32,48,64,96,128,192,256,384,512,768,1024,1536,
+       2048,3072,4096\}.</span> The locked threshold is <span class="math display">b=1-2\sqrt{Tx/n},\qquad s=\sqrt{Tx/(2nb)},\qquad c=2s+s^2 .</span> Skip <span class="math inline">b\le0</span> or <span class="math inline">c\ge1</span>. Allocate <span class="math inline">\delta_0=.01/42840</span> per tuple, including unused slots and a second panel with jointly permuted rows. The test uses <span class="math inline">B_j&gt;2\mathrm{e}^{-x}/\delta_0</span>, taking one for the last index of a negative definite matrix. This earlier threshold is conservative under Theorem <a href="#thm:count">1</a> because <span class="math inline">(1-c^2)^{n/(2T)}\le\exp(-nc^2/(2T))\le\mathrm{e}^{-x}</span>. The permutation is a diagnostic only. Its slots remain in the denominator. A permuted time series need not obey the null.</p>
+<div data-at="0.0728" data-page="6" id="tab:active">
+<div class="data-table"><table>
+<caption>Table 1. <strong>Locked active-file results.</strong> Positive settings are counted out of 308 per stride, after drive adjustment and maximization over <span class="math inline">x</span>. Raw counts precede the drive allowance. Every permuted maximum was zero.</caption>
+<thead>
+<tr>
+<th style="text-align: right;">Stride</th>
+<th style="text-align: right;">Samples</th>
+<th style="text-align: right;">Positive settings</th>
+<th style="text-align: right;">Raw</th>
+<th style="text-align: right;">Adjusted</th>
+<th style="text-align: left;">Maximizing probe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">764,373</td>
+<td style="text-align: right;">274</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;"><strong>8</strong></td>
+<td style="text-align: left;"><span class="math inline">xyz</span>, increments, <span class="math inline">T=24</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">382,187</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"><strong>4</strong></td>
+<td style="text-align: left;"><span class="math inline">xyz</span>, curvature, <span class="math inline">T=12</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">191,094</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><strong>2</strong></td>
+<td style="text-align: left;"><span class="math inline">xyz</span>, increments, <span class="math inline">T=6</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">95,547</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: left;"><span class="math inline">z</span>, increments, <span class="math inline">T=1</span></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h3 data-at="0.6701" data-num="3.3" data-page="6" id="the-crossing-that-gives-eight">The crossing that gives eight</h3>
+<p id="para-29">At the original cadence the maximizing probe uses <span class="math inline">d=72</span> coordinates, <span class="math inline">n=764325</span> overlapping windows and <span class="math inline">x=384</span>. Here <span class="math inline">c=0.1835149160\ldots</span>. The tenth eigenvalue is about <span class="math inline">-6.20\times10^{-6}</span> in squared stored units. A separate calculation using direct windows, integer products and interval arithmetic gives <span class="math display">\lambda_{10}&lt;-5.18\times10^{-6},\qquad
+   \log B_{10}&gt;-197.42,\qquad
+   x+\log B_{10}+\log(\delta_0/2)&gt;170.62 .</span> The bounds are rounded outwards from the calculation in Appendix <a href="#sec:audit">C</a>. Subtracting the drive rank from ten gives a 99% simultaneous lower confidence count of <strong>eight</strong> for the specified equilibrium class.</p>
+<p id="para-30">The three positive maxima use the same physical radius, <span class="math inline">307.2\,\mu\mathrm s</span>. Their effective comparison lengths <span class="math inline">n/T</span> are also close. Yet their counts differ by a factor of four. Decimation changes which increments can be compared inside that radius. We return to this issue using exactly the same centers in Section <a href="#sec:instrument">5</a>.</p>
+<p id="para-31">A single high count can reflect features of the readout. In particular, smooth recording electronics can make a forward increment look like the negative of an outward past increment. The next question is quantitative. If a proposed model has fewer odd directions, how far from equilibrium must it be, and what happens if some of that smoothness is explicitly assigned to the instrument?</p>
+<h2 data-at="0.1777" data-num="4" data-page="7" id="sec:cost">A rate bound at every proposed dimension</h2>
+<p id="para-32">The equilibrium argument identifies many directions in which the two predictions must agree. Away from equilibrium we control their disagreement by the cost of a single state path. The control is simultaneous in the probe direction.</p>
+<h3 data-at="0.2846" data-num="4.1" data-page="7" id="observation-windows-and-assumptions">Observation windows and assumptions</h3>
+<p id="para-33">Allow each reading to be a linear combination of the even state in a symmetric window of half-width <span class="math inline">g\Delta</span>. The weights at opposite times agree, and may mix channels. On both arms use readings at distances <span class="math inline">g,\ldots,T</span> from the center. Put <span class="math display" data-at="0.3721" data-eq="4.1" data-page="7" id="eq:times">R=T+g,\qquad \tau=R\Delta .</span> The signal on each arm uses a hidden path of length at most <span class="math inline">\tau</span>, on its own side of the center. At <span class="math inline">g=0</span> use instantaneous observation with white noise as before. At <span class="math inline">g&gt;0</span> permit an additive stationary Gaussian noise independent of the signal, with all lagged cross-covariances zero at <span class="math inline">|\ell|\ge 2g</span>. This extra noise can have unequal outward conditional variances. It carries no charge in the hidden rate. The path comparison applies to the signal before adding this noise.</p>
+<p id="para-34">Write <span class="math inline">S_Y,D_Y</span> for the observed half-sum and half-difference, and <span class="math inline">S,D</span> for the same quantities without the external mean, including read noise. Let <span class="math inline">\|x\|_n^2=n^{-1}\sum_i x_i^2</span> and <span class="math inline">D(v)=(v^\top D_i)_i</span>, with analogous conventions for other arrays. A symmetric observable matrix <span class="math inline">\mathcal D</span> is admissible if <span class="math display" data-at="0.5449" data-eq="4.2" data-page="7" id="eq:admissible">v^\top\mathcal D v\le\|D(v)\|_n^2</span> on a fixed space of codimension at most <span class="math inline">r</span>. For example a mean of difference rank <span class="math inline">r</span> allows <span class="math inline">\mathcal D=[D_Y]</span> on the orthogonal complement of its difference vectors. If the unknown mean differences lie in a known temporal space, project that space out of each column of <span class="math inline">D_Y</span> before computing the Gram matrix. This gives <span class="math inline">r=0</span>. The mean contribution to <span class="math inline">S_Y</span> may be arbitrarily large. Define <span class="math display">M_c=(1+c)[S_Y]-(1-c)\mathcal D.</span> Use <a href="#eq:angle">(2.1)</a> on the eigenvalues of <span class="math inline">G^{-1/2}M_cG^{-1/2}</span> for a fixed positive definite metric <span class="math inline">G</span>. Taking <span class="math inline">G=I</span> recovers the original coordinates.</p>
+<h3 data-at="0.7311" data-num="4.2" data-page="7" id="the-bound">The bound</h3>
+<p id="para-35">For <span class="math inline">0&lt;p&lt;1</span> define <span class="math display">z_p=\Phi^{-1}(1-p/2),\qquad L_p=1+2z_p\phi(z_p)/p ,</span> where <span class="math inline">\phi,\Phi</span> are the standard normal density and distribution function. For <span class="math inline">0&lt;c&lt;1</span>, <span class="math inline">0&lt;t&lt;1/[2(1-c)]</span>, set <span class="math display" data-at="0.8805" data-eq="4.3" data-page="7" id="eq:tilt">\begin{aligned}
+ k_t&amp;=(1/(1-c)-2t)^{-1},\\
+ C_*(c,t)&amp;=\min\left\{
+ \frac12\log\frac{1+2tc+\sqrt{(1+2tc)^2-4t^2}}{2},\
+                   \frac14\log(1+4tc)\right\}.
+ \end{aligned}</span></p>
+<div class="theorem statement" data-at="0.0777" data-page="8" id="thm:rate">
+<p id="para-36"><strong>Theorem 3</strong> (One path, all directions).  <em>For one design with fixed <span class="math inline">c</span> and any allowed <span class="math inline">t</span>, set <span class="math display" data-at="0.1202" data-eq="4.4" data-page="8" id="eq:rate">\boxed{\displaystyle
+ \widehat\sigma(q_0)=
+ \frac{2}{\tau L_p\,t k_t}
+ \left[C_*(c,t)-\frac Rn\log\frac1{p B_{q_0+r+1}}\right]_+ .}</span> Zero angular mass returns zero. With probability at least <span class="math inline">1-p</span>, <span class="math inline">\widehat\sigma(q_0)\le\sigma</span> for every <span class="math inline">q_0\ge q</span>. The supremum over <span class="math inline">t</span> is allowed.</em></p>
+<p id="para-37"><em>For designs <span class="math inline">h</span> obtained by linear maps from the same full probe bank on the same centers, allocate an energy error <span class="math inline">\beta</span> to the bank and errors <span class="math inline">\delta_h</span> to the designs. In <a href="#eq:rate">(4.4)</a> use <span class="math inline">L_\beta</span> in the denominator and <span class="math inline">\delta_h</span> in the logarithm. The maximum over designs then has error at most <span class="math inline">\beta+\sum_h\delta_h</span>. A prefix of <span class="math inline">n</span> out of <span class="math inline">n_0</span> centers can share this budget using <span class="math inline">(n_0/n)L_\beta</span>.</em></p>
+</div>
+<p id="para-38">A positive bound excludes the specified count at equilibrium. There is no factor proportional to probe dimension in front of <span class="math inline">\sigma</span>, nor a separate probability allocation for each proposed <span class="math inline">q_0</span>. To see why, we prove the theorem in three steps.</p>
+<h4 id="step-1.-prediction-energy-for-a-whole-bank.">Step 1. Prediction energy for a whole bank.</h4>
+<p id="para-39">Work with the signal arms before independent read noise and external means. Given the center state, let their means be <span class="math inline">A_-Z_i,A_+Z_i</span> and their conditional covariance matrices <span class="math inline">W_-,W_+</span>. Define <span class="math display">W=(W_-+W_+)/2,\quad L=A_--A_+J,\quad
+ B=L(I+J)/4,\quad
+ Z_*=\frac1n\sum_i (B Z_i)^\top W^\dagger B Z_i .</span> Data processing on a path of length <span class="math inline">\tau</span> retains the center and one full arm. Reversal exchanges the signal arms because the readout is symmetric. For finite cost the Gaussian conditional supports agree, and the range of <span class="math inline">L</span> lies in their common covariance support. Average the mean contributions of the two conditional divergences. Convexity of inversion on the support gives <span class="math display" data-at="0.5259" data-eq="4.5" data-page="8" id="eq:energy">\tau\sigma\ge\tfrac14\mathop{\mathrm{tr}}[(W_-^\dagger+W_+^\dagger)LL^\top]
+     \ge\tfrac12\mathop{\mathrm{tr}}(W^\dagger LL^\top)
+     \ge2\mathop{\mathrm{tr}}(W^\dagger BB^\top)=2\mathbb EZ_* .</span> The last inequality uses the even projection. For any event <span class="math inline">\mathcal A</span> of probability at least <span class="math inline">p</span>, <span class="math display" data-at="0.5841" data-eq="4.6" data-page="8" id="eq:condition">\mathbb E[Z_*\mid\mathcal A]\le L_p\tau\sigma/2,\qquad
+               \Pr\{Z_*&gt;L_p\tau\sigma/2\}\le p .</span> Indeed the largest conditional second moment of a standard normal at probability <span class="math inline">p</span> is that on the two tails <span class="math inline">|Z|\ge z_p</span>, equal to <span class="math inline">L_p</span> by integration. Apply this separately to the squares in <span class="math inline">Z_*</span>, without any assumption on their dependence. The tail bound follows by taking the exceedance event itself.</p>
+<p id="para-40">Intersect the space of <a href="#eq:admissible">(4.2)</a> with the kernel of <span class="math inline">\mathcal P_{\mathrm o}(A_--A_+)^\top</span> in the chosen probe coordinates. The result <span class="math inline">E</span> has codimension at most <span class="math inline">q+r</span>. For every <span class="math inline">v\in E</span> the conditional prediction half-difference is <span class="math inline">b_i(v)=v^\top B Z_i</span>. If <span class="math inline">w(v)</span> is the average scalar conditional variance including read noise, then simultaneously <span class="math display" data-at="0.7439" data-eq="4.7" data-page="8" id="eq:dom">\|b(v)\|_n^2\le w(v)\,Z_* .</span> Use Cauchy–Schwarz on the support of <span class="math inline">W</span> and <span class="math inline">w(v)\ge v^\top Wv</span>. For a subprobe lift <span class="math inline">v</span> back to the bank by the transpose map. A prefix costs at most <span class="math inline">n_0/n</span> by nonnegativity of each summand.</p>
+<p id="para-41">For <span class="math inline">g&gt;0</span>, the forward information at center <span class="math inline">i</span> includes the hidden past through <span class="math inline">i</span> and the independent noise only through <span class="math inline">i-g</span>. All noise on the other arm starts at <span class="math inline">i+g</span> and is independent of this information by Gaussianity. At <span class="math inline">i+R</span> the known noise extends to <span class="math inline">i+T</span>. Reverse the construction for the other direction. At <span class="math inline">g=0</span> include the common noise at the center in both predictions. Its contribution is equal and drops out of the half-difference. This verifies the information and timing conditions behind <a href="#eq:dom">(4.7)</a>.</p>
+<h4 id="step-2.-a-likelihood-for-each-direction.">Step 2. A likelihood for each direction.</h4>
+<p id="para-42">For a fixed <span class="math inline">v\in E</span>, add just the known-to-the-model external half-sum to both scalar arms. The resulting half-sum is <span class="math inline">S_Y(v)</span> and the half-difference is <span class="math inline">D(v)</span>. The observable negative event <span class="math inline">v^\top M_c v&lt;0</span> implies strict negativity for these ideal arms by <a href="#eq:admissible">(4.2)</a>. Their average conditional variance is <span class="math inline">w(v)</span>. Conditional on the independent drive, the artificial shift is available at each center in both directions.</p>
+<p id="para-43">The two Gaussian likelihoods in Appendix <a href="#sec:likelihood">A</a> give a nonnegative variable <span class="math inline">R_v</span> with <span class="math inline">\mathbb ER_v\le1</span> and <span class="math display" data-at="0.1923" data-eq="4.8" data-page="9" id="eq:single">v^\top M_c v&lt;0\quad\Longrightarrow\quad
+ \log R_v\ge\frac nR\left[C_*(c,t)-t k_t Z_*\right].</span> They allow unequal conditional variances. For <span class="math inline">w(v)=0</span> the negative event is impossible by <a href="#eq:dom">(4.7)</a>, and <span class="math inline">R_v=1</span> suffices. One-sided degeneracy can also be treated by adding arbitrarily small independent white noise and taking a limit. For the displacement probes used here each nonredundant direction has a nonzero off-center coefficient on both arms, so both conditional variances are then positive. More generally one can add independent Gaussian perturbations directly to each arm, revealed at its completion in the corresponding filtration. For a general correction <a href="#eq:admissible">(4.2)</a> the limiting argument is made on the ideal arm statistics before replacing them by their observable lower bounds.</p>
+<h4 id="step-3.-one-error-event-for-the-true-dimension.">Step 3. One error event for the true dimension.</h4>
+<p id="para-44">Let <span class="math inline">j=q+r+1\le d</span>. Average <span class="math inline">R_v</span> over the unit sphere in any fixed <span class="math inline">(d-j+1)</span>-dimensional subspace of <span class="math inline">E</span> in the chosen metric, using Lemma <a href="#lem:angle">2</a>. For the resulting <span class="math inline">\bar R</span>, <span class="math display" data-at="0.4349" data-eq="4.9" data-page="9" id="eq:mix">\mathbb E\bar R\le1,\qquad
+ \bar R\ge B_j\exp\left\{\frac nR[C_*(c,t)-t k_t Z_*]\right\}.</span> In the perturbation argument, the negative angular mass of the ideal arms is lower semicontinuous under convergence of their matrices. Fatou applied to that mass times the exponential proves the same expectation bound for the right side of <a href="#eq:mix">(4.9)</a>.</p>
+<p id="para-45">If <span class="math inline">\widehat\sigma(q)&gt;\sigma</span> on an event of probability greater than <span class="math inline">p</span>, take conditional expectations of the logarithm in <a href="#eq:mix">(4.9)</a> on that event. By <a href="#eq:condition">(4.6)</a> the result exceeds <span class="math inline">\log(1/p)</span>, contradicting Jensen’s inequality. Monotonicity in <span class="math inline">q_0</span> proves the simultaneous assertion. The case <span class="math inline">j&gt;d</span> is automatic. For several designs, outside the single energy exception in <a href="#eq:condition">(4.6)</a>, a false claim implies a crossing of <span class="math inline">1/\delta_h</span> on the right of <a href="#eq:mix">(4.9)</a>. Apply Markov’s inequality and sum. For fixed <span class="math inline">c</span>, all false claims indexed by <span class="math inline">t</span> are upper tails of the same <span class="math inline">B_j</span> at deterministic thresholds, hence nested. Approaching the infimum of these thresholds by a sequence proves the supremum claim, also intersected with the common good energy event. <span class="math inline">\square</span></p>
+<h3 data-at="0.6686" data-num="4.3" data-page="9" id="sec:ceiling">When the test can go no further</h3>
+<p id="para-46">If every setting pays at least <span class="math inline">a</span> inside the logarithm of <a href="#eq:rate">(4.4)</a> in log units, a positive certificate requires <span class="math display" data-at="0.7301" data-eq="4.10" data-page="9" id="eq:c0">c&gt;c_0=\sqrt{1-\exp(-2Ra/n)} .</span> Indeed if <span class="math inline">\lambda</span> is the larger root inside the first log in <a href="#eq:tilt">(4.3)</a>, then <span class="math inline">\lambda=(1-c^2)\lambda^2+(t-c\lambda)^2</span> and hence <span class="math inline">C_*\le-\tfrac12\log(1-c^2)</span>. Moreover <span class="math inline">M_c/(1-c)</span> is increasing in semidefinite order since <span class="math inline">[S_Y]\succeq0</span>. Consequently the negative index of <span class="math inline">M_{c_0}</span> on the full space is a ceiling on the count from this test at this window, temporal correction and minimum charge, even allowing all metrics and subspaces. This operational ceiling will help distinguish a weak search from a limitation of the statistic itself.</p>
+<h2 data-at="0.363" data-num="5" data-page="10" id="sec:instrument">How much of the count survives a change of readout?</h2>
+<p id="para-47">The single-drive analysis has a straightforward limitation. The third force channel has conspicuous narrow peaks in addition to its low-frequency structure. We examined two alternatives on the same record. Both the bands and the readout sensitivity questions were chosen retrospectively. The error statements below cover the explicit design families in Appendix <a href="#sec:audit">C</a>. Their purpose is to delimit which candidate recording models are excluded.</p>
+<h3 data-at="0.491" data-num="5.1" data-page="10" id="treating-narrow-peaks-as-unknown-external-signals">Treating narrow peaks as unknown external signals</h3>
+<p id="para-48">Let <span class="math inline">F_s=78125</span> Hz. The first class permits up to four common frequencies in <span class="math inline">[0,160]</span> Hz. The expanded class also permits up to two frequencies in each band <span class="math display">|f-8766j|\le12\ {\rm Hz},\qquad 1\le j\le4 .</span> The frequencies are shared as a set, with arbitrary amplitudes and phases on each axis. Either class can include constant offsets. We make no assignment of the peaks to a physical source. In particular, allowing a deterministic tone is a sensitivity model for a narrow peak. A randomly varying broadband component need not belong to this class.</p>
+<p id="para-49">Charging two dimensions for each frequency would use up the entire signal of interest. We instead remove their contribution in the <em>time</em> direction. On blocks of 1024 centers, use the first 27 discrete orthogonal polynomial columns for the low band. For the expanded class add the first six columns modulated by sines and cosines at each of the four band centers, giving 75 columns. Let <span class="math inline">Q</span> be a rounded orthonormalization of the chosen dictionary. Use <span class="math display" data-at="0.7396" data-eq="5.1" data-page="10" id="eq:corrected">v^\top\mathcal D v=.999\|D_Y(v)\|_n^2
+       -\frac{1.0001}{n}\sum_{\text{blocks }b}
+                  \|Q^\top D_{Y,b}(v)\|^2 .</span> An increasing number of close frequencies can nearly cancel one another. Bounding each sinusoid’s residual in terms of its own amplitude would then give no useful guarantee. Appendix <a href="#sec:tones">B</a> bounds the residual relative to the norm of the <em>sum</em>, without minimum frequency separation. It proves <a href="#eq:admissible">(4.2)</a> with <span class="math inline">r=0</span> for both classes. No correction is made to <span class="math inline">S_Y</span>.</p>
+<figure data-at="0.0728" data-latex-placement="tb" data-page="10" id="fig:spectrum"><img alt="Figure 2" loading="lazy" src="/papers/25203424/figure-2.png" width="1547" height="574"/><figcaption>Figure 2. <strong>Signals included in the sensitivity analysis.</strong> The spectrum is computed from increments of the third stored force channel. Each plotted bin shows the peak level within it. Vertical guides mark the four additional band centers. The spectral display is descriptive. The tests act on time-domain matrices.</figcaption></figure>
+<h3 data-at="0.8582" data-num="5.2" data-page="10" id="same-centers-different-temporal-resolution">Same centers, different temporal resolution</h3>
+<p id="para-51">Use <span class="math inline">T=32</span>. Of 764,309 valid centers retain the first 746 complete blocks, <span class="math inline">n=763904</span>. For gap <span class="math inline">g</span> and spacing <span class="math inline">k</span> use successive outward differences at the positions <span class="math inline">g,g+k,\ldots</span> through <span class="math inline">T</span> on each side. The full bank at <span class="math inline">g=0,k=1</span> has 96 coordinates. Even when <span class="math inline">k&gt;1</span> we keep every center. The readout half-width is allowed to be as large as <span class="math inline">g\Delta</span>, with noise conditions as in Section <a href="#sec:cost">4</a>. Thus any omitted center region has both a statistical effect and a specific interpretation in terms of admissible response times.</p>
+<div data-at="0.0728" data-page="11" id="tab:frontier">
+<div class="data-table"><table>
+<caption>Table 2. <strong>Lower counts and test ceilings in parentheses.</strong> Each entry uses the same 763,904 centers. A ceiling counts available negative directions at the minimal threshold. It puts no upper bound on a model’s actual dimension.</caption>
+<thead>
+<tr>
+<th style="text-align: right;">Gap <span class="math inline">g</span></th>
+<th style="text-align: right;">Half-width (<span class="math inline">\mu</span>s)</th>
+<th style="text-align: right;">Spacing <span class="math inline">k</span></th>
+<th style="text-align: center;">Low frequencies</th>
+<th style="text-align: center;">Expanded frequencies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">11 (12)</td>
+<td style="text-align: center;">7 (7)</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">12.8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">8 (9)</td>
+<td style="text-align: center;">4 (4)</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">25.6</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">7 (7)</td>
+<td style="text-align: center;">3 (3)</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">51.2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">7 (7)</td>
+<td style="text-align: center;">3 (3)</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">64.0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">7 (7)</td>
+<td style="text-align: center;">2 (3)</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">102.4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">4 (4)</td>
+<td style="text-align: center;">0 (0)</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">204.8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">4 (4)</td>
+<td style="text-align: center;">0 (0)</td>
+</tr>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">6 (6)</td>
+<td style="text-align: center;">3 (3)</td>
+</tr>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">2 (2)</td>
+<td style="text-align: center;">1 (1)</td>
+</tr>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: center;">1 (1)</td>
+<td style="text-align: center;">0 (0)</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-52">Table <a href="#tab:frontier">2</a> reports certified lower counts and the ceilings from <a href="#eq:c0">(4.10)</a> at <span class="math inline">a=76</span>. Allowing the four bands reduces the full-cadence lower bound from eleven to seven. In the expanded class, at <span class="math inline">g=1</span> four directions are detected and four is the ceiling. At <span class="math inline">g=4</span> both numbers are three. At <span class="math inline">g=8</span> the full matrix already has no negative direction at the minimal threshold. Changing the metric cannot recover a positive count within that test. At fixed <span class="math inline">g=0</span> the lower count also falls when only the spacing inside an arm increases. Thus sample loss under decimation is not needed to see a large change in the bound.</p>
+<p id="para-53">For a common permutation of the three channels the full bank at <span class="math inline">g=0,k=1</span> has ceiling zero even before removal of external signals. All the other settings in the table restrict that space, increase the minimal threshold or reduce the half-difference energy. None can cross on the permutation.</p>
+<h3 data-at="0.7813" data-num="5.3" data-page="11" id="pricing-a-restricted-model">Pricing a restricted model</h3>
+<div data-at="0.3185" data-page="11" id="tab:cost">
+<div class="data-table"><table>
+<caption>Table 3. <strong>Certified lower bounds on the hidden path rate, in nats per second.</strong> Instantaneous readout, <span class="math inline">k=1</span>, at most <span class="math inline">q_0</span> odd state coordinates. Each positive value is rounded down. Zero denotes no positive bound from the indicated procedure.</caption>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="math inline">q_0</span></th>
+<th style="text-align: right;">Low</th>
+<th style="text-align: right;">Expanded</th>
+<th style="text-align: right;"><span class="math inline">q_0</span></th>
+<th style="text-align: right;">Low</th>
+<th style="text-align: right;">Expanded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1,200,000</td>
+<td style="text-align: right;">1,120,000</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">6.88</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1,020,000</td>
+<td style="text-align: right;">1,004,000</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">422,000</td>
+<td style="text-align: right;">376,000</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">226</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">7.6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">129</td>
+<td style="text-align: right;">98</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2.68</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-54">The bounds for <span class="math inline">q_0=0,1,2</span> in Table <a href="#tab:cost">3</a> are orders of magnitude larger than the rest. At least three directions have very little half-sum energy relative to the half-difference. This permits <span class="math inline">c</span> close to one in <a href="#eq:matrix">(1.2)</a>, hence small <span class="math inline">k_t</span> in <a href="#eq:rate">(4.4)</a>. For instance, with the expanded frequencies and <span class="math inline">q_0=2</span>, the witness has <span class="math inline">c=.99967</span>, <span class="math inline">t=.1565</span> and <span class="math inline">-\log B_3\le527.20</span>. It gives a lower rate of 376,000 nats per second. Allowing a gap of two samples gives a certificate of 150, and four samples give 29.2. These are attainable lower bounds from particular tests. The large change is a reason to state the instrument assumptions alongside each number. The quantity in this table is a divergence rate for a candidate state path. Converting it to dissipated heat would require additional physical structure <span class="citation" data-cites="landi dacosta"><a href="#cite.landi">[14]</a> <a href="#cite.dacosta">[15]</a></span>.</p>
+<h2 data-at="0.1487" data-num="6" data-page="12" id="sec:causal">An unknown causal response on each axis</h2>
+<p id="para-55">A symmetric exposure is often a useful idealization. A causal filter has a different phase response, which can also differ between channels. Applying a common time shift cannot in general correct those relative phases. Here we give a method for a class with three independently varying decay parameters. It requires no estimate of any of them.</p>
+<h3 data-at="0.2684" data-num="6.1" data-page="12" id="a-family-of-transformed-records">A family of transformed records</h3>
+<p id="para-56">Assume there exists <span class="math inline">a=(a_x,a_y,a_z)\in[0,1)^3</span> such that <span class="math display" data-at="0.3262" data-eq="6.1" data-page="12" id="eq:filter">X_i^{(a)}=Y_i-\mathop{\mathrm{diag}}(a_x,a_y,a_z)Y_{i-1}</span> obeys the readout model of Section <a href="#sec:cost">4</a> with gap <span class="math inline">g\ge1</span> and the expanded frequency class of Section <a href="#sec:instrument">5</a>. The symmetric signal response, fast Gaussian noise condition and external mean assumptions are imposed on <span class="math inline">X^{(a)}</span>. This covers an unknown causal single-pole recursion per channel after the symmetric readout, absorbing the gain into its coefficients. White output noise becomes at most one-dependent after <a href="#eq:filter">(6.1)</a> and is allowed. Filtering a fixed sinusoid preserves its frequency. Even decay parameters arbitrarily close to one are included. A general electronic transfer function need not have this form.</p>
+<p id="para-57">For each fixed <span class="math inline">a</span> compute a rate bound <span class="math inline">L(Y,a;q_0)</span> from the transformed record. If the true coefficient is <span class="math inline">a_*</span> then <span class="math display">\inf_a L(Y,a;q_0)\le L(Y,a_*;q_0).</span> Thus a common lower bound valid numerically for every <span class="math inline">a</span> needs only the error budget for the true one. This reasoning uses the order of the quantifiers. Maximizing the evidence over possible detector corrections would require a different argument. We next certify the infimum without sampling a grid.</p>
+<h3 data-at="0.6126" data-num="6.2" data-page="12" id="sec:cube">A finite certificate for the whole cube</h3>
+<p id="para-58">On each axis write <a href="#eq:filter">(6.1)</a> as the convex combination of the current sample and its backward difference, with weights <span class="math inline">1-a_i,a_i</span>. Use <span class="math inline">T=32</span> as before. Each temporal probe is an integer row of length <span class="math inline">T-g</span> applied to the successive outward increments on one axis. We use either one common row on all three axes, or a common row on <span class="math inline">x,y</span> and two other rows on <span class="math inline">z</span>. The latter gives four directions from three measured channels. All rows are listed in the source supplement. Their selection uses the data and is charged below.</p>
+<div class="proposition statement" data-at="0.7458" data-page="12" id="prop:cube">
+<p id="para-59"><strong>Proposition 4</strong> (Uniform test over independent poles).  <em>For fixed rows, <span class="math inline">c</span> and temporal correction <a href="#eq:corrected">(5.1)</a>, compute the joint matrix of <a href="#eq:matrix">(1.2)</a> with this correction on the six channels consisting of the three current values and their backward differences. Form the four compressed blocks <span class="math inline">M_{uv}</span>, <span class="math inline">u,v\in\{0,1\}</span>, by using the rows on bank <span class="math inline">u</span> on the left and bank <span class="math inline">v</span> on the right. If the 27 matrices below are strictly negative definite, the endpoint version of Theorem <a href="#thm:rate">3</a> with <span class="math inline">B_d=1</span> applies uniformly to <a href="#eq:filter">(6.1)</a> at <span class="math inline">q_0=d-1</span>, with <span class="math inline">d</span> the number of rows.</em></p>
+</div>
+<div class="proof" id="para-60">
+<p id="para-61"><em>Proof.</em> Index a control matrix by <span class="math inline">b\in\{0,1,2\}^3</span>. In entry <span class="math inline">(i,j)</span> let <span class="math inline">h,l</span> be the channel labels of rows <span class="math inline">i,j</span>. For <span class="math inline">h=l</span> use the corresponding entry of <span class="math display">M_{00},\qquad (M_{01}+M_{10})/2,\qquad M_{11}</span> as <span class="math inline">b_h</span> runs through <span class="math inline">0,1,2</span>. For <span class="math inline">h\ne l</span> use the entry of <span class="math inline">\sum_{u,v=0}^1 p_u(b_h)p_v(b_l)M_{uv}</span> where <span class="math inline">p_1(b)=b/2</span> and <span class="math inline">p_0(b)=1-b/2</span>. Call the resulting matrix <span class="math inline">K_b</span>. The transformed statistic is exactly <span class="math display" data-at="0.31" data-eq="6.2" data-page="13" id="eq:bernstein">M_c(a)=\sum_b K_b\prod_{h=x,y,z}\binom2{b_h}
+                         a_h^{b_h}(1-a_h)^{2-b_h}.</span> This follows by expanding the bilinear forms in the two banks. For a repeated label the quadratic term uses <span class="math inline">a_h^2</span>, while distinct labels give products of two linear factors. The weights are nonnegative and sum to one, proving strict negativity even on the closed cube. The control test is sufficient. The confidence statement follows at the true <span class="math inline">a_*</span> as above. ◻</p>
+</div>
+<h3 data-at="0.4354" data-num="6.3" data-page="13" id="accounting-for-the-selected-rows">Accounting for the selected rows</h3>
+<p id="para-62">We allow countably many integer rows. For a row <span class="math inline">(w_j)_{0\le j&lt;T-g}</span> choose either <span class="math inline">w_j</span> or <span class="math inline">(-1)^j w_j</span> and apply zero, one or two backward differences with zero extension on the left. Denote the resulting integer string by <span class="math inline">z</span>. For a scale <span class="math inline">b\in\{2^{-2},2^{-1},\ldots,2^7\}</span> charge the description <span class="math display" data-at="0.5234" data-eq="6.3" data-page="13" id="eq:code">\ell(w)=\log 60+(T-g)\log(1+2b)
+                    +\log(1+1/b)\sum_j|z_j| .</span> Each transformation is a bijection on integer strings of the given length. The probabilities <span class="math inline">(1+2b)^{-1}(b/(1+b))^{|z|}</span> sum to one on the integers. Thus the negative exponentials of these lengths sum to one over all strings and 60 descriptions. One can select the cheapest description. A shared row is described only once. For a bank with total length <span class="math inline">L</span>, the design error used in Theorem <a href="#thm:rate">3</a> is <span class="math inline">\exp(-80-L)</span>. Appendix <a href="#sec:audit">C</a> gives the allocation for all remaining choices. This allows the temporal coefficients to be rounded from empirical eigendirections without treating them as fixed in advance.</p>
+<div data-at="0.0728" data-page="13" id="tab:poles">
+<div class="data-table"><table>
+<caption>Table 4. <strong>One unknown pole per axis.</strong> Each row covers the full coefficient cube. Description lengths in nats are rounded up. The final column gives a lower bound in nats per second for <span class="math inline">q_0=d-1</span>, rounded down from the unrounded calculation. The eigenvalues depend on row scaling and serve only to verify sign.</caption>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="math inline">g</span></th>
+<th style="text-align: right;"><span class="math inline">d</span></th>
+<th style="text-align: right;"><span class="math inline">c</span></th>
+<th style="text-align: right;"><span class="math inline">t</span></th>
+<th style="text-align: right;"><span class="math inline">L</span></th>
+<th style="text-align: right;">Upper bound on <span class="math inline">\max_b\lambda_{\max}(K_b)</span></th>
+<th style="text-align: right;">Rate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">.196</td>
+<td style="text-align: right;">.1612</td>
+<td style="text-align: right;">242.77</td>
+<td style="text-align: right;"><span class="math inline">-7.56\,10^{-8}</span></td>
+<td style="text-align: right;">4.74</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">.527</td>
+<td style="text-align: right;">.0767</td>
+<td style="text-align: right;">60.34</td>
+<td style="text-align: right;"><span class="math inline">-2.07\,10^{-4}</span></td>
+<td style="text-align: right;">134</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">.545</td>
+<td style="text-align: right;">.0797</td>
+<td style="text-align: right;">67.56</td>
+<td style="text-align: right;"><span class="math inline">-1.70\,10^{-3}</span></td>
+<td style="text-align: right;">139</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">.290</td>
+<td style="text-align: right;">.0862</td>
+<td style="text-align: right;">44.38</td>
+<td style="text-align: right;"><span class="math inline">-5.69\,10^{-4}</span></td>
+<td style="text-align: right;">34.5</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<h4 id="result.">Result.</h4>
+<p id="para-63">Dropping the first sample for <a href="#eq:filter">(6.1)</a> leaves 764,308 valid centers. Use the first 763,904 as before in complete blocks. The original and transformed panels therefore differ by one sample in their time origins. Table <a href="#tab:poles">4</a> shows that at a symmetric half-width of one sample an equilibrium model still requires <strong>at least four odd directions</strong>, even with three independent pole parameters. At most three directions require a path rate of at least 4.74 nats per second. At most two require 134. With a half-width of four samples the two-direction rate bound is 34.5. The different rows need not be nested optimizers. The last bound can exceed the 29.2 in the previous analysis because the probe family, penalty and sample origin have changed.</p>
+<h2 data-at="0.8475" data-num="7" data-page="13" id="sec:end">What can be attributed to the particle?</h2>
+<p id="para-64">The count belongs to a specified model of how the data were recorded. An elementary example shows why. Suppose the physical input is an independent sequence of standard normals <span class="math inline">\xi_i</span>, an all-even equilibrium model, and the recorded value is <span class="math display">Y_i=(\xi_i+2\xi_{i-1}+\xi_{i-2})/4 .</span> The first difference has coefficients <span class="math inline">(1,1,-1,-1)/4</span>, hence lag-one correlation <span class="math inline">1/4</span>. Take the outward increments at radius one. Their correlation is <span class="math inline">-1/4</span>. By finite dependence, the empirical statistic divided by the average arm energy converges almost surely to <span class="math inline">c-1/4</span>. An instantaneous test at any fixed confidence level eventually requires an odd direction with probability tending to one. The filter has a symmetric three-point response around a one-step delay. Allowing that response and shifting the clock gives the original all-even explanation. Several independent copies give the same effect in several directions. A detector can therefore change the count even for a perfectly reversible observation process. The comparison with two earlier records in Appendix <a href="#sec:audit">C</a> illustrates why high counts in a recording chain deserve scrutiny. Detector response also enters conventional spectral calibration of optical tweezers <span class="citation" data-cites="berg"><a href="#cite.berg">[16]</a></span>.</p>
+<p id="para-65">The three-axis example makes this distinction measurable. Under the single-tone instantaneous model, the record requires eight sign-changing coordinates at the stated confidence. Under the wider tone class with one-sample symmetric half-width and arbitrary single-pole time constants, four survive. These are different questions about the same observations. Neither number counts mechanical coordinates of a bead in isolation. Timing errors, nonlinear feedback, additional filter zeros, drive-induced changes in covariance and deviations from a stationary Gaussian law could change the interpretation.</p>
+<p id="para-66">There are two useful limits to the inference. First, if the negative index at the minimum threshold is zero, the chosen statistic has exhausted its ability to discriminate. Longer records or a different probe construction would be needed. Second, the proof uses the fact that conditional predictions are linear in the state. In a nonlinear equilibrium model one odd coordinate supports many linearly independent odd functions. A rank bound on their predictions would concern functions of the state. Translating it into a coordinate count would require further structure.</p>
+<p id="para-67">A direct experimental check would vary the acquisition filter while keeping the trap and the driving protocol fixed. Measuring the channel responses independently would select a readout class before signal access. The comparison of greatest interest is then between the observed change in the count and the change predicted by the known filters. The present sensitivity analysis specifies where that comparison has resolving power.</p>
+<h4 id="verification-and-preparation.">Verification and preparation.</h4>
+<p id="para-68">The accompanying scripts reproduce the analysis of the three-axis record and check how the bounds change under alternative detector responses. AI tools assisted with proof development, data analysis, verification code, figures and manuscript preparation.</p>
+<h2 class="unnumbered" id="references">References</h2>
+<p class="bib" data-at="0.1063" data-page="15" id="cite.linear"><strong>[1]</strong> D. Lucente, A. Baldassarri, A. Puglisi, A. Vulpiani and M. Viale. Inference in non-equilibrium systems from incomplete information: the case of linear systems and its pitfalls. <em>Phys. Rev. Research</em> <strong>4</strong>, 043103 (2022). <a href="https://doi.org/10.1103/PhysRevResearch.4.043103" rel="noopener" target="_blank">doi:10.1103/PhysRevResearch.4.043103</a>.</p>
+<p class="bib" data-at="0.1577" data-page="15" id="cite.netz"><strong>[2]</strong> R. R. Netz. Time-dependent trajectory of a one-dimensional Gaussian non-Markovian observable does not reveal its nonequilibrium character. <em>Phys. Rev. E</em> <strong>112</strong>, 014132 (2025). <a href="https://doi.org/10.1103/4rd5-7123" rel="noopener" target="_blank">doi:10.1103/4rd5-7123</a>.</p>
+<p class="bib" data-at="0.2062" data-page="15" id="cite.ehrich"><strong>[3]</strong> J. Ehrich. Tightest bound on hidden entropy production from partially observed dynamics. <em>J. Stat. Mech.</em> (2021). <a href="https://doi.org/10.1088/1742-5468/ac150e" rel="noopener" target="_blank">doi:10.1088/1742-5468/ac150e</a>.</p>
+<p class="bib" data-at="0.2406" data-page="15" id="cite.aznagulov"><strong>[4]</strong> M. Aznagulov. Thermodynamic realizability of hidden Markov processes: attainment, observable certificates, an architecture-independent floor, and the price of architecture. Preprint (2026). <a href="https://arxiv.org/abs/2609.14623v2" rel="noopener" target="_blank">arXiv:2609.14623v2</a>.</p>
+<p class="bib" data-at="0.2861" data-page="15" id="cite.dobrynin"><strong>[5]</strong> A. V. Dobrynin and A. Stroujkova. When time-reversible sensor records require hidden dissipation. Preprint (2026). <a href="https://arxiv.org/abs/2611.24898" rel="noopener" target="_blank">arXiv:2611.24898</a>.</p>
+<p class="bib" data-at="0.3234" data-page="15" id="cite.raux"><strong>[6]</strong> P. Raux, A. M. Maier and U. Seifert. Lower bounds on entropy production from dynamical correlation functions. Preprint (2026). <a href="https://arxiv.org/abs/2608.03619" rel="noopener" target="_blank">arXiv:2608.03619</a>.</p>
+<p class="bib" data-at="0.3577" data-page="15" id="cite.hughes"><strong>[7]</strong> T. H. Hughes. On the internal signature and minimal electric network realizations of reciprocal behaviors (2018). <a href="https://arxiv.org/abs/1804.01489" rel="noopener" target="_blank">arXiv:1804.01489</a>.</p>
+<p class="bib" data-at="0.392" data-page="15" id="cite.lindquist"><strong>[8]</strong> A. Lindquist and G. Picci. Realization theory for multivariate stationary Gaussian processes. <em>SIAM J. Control Optim.</em> <strong>23</strong> (1985). <a href="https://doi.org/10.1137/0323050" rel="noopener" target="_blank">doi:10.1137/0323050</a>.</p>
+<p class="bib" data-at="0.4264" data-page="15" id="cite.tsiamis"><strong>[9]</strong> A. Tsiamis and G. J. Pappas. Finite sample analysis of stochastic system identification (2019). <a href="https://arxiv.org/abs/1903.09122" rel="noopener" target="_blank">arXiv:1903.09122</a>.</p>
+<p class="bib" data-at="0.4577" data-page="15" id="cite.first"><strong>[10]</strong> X. Cao and W. Xiao. How many variables must change sign under time reversal? Research manuscript (2026).</p>
+<p class="bib" data-at="0.495" data-page="15" id="cite.second"><strong>[11]</strong> X. Cao and W. Xiao. The cost of resolving memory in Gaussian motion. Research manuscript (2026).</p>
+<p class="bib" data-at="0.5293" data-page="15" id="cite.data"><strong>[12]</strong> Pylake tutorial dataset, Force calibration. Zenodo, versioned deposit 14726586. <a href="https://doi.org/10.5281/zenodo.14726586" rel="noopener" target="_blank">doi:10.5281/zenodo.14726586</a>.</p>
+<p class="bib" data-at="0.5636" data-page="15" id="cite.tutorial"><strong>[13]</strong> LUMICKS. <a href="https://lumicks-pylake.readthedocs.io/en/v1.8.1/tutorial/force_calibration/active_calibration.html" rel="noopener" target="_blank">Active calibration</a>. Pylake documentation, version 1.8.1, Section 10.5.</p>
+<p class="bib" data-at="0.5837" data-page="15" id="cite.landi"><strong>[14]</strong> G. T. Landi, T. Tomé and M. J. de Oliveira. Entropy production in linear Langevin systems. <em>J. Phys. A: Math. Theor.</em> <strong>46</strong>, 395001 (2013). <a href="https://doi.org/10.1088/1751-8113/46/39/395001" rel="noopener" target="_blank">doi:10.1088/1751-8113/46/39/395001</a>.</p>
+<p class="bib" data-at="0.6181" data-page="15" id="cite.dacosta"><strong>[15]</strong> L. Da Costa and G. A. Pavliotis. The entropy production of stationary diffusions. <em>J. Phys. A: Math. Theor.</em> <strong>56</strong> (2023). <a href="https://doi.org/10.1088/1751-8121/acdf98" rel="noopener" target="_blank">doi:10.1088/1751-8121/acdf98</a>.</p>
+<p class="bib" data-at="0.6524" data-page="15" id="cite.berg"><strong>[16]</strong> K. Berg-S<span>ø</span>rensen and H. Flyvbjerg. Power spectrum analysis for optical tweezers. <em>Rev. Sci. Instrum.</em> <strong>75</strong>, 594–612 (2004). <a href="https://doi.org/10.1063/1.1645654" rel="noopener" target="_blank">doi:10.1063/1.1645654</a>.</p>
+<p class="bib" data-at="0.6867" data-page="15" id="cite.chen"><strong>[17]</strong> X. Chen, D. M. Kane, E. Price and Z. Song. Fourier-sparse interpolation without a frequency gap (2016). <a href="https://arxiv.org/abs/1609.01361" rel="noopener" target="_blank">arXiv:1609.01361</a>.</p>
+<h2 data-at="0.0808" data-num="A" data-page="16" id="sec:likelihood">A pair of Gaussian changes of measure</h2>
+<p id="para-86">We prove <a href="#eq:single">(4.8)</a> when the two conditional variances can differ. The comparison is scalar after fixing a probe direction. Divide both readings and means by the square root of the average conditional variance <span class="math inline">w</span>. Write the resulting arms as <span class="math inline">u,v</span> with conditional means <span class="math inline">m_1,m_2</span>, measurable at the center in both experiments. Their respective conditional variances are <span class="math inline">\nu_1=1+\theta</span>, <span class="math inline">\nu_2=1-\theta</span> with <span class="math inline">|\theta|&lt;1</span>. In this appendix write <span class="math display">W=\mathop{\mathrm{diag}}(\nu_1,\nu_2),\qquad K=\begin{pmatrix}c&amp;1\\1&amp;c\end{pmatrix},
+  \qquad X=(u,v)^\top,\quad m=(m_1,m_2)^\top .</span> Set <span class="math inline">A_j=1/\nu_j+2tc</span> and define <span class="math display">\begin{aligned}
+ a&amp;=\tfrac12(1+\sqrt{1-4t^2/(A_1 A_2)}),\qquad
+ H=\mathop{\mathrm{diag}}(a A_1,a A_2),\\
+ L&amp;=H+\begin{pmatrix}0&amp;t\\t&amp;0\end{pmatrix},
+ \qquad h=H L^{-1}W^{-1}m .
+\end{aligned}</span> Here <span class="math inline">W^{-1}+2tK\succ0</span> since its determinant times <span class="math inline">\nu_1\nu_2</span> is <span class="math inline">1+4tc-4t^2(1-c^2)(1-\theta^2)&gt;0</span> in the allowed range. Thus <span class="math inline">a&gt;1/2</span>, <span class="math inline">L\succ0</span> and multiplication gives <span class="math display">L H^{-1} L=W^{-1}+2tK,\qquad L H^{-1}h=W^{-1}m .</span> In the forward experiment divide the density of <span class="math inline">\mathcal N((h_2-tu)/H_{22},1/H_{22})</span> at <span class="math inline">v</span> by its conditional density. In the backward experiment exchange coordinates. The average log ratio is <span class="math display" data-at="0.46" data-eq="A.1" data-page="16" id="eq:jointLR">\begin{aligned}
+ \bar\ell&amp;=C_\theta+\tfrac14\big[
+ (X-m)^\top W^{-1}(X-m)-(LX-h)^\top H^{-1}(LX-h)\big]\\
+ &amp;=C_\theta-\tfrac t2 X^\top K X
+      +\tfrac t2 m^\top(K^{-1}+2tW)^{-1}m ,
+       \qquad C_\theta=\tfrac14\log(\nu_1\nu_2 H_{11}H_{22}).
+
+\end{aligned}</span> For the constant term use the identity <span class="math inline">W^{-1}-W^{-1}(W^{-1}+2tK)^{-1}W^{-1}=2t(K^{-1}+2tW)^{-1}</span>. Writing <span class="math inline">m_\pm=(m_1\pm m_2)/2</span> and completing the square, <span class="math display">\begin{aligned}
+ \tfrac12 X^\top K X&amp;=(1+c)((u+v)/2)^2-(1-c)((u-v)/2)^2,\\
+ \tfrac12 m^\top(K^{-1}+2tW)^{-1}m
+    &amp;=-k_t m_-^2+j_t(m_++2t\theta k_t m_-)^2,\\
+ j_t&amp;=(1/(1+c)+2t+4t^2\theta^2 k_t)^{-1}&gt;0 .
+\end{aligned}</span> In particular the mean penalty involves only <span class="math inline">m_-</span>, even if the half-sum contains an arbitrary external contribution.</p>
+<p id="para-87">To see that <span class="math inline">C_\theta\ge C_*</span>, put <span class="math inline">z=1-\theta^2</span>. Then <span class="math inline">\lambda=\exp(2C_\theta)</span> is the larger root of <span class="math display">\lambda+t^2 z/\lambda=\sqrt{1+4tc+4t^2c^2z}=:\mu .</span> The derivative in <span class="math inline">z</span> has the sign of <span class="math inline">2c^2\lambda/\mu-1</span>. Since <span class="math inline">\lambda/\mu=(1+\sqrt{1-4t^2z/\mu^2})/2</span> decreases, the minimum is at an endpoint. The endpoints <span class="math inline">z=1,0</span> yield precisely the two terms in <a href="#eq:tilt">(4.3)</a>. Keeping the second endpoint is important for <span class="math inline">c</span> close to one.</p>
+<p id="para-88">As in Section <a href="#sec:equilibrium">2</a>, the forward and backward likelihood products over disjoint-in-time arms have mean one. Hölder gives <span class="math inline">\mathbb ER_v\le1</span> for <span class="math inline">R_v=\exp(R^{-1}\sum_i\bar\ell_i)</span>. On a negative crossing the empirical mean of <span class="math inline">X^\top KX</span> is negative for the ideal arms. The empirical mean of <span class="math inline">m_-^2</span> is bounded by <span class="math inline">Z_*</span> by <a href="#eq:dom">(4.7)</a>. Dropping the nonnegative square in <a href="#eq:jointLR">(A.1)</a> proves <a href="#eq:single">(4.8)</a>.</p>
+<h2 data-at="0.8168" data-num="B" data-page="16" id="sec:tones">Removing clusters of tones without fitting their frequencies</h2>
+<p id="para-89">We need a deterministic lower bound on signal energy when a strong external mean can be nearly canceled by another tone. Fourier interpolation without frequency separation is also studied in <span class="citation" data-cites="chen"><a href="#cite.chen">[17]</a></span>. Here we need an explicit relative error on a fixed finite grid, including both endpoints.</p>
+<h3 data-at="0.0808" data-num="B.1" data-page="17" id="from-approximation-to-a-one-sided-correction">From approximation to a one-sided correction</h3>
+<p id="para-90">Write <span class="math inline">y=x+f</span> for any one block of a measured half-difference. If an orthogonal projection <span class="math inline">P</span> satisfies <span class="math inline">\|(I-P)f\|\le\eta\|f\|</span> with <span class="math inline">0\le\eta&lt;1</span>, then <span class="math display" data-at="0.1493" data-eq="B.1" data-page="17" id="eq:relative">(1-\eta)\|y\|^2-\|P y\|^2\le\|x\|^2 .</span> For <span class="math inline">f\ne0</span> let <span class="math inline">Q_f</span> project onto its span. In the plane of <span class="math inline">Pf,(I-P)f</span> the largest eigenvalue of <span class="math inline">Q_f-P</span> is at most <span class="math inline">\|(I-P)f\|/\|f\|</span>, as seen by diagonalizing the two projections. On the orthogonal complement the difference is nonpositive. Thus the left side is bounded above by <span class="math inline">\|(I-Q_f)y\|^2\le\|y-f\|^2</span>. The zero case is immediate. This argument applies separately in every direction with the same <span class="math inline">P</span>.</p>
+<h3 data-at="0.2795" data-num="B.2" data-page="17" id="a-single-frequency-band">A single frequency band</h3>
+<p id="para-91">Use <span class="math inline">m</span> grid points indexed <span class="math inline">0,\ldots,m-1</span>, and let <span class="math inline">P_h</span> project onto polynomials of degree below <span class="math inline">h</span>. Suppose <span class="math inline">f_i=\sum_{\nu=1}^r b_\nu z_\nu^i</span> with <span class="math inline">|1-z_\nu^{-1}|\le a</span>, <span class="math inline">1\le r\le h&lt;m</span>. Then <span class="math display" data-at="0.3743" data-eq="B.2" data-page="17" id="eq:tone">\begin{aligned}
+ \|(I-P_h)f\|&amp;\le E(m,h,r,a)\|f\|,\\
+ E(m,h,r,a)&amp;=\sum_{j=h-r+1}^h
+ \left[\sum_{k=j-h+r}^{\min(j,r)}
+       \binom rk\binom{r+j-k-1}{j-k}\right]
+      (ma/2)^j\sqrt{\frac{(h-j)!}{(h+j)!}} .
+ \end{aligned}</span> To prove this write <span class="math inline">J_0</span> for inclusive prefix summation and <span class="math inline">A(X)=\prod_\nu(1-(1-z_\nu^{-1})X)</span>. Each factor applied to its own exponential leaves a constant vector. The factors commute and summing a polynomial raises degree by at most one. Therefore <span class="math inline">A(J_0)f</span> belongs to the range of <span class="math inline">P_r</span>. For the formal Taylor polynomial <span class="math inline">T</span> of <span class="math inline">1/A</span> through degree <span class="math inline">h-r</span>, the vector <span class="math inline">T(J_0)A(J_0)f</span> belongs to the range of <span class="math inline">P_h</span>. The polynomial <span class="math inline">1-T A</span> has only powers <span class="math inline">h-r+1</span> to <span class="math inline">h</span>. Its coefficient at <span class="math inline">j</span> is bounded in modulus by <span class="math inline">a^j</span> times the inner sum of <a href="#eq:tone">(B.2)</a>, by convolution.</p>
+<p id="para-92">For the required operator estimate let <span class="math inline">\nabla</span> denote forward difference and define <span class="math display">w_j(i)=\prod_{s=1}^j(i+s)(m-i-s),\qquad
+ L_j=(\nabla^j)^* \mathop{\mathrm{diag}}(w_j)\nabla^j,\qquad 0\le i&lt;m-j .</span> Discrete orthogonal polynomials of degree <span class="math inline">l</span> are eigenvectors of <span class="math inline">L_j</span>, with eigenvalue <span class="math inline">(l+j)!/(l-j)!</span> for <span class="math inline">l\ge j</span> and zero otherwise. Indeed the adjoint difference on the weighted polynomial is <span class="math inline">(-1)^j</span> times the backward difference of order <span class="math inline">j</span> because the weight vanishes at the needed outside grid points. The first difference operation, multiplication by <span class="math inline">w_j</span> and the adjoint operation preserve degree in combination and give the claimed leading coefficient. Self-adjointness on the nested polynomial spaces proves the assertion. As <span class="math inline">\nabla^j J_0^j u</span> discards the first <span class="math inline">j</span> entries of <span class="math inline">u</span> and <span class="math inline">w_j(i)\le(m/2)^{2j}</span>, we have <span class="math display">\|(I-P_h)J_0^j u\|\le
+             (m/2)^j\sqrt{(h-j)!/(h+j)!}\,\|u\| .</span> Summing over the polynomial remainder proves <a href="#eq:tone">(B.2)</a>. There is no division by root separation.</p>
+<h3 data-at="0.8024" data-num="B.3" data-page="17" id="combining-bands-and-rounding-the-dictionary">Combining bands and rounding the dictionary</h3>
+<p id="para-93">Demodulate a band of half-width <span class="math inline">F</span> Hz by its center frequency and use <span class="math inline">a=2\pi F/F_s</span>. Let <span class="math inline">V</span> concatenate the individual orthonormal bases remodulated to their respective centers. The positive and negative high bands can equivalently use real columns multiplied by <span class="math inline">\sqrt2</span> times sine and cosine, by a unitary change of columns. Write <span class="math inline">s</span> for a lower bound on the least singular value of <span class="math inline">V</span>, <span class="math inline">E_l</span> for the individual bounds, <span class="math inline">e=(\sum_l E_l^2)^{1/2}</span> and <span class="math inline">E_*=\max_l E_l</span>.</p>
+<p id="para-94">If <span class="math inline">f=\sum_l f_l</span>, the norm of the sum of residuals is at most <span class="math inline">e(\sum_l\|f_l\|^2)^{1/2}</span>. The norm of the concatenated projection coefficients is at least <span class="math inline">\sqrt{1-E_*^2}(\sum_l\|f_l\|^2)^{1/2}</span> and at most <span class="math inline">(\sum_l\|f_l\|^2)^{1/2}</span>. Thus the norm of <span class="math inline">f</span> is at least <span class="math inline">(s\sqrt{1-E_*^2}-e)(\sum_l\|f_l\|^2)^{1/2}</span>. With <span class="math inline">Q</span> the numerical QR basis rounded to a <span class="math inline">2^{-21}</span> grid, put <span class="math inline">\epsilon_Q=\|V-QQ^\top V\|_{\mathrm F}</span> and <span class="math inline">\rho_Q=\|I-Q^\top Q\|_{\mathrm F}</span>. For <span class="math inline">P</span> projecting onto the columns of <span class="math inline">Q</span> we can take <span class="math display">\eta=\frac{e+\epsilon_Q}{s\sqrt{1-E_*^2}-e}</span> whenever the denominator is positive. Indeed the residual on the dictionary is bounded by using <span class="math inline">QQ^\top</span> in place of the optimal projection. If <span class="math inline">1.0001(1-\rho_Q)\ge1</span> then <span class="math inline">1.0001\|Q^\top y\|^2\ge\|Py\|^2</span>.</p>
+<p id="para-95">At <span class="math inline">m=1024</span> the low band uses <span class="math inline">(h,r,F)=(27,8,160)</span> and each of the eight signed high bands uses <span class="math inline">(6,2,12)</span>. Individual errors are below .000402 and .000069 respectively. The expanded dictionary has <span class="math inline">s&gt;.781</span>, <span class="math inline">\rho_Q&lt;1.44\,10^{-5}</span> and <span class="math inline">\epsilon_Q&lt;3.93\,10^{-5}</span>. The final relative errors are below .000424 and .000621 for the low and expanded classes. Apply <a href="#eq:relative">(B.1)</a> block by block with <span class="math inline">\eta=.001</span> to obtain <a href="#eq:corrected">(5.1)</a>. Every linear combination of channels and lags, including the operation <a href="#eq:filter">(6.1)</a>, preserves the common frequency set.</p>
+<h2 data-at="0.3648" data-num="C" data-page="18" id="sec:audit">Search budgets, data and arithmetic</h2>
+<h3 data-at="0.4009" data-num="C.1" data-page="18" id="what-the-error-statements-cover">What the error statements cover</h3>
+<p id="para-96">The primary result uses the original 1% allocation in Section <a href="#sec:active">3</a>. For clarity we also give a joint accounting for the reported counts and positive floors. It uses the same witnesses and a smaller set of thresholds than a continuous search would require. The statement is conditional on a fixed true model. It covers erroneous exclusions at the settings whose assumptions that model satisfies. The two sensitivity families were formulated after looking at the record. The allocation accounts for selection within the listed families, not for unrestricted choices of model or analyses across studies.</p>
+<h4 id="primary-witnesses.">Primary witnesses.</h4>
+<p id="para-97">For the joint statement replace <span class="math inline">.01</span> by <span class="math inline">.002</span> in the original per-tuple allocation. All three positive stride maxima survive, since their original log margins exceed 170, 24 and 40 respectively. The counts of positive settings in Table <a href="#tab:active">1</a> are descriptive summaries of the original scan. They are not used as replicate evidence. Rebuilding the lag Grams with exact integer products and enclosing the eigenvalues gives the following bounds at the maximizing settings. Here the margin is <span class="math inline">x+\log B_j+\log(.002/(2\cdot42840))</span>.</p>
+<div class="center">
+<div class="data-table"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Stride</th>
+<th style="text-align: right;"><span class="math inline">x</span></th>
+<th style="text-align: right;"><span class="math inline">j</span></th>
+<th style="text-align: right;"><span class="math inline">\lambda_j</span> upper</th>
+<th style="text-align: right;"><span class="math inline">-\log B_j</span> upper</th>
+<th style="text-align: right;">Margin lower</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;"><span class="math inline">-6.1956\,10^{-6}</span></td>
+<td style="text-align: right;">191.897</td>
+<td style="text-align: right;">174.53</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;"><span class="math inline">-1.3750\,10^{-5}</span></td>
+<td style="text-align: right;">87.724</td>
+<td style="text-align: right;">22.70</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;"><span class="math inline">-6.0177\,10^{-5}</span></td>
+<td style="text-align: right;">39.469</td>
+<td style="text-align: right;">38.95</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"><span class="math inline">-1.1208\,10^{-4}</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">238.42</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-98">The stride-one crossing has an additional direct-window check.</p>
+<h4 id="symmetric-readout.">Symmetric readout.</h4>
+<p id="para-99">Take <span class="math inline">1\le T\le64</span>, <span class="math inline">0\le g&lt;T</span>, giving <span class="math inline">J_0=2080</span> banks. At each <span class="math inline">(T,g)</span> use the full bank of three-axis unit increments outside the gap. Allocate <span class="math inline">\beta=.005/J_0</span> per bank. The following choices include unused slots.</p>
+<ul>
+<li><p id="para-100">Use within-arm spacings 1 through 8, seven nonempty channel subsets and the three coordinate types in Section <a href="#sec:active">3</a>.</p></li>
+<li><p id="para-101">The metric is the Kronecker product of a time matrix and axis weights <span class="math inline">\mathop{\mathrm{diag}}(1,1,b)</span> restricted to selected axes. At lag <span class="math inline">j</span> the time entries are <span class="math inline">e\,\mathbf 1_{\{j=0\}}+(1-e)\int_0^f\cos(\pi j u)\,\mathrm{d}u</span>, where <span class="math inline">f</span> ranges from .01 to 1 in steps of .01, <span class="math inline">e=10^{-p}</span> for <span class="math inline">p=0,\ldots,7</span> and <span class="math inline">b</span> ranges from .001 to 1 in steps of .001. The integral is positive semidefinite by its Fourier representation and <span class="math inline">e&gt;0</span> makes the metric definite.</p></li>
+<li><p id="para-102">Block length and the two polynomial column counts have at most 4096 choices each. High-frequency centers are integer multiples one through four of an integer from 0 to 9765 Hz. Blocks start at the first valid center and stop at a full block. Only admissible corrections are used, with the rounding and constants of <a href="#eq:corrected">(5.1)</a>. Each design defines its own mean class through the projection error requirement.</p></li>
+<li><p id="para-103">Allow thresholds <span class="math inline">c=j/1000</span> for <span class="math inline">1\le j&lt;1000</span> and <span class="math inline">c=1-j/10^5</span> for <span class="math inline">1\le j\le1000</span>. Use 2000 slots. All numerical witnesses in the sensitivity tables lie in this menu. The tilt <span class="math inline">t</span> requires no additional charge by Theorem <a href="#thm:rate">3</a>.</p></li>
+</ul>
+<p id="para-104">Put <span class="math inline">D_0=2080\cdot4096^3\cdot9766\cdot2000</span>. Taking <span class="math inline">\delta_h=\exp(-76)</span>, the design error sum is bounded by <span class="math display">D_0\cdot8\cdot7\cdot3\cdot100\cdot8\cdot1000\,\mathrm{e}^{-76}
+                   &lt;.000370 .</span> At the reported settings the shared multiplier <span class="math inline">(764309/763904)L_\beta</span> is <span class="math inline">24.18010\ldots</span>. An earlier implementation also checks a continuous-<span class="math inline">c</span> allocation with an additional charge for large angular losses. That extra charge is inactive on the reported witnesses. The discrete menu suffices for all claims here.</p>
+<h4 id="unknown-poles.">Unknown poles.</h4>
+<p id="para-105">Use the true transformed record, with <span class="math inline">\beta=.001/J_0</span> per bank. Use the same block, frequency and threshold slots and the two row patterns of Section <a href="#sec:cube">6.2</a>, with unit spacing. Equation <a href="#eq:code">(6.3)</a> sums out the integer coefficients. The design sum is at most <span class="math inline">2D_0\mathrm{e}^{-80}&lt;1.01\,10^{-13}</span>. The energy multiplier is now <span class="math inline">(764308/763904)L_\beta=27.28718\ldots</span>. No parameter net is taken over the three poles because <a href="#eq:bernstein">(6.2)</a> tests every value. The combined bound for the reported primary maxima and both sensitivity families is therefore below <span class="math display">.002+.005+.000370+.001+1.01\,10^{-13}&lt;.00838 .</span> The calculations use the same acquisition throughout. No step multiplies probabilities of agreement between panels.</p>
+<h3 data-at="0.6549" data-num="C.2" data-page="19" id="numerical-enclosures">Numerical enclosures</h3>
+<h4 id="primary.">Primary.</h4>
+<p id="para-106">The scan uses lag sums with endpoint corrections. The independent check rounds each stored value to the nearest multiple of <span class="math inline">2^{-25}</span> and computes the two direct window Grams of <span class="math inline">U+V</span> and <span class="math inline">U-V</span>. Their entrywise input perturbations are bounded by <span class="math inline">2^{-24}</span>. If <span class="math inline">\widehat A</span> denotes either rounded array and <span class="math inline">h=2^{-24}\sqrt{72n}</span>, then the Gram error is at most <span class="math inline">2\|\widehat A\|_{\mathrm F}h+h^2</span>. Combining with factors <span class="math inline">(1+c)/(4n)</span> and <span class="math inline">-(1-c)/(4n)</span> gives a total operator allowance below <span class="math inline">1.011\,10^{-6}</span>. The eigensolver only supplies a proposed basis and diagonal. Interval calculations check both, including the allowance above.</p>
+<h4 id="sensitivity.">Sensitivity.</h4>
+<p id="para-107">Stored force values scaled by <span class="math inline">2^{55}</span> are exact integers on this file. Split them and their differences into balanced base-<span class="math inline">2^{15}</span> digits. Every floating-point dot product of integer-valued digits has absolute product sum below <span class="math inline">2^{53}</span>, including the intermediate stages checked by the programs. Thus its binary64 result is exact under ordinary double precision product and accumulation. Recombine in arbitrary precision integers. For the causal calculation form the joint six-channel bank before compression to retain every cross term. The temporal projection uses the rounded integer basis. Dictionary and generalized eigenvalue bounds use 192-bit Arb ball arithmetic.</p>
+<p id="para-108">More precisely, for a proposed eigenvector matrix <span class="math inline">V</span> and ordered diagonal <span class="math inline">\Lambda</span>, bound <span class="math inline">\epsilon_G=\|V^\top G V-I\|_{\mathrm F}&lt;1</span> and <span class="math inline">\epsilon_M=\|V^\top M V-\Lambda\|_{\mathrm F}</span>. Min–max on the initial and terminal column spans gives ordered errors at most <span class="math display">\frac{\epsilon_M+\epsilon_G|\Lambda_{ii}|}
+                   {1-\epsilon_G}.</span> Use the upper endpoints of the eigenvalues for the lower bound on <span class="math inline">B_j</span>. Both endpoints are checked for an exact inertia count at <span class="math inline">c_0</span>. For the unknown poles we need only an upper bound on the last eigenvalue of each of the 27 controls per row. These numerical enclosures treat stored numbers as inputs. They quantify computational error, separately from physical acquisition assumptions.</p>
+<h3 data-at="0.3143" data-num="C.3" data-page="20" id="rows-used-in-the-unknown-pole-analysis">Rows used in the unknown-pole analysis</h3>
+<p id="para-109">For independent replication we give the actual integer vectors in Table <a href="#tab:poles">4</a> order. The entries below act directly on the increments, starting with the difference between distances <span class="math inline">g+1</span> and <span class="math inline">g</span>. All descriptions use the alternating sign option of <a href="#eq:code">(6.3)</a>. The pair in the left margin gives the difference order and the scale used only to charge the selection.</p>
+<pre><code>g=1, four probes
+ (2,1) x and y
+   8 -7 0 7 -15 21 -26 28 -30 29 -27 24 -20 16 -12 7
+  -4 1 1 -3 5 -6 6 -5 4 -4 3 -2 2 -1 0
+ (0,2) z
+   30 -12 10 -5 0 2 -4 5 -6 0 -2 1 0 -1 0 0
+   1 -2 -3 1 -1 0 0 -1 1 0 -1 -2 0 -1 1
+ (2,2) z
+   8 -2 6 -7 9 -12 15 -18 20 -25 26 -28 29 -30 30 -29
+   29 -28 25 -24 22 -20 17 -15 13 -10 8 -7 4 -3 2
+
+g=1, three probes
+ (2,1) x, y and z
+   0 -4 10 -17 25 -34 43 -51 59 -66 72 -76 79 -80 80 -78
+   75 -71 66 -60 53 -46 39 -33 26 -20 15 -11 7 -4 2
+
+g=2, three probes
+ (2,1) x, y and z
+  -5 14 -24 36 -49 62 -75 86 -97 106 -113 117 -120 120 -118
+   114 -108 101 -92 82 -72 61 -51 41 -32 24 -17 11 -7 3
+
+g=4, three probes
+ (2,0.5) x, y and z
+   7 -14 20 -25 29 -33 36 -38 39 -40 40 -39 37 -35
+   33 -30 27 -24 21 -18 15 -12 9 -7 5 -3 2 -1</code></pre>
+<h3 data-at="0.0808" data-num="C.4" data-page="21" id="reproduction">Reproduction</h3>
+<p id="para-110">The source supplement contains the active protocol at repository commit <code>d5cdae56c8</code>, the full panel results, the integer rows, the metric and tilt choices, the vector figures and a single entry point for replay. The acquisition is identified by the versioned DOI in <span class="citation" data-cites="data"><a href="#cite.data">[12]</a></span>. Its SHA-256 digest is</p>
+<div class="center">
+<p id="para-111">da1d901b6ff1a13fb3e44b2ff21bb7d80c44bd45497ca752604b6607ffc1b428</p>
+</div>
+<p id="para-112">Use the three <code>Force HF</code> datasets numbered <code>1x</code>, <code>1y</code>, <code>1z</code>. The reader checks the common start time <span class="math inline">1646994550915928200</span> ns and each stop time against the stored length at a spacing of 12800 ns. The diagnostic permutation uses NumPy’s default generator with seed 143025 and the same row order on all axes. The supplementary scripts operate on a user-supplied cache and can fetch the identified public file by request.</p>
+<p id="para-113">For Figure <a href="#fig:spectrum">2</a>, difference the third channel once and take the unwindowed discrete Fourier transform of the full increment record. Divide squared moduli by their median over positive frequencies and use <span class="math inline">10\log_{10}</span> units. Split these frequencies in order into 512 nearly equal bins and retain the maximum in each. The unbinned maxima within the four specified bands are at 8766.388, 17532.673, 26299.470 and 35065.857 Hz. This display uses the data after access and has no role in the primary confidence allocation.</p>
+<h3 data-at="0.4073" data-num="C.5" data-page="21" id="earlier-acquisitions-specified-for-context">Earlier acquisitions specified for context</h3>
+<p id="para-114">The active protocol also requested a retrospective comparison with two previously examined four-channel acquisitions in the same deposit. At 100 kHz use channels <span class="math inline">1x,1y,2x,2y</span> in the stored order. The first file supplies the voltage arrays under calibration item 2, and the second supplies the high-frequency force arrays. Apply the original angular scan with all 15 nonempty channel subsets and no sinusoid allowance. The scan uses 660 settings per stride with the original denominator changed from seven subsets to fifteen. No selection or rate claim on these files is included in the active-file error budget.</p>
+<div class="center">
+<div class="data-table"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Earlier file</th>
+<th style="text-align: right;">Samples</th>
+<th style="text-align: right;">Stride 1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">4</th>
+<th style="text-align: right;">8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>raw_data_in_item.h5</code></td>
+<td style="text-align: right;">1,000,000</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>noise_floor.h5</code></td>
+<td style="text-align: right;">1,000,139</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+<p id="para-115">Both full-cadence maxima use all four channels over three offsets. The permuted maxima are zero throughout. The equally large score on the file named <code>noise_floor.h5</code> reinforces the importance of the recording chain. We do not assume that this file is an independent matched blank for the active acquisition. Differences in clock, channels and processing preclude a direct subtraction of these counts. All per-setting results are included in the supplementary comparison panel.</p>

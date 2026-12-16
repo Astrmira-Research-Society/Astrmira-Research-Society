@@ -1,0 +1,533 @@
+#ars-reading {
+  --mute: var(--secondary);
+  --l: light-dark(#246787, #95cce5);
+  --r: light-dark(#996537, #e0b981);
+  --s: light-dark(#346b73, #8fc5ca);
+  --d: light-dark(#a36c3b, #dfb780);
+  --lbleed: light-dark(#709bb3, #3b728e);
+  --rbleed: light-dark(#c4a37a, #96785c);
+  --one: var(--l);
+  --two: var(--r);
+  --math: 'Cambria Math', 'Times New Roman', serif;
+  container: ar / inline-size;
+}
+#ars-reading[data-direction='back'] {
+  --one: var(--r);
+  --two: var(--l);
+}
+#ars-reading .ar-copy {
+  color: var(--ink);
+  min-width: 0;
+  font: inherit;
+}
+#ars-reading .ar-copy p {
+  margin: 0;
+  font: inherit;
+}
+#ars-reading svg {
+  width: 18px;
+  height: 18px;
+}
+#ars-reading .ar-note h3,
+#ars-reading .ar-bottom-def h3 {
+  margin: 0;
+}
+#ars-reading .ar-textrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(155px, 21%);
+  gap: 5.5%;
+  margin-top: 18px;
+}
+#ars-reading .ar-pole,
+#ars-reading .ar-lag {
+  font-family: var(--math);
+}
+#ars-reading .ar-copy .ar-cont {
+  margin-top: 0.32em;
+}
+#ars-reading .ar-math,
+#ars-reading button.ar-symbol,
+#ars-reading .ar-pole {
+  font-family: var(--math);
+  white-space: nowrap;
+  letter-spacing: 0.004em;
+  line-height: 1;
+  font-weight: 400;
+}
+#ars-reading .ar-copy p .ar-math {
+  font-size: 0.98em;
+}
+#ars-reading :is(sup, sub) {
+  position: relative;
+  font-size: 0.68em;
+  line-height: 0;
+  vertical-align: baseline;
+}
+#ars-reading sub {
+  bottom: -0.22em;
+  font-style: italic;
+}
+#ars-reading sup {
+  top: -0.55em;
+}
+#ars-reading .ar-up {
+  margin-left: -0.32em;
+  font-size: 0.62em;
+}
+#ars-reading button.ar-symbol {
+  font-size: 1.03em;
+  display: inline;
+  font-style: italic;
+  color: var(--l);
+  transition: color 0.42s;
+}
+#ars-reading button.ar-symbol[data-term='D'] {
+  color: var(--d);
+}
+#ars-reading .ar-symbol:before {
+  content: '';
+  position: absolute;
+  inset: -3px;
+}
+#ars-reading .ar-symbol:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.03em;
+  border-bottom: 1px dotted currentColor;
+  opacity: 0.58;
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+#ars-reading .ar-symbol:is(:hover, [aria-pressed='true']):after {
+  border-bottom-style: solid;
+  opacity: 1;
+  transform: translateY(-1px);
+}
+#ars-reading .ar-lists {
+  display: flex;
+  justify-content: center;
+  gap: clamp(16px, 5cqw, 58px);
+  font-size: 1.09em;
+  flex-wrap: wrap;
+  row-gap: 12px;
+  line-height: 1.35;
+  margin: 0.88em 0 0.92em;
+  letter-spacing: 0.005em;
+}
+#ars-reading .ar-lhs,
+#ars-reading .ar-rhs {
+  transition: color 0.48s;
+}
+#ars-reading .ar-lhs,
+#ars-reading button.arm-left {
+  color: var(--one);
+}
+#ars-reading .ar-rhs,
+#ars-reading button.arm-right {
+  color: var(--two);
+}
+#ars-reading .ar-note,
+#ars-reading .ar-result {
+  color: var(--mute);
+  align-self: start;
+  padding-top: 6px;
+}
+#ars-reading .ar-note-rule {
+  height: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: -5px;
+  color: var(--r);
+}
+#ars-reading .ar-note-rule:after,
+#ars-reading .ar-rule {
+  display: block;
+  content: '';
+  background: var(--hair);
+  height: 1px;
+  flex: 1;
+}
+#ars-reading .ar-note-rule svg {
+  width: 17px;
+  height: 17px;
+}
+#ars-reading .ar-definition {
+  margin-top: 12px;
+}
+#ars-reading :is(.ar-definition, .ar-bottom-def) h3 {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  font: 500 12px/1.32 var(--sans);
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+#ars-reading .ar-var {
+  font-size: 22px;
+  color: var(--l);
+}
+#ars-reading .ar-explain {
+  font: 400 15px/1.45 var(--serif);
+  margin-top: 8px;
+  color: var(--mute);
+  text-wrap: pretty;
+}
+#ars-reading .ar-plate {
+  margin: clamp(12px, 1.7cqw, 30px) 0 0;
+}
+#ars-reading .ar-instrument {
+  margin-inline: -5.2%;
+  height: clamp(154px, 21cqw, 248px);
+  position: relative;
+  user-select: none;
+  touch-action: pan-y;
+}
+#ars-reading .ar-paper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+#ars-reading .ar-pole {
+  position: absolute;
+  bottom: 2px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  background: var(--page);
+  font-size: 15px;
+  transition:
+    color 0.6s,
+    background 0.42s;
+}
+#ars-reading .ar-begin {
+  color: var(--one);
+}
+#ars-reading .ar-end {
+  color: var(--two);
+}
+#ars-reading .ar-center {
+  left: 50%;
+  color: var(--ink);
+}
+#ars-reading .ar-drag {
+  position: absolute;
+  inset: 0;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+#ars-reading input[type='range'] {
+  position: absolute;
+  inset: 0;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+}
+#ars-reading .ar-drag:has(:focus-visible),
+#ars-reading .ar-mini:has(:focus-visible) {
+  outline: 1.5px solid var(--l);
+  outline-offset: 3px;
+}
+#ars-reading .ar-range {
+  pointer-events: none;
+}
+#ars-reading .ar-plate figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+  min-height: 42px;
+  border-bottom: 1px solid var(--hair);
+  padding: 0 0 7px;
+  color: var(--mute);
+  font: 400 12px/1.5 var(--sans);
+}
+#ars-reading .ar-fig-title,
+#ars-reading .ar-fig-actions,
+#ars-reading button.ar-reverse {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+#ars-reading .ar-fig-title em {
+  font: italic 400 16px/1 var(--serif);
+  margin-top: 3px;
+}
+#ars-reading .ar-fig-title span {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+}
+#ars-reading .ar-fig-title span:before {
+  content: '';
+  width: 25px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.62;
+}
+#ars-reading .ar-fig-actions {
+  gap: 21px;
+}
+#ars-reading .ar-lag {
+  font-size: 16px;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+#ars-reading .ar-lag output {
+  display: inline-block;
+  width: 1.1em;
+}
+#ars-reading button.ar-reverse {
+  color: var(--ink);
+  gap: 8px;
+  font-weight: 500;
+  min-height: 36px;
+}
+#ars-reading button.ar-reverse svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.75s cubic-bezier(0.55, 0, 0.25, 1);
+}
+#ars-reading button.ar-reverse[aria-pressed='true'] svg {
+  transform: rotate(-180deg);
+}
+#ars-reading button.ar-reverse:hover {
+  color: var(--r);
+}
+#ars-reading .ar-second {
+  margin-top: clamp(18px, 2.6cqw, 30px);
+}
+#ars-reading .katex {
+  font-size: 0.96em;
+  white-space: nowrap;
+  line-height: 1.15;
+}
+#ars-reading button.ar-symbol {
+  color: var(--l);
+  font: inherit;
+  line-height: 1.08;
+  display: inline;
+  white-space: nowrap;
+}
+#ars-reading .ar-symbol[data-term='D'] {
+  color: var(--d);
+}
+#ars-reading .ar-copy button.arm-right {
+  color: var(--two);
+}
+#ars-reading .ar-copy button.arm-left {
+  color: var(--one);
+}
+#ars-reading .ar-lock {
+  white-space: nowrap;
+}
+#ars-reading .ar-equation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 1.06em 0;
+  color: var(--ink);
+  line-height: 1.3;
+  font-size: 1.04em;
+}
+#ars-reading .ar-original-equation {
+  margin: auto;
+}
+#ars-reading .ar-f1 {
+  display: block;
+}
+#ars-reading .ar-f2 {
+  display: flex;
+  margin: 0.66em 0 0 1.49em;
+  align-items: baseline;
+  flex-wrap: wrap;
+  row-gap: 0.46em;
+}
+#ars-reading .ar-f2 > span {
+  white-space: nowrap;
+}
+#ars-reading .ar-eqid {
+  font: 400 0.95em var(--serif);
+  color: var(--mute);
+  letter-spacing: 0.01em;
+}
+#ars-reading .ar-bottom-def {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hair);
+}
+#ars-reading .ar-eqid:hover {
+  color: var(--l);
+}
+#ars-reading .ar-eqid:after {
+  content: '';
+  position: absolute;
+  inset: -11px 0 -11px -6px;
+}
+#ars-reading .ar-rule {
+  display: none;
+}
+#ars-reading .ar-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: baseline;
+  font: 500 12px/1 var(--sans);
+  letter-spacing: -0.012em;
+  color: var(--ink);
+}
+#ars-reading .ar-orientation {
+  color: var(--mute);
+  font: italic 400 15px/1.1 var(--serif);
+}
+#ars-reading .ar-balance {
+  margin: 17px 0 13px;
+}
+#ars-reading .ar-balance > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 17px;
+  color: var(--s);
+  margin-top: 13px;
+}
+#ars-reading .ar-balance > div + div {
+  color: var(--d);
+}
+#ars-reading .ar-balance .ar-math {
+  width: 1.3em;
+}
+#ars-reading .ar-balance output {
+  font: 400 12px/1 var(--sans);
+  font-variant-numeric: tabular-nums lining-nums;
+  min-width: 4em;
+  text-align: right;
+}
+#ars-reading .ar-axis {
+  position: relative;
+  height: 1px;
+  flex: auto;
+  background: var(--hair);
+}
+#ars-reading .ar-axis:before {
+  content: '';
+  position: absolute;
+  height: 10px;
+  top: -5px;
+  left: 50%;
+  width: 1px;
+  background: var(--mute);
+}
+#ars-reading .ar-axis i {
+  position: absolute;
+  height: 1.6px;
+  top: -0.3px;
+  width: calc(var(--wide, 0) * 1%);
+  left: 50%;
+  background: currentColor;
+  transform: scaleX(var(--sg, 1));
+  transform-origin: left;
+}
+#ars-reading .ar-axis i:after {
+  content: '';
+  position: absolute;
+  width: 5.5px;
+  height: 5.5px;
+  background: currentColor;
+  right: -3px;
+  top: -2px;
+  border-radius: 50%;
+}
+#ars-reading .ar-example p {
+  font: 400 14px/1.45 var(--serif);
+  color: var(--mute);
+}
+
+#ars-reading .ar-original-equation {
+  min-width: 0;
+  overflow: auto;
+  padding: 5px 0;
+}
+#ars-reading .ar-symbol {
+  position: relative;
+}
+#ars-reading .ar-instrument {
+  margin-inline: -2%;
+}
+#ars-reading .ar-plate {
+  padding: 0;
+}
+#ars-reading .ar-plate figcaption {
+  font-style: normal;
+  text-align: start;
+}
+#ars-reading .ar-note .ar-explain,
+#ars-reading .ar-example p {
+  margin: 6px 0;
+}
+#ars-reading .ar-label {
+  flex-wrap: wrap;
+}
+#ars-reading .ar-example p {
+  margin-block: 0;
+}
+#ars-reading .ar-equation .ar-eqid {
+  flex-shrink: 0;
+  position: relative;
+}
+@container ar (max-width:690px) {
+  #ars-reading .ar-textrow {
+    display: block;
+  }
+  #ars-reading .ar-note {
+    margin-top: 12px;
+  }
+  #ars-reading .ar-definition {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  #ars-reading .ar-result {
+    margin-top: 20px;
+  }
+  #ars-reading .ar-balance {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+  }
+  #ars-reading .ar-balance > div {
+    flex: 1;
+  }
+  #ars-reading .ar-fig-title {
+    display: none;
+  }
+  #ars-reading .ar-fig-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  #ars-reading .ar-f2 {
+    margin-left: 0;
+  }
+  #ars-reading .ar-equation {
+    font-size: 0.92em;
+  }
+  #ars-reading .ar-label {
+    justify-content: start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ars-reading * {
+    transition: none !important;
+  }
+}

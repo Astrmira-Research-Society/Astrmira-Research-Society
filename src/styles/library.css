@@ -197,7 +197,9 @@ html:not(.js) .library .ab-shelf {
    prevents Chromium clipping it to the viewport during long scrolls. */
 @supports (transition-behavior: allow-discrete) {
   .library .ab-lid {
-    transition: transform .72s var(--hinge) .093s, transform-style 0s .813s allow-discrete;
+    transition:
+      transform 0.72s var(--hinge) 0.093s,
+      transform-style 0s 0.813s allow-discrete;
   }
 }
 .library .ab-lid:before,
@@ -411,7 +413,11 @@ html:not(.js) .library .ab-shelf {
       transparent 96%,
       light-dark(#fffef8, #b0c2d32d) 99.8%
     ),
-    radial-gradient(ellipse 90% 85% at 58% 28%, light-dark(#fffefb, #364553), light-dark(#f7f6f1, #2b3947) 88%);
+    radial-gradient(
+      ellipse 90% 85% at 58% 28%,
+      light-dark(#fffefb, #364553),
+      light-dark(#f7f6f1, #2b3947) 88%
+    );
 }
 .library .ab-folio:after {
   background: linear-gradient(90deg, #0a172470 2%, #1018225c 10%, #2e34392e 14.6%, transparent 22%)
@@ -596,5 +602,291 @@ html:not(:lang(zh)) .library .ab-inside .ab-drawing {
   }
   html:not(:lang(zh)) .library .result-count {
     font-size: 12px;
+  }
+}
+
+.library [hidden],
+.library:not(.ready) .catalogue,
+html:not(.js) .library :is(.facet, .switches) {
+  display: none;
+}
+.library .tools {
+  margin: 18px 0 0;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+}
+.library .lookup {
+  padding-block: 7px;
+}
+.library .lookup input {
+  width: clamp(140px, 15vw, 230px);
+}
+.switches,
+.switches :is(a, button),
+.facet,
+.facet label,
+.paging,
+.paging button,
+.cat-meta,
+.cat-links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.switches {
+  gap: clamp(12px, 1.8vw, 26px);
+  color: var(--fine);
+  font-size: 13px;
+}
+.switches :is(a, button) {
+  padding: 10px 0;
+  min-height: 42px;
+}
+.switches [aria-pressed='true'],
+.switches :is(a, button):hover {
+  color: var(--blue);
+}
+.switches [aria-pressed='true'] {
+  box-shadow: inset 0 -1px var(--blue);
+}
+.switches .icon {
+  width: 18px;
+  height: 18px;
+}
+.facet {
+  flex-wrap: wrap;
+  margin: 13px 0 clamp(28px, 3vw, 50px);
+  gap: 5px 25px;
+  font-size: 13px;
+  color: var(--secondary);
+}
+.facet select {
+  max-width: min(215px, 96%);
+  border: 0;
+  font: inherit;
+  color: inherit;
+  background: var(--page);
+  padding: 8px 0;
+  cursor: pointer;
+}
+.facet label {
+  cursor: pointer;
+  gap: 6px;
+}
+.facet input {
+  accent-color: var(--blue);
+  width: 15px;
+  height: 15px;
+}
+.facet button {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  margin-inline-start: auto;
+}
+.library .ab-title.dense:not(.wide),
+html:not(:lang(zh)) .library .ab-title.dense {
+  font-size: 6.15cqw;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.library .ab-front .ab-title {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.library .ab-front .ab-title:not(.wide):lang(zh) {
+  font-size: 7.7cqw;
+}
+.library .ab-by.long {
+  font-size: 4.36cqw;
+}
+html .library .ab-volume .ab-front h2.ab-title[lang='en'].long {
+  font: 425 6.85cqw/1.11 var(--serif);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+html .library .ab-volume .ab-front h2.ab-title[lang='en'].dense {
+  font-size: 5.95cqw;
+}
+html .library .ab-volume .ab-front h2.ab-title[lang='en'] {
+  direction: ltr;
+  line-height: 1.1;
+}
+.library .ab-inside .ab-brief {
+  overflow-wrap: anywhere;
+}
+.catalogue article {
+  padding-block: 32px;
+  display: grid;
+  grid-template-columns: 14% 1fr auto;
+  column-gap: 5%;
+  align-items: start;
+  border-top: 1px solid var(--hair);
+}
+.catalogue article:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.catalogue .thumb img {
+  width: 100%;
+  height: auto;
+}
+.catalogue .thumb {
+  margin-top: 1em;
+}
+[data-theme='dark'] .catalogue .thumb img {
+  filter: invert(1) hue-rotate(180deg) saturate(0.55);
+}
+.cat-copy {
+  min-width: 0;
+  max-width: 810px;
+}
+.cat-copy h2 {
+  font: 450 clamp(22px, 2.1vw, 34px)/1.27 var(--serif);
+  letter-spacing: -0.017em;
+  margin: 12px 0;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+}
+.cat-copy mark,
+.reader-match {
+  background: light-dark(#ebdab9, #513b20);
+  color: inherit;
+}
+.cat-meta,
+.cat-copy summary,
+.cat-links {
+  color: var(--secondary);
+  font: 430 13px/1.55 var(--sans);
+  letter-spacing: 0.01em;
+}
+.cat-meta {
+  gap: 20px;
+}
+.cat-by {
+  font: 410 17px/1.4 var(--serif);
+  color: var(--secondary);
+}
+.cat-copy summary {
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  padding-block: 10px;
+  color: var(--blue);
+}
+.cat-copy summary:after {
+  content: '+';
+}
+.cat-copy details[open] summary:after {
+  content: '−';
+}
+.cat-copy p {
+  font: 400 18px/1.58 var(--serif);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.cat-links {
+  padding-top: 28px;
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  color: var(--blue);
+}
+.cat-links a {
+  min-height: 32px;
+}
+.cat-links a:hover,
+.cat-copy h2 a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.21em;
+}
+.cat-links .icon {
+  width: 15px;
+}
+.paging {
+  margin-top: 60px;
+  border-top: 1px solid var(--hair);
+  padding-block: 20px;
+  justify-content: space-between;
+  color: var(--blue);
+  font-size: 14px;
+}
+.paging button {
+  min-height: 44px;
+}
+.paging button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+[dir='rtl'] .paging .icon {
+  scale: -1 1;
+}
+.paging span {
+  font-family: var(--serif);
+  font-size: 19px;
+}
+@container shelf (max-width:900px) {
+  .switches span {
+    display: none;
+  }
+  .switches {
+    gap: 6px;
+  }
+  .switches :is(a, button) {
+    width: 40px;
+    justify-content: center;
+  }
+}
+@container shelf (max-width:710px) {
+  .library .tools {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .library .filters button {
+    padding-block: 14px;
+  }
+  .library .lookup {
+    width: 100%;
+    padding-bottom: 14px;
+  }
+  .library .lookup input {
+    width: 100%;
+  }
+  .facet {
+    gap: 4px 13px;
+  }
+  .facet select {
+    max-width: 44%;
+  }
+  .catalogue article {
+    grid-template-columns: 1fr;
+    padding-block: 24px;
+  }
+  .cat-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+  .catalogue .thumb {
+    display: none;
+  }
+  .library .switches {
+    grid-column: 1/-1;
+    grid-row: 3;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .switches :is(a, button) {
+    width: auto;
+  }
+  .switches span {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .library * {
+    transition: none !important;
   }
 }

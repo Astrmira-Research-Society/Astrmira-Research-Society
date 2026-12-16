@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
+.glint { color:var(--metal) }
+.trace { color:var(--engrave) }
+:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
+@media(prefers-color-scheme:dark){
+  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
+}
+:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+@media(prefers-reduced-motion:no-preference){
+  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
+    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
+    transform-origin:120px 75px
+  }
+  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
+  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
+  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
+  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
+  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
+  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
+  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
+  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
+  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
+  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
+  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
+  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
+  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+}
+@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
+@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
+@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
+@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
+@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
+@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
+@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
+@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
+@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
+@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
+@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
+]]></style>
+<g id="cover"/><g id="play"/><g id="preview"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20.00 22.00h111.29654299936134v100h-111.29654299936134Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M23.00 25.13h114.93670570383114v97.3h-114.93670570383114Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M26.00 28.25h118.43741410475127v94.6h-118.43741410475127Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M29.00 31.38h121.74404081836757v91.9h-121.74404081836757Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M32.00 34.50h124.80498704074402v89.2h-124.80498704074402Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M35.00 37.63h127.57248772984039v86.5h-127.57248772984039Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M38.00 40.75h130.0033569630179v83.8h-130.0033569630179Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M41.00 43.88h132.05966183891806v81.1h-132.05966183891806Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M44.00 47.00h133.70931440770144v78.4h-133.70931440770144Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M47.00 50.13h134.92657239277278v75.7h-134.92657239277278Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M50.00 53.25h135.69244089039745v73h-135.69244089039745Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M53.00 56.38h135.99496877882143v70.3h-135.99496877882143Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M56.00 59.50h135.8294352115289v67.6h-135.8294352115289Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M59.00 62.63h135.19842328447334v64.9h-135.19842328447334Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M62.00 65.75h134.11177972772902v62.199999999999996h-134.11177972772902Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M65.00 68.88h132.58646125056163v59.5h-132.58646125056163Z" class="" stroke-width="0.64" opacity="0.57" pathLength="1"/>
+<path d="M46 41H205V119H46Z" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
+<path d="M46 41H205V119H46Z" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
+<circle cx="46" cy="41" r="3" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+<circle cx="205" cy="119" r="3" stroke="none" fill="currentColor" opacity="1" class="glint"/>
+</g>
+</svg>

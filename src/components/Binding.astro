@@ -11,10 +11,12 @@ const cover = lang === 'zh' ? p.cover : undefined;
 const href = url(lang,'research/'+p.id);
 const figure = '/figures/'+(p.figure||'default')+'.svg';
 const titles = new Set(languages.map(code => paperText(code, p).title));
-const words = [...titles,p.doi,...p.authors.map(a=>a.name)].join(' ').toLowerCase();
+const words = [...titles,p.doi,p.family,...p.also,...p.authors.flatMap(a=>[a.name,a.orcid]),
+  ...p.keywords,p.abstract,p.question.join(' '),p.findings.join(' '),
+  ...p.versions.flatMap(v=>[v.title,v.doi]),p.topic,fields[p.field]].join(' ').toLowerCase();
 const long = !chinese(lang) && title.length>65;
 ---
-<article class="ab-volume" data-id={p.id} style={'--study: study-'+p.id} data-field={p.field} data-words={words} data-title={title}>
+<article class="ab-volume" data-id={p.id} style={'--study: study-'+p.id} data-field={p.field} data-topic={p.topic} data-month={p.date.slice(0,7)} data-author={p.authors.map(a=>a.name).join('|')} data-words={words} data-title={title}>
   <div class="ab-block">
     <button class="ab-book" type="button" aria-expanded="false" aria-controls={'note-'+p.id}
       aria-label={book.open+' · '+title}></button>
@@ -38,7 +40,7 @@ const long = !chinese(lang) && title.length>65;
     <div class="ab-lid">
       <div class="ab-front">
         <div class="ab-top"><span>{fields[p.field]}</span><time dir="ltr" datetime={p.date}>{p.date.replaceAll('-','.')}</time></div>
-        <h2 class:list={['ab-title', {long, wide:cover?.some(line=>line.length>=10)}]}>
+        <h2 dir="auto" lang={title===p.original?'en':undefined} class:list={['ab-title', {long, dense:title.length>108, wide:cover?.some(line=>line.length>=10)}]}>
           {!cover ? title : cover.map(line=><span>{line}</span>)}
         </h2>
         <p class:list={['ab-by',{long:p.authors.length>=3}]} lang="en" dir="ltr">{p.authors.map((author,i)=><>{i>0?' · ':''}<span>{author.name}</span></>)}</p>

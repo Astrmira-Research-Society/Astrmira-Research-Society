@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
+.glint { color:var(--metal) }
+.trace { color:var(--engrave) }
+:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
+@media(prefers-color-scheme:dark){
+  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
+}
+:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+@media(prefers-reduced-motion:no-preference){
+  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
+    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
+    transform-origin:120px 75px
+  }
+  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
+  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
+  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
+  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
+  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
+  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
+  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
+  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
+  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
+  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
+  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
+  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
+  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+}
+@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
+@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
+@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
+@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
+@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
+@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
+@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
+@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
+@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
+@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
+@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
+]]></style>
+<g id="cover"/><g id="play"/><g id="preview"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="22.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="142.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="157.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="172.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="187.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="202.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="217.00" cy="19.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="22.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="142.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="157.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="172.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="187.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="202.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="217.00" cy="33.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="22.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="142.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="157.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="172.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="187.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="202.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="217.00" cy="47.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="142.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="157.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="172.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="187.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="61.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="142.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="157.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="172.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="187.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="75.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="112.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="127.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="142.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="157.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="172.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="187.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="89.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="82.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="97.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="112.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="127.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="142.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="157.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="172.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="187.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="103.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="52.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="67.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="82.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="97.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="112.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="127.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="142.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="157.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="172.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="187.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="117.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="22.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class=""/>
+<circle cx="37.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="52.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="67.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="82.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="97.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="112.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="127.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="142.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="157.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="172.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="187.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="202.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<circle cx="217.00" cy="131.00" r="1.6" stroke="none" fill="currentColor" opacity="0.66" class="trace"/>
+<path d="M20.00 133.96L220.00 43.96" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
+<path d="M20.00 133.96L220.00 43.96" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
+</g>
+</svg>

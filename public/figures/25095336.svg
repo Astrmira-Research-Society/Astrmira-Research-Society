@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate { color:#47738a;--engrave:#13394e;--metal:#8a552a }
+.glint { color:var(--metal) }
+.trace { color:var(--engrave) }
+:is(#cover,#preview):target ~ .plate { color:#557283;--engrave:#344e60;--metal:#78695a }
+@media(prefers-color-scheme:dark){
+  :is(#cover,#preview):target ~ .plate { color:#8ea6b7;--engrave:#afc3d1;--metal:#c1b9a9 }
+}
+:is(#cover,#preview):target ~ .plate .ray circle { fill:var(--engrave) }
+@media(prefers-reduced-motion:no-preference){
+  :is(#play,#preview):target ~ .plate :is(.ray,.sample,.runner,.window,.timemark,.plane,.seam,.sector){
+    animation-duration:7s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;animation-delay:.46s;animation-fill-mode:both;
+    transform-origin:120px 75px
+  }
+  :is(#play,#preview):target ~ .plate .r0{animation-name:abFirst}
+  :is(#play,#preview):target ~ .plate .r1{animation-name:abSecond}
+  :is(#play,#preview):target ~ .plate .r2{animation-name:abThird}
+  :is(#play,#preview):target ~ .plate .sample{animation-name:abWindow}
+  :is(#play,#preview):target ~ .plate .runner{animation-name:abTravel;stroke-dasharray:.14 .86}
+  :is(#play,#preview):target ~ .plate .window{animation-name:abSlide}
+  :is(#play,#preview):target ~ .plate .timemark{animation-name:abTime;transform:translateX(calc(90px * sin(var(--ars-phase))))}
+  :is(#play,#preview):target ~ .plate .timemark path{transform-origin:120px 75px;transform:scaleY(cos(var(--ars-phase)))}
+  :is(#play,#preview):target ~ .plate .timemark circle:first-of-type{transform:translateY(calc(39px * (1 - cos(var(--ars-phase)))))}
+  :is(#play,#preview):target ~ .plate .timemark circle:last-of-type{transform:translateY(calc(39px * (cos(var(--ars-phase)) - 1)))}
+  :is(#play,#preview):target ~ .plate .plane{animation-name:abFlatten}
+  :is(#play,#preview):target ~ .plate .seam{animation-name:abRank}
+  :is(#play,#preview):target ~ .plate .sector{animation-name:abAngle}
+}
+@keyframes abFirst{0%,100%{opacity:0}12%,88%{opacity:1}}
+@keyframes abSecond{0%,26%,100%{opacity:0}38%,88%{opacity:1}}
+@keyframes abThird{0%,52%,100%{opacity:0}64%,88%{opacity:1}}
+@keyframes abWindow{0%,7%,97%,100%{opacity:.14}28%,74%{opacity:1}}
+@keyframes abTravel{0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-.86}}
+@keyframes abSlide{0%,100%{transform:translateX(-150px)}22%{transform:translateX(-100px)}45%{transform:translateX(-50px)}64%,85%{transform:translateX(0)}}
+@property --ars-phase{syntax:"<angle>";inherits:true;initial-value:0deg}
+@keyframes abTime{0%,100%{--ars-phase:-64deg}50%{--ars-phase:64deg}}
+@keyframes abFlatten{0%,14%,100%{transform:scaleY(1)}48%,69%{transform:scaleY(0)}}
+@keyframes abRank{0%,27%,91%,100%{opacity:0}47%,69%{opacity:1}}
+@keyframes abAngle{0%,100%{transform:rotate(-95deg);opacity:0}12%{opacity:.4}52%,78%{transform:rotate(0);opacity:1}88%{transform:rotate(0);opacity:0}}
+]]></style>
+<g id="cover"/><g id="play"/><g id="preview"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15.00 20.00L15.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="15.00" cy="96.03" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M29.00 20.00L29.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="29.00" cy="112.45" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M43.00 20.00L43.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="43.00" cy="86.97" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M57.00 20.00L57.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="57.00" cy="30.53" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M71.00 20.00L71.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="71.00" cy="58.79" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M85.00 20.00L85.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="85.00" cy="103.00" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M99.00 20.00L99.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="99.00" cy="109.98" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M113.00 20.00L113.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="113.00" cy="77.97" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M127.00 20.00L127.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="127.00" cy="28.48" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M141.00 20.00L141.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="141.00" cy="66.91" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M155.00 20.00L155.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="155.00" cy="108.74" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M169.00 20.00L169.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="169.00" cy="105.78" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M183.00 20.00L183.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="183.00" cy="69.25" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M197.00 20.00L197.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="197.00" cy="28.36" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M211.00 20.00L211.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="211.00" cy="75.74" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M225.00 20.00L225.00 130.00" class="" stroke-width="0.66" opacity="0.36" pathLength="1"/>
+<circle cx="225.00" cy="112.95" r="2.6" stroke="none" fill="currentColor" opacity="1" class="trace"/>
+<path d="M29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L29.00 112.45L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L29.00 112.45L43.00 86.97L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="" stroke-width="0.64" opacity="0.38" pathLength="1"/>
+<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="trace" stroke-width="1.1" opacity="0.86" pathLength="1"/>
+<path d="M15.00 96.03L29.00 112.45L43.00 86.97L57.00 30.53L71.00 58.79L85.00 103.00L99.00 109.98L113.00 77.97L127.00 28.48L141.00 66.91L155.00 108.74L169.00 105.78L183.00 69.25L197.00 28.36L211.00 75.74L225.00 112.95" class="runner glint" stroke-width="1.8" opacity="1" pathLength="1"/>
+</g>
+</svg>

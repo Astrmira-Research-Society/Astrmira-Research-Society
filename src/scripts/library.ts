@@ -61,111 +61,231 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-function filter(animate = true) {
-  const q = search.value.trim().toLowerCase();
-  const moving = animate && !reduced.matches;
-  const before = new Map<HTMLElement, DOMRect>();
-  if (moving) {
-    for (const book of volumes) if (!book.hidden) before.set(book, book.getBoundingClientRect());
+const shelf = section.querySelector<HTMLElement>('.ab-shelf')!;
+const catalogue = section.querySelector<HTMLElement>('.catalogue')!;
+const rows = new Map(
+  Array.from(catalogue.querySelectorAll<HTMLElement>('article'), (r) => [r.dataset.item!, r]),
+);
+const choices = Array.from(section.querySelectorAll<HTMLSelectElement>('[data-param]'));
+const views = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-view]'));
+const paging = section.querySelector<HTMLElement>('.paging')!;
+const allText = section.querySelector<HTMLInputElement>('#whole')!;
+const status = section.querySelector<HTMLOutputElement>('#index-status')!;
+const reset = section.querySelector<HTMLButtonElement>('.reset')!;
+const normal = (s: string) => s.normalize('NFKC').toLowerCase().replaceAll(/\s+/g, ' ');
+const corpus = new Map(volumes.map((b) => [b, normal(b.dataset.words!)]));
+let bodies: Record<string, string> | undefined,
+  loading = false;
+let page = 1,
+  view = 'shelf',
+  matches = volumes;
+let lastSort = '';
+async function prepare() {
+  if (!allText.checked || bodies || loading) return;
+  loading = true;
+  status.value = section.dataset.loading!;
+  try {
+    const res = await fetch('/research/text.json');
+    if (!res.ok) throw Error();
+    bodies = await res.json();
+    status.value = '';
+    render(false);
+  } catch {
+    status.value = section.dataset.error!;
+    allText.checked = false;
+  } finally {
+    loading = false;
+    syncURL();
   }
-  let count = 0;
-  for (const book of volumes) {
-    const visible = (field === 'all' || book.dataset.field === field) && book.dataset.words!.includes(q);
-    if (!visible && opened === book) close();
-    book.hidden = !visible;
-    if (visible) count++;
+}
+function render(animate = true, bookId?: string) {
+  const prior = new Map<HTMLElement, DOMRect>();
+  if (animate && !reduced.matches)
+    for (const b of volumes) if (!b.hidden) prior.set(b, b.getBoundingClientRect());
+  const list = view === 'list';
+  const size = list ? 18 : 12;
+  const words = normal(search.value.trim()).split(' ').filter(Boolean);
+  const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
+  matches = volumes.filter((b) => {
+    if (field !== 'all' && field !== b.dataset.field) return false;
+    if (filters.some((s) => !b.dataset[s.dataset.param!]!.split('|').includes(s.value))) return false;
+    return words.every(
+      (q) => corpus.get(b)!.includes(q) || (allText.checked && bodies?.[b.dataset.id!]?.includes(q)),
+    );
+  });
+  const sort = choices.find((s) => s.dataset.param === 'sort')!.value;
+  if (sort === 'az')
+    matches.sort((a, b) =>
+      a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang),
+    );
+  else if (sort === 'asc') matches.reverse();
+  if (bookId) {
+    const i = matches.findIndex((b) => b.dataset.id === bookId);
+    if (i >= 0) page = Math.floor(i / size) + 1;
   }
-  fields.forEach((button) =>
-    button.setAttribute('aria-pressed', String(button.dataset.field === field)),
-  );
-  if (counter.textContent !== counts[count]) {
-    counter.textContent = counts[count];
-    if (moving)
-      counter.animate(
-        [
-          { opacity: 0.35, translate: '0 3px' },
-          { opacity: 1, translate: '0 0' },
-        ],
-        { duration: 220 },
+  const pages = Math.ceil(matches.length / size);
+  page = Math.min(Math.max(1, pages), Math.max(1, page));
+  const showing = new Set(matches.slice((page - 1) * size, page * size));
+  if (opened && (!showing.has(opened) || list)) close();
+  if (sort !== lastSort) {
+    const ordered = [...volumes];
+    if (sort === 'az')
+      ordered.sort((a, b) =>
+        a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang),
       );
+    else if (sort === 'asc') ordered.reverse();
+    shelf.append(...ordered);
+    catalogue.append(...ordered.map((b) => rows.get(b.dataset.id!)!));
+    lastSort = sort;
   }
-  none.hidden = count !== 0;
+  catalogue.hidden = !list;
+  shelf.hidden = list;
+  section.classList.add('ready');
+  views.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+  for (const b of volumes) {
+    const row = rows.get(b.dataset.id!)!;
+    b.hidden = list || !showing.has(b);
+    row.hidden = !list || !showing.has(b);
+    if (!row.hidden) {
+      const a = row.querySelector('h2 a')!;
+      const title = b.dataset.title!;
+      if (a.textContent !== title || a.children.length) a.textContent = title;
+      const found = words.find((q) => title.toLowerCase().includes(q));
+      if (found) {
+        const start = title.toLowerCase().indexOf(found);
+        const mark = document.createElement('mark');
+        mark.textContent = title.slice(start, start + found.length);
+        a.replaceChildren(title.slice(0, start), mark, title.slice(start + found.length));
+      }
+    }
+  }
+  fields.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.field === field)));
+  reset.hidden = !words.length && !filters.length && field === 'all' && !sort && !allText.checked;
+  paging.hidden = pages < 2;
+  paging.querySelector('span')!.textContent = page + ' / ' + pages;
+  paging
+    .querySelectorAll('button')
+    .forEach((b) => (b.disabled = b.dataset.page === '1' ? page === pages : page === 1));
+  counter.textContent = counts[matches.length];
+  none.hidden = matches.length !== 0;
   mark();
-  if (moving) {
-    // Measure the old visual positions before cancelling unfinished moves.
-    // Keep the cover hinge and hover effects on the inner block independent.
-    volumes.forEach((book) => book.getAnimations().forEach((a) => a.cancel()));
-    const visible = volumes.filter((book) => !book.hidden);
-    const rects = visible.map((book) => book.getBoundingClientRect());
-    visible.forEach((book, index) => {
-      const prior = before.get(book),
-        rect = rects[index];
-      const dx = prior ? prior.left - rect.left : 0,
-        dy = prior ? prior.top - rect.top : 10;
-      if (prior && !dx && !dy) return;
-      book.animate(
-        [
-          { transform: 'translate(' + dx + 'px,' + dy + 'px)', opacity: prior ? 1 : 0 },
-          { transform: 'translate(0,0)', opacity: 1 },
-        ],
-        { duration: prior ? 420 : 315, easing: 'cubic-bezier(.2,.72,.18,1)' },
-      );
+  if (animate && !reduced.matches) {
+    const items = Array.from(showing, (b) => (list ? rows.get(b.dataset.id!)! : b));
+    const rects = items.map((b) => b.getBoundingClientRect());
+    items.forEach((el, i) => {
+      const pos = prior.get(el),
+        rect = rects[i];
+      el.getAnimations().forEach((a) => a.cancel());
+      if (!pos || pos.x !== rect.x || pos.y !== rect.y)
+        el.animate(
+          [
+            {
+              transform:
+                'translate(' + (pos ? pos.x - rect.x : 0) + 'px,' + (pos ? pos.y - rect.y : 10) + 'px)',
+              opacity: pos ? 1 : 0,
+            },
+            { transform: 'none', opacity: 1 },
+          ],
+          { duration: 360, easing: 'cubic-bezier(.2,.72,.18,1)' },
+        );
     });
   }
+  prepare();
 }
-
 function syncURL() {
-  const page = new URL(location.href);
-  if (field === 'all') page.searchParams.delete('field');
-  else page.searchParams.set('field', field);
-  if (search.value.trim()) page.searchParams.set('q', search.value.trim());
-  else page.searchParams.delete('q');
-  if (opened) page.searchParams.set('book', opened.dataset.id!);
-  else page.searchParams.delete('book');
-  if (page.href !== location.href) history.replaceState(history.state, '', page);
-  page.searchParams.delete('theme');
-  languageLinks.forEach((link) => {
-    link.search = page.search;
-  });
+  const target = new URL(location.href);
+  const set = (k: string, v?: string) =>
+    v ? target.searchParams.set(k, v) : target.searchParams.delete(k);
+  set('field', field === 'all' ? '' : field);
+  set('q', search.value.trim());
+  set('book', opened?.dataset.id);
+  set('view', view === 'list' ? 'list' : undefined);
+  set('page', page > 1 ? String(page) : undefined);
+  set('full', allText.checked ? '1' : undefined);
+  choices.forEach((s) => set(s.dataset.param!, s.value));
+  if (target.href !== location.href) history.replaceState(history.state, '', target);
+  target.searchParams.delete('theme');
+  languageLinks.forEach((l) => (l.search = target.search));
 }
 function restore() {
-  const params = new URLSearchParams(location.search);
-  field = fields.find((b) => b.dataset.field === params.get('field'))?.dataset.field || 'all';
-  search.value = params.get('q') || '';
-  filter(false);
-  const book = volumes.find((item) => !item.hidden && item.dataset.id === params.get('book'));
-  if (book !== opened) {
+  const args = new URLSearchParams(location.search);
+  field = fields.find((b) => b.dataset.field === args.get('field'))?.dataset.field || 'all';
+  search.value = args.get('q') || '';
+  for (const s of choices) {
+    s.value = args.get(s.dataset.param!) || '';
+    if (s.selectedIndex < 0) s.selectedIndex = 0;
+  }
+  allText.checked = args.get('full') === '1';
+  view = args.get('view') || '';
+  if (!view && !args.has('book'))
+    try {
+      view = localStorage.getItem('astrmira-view') || '';
+    } catch {}
+  if (view !== 'list' || args.has('book')) view = 'shelf';
+  page = Math.floor(Number(args.get('page'))) || 1;
+  const id = args.get('book') || '';
+  render(false, id);
+  const b = volumes.find((b) => !b.hidden && b.dataset.id === id);
+  if (b !== opened) {
     close();
-    if (book) {
-      book.classList.add('restoring');
-      setBook(book, true);
-      requestAnimationFrame(() => requestAnimationFrame(() => book.classList.remove('restoring')));
+    if (b) {
+      b.classList.add('restoring');
+      setBook(b, true);
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => {
+          b.classList.remove('restoring');
+          const r = b.getBoundingClientRect();
+          if (r.top >= innerHeight || r.bottom <= 0) b.scrollIntoView({ block: 'center' });
+        }),
+      );
     }
   }
   syncURL();
-  if (book)
-    requestAnimationFrame(() => {
-      if (opened !== book) return;
-      const rect = book.getBoundingClientRect();
-      if (rect.top >= innerHeight || rect.bottom <= 0) book.scrollIntoView({ block: 'center' });
-    });
 }
 function update() {
-  filter();
+  page = 1;
+  render();
   syncURL();
 }
-fields.forEach((button) =>
-  button.addEventListener('click', () => {
-    field = button.dataset.field!;
+fields.forEach((b) =>
+  b.addEventListener('click', () => {
+    field = b.dataset.field!;
     update();
   }),
 );
+choices.forEach((s) => s.addEventListener('change', update));
 search.addEventListener('input', update);
-none.querySelector('button')!.addEventListener('click', () => {
-  search.value = '';
-  field = 'all';
-  update();
-  search.focus();
+allText.addEventListener('change', update);
+views.forEach((b) =>
+  b.addEventListener('click', () => {
+    const first = opened || matches[(page - 1) * (view === 'list' ? 18 : 12)];
+    view = b.dataset.view!;
+    try {
+      localStorage.setItem('astrmira-view', view);
+    } catch {}
+    render(true, first?.dataset.id);
+    syncURL();
+  }),
+);
+paging.querySelectorAll('button').forEach((b) =>
+  b.addEventListener('click', () => {
+    page += Number(b.dataset.page);
+    render();
+    syncURL();
+    section.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth' });
+  }),
+);
+for (const button of [reset, none.querySelector('button')!])
+  button.addEventListener('click', () => {
+    field = 'all';
+    search.value = '';
+    choices.forEach((s) => (s.value = ''));
+    allText.checked = false;
+    status.value = '';
+    update();
+    search.focus();
+  });
+window.addEventListener('pageshow', (e) => {
+  if (e.persisted) restore();
 });
-window.addEventListener('pageshow', restore);
 restore();
