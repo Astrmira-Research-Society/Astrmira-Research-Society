@@ -22,10 +22,14 @@ const subjects=Array.from(new Set(papers.map(p=>p.topic)));
 const colleagues=Array.from(new Set(papers.flatMap(p=>p.authors.filter(a=>a.member!==m.slug).map(a=>a.name))));
 const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
 const schema = {
-  '@context':'https://schema.org', '@type':'Person', name:title,
-  url:new URL(Astro.url.pathname,Astro.site).href,
-  sameAs:[orcid, m.website].filter(Boolean),
-  description:bio || interests,knowsAbout:subjects.map(s=>topics[s][2]),
+  '@context':'https://schema.org', '@type':'ProfilePage',
+  url:new URL(url(lang,'members/'+m.slug),Astro.site).href,
+  mainEntity:{
+    '@type':'Person','@id':orcid, name:title,
+    url:new URL(url('en','members/'+m.slug),Astro.site).href,
+    sameAs:[orcid, m.website].filter(Boolean),
+    description:bio || interests, knowsAbout:subjects.map(s=>topics[s][2]),
+  },
 };
 ---
 <Site lang={lang} section="members" slug={m.slug} title={title} schema={schema} description={bio || interests}>

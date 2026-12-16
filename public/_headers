@@ -1,0 +1,11 @@
+/papers/*.bib
+  Content-Type: application/x-bibtex; charset=utf-8
+
+/papers/:id/paper.pdf
+  Link: </papers/:id/>; rel="alternate"; type="text/html", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
+
+/papers/:id/paper.md
+  Link: </papers/:id/>; rel="canonical", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
+
+/papers/:id/
+  Link: </papers/:id/paper.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json"

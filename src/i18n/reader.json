@@ -1,5 +1,7 @@
 {
   "en": {
+    "bibliography": "Bibliography & downloads",
+    "transcript": "Text",
     "shelf": "Bookshelf",
     "list": "Catalogue",
     "topics": "Topics",
@@ -61,6 +63,8 @@
     "positionLink": "Copy link to this position"
   },
   "zh": {
+    "bibliography": "论文索引与下载",
+    "transcript": "文本",
     "shelf": "书架",
     "list": "目录",
     "topics": "研究专题",
@@ -122,6 +126,8 @@
     "positionLink": "复制当前位置链接"
   },
   "zh-hant": {
+    "bibliography": "論文索引與下載",
+    "transcript": "文字",
     "shelf": "書架",
     "list": "目錄",
     "topics": "研究專題",
@@ -183,6 +189,8 @@
     "positionLink": "複製目前位置的連結"
   },
   "ja": {
+    "bibliography": "論文一覧とダウンロード",
+    "transcript": "テキスト",
     "shelf": "本棚",
     "list": "目録",
     "topics": "研究テーマ",
@@ -244,6 +252,8 @@
     "positionLink": "現在の位置へのリンクをコピー"
   },
   "ko": {
+    "bibliography": "논문 목록 및 다운로드",
+    "transcript": "텍스트",
     "shelf": "책장",
     "list": "목록",
     "topics": "연구 주제",
@@ -305,6 +315,8 @@
     "positionLink": "현재 위치 링크 복사"
   },
   "fr": {
+    "bibliography": "Bibliographie et téléchargements",
+    "transcript": "Texte",
     "shelf": "Rayons",
     "list": "Catalogue",
     "topics": "Thèmes",
@@ -366,6 +378,8 @@
     "positionLink": "Copier le lien vers ce passage"
   },
   "de": {
+    "bibliography": "Literaturverzeichnis und Downloads",
+    "transcript": "Text",
     "shelf": "Regal",
     "list": "Katalog",
     "topics": "Themen",
@@ -427,6 +441,8 @@
     "positionLink": "Link zu dieser Stelle kopieren"
   },
   "es": {
+    "bibliography": "Bibliografía y descargas",
+    "transcript": "Texto",
     "shelf": "Estantería",
     "list": "Catálogo",
     "topics": "Temas",
@@ -488,6 +504,8 @@
     "positionLink": "Copiar enlace a este pasaje"
   },
   "pt": {
+    "bibliography": "Bibliografia e downloads",
+    "transcript": "Texto",
     "shelf": "Estante",
     "list": "Catálogo",
     "topics": "Temas",
@@ -549,6 +567,8 @@
     "positionLink": "Copiar link para este trecho"
   },
   "it": {
+    "bibliography": "Bibliografia e download",
+    "transcript": "Testo",
     "shelf": "Scaffale",
     "list": "Catalogo",
     "topics": "Temi",
@@ -610,6 +630,8 @@
     "positionLink": "Copia il link a questo punto"
   },
   "ru": {
+    "bibliography": "Библиография и загрузки",
+    "transcript": "Текст",
     "shelf": "Полка",
     "list": "Каталог",
     "topics": "Темы",
@@ -671,6 +693,8 @@
     "positionLink": "Скопировать ссылку на это место"
   },
   "ar": {
+    "bibliography": "فهرس الأبحاث والتنزيلات",
+    "transcript": "النص",
     "shelf": "رف الكتب",
     "list": "الفهرس",
     "topics": "المواضيع",
@@ -732,6 +756,8 @@
     "positionLink": "نسخ رابط الموضع الحالي"
   },
   "hi": {
+    "bibliography": "शोधपत्र सूची और डाउनलोड",
+    "transcript": "पाठ",
     "shelf": "पुस्तक शेल्फ़",
     "list": "सूची",
     "topics": "विषय",
@@ -793,6 +819,8 @@
     "positionLink": "इस स्थान का लिंक कॉपी करें"
   },
   "id": {
+    "bibliography": "Bibliografi dan unduhan",
+    "transcript": "Teks",
     "shelf": "Rak buku",
     "list": "Katalog",
     "topics": "Topik",
@@ -854,6 +882,8 @@
     "positionLink": "Salin tautan ke bagian ini"
   },
   "tr": {
+    "bibliography": "Kaynakça ve indirmeler",
+    "transcript": "Metin",
     "shelf": "Raf",
     "list": "Katalog",
     "topics": "Konular",
@@ -915,6 +945,8 @@
     "positionLink": "Bu konumun bağlantısını kopyala"
   },
   "vi": {
+    "bibliography": "Thư mục và tải xuống",
+    "transcript": "Văn bản",
     "shelf": "Kệ sách",
     "list": "Danh mục",
     "topics": "Chủ đề",

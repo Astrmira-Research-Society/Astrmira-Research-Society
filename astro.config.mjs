@@ -16,6 +16,12 @@ export default defineConfig({
   site: 'https://astrmira.org',
   output: 'static',
   trailingSlash: 'always',
-  integrations: [sitemap(), indexNow],
+  integrations: [
+    sitemap({
+      // The language picker redirects unprefixed entry points to localized pages.
+      filter: (url) => !/^\/(?:$|(?:about|join|members|research)\/)/.test(new URL(url).pathname),
+    }),
+    indexNow,
+  ],
   devToolbar: { enabled: false },
 });

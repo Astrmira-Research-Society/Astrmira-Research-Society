@@ -1,8 +1,11 @@
-import { paperPath, type Paper, paperByDoi } from './research';
+import { paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
 export const references = (p: Paper) => refs[p.id] || [];
 export const origin = 'https://astrmira.org';
+export const workPath = (p: Paper) => (p.pages ? paperPath(p) : '/en/research/' + p.id + '/');
+export const latestDate = (p: Paper) =>
+  p.versions.reduce((last, v) => (v.date > last ? v.date : last), p.date);
 const escapeBib = (s: string) => s.replace(/[&%#$__]/g, '\\$&');
 export function citations(p: Paper) {
   const date = p.date.split('-').map(Number),
@@ -49,6 +52,7 @@ export function citations(p: Paper) {
     URL: address,
     publisher: p.source,
     genre: 'Preprint',
+    abstract: p.abstract || undefined,
   };
   const plain =
     p.authors.map((a) => a.name).join(', ') +
@@ -68,6 +72,7 @@ export function metadata(p: Paper) {
     id: p.id,
     title: p.original,
     date: p.date,
+    updated: latestDate(p),
     authors: p.authors,
     language: 'en',
     type: 'preprint',
@@ -75,21 +80,29 @@ export function metadata(p: Paper) {
     conceptDoi: p.family !== p.doi ? p.family : undefined,
     source: p.source,
     sourceUrl: p.sourceUrl,
-    url: p.pages ? base : origin + '/en/research/' + p.id + '/',
+    url: origin + workPath(p),
     overview: origin + '/en/research/' + p.id + '/',
     abstract: p.abstract || undefined,
     keywords: p.keywords,
     topic: p.topic,
+    subject: topics[p.topic][2],
+    topicUrl: origin + '/en/research/topics/' + p.topic + '/',
     license: p.license,
     versions: p.versions,
     alternateDois: p.also,
     resources: p.resources,
     relations: p.relations.map((r) => ({ ...r, work: paperByDoi.get(r.id.toLowerCase())?.id })),
     pdf: p.pages ? base + 'paper.pdf' : undefined,
-    html: p.html ? base : undefined,
+    html: p.pages ? base : undefined,
+    textSource: p.pages ? (p.html ? 'typeset' : 'pdf-extraction') : 'abstract-only',
+    pageCount: p.pages || undefined,
+    pagesUrl: p.pages ? base + 'pages.json' : undefined,
     markdown: p.pages ? base + 'paper.md' : undefined,
     references: p.pages ? base + 'references.json' : undefined,
     citation: base + 'citation.bib',
+    metadata: base + 'metadata.json',
+    ris: base + 'citation.ris',
+    csl: base + 'citation.json',
   };
 }
 export function schema(p: Paper) {
@@ -100,9 +113,13 @@ export function schema(p: Paper) {
     '@id': 'https://doi.org/' + p.doi,
     identifier: p.doi,
     url: row.url,
+    mainEntityOfPage: row.url,
+    isAccessibleForFree: true,
     name: p.original,
     headline: p.original,
     datePublished: p.date,
+    dateModified: row.updated,
+    version: p.versions.find((v) => v.doi === p.doi)?.version,
     inLanguage: 'en',
     creativeWorkStatus: 'Preprint',
     abstract: p.abstract || undefined,
@@ -112,11 +129,20 @@ export function schema(p: Paper) {
     author: p.authors.map((a) => ({
       '@type': 'Person',
       name: a.name,
+      familyName: a.family,
+      givenName: a.given,
       '@id': a.orcid ? 'https://orcid.org/' + a.orcid : undefined,
-      url: a.member ? origin + '/en/members/' + a.member + '/' : undefined,
+      url: a.member
+        ? origin + '/en/members/' + a.member + '/'
+        : a.orcid
+          ? 'https://orcid.org/' + a.orcid
+          : undefined,
     })),
     encoding: p.pages
-      ? { '@type': 'MediaObject', contentUrl: row.pdf, encodingFormat: 'application/pdf' }
+      ? [
+          { '@type': 'MediaObject', contentUrl: row.pdf, encodingFormat: 'application/pdf' },
+          { '@type': 'MediaObject', contentUrl: row.markdown, encodingFormat: 'text/markdown' },
+        ]
       : undefined,
     citation: p.relations.filter((r) => r.kind === 'cites').map((r) => 'https://doi.org/' + r.id),
   };

@@ -6,7 +6,7 @@ if (!key || !/^[A-Za-z0-9-]{8,128}$/.test(key)) throw Error('Provide INDEXNOW_KE
 const records = JSON.parse(await readFile('src/data/records.json', 'utf8'));
 const changed = process.argv.slice(2);
 if (!changed.length) throw Error('Pass updated paper IDs after deployment.');
-const urls = new Set([root + 'en/research/', root + 'zh/research/']);
+const urls = new Set([root + 'papers/', root + 'en/research/', root + 'zh/research/']);
 for (const id of changed) {
   const paper = records.find((p) => p.id === id);
   if (!paper) throw Error('Unknown work ' + id);

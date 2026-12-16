@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { type Paper } from './research';
+import { metadata } from './bibliography';
 export interface Original {
   sizes: number[];
   toc: { title: string; page: number; level: number }[];
@@ -13,23 +14,29 @@ export function manuscript(p: Paper) {
   return p.html ? readFileSync('content/' + p.id + '/article.html', 'utf8') : '';
 }
 export function markdown(p: Paper) {
+  const row = metadata(p);
   const heading = [
     '# ' + p.original,
     p.authors.map((a) => a.name).join(', '),
-    p.date + ' · ' + p.source + ' · ' + p.doi,
-    'Source: ' + p.sourceUrl + ' · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/',
+    p.date + ' · Preprint · [DOI ' + p.doi + '](https://doi.org/' + p.doi + ')',
+    `[Article](${row.url}) · [PDF](${row.pdf}) · [Metadata](${row.metadata}) · [BibTeX](${row.citation})`,
+    `[${p.source}](${p.sourceUrl})` +
+      (p.license === 'cc-by-4.0' ? ' · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' : ''),
     '## Abstract',
     p.abstract,
   ];
   if (!p.html)
     return [
       ...heading,
-      'Text extracted from the original PDF. Check equations, figures and tables against [the PDF](paper.pdf).',
-      ...pages(p).text.map((t, i) => '## Page ' + (i + 1) + '\n\n' + t),
+      'Text extracted from the original PDF. Check equations, figures and tables against the linked original pages.',
+      ...pages(p).text.map(
+        (t, i) => '## [Page ' + (i + 1) + '](' + row.pdf + '#page=' + (i + 1) + ')\n\n' + t.trim(),
+      ),
     ].join('\n\n');
   return [
     ...heading,
     manuscript(p)
+      .replace(/\r\n?/g, '\n')
       .replace(/<aside class="ar-(note|result)"[^>]*>[\s\S]*?<\/aside>/g, '')
       .replace(/<figure class="ar-plate"[^>]*>[\s\S]*?<\/figure>/g, '')
       .replace(
@@ -49,7 +56,10 @@ export function markdown(p: Paper) {
           '\n\n' + '#'.repeat(+n) + ' ' + (attrs.match(/data-num="([^"]+)"/)?.[1] || '') + ' ',
       )
       .replace(/<img [^>]*src="([^"]+)"[^>]*>/g, '\n\n![Figure](https://astrmira.org$1)\n')
-      .replace(/<a [^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g, '[$2]($1)')
+      .replace(
+        /<a [^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g,
+        (_, href, label) => '[' + label + '](' + new URL(href, row.url).href + ')',
+      )
       .replace(/<\/(?:p|h[2-6]|tr|div)>/g, '\n\n')
       .replace(/<li[^>]*>/g, '\n- ')
       .replace(/<\/td>/g, ' | ')

@@ -1,12 +1,14 @@
 import type { APIRoute } from 'astro';
-import { papers, paperPath, topics, type Paper } from '../data/research';
-import { metadata, citations, origin, references } from '../data/bibliography';
+import { papers, paperPath, paperByDoi, topics, type Paper } from '../data/research';
+import { metadata, citations, origin, references, workPath } from '../data/bibliography';
 import { pages, markdown } from '../data/manuscript';
 const xml = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
-const updated = (p: Paper) => p.date + 'T00:00:00Z';
 export function getStaticPaths() {
   const files = [
     'research/index.json',
+    'research/identifiers.json',
+    'papers/library.bib',
+    'papers/library.ris',
     'research/topics.json',
     'research/authors.json',
     'research/references.json',
@@ -32,6 +34,12 @@ export function getStaticPaths() {
 export const GET: APIRoute = ({ params }) => {
   const name = params.resource!;
   const json = (obj: unknown) => new Response(JSON.stringify(obj));
+  if (name === 'papers/library.bib' || name === 'papers/library.ris') {
+    const bib = name.endsWith('.bib');
+    return new Response(
+      papers.map((p) => (bib ? citations(p).bibtex : citations(p).ris)).join(bib ? '\n\n' : '\r\n\r\n'),
+    );
+  }
   if (name.startsWith('papers/')) {
     const [, id, f] = name.split('/');
     const p = papers.find((x) => x.id === id)!;
@@ -54,19 +62,44 @@ export const GET: APIRoute = ({ params }) => {
     }
   }
   const all = papers.map(metadata);
-  const authors = Array.from(
-    new Map(papers.flatMap((p) => p.authors.map((a) => [a.name, a] as const))).values(),
-  );
   switch (name) {
     case 'research/index.json':
       return json(all);
-    case 'research/authors.json':
+    case 'research/identifiers.json':
       return json(
-        authors.map((a) => ({
-          ...a,
-          works: papers.filter((p) => p.authors.some((x) => x.name === a.name)).map((p) => p.id),
-        })),
+        Object.fromEntries(
+          [...paperByDoi].map(([doi, p]) => [
+            doi,
+            {
+              id: p.id,
+              doi: p.doi,
+              url: origin + workPath(p),
+              metadata: origin + paperPath(p) + 'metadata.json',
+            },
+          ]),
+        ),
       );
+    case 'research/authors.json': {
+      // Prefer an identified byline over a later byline without an ORCID.
+      type Author = Paper['authors'][number];
+      const authors = new Map<string, Author & { works: string[] }>();
+      const known = new Map<string, Set<string>>();
+      for (const p of papers)
+        for (const a of p.authors) {
+          if (!a.orcid) continue;
+          if (!known.has(a.name)) known.set(a.name, new Set());
+          known.get(a.name)!.add(a.orcid);
+        }
+      for (const p of papers)
+        for (const a of p.authors) {
+          const ids = known.get(a.name);
+          const key = a.orcid ?? (ids?.size === 1 ? [...ids][0] : a.name);
+          const prev = authors.get(key);
+          if (!prev || (!prev.orcid && a.orcid)) authors.set(key, { ...a, works: prev?.works ?? [] });
+          authors.get(key)!.works.push(p.id);
+        }
+      return json([...authors.values()]);
+    }
     case 'research/topics.json':
       return json(
         Object.entries(topics).map(([id, [field, zh, en]]) => ({
@@ -97,21 +130,48 @@ export const GET: APIRoute = ({ params }) => {
             ]),
         ),
       );
-    case 'llms.txt':
-      return new Response(
-        [
-          '# Astrmira Research Society',
-          'Open preprints by members and collaborators. Use the version DOI when citing a study.',
-          '## Library',
-          '- [Catalogue](' + origin + '/research/index.json)',
-          '- [Relations](' + origin + '/research/references.json)',
-          '## Papers',
-          ...all.map((p) => '- [' + p.title + '](' + p.url + ') ' + p.doi),
-        ].join('\n'),
-      );
+    case 'llms.txt': {
+      const lines = [
+        '# Astrmira Research Society',
+        '',
+        '> Preprints by members and collaborators. Each paper lists its authors, date, source and DOI. PDF text extraction may lose mathematical notation. The original PDF preserves equations and tables.',
+        '',
+        '## Library',
+        '',
+        '- [Bibliography](' + origin + '/papers/)',
+        '- [Catalogue with abstracts and full-text links](' + origin + '/research/index.json)',
+        '- [DOI lookup, including related versions](' + origin + '/research/identifiers.json)',
+        '- [Authors](' + origin + '/research/authors.json)',
+        '- [Topics](' + origin + '/research/topics.json)',
+        '- [References and relations](' + origin + '/research/references.json)',
+        '- [Updates](' + origin + '/atom.xml)',
+      ];
+      for (const [id, [, , title]] of Object.entries(topics)) {
+        lines.push('', '## ' + title, '');
+        for (const p of all.filter((p) => p.topic === id)) {
+          const text = p.markdown
+            ? ' · [Markdown](' + p.markdown + ')'
+            : ' · [Source](' + p.sourceUrl + ')';
+          lines.push(
+            '- [' +
+              p.title +
+              '](' +
+              p.url +
+              ') · ' +
+              p.authors.map((a) => a.name).join(', ') +
+              ' · ' +
+              p.date +
+              ' · ' +
+              p.doi +
+              text,
+          );
+        }
+      }
+      return new Response(lines.join('\n') + '\n');
+    }
     case 'sitemap-papers.xml':
       return new Response(
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
+        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
           all.map((p) => '<url><loc>' + p.url + '</loc></url>').join('') +
           '</urlset>',
       );
@@ -122,7 +182,11 @@ export const GET: APIRoute = ({ params }) => {
           '/atom.xml</id><link href="' +
           origin +
           '/atom.xml" rel="self"/><updated>' +
-          updated(papers[0]) +
+          all
+            .map((p) => p.updated)
+            .sort()
+            .at(-1) +
+          'T00:00:00Z' +
           '</updated>' +
           all
             .map(
@@ -134,8 +198,10 @@ export const GET: APIRoute = ({ params }) => {
                 '</title><link href="' +
                 p.url +
                 '"/><updated>' +
+                p.updated +
+                'T00:00:00Z</updated><published>' +
                 p.date +
-                'T00:00:00Z</updated>' +
+                'T00:00:00Z</published>' +
                 p.authors.map((a) => '<author><name>' + xml(a.name) + '</name></author>').join('') +
                 '<summary>' +
                 xml(p.abstract || p.title) +

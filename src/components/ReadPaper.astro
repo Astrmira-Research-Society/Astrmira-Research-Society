@@ -7,7 +7,8 @@ import ui from '../i18n/reader.json';
 interface Props { lang: Language; paper: Paper }
 const { lang, paper } = Astro.props;
 const local = paper.pages > 0;
-const href = local ? paperPath(paper) + '?lang=' + lang : paper.sourceUrl;
+// The reader takes the interface language from the referring page.
+const href = local ? paperPath(paper) : paper.sourceUrl;
 const label = local ? ui[lang].read : paper.source;
 ---
 <a class="read-paper" href={href} aria-label={label+' · '+paperTitle(lang, paper)}

@@ -6,7 +6,7 @@ import '../../styles/motion.css';
 import '../../styles/reader.css';
 import '../../styles/trajectory.css';
 import { papers, paperPath, type Paper } from '../../data/research';
-import { manuscript } from '../../data/manuscript';
+import { manuscript, pages } from '../../data/manuscript';
 import { origin,schema,citations } from '../../data/bibliography';
 import Theme from '../../components/Theme.astro';
 import Icon from '../../components/Icon.astro';
@@ -15,9 +15,15 @@ export function getStaticPaths(){return papers.filter(p=>p.pages).map(p=>({param
 interface Props {p:Paper}
 const {p}=Astro.props;
 const canonical=origin+paperPath(p);
+const extracted = p.html ? [] : pages(p).text;
 const source=manuscript(p).replace(/<math\b[^>]*>[\s\S]*?<\/math>/g,math=>'<span class="native-equation">'+math+'</span>').replace(/<span class="math (inline|display)"([^>]*)>([^<]*)<\/span>/g,(_,kind,attrs,raw)=>{
  const tex=raw.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&');
- const math=katex.renderToString(tex,{displayMode:kind==='display',strict:false,throwOnError:true});
+ // Inline expressions are numerous. Native MathML retains the TeX annotation
+ // without duplicating every glyph in a second, presentational HTML tree.
+ const math=katex.renderToString(tex,{
+   output: kind==='inline' ? 'mathml' : 'htmlAndMathml',
+   displayMode:kind==='display',strict:false,throwOnError:true
+ });
  const n=attrs.match(/data-eq="([^"]+)"/)?.[1];
  const btn=n?'<button type="button" class="eq-no" data-original="'+attrs.match(/id="([^"]+)"/)?.[1]+'">('+n+')</button>':'';
  return '<span class="math '+kind+'"'+attrs+'>'+math+btn+'</span>';
@@ -31,8 +37,13 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
   <style is:inline>@media (prefers-reduced-motion:no-preference){ @view-transition { navigation: auto; } }</style>
   <title>{p.original} · Astrmira</title>
   <meta name="description" content={p.abstract}/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:url" content={canonical}/>
+  <meta property="og:title" content={p.original}/>
+  <meta property="og:description" content={p.abstract}/>
   <link rel="icon" href="/assets/icon-ink.png"/>
   <link rel="canonical" href={canonical}/>
+  <link rel="collection" href="/papers/"/>
   <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin/>
   <CitationHead paper={p}/>
   <script type="application/ld+json" set:html={JSON.stringify(schema(p)).replaceAll('<','\\u003c')}/>
@@ -49,7 +60,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
   <header class="reader-bar">
     <a id="overview" href={'/en/research/'+p.id+'/'} data-title="back"><Icon name="back"/><span></span>Astrmira</a>
     <button id="retrace" data-title="retrace" hidden><Icon name="retrace"/></button>
-    <div class="running-head">
+    <div class="running-head" data-nosnippet>
       <a class="running" href={'/en/research/'+p.id+'/'}>{p.original}</a>
       <button class="chapter-toggle" data-panel="toc" data-title="contents" aria-describedby="chapter">
         <Icon name="list"/><span id="chapter"></span>
@@ -110,6 +121,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
             <div class="reading-access">
               <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
+              <a href="paper.md">Markdown</a>
               <a href="citation.bib" download>BibTeX</a>
               <a href={p.sourceUrl}>{p.doi}</a>
             </div>
@@ -117,6 +129,13 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             <p id="summary">{p.abstract}</p>
           </div>
           <div id="typeset" set:html={source}></div>
+          {extracted.length > 0 && <section class="extracted-text">
+            <p class="text-notice">Text extracted from the PDF. Check equations, tables and figures against the <a href="paper.pdf">original pages</a>.</p>
+            {extracted.map((page, i) => <section id={'text-'+(i+1)} data-page={i+1} data-at="0">
+              <h2 id={'text-heading-'+(i+1)}><a href={'paper.pdf#page='+(i+1)}>Page {i+1}</a></h2>
+              <p id={'text-body-'+(i+1)}>{page.trim().replace(/([^\n])\n(?!\n)/g,'$1 ')}</p>
+            </section>)}
+          </section>}
           <div class="endnote">{citations(p).plain} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Web edition with adapted layout and illustrations.</div>
         </article>
         <div id="facsimile" hidden></div>
@@ -128,7 +147,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       </div>
     </div>
     <div id="divider" hidden></div>
-    <section id="comparison" hidden>
+    <section id="comparison" hidden data-nosnippet>
       <div class="comp-bar">
         <select id="paired" data-title="compare">
           {p.html&&<option value="pdf" data-ui="original">Original</option>}

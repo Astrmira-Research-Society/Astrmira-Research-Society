@@ -53,11 +53,15 @@ The static reader uses these files for each work with a local edition.
 - [References](src/data/references.json) are extracted from the supplied manuscripts. Their links lead back to the corresponding PDF pages. Use the original when verifying notation, author names and bibliographic details.
 - Changes to a PDF should be accompanied by refreshed page information, links, citations and any reflowed edition. Preserve old versions in the record. Keep the existing work ID for incoming links.
 
-The build emits per-work Markdown, metadata and citation downloads, RSS and Atom, a dedicated paper sitemap and public JSON indexes under `/research/`. PDF-derived text is intended for search. Use the facsimile for complex typesetting. Reader preferences, reading position, highlights and notes live in the visitor's browser.
+The [bibliography](https://astrmira.org/papers/) lists all works by date with plain HTML links, individual citations and combined BibTeX and RIS downloads. Each work has a single primary record for academic crawlers. It is the static reader beside the PDF when available, otherwise the English abstract page. Keep the complete abstract visible and use the source's author order. The abstract for arXiv 2609.09867 comes from [DataCite metadata](https://api.datacite.org/dois/10.48550/arxiv.2609.09867). The full text stays on arXiv.
+
+The reader ships the title, authors, abstract and text in HTML. Papers without a reviewed reflowed edition open in PDF mode and offer page-by-page extracted text. Refer to the original PDF for equations, figures and tables. Reader preferences, reading position, highlights and notes stay in the browser.
+
+The build emits RSS, Atom, [llms.txt](https://astrmira.org/llms.txt) and [JSON records](https://astrmira.org/research/index.json). The `textSource` field distinguishes reviewed typesetting, text extracted from PDF, and abstract-only records. [DOI lookup](https://astrmira.org/research/identifiers.json) uses lowercase identifiers including concept and earlier version DOIs. Use the record's `versions` array to find the specific historical document.
 
 #### Search service configuration
 
-The site works without search service credentials. Existing account owners may provide `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` meta tag values in the build environment and submit `https://astrmira.org/sitemap-papers.xml` in their consoles. For IndexNow, set `INDEXNOW_KEY` during the production build to publish the root verification file. After deployment set the same environment variable locally and pass just the changed paper IDs, for example `npm run indexnow -- 25203424`. This is a manual post-deploy action. Building or previewing the site never sends notifications.
+The site works without search service credentials. Existing account owners may provide `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` meta tag values in the build environment. The general sitemap is `https://astrmira.org/sitemap-index.xml`. The separate `https://astrmira.org/sitemap-papers.xml` lists only primary academic records. Both are advertised in robots.txt. For IndexNow, set `INDEXNOW_KEY` during the production build to publish the root verification file. After deployment set the same environment variable locally and pass just the changed paper IDs, for example `npm run indexnow -- 25203424`. This is a manual post-deploy action. Building or previewing the site never sends notifications.
 
 ### Members
 

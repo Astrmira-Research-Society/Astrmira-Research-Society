@@ -1,0 +1,85 @@
+---
+import Site from '../../layouts/Site.astro';
+import Link from '../../components/Link.astro';
+import { papers, doiLink, paperPath } from '../../data/research';
+import { origin, workPath } from '../../data/bibliography';
+
+const works = [...papers].sort((a, b) => b.date.localeCompare(a.date));
+const months = [...new Set(works.map(p => p.date.slice(0, 7)))];
+const monthLabel = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const schema = {
+  '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Astrmira Research Bibliography',
+  url: origin + '/papers/',
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: works.map((p,i) => ({
+      '@type':'ListItem', position: i + 1, url: origin + workPath(p), name: p.original,
+    })),
+  },
+};
+---
+<Site lang="en" localized={false} section="research" title="Bibliography" schema={schema}
+  description="Preprints by members and collaborators of Astrmira Research Society, listed by date with full texts, DOIs and citation downloads.">
+  <article class="wrap inside detail bibliography">
+    <Link type="return" href="/research/">Research Library</Link>
+    <div class="split title">
+      <h1>Bibliography</h1>
+      <div class="exports">
+        <span>All records</span>
+        <a href="/papers/library.bib" download>BibTeX</a>
+        <a href="/papers/library.ris" download>RIS</a>
+        <a href="/research/index.json">JSON</a>
+        <a href="/atom.xml">Atom</a>
+      </div>
+    </div>
+    {months.map(month => <section class="split month">
+      <h2><time datetime={month}>{monthLabel.format(new Date(month+'-01'))}</time></h2>
+      <ol role="list">
+        {works.filter(p=>p.date.startsWith(month)).map(p =>
+          <li id={'work-'+p.id}>
+            <time datetime={p.date}>{p.date.slice(8)}</time>
+            <div>
+              <h3><a href={workPath(p)}>{p.original}</a></h3>
+              <p>{p.authors.map(a=>a.name).join(', ')}</p>
+              <div class="formats">
+                <a href={doiLink(p)}>{p.doi}</a>
+                {p.pages > 0 ? <>
+                  <a href={paperPath(p)+'paper.pdf'}>PDF</a>
+                  <a href={paperPath(p)+'paper.md'}>Markdown</a>
+                </> : <a href={p.sourceUrl}>{p.source}</a>}
+                <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>
+                <a href={paperPath(p)+'citation.ris'} download>RIS</a>
+              </div>
+            </div>
+          </li>)}
+      </ol>
+    </section>)}
+  </article>
+</Site>
+<style>
+  .bibliography { max-width: 1210px; }
+  .title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1.4rem; padding-bottom: 3.5rem; }
+  h1,h2,h3 { font-family: var(--serif); font-weight: 460; letter-spacing: -.024em; }
+  h1 { font-size: clamp(40px,4vw,64px); }
+  h2 { padding-top: 2rem; font-size: clamp(24px,2.3vw,33px); }
+  h2 time { font: inherit; letter-spacing: inherit; color: inherit; }
+  h3 { font-size: clamp(22px,1.85vw,29px); line-height: 1.2; text-wrap: pretty; }
+  .month { border-top: 1px solid var(--hair); }
+  ol { list-style: none; margin: 0; padding: 0; min-width: 0; }
+  li { display:grid; grid-template-columns: 2.7rem 1fr; padding: 2.1rem 0; scroll-margin-top: 1rem; }
+  li + li { border-top: 1px solid var(--hair); }
+  li time { font: italic 19px/1.5 var(--serif); color: var(--secondary); }
+  p { font: 440 17px/1.5 var(--serif); margin: .6rem 0 1rem; color: var(--secondary); }
+  .exports,.formats { font-size: 14px; color: var(--blue); display: flex; flex-wrap: wrap; gap: .7em 1.5em; }
+  .exports span, .formats a:first-child { color: var(--secondary); }
+  .formats a:first-child { margin-inline-end: auto; }
+  a { overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: .23em; text-decoration-thickness: 1px; }
+  @media(max-width:760px) {
+    .month { display: block; }
+    .title { padding-bottom: 2rem; }
+    li { grid-template-columns: 2rem 1fr; padding: 1.7rem 0; }
+    .formats a:first-child { width: 100%; }
+    .exports, .formats { font-size: 13px; }
+  }
+</style>

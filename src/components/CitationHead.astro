@@ -1,15 +1,38 @@
 ---
-import {type Paper,paperPath} from '../data/research';
-import {origin} from '../data/bibliography';
-interface Props {paper: Paper}
-const {paper:p}=Astro.props;
+import { type Paper, paperPath } from '../data/research';
+import { origin, workPath } from '../data/bibliography';
+interface Props { paper: Paper }
+const { paper: p } = Astro.props;
+const base = origin + paperPath(p);
+const work = origin + workPath(p);
+// Only the primary record carries Highwire tags. Its PDF must be a sibling.
+const primary = Astro.url.pathname === workPath(p);
 ---
-<meta name="citation_title" content={p.original}/>
-{p.authors.map(a=><><meta name="citation_author" content={a.name}/>{a.orcid&&<meta name="citation_author_orcid" content={'https://orcid.org/'+a.orcid}/>}{'affiliation' in a&&a.affiliation&&<meta name="citation_author_institution" content={a.affiliation}/>}</>)}
-<meta name="citation_publication_date" content={p.date.replaceAll('-','/')}/>
-<meta name="citation_doi" content={p.doi}/>
-<meta name="citation_language" content="en"/>
-<meta name="citation_abstract_html_url" content={origin+(p.pages?paperPath(p):'/en/research/'+p.id+'/')}/>
-{p.pages>0&&<meta name="citation_pdf_url" content={origin+paperPath(p)+'paper.pdf'}/>}
-{p.keywords.map(key=><meta name="citation_keywords" content={key}/>)}
-<link rel="alternate" type="application/json" href={paperPath(p)+'metadata.json'}/>
+{primary && <>
+  <meta name="citation_title" content={p.original}/>
+  {p.authors.map(a => <>
+    <meta name="citation_author" content={a.name}/>
+    {a.orcid && <meta name="citation_author_orcid" content={'https://orcid.org/'+a.orcid}/>}
+    {'affiliation' in a && a.affiliation && <meta name="citation_author_institution" content={a.affiliation}/>}
+  </>)}
+  <meta name="citation_publication_date" content={p.date.replaceAll('-','/')}/>
+  <meta name="citation_doi" content={p.doi}/>
+  <meta name="citation_language" content="en"/>
+  <meta name="citation_abstract_html_url" content={work}/>
+  {p.pages > 0 && <>
+    <meta name="citation_pdf_url" content={base+'paper.pdf'}/>
+    <meta name="citation_fulltext_html_url" content={work}/>
+  </>}
+  {p.keywords.map(key => <meta name="citation_keywords" content={key}/>)}
+</>}
+{!primary && <link rel="related" type="text/html" href={work} title={p.original}/>}
+<link rel="cite-as" href={'https://doi.org/'+p.doi}/>
+<link rel="alternate" type="application/json" href={base+'metadata.json'}/>
+<link rel="alternate" type="application/x-bibtex" href={base+'citation.bib'}/>
+<link rel="alternate" type="application/x-research-info-systems" href={base+'citation.ris'}/>
+<link rel="alternate" type="application/vnd.citationstyles.csl+json" href={base+'citation.json'}/>
+{p.pages > 0 && <>
+  <link rel="alternate" type="text/markdown" href={base+'paper.md'}/>
+  <link rel="alternate" type="application/pdf" href={base+'paper.pdf'}/>
+</>}
+{p.license === 'cc-by-4.0' && <link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/>}

@@ -1406,3 +1406,15 @@ html .library .ab-volume .ab-front h2.ab-title[lang='en'] {
     transition: none !important;
   }
 }
+.library-exports {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px 26px;
+  margin-top: 36px;
+  color: var(--secondary);
+  font-size: 13px;
+}
+.library-exports a:first-child { margin-inline-end: auto; }
+.library-exports small { margin-inline-start: .75em; letter-spacing: .06em; }
+.library-exports a:hover { text-decoration: underline; text-underline-offset: 5px; }

@@ -434,7 +434,7 @@ function go(id: string, push = true, percent = 0) {
   if (id.startsWith('page-')) mainPdf?.go(+id.slice(5), percent, !!percent);
   else {
     move(target, id === 'start' ? 0 : 45);
-    if (!reduced.matches) pulse(target);
+    if (!reduced.matches) pulse(target.matches('.extracted-text section') ? el('h2',target) : target);
   }
   history.replaceState(null, '', deepLink(id));
   tick();
@@ -535,7 +535,7 @@ function showMode() {
   original.hidden = !pdf;
   el('.pdf-zoom').hidden = !pdf;
   const button = el('#mode');
-  el('span', button).textContent = pdf ? (flow ? u.reader : u.abstract) : u.original;
+  el('span', button).textContent = pdf ? (flow ? u.reader : u.transcript) : u.original;
   button.title = el('span', button).textContent!;
   button.setAttribute('aria-label', button.title);
   for (const x of many('#settings label')) x.hidden = pdf && !x.querySelector('[data-pref="width"]');
@@ -563,8 +563,8 @@ async function mode(next: boolean) {
   if (find.value || query) lookup();
   else paint();
 }
-// Abstract-only records have no paragraph-to-page mapping. Retain just the
-// reading position when their PDF rendering resources are released.
+// A PDF extraction maps whole pages, not individual lines. Keep the exact
+// PDF position if the return trip stays on the same page.
 let pdfPlace: Place | undefined;
 async function jumpMode(id?: string) {
   const before = remember();
@@ -572,13 +572,14 @@ async function jumpMode(id?: string) {
   const to = atPdf(id ?? before.id);
   await mode(!before.pdf);
   if (pdf === before.pdf) return;
-  if (pdf && !flow && pdfPlace) {
+  if (pdf && !flow && pdfPlace && atPdf(pdfPlace.id).page === to.page) {
     restorePosition(pdfPlace);
     history.replaceState(null, '', deepLink(pdfPlace.id));
     tick();
     return;
   }
-  go(pdf ? 'page-' + to.page : atWeb(to.page, Math.max(0, before.fraction)), false, to.y);
+  const textId = !flow && to.page === 1 ? 'start' : atWeb(to.page, Math.max(0, before.fraction));
+  go(pdf ? 'page-' + to.page : textId, false, to.y);
 }
 el('#mode').onclick = () => jumpMode();
 for (const button of many('[data-original]')) button.onclick = () => jumpMode(button.dataset.original!);
@@ -934,7 +935,7 @@ function indexText(node: Element) {
   const walker = document.createTreeWalker(node, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
     acceptNode(t) {
       if (t.nodeType === Node.TEXT_NODE) return NodeFilter.FILTER_ACCEPT;
-      return (t as Element).matches('.katex-mathml,button')
+      return (t as Element).matches('.katex-mathml,annotation,button')
         ? NodeFilter.FILTER_REJECT
         : NodeFilter.FILTER_SKIP;
     },
@@ -1026,7 +1027,7 @@ function selectText() {
   calc.selectNodeContents(base);
   calc.setEnd(range.startContainer, range.startOffset);
   const before = calc.cloneContents();
-  before.querySelectorAll('.katex-mathml,button').forEach((n) => n.remove());
+  before.querySelectorAll('.katex-mathml,annotation,button').forEach((n) => n.remove());
   const block = base.getBoundingClientRect(),
     box = range.getBoundingClientRect();
   selection = {

@@ -14,9 +14,10 @@ interface Props {
   title?: string;
   description?: string;
   slug?: string;
+  localized?: boolean;
   schema?: Record<string, unknown>;
 }
-const { lang, section, title, description = text(lang).text.intro, slug, schema } = Astro.props;
+const { lang, section, title, description = text(lang).text.intro, slug, schema, localized = true } = Astro.props;
 const { nav, controls } = text(lang);
 const missing = section === 'missing';
 const current = section === 'home' || missing ? '' : section + (slug ? '/' + slug : '');
@@ -24,10 +25,12 @@ const docTitle = title || (missing ? '404' : section === 'home' ? (lang==='zh-ha
 const fullTitle = (section === 'home' && !chinese(lang)) ? society : docTitle + ' · ' + society;
 const to = (path = '') => url(lang, path);
 const absolute = (l: Language | null) => new URL(url(l, current), Astro.site).href;
+const canonical = localized ? absolute(lang) : new URL(Astro.url.pathname, Astro.site).href;
 const sections = ['home', 'research', 'members', 'about', 'join'] as const;
 const ld = schema || (section === 'home' ? {
   '@context': 'https://schema.org', '@type': 'Organization',
-  name: society, url: Astro.site?.href, logo: new URL('/assets/astrmira-ink.png', Astro.site).href,
+  '@id': new URL('/#society', Astro.site).href, name: society, email: contact,
+  url: Astro.site?.href, logo: new URL('/assets/astrmira-ink.png', Astro.site).href,
 } : null);
 ---
 <!doctype html>
@@ -42,20 +45,23 @@ const ld = schema || (section === 'home' ? {
         @view-transition { navigation: auto; }
       }
     </style>
-    <Locale missing={missing} />
+    {localized && <Locale missing={missing} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="alternate" type="application/rss+xml" title="Astrmira Research Library" href="/feed.xml" />
+    <link rel="alternate" type="application/atom+xml" title="Astrmira Research Library" href="/atom.xml" />
+    <link rel="collection" type="text/html" href="/papers/" title="Bibliography" />
+    {section==='research' && !slug && <link rel="alternate" type="application/json" href="/research/index.json" title="Research catalogue" />}
     <slot name="head" />
     {missing ? <meta name="robots" content="noindex" /> : <>
-      <link rel="canonical" href={absolute(lang)} />
-      {languages.map(code => <link rel="alternate" hreflang={locales[code].tag} href={absolute(code)} />)}
-      <link rel="alternate" hreflang="x-default" href={absolute(null)} />
-      <meta property="og:url" content={absolute(lang)} />
+      <link rel="canonical" href={canonical} />
+      {localized && languages.map(code => <link rel="alternate" hreflang={locales[code].tag} href={absolute(code)} />)}
+      {localized && <link rel="alternate" hreflang="x-default" href={absolute(null)} />}
+      <meta property="og:url" content={canonical} />
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:site_name" content={society} />
-      <meta property="og:type" content="website" />
+      <meta property="og:type" content={schema?.['@type']==='ScholarlyArticle'?'article':'website'} />
       <meta property="og:image" content={new URL('/assets/folio-night.webp', Astro.site).href} />
     </>}
     <link rel="icon" href="/assets/icon-ink.png" type="image/png" sizes="64x64" />
@@ -79,7 +85,7 @@ const ld = schema || (section === 'home' ? {
         </nav>
         <div class="actions">
           <button type="button" id="theme" data-light={controls.light} data-dark={controls.dark} aria-label={controls.dark}><Icon name="moon" /><Icon name="sun" /></button>
-          <LanguageMenu lang={lang} current={current} />
+          {localized && <LanguageMenu lang={lang} current={current} />}
           <a href={to('join')} class="join-link" aria-current={section==='join' ? 'page' : undefined}>{nav.join}<Icon name="diagonal" /></a>
           <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label={controls.menu}><span></span><span></span></button>
         </div>

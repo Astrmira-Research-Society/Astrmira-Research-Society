@@ -117,6 +117,11 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       <p>{t.library.empty}</p>
       <button class="go" type="button">{t.library.reset}<Icon name="arrow"/></button>
     </div>
+    <div class="library-exports">
+      <a href="/papers/">{u.bibliography}{lang!=='en' && <small lang="en">EN</small>}</a>
+      <a href="/research/index.json" lang="en">JSON</a>
+      <a href="/feed.xml" lang="en">RSS</a>
+    </div>
   </div>
 </Site>
 <script>

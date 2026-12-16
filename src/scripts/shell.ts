@@ -26,25 +26,27 @@ masthead.addEventListener('focusout', (event) => {
 matchMedia('(max-width: 760px)').addEventListener('change', () => expand(false));
 window.addEventListener('pageshow', () => expand(false));
 
-const picker = document.querySelector<HTMLDetailsElement>('.language-picker')!;
-picker.addEventListener('toggle', () => {
-  if (picker.open) expand(false);
-});
-document.addEventListener('click', (event) => {
-  if (event.target instanceof Node && !picker.contains(event.target)) picker.open = false;
-});
-picker.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') {
+const picker = document.querySelector<HTMLDetailsElement>('.language-picker');
+if (picker) {
+  picker.addEventListener('toggle', () => {
+    if (picker.open) expand(false);
+  });
+  document.addEventListener('click', (event) => {
+    if (event.target instanceof Node && !picker.contains(event.target)) picker.open = false;
+  });
+  picker.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      picker.open = false;
+      picker.querySelector('summary')!.focus();
+    }
+  });
+  picker.addEventListener('focusout', (event) => {
+    if (event.relatedTarget instanceof Node && !picker.contains(event.relatedTarget)) picker.open = false;
+  });
+  window.addEventListener('pageshow', () => {
     picker.open = false;
-    picker.querySelector('summary')!.focus();
-  }
-});
-picker.addEventListener('focusout', (event) => {
-  if (event.relatedTarget instanceof Node && !picker.contains(event.relatedTarget)) picker.open = false;
-});
-window.addEventListener('pageshow', () => {
-  picker.open = false;
-});
+  });
+}
 
 // Keep the cover art still until the reader points to a particular work.
 const motion = matchMedia('(prefers-reduced-motion: no-preference)');
