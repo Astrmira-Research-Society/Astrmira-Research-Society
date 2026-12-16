@@ -59,8 +59,33 @@ for (const book of volumes) {
     syncURL();
   });
 }
+function clearSearch() {
+  search.value = '';
+  update();
+  search.focus();
+}
+section.querySelector('.clear-search')!.addEventListener('click', clearSearch);
 document.addEventListener('keydown', (event) => {
   const target = event.target;
+  if (event.defaultPrevented || event.isComposing) return;
+  if (
+    event.key === '/' &&
+    !event.ctrlKey && !event.metaKey && !event.altKey &&
+    target instanceof HTMLElement &&
+    !target.isContentEditable &&
+    !target.closest('input, textarea, select, dialog, details[open]')
+  ) {
+    event.preventDefault();
+    search.focus();
+    search.select();
+    return;
+  }
+  if (event.key === 'Escape' && target === search) {
+    event.preventDefault();
+    if (search.value) clearSearch();
+    else search.blur();
+    return;
+  }
   if (
     event.key === 'Escape' &&
     opened &&
@@ -169,7 +194,7 @@ function render(animate = true, bookId?: string) {
     }
   }
   fields.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.field === field)));
-  reset.hidden = !words.length && !filters.length && field === 'all' && !sort && !allText.checked;
+  reset.hidden = !filters.length && field === 'all' && !sort && !allText.checked;
   paging.hidden = pages < 2;
   paging.querySelector('span')!.textContent = page + ' / ' + pages;
   paging
@@ -275,7 +300,10 @@ fields.forEach((b) =>
   }),
 );
 choices.forEach((s) => s.addEventListener('change', update));
-search.addEventListener('input', update);
+search.addEventListener('input', (event) => {
+  if (!(event as InputEvent).isComposing) update();
+});
+search.addEventListener('compositionend', update);
 allText.addEventListener('change', update);
 views.forEach((b) =>
   b.addEventListener('click', () => {

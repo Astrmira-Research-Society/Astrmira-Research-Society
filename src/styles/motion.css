@@ -185,25 +185,6 @@
   [dir='rtl'] :is(.paper-row, .person-row):is(:hover, :focus-visible) h3 {
     translate: -3px 0;
   }
-  .lookup {
-    position: relative;
-  }
-  .lookup::after {
-    content: '';
-    position: absolute;
-    inset: auto 0 -1px;
-    height: 1px;
-    background: var(--blue);
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform 0.3s var(--glide);
-  }
-  .lookup:focus-within::after {
-    transform: scaleX(1);
-  }
-  .lookup:focus-within .icon {
-    transform: rotate(-10deg) scale(1.08);
-  }
   @supports not (view-transition-name: root) {
     :root,
     .front,

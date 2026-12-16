@@ -49,10 +49,18 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
         {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{t.fields[key]}</button>)}
         <span class="section-line" aria-hidden="true"></span>
       </div>
-      <label class="lookup">
-        <Icon name="search" />
-        <input id="search" type="search" aria-label={u.search} placeholder={u.search} />
-      </label>
+      <search class="lookup">
+        <label>
+          <svg class="lens" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="10" cy="10" r="7.5" />
+            <path d="m15.4 15.4 6.1 6.1" stroke-linecap="round" />
+            <path class="glint" fill="currentColor" stroke="none" d="M10 4.8C10.55 9.1 10.9 9.45 15.2 10C10.9 10.55 10.55 10.9 10 15.2C9.45 10.9 9.1 10.55 4.8 10C9.1 9.45 9.45 9.1 10 4.8Z" />
+          </svg>
+          <input id="search" type="search" aria-label={u.search} placeholder={u.search} aria-keyshortcuts="/" autocomplete="off" spellcheck="false" />
+          <kbd aria-hidden="true">/</kbd>
+        </label>
+        <button class="clear-search" type="button" title={u.clearSearch} aria-label={u.clearSearch}><Icon name="close" /></button>
+      </search>
     </div>
     <div class="facet">
       <select data-param="topic" aria-label={u.topics}><option value="">{u.topics}</option>{subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}</select>
