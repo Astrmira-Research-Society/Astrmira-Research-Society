@@ -1,0 +1,130 @@
+{
+  "en": {
+    "points": "Papers",
+    "links": "Paper links",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetView": "Reset view",
+    "viewTopic": "View topic"
+  },
+  "zh": {
+    "points": "论文",
+    "links": "文献关联",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "resetView": "复位",
+    "viewTopic": "查看专题"
+  },
+  "zh-hant": {
+    "points": "論文",
+    "links": "文獻關聯",
+    "zoomIn": "放大",
+    "zoomOut": "縮小",
+    "resetView": "重設視圖",
+    "viewTopic": "查看專題"
+  },
+  "ja": {
+    "points": "論文",
+    "links": "論文の関連",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "resetView": "表示をリセット",
+    "viewTopic": "テーマを見る"
+  },
+  "ko": {
+    "points": "논문",
+    "links": "논문 간 관계",
+    "zoomIn": "확대",
+    "zoomOut": "축소",
+    "resetView": "보기 재설정",
+    "viewTopic": "주제 보기"
+  },
+  "fr": {
+    "points": "Articles",
+    "links": "Liens entre articles",
+    "zoomIn": "Agrandir",
+    "zoomOut": "Réduire",
+    "resetView": "Réinitialiser la vue",
+    "viewTopic": "Voir le thème"
+  },
+  "de": {
+    "points": "Arbeiten",
+    "links": "Verknüpfungen",
+    "zoomIn": "Vergrößern",
+    "zoomOut": "Verkleinern",
+    "resetView": "Ansicht zurücksetzen",
+    "viewTopic": "Zum Thema"
+  },
+  "es": {
+    "points": "Artículos",
+    "links": "Relaciones",
+    "zoomIn": "Acercar",
+    "zoomOut": "Alejar",
+    "resetView": "Restablecer vista",
+    "viewTopic": "Ver tema"
+  },
+  "pt": {
+    "points": "Artigos",
+    "links": "Relações",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir",
+    "resetView": "Restaurar vista",
+    "viewTopic": "Ver tema"
+  },
+  "it": {
+    "points": "Articoli",
+    "links": "Relazioni",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci",
+    "resetView": "Ripristina vista",
+    "viewTopic": "Vedi tema"
+  },
+  "ru": {
+    "points": "Работы",
+    "links": "Связи работ",
+    "zoomIn": "Увеличить",
+    "zoomOut": "Уменьшить",
+    "resetView": "Сбросить вид",
+    "viewTopic": "Открыть тему"
+  },
+  "ar": {
+    "points": "الأبحاث",
+    "links": "روابط الأبحاث",
+    "zoomIn": "تكبير",
+    "zoomOut": "تصغير",
+    "resetView": "إعادة ضبط العرض",
+    "viewTopic": "عرض الموضوع"
+  },
+  "hi": {
+    "points": "शोधपत्र",
+    "links": "परस्पर संबंध",
+    "zoomIn": "ज़ूम इन",
+    "zoomOut": "ज़ूम आउट",
+    "resetView": "दृश्य रीसेट करें",
+    "viewTopic": "विषय देखें"
+  },
+  "id": {
+    "points": "Makalah",
+    "links": "Kaitan makalah",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "resetView": "Atur ulang tampilan",
+    "viewTopic": "Lihat topik"
+  },
+  "tr": {
+    "points": "Makaleler",
+    "links": "Bağlantılar",
+    "zoomIn": "Yakınlaştır",
+    "zoomOut": "Uzaklaştır",
+    "resetView": "Görünümü sıfırla",
+    "viewTopic": "Konuyu görüntüle"
+  },
+  "vi": {
+    "points": "Bài báo",
+    "links": "Liên hệ",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "resetView": "Đặt lại chế độ xem",
+    "viewTopic": "Xem chủ đề"
+  }
+}

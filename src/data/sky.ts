@@ -1,0 +1,90 @@
+import { categories, papers, paperByDoi, type Topic } from './research';
+
+// Positions in the 1000 × 640 engraving. The offsets shape the silhouette
+// of each group, never its connections or the relative importance of a work.
+type Point = [number, number];
+const drawing: Record<Topic, [number, number, ...Point[]]> = {
+  motion: [695, 160, [-58, -26], [-77, 23], [18, 42], [82, 16], [64, 64], [106, 54], [35, 89]],
+  ising: [
+    825,
+    322,
+    [-84, -18],
+    [-39, -41],
+    [8, -56],
+    [73, -52],
+    [91, 2],
+    [45, 36],
+    [-29, 28],
+    [37, 83],
+    [-76, 55],
+    [-20, 77],
+  ],
+  geometry: [663, 464, [-61, 7], [-46, 48], [11, 59], [64, 18], [80, -28]],
+  fourier: [464, 498, [-48, 2], [47, 36], [-83, -35], [-16, 51]],
+  orders: [259, 427, [-62, -18], [-25, 38], [29, 64], [77, 32], [36, -60]],
+  recovery: [
+    161,
+    271,
+    [-27, -69],
+    [15, -45],
+    [102, -17],
+    [102, 34],
+    [-46, 16],
+    [39, 74],
+    [49, 26],
+    [-5, 54],
+  ],
+  logic: [296, 164, [66, -38], [69, 33], [14, 51], [0, -58], [82, 0], [-82, -9], [-37, -27]],
+  systems: [491, 104, [-57, -24], [-76, 23], [-32, 52], [17, 80], [49, 34], [76, -9]],
+  regret: [378, 322, [-25, -66], [49, 66], [-58, -33], [5, 41], [93, 28], [-39, 24]],
+  quant: [568, 319, [-44, -44], [29, -61], [64, 26], [-17, 60]],
+};
+
+function nextPoint(points: Point[]): Point {
+  // Future papers fill the largest available gap around this topic.
+  let best: Point = [0, 0],
+    clearance = -1;
+  for (let i = 1; i <= 256; i++) {
+    const r = Math.sqrt(i / 256);
+    const x = Math.cos(i * 2.39996) * 86 * r,
+      y = Math.sin(i * 2.39996) * 65 * r;
+    const distance = Math.min(...points.map(([px, py]) => Math.hypot(px - x, py - y)));
+    if (distance > clearance) {
+      best = [Math.round(x), Math.round(y)];
+      clearance = distance;
+    }
+  }
+  return best;
+}
+
+export const serial = (i: number) => String(i + 1).padStart(2, '0');
+export const groups = categories.map((id, i) => {
+  const [x, y, ...slots] = drawing[id];
+  const used: Point[] = [
+    [0, 0],
+    [30, -14],
+  ];
+  const stars = papers
+    .filter((p) => p.topic === id)
+    .map((paper, index) => {
+      const [dx, dy] = slots[index] ?? nextPoint(used);
+      used.push([dx, dy]);
+      return { paper, x: x + dx, y: y + dy, index };
+    });
+  return { id, x, y, number: serial(i), stars };
+});
+
+const stars = groups.flatMap((group) => group.stars);
+const positions = new Map(stars.map((star) => [star.paper, star]));
+const pairs = new Set<string>();
+export const edges = stars.flatMap((from) =>
+  from.paper.relations.flatMap((relation) => {
+    const target = paperByDoi.get(relation.id.toLowerCase());
+    const to = target && positions.get(target);
+    if (!to || from === to) return [];
+    const key = [from.paper.id, to.paper.id].sort().join(' ');
+    if (pairs.has(key)) return [];
+    pairs.add(key);
+    return [{ from, to, key }];
+  }),
+);
