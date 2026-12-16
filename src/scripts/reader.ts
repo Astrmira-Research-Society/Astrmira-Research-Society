@@ -52,6 +52,22 @@ for (const node of many('[data-title]')) {
 }
 el('#theme').dataset.light = u.light;
 el('#theme').dataset.dark = u.dark;
+const bar = el('.reader-bar');
+const actions = el('#reader-actions');
+const secondaryTools = el('.secondary-tools');
+const compact = matchMedia('(max-width: 900px)');
+function arrangeTools() {
+  if (actions.matches(':popover-open')) actions.hidePopover();
+  // Move the same controls so the mode, theme and comparison state survive resizing.
+  const target = compact.matches ? el('#copy-position') : el('#focus-mode');
+  target.before(secondaryTools);
+}
+arrangeTools();
+compact.addEventListener('change', arrangeTools);
+actions.addEventListener('click', (event) => {
+  const target = event.target as Element;
+  if (target.closest('a,button') && !target.closest('.pdf-zoom')) actions.hidePopover();
+});
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
 const narrow = () => innerWidth <= 1050;
 const currentKey = 'position-' + study;
@@ -64,6 +80,7 @@ let info: Original, mainPdf: Sheet | undefined, pairedPdf: Sheet | undefined;
 let pdf = !flow || params.get('format') === 'pdf';
 let ready = false,
   section = '',
+  chapterLabel = '',
   zoom = 1;
 let pins: string[] = [],
   previewId = '';
@@ -256,8 +273,9 @@ function tick() {
     section = idx + cur;
     toc.querySelector('.current')?.classList.remove('current');
     toc.children[idx]?.classList.add('current');
-    el('#chapter').textContent =
-      (pdf ? cur.slice(5) + ' / ' + info?.sizes.length + '　' : '') + item.name;
+    chapterLabel = (pdf ? cur.slice(5) + ' / ' + info?.sizes.length + '　' : '') + item.name;
+    el('#chapter').textContent = item.id === 'start' ? u.contents : chapterLabel;
+    el('.mobile-chapter span').textContent = chapterLabel;
   }
   if (ready && !compare.hidden && lock.getAttribute('aria-pressed') === 'true' && pairedPdf) {
     const loc = atPdf(here());
@@ -278,7 +296,10 @@ primary.addEventListener(
   { passive: true },
 );
 function chromeVisibility(hide: boolean) {
-  if (body.classList.contains('quiet') || !drawer.hidden || !margin.hidden || !compare.hidden) return;
+  if (
+    body.classList.contains('quiet') || !drawer.hidden || !margin.hidden ||
+    !compare.hidden || actions.matches(':popover-open')
+  ) return;
   const down = hide && lastScroll > 180;
   if (down === body.classList.contains('reading-down')) return;
   const top = primary.getBoundingClientRect().top;
@@ -416,7 +437,7 @@ el('#theme').addEventListener('click', () => {
 new MutationObserver(applyPrefs).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
 function focusMode() {
   stable(() => {
-    body.classList.toggle('quiet');
+    bar.inert = body.classList.toggle('quiet');
     body.classList.remove('reading-down');
     panel('');
     margin.hidden = true;
@@ -785,15 +806,14 @@ function saveNotes() {
   paint();
 }
 function bookmark() {
-  const place = position(),
-    label = el('#chapter').textContent!;
+  const place = position();
   const match = notes.findIndex((n) => !n.quote && n.place.id === place.id);
   if (match >= 0) notes.splice(match, 1);
   else
     notes.unshift({
       place,
       label:
-        label + ' · ' + (pdf ? u.page + ' ' + place.id.slice(5) : textOf(byId(place.id)!).slice(0, 76)),
+        chapterLabel + ' · ' + (pdf ? u.page + ' ' + place.id.slice(5) : textOf(byId(place.id)!).slice(0, 76)),
     });
   saveNotes();
 }
@@ -916,15 +936,17 @@ toolbar.onclick = async (e) => {
 };
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
-    if (draft.open || imageView.open) return;
+    if (draft.open || imageView.open || actions.matches(':popover-open')) return;
     if (!toolbar.hidden) toolbar.hidden = true;
     else if (!drawer.hidden) panel('');
     else if (!margin.hidden) stable(() => (margin.hidden = true));
-    else if (!compare.hidden) split();
     else if (body.classList.contains('quiet')) focusMode();
+    else if (!compare.hidden) split();
   }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'f') {
     e.preventDefault();
+    if (actions.matches(':popover-open')) actions.hidePopover();
+    if (body.classList.contains('quiet')) focusMode();
     if (drawer.hidden || el('#search').hidden) panel('search');
     find.focus();
     find.select();

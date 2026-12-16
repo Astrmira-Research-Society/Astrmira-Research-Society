@@ -48,15 +48,36 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
 <body class="reader" data-study={p.id} data-pages={p.pages} data-flow={p.html?'yes':'no'}>
   <header class="reader-bar">
     <a id="overview" href={'/en/research/'+p.id+'/'} data-title="back"><Icon name="back"/><span></span>Astrmira</a>
-    <a class="running" href={'/en/research/'+p.id+'/'}>{p.original}</a>
+    <button id="retrace" data-title="retrace" hidden><Icon name="retrace"/></button>
+    <div class="running-head">
+      <a class="running" href={'/en/research/'+p.id+'/'}>{p.original}</a>
+      <button class="chapter-toggle" data-panel="toc" data-title="contents" aria-describedby="chapter">
+        <Icon name="list"/><span id="chapter"></span>
+      </button>
+    </div>
     <div class="utilities">
-      <button data-panel="toc" data-title="contents"><Icon name="list"/></button>
       <button data-panel="search" data-title="find"><Icon name="search"/></button>
       <button data-panel="annotations" data-title="notes"><Icon name="notes"/></button>
       <button id="reader-type" data-panel="settings" data-title="settings">Aa</button>
-      <button id="compare" data-title="compare" aria-pressed="false"><Icon name="compare"/></button>
-      <button id="mode" data-title="original"><Icon name="file"/><span data-ui="original">Original</span></button>
-      <button id="theme" data-light="Light" data-dark="Dark"><Icon name="moon"/><Icon name="sun"/></button>
+      <div class="secondary-tools">
+        <button data-title="bookmark" id="bookmark"><Icon name="bookmark"/><span data-ui="bookmark"></span></button>
+        <button id="compare" data-title="compare" aria-pressed="false"><Icon name="compare"/><span data-ui="compare"></span></button>
+        <button id="mode" data-title="original"><Icon name="file"/><span data-ui="original">Original</span></button>
+        <div class="pdf-zoom" hidden>
+          <button aria-label="−">−</button><output>100%</output><button aria-label="+">+</button>
+        </div>
+        <button id="theme" data-light="Light" data-dark="Dark"><Icon name="moon"/><Icon name="sun"/></button>
+      </div>
+      <button id="focus-mode" data-title="focus"><Icon name="focus"/></button>
+      <button id="more" data-title="more" popovertarget="reader-actions"><Icon name="more"/></button>
+      <div id="reader-actions" popover="auto">
+        <button class="mobile-chapter" data-panel="toc"><Icon name="list"/><span></span></button>
+        <button id="copy-position"><Icon name="link"/><span data-ui="positionLink"></span></button>
+        <a href="paper.pdf" download><Icon name="download"/><span><span data-ui="download"></span> PDF</span></a>
+        <a class="read-doi" href={p.sourceUrl} target="_blank" rel="noopener noreferrer">
+          <Icon name="diagonal"/><span>DOI <bdi>{p.doi}</bdi></span>
+        </a>
+      </div>
     </div>
   </header>
   <main class="desk">
@@ -107,7 +128,6 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       </div>
     </div>
     <div id="divider" hidden></div>
-    <div class="pdf-zoom" hidden><button aria-label="−">−</button><output>100%</output><button aria-label="+">+</button></div>
     <section id="comparison" hidden>
       <div class="comp-bar">
         <select id="paired" data-title="compare">
@@ -131,18 +151,6 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <div class="preview"></div>
     </aside>
   </main>
-  <div class="footline">
-    <button id="retrace" hidden><Icon name="back"/><span data-ui="back"></span></button>
-    <button id="chapter" data-panel="toc"></button>
-    <a class="read-doi" href={p.sourceUrl}>{p.doi}</a>
-    <div class="read-tools">
-      <button data-title="bookmark" id="bookmark"><Icon name="bookmark"/></button>
-      <button id="copy-position" data-title="link"><Icon name="diagonal"/></button>
-      <a href="paper.pdf" data-title="download" download>PDF</a>
-      <button id="focus-mode" data-title="focus"><Icon name="focus"/></button>
-    </div>
-    <span class="read-progress"></span>
-  </div>
   <div class="selection" hidden><button data-ui="copy"></button><button data-ui="highlight"></button><button data-ui="note"></button><button data-ui="link"></button><button data-ui="cite"></button></div>
   <dialog id="draft"><form method="dialog">
     <textarea rows="5" data-title="note"></textarea>

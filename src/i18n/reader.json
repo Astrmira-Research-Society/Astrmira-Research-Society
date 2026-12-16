@@ -53,7 +53,10 @@
     "error": "Unable to load",
     "open": "Open",
     "sync": "Sync",
-    "download": "Download"
+    "download": "Download",
+    "more": "More options",
+    "retrace": "Return to previous position",
+    "positionLink": "Copy link to this position"
   },
   "zh": {
     "shelf": "书架",
@@ -109,7 +112,10 @@
     "error": "载入失败",
     "open": "打开",
     "sync": "同步",
-    "download": "下载"
+    "download": "下载",
+    "more": "更多",
+    "retrace": "回到上次阅读位置",
+    "positionLink": "复制当前位置链接"
   },
   "zh-hant": {
     "shelf": "書架",
@@ -165,7 +171,10 @@
     "error": "載入失敗",
     "open": "開啟",
     "sync": "同步",
-    "download": "下載"
+    "download": "下載",
+    "more": "更多",
+    "retrace": "回到上次閱讀位置",
+    "positionLink": "複製目前位置的連結"
   },
   "ja": {
     "shelf": "本棚",
@@ -221,7 +230,10 @@
     "error": "読み込めません",
     "open": "開く",
     "sync": "同期",
-    "download": "ダウンロード"
+    "download": "ダウンロード",
+    "more": "その他",
+    "retrace": "直前の位置に戻る",
+    "positionLink": "現在の位置へのリンクをコピー"
   },
   "ko": {
     "shelf": "책장",
@@ -277,7 +289,10 @@
     "error": "불러오기 실패",
     "open": "열기",
     "sync": "동기화",
-    "download": "다운로드"
+    "download": "다운로드",
+    "more": "더보기",
+    "retrace": "이전 위치로 돌아가기",
+    "positionLink": "현재 위치 링크 복사"
   },
   "fr": {
     "shelf": "Rayons",
@@ -333,7 +348,10 @@
     "error": "Échec du chargement",
     "open": "Ouvrir",
     "sync": "Synchroniser",
-    "download": "Télécharger"
+    "download": "Télécharger",
+    "more": "Plus d’options",
+    "retrace": "Revenir à la position précédente",
+    "positionLink": "Copier le lien vers ce passage"
   },
   "de": {
     "shelf": "Regal",
@@ -389,7 +407,10 @@
     "error": "Laden fehlgeschlagen",
     "open": "Öffnen",
     "sync": "Synchronisieren",
-    "download": "Herunterladen"
+    "download": "Herunterladen",
+    "more": "Weitere Optionen",
+    "retrace": "Zurück zur vorherigen Stelle",
+    "positionLink": "Link zu dieser Stelle kopieren"
   },
   "es": {
     "shelf": "Estantería",
@@ -445,7 +466,10 @@
     "error": "Error de carga",
     "open": "Abrir",
     "sync": "Sincronizar",
-    "download": "Descargar"
+    "download": "Descargar",
+    "more": "Más opciones",
+    "retrace": "Volver a la posición anterior",
+    "positionLink": "Copiar enlace a este pasaje"
   },
   "pt": {
     "shelf": "Estante",
@@ -501,7 +525,10 @@
     "error": "Erro ao carregar",
     "open": "Abrir",
     "sync": "Sincronizar",
-    "download": "Baixar"
+    "download": "Baixar",
+    "more": "Mais opções",
+    "retrace": "Voltar à posição anterior",
+    "positionLink": "Copiar link para este trecho"
   },
   "it": {
     "shelf": "Scaffale",
@@ -557,7 +584,10 @@
     "error": "Errore di caricamento",
     "open": "Apri",
     "sync": "Sincronizza",
-    "download": "Scarica"
+    "download": "Scarica",
+    "more": "Altre opzioni",
+    "retrace": "Torna alla posizione precedente",
+    "positionLink": "Copia il link a questo punto"
   },
   "ru": {
     "shelf": "Полка",
@@ -613,7 +643,10 @@
     "error": "Ошибка загрузки",
     "open": "Открыть",
     "sync": "Синхронизация",
-    "download": "Скачать"
+    "download": "Скачать",
+    "more": "Ещё",
+    "retrace": "Вернуться к предыдущему месту",
+    "positionLink": "Скопировать ссылку на это место"
   },
   "ar": {
     "shelf": "رف الكتب",
@@ -669,7 +702,10 @@
     "error": "تعذر التحميل",
     "open": "فتح",
     "sync": "مزامنة",
-    "download": "تنزيل"
+    "download": "تنزيل",
+    "more": "المزيد",
+    "retrace": "العودة إلى الموضع السابق",
+    "positionLink": "نسخ رابط الموضع الحالي"
   },
   "hi": {
     "shelf": "पुस्तक शेल्फ़",
@@ -725,7 +761,10 @@
     "error": "लोड नहीं हो सका",
     "open": "खोलें",
     "sync": "सिंक",
-    "download": "डाउनलोड"
+    "download": "डाउनलोड",
+    "more": "और विकल्प",
+    "retrace": "पिछले स्थान पर लौटें",
+    "positionLink": "इस स्थान का लिंक कॉपी करें"
   },
   "id": {
     "shelf": "Rak buku",
@@ -781,7 +820,10 @@
     "error": "Gagal memuat",
     "open": "Buka",
     "sync": "Sinkronkan",
-    "download": "Unduh"
+    "download": "Unduh",
+    "more": "Opsi lainnya",
+    "retrace": "Kembali ke posisi sebelumnya",
+    "positionLink": "Salin tautan ke bagian ini"
   },
   "tr": {
     "shelf": "Raf",
@@ -837,7 +879,10 @@
     "error": "Yüklenemedi",
     "open": "Aç",
     "sync": "Eşitle",
-    "download": "İndir"
+    "download": "İndir",
+    "more": "Diğer seçenekler",
+    "retrace": "Önceki konuma dön",
+    "positionLink": "Bu konumun bağlantısını kopyala"
   },
   "vi": {
     "shelf": "Kệ sách",
@@ -893,6 +938,9 @@
     "error": "Lỗi tải",
     "open": "Mở",
     "sync": "Đồng bộ",
-    "download": "Tải xuống"
+    "download": "Tải xuống",
+    "more": "Tùy chọn khác",
+    "retrace": "Trở về vị trí trước",
+    "positionLink": "Sao chép liên kết đến vị trí này"
   }
 }
