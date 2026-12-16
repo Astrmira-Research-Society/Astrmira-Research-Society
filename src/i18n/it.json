@@ -74,9 +74,6 @@
   "paper": {
     "next": "Articolo successivo"
   },
-  "counts": {
-    "other": "{n} preprint"
-  },
   "text": {
     "welcome": "Un’associazione senza scopo di lucro aperta a tutte le discipline. Ricercatori indipendenti e colleghi di università e istituti si scambiano idee, leggono le rispettive bozze e lavorano insieme.",
     "intro": "Astrmira Research Society è un’associazione senza scopo di lucro fondata da ricercatori per favorire il dialogo e la collaborazione tra persone di diverse discipline e percorsi.",

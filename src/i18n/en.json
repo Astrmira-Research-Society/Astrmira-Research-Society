@@ -74,10 +74,6 @@
   "paper": {
     "next": "Next paper"
   },
-  "counts": {
-    "other": "{n} preprints",
-    "one": "{n} preprint"
-  },
   "text": {
     "welcome": "A nonprofit community open to every discipline. Independent researchers and colleagues at universities and research institutes exchange ideas, read each other’s drafts and work together.",
     "intro": "Astrmira Research Society is a nonprofit scholarly association founded by researchers to foster dialogue and collaboration among scholars from different disciplines and backgrounds.",

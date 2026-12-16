@@ -40,7 +40,6 @@ export type Section = keyof typeof en.nav;
 export type Pair = readonly [zh: string, en: string];
 type Profile = { interests: string; bio?: string; name?: string; affiliation?: string };
 type Messages = Omit<typeof zh, 'titles'> & {
-  counts: Record<string, string>;
   titles?: Record<string, string>;
   profiles?: Record<string, Profile>;
 };

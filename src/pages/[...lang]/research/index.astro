@@ -3,7 +3,7 @@ import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import Binding from '../../../components/Binding.astro';
-import { languagePaths, text, chinese, locales, url, paperTitle, type Language } from '../../../data/site';
+import { languagePaths, text, chinese, url, paperTitle, type Language } from '../../../data/site';
 import words from '../../../i18n/reader.json';
 import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
 import '../../../styles/library.css';
@@ -13,11 +13,6 @@ const { lang } = Astro.props;
 const t = text(lang);
 const {heading:title,description} = t.library;
 const u=words[lang];
-const tag = locales[lang].tag;
-const plurals = new Intl.PluralRules(tag);
-const counts = Array.from({length:papers.length+1},(_,n) =>
-  (t.counts[plurals.select(n)] ?? t.counts.other).replace('{n}',n.toLocaleString(tag))
-);
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
 const months=[...new Set(volumes.map(p=>p.date.slice(0,7)))];
 const people=[...new Set(volumes.flatMap(p=>p.authors.map(a=>a.name)))];
@@ -37,7 +32,6 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
   </svg>
     <div class="library-title">
       <h1>{title}</h1>{chinese(lang) && <span class="side-en" lang="en">Research Library</span>}
-      <span class="result-count" aria-live="polite" data-counts={JSON.stringify(counts)}>{counts[papers.length]}</span>
       <div class="switches">
         {(['shelf','list'] as const).map(v=><button type="button" data-view={v} aria-pressed={v==='shelf'} title={u[v]} aria-label={u[v]}><Icon name={v}/><span>{u[v]}</span></button>)}
         <a href={url(lang,'research/topics')} aria-label={u.map} title={u.map}><Icon name="map"/><span>{u.map}</span></a>

@@ -74,10 +74,6 @@
   "paper": {
     "next": "Article suivant"
   },
-  "counts": {
-    "other": "{n} prépublications",
-    "one": "{n} prépublication"
-  },
   "text": {
     "welcome": "Notre association à but non lucratif est ouverte à toutes les disciplines. Chercheurs indépendants et collègues des universités et des instituts y échangent des idées, relisent leurs manuscrits et travaillent ensemble.",
     "intro": "Astrmira Research Society est une association à but non lucratif créée par des chercheurs pour favoriser les échanges et les collaborations entre disciplines et parcours différents.",

@@ -4,9 +4,7 @@ const section = document.querySelector<HTMLElement>('.library')!;
 const search = section.querySelector<HTMLInputElement>('#search')!;
 const fields = Array.from(section.querySelectorAll<HTMLButtonElement>('.filters button'));
 const volumes = Array.from(section.querySelectorAll<HTMLElement>('.ab-volume'));
-const counter = section.querySelector<HTMLElement>('.result-count')!;
 const none = section.querySelector<HTMLElement>('.empty')!;
-const counts: string[] = JSON.parse(counter.dataset.counts!);
 const languageLinks = document.querySelectorAll<HTMLAnchorElement>('a[data-language]');
 let field = 'all';
 let opened: HTMLElement | null = null;
@@ -200,7 +198,6 @@ function render(animate = true, bookId?: string) {
   paging
     .querySelectorAll('button')
     .forEach((b) => (b.disabled = b.dataset.page === '1' ? page === pages : page === 1));
-  counter.textContent = counts[matches.length];
   none.hidden = matches.length !== 0;
   mark();
   if (animate && !reduced.matches) {
