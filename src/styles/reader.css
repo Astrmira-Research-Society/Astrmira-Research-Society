@@ -308,6 +308,14 @@
   padding-bottom: var(--foot);
   isolation: isolate;
 }
+.reading-pane {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  container: reading-pane / inline-size;
+}
 #primary,
 #paired-view {
   overflow: auto;
@@ -715,20 +723,26 @@
 }
 .ruler {
   position: absolute;
-  right: 0;
-  top: calc(var(--chrome) + 22px);
-  bottom: calc(var(--foot) + 22px);
+  left: 0;
+  inset-block: 22px;
   width: 28px;
   z-index: 4;
   transition: width 0.2s;
   touch-action: none;
 }
-.ruler:hover {
-  width: 37px;
+.reader.reading-down .ruler {
+  top: calc(var(--chrome) + 22px);
+}
+@container reading-pane (min-width: 761px) {
+  @media (hover: hover) {
+    .ruler:hover {
+      width: 37px;
+    }
+  }
 }
 .graduations {
   position: absolute;
-  inset: 0 0 0 auto;
+  inset: 0 auto 0 0;
   width: 42%;
   background: repeating-linear-gradient(var(--hair) 0 1px, transparent 1px 7px);
 }
@@ -736,7 +750,7 @@
   position: absolute;
   height: 1px;
   background: var(--secondary);
-  right: 0;
+  left: 0;
   width: 145%;
 }
 .ruler input {
@@ -752,7 +766,7 @@
 }
 .ruler .needle {
   position: absolute;
-  right: 4px;
+  left: 4px;
   top: calc(100% * var(--progress, 0));
   transform: translateY(-50%);
   color: var(--copper);
@@ -761,18 +775,19 @@
 }
 .ruler output {
   position: absolute;
-  right: 100%;
+  left: 100%;
   transform: translateY(-50%);
   background: var(--sheet);
   color: var(--ink);
   border: 1px solid var(--hair);
   box-shadow: 0 10px 45px #07172512;
   padding: 13px 18px;
-  width: min(68vw, 318px);
+  width: min(68cqw, 318px);
+  overflow-wrap: anywhere;
   font: 440 16px/1.4 var(--serif);
   pointer-events: none;
 }
-.ruler:focus-within {
+.ruler:has(input:focus-visible) {
   outline: 1px solid var(--blue);
 }
 .reader .clipping {
@@ -1089,6 +1104,15 @@
     left: 0;
   }
 }
+@container reading-pane (max-width: 740px) {
+  .ruler {
+    width: 17px;
+  }
+  .ruler .needle {
+    left: 0;
+    font-size: 17px;
+  }
+}
 @media (max-width: 740px) {
   .reader {
     --chrome: 54px;
@@ -1119,13 +1143,6 @@
     height: 42px;
     width: auto;
     padding: 0 5px;
-  }
-  .ruler {
-    width: 17px;
-  }
-  .ruler .needle {
-    right: 0;
-    font-size: 17px;
   }
   .reader .desk:has(#comparison:not([hidden])) {
     flex-direction: column;
@@ -1207,6 +1224,10 @@
   .reader .desk {
     display: block;
     position: static;
+  }
+  .reading-pane {
+    display: block;
+    container-type: normal;
   }
   .reader #primary {
     overflow: visible;

@@ -80,26 +80,32 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
         <button id="expand"><Icon name="focus"/><span data-ui="focus">Focus</span></button>
       </div>
     </aside>
-    <section id="primary" aria-label="Paper">
-      <article class="reading" id="transcript">
-        <div class="opening" id="start">
-          <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint</div>
-          <h1>{p.original}</h1>
-          <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
-          <div class="reading-access">
-            <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
-            <a href="citation.bib" download>BibTeX</a>
-            <a href={p.sourceUrl}>{p.doi}</a>
+    <div class="reading-pane">
+      <section id="primary" aria-label="Paper">
+        <article class="reading" id="transcript">
+          <div class="opening" id="start">
+            <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint</div>
+            <h1>{p.original}</h1>
+            <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
+            <div class="reading-access">
+              <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
+              <a href="citation.bib" download>BibTeX</a>
+              <a href={p.sourceUrl}>{p.doi}</a>
+            </div>
+            <h2 id="abstract">Abstract</h2>
+            <p id="summary">{p.abstract}</p>
           </div>
-          <h2 id="abstract">Abstract</h2>
-          <p id="summary">{p.abstract}</p>
-        </div>
-        <div id="typeset" set:html={source}></div>
-        <div class="endnote">{citations(p).plain} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Web edition with adapted layout and illustrations.</div>
-      </article>
-      <div id="facsimile" hidden></div>
-      <noscript><a href="paper.pdf">Read the complete PDF</a></noscript>
-    </section>
+          <div id="typeset" set:html={source}></div>
+          <div class="endnote">{citations(p).plain} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Web edition with adapted layout and illustrations.</div>
+        </article>
+        <div id="facsimile" hidden></div>
+        <noscript><a href="paper.pdf">Read the complete PDF</a></noscript>
+      </section>
+      <div class="ruler"><div class="graduations"></div>
+        <input type="range" data-title="contents" min="0" max="1000" value="0" aria-orientation="vertical"/>
+        <span class="needle">✦</span><output hidden></output>
+      </div>
+    </div>
     <div id="divider" hidden></div>
     <div class="pdf-zoom" hidden><button aria-label="−">−</button><output>100%</output><button aria-label="+">+</button></div>
     <section id="comparison" hidden>
@@ -124,10 +130,6 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <div class="pins"></div>
       <div class="preview"></div>
     </aside>
-    <div class="ruler"><div class="graduations"></div>
-      <input type="range" data-title="contents" min="0" max="1000" value="0" aria-orientation="vertical"/>
-      <span class="needle">✦</span><output hidden></output>
-    </div>
   </main>
   <div class="footline">
     <button id="retrace" hidden><Icon name="back"/><span data-ui="back"></span></button>
