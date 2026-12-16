@@ -4,7 +4,7 @@
   --sheet: light-dark(#fdfcfa, #0e1721);
   --read-size: 20px;
   --measure: 792px;
-  --leading: 1.63;
+  --leading: 1.65;
   --face: var(--serif);
   --chrome: 62px;
   --pad: clamp(26px, 5.8vw, 100px);
@@ -212,12 +212,8 @@
   color: var(--secondary);
   font-size: 13px;
 }
-.reader.reading-down .reader-bar:not(:hover, :focus-within) {
-  transform: translateY(-96%);
-  opacity: 0.32;
-}
-.reader.reading-down .desk {
-  padding-top: 0;
+.reader-bar.retracted:not(:hover, :focus-within) {
+  transform: translateY(-100%);
 }
 .reader .reading figure.ar-plate {
   background: none;
@@ -304,6 +300,9 @@
   scrollbar-width: thin;
   line-height: 1.38;
   margin-top: -0.16em;
+  /* Leave room for overhanging radicals and italics inside the scroll area. */
+  padding-inline-end: 0.17em;
+  margin-inline-end: -0.17em;
 }
 .reader #typeset button .math.inline {
   overflow: visible;
@@ -377,9 +376,6 @@
     translate: none;
   }
 }
-.reader .reading .ar-plate.landed {
-  animation: none;
-}
 .reader #reader-type {
   font: 480 21px/1 var(--serif);
   padding-top: 4px;
@@ -419,6 +415,14 @@
 #primary {
   overflow-anchor: none;
 }
+/* Let text scroll behind the header. Its reveal must not resize the paper,
+   move the reading position or force a new layout of every section mark. */
+@media screen {
+  .reader:not(.quiet) #primary {
+    margin-top: calc(-1 * var(--chrome));
+    padding-top: var(--chrome);
+  }
+}
 .reader.quiet .reader-bar {
   transform: translateY(-100%);
 }
@@ -426,7 +430,8 @@
   padding-top: 0;
 }
 .reader .reading {
-  max-width: min(calc(100% - 2 * var(--pad)), var(--measure));
+  width: var(--measure);
+  max-width: calc(100% - 2 * var(--pad));
   margin: auto;
   padding: clamp(36px, 6cqw, 98px) 0 100px;
   font: 400 var(--read-size)/var(--leading) var(--face);
@@ -781,9 +786,6 @@
   transition: width 0.2s;
   touch-action: none;
 }
-.reader.reading-down .ruler {
-  top: calc(var(--chrome) + 22px);
-}
 @container reading-pane (min-width: 761px) {
   @media (hover: hover) {
     .ruler:hover {
@@ -818,7 +820,7 @@
 .ruler .needle {
   position: absolute;
   left: 4px;
-  top: calc(100% * var(--progress, 0));
+  top: 0;
   transform: translateY(-50%);
   color: var(--copper);
   pointer-events: none;
@@ -826,6 +828,7 @@
 }
 .ruler output {
   position: absolute;
+  top: 0;
   left: 100%;
   transform: translateY(-50%);
   background: var(--sheet);
@@ -926,7 +929,7 @@
   cursor: zoom-out;
 }
 #comparison {
-  width: var(--part, 49%);
+  width: 49%;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -983,15 +986,23 @@
   color: var(--ink);
 }
 .reader .landed {
+  position: relative;
+}
+.reader .landed::after {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--copper) 24%, transparent);
   animation: arrive 1.65s both;
 }
 @keyframes arrive {
   0%,
   24% {
-    background: color-mix(in srgb, var(--copper) 24%, transparent);
+    opacity: 1;
   }
   100% {
-    background: transparent;
+    opacity: 0;
   }
 }
 #facsimile,
@@ -1015,6 +1026,10 @@
   background: #131313;
 }
 .leaf > canvas {
+  /* Only the page aspect ratio should set its height. Inline canvas
+     baselines would shift every following page as bitmaps mount. */
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
 }
@@ -1099,18 +1114,26 @@
   font: 12px var(--sans);
   font-variant-numeric: tabular-nums;
 }
+/* Opening the second pane on desktop should rewrap lines without changing
+   the reader's chosen type size or rescaling every equation. */
+@media (max-width: 760px) {
+  .reader .reading {
+    font-size: calc(var(--read-size) * 0.93);
+  }
+  .reading .math.display {
+    font-size: 0.95em;
+  }
+}
 @container paper (max-width:760px) {
   .reader .reading {
     max-width: calc(100% - 70px);
     padding-top: 34px;
-    font-size: calc(var(--read-size) * 0.93);
   }
   .reading h1 {
     font-size: clamp(30px, 5.9cqw, 40px);
   }
   .reading .math.display {
     gap: 8px;
-    font-size: 0.95em;
   }
   .reader .reading :is(h2, h3) {
     font-size: 1.35em;
@@ -1211,8 +1234,12 @@
   .reader .desk:has(#comparison:not([hidden])) {
     flex-direction: column;
   }
+  .reader .desk.swapped:has(#comparison:not([hidden])) #primary {
+    margin-top: 0;
+    padding-top: 0;
+  }
   #comparison {
-    height: var(--part, 47%);
+    height: 47%;
     width: 100%;
     background: var(--sheet);
   }
@@ -1296,6 +1323,7 @@
     container-type: normal;
   }
   .reader .reading {
+    width: auto !important;
     max-width: none;
     font-size: 12pt;
   }

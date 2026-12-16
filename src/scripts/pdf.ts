@@ -2,13 +2,12 @@ import * as pdfjs from 'pdfjs-dist';
 import worker from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import type { Original } from '../data/manuscript';
 pdfjs.GlobalWorkerOptions.workerSrc = worker;
-let file: Promise<pdfjs.PDFDocumentProxy> | undefined;
-function documentFile() {
-  return (file ??= pdfjs.getDocument({
-    url: new URL('paper.pdf', location.href).href,
-    useSystemFonts: true,
-  }).promise);
-}
+
+// The primary view and its comparison can display the same PDF. Keep its
+// worker alive only while at least one of them is mounted.
+let file: pdfjs.PDFDocumentLoadingTask | undefined;
+let users = 0;
+
 export function stack(
   host: HTMLElement,
   scroller: HTMLElement,
@@ -17,8 +16,19 @@ export function stack(
   paint: () => void,
   errorText: string,
 ) {
+  const task = (file ??= pdfjs.getDocument({
+    url: new URL('paper.pdf', location.href).href,
+    useSystemFonts: true,
+  }));
+  users++;
+  // The view can close before the first visible page has requested the file.
+  // A mounted view reports load failures through draw() below.
+  void task.promise.catch(() => {});
+  const destinations = new Map(info.anchors.map((anchor) => [anchor[0], anchor]));
+  const viewport = host.id === 'facsimile' ? scroller.parentElement! : scroller;
   const visible = new Set<HTMLElement>();
-  const pending = new Map<HTMLElement, number>();
+  const pending = new Map<HTMLElement, AbortController>();
+  let stopped = false;
   const leaves = info.sizes.map((ratio, i) => {
     const leaf = document.createElement('div');
     leaf.className = 'leaf';
@@ -28,22 +38,37 @@ export function stack(
     host.append(leaf);
     return leaf;
   });
-  let generation = 0;
-  async function draw(leaf: HTMLElement) {
-    const width = leaf.clientWidth;
-    if (!width || !visible.has(leaf) || leaf.dataset.rendered === String(width)) return;
-    const id = ++generation;
-    pending.set(leaf, id);
-    leaf.dataset.rendered = String(width);
+
+  function clearCanvas(leaf: HTMLElement) {
+    const canvas = leaf.querySelector('canvas');
+    if (canvas) canvas.width = canvas.height = 0;
+  }
+  function release(leaf: HTMLElement) {
+    pending.get(leaf)?.abort();
+    pending.delete(leaf);
+    delete leaf.dataset.rendered;
+    clearCanvas(leaf);
+    leaf.replaceChildren();
+    paint();
+  }
+  async function draw(leaf: HTMLElement, width: number, ratio: number) {
+    const key = width + '@' + ratio;
+    if (!width || leaf.dataset.rendered === key) return;
+    pending.get(leaf)?.abort();
+    const job = new AbortController();
+    pending.set(leaf, job);
+    leaf.dataset.rendered = key;
     const n = Number(leaf.dataset.page);
+    let page: pdfjs.PDFPageProxy | undefined;
+    let canvas: HTMLCanvasElement | undefined;
     try {
-      const doc = await documentFile(),
-        page = await doc.getPage(n);
-      if (pending.get(leaf) !== id) return;
+      const doc = await task.promise;
+      if (job.signal.aborted) return;
+      page = await doc.getPage(n);
+      if (job.signal.aborted) return;
       const scale = width / page.getViewport({ scale: 1 }).width;
-      const view = page.getViewport({ scale }),
-        ratio = Math.max(1.65, window.devicePixelRatio);
-      const canvas = document.createElement('canvas');
+      const view = page.getViewport({ scale });
+      canvas = document.createElement('canvas');
       canvas.width = Math.round(view.width * ratio);
       canvas.height = Math.round(view.height * ratio);
       const text = document.createElement('div');
@@ -55,11 +80,18 @@ export function stack(
         viewport: view,
       });
       const raster = page.render({ canvas, viewport: view, transform: [ratio, 0, 0, ratio, 0, 0] });
+      job.signal.addEventListener(
+        'abort',
+        () => {
+          raster.cancel();
+          layer.cancel();
+        },
+        { once: true },
+      );
       const [links] = await Promise.all([page.getAnnotations(), raster.promise, layer.render()]);
-      if (pending.get(leaf) !== id) return;
-      const mark = leaf.querySelector<HTMLElement>('.pdf-mark');
-      leaf.replaceChildren(canvas, text);
-      if (mark) leaf.append(mark);
+      if (job.signal.aborted) return;
+      const fragment = document.createDocumentFragment();
+      fragment.append(canvas, text);
       for (const link of links) {
         if (link.subtype !== 'Link' || !link.rect) continue;
         const [x, y, x2, y2] = link.rect;
@@ -72,7 +104,7 @@ export function stack(
           button.rel = 'noopener';
           button.setAttribute('aria-label', link.url);
         } else {
-          const target = info.anchors.find(([label]) => label === link.dest);
+          const target = destinations.get(link.dest);
           if (!target) continue;
           button = document.createElement('button');
           button.className = 'pdf-link';
@@ -89,50 +121,89 @@ export function stack(
           'px;height:' +
           Math.abs(rect[1] - rect[3]) +
           'px';
-        leaf.append(button);
+        fragment.append(button);
       }
+      const mark = leaf.querySelector('.pdf-mark');
+      if (mark) fragment.append(mark);
+      clearCanvas(leaf);
+      leaf.replaceChildren(fragment);
       paint();
     } catch (e) {
-      if (pending.get(leaf) !== id) return;
+      if (job.signal.aborted) return;
+      job.abort();
       console.error(e);
       const a = document.createElement('a');
       a.textContent = errorText + ' · PDF ↗';
       a.href = 'paper.pdf#page=' + n;
       a.style.cssText = 'inset:10%;color:var(--blue)';
+      clearCanvas(leaf);
       leaf.replaceChildren(a);
+    } finally {
+      if (canvas && !canvas.isConnected) canvas.width = canvas.height = 0;
+      if (pending.get(leaf) === job) pending.delete(leaf);
+      if (!stopped) page?.cleanup();
     }
+  }
+
+  // During a fast scrub or a resize, keep the previous bitmap until the new
+  // viewport actually stays in place for a frame. Normal scrolling still preloads.
+  let frame = 0;
+  let lastY = scroller.scrollTop;
+  let lastWidth = 0;
+  function renderVisible() {
+    frame = 0;
+    if (!visible.size || stopped) return;
+    const y = scroller.scrollTop;
+    const width = leaves[0].clientWidth;
+    if (!width || !scroller.clientHeight) return;
+    const skipping = Math.abs(y - lastY) >= scroller.clientHeight;
+    const resizing = lastWidth && lastWidth !== width;
+    lastY = y;
+    lastWidth = width;
+    if (skipping || resizing) {
+      schedule();
+      return;
+    }
+    const ratio = window.devicePixelRatio || 1;
+    for (const leaf of visible) void draw(leaf, width, ratio);
+  }
+  function schedule() {
+    if (!frame && !stopped) frame = requestAnimationFrame(renderVisible);
   }
   const observer = new IntersectionObserver(
     (entries) => {
-      for (const e of entries) {
-        const leaf = e.target as HTMLElement;
-        if (e.isIntersecting) {
-          visible.add(leaf);
-          void draw(leaf);
-        } else {
-          visible.delete(leaf);
-          pending.delete(leaf);
-          delete leaf.dataset.rendered;
-          for (const c of leaf.querySelectorAll('canvas')) c.width = 0;
-          leaf.replaceChildren();
-        }
+      if (stopped) return;
+      for (const entry of entries) {
+        const leaf = entry.target as HTMLElement;
+        if (entry.isIntersecting) visible.add(leaf);
+        else if (visible.delete(leaf)) release(leaf);
       }
+      schedule();
     },
     { root: scroller, rootMargin: '80% 0px' },
   );
-  const resize = new ResizeObserver(() => {
-    for (const leaf of visible) void draw(leaf);
-  });
-  leaves.forEach((l) => observer.observe(l));
-  resize.observe(host);
+  const resize = new ResizeObserver(schedule);
+  leaves.forEach((leaf) => observer.observe(leaf));
+  resize.observe(leaves[0]);
+
+  function pageAt(y: number) {
+    let lo = 0,
+      hi = leaves.length - 1;
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (leaves[mid].getBoundingClientRect().bottom <= y) lo = mid + 1;
+      else hi = mid;
+    }
+    return leaves[lo];
+  }
   function go(n: number, y = 0, mark = false) {
     const leaf = leaves[n - 1];
     if (!leaf) return;
     const bounds = leaf.getBoundingClientRect();
     const dy =
       bounds.top -
-      scroller.getBoundingClientRect().top +
-      (y ? y * bounds.height - scroller.clientHeight * 0.22 : -15);
+      viewport.getBoundingClientRect().top +
+      (y ? y * bounds.height - viewport.clientHeight * 0.22 : -15);
     scroller.scrollTop += dy;
     if (mark) {
       const flag = document.createElement('div');
@@ -144,13 +215,20 @@ export function stack(
   }
   return {
     go,
-    leaves,
+    pageAt,
     stop() {
+      if (stopped) return;
+      stopped = true;
+      cancelAnimationFrame(frame);
       observer.disconnect();
       resize.disconnect();
-      pending.clear();
+      visible.forEach(release);
       visible.clear();
       host.replaceChildren();
+      if (--users === 0) {
+        file = undefined;
+        void task.destroy();
+      }
     },
   };
 }

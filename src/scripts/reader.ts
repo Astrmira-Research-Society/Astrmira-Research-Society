@@ -13,6 +13,7 @@ const params = new URLSearchParams(location.search);
 const study = body.dataset.study!;
 const flow = body.dataset.flow === 'yes';
 const primary = el('#primary'),
+  pane = el('.reading-pane'),
   article = el('#transcript'),
   original = el('#facsimile'),
   drawer = el('.drawer'),
@@ -106,18 +107,22 @@ async function copy(text: string) {
   }
 }
 function pulse(target: HTMLElement) {
+  if (target.classList.contains('ar-plate')) return;
   target.classList.remove('landed');
   requestAnimationFrame(() => target.classList.add('landed'));
 }
+primary.addEventListener('animationend', (e) => {
+  if (e.animationName === 'arrive') (e.target as Element).classList.remove('landed');
+});
 function move(target: HTMLElement, delta: number) {
-  primary.scrollTop += target.getBoundingClientRect().top - primary.getBoundingClientRect().top - delta;
+  primary.scrollTop += target.getBoundingClientRect().top - pane.getBoundingClientRect().top - delta;
 }
 function position(): Place {
-  const rect = primary.getBoundingClientRect();
+  const rect = pane.getBoundingClientRect();
   const top = rect.top + Math.min(70, rect.height * 0.13);
   let node: HTMLElement | undefined;
   if (pdf) {
-    node = mainPdf?.leaves.find((l) => l.getBoundingClientRect().bottom > top);
+    node = mainPdf?.pageAt(top);
   } else {
     const point = document.elementFromPoint(rect.left + rect.width / 2, top);
     const near = point?.closest<HTMLElement>('#transcript [id]:not(#typeset)');
@@ -155,20 +160,24 @@ function restorePosition(p: Place) {
   move(target, -p.fraction * target.getBoundingClientRect().height);
 }
 function textOf(target: Element) {
-  const clone = target.cloneNode(true) as HTMLElement;
-  clone
-    .querySelectorAll('.katex-html,.eq-no,.ar-note,.ar-result,annotation,button:not(.ar-symbol)')
-    .forEach((e) => e.remove());
-  return (clone.textContent || '').replace(/\s+/g, ' ').trim();
+  // Skip the visual duplicate of each equation without cloning a formula tree.
+  const walker = document.createTreeWalker(target, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+    acceptNode(node) {
+      if (node.nodeType === Node.TEXT_NODE) return NodeFilter.FILTER_ACCEPT;
+      return (node as Element).matches(
+        '.katex-html,.eq-no,.ar-note,.ar-result,annotation,button:not(.ar-symbol)',
+      )
+        ? NodeFilter.FILTER_REJECT
+        : NodeFilter.FILTER_SKIP;
+    },
+  });
+  let text = '';
+  while (walker.nextNode()) text += walker.currentNode.nodeValue;
+  return text.replace(/\s+/g, ' ').trim();
 }
 function here() {
   if (!pdf) return position().id;
-  return (
-    'page-' +
-    (mainPdf?.leaves.findIndex(
-      (l) => l.getBoundingClientRect().bottom > primary.getBoundingClientRect().top + 90,
-    )! + 1 || 1)
-  );
+  return mainPdf?.pageAt(pane.getBoundingClientRect().top + 90)?.id ?? 'page-1';
 }
 const toc = el('#toc');
 function drawNav() {
@@ -208,7 +217,7 @@ let marks: number[] = [];
 function graduations() {
   const div = el('.graduations'),
     total = Math.max(primary.scrollHeight - primary.clientHeight, 1);
-  const y = primary.getBoundingClientRect().top;
+  const y = pane.getBoundingClientRect().top;
   marks = nav.map((a) =>
     Math.max(
       0,
@@ -223,18 +232,50 @@ function graduations() {
     div.append(item);
   });
 }
-const ruler = el('.ruler');
-ruler.addEventListener('pointermove', (e) => {
-  const rect = ruler.getBoundingClientRect(),
-    f = (e.clientY - rect.top) / rect.height;
+const ruler = el('.ruler'),
+  needle = el('.needle', ruler);
+let hoverY: number | undefined;
+let scrub: number | undefined;
+let hintFrame = 0;
+function showHint(height: number) {
+  if (hoverY === undefined) return;
+  const f = hoverY / height;
   const idx = marks.findLastIndex((n) => n <= f);
   hint.hidden = false;
-  hint.textContent = nav[Math.max(0, idx)]?.name || u.contents;
-  hint.style.top = Math.min(0.88, Math.max(0.12, f)) * 100 + '%';
+  const title = nav[Math.max(0, idx)]?.name || u.contents;
+  if (hint.textContent !== title) hint.textContent = title;
+  hint.style.transform = 'translateY(calc(' + Math.min(0.88, Math.max(0.12, f)) * height + 'px - 50%))';
+}
+function pointAtRuler(e: PointerEvent) {
+  hoverY = e.offsetY;
+  if (!hintFrame) {
+    hintFrame = requestAnimationFrame(() => {
+      hintFrame = 0;
+      showHint(ruler.clientHeight);
+    });
+  }
+  if (slider.hasPointerCapture(e.pointerId)) {
+    scrub = Math.max(0, Math.min(1, hoverY / ruler.clientHeight));
+    requestTick();
+  }
+}
+slider.addEventListener('pointerdown', (e) => {
+  if (!e.isPrimary || e.button !== 0) return;
+  // Use the same scale as the chapter marks, all the way to both endpoints.
+  e.preventDefault();
+  slider.focus({ preventScroll: true });
+  slider.setPointerCapture(e.pointerId);
+  pointAtRuler(e);
 });
-ruler.addEventListener('pointerleave', () => (hint.hidden = true));
+slider.addEventListener('pointermove', pointAtRuler);
+slider.addEventListener('pointerup', pointAtRuler);
+ruler.addEventListener('pointerleave', () => {
+  hoverY = undefined;
+  hint.hidden = true;
+});
 slider.oninput = () => {
-  primary.scrollTop = ((primary.scrollHeight - primary.clientHeight) * slider.valueAsNumber) / 1000;
+  scrub = slider.valueAsNumber / 1000;
+  requestTick();
 };
 function atPdf(id: string): Destination {
   if (id.startsWith('page-')) return { page: Number(id.slice(5)), y: 0 };
@@ -242,15 +283,15 @@ function atPdf(id: string): Destination {
   if (n && !n.dataset.page)
     n =
       n.closest<HTMLElement>('[data-page]') ||
-      mapped.filter((e) => e.compareDocumentPosition(n!) & Node.DOCUMENT_POSITION_FOLLOWING).at(-1) ||
+      mapped.findLast((e) => e.compareDocumentPosition(n!) & Node.DOCUMENT_POSITION_FOLLOWING) ||
       null;
   return { page: Number(n?.dataset.page || 1), y: Number(n?.dataset.at || 0) };
 }
 const mapped = many('#transcript [data-page]');
 function atWeb(page: number, y: number) {
-  const before = mapped
-    .filter((el) => Number(el.dataset.page) + Number(el.dataset.at) <= page + y + 0.02)
-    .at(-1);
+  const before = mapped.findLast(
+    (el) => Number(el.dataset.page) + Number(el.dataset.at) <= page + y + 0.02,
+  );
   const first = mapped.find((el) => Number(el.dataset.page) === page);
   return (!y && first ? first : before)?.id || 'start';
 }
@@ -258,17 +299,34 @@ let resumeTimer: number,
   lastScroll = 0,
   frame = 0;
 const lock = el('#lock');
+function requestTick() {
+  if (!frame) frame = requestAnimationFrame(tick);
+}
 function tick() {
+  if (frame) cancelAnimationFrame(frame);
   frame = 0;
-  const f = primary.scrollTop / Math.max(1, primary.scrollHeight - primary.clientHeight);
-  root.style.setProperty('--progress', String(f));
-  slider.value = String(Math.round(f * 1000));
+  const height = ruler.clientHeight;
+  const distance = Math.max(1, primary.scrollHeight - primary.clientHeight);
+  if (scrub !== undefined) {
+    primary.scrollTop = distance * scrub;
+    scrub = undefined;
+  }
+  const f = Math.max(0, Math.min(1, primary.scrollTop / distance));
   const idx = Math.max(
     0,
     marks.findLastIndex((n) => n <= f + 0.0001),
   );
   const item = nav[idx];
   const cur = pdf ? here() : '';
+  if (ready && pairedPdf && lock.getAttribute('aria-pressed') === 'true') {
+    const loc = atPdf(cur || here());
+    pairedPdf.go(loc.page, loc.y);
+  }
+  // Progress belongs only to the ruler. A root custom property invalidates the
+  // inherited style of tens of thousands of typeset nodes on every frame.
+  needle.style.transform = 'translateY(calc(' + f * height + 'px - 50%))';
+  const value = Math.round(f * 1000);
+  if (slider.valueAsNumber !== value) slider.valueAsNumber = value;
   if (item && section !== idx + cur) {
     section = idx + cur;
     toc.querySelector('.current')?.classList.remove('current');
@@ -276,10 +334,6 @@ function tick() {
     chapterLabel = (pdf ? cur.slice(5) + ' / ' + info?.sizes.length + '　' : '') + item.name;
     el('#chapter').textContent = item.id === 'start' ? u.contents : chapterLabel;
     el('.mobile-chapter span').textContent = chapterLabel;
-  }
-  if (ready && !compare.hidden && lock.getAttribute('aria-pressed') === 'true' && pairedPdf) {
-    const loc = atPdf(here());
-    pairedPdf.go(loc.page, loc.y);
   }
   if (ready && !embedded) {
     clearTimeout(resumeTimer);
@@ -289,22 +343,21 @@ function tick() {
 primary.addEventListener(
   'scroll',
   () => {
-    if (!frame) frame = requestAnimationFrame(tick);
-    const y = primary.scrollTop;
-    lastScroll = y;
+    requestTick();
+    lastScroll = primary.scrollTop;
   },
   { passive: true },
 );
 function chromeVisibility(hide: boolean) {
   if (
-    body.classList.contains('quiet') || !drawer.hidden || !margin.hidden ||
-    !compare.hidden || actions.matches(':popover-open')
-  ) return;
-  const down = hide && lastScroll > 180;
-  if (down === body.classList.contains('reading-down')) return;
-  const top = primary.getBoundingClientRect().top;
-  body.classList.toggle('reading-down', down);
-  primary.scrollTop += primary.getBoundingClientRect().top - top;
+    body.classList.contains('quiet') ||
+    !drawer.hidden ||
+    !margin.hidden ||
+    !compare.hidden ||
+    actions.matches(':popover-open')
+  )
+    return;
+  bar.classList.toggle('retracted', hide && lastScroll > 180);
 }
 primary.addEventListener(
   'wheel',
@@ -362,8 +415,10 @@ function panel(id: string) {
 for (const btn of many('[data-panel]')) btn.onclick = () => panel(btn.dataset.panel!);
 el('.drawer-head button', drawer).onclick = () => panel('');
 function remember() {
-  historyTrail.push(position());
+  const current = position();
+  historyTrail.push(current);
   el('#retrace').hidden = false;
+  return current;
 }
 function deepLink(id: string) {
   const address = new URL(location.href);
@@ -395,16 +450,28 @@ el('#retrace').onclick = async () => {
   if (target && !reduced.matches) pulse(target);
 };
 function applyPrefs() {
-  body.style.setProperty('--read-size', pref.size + 'px');
-  body.style.setProperty('--leading', String(pref.spacing));
-  body.style.setProperty('--measure', pref.width + 'px');
-  body.style.setProperty(
+  article.style.setProperty('--read-size', pref.size === 20 ? '' : pref.size + 'px');
+  article.style.setProperty('--leading', pref.spacing === 1.65 ? '' : String(pref.spacing));
+  article.style.setProperty(
     '--face',
-    pref.font === 'Inter' ? 'var(--sans)' : pref.font === 'Georgia' ? 'Georgia,serif' : 'var(--serif)',
+    pref.font === 'Inter' ? 'var(--sans)' : pref.font === 'Georgia' ? 'Georgia,serif' : '',
   );
-  root.dataset.stock = pref.stock;
+  article.style.width = pref.width + 'px';
+  original.style.setProperty('--measure', pref.width * zoom + 'px');
+  second.style.setProperty('--measure', pref.width + 'px');
+  if (root.dataset.stock !== pref.stock) root.dataset.stock = pref.stock;
   for (const b of many('.stocks button'))
     b.setAttribute('aria-pressed', String(b.dataset.stock === (pref.stock || root.dataset.theme)));
+}
+// Feedback on the slider is immediate. Reflow a formula-heavy paper when
+// the handle pauses or is released, not for every intermediate number.
+let preferenceFrame = 0;
+function commitPreferences() {
+  if (!preferenceFrame) return;
+  cancelAnimationFrame(preferenceFrame);
+  preferenceFrame = 0;
+  stable(applyPrefs);
+  store('reading', pref);
 }
 for (const input of many<HTMLInputElement | HTMLSelectElement>('[data-pref]')) {
   const key = input.dataset.pref as 'size' | 'width' | 'spacing' | 'font';
@@ -415,9 +482,12 @@ for (const input of many<HTMLInputElement | HTMLSelectElement>('[data-pref]')) {
     if (key === 'font') pref.font = input.value;
     else pref[key] = Number(input.value);
     if (tag) tag.value = input.value;
-    stable(applyPrefs);
-    store('reading', pref);
+    cancelAnimationFrame(preferenceFrame);
+    preferenceFrame = requestAnimationFrame(() => {
+      preferenceFrame = requestAnimationFrame(commitPreferences);
+    });
   };
+  input.onchange = commitPreferences;
 }
 for (const button of many('.stocks button'))
   button.onclick = () => {
@@ -438,7 +508,7 @@ new MutationObserver(applyPrefs).observe(root, { attributes: true, attributeFilt
 function focusMode() {
   stable(() => {
     bar.inert = body.classList.toggle('quiet');
-    body.classList.remove('reading-down');
+    bar.classList.remove('retracted');
     panel('');
     margin.hidden = true;
   });
@@ -473,23 +543,44 @@ function showMode() {
 async function mode(next: boolean) {
   pdf = next;
   showMode();
-  if (pdf && !mainPdf) {
+  if (!pdf && mainPdf) {
+    mainPdf.stop();
+    mainPdf = undefined;
+  } else if (pdf && !mainPdf) {
     const m = await import('./pdf');
-    mainPdf = m.stack(original, primary, info, (p, y) => go('page-' + p, true, y), paint, u.error);
+    if (!pdf || mainPdf) return;
+    mainPdf = m.stack(
+      original,
+      primary,
+      info,
+      (p, y) => go('page-' + p, true, y),
+      schedulePaint,
+      u.error,
+    );
   }
   primary.scrollTop = 0;
   drawNav();
-  paint();
-  if (find.value) lookup();
+  if (find.value || query) lookup();
+  else paint();
 }
-async function jumpMode(id: string) {
-  remember();
-  const before = position(),
-    to = atPdf(id);
-  await mode(!pdf);
+// Abstract-only records have no paragraph-to-page mapping. Retain just the
+// reading position when their PDF rendering resources are released.
+let pdfPlace: Place | undefined;
+async function jumpMode(id?: string) {
+  const before = remember();
+  if (!flow && before.pdf) pdfPlace = before;
+  const to = atPdf(id ?? before.id);
+  await mode(!before.pdf);
+  if (pdf === before.pdf) return;
+  if (pdf && !flow && pdfPlace) {
+    restorePosition(pdfPlace);
+    history.replaceState(null, '', deepLink(pdfPlace.id));
+    tick();
+    return;
+  }
   go(pdf ? 'page-' + to.page : atWeb(to.page, Math.max(0, before.fraction)), false, to.y);
 }
-el('#mode').onclick = () => jumpMode(here());
+el('#mode').onclick = () => jumpMode();
 for (const button of many('[data-original]')) button.onclick = () => jumpMode(button.dataset.original!);
 many('.pdf-zoom button').forEach(
   (b, i) =>
@@ -566,6 +657,15 @@ lock.onclick = () => {
   tick();
 };
 const divider = el('#divider');
+let splitFrame = 0;
+let splitBasis = '';
+function resizeSplit() {
+  cancelAnimationFrame(splitFrame);
+  splitFrame = 0;
+  if (splitBasis && splitBasis !== compare.style.flexBasis) {
+    stable(() => (compare.style.flexBasis = splitBasis));
+  }
+}
 divider.onpointerdown = (e) => {
   divider.setPointerCapture(e.pointerId);
 };
@@ -573,10 +673,10 @@ divider.onpointermove = (e) => {
   if (!divider.hasPointerCapture(e.pointerId)) return;
   const f = innerWidth <= 740 ? 1 - e.clientY / innerHeight : 1 - e.clientX / innerWidth;
   const fraction = el('.desk').classList.contains('swapped') ? 1 - f : f;
-  stable(() =>
-    body.style.setProperty('--part', Math.round(Math.min(0.73, Math.max(0.27, fraction)) * 100) + '%'),
-  );
+  splitBasis = Math.round(Math.min(0.73, Math.max(0.27, fraction)) * 100) + '%';
+  if (!splitFrame) splitFrame = requestAnimationFrame(resizeSplit);
 };
+divider.onlostpointercapture = resizeSplit;
 function clipping(id: string) {
   const target = byId(id)!;
   const div = document.createElement('div');
@@ -711,13 +811,24 @@ article.addEventListener('click', (e) => {
   }
 });
 const byText = (s: string) => s.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
-const sections = blocks.map((node) => ({ node, content: textOf(node) }));
+function indexSections() {
+  return blocks
+    .filter((node) => !node.matches('.statement,.proof') || !node.querySelector('p'))
+    .map((node) => {
+      const label =
+        node.dataset.num ||
+        node.dataset.eq ||
+        node.querySelector<HTMLElement>('[data-eq]')?.dataset.eq ||
+        '';
+      return { id: node.id, label, content: (label + ' ' + textOf(node)).trim() };
+    });
+}
+let sections: ReturnType<typeof indexSections> | undefined;
 let query = '',
   after: number;
 function lookup() {
   const q = byText(find.value);
-  const results = el('.hits');
-  results.replaceChildren();
+  const results = document.createDocumentFragment();
   query = q;
   let number = 0;
   function match(id: string, s: string, location: string, y = 0) {
@@ -746,16 +857,12 @@ function lookup() {
     );
     info.anchors.forEach(([n, p, y]) => match('page-' + p, n.replace('.', ' '), u.page + ' ' + p, y));
   } else if (q) {
-    for (const { node, content } of sections) {
-      if (node.matches('.statement,.proof') && node.querySelector('p')) continue;
-      const label =
-        node.dataset.num ||
-        node.dataset.eq ||
-        node.querySelector<HTMLElement>('[data-eq]')?.dataset.eq ||
-        '';
-      match(node.id, label + ' ' + content, label ? '§ ' + label : '');
+    sections ??= indexSections();
+    for (const { id, label, content } of sections) {
+      match(id, content, label ? '§ ' + label : '');
     }
   }
+  el('.hits').replaceChildren(results);
   el('output', el('#search')).textContent = q ? String(number) : '';
   paint();
 }
@@ -813,61 +920,93 @@ function bookmark() {
     notes.unshift({
       place,
       label:
-        chapterLabel + ' · ' + (pdf ? u.page + ' ' + place.id.slice(5) : textOf(byId(place.id)!).slice(0, 76)),
+        chapterLabel +
+        ' · ' +
+        (pdf ? u.page + ' ' + place.id.slice(5) : textOf(byId(place.id)!).slice(0, 76)),
     });
   saveNotes();
 }
 el('#bookmark').onclick = bookmark;
 el('.add-place').onclick = bookmark;
-function ranges(node: Element, word: string, offset = 0, once = false) {
-  const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {
-    acceptNode: (t) =>
-      t.parentElement?.closest('.katex-mathml,button')
+// Keep a text-to-DOM index only for material that has actually been searched.
+// Evicted PDF layers and their indexes can be collected together.
+function indexText(node: Element) {
+  const walker = document.createTreeWalker(node, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+    acceptNode(t) {
+      if (t.nodeType === Node.TEXT_NODE) return NodeFilter.FILTER_ACCEPT;
+      return (t as Element).matches('.katex-mathml,button')
         ? NodeFilter.FILTER_REJECT
-        : NodeFilter.FILTER_ACCEPT,
+        : NodeFilter.FILTER_SKIP;
+    },
   });
   const texts: Text[] = [];
-  let t: Node | null;
-  while ((t = walker.nextNode())) texts.push(t as Text);
-  const all = texts
-    .map((t) => t.data)
-    .join('')
-    .toLowerCase();
-  const hits: Range[] = [];
-  let index = all.indexOf(word.toLowerCase(), offset);
-  while (index >= 0) {
-    const range = new Range();
-    let start = 0;
-    for (const t of texts) {
-      const end = start + t.length;
-      if (index >= start && index < end) range.setStart(t, index - start);
-      if (index + word.length > start && index + word.length <= end) {
-        range.setEnd(t, index + word.length - start);
-        break;
-      }
-      start = end;
-    }
-    hits.push(range);
-    if (once) break;
-    index = all.indexOf(word.toLowerCase(), index + word.length);
+  while (walker.nextNode()) texts.push(walker.currentNode as Text);
+  return {
+    texts,
+    content: texts
+      .map((t) => t.data)
+      .join('')
+      .toLowerCase(),
+  };
+}
+const indexes = new WeakMap<Element, ReturnType<typeof indexText>>();
+function addMatches(highlight: Highlight, node: Element, word: string, offset = 0, once = false) {
+  let index = indexes.get(node);
+  if (!index) {
+    index = indexText(node);
+    indexes.set(node, index);
   }
-  return hits;
+  const { texts, content } = index;
+  const key = word.toLowerCase();
+  if (!key) return;
+  // Matches are ordered. Continue at the previous end instead of walking
+  // from the first node again for every occurrence of a common word.
+  let cursor = 0,
+    base = 0;
+  for (let i = content.indexOf(key, offset); i >= 0; i = content.indexOf(key, i + key.length)) {
+    while (cursor < texts.length && base + texts[cursor].length <= i) base += texts[cursor++].length;
+    const startContainer = texts[cursor],
+      startOffset = i - base;
+    const end = i + key.length;
+    while (cursor < texts.length && base + texts[cursor].length < end) base += texts[cursor++].length;
+    if (!texts[cursor]) break;
+    highlight.add(
+      new StaticRange({
+        startContainer,
+        startOffset,
+        endContainer: texts[cursor],
+        endOffset: end - base,
+      }),
+    );
+    if (once) break;
+  }
+}
+let paintFrame = 0;
+function schedulePaint() {
+  if (!paintFrame && (query || notes.some((n) => n.quote && n.place.pdf))) {
+    paintFrame = requestAnimationFrame(paint);
+  }
 }
 function paint() {
+  if (paintFrame) cancelAnimationFrame(paintFrame);
+  paintFrame = 0;
   if (!('highlights' in CSS) || !window.Highlight) return;
-  const highlights: Range[] = [];
+  const highlights = new Highlight();
   for (const item of notes) {
     if (!item.quote || item.place.pdf !== pdf) continue;
     const node = byId(item.place.id);
     if (!node) continue;
-    highlights.push(...ranges(node, item.quote, item.offset || 0, true));
+    const scope = pdf ? node.querySelector('.textLayer') : node;
+    if (scope) addMatches(highlights, scope, item.quote, item.offset || 0, true);
   }
-  CSS.highlights.set('notes', new Highlight(...highlights));
-  CSS.highlights.delete('results');
+  if (highlights.size) CSS.highlights.set('notes', highlights);
+  else CSS.highlights.delete('notes');
   if (query) {
-    const scope = pdf ? many('.textLayer', original) : [article];
-    CSS.highlights.set('results', new Highlight(...scope.flatMap((el) => ranges(el, query))));
-  }
+    const results = new Highlight();
+    for (const scope of pdf ? many('.textLayer', original) : [article])
+      addMatches(results, scope, query);
+    CSS.highlights.set('results', results);
+  } else CSS.highlights.delete('results');
 }
 let selection: RecordNote | undefined;
 function selectText() {
@@ -974,6 +1113,7 @@ async function init() {
     if (byId(s)) go(s);
   });
   window.addEventListener('pagehide', () => {
+    commitPreferences();
     if (!embedded) store(currentKey, position());
   });
 }
