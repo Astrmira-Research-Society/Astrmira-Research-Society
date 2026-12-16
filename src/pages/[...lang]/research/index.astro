@@ -3,7 +3,8 @@ import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import Binding from '../../../components/Binding.astro';
-import { languagePaths, text, chinese, url, paperTitle, type Language } from '../../../data/site';
+import LibraryChoice from '../../../components/LibraryChoice.astro';
+import { languagePaths, text, chinese, locales, url, paperTitle, type Language } from '../../../data/site';
 import words from '../../../i18n/reader.json';
 import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
 import '../../../styles/library.css';
@@ -16,6 +17,9 @@ const u=words[lang];
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
 const months=[...new Set(volumes.map(p=>p.date.slice(0,7)))];
 const people=[...new Set(volumes.flatMap(p=>p.authors.map(a=>a.name)))];
+const monthLabel = new Intl.DateTimeFormat(locales[lang].tag, {
+  month: 'long', year: 'numeric', timeZone: 'UTC',
+});
 const categories = fields.filter(id=>papers.some(p=>p.field===id));
 ---
 <Site lang={lang} section="research" title={title} description={description}>
@@ -41,30 +45,54 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       <div class="filters" role="group" aria-label={t.library.filter}>
         <button type="button" data-field="all" aria-pressed="true">{t.library.all}</button>
         {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{t.fields[key]}</button>)}
-        <span class="section-line" aria-hidden="true"></span>
+        <span class="section-line" aria-hidden="true">
+          <svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 0C6.8 4.7 7.3 5.2 12 6 7.3 6.8 6.8 7.3 6 12 5.2 7.3 4.7 6.8 0 6 4.7 5.2 5.2 4.7 6 0Z"/></svg>
+        </span>
       </div>
-      <search class="lookup">
-        <label>
-          <svg class="lens" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <circle cx="10" cy="10" r="7.5" />
-            <path d="m15.4 15.4 6.1 6.1" stroke-linecap="round" />
-            <path class="glint" fill="currentColor" stroke="none" d="M10 4.8C10.55 9.1 10.9 9.45 15.2 10C10.9 10.55 10.55 10.9 10 15.2C9.45 10.9 9.1 10.55 4.8 10C9.1 9.45 9.45 9.1 10 4.8Z" />
-          </svg>
-          <input id="search" type="search" aria-label={u.search} placeholder={u.search} aria-keyshortcuts="/" autocomplete="off" spellcheck="false" />
-          <kbd aria-hidden="true">/</kbd>
+      <div class="query-strip">
+        <search class="lookup">
+          <label>
+            <svg class="lens" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="10" cy="10" r="7.5" />
+              <path d="m15.4 15.4 6.1 6.1" stroke-linecap="round" />
+              <path class="glint" fill="currentColor" stroke="none" d="M10 4.8C10.55 9.1 10.9 9.45 15.2 10C10.9 10.55 10.55 10.9 10 15.2C9.45 10.9 9.1 10.55 4.8 10C9.1 9.45 9.45 9.1 10 4.8Z" />
+            </svg>
+            <input id="search" type="search" aria-label={u.search} placeholder={u.search} aria-keyshortcuts="/" autocomplete="off" spellcheck="false" />
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <button class="clear-search" type="button" title={u.clearSearch} aria-label={u.clearSearch}><Icon name="close" /></button>
+        </search>
+        <label class="full-search">
+          <input type="checkbox" id="whole" />
+          <span>{u.full}</span>
         </label>
-        <button class="clear-search" type="button" title={u.clearSearch} aria-label={u.clearSearch}><Icon name="close" /></button>
-      </search>
+      </div>
     </div>
     <div class="facet">
-      <select data-param="topic" aria-label={u.topics}><option value="">{u.topics}</option>{subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}</select>
-      <select data-param="author" aria-label={u.author}><option value="">{u.author}</option>{people.map(a=><option>{a}</option>)}</select>
-      <select data-param="month" aria-label={u.month}><option value="">{u.month}</option>{months.map(m=><option>{m}</option>)}</select>
-      <select data-param="sort" aria-label={u.newest}><option value="">{u.newest}</option><option value="asc">{u.oldest}</option><option value="az">{u.az}</option></select>
-      <label><input type="checkbox" id="whole" />{u.full}</label>
-      <output id="index-status"></output>
-      <button type="button" class="reset" hidden>{t.library.reset}</button>
+      <div class="facet-fields">
+        <LibraryChoice name="topic" label={u.topics}>
+          <option value="">{t.library.all}</option>
+          {subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}
+        </LibraryChoice>
+        <LibraryChoice name="author" label={u.author}>
+          <option value="">{t.library.all}</option>
+          {people.map(name=><option value={name}>{name}</option>)}
+        </LibraryChoice>
+        <LibraryChoice name="month" label={u.month}>
+          <option value="">{t.library.all}</option>
+          {months.map(m=><option value={m}>{monthLabel.format(new Date(m+'-01'))}</option>)}
+        </LibraryChoice>
+      </div>
+      <button type="button" class="reset" aria-label={t.library.reset} title={t.library.reset} hidden>
+        <Icon name="reset" /><span>{t.library.reset}</span>
+      </button>
+      <LibraryChoice name="sort" label={u.sort} initial={u.newest}>
+        <option value="">{u.newest}</option>
+        <option value="asc">{u.oldest}</option>
+        <option value="az">{u.az}</option>
+      </LibraryChoice>
     </div>
+    <output id="index-status"></output>
     <div class="ab-shelf">{volumes.map(p=><Binding lang={lang} paper={p} />)}</div>
     <div class="catalogue">{volumes.map(p=>{
       const paperName=paperTitle(lang,p);

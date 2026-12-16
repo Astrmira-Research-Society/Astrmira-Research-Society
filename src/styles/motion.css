@@ -26,14 +26,10 @@
   background: var(--blue);
   pointer-events: none;
 }
-.filters .section-line {
-  height: 2px;
-}
 :not(.has-indicator) > .section-line {
   visibility: hidden;
 }
-.has-indicator > a::after,
-.filters.has-indicator button[aria-pressed='true']::after {
+.has-indicator > a::after {
   display: none;
 }
 @media (max-width: 760px) {

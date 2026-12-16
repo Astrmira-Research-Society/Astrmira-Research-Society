@@ -101,6 +101,14 @@ const rows = new Map(
   Array.from(catalogue.querySelectorAll<HTMLElement>('article'), (r) => [r.dataset.item!, r]),
 );
 const choices = Array.from(section.querySelectorAll<HTMLSelectElement>('[data-param]'));
+function syncChoice(select: HTMLSelectElement) {
+  const label = select.parentElement!;
+  const useSelection = !!select.value || select.dataset.param === 'sort';
+  const value = useSelection ? select.selectedOptions[0].text : select.getAttribute('aria-label')!;
+  label.querySelector('.facet-value')!.textContent = value;
+  label.classList.toggle('chosen', !!select.value);
+  select.title = value;
+}
 const views = Array.from(section.querySelectorAll<HTMLButtonElement>('[data-view]'));
 const paging = section.querySelector<HTMLElement>('.paging')!;
 const allText = section.querySelector<HTMLInputElement>('#whole')!;
@@ -250,6 +258,7 @@ async function restore() {
   for (const s of choices) {
     s.value = args.get(s.dataset.param!) || '';
     if (s.selectedIndex < 0) s.selectedIndex = 0;
+    syncChoice(s);
   }
   allText.checked = args.get('full') === '1';
   view = args.get('view') || '';
@@ -296,7 +305,12 @@ fields.forEach((b) =>
     update();
   }),
 );
-choices.forEach((s) => s.addEventListener('change', update));
+for (const select of choices) {
+  select.addEventListener('change', () => {
+    syncChoice(select);
+    update();
+  });
+}
 search.addEventListener('input', (event) => {
   if (!(event as InputEvent).isComposing) update();
 });
@@ -325,7 +339,10 @@ for (const button of [reset, none.querySelector('button')!])
   button.addEventListener('click', () => {
     field = 'all';
     search.value = '';
-    choices.forEach((s) => (s.value = ''));
+    for (const s of choices) {
+      s.value = '';
+      syncChoice(s);
+    }
     allText.checked = false;
     status.value = '';
     update();

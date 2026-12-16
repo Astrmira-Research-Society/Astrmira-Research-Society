@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  name: 'topic' | 'author' | 'month' | 'sort';
+  label: string;
+  initial?: string;
+}
+const { name, label, initial = label } = Astro.props;
+---
+<label class={'facet-choice by-' + name}>
+  <Icon name={name} />
+  <span class="facet-value" aria-hidden="true">{initial}</span>
+  <Icon name="chevron" />
+  <select data-param={name} aria-label={label}><slot /></select>
+</label>
