@@ -1,6 +1,7 @@
 # Local dependencies, settings and logs
 node_modules/
 .astro/
+.wrangler/
 dist/
 /artifacts/
 /design/previews/

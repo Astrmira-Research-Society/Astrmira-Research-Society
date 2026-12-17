@@ -10,8 +10,7 @@ const urls = new Set([root + 'papers/', root + 'en/research/', root + 'zh/resear
 for (const id of changed) {
   const paper = records.find((p) => p.id === id);
   if (!paper) throw Error('Unknown work ' + id);
-  if (paper.pages) urls.add(root + 'papers/' + paper.id + '/');
-  for (const lang of ['zh', 'en']) urls.add(root + lang + '/research/' + paper.id + '/');
+  urls.add(root + (paper.pages ? 'papers/' : 'en/research/') + paper.id + '/');
 }
 const check = await fetch(root + key + '.txt');
 if (!check.ok || (await check.text()).trim() !== key)

@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { writeFile } from 'node:fs/promises';
+import { inSitemap } from './src/data/indexing';
 
 const indexNow = {
   name: 'indexnow-verification',
@@ -17,10 +18,7 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
   integrations: [
-    sitemap({
-      // The language picker redirects unprefixed entry points to localized pages.
-      filter: (url) => !/^\/(?:$|(?:about|join|members|research)\/)/.test(new URL(url).pathname),
-    }),
+    sitemap({ filter: inSitemap }),
     indexNow,
   ],
   devToolbar: { enabled: false },

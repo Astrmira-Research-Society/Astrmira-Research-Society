@@ -63,6 +63,29 @@ The build emits RSS, Atom, [llms.txt](https://astrmira.org/llms.txt) and [JSON r
 
 The site works without search service credentials. Existing account owners may provide `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` meta tag values in the build environment. The general sitemap is `https://astrmira.org/sitemap-index.xml`. The separate `https://astrmira.org/sitemap-papers.xml` lists only primary academic records. Both are advertised in robots.txt. For IndexNow, set `INDEXNOW_KEY` during the production build to publish the root verification file. After deployment set the same environment variable locally and pass just the changed paper IDs, for example `npm run indexnow -- 25203424`. This is a manual post-deploy action. Building or previewing the site never sends notifications.
 
+#### Discovery and language variants
+
+The [indexing policy](src/data/indexing.ts) is shared by canonical links and the main sitemap. Localized paper views display the same English abstract and link to the same primary academic record. A translated title alone does not create a separate edition. Topic introductions currently have English and Simplified Chinese editions. The language picker retains every view. Add a new edition to the indexing policy when its main text is translated, and include reciprocal language links.
+
+The site welcomes indexing, AI input and model training via the wildcard group in `robots.txt` and the `Content-Signal` response header. Individual works retain their original licenses. There are no user-agent checks.
+
+#### Static Markdown on Cloudflare
+
+Each page ending in a slash has a sibling `index.md`. Open that file directly on any static host. Neutral Markdown routes use English. Explicit language paths use the matching catalog. The reader's `index.md` and `paper.md` contain the same transcription. Localized overviews contain the abstract and source links, including links to the full text where available.
+
+Cloudflare URL Rewrite Rules handle explicit Markdown requests on the production host. Deploy the static files and [headers](public/_headers) first. Use the following filter in a single rule, with dynamic path `concat(http.request.uri.path, "index.md")` and the query string set to Preserve.
+
+```text
+(http.host eq "astrmira.org" and http.request.method in {"GET" "HEAD"} and ends_with(http.request.uri.path, "/") and (lower(http.request.headers["accept"][0]) in {"text/markdown" "text/markdown;charset=utf-8" "text/markdown; charset=utf-8"} or starts_with(lower(http.request.headers["accept"][0]), "text/markdown,") or starts_with(lower(http.request.headers["accept"][0]), "text/markdown;q=1") or starts_with(lower(http.request.headers["accept"][0]), "text/markdown; q=1")))
+```
+
+This opt-in matches a leading Markdown preference with the default quality or q=1, including the common UTF-8 form. It does not sort arbitrary weighted Accept lists. Browser navigation, bare wildcards and q=0 use HTML. Direct file URLs stay unchanged. Verify that alternating the two representations returns the right Content-Type and `Vary: Accept`. Disabling the rule leaves the direct Markdown links usable.
+
+```sh
+curl -I https://astrmira.org/
+curl -I -H 'Accept: text/markdown' https://astrmira.org/papers/25297734/
+```
+
 ### Members
 
 Publish only information the researcher approves for public release. A member needs a stable slug and a name. Role, affiliation, ORCID, website, email and projects are optional. `featured` lists the member's own paper IDs in display order. The complete works list comes from the author credits in the library.

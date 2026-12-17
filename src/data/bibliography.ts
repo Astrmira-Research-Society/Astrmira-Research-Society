@@ -1,9 +1,10 @@
 import { paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
+import { workPath } from './indexing';
+export { workPath };
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
 export const references = (p: Paper) => refs[p.id] || [];
 export const origin = 'https://astrmira.org';
-export const workPath = (p: Paper) => (p.pages ? paperPath(p) : '/en/research/' + p.id + '/');
 export const latestDate = (p: Paper) =>
   p.versions.reduce((last, v) => (v.date > last ? v.date : last), p.date);
 const escapeBib = (s: string) => s.replace(/[&%#$__]/g, '\\$&');

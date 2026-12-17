@@ -1,3 +1,35 @@
+/*
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+/
+  Vary: Accept
+  Link: </index.md>; rel="alternate"; type="text/markdown", </papers/>; rel="collection"; type="text/html", </research/index.json>; rel="index"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain", </atom.xml>; rel="alternate"; type="application/atom+xml"
+
+/*/
+  Vary: Accept
+  Link: </:splat/index.md>; rel="alternate"; type="text/markdown"
+
+/index.md
+  Link: </>; rel="alternate"; type="text/html", </papers/>; rel="collection"; type="text/html", </research/index.json>; rel="index"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain"
+  Content-Location: /index.md
+
+/*/index.md
+  Link: </:splat/>; rel="alternate"; type="text/html"
+  Content-Location: /:splat/index.md
+
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  Vary: Accept
+
+/papers/
+  Link: </research/index.json>; rel="alternate"; type="application/json", </papers/library.bib>; rel="alternate"; type="application/x-bibtex", </papers/library.ris>; rel="alternate"; type="application/x-research-info-systems", </atom.xml>; rel="alternate"; type="application/atom+xml"
+
+/papers/index.md
+  Link: </research/index.json>; rel="alternate"; type="application/json", </atom.xml>; rel="alternate"; type="application/atom+xml"
+
+/research/index.json
+  Link: </papers/>; rel="alternate"; type="text/html", </research/identifiers.json>; rel="related"; type="application/json"
+
 /papers/*.bib
   Content-Type: application/x-bibtex; charset=utf-8
 
@@ -7,5 +39,9 @@
 /papers/:id/paper.md
   Link: </papers/:id/>; rel="canonical", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
 
+/papers/:id/index.md
+  Link: </papers/:id/>; rel="canonical", </papers/:id/metadata.json>; rel="describedby"; type="application/json", </papers/:id/paper.pdf>; rel="alternate"; type="application/pdf"
+
 /papers/:id/
-  Link: </papers/:id/paper.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
+  ! Link
+  Link: </papers/:id/paper.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json", </papers/:id/paper.pdf>; rel="alternate"; type="application/pdf"

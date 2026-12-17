@@ -2,9 +2,12 @@ import type { APIRoute } from 'astro';
 import { papers, paperPath, paperByDoi, topics, type Paper } from '../data/research';
 import { metadata, citations, origin, references, workPath } from '../data/bibliography';
 import { pages, markdown } from '../data/manuscript';
+import { markdownViews } from '../data/markdown';
+const views = markdownViews();
 const xml = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 export function getStaticPaths() {
   const files = [
+    ...views.keys(),
     'research/index.json',
     'research/identifiers.json',
     'papers/library.bib',
@@ -24,7 +27,7 @@ export function getStaticPaths() {
       'citation.bib',
       'citation.ris',
       'citation.json',
-      ...(p.pages ? ['paper.md', 'pages.json', 'references.json'] : []),
+      ...(p.pages ? ['paper.md', 'index.md', 'pages.json', 'references.json'] : []),
     ]) {
       files.push(paperPath(p).slice(1) + path);
     }
@@ -33,6 +36,8 @@ export function getStaticPaths() {
 }
 export const GET: APIRoute = ({ params }) => {
   const name = params.resource!;
+  const view = views.get(name);
+  if (view) return new Response(view());
   const json = (obj: unknown) => new Response(JSON.stringify(obj));
   if (name === 'papers/library.bib' || name === 'papers/library.ris') {
     const bib = name.endsWith('.bib');
@@ -55,6 +60,9 @@ export const GET: APIRoute = ({ params }) => {
         return json(pages(p));
       case 'references.json':
         return json(references(p));
+      // Cloudflare can append index.md to any page path. Existing paper.md
+      // links and negotiated responses use exactly the same transcription.
+      case 'index.md':
       case 'paper.md':
         return new Response(markdown(p));
       default:
