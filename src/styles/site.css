@@ -136,7 +136,7 @@ a {
 }
 .head-inner,
 .foot-inner,
-nav,
+.head-inner nav,
 .actions,
 .brand,
 .join-link,
@@ -263,11 +263,11 @@ button:hover {
 .brand:before {
   height: 43px;
 }
-nav {
+.head-inner nav {
   gap: clamp(28px, 3.28vw, 65px);
   height: 100%;
 }
-nav a,
+.head-inner nav a,
 .actions,
 .foot-links {
   font-size: 14px;
@@ -275,14 +275,14 @@ nav a,
   font-weight: 450;
   white-space: nowrap;
 }
-nav a {
+.head-inner nav a {
   height: 100%;
   position: relative;
   display: flex;
   align-items: center;
   color: #424c51;
 }
-nav a:after {
+.head-inner nav a:after {
   content: '';
   position: absolute;
   bottom: -1px;
@@ -293,12 +293,12 @@ nav a:after {
   transform: scaleX(0);
   transition: transform var(--speed);
 }
-nav a[aria-current],
-nav a:hover {
+.head-inner nav a[aria-current],
+.head-inner nav a:hover {
   color: var(--blue);
 }
-nav a[aria-current]:after,
-nav a:hover:after {
+.head-inner nav a[aria-current]:after,
+.head-inner nav a:hover:after {
   transform: scaleX(1);
 }
 .actions {
@@ -336,7 +336,7 @@ nav a:hover:after {
   line-height: 1.2;
 }
 #menu,
-nav .join-link {
+.head-inner nav .join-link {
   display: none;
 }
 /* One continuous paper surface, with the text on its unprinted area. */
@@ -487,7 +487,7 @@ html:not(:lang(zh)) .welcome {
 }
 html:not(:lang(zh))
   :is(
-    nav a,
+    .head-inner nav a,
     .actions,
     .go,
     .out,
@@ -896,13 +896,13 @@ html:lang(zh) .about .chapter > p {
   .actions .join-link {
     display: none;
   }
-  nav {
+  .head-inner nav {
     gap: clamp(12px, 2vw, 22px);
   }
   #language {
     font-size: 14px;
   }
-  nav .join-link {
+  .head-inner nav .join-link {
     display: flex;
   }
   .intro {
@@ -962,7 +962,7 @@ html:lang(zh) .about .chapter > p {
   .actions {
     gap: 22px;
   }
-  nav {
+  .head-inner nav {
     display: none;
   }
   #menu {
@@ -988,7 +988,7 @@ html:lang(zh) .about .chapter > p {
   .opened #menu span:last-child {
     transform: translateY(-3.75px) rotate(-45deg);
   }
-  .js nav {
+  .js .head-inner nav {
     position: absolute;
     display: grid;
     height: auto;
@@ -1005,21 +1005,21 @@ html:lang(zh) .about .chapter > p {
     transform: translateY(-9px);
     pointer-events: none;
   }
-  .js .opened nav {
+  .js .opened .head-inner nav {
     visibility: visible;
     opacity: 1;
     transform: none;
     pointer-events: auto;
   }
-  nav a {
+  .head-inner nav a {
     height: auto;
     min-height: 54px;
     font-size: 16px;
   }
-  nav a:after {
+  .head-inner nav a:after {
     display: none;
   }
-  nav a[aria-current]:before {
+  .head-inner nav a[aria-current]:before {
     content: '';
     position: absolute;
     left: -13px;
@@ -1377,14 +1377,14 @@ html:lang(zh) .about .chapter > p {
 [data-theme='dark'] :is(.brand, .intro h1, .page-title h1, .prose h1) {
   color: #f3f3f0;
 }
-[data-theme='dark'] :is(nav a, .subtitle, .prose .original) {
+[data-theme='dark'] :is(.head-inner nav a, .subtitle, .prose .original) {
   color: #c6d2df;
 }
 [data-theme='dark']
   :is(.welcome, .page-title p, .chapter > p, .letter > p, .prose > p:not(.original, .authors)) {
   color: #bcc8d6;
 }
-[data-theme='dark'] :is(nav a[aria-current]) {
+[data-theme='dark'] .head-inner nav a[aria-current] {
   color: var(--blue);
 }
 [data-theme='dark'] :is(a:hover, button:hover) {
@@ -1458,7 +1458,7 @@ html:not(.js) :is(#theme, #menu) {
   display: none;
 }
 @media (max-width: 760px) {
-  .opened nav {
+  .opened .head-inner nav {
     z-index: 10;
   }
   html:not(.js) #masthead {
@@ -1478,7 +1478,7 @@ html:not(.js) :is(#theme, #menu) {
     flex-wrap: wrap;
     justify-content: space-between;
   }
-  html:not(.js) nav a {
+  html:not(.js) .head-inner nav a {
     font-size: 13px;
   }
   html:not(.js) .hero {

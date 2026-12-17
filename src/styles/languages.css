@@ -97,8 +97,8 @@ html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-title {
 .library .ab-front .ab-top span { min-width: 0; overflow-wrap: anywhere; }
 .library .ab-front .ab-drawing { min-height: 16cqw; }
 @media (min-width: 761px) and (max-width: 1100px) {
-  html:not(:lang(zh),:lang(en)) nav { gap: 1.7vw; }
-  html:not(:lang(zh),:lang(en)) :is(nav a, .actions .join-link) { font-size: 13px; }
+  html:not(:lang(zh),:lang(en)) .head-inner nav { gap: 1.7vw; }
+  html:not(:lang(zh),:lang(en)) :is(.head-inner nav a, .actions .join-link) { font-size: 13px; }
   .foot-inner { gap: 20px; }
   .foot-links { flex-wrap: wrap; justify-content: end; }
 }
