@@ -23,7 +23,7 @@
   {
     "id": "complexity-of-recognising-a-limiting-rate",
     "title": "Complexity of recognising a limiting rate",
-    "statement": "On positive rational 48-state binary models, existence of a finite exponent is Π⁰₃-complete for classification and for each fixed rational power from one up to but excluding two.",
+    "statement": "On positive rational 48-state binary models, existence of a finite exponent is Π⁰₃-complete for classification and each fixed rational power from one up to but excluding two. Hardness persists with fixed emissions, one varying rational input and a common forecast-moment exponent curve.",
     "page": 5,
     "source": "Theorem 2.3"
   },
@@ -33,6 +33,13 @@
     "statement": "For stationary finite rational hidden Markov models with positive transitions, finite Markov order and its least value are decidable. Otherwise all positive forecast moment exponents are finite, positive and uniformly computable.",
     "page": 5,
     "source": "Theorem 2.4"
+  },
+  {
+    "id": "undecidability-at-a-fixed-model",
+    "title": "Undecidability at a fixed model",
+    "statement": "For the companion process alone, no algorithm decides from a rational loss power between one and two whether its excess-risk exponent exists. Below the critical value the companion has distinct lower and upper rates.",
+    "page": 5,
+    "source": "Theorem 2.2"
   },
   {
     "id": "counting-histories-that-can-change-a-decision",

@@ -14,11 +14,25 @@
     "source": "Theorem 1.1"
   },
   {
+    "id": "a-rational-construction-without-coupled-tuning",
+    "title": "A rational construction without coupled tuning",
+    "statement": "With at least s intervals in even degree or s+1 in odd degree, the sharp examples can use a single small rational width. A squared-Cauchy determinant fixes the weight differences on the side intervals.",
+    "page": 5,
+    "source": "Remark 3.1, pp. 5–6"
+  },
+  {
     "id": "certifying-a-neighbourhood-of-feasible-moments",
     "title": "Certifying a neighbourhood of feasible moments",
-    "statement": "A minimal-support completion argument combines with rational root isolation to certify quantitative inner boxes in the moment data.",
-    "page": 6,
-    "source": "Theorem 4.1"
+    "statement": "An atomic representation of minimum size K can be completed to a full-dimensional chart with exactly d+c−K extra rational points in the prescribed intervals. Pointwise dual inequalities and Sturm checks certify rational inner boxes in moment coordinates.",
+    "page": 7,
+    "source": "Theorem 4.1 (cont.)"
+  },
+  {
+    "id": "certified-boxes-with-varying-quotas",
+    "title": "Certified boxes with varying quotas",
+    "statement": "For the two test profiles at degrees six and five, the compact 49-bit certificates give max-norm radii 2⁻³² and 2⁻²⁸ respectively under joint quota changes of up to 25%.",
+    "page": 7,
+    "source": "Table 2"
   },
   {
     "id": "level-secants-with-full-monodromy",

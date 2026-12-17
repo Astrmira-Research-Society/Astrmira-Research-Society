@@ -2,7 +2,7 @@
   {
     "id": "certifying-a-fraction-versus-the-final-dimension",
     "title": "Certifying a fraction versus the final dimension",
-    "statement": "For a length p + 1 Gaussian record correlated only at the endpoints, boundedly many replicates certify any fixed fraction below the minimum dimension. Reaching the minimum itself costs exponentially many in √p at fixed endpoint correlation.",
+    "statement": "For a length p+1 Gaussian record with only the endpoints correlated, fix their correlation t with 0 < |t| < 1 and the testing errors. Certifying any fixed fraction below either minimum takes boundedly many records. Certifying the full minimum takes exp(2√(2p ln(1/|t|)) + O(log p)) independent records.",
     "page": 3,
     "source": "Theorem 1"
   },
@@ -16,7 +16,7 @@
   {
     "id": "attaining-both-exact-counts-together",
     "title": "Attaining both exact counts together",
-    "statement": "The endpoint law needs p total state dimensions. A stable equilibrium realisation simultaneously attains this minimum and the corresponding sign- and parity-dependent odd minimum.",
+    "statement": "The endpoint law needs p total coordinates. The equilibrium odd minimum is ⌊(p−1)/2⌋ plus one exactly when p is even and the endpoint correlation is negative. A stable equilibrium model attains both minima together.",
     "page": 5,
     "source": "Proposition 3"
   },
@@ -28,10 +28,24 @@
     "source": "Theorem 9"
   },
   {
+    "id": "one-approximation-reduces-both-counts",
+    "title": "One approximation reduces both counts",
+    "statement": "For sufficiently large delay p and deficits h up to a small fixed fraction of p, one stable equilibrium model saves at least 2h total and h odd coordinates. It preserves endpoint correlation and variance while the interior error decays exponentially in min(√p,p/h).",
+    "page": 15,
+    "source": "Proposition 14"
+  },
+  {
     "id": "statistically-close-lower-dimensional-models",
     "title": "Statistically close lower-dimensional models",
     "statement": "The information bound controls covariance perturbations in Frobenius norm for alternatives matching the endpoints and variance. Their small relative entropy supplies the replication lower bound.",
     "page": 16,
     "source": "§7.2"
+  },
+  {
+    "id": "a-finite-separation-at-111-samples",
+    "title": "A finite separation at 111 samples",
+    "statement": "For endpoint correlation −0.1, 1% size and 90% power, certifying one odd coordinate needs 1,293 to 1,295 independent records. Certifying all 55 odd coordinates or all 110 total coordinates needs more than 8.81 × 10¹⁵ records.",
+    "page": 16,
+    "source": "Theorem 15"
   }
 ]

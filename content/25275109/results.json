@@ -9,7 +9,7 @@
   {
     "id": "the-cost-of-rejecting-equilibrium",
     "title": "The cost of rejecting equilibrium",
-    "statement": "For the constructed family, a test at spacing h solving h = 1 − exp(−2h), approximately 0.796812, achieves the optimal replication order. The lower bound even permits choosing later schedules from completed records.",
+    "statement": "For the constructed alternative, fixed positive error allowances summing to less than one and known parameters, the optimal replication count has order ((exp(2h)−1)/(εh)²)^(L−1), where h ≈ 0.796812 solves h = 1−exp(−2h). Adaptive scheduling between records cannot improve this order.",
     "page": 2,
     "source": "Theorem 1.2"
   },

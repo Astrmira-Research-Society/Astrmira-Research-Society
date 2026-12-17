@@ -2,43 +2,92 @@
   {
     "id": "transferring-scale-gains-across-precision",
     "title": "Transferring scale gains across precision",
-    "statement": "On Qwen3-1.7B, applying relative gains learned in INT3 to the floating-point base without recipient training retained 90.07% of the self-calibration gain on WikiText and 78.99% on C4.",
+    "statement": "On fresh Qwen3-1.7B cohorts, INT3 gains transferred to the floating-point base without recipient training retained 90.07% of the recipient’s own negative log-likelihood improvement on WikiText and 78.99% on C4. Reverse transfer retained 90.51% and 76.89%.",
     "page": 6,
     "source": "Table 2"
   },
   {
+    "id": "coordinate-alignment-matters-for-scale-transfer",
+    "title": "Coordinate alignment matters for scale transfer",
+    "statement": "Permuting Qwen3-1.7B group gains within each calibrated projection kept their distributions intact yet raised perplexity by 25.0% to 81.5% relative to aligned transfer across the two directions and text domains.",
+    "page": 7,
+    "source": "Figure 2a"
+  },
+  {
     "id": "holding-the-location-of-the-update-fixed",
     "title": "Holding the location of the update fixed",
-    "statement": "On Llama-3.2-3B, the four-site recipient retained 98.77% and 98.62% of its own gain on the two reported evaluations when supplied gains from the joint context.",
+    "statement": "Two Llama-3.2-3B configurations had identical tensors at the four calibrated sites and differed at nine other projections. Static31 retained 98.77% and 98.62% of its own WikiText and C4 loss improvements with Joint39 gains. Both configurations still favored their own gains on text loss and ARC KL.",
     "page": 8,
     "source": "Table 4"
   },
   {
+    "id": "a-calibration-pool-pilot-picks-the-wrong-rate",
+    "title": "A calibration-pool pilot picks the wrong rate",
+    "statement": "In the 50-update Q0 pilot, consumed fitting loss ranked 0.01 ahead of 0.003 and 0.001, driven mainly by WikiText. The larger rate already had worse fitting ARC KL than 0.001 and later produced much worse held-out WikiText loss.",
+    "page": 9,
+    "source": "§4.1"
+  },
+  {
     "id": "counting-the-degrees-of-freedom",
-    "title": "Counting the degrees of freedom",
-    "statement": "The four-site and 196-site interventions train about 0.79 million and 22.02 million scales respectively. Matched-site comparisons separate the effect of surrounding precision from the number of adjustable scales.",
+    "title": "Calibration capacity depends on the step size",
+    "statement": "At learning rate 0.01 and 200 updates, expanding Llama-3.2-3B calibration from 4 to 196 sites (0.79M to 22.02M scales) raised held-out WikiText loss on all three bases. At 196 sites, lowering the rate to 0.001 brought all three below the original four-site loss.",
     "page": 10,
     "source": "Table 5"
   },
   {
+    "id": "different-stopping-points-for-different-losses",
+    "title": "Different stopping points for different losses",
+    "statement": "From 50 to 200 updates at learning rate 0.001, full-scale Llama calibration improved ARC KL and C4 loss on Static31 and Joint39 while WikiText loss rose by 0.0284 and 0.0312 nats respectively.",
+    "page": 11,
+    "source": "§4, Figure 3d"
+  },
+  {
     "id": "choice-scoring-changes-transfer-estimates",
     "title": "Choice scoring changes transfer estimates",
-    "statement": "On 1,838 PIQA items, transferring floating-point gains to INT3 yielded a 1.03 percentage-point accuracy increase under one scoring rule and a 0.16-point decrease after length normalisation. Both intervals include zero.",
+    "statement": "On 1,838 PIQA items, transferring floating-point gains to Qwen3-1.7B INT3 changed accuracy by +1.03 percentage points with character-length normalization and −0.16 points with raw log likelihood. Both intervals include zero. INT3 self-calibration improved both scores.",
     "page": 12,
     "source": "Table 6"
   },
   {
     "id": "an-arc-readout-failure",
-    "title": "An ARC readout failure",
-    "statement": "Across 569 ARC items, the reference model assigned roughly 2.2 × 10⁻⁹ probability to the bare choice labels and 0.9997 to space-prefixed labels. The prompt interface changes what an endpoint comparison measures.",
+    "title": "How much probability reaches the ARC labels",
+    "statement": "On ARC, the Qwen3-1.7B reference model assigned mean probability mass of about 2.2 × 10⁻⁹ to bare labels on 569 items and 0.9997 to space-prefixed labels on the 549 letter items. The audit reports these masses on different item sets.",
+    "page": 14,
+    "source": "Table 7"
+  },
+  {
+    "id": "arc-checkpoint-ordering-reverses-with-the-readout",
+    "title": "ARC checkpoint ordering reverses with the readout",
+    "statement": "Between 200 and 600 INT3 updates, Qwen’s ARC KL rose by 0.0485 nats with space-prefixed labels and fell by 0.2875 with chat labels. Each comparison used the matching floating-point teacher interface.",
     "page": 14,
     "source": "Table 7"
   },
   {
     "id": "separating-static-choice-bias",
     "title": "Separating static choice bias",
-    "statement": "Five-fold bias correction at Q600 reduced option KL from 4.1468 to 1.1811 and raised teacher agreement from 33.88% to 57.51%. A substantial item-dependent shift remained.",
+    "statement": "On 546 ABCD items, five-fold out-of-fold bias subtraction at Q600 cut chat-interface KL from 4.1468 to 1.1811 and raised teacher agreement from 33.88% to 57.51%. Static bias reduced squared error against zero by 71.68% for the Q600 chat-minus-space shift and only 29.42% for its change since Q200.",
     "page": 15,
     "source": "Table 8"
+  },
+  {
+    "id": "separating-reference-and-student-contributions-to-kl",
+    "title": "Separating reference and student contributions to KL",
+    "statement": "The chat-minus-space difference in the INT3 checkpoint change was −0.3360 nats. Symmetric bilinear accounting assigns +0.0164 to the changed reference and −0.3524 to the student shift. Both terms were positive for floating-point checkpoints.",
+    "page": 15,
+    "source": "Table 8, part A"
+  },
+  {
+    "id": "layer-withdrawal-at-matched-gain-norm",
+    "title": "Layer withdrawal at matched gain norm",
+    "statement": "For all 16 combinations of layer, precision and domain at 200 updates, withdrawing one calibrated layer increased negative log likelihood more than spreading matched log-gain shrinkage across four layers. Layer 27 had the largest penalty in each comparison.",
+    "page": 23,
+    "source": "Appendix B, Table A5"
+  },
+  {
+    "id": "context-preference-under-dependent-resampling",
+    "title": "Context preference under dependent resampling",
+    "statement": "Across circular bootstrap segments of 1 to 16 C4 blocks, the cross-minus-own loss intervals stayed above zero for both Llama recipients and the fresh floating-point Qwen recipient.",
+    "page": 24,
+    "source": "Appendix C, Table A7"
   }
 ]

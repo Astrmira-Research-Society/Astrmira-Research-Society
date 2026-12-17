@@ -28,9 +28,16 @@
     "source": "Proposition 2.1"
   },
   {
+    "id": "real-targets-beyond-sign-patterns",
+    "title": "Real targets beyond sign patterns",
+    "statement": "At finitely many prescribed couplings, scaled displacements of zeros two through L and their first r derivatives can converge to arbitrary real arrays. The positive scales vanish and can be chosen independently of the target values.",
+    "page": 7,
+    "source": "Theorem 4.1"
+  },
+  {
     "id": "local-interpolation-of-displacement-data",
     "title": "Local interpolation of displacement data",
-    "statement": "At prescribed offsets, an open neighbourhood of zero in the array of values and derivatives is attainable as a limit for higher-zero displacements.",
+    "statement": "At finitely many offsets an open neighbourhood of the zero array of displacements and derivatives is attainable in the limit. This holds both on translated intervals at fixed degree and in a rescaled neighbourhood of any fixed positive coupling.",
     "page": 11,
     "source": "Theorem 5.2"
   },
@@ -40,5 +47,12 @@
     "statement": "As the first displacement tends to zero, the limiting higher-to-first ratios fill the region K_L defined in the paper. Unequal positive bonds obey the upper inclusion and fixed-degree equal-bond graphs attain every limit point.",
     "page": 13,
     "source": "Theorem 6.1"
+  },
+  {
+    "id": "the-joint-range-for-zeros-two-and-three",
+    "title": "The joint range for zeros two and three",
+    "statement": "As the first displacement tends to zero, the limits a = D₂/D₁ and b = D₃/D₁ fill exactly the region −1 ≤ a ≤ 3 and a² − a − 1 ≤ b ≤ a + 2.",
+    "page": 13,
+    "source": "Corollary 6.2"
   }
 ]

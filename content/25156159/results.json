@@ -7,6 +7,13 @@
     "source": "Theorem 1.1"
   },
   {
+    "id": "sharp-response-bounds-below-the-lower-edge",
+    "title": "Sharp response bounds below the lower edge",
+    "statement": "Under the susceptibility cap, a common envelope controls every site response, its derivative and the partition-function modulus in a complex polydisc. Complete graphs approach all three bounds and the extremal first zero simultaneously.",
+    "page": 6,
+    "source": "Theorem 3.1"
+  },
+  {
     "id": "equality-at-the-upper-envelope",
     "title": "Equality at the upper envelope",
     "statement": "For 1 < χ < 2 a dimer with correlation χ − 1 realises the upper endpoint. The equality analysis locates such a component at a maximally susceptible vertex and constrains the other components’ first zeros.",
@@ -42,6 +49,13 @@
     "source": "Theorem 6.3"
   },
   {
+    "id": "two-transitions-for-spatial-susceptibility-moments",
+    "title": "Two transitions for spatial susceptibility moments",
+    "statement": "For a fixed spatial pth-mean bound above one, the smallest first zero has order n^(−a). The exponent a is 1/2 through p = 2, then 1/p through p = 4, then 3/(2p+4). A star suffices through order four and a tuned critical block gives the higher-order scale.",
+    "page": 17,
+    "source": "Theorem 7.1"
+  },
+  {
     "id": "a-cluster-criterion-under-excess-variance",
     "title": "A cluster criterion under excess variance",
     "statement": "As excess variance D diverges, the scaled first zero approaches its lower limit π/2 exactly when the largest random cluster divided by √D converges to one in probability.",
@@ -54,5 +68,12 @@
     "statement": "For 1 ≤ p < 2 and diverging effective excess budget D*, the minimum first zero is asymptotic to π/(2√D*). Attainment at this scale is equivalent to concentration of the largest cluster.",
     "page": 21,
     "source": "Corollary 8.3"
+  },
+  {
+    "id": "narrow-bounds-for-the-intermediate-moment-constants",
+    "title": "Narrow bounds for the intermediate moment constants",
+    "statement": "For fixed spatial pth mean above one and 2 ≤ p < 4, the asymptotic upper and lower constants for the first-zero scale differ by a factor below 1.00365, including a separate pair of bounds at p = 2.",
+    "page": 22,
+    "source": "Proposition 8.4"
   }
 ]

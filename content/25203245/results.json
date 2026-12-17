@@ -21,6 +21,13 @@
     "source": "Corollary 1.2"
   },
   {
+    "id": "the-exact-rank-one-transition",
+    "title": "The exact rank-one transition",
+    "statement": "For two generators, rank-one attainment is decidable through dimension three and Σ⁰₁-complete from dimension four. With three or more generators the first complete dimension is three. Two generators in dimension four still admit a decision procedure for rank two.",
+    "page": 2,
+    "source": "Corollary 1.4"
+  },
+  {
     "id": "the-two-generator-skolem-boundary",
     "title": "The two-generator Skolem boundary",
     "statement": "At dimension r + 2, the unrestricted two-generator exact-rank problem is equivalent in both directions to zero occurrence in rational linear recurrences of order at most r + 2.",

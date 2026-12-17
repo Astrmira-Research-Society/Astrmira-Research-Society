@@ -21,6 +21,13 @@
     "source": "Theorem 2"
   },
   {
+    "id": "why-sharing-a-unary-tile-creates-a-false-match",
+    "title": "Why sharing a unary tile creates a false match",
+    "statement": "In the proposed merger of sampled and ignored letters, every guarded word of length 1+qk with the specified marker at offset k yields a match of exactly q(k+1) tiles. The construction pinpoints why this particular reduction cannot enforce its intended schedule.",
+    "page": 2,
+    "source": "Why a direct merger fails"
+  },
+  {
     "id": "converting-a-halt-into-a-finite-match",
     "title": "Converting a halt into a finite match",
     "statement": "A second reading of a header consumes the same span while changing the phase of future writes. A simulated halt enables this reading, allowing the remaining lead to be exhausted.",

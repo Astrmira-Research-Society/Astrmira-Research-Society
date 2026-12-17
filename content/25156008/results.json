@@ -23,9 +23,16 @@
   {
     "id": "a-two-field-response-inequality",
     "title": "A two-field response inequality",
-    "statement": "For 0 < s ≤ R the mean difference at fields s and −s divided by W is at most tanh(πs/(2R)). Equality at one such spacing characterises fair binomials.",
+    "statement": "For 0 < s ≤ R, the mean difference between fields s and −s divided by W is at most tanh(πs/(2R)), with equality precisely for fair binomials. At any fixed s/R > 1 the supremum jumps to one even among symmetric laws.",
     "page": 3,
     "source": "Theorem 1.4"
+  },
+  {
+    "id": "all-attainable-radii-at-reciprocal-integer-variances",
+    "title": "All attainable radii at reciprocal integer variances",
+    "statement": "With symmetry, endpoints ±1 and variance 1/n, every radius between the extremal values is possible. For integers two through six only the lower endpoint is excluded. For n ≥ 7 both endpoints occur.",
+    "page": 3,
+    "source": "Corollary 1.3"
   },
   {
     "id": "the-prescribed-mean-inequality",
@@ -47,5 +54,12 @@
     "statement": "For noninteger q the upper-envelope deficit is bounded below by a constant times the distance to an integer. The one-sided upper estimates leave the exact general envelope open.",
     "page": 18,
     "source": "Proposition 6.2"
+  },
+  {
+    "id": "the-full-interval-at-large-variance",
+    "title": "The full interval at large variance",
+    "statement": "For symmetric laws with endpoints ±1 and variance 1/q, 1 < q ≤ 2, attainable radii run from π√q/2 excluded to arccos(1−q) included. Only the law concentrated at the endpoints and zero with endpoint masses 1/(2q) attains the maximum.",
+    "page": 18,
+    "source": "Proposition 6.1"
   }
 ]

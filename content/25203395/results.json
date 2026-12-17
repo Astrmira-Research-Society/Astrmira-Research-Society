@@ -22,8 +22,8 @@
   },
   {
     "id": "one-position-law-across-the-cost-frontier",
-    "title": "One position law across the cost frontier",
-    "statement": "In the transition regime R ≤ N, total dimension of order (log R)² is necessary even without parity or cost constraints. One continuous position law achieves the upper bounds at that order and also admits an equilibrium realisation.",
+    "title": "One position law across the noise-limited frontier",
+    "statement": "When the uncapped noise-limited resolution R̄ is at most N, the necessary total dimension is Θ((log R)²) even without parity or cost constraints. One continuous position law attains the upper bounds at this dimension order and admits an equilibrium realisation.",
     "page": 3,
     "source": "Theorem 2"
   },
@@ -33,6 +33,13 @@
     "statement": "For calibrated Basset memory at a rate budget proportional to N, exact matching needs order (log log N)² odd directions. With no read noise, a fixed or polynomially small positive tolerance reduces the count to order log log N.",
     "page": 3,
     "source": "Theorem 3"
+  },
+  {
+    "id": "identical-position-laws-with-different-reversal-costs",
+    "title": "Identical position laws with different reversal costs",
+    "statement": "In an explicit twelve-rate example, increasing the odd count from one to two lowered the best path rate among the enumerated partitions by a factor of about 771. The position law agreed at every real time. The comparison is confined to that construction.",
+    "page": 12,
+    "source": "§5.2"
   },
   {
     "id": "compensating-a-band-of-relaxation-rates",

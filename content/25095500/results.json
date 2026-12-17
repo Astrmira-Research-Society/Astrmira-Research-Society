@@ -9,7 +9,7 @@
   {
     "id": "small-dimensions-and-a-rank-one-pencil-member",
     "title": "Small dimensions and a rank-one pencil member",
-    "statement": "A factor of dimension at most two permits any finite number of pairings. With larger factors and a nonzero rank-one pencil member fgᵀ, the liftable shapes are 3 × 3 and, up to transpose, 3 × 4 when the independent member restricted to g⊥ has rank one.",
+    "statement": "A factor of dimension at most two permits any finite number of pairings. With a nonzero rank-one member fgᵀ and both dimensions at least three, every 3 × 3 pencil is liftable. A 3 × 4 pencil is liftable precisely when the independent member restricted to g⊥ has rank one, with the transposed criterion for 4 × 3.",
     "page": 2,
     "source": "Theorem 1.1"
   },
@@ -35,9 +35,16 @@
     "source": "Theorem 4.1"
   },
   {
+    "id": "the-one-pairing-boundary",
+    "title": "The one-pairing boundary",
+    "statement": "For one real bilinear pairing the cone has a finite semidefinite lift exactly when a factor has dimension at most two, or both dimensions are three and the pairing matrix has rank one.",
+    "page": 8,
+    "source": "Proposition 4.2"
+  },
+  {
     "id": "rational-decision-without-canonical-reduction",
     "title": "Rational decision without canonical reduction",
-    "statement": "Rank tests at five parameter values, minor polynomials and active dimensions decide liftability for independent rational matrices without computing a Kronecker decomposition.",
+    "statement": "Five rank evaluations, rational linear algebra and one univariate polynomial gcd of degree at most two decide liftability for independent rational matrices without computing a Kronecker decomposition.",
     "page": 11,
     "source": "Theorem 5.1"
   },

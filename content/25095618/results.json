@@ -23,9 +23,16 @@
   {
     "id": "queries-registered-after-the-history-was-recorded",
     "title": "Queries registered after the history was recorded",
-    "statement": "Persistent 5 × 5 integer transformations audit arbitrary nonempty LIMIT/OFFSET pages over epoch intervals in O(log U) exact operations and also recover first and second moments of offset deviations.",
-    "page": 6,
-    "source": "Theorem 3.1"
+    "statement": "For a precompiled nonempty LIMIT/OFFSET page and trusted index roots, the moment tree and dyadic guard tokens test preservation across a committed interval in O(log U) exact integer operations. The model excludes page scanning, payload interning, B-tree I/O and integer bit costs.",
+    "page": 7,
+    "source": "Theorem 3.1 (cont.)"
+  },
+  {
+    "id": "a-smaller-index-for-boolean-preservation",
+    "title": "A smaller index for Boolean preservation",
+    "statement": "If the only question is whether a compiled page persisted across the entire epoch interval, last-change information gives the same logarithmic audit bound without storing second moments.",
+    "page": 7,
+    "source": "Remark 3.2"
   },
   {
     "id": "tracking-every-feasible-snapshot-of-a-page-bundle",
@@ -33,6 +40,13 @@
     "statement": "Combining row guards gives g disjoint intervals and at most two outstanding existence tests. From a trusted baseline, a mismatch counter and tail counts identify all matching committed epochs in O(log(2g)) comparisons per logged transition.",
     "page": 8,
     "source": "Theorem 4.1"
+  },
+  {
+    "id": "matching-rows-can-still-contradict-pagination-flags",
+    "title": "Matching rows can still contradict pagination flags",
+    "statement": "Two LIMIT 1 pages can agree on every visible row and pass the fixed-row compatibility checks while imposing contradictory existence requirements on the unseen tail. Both ascending and descending orders admit the example.",
+    "page": 8,
+    "source": "Remark 4.2, pp. 8–9"
   },
   {
     "id": "mutable-revisions-versus-append-only-history",
@@ -44,15 +58,22 @@
   {
     "id": "exact-historical-page-equality",
     "title": "Exact historical page equality",
-    "statement": "Canonical persistent tries compare keyed pages using O(w) metadata probes for w-bit keys. A run-based treap compares payload-only pages without payload reads and preserves correctness under priority collisions.",
+    "statement": "Canonical persistent tries compare keyed historical slices in O(w) metadata probes for w-bit keys. For visible payload-only pages a separate maximal-run treap gives exact equality within a read snapshot without reading payload bytes, even if every priority collides.",
     "page": 10,
-    "source": "Theorem 5.1"
+    "source": "Theorems 5.1–5.2, pp. 10–11"
   },
   {
     "id": "which-statement-boundaries-must-survive",
     "title": "Which statement boundaries must survive",
-    "statement": "For flat row chronology, ordered per-statement counts suffice to recover transaction fences. The multinomial number of compatible orders gives a matching information requirement tested in SQLite and DuckDB.",
-    "page": 11,
-    "source": "Theorem 6.1"
+    "statement": "With distinct keyed receipts in known chronological order, ordered row counts recover every statement boundary, including empty statements. For a fixed multiset of counts, the multinomial number of distinguishable statement sequences gives a tight fixed-width bit bound.",
+    "page": 12,
+    "source": "Theorem 6.1 (cont.)"
+  },
+  {
+    "id": "logical-leases-survive-physical-truncation",
+    "title": "Logical leases survive physical truncation",
+    "statement": "In the 25-epoch SQLite compaction test, the physical WAL was truncated to zero with two logical leases still live. The verification ledger records three process terminations and 3,534 OFFSET checks.",
+    "page": 13,
+    "source": "Table 2"
   }
 ]

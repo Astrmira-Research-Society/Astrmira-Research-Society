@@ -14,9 +14,23 @@
     "source": "Theorem 2.3"
   },
   {
+    "id": "why-boundary-slopes-can-miss-the-optimum",
+    "title": "Why boundary slopes can miss the optimum",
+    "statement": "On the constructed signed grid with aspect interval [3/2, 8/5], the unique best rectangle has ratio 124/82 strictly inside the interval. Neither boundary slope gives its score.",
+    "page": 6,
+    "source": "Remark 2.4"
+  },
+  {
     "id": "a-factorisation-obstruction-from-area-alone",
     "title": "A factorisation obstruction from area alone",
     "statement": "Even with no edits, exact area optimisation at positive density can recover integer factors. A signed five-patch construction extends the obstruction to fixed-factor approximation and additive error below two under its zero-incumbent conditions.",
+    "page": 7,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "an-exact-decomposition-for-an-area-band",
+    "title": "An exact decomposition for an area band",
+    "statement": "For L ≤ wh ≤ U, the feasible integer pairs of width and height split into O(√U + √L + 1) disjoint Cartesian blocks. One call to the independent span solver per block suffices.",
     "page": 7,
     "source": "Theorem 3.1"
   },
@@ -30,7 +44,7 @@
   {
     "id": "a-multiplicative-scheme-on-the-detached-region",
     "title": "A multiplicative scheme on the detached region",
-    "statement": "Nonnegative incumbent-corrected cell weights on the detached region admit a fully polynomial approximation scheme that respects both aspect and area constraints.",
+    "statement": "With nonnegative corrected weights on the detached region and O(m) breakpoints per axis, a (1−ε) approximation to the optimal score takes O(m⁴ ε⁻¹ log² n) exact integer floor-sum operations. It preserves the rational aspect interval, windows and area cap.",
     "page": 9,
     "source": "Theorem 3.3"
   },

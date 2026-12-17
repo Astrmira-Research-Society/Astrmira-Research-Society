@@ -9,7 +9,7 @@
   {
     "id": "two-step-mixing-changes-the-upper-bound",
     "title": "Two-step mixing changes the upper bound",
-    "statement": "For each fixed positive rational binary model mixing in two steps with stationary fair independent observations, stationary window existence is recursively enumerable. A seven-state rank-four model attains this bound arbitrarily near uniformity.",
+    "statement": "For each fixed positive rational binary model mixing after two steps with stationary fair independent observations, stationary window existence is recursively enumerable, nonuniformly in the model. A fixed seven-state rank-four example makes all three decision problems Σ⁰₁-complete arbitrarily near uniformity.",
     "page": 2,
     "source": "Theorem 2"
   },
@@ -21,11 +21,25 @@
     "source": "Theorem 6"
   },
   {
+    "id": "a-computable-margin-with-an-undecidable-zero-test",
+    "title": "A computable margin with an undecidable zero test",
+    "statement": "The distance statistic given by the minimum absolute risk contrast on the filter attractor has effective enclosures to arbitrary precision. Deciding whether it vanishes is undecidable in general.",
+    "page": 6,
+    "source": "Remark 7"
+  },
+  {
     "id": "four-hidden-states-suffice",
     "title": "Four hidden states suffice",
-    "statement": "Without the mixing-time restriction, a four-state rank-three construction retains fair independent observations from every prior and makes stationary window existence and regularity undecidable.",
+    "statement": "One fixed positive four-state rank-three model with fair independent bits from every prior makes all-prior window existence Σ⁰₁-complete under every tie convention. Stationary window existence and regularity are undecidable.",
     "page": 14,
-    "source": "§7"
+    "source": "Theorem 14"
+  },
+  {
+    "id": "no-computable-bound-on-required-memory",
+    "title": "No computable bound on required memory",
+    "statement": "Neither start condition of the fixed-monitor theorem admits a computable bound on the least finite window in terms of the threshold’s bit length, even with arbitrarily strong prescribed filter contraction.",
+    "page": 14,
+    "source": "Corollary 13"
   },
   {
     "id": "transition-rank-two-and-m-bius-attractors",
@@ -47,6 +61,27 @@
     "statement": "For suffix-closed histories made of fixed blocks in order with effectively semilinear exponent sets, both existence and least length of an all-prior window are decidable.",
     "page": 19,
     "source": "Theorem 18"
+  },
+  {
+    "id": "an-attractor-hit-without-a-periodic-witness",
+    "title": "An attractor hit without a periodic witness",
+    "statement": "A four-state filter reaches the threshold on its interval attractor and admits no all-prior window. Every inverse step doubles the reduced denominator, so no ultimately periodic address witnesses the hit.",
+    "page": 19,
+    "source": "Example 17"
+  },
+  {
+    "id": "a-planar-realisation-at-rank-three",
+    "title": "A planar realisation at rank three",
+    "statement": "Two rational affine maps taking a rational triangle strictly inside itself, one invertible, can be implemented with a chosen rational line comparison by a positive twelve-state rank-three filter with fair bits.",
+    "page": 20,
+    "source": "Proposition 19"
+  },
+  {
+    "id": "decidable-rank-three-filters-with-a-common-linear-part",
+    "title": "Decidable rank-three filters with a common linear part",
+    "statement": "For the rational affine polygon model with a shared invertible linear part, all-prior window existence and least length are computable in two regimes. They include a complex eigenvalue pair with determinant at least one half and a specified real dominant mode above one half.",
+    "page": 20,
+    "source": "Theorem 20"
   },
   {
     "id": "fixing-the-threshold-and-varying-the-prior",

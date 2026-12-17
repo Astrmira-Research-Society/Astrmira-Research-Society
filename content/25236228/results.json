@@ -2,7 +2,7 @@
   {
     "id": "a-common-testing-and-approximation-threshold",
     "title": "A common testing and approximation threshold",
-    "statement": "For a fractional Gaussian trap with white readout noise, one-track lower certification and full-record approximation have the same leading dimension including its constant. This holds for both total and time-odd counts.",
+    "statement": "In the fractional Gaussian trap experiment, both testing thresholds and both approximation dimensions equal the paper’s log-precision area C(N) up to O(D log D), where C(N) has order D². This holds uniformly over the sampling frequency and white readout noise in the stated range.",
     "page": 4,
     "source": "Theorem 1"
   },
@@ -23,15 +23,22 @@
   {
     "id": "choosing-a-sampling-frequency",
     "title": "Choosing a sampling frequency",
-    "statement": "For Basset friction with fixed positive noise, the first-order optimal uniform clock has frequency N^(7/57 + o(1)) and duration N^(50/57 + o(1)). The theorem characterises all first-order optimal frequency exponents.",
+    "statement": "For Basset friction with fixed positive readout noise, first-order optimal uniform clocks have frequency N^(7/57 + o(1)) and duration N^(50/57 + o(1)). All four dimension counts then have leading term 8(ln N)²/(57π²).",
     "page": 15,
     "source": "Theorem 9"
   },
   {
     "id": "certification-at-finite-record-lengths",
     "title": "Certification at finite record lengths",
-    "statement": "For individual target counts the paper brackets the necessary sample length and supplies sufficient lengths for separately prespecified tests.",
+    "statement": "For the unit Basset trap without target readout noise, at 1% test size and 90% power, the first odd direction requires between 58 and 82 samples and the second between 5,501 and 18,500. The two certifiable counts are exactly one odd and two total from 82 through 5,500 samples.",
     "page": 16,
     "source": "Theorem 10"
+  },
+  {
+    "id": "a-scan-without-the-target-parameters",
+    "title": "A scan without the target parameters",
+    "statement": "A test using the sample count, sampling frequency and size allocation can search over filters without the target pole directions or precision profile. It recovers the same leading lower threshold under the paper’s alternatives.",
+    "page": 20,
+    "source": "Appendix A"
   }
 ]

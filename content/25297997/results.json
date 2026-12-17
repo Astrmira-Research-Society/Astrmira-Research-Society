@@ -16,7 +16,7 @@
   {
     "id": "the-deficit-for-a-finite-state-space",
     "title": "The deficit for a finite state space",
-    "statement": "For fixed positive s, restricting the chain to N states costs (9/4)^(1/3) s N^(−2/3) to leading order. For s = o(N), minimisation over the active mass describes the crossover when it reaches one.",
+    "statement": "For fixed positive s the deficit below the unrestricted frontier is asymptotic to (9/4)^(1/3) s N^(−2/3) with at most N states. More generally for 0 < s = o(N) the leading deficit is the minimum of p/2 + 4s³/(3N²p²) over 0 < p ≤ 1.",
     "page": 2,
     "source": "Theorem 2"
   },

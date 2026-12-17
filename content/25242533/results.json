@@ -8,6 +8,13 @@
     "group": "Strong nets and range geometry"
   },
   {
+    "id": "logarithmic-cost-on-traces-of-vc-dimension-two",
+    "title": "Logarithmic cost on traces of VC dimension two",
+    "statement": "The strong-net lower bound of order R log R survives for the restricted tangent balls, ellipses with fixed horizontal semiaxis and two right-triangle families. In each construction the selected finite trace family has VC dimension exactly two.",
+    "page": 11,
+    "source": "Theorem 1.2"
+  },
+  {
     "id": "unit-spheres-tangent-to-one-line",
     "title": "Unit spheres tangent to one line",
     "statement": "The logarithmic lower bound holds for unit balls with boundaries tangent to one line and centres arbitrarily close to a point common to all the open balls.",
@@ -17,9 +24,16 @@
   {
     "id": "translates-beyond-euclidean-balls",
     "title": "Translates beyond Euclidean balls",
-    "statement": "The construction extends to translates of any C³ body of everywhere positive Gaussian curvature in three dimensions and to all ℓᵖ balls for 1 < p < ∞.",
+    "statement": "The unit-ball lower bound extends to translates of each convex C³ body of everywhere positive Gaussian curvature in three dimensions and to each ℓᵖ unit ball for 1 < p < ∞.",
     "page": 24,
     "source": "Theorem B"
+  },
+  {
+    "id": "counting-distinct-radii-on-a-parabolic-cylinder",
+    "title": "Counting distinct radii on a parabolic cylinder",
+    "statement": "For balls tangent to the x-axis with at most m radii in (0,1] and N sites on 2z = y², the worst strong cost is Θ(min(N, R(1 + ln min(R,m)))). The lower witnesses can use an arbitrarily narrow radius interval just below one.",
+    "page": 26,
+    "source": "Radius theorem"
   },
   {
     "id": "sites-on-concentric-spheres",
@@ -27,6 +41,13 @@
     "statement": "For N sites on at most m concentric spheres and threshold r, set R = N/r. The worst strong hitting cost has order min(N, R min(m, 1 + log R)) with absolute constants.",
     "page": 32,
     "source": "Theorem 3.1"
+  },
+  {
+    "id": "reusing-directions-across-concentric-shells",
+    "title": "Reusing directions across concentric shells",
+    "statement": "For unit-weight sites on Θ(ln N) concentric shells along exact rays, achieving a ball hitting cost of order at least (N/h) ln N at threshold h requires Ω(N) distinct rays. The weighted result also allows columns of small angular diameter.",
+    "page": 33,
+    "source": "Corollary 3.2"
   },
   {
     "id": "lower-envelopes-of-cubic-polynomials",
@@ -46,7 +67,7 @@
   {
     "id": "joint-restrictions-on-ellipse-shape-and-position",
     "title": "Joint restrictions on ellipse shape and position",
-    "statement": "The strong-net bounds track ratio span, number of ratios and number of axis-parallel lines carrying the centres simultaneously. One fixed axis ratio gives linear cost in both orientations.",
+    "statement": "For axis ratios in [1/c,c] with c > 1, at most s ratios and at most t axis-parallel lines carrying the centres, put U = min(s,t,R). The primal cost has order R(1 + α(U) + min(ln U, ln(1 + ln c))). The dual cost has order R(ln(2 + α(U)) + min(s, ln t, ln R, ln c)).",
     "page": 44,
     "source": "Theorem 5.1"
   },
@@ -65,6 +86,13 @@
     "source": "Theorem 5.3"
   },
   {
+    "id": "two-prescribed-lists-of-ellipse-ratios",
+    "title": "Two prescribed lists of ellipse ratios",
+    "statement": "For the specified geometrically decreasing and equally spaced lists of s ratios, put U = min(s,R). Primal cost has order R(1 + α(U)) and dual cost R ln(2 + α(U)), even for arbitrarily narrow lists. The witnesses can share a common interior point.",
+    "page": 57,
+    "source": "Theorem 5.4"
+  },
+  {
     "id": "bit-complexity-near-the-circular-limit",
     "title": "Bit complexity near the circular limit",
     "statement": "Dyadically spaced ratios approaching one attain both bounded-interval orders. The necessary maximum integer parameter length has order log R + log J for the specified interval of width 1/J.",
@@ -79,16 +107,30 @@
     "source": "Theorem 5.6"
   },
   {
+    "id": "several-convex-boundaries-or-parallel-lines",
+    "title": "Several convex boundaries or parallel lines",
+    "statement": "On at most L convex boundaries with ratios in [1/c,c], c > 1, the worst dual cost is Θ(R[ln(2 + α(R)) + ln min(L,c,R)]). For L horizontal or vertical lines and unrestricted ratios, both costs have order R(1 + ln min(L,R)).",
+    "page": 60,
+    "source": "Corollary 5.7"
+  },
+  {
     "id": "a-curvature-threshold-for-linked-ellipse-axes",
     "title": "A curvature threshold for linked ellipse axes",
-    "statement": "Under the slope bound λ and second derivative bound μ in the linked-axis model, every fixed law with Lipschitz second derivative admits linear strong nets exactly when μ ≤ 6 − 2λ²/3. At equality the constant can depend on the Lipschitz norm.",
+    "statement": "For 0 < λ < 3 and bounds λ on slope and μ on curvature in the log-axis model, every fixed law with Lipschitz second derivative gives linear nets in both orientations exactly when μ ≤ 6 − 2λ²/3. At equality the constant may depend on the Lipschitz norm.",
     "page": 61,
     "source": "Theorem 5.8"
   },
   {
+    "id": "regularity-of-both-support-and-axis-law",
+    "title": "Regularity of both support and axis law",
+    "statement": "For compact regular plane arcs and linked ellipse axes, a joint condition on the two moduli of continuity characterises linear strong nets in both orientations. The derivative orders needed in the criterion fall when axis tangencies are excluded or the log-axis slope stays strictly below three in magnitude.",
+    "page": 62,
+    "source": "Theorem 5.9"
+  },
+  {
     "id": "a-slope-threshold-for-linked-axes",
     "title": "A slope threshold for linked axes",
-    "statement": "For the affine law g(s) = λs + c, both orientations admit linear nets when the absolute slope is at least three. Below three the dual cost is Θ(R log R). At slopes ±1 the primal cost has the same order.",
+    "statement": "For g(s) = λs + c, both orientations give linear nets at absolute slope at least three. Below three, dual cost is Θ(R log R) and primal cost is at least of order R log(2 + log R). The primal order is known to reach R log R at slopes ±1.",
     "page": 63,
     "source": "Theorem 5.10"
   },
@@ -129,11 +171,39 @@
     "source": "Theorem 7.1"
   },
   {
+    "id": "strict-ball-traces-for-a-word-table",
+    "title": "Strict ball traces for a word table",
+    "statement": "A single rational configuration in three dimensions realises all queries of the layer-and-word construction as bounded open-ball traces. Sites, centres and squared radii use O(d² log q) bits per entry at depth d over q symbols.",
+    "page": 82,
+    "source": "Theorem 7.2"
+  },
+  {
     "id": "prescribed-triples-versus-all-ball-traces",
     "title": "Prescribed triples versus all ball traces",
     "statement": "The computer-assisted minimum for the prescribed triple table is 61. On the 135 integer sites realising it, allowing all bounded open balls raises the minimum to 87. This gives H(135,3) ≥ 87.",
     "page": 83,
     "source": "§7.3"
+  },
+  {
+    "id": "all-modular-triples-over-five-symbols",
+    "title": "All modular triples over five symbols",
+    "statement": "Fifteen integer sites on three labelled columns realise all 25 affine triples modulo five as open-ball traces. Every squared-distance comparison has absolute margin at least twelve.",
+    "page": 85,
+    "source": "Proposition 7.4"
+  },
+  {
+    "id": "four-exclusions-on-a-seven-symbol-configuration",
+    "title": "Four exclusions on a seven-symbol configuration",
+    "statement": "On the specified 21 integer sites, exactly 45 of 49 queries are open-ball traces. The witnesses survive independent coordinate perturbations of size 0.98, and the exclusion of four queries survives perturbations up to 51 even with common adjustable heights.",
+    "page": 85,
+    "source": "Proposition 7.5"
+  },
+  {
+    "id": "symmetry-limits-for-modular-ball-triples",
+    "title": "Symmetry limits for modular ball triples",
+    "statement": "If all affine queries on three columns of prime size p ≥ 5 are exact ball traces on distinct sites in three dimensions, the induced isometry group preserving the triples has order at most four. Requiring every triple to lie on its witnessing sphere lowers the bound to two.",
+    "page": 86,
+    "source": "Theorem 7.6"
   },
   {
     "id": "how-many-sites-can-always-be-omitted",
@@ -146,7 +216,7 @@
   {
     "id": "the-halfspace-leading-coefficient",
     "title": "The halfspace leading coefficient",
-    "statement": "In dimension D ≥ 4 the worst strong 1/R-net size is asymptotic to bR log R with b = ⌊D/2⌋ − 1. This settles Problem 4 of Mustafa and Varadarajan on the leading coefficient.",
+    "statement": "For halfspaces in fixed dimension D ≥ 4 the worst strong 1/R-net size is asymptotic to (⌊D/2⌋ − 1)R ln R. This rules out the coefficient D/2 proposed in Handbook Problem 4.",
     "page": 94,
     "source": "Theorem 9.1"
   },
@@ -160,7 +230,7 @@
   {
     "id": "the-critical-threshold-curve",
     "title": "The critical threshold curve",
-    "statement": "For R = N/r growing, the worst halfspace cost is asymptotic to N(1 − exp(−b log R/r)). At r asymptotic to b log R, the worst fraction that can be omitted tends to 1/e.",
+    "statement": "For halfspaces in dimension D ≥ 4 and balls in dimension D−1, put b = ⌊D/2⌋−1. As R = N/r grows, the worst strong cost is asymptotic to N(1 − exp(−b ln R/r)). At r ∼ b ln R the worst omitted fraction tends to 1/e. Planar axis-parallel ellipses obey the same law with b = 1.",
     "page": 94,
     "source": "Theorem 9.1"
   },
@@ -174,9 +244,16 @@
   {
     "id": "lower-bounds-after-arbitrary-deletions",
     "title": "Lower bounds after arbitrary deletions",
-    "statement": "A rational sequence in three dimensions retains multiscale lower bounds after any subset of a consecutive sample is deleted. Hits may even be chosen from the closure of the whole sequence.",
+    "statement": "A rational sequence in three dimensions retains lower bounds after arbitrary deletions from any consecutive N terms. For M survivors and threshold k with kN/M at most a fixed power of log N, at least order M min(1, (log N)/k) hits are needed even from the closure of the entire sequence.",
     "page": 108,
     "source": "Theorem 10.3"
+  },
+  {
+    "id": "one-spatial-sample-at-several-prescribed-powers",
+    "title": "One spatial sample at several prescribed powers",
+    "statement": "For any fixed finite list of distinct exponents between zero and one, one rational sample in three dimensions needs Ω((N/k) ln N) hits for open balls at every listed power threshold k. Each later table maps injectively to the earlier labels, and the construction uses polylogarithmic precision.",
+    "page": 112,
+    "source": "Corollary 10.6 and Theorem 10.5, pp. 111–112"
   },
   {
     "id": "a-band-of-hard-scales-for-an-atomless-law",
@@ -184,6 +261,41 @@
     "statement": "One compactly supported atomless law and a rational sequence support a band of consecutive dyadic thresholds with controlled normalised costs. The width can be tuned by a power of log N.",
     "page": 113,
     "source": "Theorem 10.7"
+  },
+  {
+    "id": "a-single-law-for-prescribed-scales",
+    "title": "A single law for prescribed scales",
+    "statement": "Given any diverging integer schedule, a compact atomless law in three dimensions supports families of rational-centred unit balls of exactly equal mass e at the constructed scales. For dyadic choices their fractional hitting cost is 1/e while the integral cost grows by at least a factor of order the scheduled depth.",
+    "page": 115,
+    "source": "Theorem 10.9"
+  },
+  {
+    "id": "the-cost-of-sharing-labels-across-random-orders",
+    "title": "The cost of sharing labels across random orders",
+    "statement": "For d independent uniform permutations of BK labels with B ≥ d² and K ≥ d⁴, both aligned blocks of length K and unions of at least dK labels using one interval per order have hitting cost of order B(1 + max(0, ln(d/ln K))) with high probability as d grows.",
+    "page": 115,
+    "source": "Theorem 10.10"
+  },
+  {
+    "id": "hard-prefixes-that-survive-ten-percent-deletion",
+    "title": "Hard prefixes that survive ten percent deletion",
+    "statement": "One compact atomless law in three dimensions supports a rational sequence with logarithmic strong-net lower bounds at infinitely many scales. For sufficiently long prefixes at each scale the bounds survive deletion of any tenth of the sites at the original threshold. An independent sample has the same eventual property almost surely.",
+    "page": 116,
+    "source": "Theorem 10.11"
+  },
+  {
+    "id": "hard-consecutive-samples-under-mixing",
+    "title": "Hard consecutive samples under mixing",
+    "statement": "One compact atomless law supports a rational sequence and a stationary process mixing of every order. Every path in the process’s topological support obeys the consecutive-block lower bounds at every threshold, with a gain of order 1 + log(1 + log R) over R up to saturation.",
+    "page": 117,
+    "source": "Theorem 10.12"
+  },
+  {
+    "id": "independent-samples-after-erasures",
+    "title": "Independent samples after erasures",
+    "statement": "For a suitable atomless law in three dimensions, lower bounds hold almost surely in every sufficiently long independent sample block across exponentially many allowed offsets, even after adversarial deletions of order N log log N / log N with a sufficiently small constant.",
+    "page": 117,
+    "source": "Theorem 10.13"
   },
   {
     "id": "precision-on-just-one-coordinate",
@@ -194,11 +306,25 @@
     "group": "Precision and quadratic restrictions"
   },
   {
+    "id": "separated-traces-near-one-quadratic-constraint",
+    "title": "Separated traces near one quadratic constraint",
+    "statement": "For γ-separated traces on the three-sphere, a normalized Darboux form with maximum sample residual at most 2⁻³² γ^(5/2) guarantees O(min(N, R(1 + ln min(R, 1 + ln(1/γ))))) strong hits. The condition imposes no restriction on the frame.",
+    "page": 123,
+    "source": "Theorem 11.3"
+  },
+  {
     "id": "fixed-quadratic-restrictions",
     "title": "Fixed quadratic restrictions",
     "statement": "In the separated lifted model, residual budget O(γ³) ensures linear cost for every fixed independent pair. One pair breaks linearity for every larger-order budget even with one equation exact.",
     "page": 125,
     "source": "Theorem 11.6"
+  },
+  {
+    "id": "rank-deficiency-and-rational-precision",
+    "title": "Rank deficiency and rational precision",
+    "statement": "With at most B bits per Cartesian numerator and denominator, rank below fourteen in the lifted columns bounds one-threshold ball cost by O(min(N, R[1 + ln min(R,B)])). At logarithmic bit length, the double logarithm can be necessary even at rank thirteen.",
+    "page": 125,
+    "source": "Corollary 11.5"
   },
   {
     "id": "a-trichotomy-for-ruled-surfaces",
@@ -210,7 +336,7 @@
   {
     "id": "two-moving-orthonormal-equations",
     "title": "Two moving orthonormal equations",
-    "statement": "At separation margin γ, residuals of order γ³ give linear nets and order γ² gives the inverse-Ackermann regime. Both thresholds are sharp even for restrictions varying with the sample.",
+    "statement": "For two moving orthonormal equations, residuals bounded by O(γ³) guarantee linear strong nets. O(γ²) guarantees the upper bound O(R(1 + α(R))). Both thresholds are sharp for uniform guarantees over samples and equations.",
     "page": 127,
     "source": "Theorem 11.11"
   },
@@ -229,6 +355,13 @@
     "source": "Theorem 11.13"
   },
   {
+    "id": "three-growth-regimes-for-a-fixed-pair-of-quadratics",
+    "title": "Three growth regimes for a fixed pair of quadratics",
+    "statement": "For an explicit pair on the three-sphere, a residual budget b = O(γ³) gives linear strong-net cost. If b = O(γ^(3/2)) but b is not O(γ³), the cost is Θ(R(1 + α(R))). When b is not O(γ^(3/2)) the worst cost is Θ(R ln R). These orders persist with one equation exact.",
+    "page": 127,
+    "source": "Theorem 11.9"
+  },
+  {
     "id": "mean-residuals-can-replace-uniform-bounds",
     "title": "Mean residuals can replace uniform bounds",
     "statement": "Let M be the order-q power mean of the residuals and p the m-equation exponent. For fixed q > 1/p, the strong-net size is bounded up to a q-dependent constant by the minimum of N, R ln(2R) and R(1 + M^(1/p)/γ).",
@@ -245,31 +378,101 @@
   {
     "id": "power-margin-and-spatial-moments",
     "title": "Power margin and spatial moments",
-    "statement": "If every nontrivial ball trace has squared-distance margin η, the centred q-moment radius V gives a bound O(R log(2 + V²/η)) for every fixed q > 0.",
+    "statement": "With squared-distance margin η on every nontrivial ball trace in three dimensions, the centred q-moment radius V gives O(R log(2 + V²/η)) hits for fixed q > 0. A budget V ≤ b(η) gives linear worst cost exactly when b(η)/√η stays bounded on (0,1]. Otherwise the worst order is R log R.",
     "page": 134,
     "source": "Theorem 11.17"
   },
   {
+    "id": "sublinear-costs-under-small-mean-residuals",
+    "title": "Sublinear costs under small mean residuals",
+    "statement": "For m = 10 through 13, an order-q mean residual at most Kγᵖ gives worst cost Θ(R^(3/(3+2pq))) when p ≥ 2 for m = 10,11 or p ≥ 1 for m = 12,13. Bounded open balls already give the lower bounds.",
+    "page": 134,
+    "source": "Theorem 11.18"
+  },
+  {
+    "id": "contact-multiplicity-and-the-linear-net-threshold",
+    "title": "Contact multiplicity and the linear-net threshold",
+    "statement": "For the spherical systems in (11.15), the largest real projective root multiplicity of a binary cubic sets the power of the residual budget needed for linear cost. Simple, double and triple maxima give exponents 2, 7/3 and 9/4 respectively, and the zero cubic gives 3. All four occur.",
+    "page": 136,
+    "source": "Theorem 11.20"
+  },
+  {
+    "id": "classifying-contacts-along-a-common-circle",
+    "title": "Classifying contacts along a common circle",
+    "statement": "For a rank-one circle with constant transverse kernel and varying image, five pairs of threshold exponents occur. With constant image and varying kernel the linear threshold has exponent two, while the other threshold can have exponent 1, 4/3, 3/2 or 2 according to the contacts.",
+    "page": 137,
+    "source": "Theorems 11.21–11.22"
+  },
+  {
+    "id": "scanning-for-hard-blocks-under-finite-entropy",
+    "title": "Scanning for hard blocks under finite entropy",
+    "statement": "For independent draws from a compactly supported density of finite entropy in dimension at least three, put b = ln(1+S)/N for offsets up to S and T = min(k, 1+ln(N/k)). Almost surely the normalized cost kτ/N is eventually O(min(T, 1+bT/ln(e+bT))) uniformly over thresholds, offsets and deletions.",
+    "page": 141,
+    "source": "Theorem 11.23"
+  },
+  {
+    "id": "absolute-continuity-without-a-uniform-rate",
+    "title": "Absolute continuity without a uniform rate",
+    "statement": "For independent draws from any absolutely continuous law in the stated dimension range, with at most exponentially many starting offsets, kτ/N is almost surely o(T) uniformly after deletions as T = min(k, 1 + ln(N/k)) grows. No universal rate applies even to prefixes.",
+    "page": 142,
+    "source": "Proposition 11.27"
+  },
+  {
+    "id": "a-finite-precision-test-for-exceptional-sample-blocks",
+    "title": "A finite precision test for exceptional sample blocks",
+    "statement": "In fixed dimension at least three, attaining the exceptional-block scale for finite-entropy densities is equivalent to finding arbitrarily large rational samples requiring linearly many hits at logarithmic depth under the corresponding bit budget. Logarithmic precision corresponds to attainment for every admissible growth schedule.",
+    "page": 142,
+    "source": "Theorem 11.24 and Corollary 11.25"
+  },
+  {
+    "id": "a-sharp-offset-threshold-under-a-logarithmic-moment",
+    "title": "A sharp offset threshold under a logarithmic moment",
+    "statement": "With compact support and a finite positive log-density moment of order 1+δ in dimension at least three, uniform boundedness of kτ/N for every such density holds exactly when ln(1+S) ln N = O(N ln ln N), where S is the maximum offset. The upper bound allows arbitrary deletions.",
+    "page": 142,
+    "source": "Theorem 11.26"
+  },
+  {
     "id": "false-hits-and-the-precision-of-product-tables",
     "title": "False hits and the precision of product tables",
-    "statement": "Under the specified column-retention conditions, the optimal precision cost in three dimensions has order L²/log(2 + F/L). Allowing F = O(L) false hits still costs quadratic precision.",
+    "statement": "For fixed alphabet size q ≥ 2, retained fraction θ > 0 and 0 < λ < 1, suppose at least exp(−ηL) of the columns each retain a θ fraction of prescribed hits with at most F ≤ q^(λL) false hits, for sufficiently small η > 0. Optimal three-dimensional precision is Θ(L²/ln(2+F/L)). The lower bound applies to either side alone.",
     "page": 145,
     "source": "Theorem 11.28"
+  },
+  {
+    "id": "precision-in-the-constrained-parabolic-realization",
+    "title": "Precision in the constrained parabolic realization",
+    "statement": "For the exact depth-k binary table with centers and radii constrained by (11.19), the optimal binary logarithm of horizontal spread is k²/3 + Θ(k log k). Requiring equal horizontal block diameters at each height fixes the second coefficient at 2/3 in the limit.",
+    "page": 147,
+    "source": "Theorem 11.32"
+  },
+  {
+    "id": "a-dyadic-cost-bound-at-sign-rank-five",
+    "title": "A dyadic cost bound at sign rank five",
+    "statement": "For the weighted depth-d label tests of (12.1) with interval restrictions, any rank-five subfamily has the sum of kτ(k) over dyadic k growing as o(Wd²), where W is total weight. With unit weights and logarithmic depth, only o(ln N) scales can have cost at least a fixed multiple of (N/k) ln N.",
+    "page": 149,
+    "source": "Theorem 12.3",
+    "group": "Multiple scales and polytope facets"
   },
   {
     "id": "sign-rank-at-depth-eight",
     "title": "Sign rank at depth eight",
     "statement": "The full test family at depth eight needs sign rank at least six. A quantitative extension bounds the scales that can share a five-dimensional row representation.",
     "page": 150,
-    "source": "Corollary 12.5",
-    "group": "Multiple scales and polytope facets"
+    "source": "Corollary 12.5"
   },
   {
     "id": "one-sample-across-a-polynomial-threshold-window",
     "title": "One sample across a polynomial threshold window",
-    "statement": "A rational eight-dimensional sample of N sites requires Ω((N/k) log N) hits for every integer k from N^(1/3) through N^(2/3) simultaneously, for all sufficiently large N.",
+    "statement": "One sample of N distinct rational sites in eight dimensions needs Ω((N/k) ln N) strong hits for the listed ball traces at every integer N^(1/3) ≤ k ≤ N^(2/3) simultaneously, for all sufficiently large N. Together the lists have sign rank at most ten.",
     "page": 155,
     "source": "Theorem 12.23"
+  },
+  {
+    "id": "an-exact-rank-five-approximation-barrier-for-strip-powers",
+    "title": "An exact rank-five approximation barrier for strip powers",
+    "statement": "For the specified six planar sites and nine strips of any common width in (0,1], the best entrywise maximum error of a real rank-at-most-five approximation to the exterior power matrix is exactly 1/4. The result concerns numerical agreement, a stronger requirement than reproducing signs.",
+    "page": 156,
+    "source": "Theorem 12.25"
   },
   {
     "id": "a-restricted-obstruction-in-three-dimensions",
@@ -286,6 +489,20 @@
     "source": "Theorem 12.28"
   },
   {
+    "id": "disk-prefixes-in-a-random-order-after-deletions",
+    "title": "Disk prefixes in a random order after deletions",
+    "statement": "Order n planar labels uniformly and retain any M after seeing the order. With high probability the strong cost for disk prefixes is O((M/k) min(k, 1+ln(M/k), 1+ln(n/M))) simultaneously for all survivor sets and thresholds. For each prescribed triple a matching lower example exists.",
+    "page": 161,
+    "source": "Theorem 12.33"
+  },
+  {
+    "id": "two-priorities-on-rooted-paths",
+    "title": "Two priorities on rooted paths",
+    "statement": "For labels on root-to-vertex paths filtered by two upper priority thresholds, the sum of kτ(k) over dyadic k is O(N ln²(2N)/ln ln(4N)). This also handles intervals meeting or containing a given window along the path.",
+    "page": 162,
+    "source": "Theorem 12.35"
+  },
+  {
     "id": "families-of-rectangles-for-many-thresholds",
     "title": "Families of rectangles for many thresholds",
     "statement": "Attaining a fixed fraction strictly between zero and one of the optimum for covering deep points by input rectangles needs and admits Θ(log N) families on the full threshold range and on fixed polynomial windows.",
@@ -293,9 +510,23 @@
     "source": "Theorem 12.39"
   },
   {
+    "id": "ball-traces-on-exponentially-spaced-lifts",
+    "title": "Ball traces on exponentially spaced lifts",
+    "statement": "Lifting the i-th planar site aᵢ to Bⁱ(1,aᵢ) for sufficiently large B realizes each halfplane restricted to an index interval as a ball trace. Every ball trace is a union of at most 21 such windows, yielding the sharp worst order (N/k) log log(4N/k) at a prescribed vanishing density.",
+    "page": 163,
+    "source": "Theorem 12.38"
+  },
+  {
+    "id": "average-hitting-cost-for-bounded-degree-separable-tests",
+    "title": "Average hitting cost for bounded-degree separable tests",
+    "statement": "For tests P₁(X)+P₂(Y) < 0 of fixed degree with log coordinate spreads at most a fixed power of N, the mean cost over all integer thresholds is O((ln N)²/(ln ln N)^(1/64)). This includes axis-parallel ellipses and balls on a fixed polynomial cylinder, with repeated sites allowed.",
+    "page": 167,
+    "source": "Theorem 12.41"
+  },
+  {
     "id": "facets-of-inscribed-four-polytopes",
     "title": "Facets of inscribed four-polytopes",
-    "statement": "Inscribed simplicial four-polytopes can require a fraction tending to one of their vertices to meet every facet. The construction uses general-position three-dimensional integer sites of logarithmic coordinate length.",
+    "statement": "Inscribed simplicial four-polytopes can require a fraction tending to one of their vertices to hit all facets. In particular the supremum is one for simplicial three-spheres as well. The construction uses general-position integer sites in three dimensions with O(log n) bits per coordinate.",
     "page": 173,
     "source": "Theorem 13.2"
   },
@@ -338,9 +569,16 @@
   {
     "id": "directed-navigation-in-the-hyperbolic-plane",
     "title": "Directed navigation in the hyperbolic plane",
-    "statement": "The minimum-edge directed strict navigation problem in the hyperbolic plane admits an exact polynomial algorithm. The single-source gap there is two.",
+    "statement": "Minimum-edge directed strict navigation on n hyperbolic plane sites can be solved in O(n^(7/3)) time up to logarithmic factors. The single-source LP gap is exactly two despite examples requiring a linear number of neighbours.",
     "page": 185,
     "source": "Theorem 15.6"
+  },
+  {
+    "id": "a-rational-moment-construction-with-exact-lp-values",
+    "title": "A rational moment construction with exact LP values",
+    "statement": "In dimension 2r, rational sites with strict comparisons attain integral optimum r+1 and fractional optimum (m+1)/(m−r+1) for every m ≥ 2r. The paper also evaluates the strengthened relaxations for the indicated parameter ranges.",
+    "page": 185,
+    "source": "Theorem 15.7"
   },
   {
     "id": "encoding-halfspace-incidence-in-a-hyperbolic-point-set",
@@ -371,6 +609,13 @@
     "source": "Theorem 16.1"
   },
   {
+    "id": "linear-precision-in-the-dimension",
+    "title": "Linear precision in the dimension",
+    "statement": "For any fixed relative loss, integer sites using O(d) bits per coordinate suffice to approach the high-dimensional budget-sensitive navigation bound when the site count is unrestricted.",
+    "page": 207,
+    "source": "Corollary 16.2"
+  },
+  {
     "id": "segment-depth-and-the-three-hit-case",
     "title": "Segment depth and the three-hit case",
     "statement": "A pair has segment depth at least 3841/50000 in the stated three-dimensional setting. This bounds the integral-to-fractional ratio by 2.76954 for open halfspace systems with integer optimum three.",
@@ -386,16 +631,30 @@
   },
   {
     "id": "optimisation-versus-budget-refutation",
-    "title": "Optimisation versus budget refutation",
-    "statement": "For single-source Euclidean navigation in fixed dimension at least two, exact unit-cost optimisation has worst sum-of-squares degree Θ(√n). Adding an explicit infeasible budget K permits refutation at level K + 1.",
+    "title": "Degree for exact optimisation",
+    "statement": "Without a separate budget constraint, exact unit-cost optimisation for single-source Euclidean navigation has worst sum-of-squares degree Θ(√n) in every fixed dimension at least two. The general upper bound for a unit-cost cover with integral optimum k is O(√(nk)).",
     "page": 227,
     "source": "§18.1",
     "group": "Optimisation and complexity"
   },
   {
+    "id": "adding-an-explicit-budget-to-the-cover-system",
+    "title": "Adding an explicit budget to the cover system",
+    "statement": "A budget K below the integral optimum admits refutation at level K+1. With an explicit feasible integer budget B, level B+2 recovers the exact objective by concentrating the moments on covers of size at most B.",
+    "page": 230,
+    "source": "§18.4"
+  },
+  {
     "id": "set-cover-embedded-in-integer-coordinates",
     "title": "Set cover embedded in integer coordinates",
     "statement": "A deterministic moment-curve and bipolar-code embedding uses dimension twice the smaller of maximum frequency and maximum set size, plus O(log N), to realise the covering instances.",
+    "page": 233,
+    "source": "Theorem 19.1"
+  },
+  {
+    "id": "fixed-factor-hardness-in-logarithmic-dimension",
+    "title": "Fixed-factor hardness in logarithmic dimension",
+    "statement": "For one universal dimension constant, approximating minimum directed navigation within any fixed factor at least one is strongly NP-hard in that constant times log N dimensions, even on polynomially bounded integer coordinates.",
     "page": 233,
     "source": "Theorem 19.1"
   },
@@ -419,6 +678,13 @@
     "statement": "Deciding whether K edges suffice is strongly NP-complete with ties allowed. For a connected planar cubic graph on n vertices the reduction gives integer optimum B₀ − α(G) and fractional optimum B₀ − n/2.",
     "page": 237,
     "source": "Theorem 19.5"
+  },
+  {
+    "id": "where-the-semidefinite-relaxation-closes-the-gap",
+    "title": "Where the semidefinite relaxation closes the gap",
+    "statement": "For the complete k-uniform vertex-cover system, the first positive-semidefinite moment constraint added to SA2 closes the gap at k = 2. For fixed k ≥ 3 the integral-to-relaxation ratio tends to k−1 with growing order.",
+    "page": 237,
+    "source": "Theorem 19.4"
   },
   {
     "id": "one-approximation-for-both-planar-geometries",
@@ -463,12 +729,26 @@
     "source": "Theorem 19.15"
   },
   {
+    "id": "exponential-row-requirements-in-a-graph-reduction",
+    "title": "Exponential row requirements in a graph reduction",
+    "statement": "An infinite family of satisfiable three-literal formulas forces at least 2^(M/19200) rows in the specified independent-set reduction with M clauses, for every maximal independent set and every balanced partition of it. The certificate matrix contains an identity submatrix of that size.",
+    "page": 255,
+    "source": "Theorem 19.16"
+  },
+  {
     "id": "a-separate-gap-for-parity-violations",
     "title": "A separate gap for parity violations",
     "statement": "At every fixed Berge girth requirement at least four, distinguishing two constant fractions of violated homogeneous parity checks is NP-hard on simple 3-uniform 3-regular systems under a prescribed linear lower bound on assignment weight.",
     "page": 262,
     "source": "Appendix A, Theorem A.1",
     "group": "Appendices and verification"
+  },
+  {
+    "id": "parity-cuts-do-not-remove-a-central-region",
+    "title": "Parity cuts do not remove a central region",
+    "statement": "Under the local row-expansion hypothesis, a central box with all vertex variables fixed at one half survives the stated rounds of split closure, even with every odd-dependency cut and unrestricted integer splits on both variable sets.",
+    "page": 266,
+    "source": "Appendix A, Theorem A.2"
   },
   {
     "id": "a-finite-integer-ellipse-certificate",

@@ -2,7 +2,7 @@
   {
     "id": "three-navigation-lps-share-one-sharp-gap",
     "title": "Three navigation LPs share one sharp gap",
-    "statement": "As d and N grow, the worst integrality gap is asymptotic to min(log N, (d/2) log κ(d)), where κ is the kissing number. This holds for one source, all directed edges and all undirected edges.",
+    "statement": "As d and N grow, the worst integrality gap is asymptotic to min(ln N, (d/2) ln κ(d)), where κ is the kissing number. This holds for one source, all directed edges and all undirected edges.",
     "page": 2,
     "source": "Theorem 1"
   },
@@ -16,7 +16,7 @@
   {
     "id": "a-fractional-budget-cuts-off-the-gap",
     "title": "A fractional budget cuts off the gap",
-    "statement": "Bounding a designated source’s fractional optimum by w introduces a third term (d/2) log w in the minimum as d, N and w all grow.",
+    "statement": "Bounding the designated source’s fractional optimum by w adds (d/2) ln w to the terms in the minimum as d, N and w grow. The lower bound retains the logarithmic coordinate precision.",
     "page": 2,
     "source": "Theorem 2"
   },
@@ -26,6 +26,13 @@
     "statement": "Seven planar sites with no ties from a common source have integral local optima but undirected optimum eight against fractional cost 15/2. The shared-edge gap is 16/15.",
     "page": 3,
     "source": "§1"
+  },
+  {
+    "id": "algorithmic-rounding-for-the-three-lps",
+    "title": "Algorithmic rounding for the three LPs",
+    "statement": "For d ≥ 4 and rational data, an expected polynomial-time algorithm attains the geometric repair bound and the site-count bound simultaneously for the specified-source, directed and undirected relaxations.",
+    "page": 5,
+    "source": "Proposition 3"
   },
   {
     "id": "rounding-a-shared-edge-only-once",

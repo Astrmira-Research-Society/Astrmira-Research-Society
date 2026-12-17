@@ -2,9 +2,37 @@
   {
     "id": "sequential-design-at-a-fixed-observation-budget",
     "title": "Sequential design at a fixed observation budget",
-    "statement": "In the uncapped model the best adaptive and precommitted designs have the same worst-case width. The reduction gives a convex optimisation over survival coordinates.",
+    "statement": "In the uncapped model, adaptive and precommitted observation times give the same minimax diameter at every finite budget. Optimising the inner schedule first reduces the remaining problem to convex minimisation in one scalar.",
     "page": 9,
     "source": "Theorem 3.1"
+  },
+  {
+    "id": "two-boundary-cases-for-observation-precision",
+    "title": "Two boundary cases for observation precision",
+    "statement": "With exact observations and n interior readings, equal gaps in survival coordinates give diameter (1−a)/(n+1). At normalised error k ≥ 1, even adaptive observations leave the endpoint-only worst diameter 1−a.",
+    "page": 10,
+    "source": "Theorem 3.1 (cont.)"
+  },
+  {
+    "id": "from-survival-coordinates-to-physical-observation-times",
+    "title": "From survival coordinates to physical observation times",
+    "statement": "For known nonnegative integrable loss with positive total loss, exact endpoints and uncapped production, chronological readings with rectangular errors attain the same minimax diameter with fixed or adaptive scheduling. The result allows intervals of zero loss.",
+    "page": 11,
+    "source": "Theorem 3.3"
+  },
+  {
+    "id": "scheduling-before-the-endpoint-arrives",
+    "title": "Scheduling before the endpoint arrives",
+    "statement": "With a known upper bound on terminal transformed mass and exact endpoint information supplied only after sampling, the optimal design for the largest mass is minimax across the whole allowed interval.",
+    "page": 13,
+    "source": "Corollary 3.4"
+  },
+  {
+    "id": "two-error-sources-still-give-a-convex-design",
+    "title": "Two error sources still give a convex design",
+    "statement": "With uncertain interior and terminal readings the adaptive and fixed infima coincide with a two-variable convex minimum. Strictly chronological schedules approach the value and the minimax absolute error equals half the diameter.",
+    "page": 13,
+    "source": "Theorem 3.5"
   },
   {
     "id": "window-observations-and-attainable-totals",
@@ -12,6 +40,20 @@
     "statement": "An endpoint model gives a finite compatible-pair programme. With noiseless observations, connectivity after including terminal information determines uniform identification of cell masses.",
     "page": 18,
     "source": "Theorems 5.1 and 5.4, pp. 18–20"
+  },
+  {
+    "id": "pooling-across-blind-gaps",
+    "title": "Pooling across blind gaps",
+    "statement": "Without a rate cap, all unobserved intervals left by disjoint noiseless windows share one remaining mass. The sharp conditional width charges that mass the entire survival oscillation across the blind set.",
+    "page": 19,
+    "source": "Proposition 5.3"
+  },
+  {
+    "id": "an-exact-graph-test-for-window-identification",
+    "title": "An exact graph test for window identification",
+    "statement": "Given positive terminal mass M and noiseless windows, every feasible transcript identifies all cell masses exactly if and only if the graph of window endpoints including the horizon edge is connected. The connected worst diameter is M times the largest cell survival drop. Adding prefixes at disjoint pulse ends ensures connectivity.",
+    "page": 20,
+    "source": "Theorem 5.4"
   },
   {
     "id": "observing-the-whole-horizon-can-leave-ambiguity",
@@ -26,6 +68,13 @@
     "statement": "The dual of the uncapped window problem attains its minimum. The resulting affine estimator achieves half the compatible diameter as worst-case error, matching the best possible nonlinear estimator.",
     "page": 22,
     "source": "Theorem 6.1"
+  },
+  {
+    "id": "an-attained-finite-problem-for-capped-windows",
+    "title": "An attained finite problem for capped windows",
+    "statement": "Cellwise rearrangement and a stop-loss dual give attained extremal allocations under the production cap. The compatible-pair problem reduces to concave maximisation over finitely many cell masses.",
+    "page": 24,
+    "source": "Theorem 7.1"
   },
   {
     "id": "exact-identification-at-an-interior-mass",
@@ -56,11 +105,39 @@
     "source": "Theorem 8.2"
   },
   {
+    "id": "a-second-pulse-can-widen-the-feasible-range",
+    "title": "A second pulse can widen the feasible range",
+    "statement": "For reciprocal survival, unit cap, transformed mass 3/4 and duty cycle 2/3, changing from one pulse to two raises the worst diameter from about 0.089702 to 0.090923. The two schedules are not nested.",
+    "page": 31,
+    "source": "Proposition 8.3 (cont.)"
+  },
+  {
+    "id": "recovery-from-the-complete-path",
+    "title": "Recovery from the complete path",
+    "statement": "With integrable production caps and loss bounds, almost-everywhere comparisons decide whether a nonnegative absolutely continuous path is feasible. Integrating the extreme loss fluxes gives the interval recovered in the limit of nested dense observations.",
+    "page": 35,
+    "source": "Proposition 9.2"
+  },
+  {
     "id": "stitching-cells-under-uncertain-loss",
     "title": "Stitching cells under uncertain loss",
     "statement": "Reachable wedges and production envelopes reduce independent rectangular decay bands to finite convex optimisation.",
     "page": 36,
     "source": "Theorem 9.4"
+  },
+  {
+    "id": "constant-decay-within-each-cell",
+    "title": "Constant decay within each cell",
+    "statement": "One constant decay rate and one interval of full-cap production reproduce any feasible single-cell endpoints and total. Requiring the same decay rate on every cell can strictly shrink the attainable set.",
+    "page": 37,
+    "source": "Proposition 9.5"
+  },
+  {
+    "id": "linear-sweeps-at-fixed-decay",
+    "title": "Linear sweeps at fixed decay",
+    "statement": "For a feasible parameter, two forward sweeps from opposite endpoints of the feasible initial-state interval recover both sharp total-production bounds. The full interval is attained, with O(m) algebraic stages given the kernels and inverse evaluations for m cells.",
+    "page": 40,
+    "source": "Proposition 10.2 (cont.)"
   },
   {
     "id": "recovering-a-whole-parameter-sweep",
@@ -70,9 +147,16 @@
     "source": "Theorem 10.5"
   },
   {
+    "id": "two-isolated-outcomes-from-a-continuous-family",
+    "title": "Two isolated outcomes from a continuous family",
+    "statement": "When the pointwise order reverses on one of six cells, the admissible parameters can reduce to ln 2 and 3 ln 2. The only production totals in the example are 17.625 and 18.09375.",
+    "page": 43,
+    "source": "Proposition 10.6 (cont.)"
+  },
+  {
     "id": "exact-classification-for-proportional-decay",
     "title": "Exact classification for proportional decay",
-    "statement": "Rational proportional inputs allow a decision between an empty set, one value and a nontrivial interval, together with certified endpoint approximations.",
+    "statement": "Exact arithmetic classifies the feasible parameter set of a rational proportional decay family as empty, a singleton or a nondegenerate interval. For feasible inputs the procedure certifies rational enclosures for the production endpoints.",
     "page": 45,
     "source": "Theorem 11.2"
   },
@@ -82,6 +166,20 @@
     "statement": "With a closed convex set of coupled cumulative losses and every knot state known exactly, the attainable total is empty or a single compact interval. The underlying joint feasible set can still be nonconvex.",
     "page": 48,
     "source": "Proposition 12.3"
+  },
+  {
+    "id": "eliminating-independent-cell-calibrations",
+    "title": "Eliminating independent cell calibrations",
+    "statement": "With independent cumulative-loss intervals and a closed convex knot-observation set with bounded initial state, opposite interval endpoints give the exact lower and upper cell constraints. The feasible state-production set is compact and convex, so any nonempty total range is an attained interval.",
+    "page": 48,
+    "source": "Theorem 12.2"
+  },
+  {
+    "id": "what-changes-when-a-calibration-interval-is-subdivided",
+    "title": "What changes when a calibration interval is subdivided",
+    "statement": "Adding an interior observation to a calibrated cell leaves a constraint on the sum of the two refined losses. Treating them as two independent intervals changes the feasible set.",
+    "page": 49,
+    "source": "Remark 12.4"
   },
   {
     "id": "a-disconnected-calibrated-set",
@@ -99,8 +197,8 @@
   },
   {
     "id": "hardness-under-rational-calibration",
-    "title": "Hardness under rational calibration",
-    "statement": "The calibrated decision problem is weakly NP-complete even with independent rational knot boxes and strictly positive caps. The final appendix verifies the reduction element by element.",
+    "title": "Hardness of membership under rational calibration",
+    "statement": "On the paper’s rational six-cell-per-item templates with positive caps and independent knot boxes, designated grid membership is weakly NP-complete. Exact production membership in a general rational class containing these instances is NP-hard.",
     "page": 54,
     "source": "Theorem 13.2"
   },

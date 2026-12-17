@@ -21,9 +21,16 @@
     "source": "Fig. 5"
   },
   {
+    "id": "selecting-a-destination-filter-after-graph-expansion",
+    "title": "Selecting a destination filter after graph expansion",
+    "statement": "Across the tested seed counts and out-degree skew conditions, the Cascades planner’s automatically selected destination filter ran within 0.7% of the best forced operator.",
+    "page": 9,
+    "source": "Fig. 5(b)"
+  },
+  {
     "id": "reranking-under-a-memory-cap",
     "title": "Reranking under a memory cap",
-    "statement": "The INT4 SSD configuration reached 94.1% recall with a wider reranking pass. The additional reads matter when comparing its latency with the INT8 path.",
+    "statement": "With four times the reranking pool, the INT4 SSD path reached 94.1% recall, below the 95% target. Its steady P95 latency rose from 9.89 ms under a 384 MiB cap to 96.16 ms at 256 MiB, where read I/O reached 3,250.2 MiB.",
     "page": 10,
     "source": "Table 3"
   },
@@ -42,9 +49,30 @@
     "source": "Table 4"
   },
   {
+    "id": "search-under-a-hard-memory-ceiling",
+    "title": "Search under a hard memory ceiling",
+    "statement": "On Cohere-100K with zero swap and a 384 MiB cap, INT8 SSD gave steady P95 latency of 11.65 ms at 92.9% recall. PostgreSQL with pgvector gave 123.29 ms at 93.7% recall. DuckDB with VSS ran out of memory.",
+    "page": 10,
+    "source": "Table 3"
+  },
+  {
+    "id": "isolating-the-writer-under-a-mixed-load",
+    "title": "Isolating the writer under a mixed load",
+    "statement": "Across 50 stores at 1,280 MiB, moving the Python writer to a separate process cut read-write P95 latency from 11.560 to 0.164 ms. Native same-process Rust reached 0.092 ms under the same cap.",
+    "page": 10,
+    "source": "Table 4"
+  },
+  {
     "id": "graph-expansion-on-longmemeval-s",
-    "title": "Graph expansion on LongMemEval-S",
-    "statement": "Expanded edges recovered 65 of 72 targets, compared with 50 for M4 and 62 for the recency baseline. The difference from recency was statistically unresolved.",
+    "title": "Ordering updated evidence on LongMemEval-S",
+    "statement": "Both seed-only edge reranking and expansion ranked the latest session ahead of superseded ones on 65 of 72 update queries, versus 50 for M4 and 62 for near-tie time ordering. The three-query gain over time ordering had p = 0.375.",
+    "page": 11,
+    "source": "§6.6"
+  },
+  {
+    "id": "what-expansion-added-beyond-reranking",
+    "title": "What expansion added beyond reranking",
+    "statement": "Expansion substituted 87 out-of-seed nodes across 48 of 72 queries. Seed-only and expanded runs nevertheless had identical turn-level ordering outcomes on all 70 annotated queries, with 59 successes each.",
     "page": 11,
     "source": "§6.6"
   }

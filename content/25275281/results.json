@@ -26,5 +26,12 @@
     "statement": "Normalised self-information obeys a large-deviation principle at speed log n. Its rate is one at zero and vanishes at one half, with polynomial probability estimates on both sides of the typical value.",
     "page": 6,
     "source": "Corollary 7.1"
+  },
+  {
+    "id": "drawing-a-very-unlikely-permutation-order",
+    "title": "Drawing a very unlikely permutation order",
+    "statement": "The probability that a uniformly drawn permutation has an order whose individual probability is at most exp(−(ln n)²) is n^(e−3+o(1)). Evaluating the self-information rate function at one gives the exponent 3−e for this tail.",
+    "page": 7,
+    "source": "§7, example after Corollary 7.1"
   }
 ]

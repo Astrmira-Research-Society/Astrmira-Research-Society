@@ -2,7 +2,7 @@
   {
     "id": "equivalent-covering-numbers-with-different-packing-dimensions",
     "title": "Equivalent covering numbers with different packing dimensions",
-    "statement": "Two rational planar affine contractions with disjoint images on the attractor give a Cantor family of parallel slices whose covering-number ratios tend uniformly to one. Their packing dimensions take both zero and the same positive upper box dimension β.",
+    "statement": "Two rational planar contractions with disjoint attractor pieces and arbitrarily small attractor upper box dimension give a Cantor family of parallel slices. Their covering-number ratios tend uniformly to one, yet the family includes slices of packing dimension zero and slices attaining the common positive upper box dimension β.",
     "page": 2,
     "source": "Theorem 1.1"
   },
@@ -23,9 +23,9 @@
   {
     "id": "prescribing-dimensions-from-dyadic-data",
     "title": "Prescribing dimensions from dyadic data",
-    "statement": "For a computable dyadic sequence in [0,1], a computably compact rational slice realises twice β times its lower and upper limits as Hausdorff and packing dimensions respectively.",
-    "page": 8,
-    "source": "§3"
+    "statement": "From any computable dyadic sequence in [0,1] one obtains a rational parameter and a computably compact Cantor slice. Its Hausdorff and lower box dimensions equal 2β times the liminf. Its packing and upper box dimensions equal 2β times the limsup.",
+    "page": 2,
+    "source": "Theorem 1.2(iii)"
   },
   {
     "id": "different-complexity-for-hausdorff-and-packing-tests",

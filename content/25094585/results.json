@@ -35,18 +35,39 @@
     "source": "Theorem 17"
   },
   {
+    "id": "subcubic-equivalence-with-shortest-paths",
+    "title": "Subcubic equivalence with shortest paths",
+    "statement": "For polynomially bounded integer data, the minimax value, a minimising rectangle and a linear certificate are each equivalent to weighted directed all-pairs shortest paths under subcubic reductions. Value hardness needs only one uncertain face.",
+    "page": 11,
+    "source": "Corollary 16"
+  },
+  {
+    "id": "the-cost-of-membership-only-access",
+    "title": "The cost of membership-only access",
+    "statement": "Even given one admissible rectangle, a deterministic algorithm computing only the minimax value must query every other rectangle on the singleton input. A randomised algorithm with worst-case error δ < 1/2 needs at least a fraction 1−2δ of those queries in expectation.",
+    "page": 11,
+    "source": "Proposition 18"
+  },
+  {
     "id": "a-constant-time-regret-index",
     "title": "A constant-time regret index",
-    "statement": "Quadratic word space suffices for constant-time individual regret queries and is optimal in the polynomial-integer word model. The full map streams in quartic time and quadratic space.",
+    "statement": "After quartic preprocessing, quadratic word space suffices for constant-time regret queries. Matching space is necessary for a standalone exact encoding on logarithmic-bit words, even with zero radii. The lower bound excludes indexes that retain access to the original input.",
     "page": 12,
-    "source": "Theorem 19"
+    "source": "Theorem 19 and Proposition 20"
+  },
+  {
+    "id": "an-algorithm-for-independent-cell-intervals",
+    "title": "An algorithm for independent cell intervals",
+    "statement": "For fixed dimension d ≥ 1 and arbitrary forbidden cells with a feasible box, the value, a minimising box and one worst competitor take O(n^(2d−1) log(n+1)) time and O(n^(2d−1)) space.",
+    "page": 12,
+    "source": "Theorem 21"
   },
   {
     "id": "a-separate-reduction-for-interval-cell-weights",
     "title": "A separate reduction for interval cell weights",
-    "statement": "In dimension d, a unit-radius cell-interval instance on a grid two cells wider encodes signed maximum subarray. The value or a minimiser paired with a worst competitor recovers the answer.",
+    "statement": "For fixed d ≥ 2, a unit-radius cell-interval instance on a grid two cells wider encodes signed maximum subarray. The minimax value or a minimiser paired with a worst competitor recovers the answer. The reduction needs O(n^(d)) time.",
     "page": 13,
-    "source": "§6"
+    "source": "Proposition 22"
   },
   {
     "id": "why-the-shape-matters",
@@ -58,23 +79,16 @@
   {
     "id": "a-universal-pair-for-approximate-regret",
     "title": "A universal pair for approximate regret",
-    "statement": "For finite families scored by incidence vectors, two competitors suffice simultaneously to recover between one half and all of every candidate’s regret.",
+    "statement": "For a finite incidence-vector family under the paper’s uncertainty model, two competitors recover between one half and all of every candidate’s regret. The factor two is sharp even for the 3 × 3 rectangle grid with unit radii.",
     "page": 21,
     "source": "Appendix B, Proposition 24"
   },
   {
-    "id": "subcubic-equivalence-with-shortest-paths",
-    "title": "Subcubic equivalence with shortest paths",
-    "statement": "The minimax value, a minimising rectangle and a linear certificate are each equivalent to all-pairs shortest paths under subcubic reductions. Hardness for the value already holds with a single uncertain face.",
-    "page": 22,
-    "source": "Appendix C"
-  },
-  {
-    "id": "the-cost-of-membership-only-access",
-    "title": "The cost of membership-only access",
-    "statement": "For general families specified by membership queries the full-map method uses order n⁴ queries, matching the worst-case query requirement.",
+    "id": "a-zero-regret-decision-already-encodes-maximum-subarray",
+    "title": "A zero-regret decision already encodes maximum subarray",
+    "statement": "With all face radii equal to one, a quadratic-time construction maps a maximum-subarray threshold test to a minimax value of zero or 8n. A truly subcubic multiplicative approximation on these instances would give truly subcubic weighted directed all-pairs shortest paths.",
     "page": 24,
-    "source": "Appendix D"
+    "source": "Appendix C, Proposition 27"
   },
   {
     "id": "explicit-lists-of-candidates-and-competitors",

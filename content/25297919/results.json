@@ -16,9 +16,9 @@
   {
     "id": "the-sharp-regular-exponent",
     "title": "The sharp regular exponent",
-    "statement": "For loopless d-regular multigraphs with d ≥ 3 and distinguishable edge copies, the worst-case survival exponent has leading coefficient (d−2)/(2d) on the k²/n scale when log n = o(k) and k = o(n).",
-    "page": 6,
-    "source": "Part II"
+    "statement": "For loopless d-regular multigraphs with d ≥ 3 and distinguishable edge copies, the negative log survival probability is at least ((d−2)/(2d) − o(1))k²/n uniformly for log n = o(k) and k = o(n). Only reversal of the last edge copy is forbidden.",
+    "page": 1,
+    "source": "Theorem 2"
   },
   {
     "id": "sharpness-on-simple-bipartite-graphs",

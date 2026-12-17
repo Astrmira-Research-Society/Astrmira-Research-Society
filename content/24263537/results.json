@@ -7,6 +7,27 @@
     "source": "Theorem 2.3"
   },
   {
+    "id": "exact-low-rank-updates-from-projected-statistics",
+    "title": "Exact low-rank updates from projected statistics",
+    "statement": "For admissible symmetric precision changes in a fixed k-dimensional subspace, two projected covariance matrices and a projected mean suffice to evaluate the exact marginal log-likelihood change with O(k³) work per candidate.",
+    "page": 7,
+    "source": "Proposition 2.2"
+  },
+  {
+    "id": "a-reciprocal-lower-bound-with-exact-cancellation",
+    "title": "A reciprocal lower bound with exact cancellation",
+    "statement": "The concave componentwise minorizer equals the gradient prediction minus a nonnegative weighted sum of squared precision changes divided by candidate precisions. It matches the anchor gradient and vanishes identically in the uninformative limit.",
+    "page": 9,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "what-is-lost-by-separating-shared-parameters",
+    "title": "What is lost by separating shared parameters",
+    "statement": "For nonnegative affine precision sharing at a positive anchor, Jensen’s inequality gives a parameter-separable reciprocal lower bound dominated everywhere by the coupled component bound. Both agree in value and first derivative at the anchor.",
+    "page": 10,
+    "source": "Theorem 2.5"
+  },
+  {
     "id": "boundary-lock-out-in-separated-updates",
     "title": "Boundary lock-out in separated updates",
     "statement": "A separated minoriser can permanently exclude activation of a parameter initially at zero even when the coupled precision design permits a profitable move.",
@@ -16,7 +37,7 @@
   {
     "id": "identical-hessians-can-reverse-finite-decisions",
     "title": "Identical Hessians can reverse finite decisions",
-    "statement": "Two rational four-dimensional Gaussian models agree at the anchor in value, gradient, evidence Hessian and surrogate Hessian. Both the true evidence and the coupled surrogate rank finite positive steps in opposite orders across the models.",
+    "statement": "Two rational four-dimensional Gaussian models agree at the anchor in value, gradient, evidence Hessian and surrogate Hessian. Their evidence and surrogate rankings of two finite actions both reverse. No randomised choice based only on this information beats one-half success in the worse model.",
     "page": 12,
     "source": "Theorem 3.2"
   },
@@ -30,9 +51,9 @@
   {
     "id": "third-order-accuracy-over-a-large-action-range",
     "title": "Third-order accuracy over a large action range",
-    "statement": "Under factor-two scalar remainder control, matching the surrogate through third order can still recover only order 1/T of optimal gain as the relative precision range T increases.",
-    "page": 15,
-    "source": "Theorem 4.1"
+    "statement": "Despite matching through third order and controlling the scalar remainder within a factor of two, an approximate surrogate can capture only order 1/T of the optimal coupled surrogate gain. The matching lower guarantee is 1/(1+T) on convex domains with relative precision bounded by T.",
+    "page": 16,
+    "source": "Theorem 4.1 (cont.)"
   },
   {
     "id": "a-loss-in-actual-gaussian-evidence",
@@ -56,6 +77,20 @@
     "source": "Table 2"
   },
   {
+    "id": "a-dual-upper-bound-for-rounded-updates",
+    "title": "A dual upper bound for rounded updates",
+    "statement": "The floor-dual construction bounds the coupled surrogate over integer-rounded designs without enumerating rounding residues. The certificate is independent of the optimisation routine.",
+    "page": 21,
+    "source": "Proposition 5.1"
+  },
+  {
+    "id": "reusing-past-responses-in-a-lower-bound",
+    "title": "Reusing past responses in a lower bound",
+    "statement": "Restricting the response minimisation to the span of feasible past differences yields a nonnegative Schur-complement improvement. On the stated trust region the relaxed quadratic needs no further full-system solves after projection.",
+    "page": 23,
+    "source": "Proposition 5.2 (cont.)"
+  },
+  {
     "id": "leaving-the-em-ascent-region",
     "title": "Leaving the EM ascent region",
     "statement": "In the California Housing 16-QP run with cancelled curvature and response history, eight of the 16 certified evidence-improving steps decreased the classical EM auxiliary objective.",
@@ -77,6 +112,13 @@
     "source": "Table 5"
   },
   {
+    "id": "predictive-density-and-squared-error-on-airfoil",
+    "title": "Predictive density and squared error on Airfoil",
+    "statement": "Across 32 unseen configurations the fitted graph models improved predictive density while row RMSE stayed near 3.71 dB. On the same split the tested continuous Gaussian process reached 2.0610 dB row RMSE and lower negative log predictive density.",
+    "page": 28,
+    "source": "§6.2"
+  },
+  {
     "id": "matching-derivatives-of-any-prescribed-order",
     "title": "Matching derivatives of any prescribed order",
     "statement": "For each finite positive order r the construction gives two coupled surrogates with identical partial derivatives through order r at the anchor. They rank the steps (2,1) and (1,2) in strictly opposite orders.",
@@ -86,7 +128,7 @@
   {
     "id": "verifiable-numerical-enclosures",
     "title": "Verifiable numerical enclosures",
-    "statement": "Given a rational positive-definite precision matrix, a certified spectral floor and a rational Cholesky candidate, residual tests give enclosures for log determinants, selected inverse entries and responses.",
+    "statement": "Given a rational positive-definite precision matrix, a certified spectral floor and a nonsingular triangular Cholesky candidate, residual checks enclose log determinants, selected inverse entries and responses. The determinant and Neumann bounds require the verified scaled defect norm to be below one.",
     "page": 33,
     "source": "Appendix C, Proposition C.1"
   }

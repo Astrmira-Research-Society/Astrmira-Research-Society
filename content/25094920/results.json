@@ -1,38 +1,52 @@
 [
   {
+    "id": "hardness-for-point-users-and-uncertain-cubes",
+    "title": "Hardness for point users and uncertain cubes",
+    "statement": "Four-dimensional uncertain-user selection is APX-hard with logarithmic-bit data even for point users with additive tolerance one half, and also for capped users whose possible features fill a cube.",
+    "page": 5,
+    "source": "Theorem 4"
+  },
+  {
     "id": "two-distinct-ways-to-relax-the-target",
     "title": "Two distinct ways to relax the target",
-    "statement": "For the small-tolerance construction, hardness persists at a relaxation approaching two from below. A separate fixed-budget construction makes distinguishing ε from more than 2.606ε NP-hard even when both tolerances give the same minimum cardinality.",
-    "page": 7,
-    "source": "§3"
-  },
-  {
-    "id": "finite-witnesses-in-the-plane",
-    "title": "Finite witnesses in the plane",
-    "statement": "Each uncertain planar user reduces to at most m test points via O(m) linear programmes. The natural covering relaxation can still have an integrality gap of at least 2 − 2/m.",
-    "page": 8,
-    "source": "§4"
-  },
-  {
-    "id": "three-dimensional-approximation-schemes",
-    "title": "Three-dimensional approximation schemes",
-    "statement": "A finite reduction for uncertain users connects the problem to halfspace covering. Under the stated projection assumptions this gives a cardinality PTAS and a weighted quasi-polynomial approximation scheme.",
-    "page": 11,
-    "source": "§5"
-  },
-  {
-    "id": "how-many-utility-types-matter",
-    "title": "How many utility types matter",
-    "statement": "For maximum-utility regret in dimension three, a continuum of users induces Θ(m²) types in the worst case. Uncertain users can require Θ(m³).",
-    "page": 11,
-    "source": "§5"
+    "statement": "At exponentially small tolerance, a near-optimal cardinality guarantee stays hard as the allowed regret factor approaches two from below. With an exact size budget and inverse-polynomial tolerance, distinguishing ε from more than 2.606ε is NP-hard even when both thresholds give the same optimum cardinality.",
+    "page": 6,
+    "source": "Theorem 5 and Proposition 7, pp. 6–8"
   },
   {
     "id": "a-four-dimensional-approximation-barrier",
     "title": "A four-dimensional approximation barrier",
-    "statement": "Classical regret-minimising sets are APX-hard in four dimensions even with positive rational coordinates of polynomial magnitude and inverse-polynomial target tolerance. The reduction extends to higher fixed dimensions.",
-    "page": 17,
-    "source": "Appendix B"
+    "statement": "Minimum 1-regret sets over all nonnegative utilities are APX-hard in dimension four with tolerance Ω(m^(−12)) and positive rational coordinates of polynomially bounded numerator and denominator. The hardness extends to every fixed higher dimension.",
+    "page": 7,
+    "source": "Theorem 6 and Appendix B"
+  },
+  {
+    "id": "finite-witnesses-in-the-plane",
+    "title": "Finite witnesses in the plane",
+    "statement": "Each planar uncertain user reduces to at most m test points via O(m) linear programs. Weighted lower-halfplane covering then solves the instance, with a strongly polynomial reduction for capped users. The covering LP still has gap at least 2 − 2/m even for point users.",
+    "page": 10,
+    "source": "Theorem 11 and Proposition 12"
+  },
+  {
+    "id": "three-dimensional-approximation-schemes",
+    "title": "Three-dimensional approximation schemes",
+    "statement": "For fixed feature dimension and item span at most three, a finite type reduction and halfspace covering give a cardinality PTAS and a weighted quasi-polynomial scheme for uncertain users and for additive, ratio and top-k regret on a polytope.",
+    "page": 11,
+    "source": "Theorem 14"
+  },
+  {
+    "id": "how-many-utility-types-matter",
+    "title": "How many utility types matter",
+    "statement": "In dimension three the maximum number of realised types is Θ(m²) for additive or ratio regret on a polygon and Θ(m³) for uncertain users. Even one user can exhibit cubic complexity, although only O(m²) inclusion-minimal types are needed to test service.",
+    "page": 12,
+    "source": "Proposition 18"
+  },
+  {
+    "id": "hardness-survives-at-item-span-three",
+    "title": "Hardness survives at item span three",
+    "statement": "With a three-dimensional item span, exact minimization remains NP-hard for additive regret over a single polytope and for uncertain users reduced to points. The reduction passes through the known ratio-regret problem for nonnegative utilities.",
+    "page": 12,
+    "source": "Corollary 17"
   },
   {
     "id": "convexifying-a-finite-user-domain-forces-selections",
@@ -44,7 +58,7 @@
   {
     "id": "one-selection-serving-all-users",
     "title": "One selection serving all users",
-    "statement": "A single subset gives uniform additive approximation on the entire utility polytope. Its size depends on the dimension, tolerance and largest utility range of an item.",
+    "statement": "One subset approximates the upper utility envelope within additive ε throughout the utility polytope. For fixed feature dimension r and utility range bound, the exponent r/2 in the size dependence on 1/ε is optimal.",
     "page": 26,
     "source": "Proposition 20"
   },

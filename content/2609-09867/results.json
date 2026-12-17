@@ -2,9 +2,9 @@
   {
     "id": "composition-error-at-fixed-bitrate",
     "title": "Composition error at fixed bitrate",
-    "statement": "On two Llama GPTQ bases, joint option-KL residuals were 26 and 42 times the summed absolute midpoint pricing errors. Exact singleton prices still predicted negative KL for selected combinations.",
-    "page": 1,
-    "source": "Abstract"
+    "statement": "On the Llama 1B and activation-ordered 3B GPTQ bases, ARC option-KL composition residuals were 25.9 and 41.7 times the sums of absolute midpoint pricing errors. On 3B even the exact singleton sum of −1.3043 would drive a base KL of 0.3695 below zero.",
+    "page": 2,
+    "source": "Table 1, pp. 2–3"
   },
   {
     "id": "midpoint-error-for-a-finite-move",
@@ -14,16 +14,23 @@
     "source": "Proposition 1"
   },
   {
+    "id": "reconstruction-and-functional-effects-on-llama",
+    "title": "Reconstruction and functional effects on Llama",
+    "statement": "All 75 RTN-to-GPTQ transitions improved full-layer reconstruction, yet 10 increased held-out NLL and 35 worsened ARC option-KL. Across the wider 98-move bank, midpoint prices got 97 NLL signs and 96 ARC signs right on the fitting units.",
+    "page": 3,
+    "source": "§3, Table 2"
+  },
+  {
     "id": "context-reverses-individual-preferences",
     "title": "Context reverses individual preferences",
-    "statement": "Six of eight replacements on the stratified Qwen3 lattice reversed their ARC-KL effects across contexts with simultaneous intervals excluding zero. This rules out exact monotone additive representation there.",
+    "statement": "On the stratified Qwen3 lattice, six of eight moves reversed their ARC-KL effects and 14 of 28 pairs reversed order across contexts under simultaneous intervals. HellaSwag had four sign and eleven ordering reversals. Either type rules out an exact monotone function of an additive score.",
     "page": 4,
     "source": "§4.1"
   },
   {
     "id": "recovering-unseen-pareto-choices",
     "title": "Recovering unseen Pareto choices",
-    "statement": "A quadratic fit recovered 92% of the stratified large-subset front versus 52% for additive or affine fits. All three recovered 80% on the witness lattice.",
+    "statement": "Fitting the 93 states with at most three moves, a quadratic recovered 92% of the stratified Pareto front among 163 larger subsets, with no false predictions of joint improvement. Additive and affine fits recovered 52% each. All three recovered 80% on the witness lattice.",
     "page": 5,
     "source": "§4.2"
   },
@@ -35,11 +42,46 @@
     "source": "§5"
   },
   {
+    "id": "the-exact-cost-of-omitted-partners",
+    "title": "The exact cost of omitted partners",
+    "statement": "With constant Hessian on the lattice hull, singleton and pair coefficients determine the entire endpoint function. Proposal-midpoint pricing counts internal interactions exactly and adds half the interaction across the cut between selected and omitted moves.",
+    "page": 6,
+    "source": "Proposition 2"
+  },
+  {
+    "id": "price-drift-after-a-change-of-context",
+    "title": "Price drift after a change of context",
+    "statement": "After 16 edits on Llama-3.2-1B, the ARC midpoint price changed sign on 117 of 192 alternatives whose own projection stayed fixed. Across all 208 comparable alternatives, ARC prices reversed 121 times and NLL prices 25 times.",
+    "page": 8,
+    "source": "Figure 2"
+  },
+  {
     "id": "sequential-midpoint-pricing",
     "title": "Sequential midpoint pricing",
     "statement": "Summing prices at each executed segment’s own midpoint gives a pathwise error bound equal to the sum of the segmentwise cubic bounds.",
     "page": 12,
     "source": "Proposition 3"
+  },
+  {
+    "id": "limits-on-predictions-for-unmeasured-objectives",
+    "title": "Limits on predictions for unmeasured objectives",
+    "statement": "For any nonzero choice based only on declared responses, two response arrays can agree on every declared row and give opposite signs for an unconstrained extra objective. Its sign requires further information.",
+    "page": 12,
+    "source": "Appendix A.4"
+  },
+  {
+    "id": "isolated-prediction-on-the-97-move-qwen3-bank",
+    "title": "Isolated prediction on the 97-move Qwen3 bank",
+    "statement": "A two-forward central difference at each move’s midpoint predicted 96 of 97 signs and achieved Spearman correlation 0.9994. The current-state gradient got 68 signs right and the reconstruction proxy 54.",
+    "page": 16,
+    "source": "Appendix C, Table 8"
+  },
+  {
+    "id": "low-interaction-energy-and-pareto-recovery",
+    "title": "Low interaction energy and Pareto recovery",
+    "statement": "Across six Qwen3 lattice and objective combinations, terms of degree three or higher accounted for at most 2.85% of nonconstant Walsh energy. On the stratified lattice, four-fold Pareto recall rose from 36.7% for addition to 86.7% for a quadratic and 90.0% at rank four.",
+    "page": 20,
+    "source": "Appendix D, Table 13"
   },
   {
     "id": "front-coverage-after-refitting",
@@ -49,32 +91,74 @@
     "source": "Table 14"
   },
   {
+    "id": "testing-the-constant-curvature-prediction",
+    "title": "Testing the constant-curvature prediction",
+    "statement": "On both Qwen3 lattices, subtracting half the endpoint interaction across the cut left 0.991 to 1.916 times the original RMS common-center error across three objectives. The decomposition separates continuous response mismatch from higher-order endpoint effects.",
+    "page": 22,
+    "source": "Appendix D, Table 15"
+  },
+  {
     "id": "pricing-all-pairs-on-llama-3b",
     "title": "Pricing all pairs on Llama-3B",
-    "statement": "The base, eight singletons and 28 pairs determine predictions for 219 unqueried states without fitting. Better prediction left the two fronts nearly tied in quality at one standard error.",
+    "statement": "On the Llama-3.2-3B GPTQ lattice, the base, eight singletons and 28 pairs gave a quadratic without fitting. It recovered all six Pareto states among 219 unqueried combinations. Addition recovered five and incorrectly predicted joint improvement for one extra state.",
     "page": 23,
-    "source": "Appendix D"
+    "source": "Appendix D.1, Table 16"
   },
   {
     "id": "a-three-move-sign-reversal",
     "title": "A three-move sign reversal",
-    "statement": "On the 3B example, adding exact singleton effects predicts an ARC-KL change of −0.002242. Including pairs predicts +0.003262, agreeing in sign with the measured +0.003757.",
+    "statement": "On a three-move 3B state, exact singleton effects predict an ARC-KL change of −0.002242. Including pairs predicts +0.003262, close to the measured +0.003757. The pair correction’s interval is positive, while the endpoint interval spans zero.",
     "page": 24,
     "source": "Table 17"
   },
   {
+    "id": "front-membership-and-quality-after-refitting",
+    "title": "Front membership and quality after refitting",
+    "statement": "Among 219 unqueried 3B combinations, resampled mean Pareto recall rose from 79.33% to 97.42% with pair anchors. At a one-standard-error tolerance actual quality coverage was already 99.51% for addition and reached 100% with pairs.",
+    "page": 25,
+    "source": "Appendix D.1, Table 20"
+  },
+  {
+    "id": "two-reconstruction-operations-with-different-task-effects",
+    "title": "Two reconstruction operations with different task effects",
+    "statement": "On the Qwen3-4B lattices, 197 of 255 nonempty level-refit subsets improved both D2 NLL and ARC-Challenge option-KL. Only two code re-selection subsets did so. Midpoint prediction reduced false joint improvements to one per lattice.",
+    "page": 26,
+    "source": "Appendix E, Table 21"
+  },
+  {
+    "id": "code-reassignment-versus-grid-snapping",
+    "title": "Code reassignment versus grid snapping",
+    "statement": "Snapping Qwen3-4B levels to the grid while preserving assignments increased WikiText perplexity by 0.84%. Lloyd reallocation and free refitting alone raised it by 73.62%, and the subsequent snap left it 72.80% above the free endpoint.",
+    "page": 27,
+    "source": "Appendix E, Table 22"
+  },
+  {
+    "id": "hellaswag-results-depend-on-the-scoring-protocol",
+    "title": "HellaSwag results depend on the scoring protocol",
+    "statement": "Three Qwen3-4B repairs gained 0.8 to 2.9 percentage points on HellaSwag label accuracy. Under standard length-normalized completion the changes ranged from −0.18 to 0.00 points, with all three intervals including zero.",
+    "page": 28,
+    "source": "Appendix F, Table 23"
+  },
+  {
     "id": "one-pair-can-affect-two-evaluations-differently",
     "title": "One pair can affect two evaluations differently",
-    "statement": "For the 4B pair of moves 5 and 17, the ARC option-KL change was −0.04264 with a paired interval excluding zero. The simultaneous NLL change was −0.00127 with an interval spanning zero.",
+    "statement": "For Qwen3-4B moves 5 and 17 together, ARC option-KL fell by 0.04264 with a paired interval excluding zero. The NLL change of −0.00127 had an interval spanning zero. The two individual moves favored opposite objectives.",
     "page": 29,
     "source": "Table 24"
   },
   {
+    "id": "the-equal-support-comparison-on-llama-1b",
+    "title": "The equal-support comparison on Llama 1B",
+    "statement": "With two changes each on the 1B bank without activation ordering, the endpoint beam achieved 0.09483 lower test NLL than addition. The ARC-KL contrast favored addition by 0.00886 with an interval spanning zero.",
+    "page": 33,
+    "source": "Appendix F.4, Table 30"
+  },
+  {
     "id": "support-matched-selection-on-fresh-data",
     "title": "Support-matched selection on fresh data",
-    "statement": "A two-move beam improved 3B NLL over the base by 0.00297. Its interval against two-move addition crossed zero, leaving the extra benefit of search unresolved.",
+    "statement": "On 256 new WikiText blocks, the 134-change additive state raised Llama-3.2-3B NLL by 0.06643. Intervals for additive caps of two, four and eight changes included zero. The two-move beam lowered NLL by 0.00297 versus the base, with an unresolved difference from two-move addition.",
     "page": 37,
-    "source": "Appendix F"
+    "source": "Appendix F.7, Table 33, pp. 36–37"
   },
   {
     "id": "concentrated-response-energy-across-domains",
@@ -82,5 +166,19 @@
     "statement": "All twelve singular modes cleared the bootstrap noise floor, yet two accounted for 75.9% of response energy. Within-domain NLL and teacher-KL responses correlated only 0.15–0.63.",
     "page": 38,
     "source": "Appendix G"
+  },
+  {
+    "id": "abstention-after-repricing-on-commonsenseqa",
+    "title": "Abstention after repricing on CommonsenseQA",
+    "statement": "Three Qwen3-1.7B candidates passed outer confirmation at the shared center. Scoring each at its own midpoint reversed all three target responses, so the selection rule abstained before the final evaluation.",
+    "page": 38,
+    "source": "Appendix F.9, Table 35"
+  },
+  {
+    "id": "when-the-teacher-is-wrong",
+    "title": "When the teacher is wrong",
+    "statement": "Three measured ARC-Easy moves had opposite option-KL effects on items the teacher answered correctly and those it missed. This separates matching a teacher from improving answers on the same task.",
+    "page": 38,
+    "source": "Appendix G.1"
   }
 ]

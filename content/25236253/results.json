@@ -16,7 +16,7 @@
   {
     "id": "all-derivative-signs-in-the-shape-regime",
     "title": "All derivative signs in the shape regime",
-    "statement": "In the theorem’s shape range the interior density is analytic. To the right of the midpoint its derivatives have the sign of 1 − β, with the uniform law at β = 1 and a polynomial exception at p = β = 2.",
+    "statement": "For 1/p < β ≤ min(2,3−2/p), the density is analytic inside the interval. Its positive-order derivatives to the right of the midpoint have sign 1−β, with the uniform law at β = 1. At p = β = 2 the density is 6x(1−x) and derivatives of order three and higher vanish.",
     "page": 2,
     "source": "Theorem 1.2"
   },
@@ -28,6 +28,13 @@
     "source": "Theorem 1.3"
   },
   {
+    "id": "interlacing-as-the-weight-exponent-grows",
+    "title": "Interlacing as the weight exponent grows",
+    "statement": "For fixed p > 1 and −1 < A < B ≤ A+2p, each positive zero of the entire minimiser moves right and at most to the next old zero. For B < A+2p the interlacing is strict.",
+    "page": 6,
+    "source": "Proposition 3.1"
+  },
+  {
     "id": "ordering-even-moments",
     "title": "Ordering even moments",
     "statement": "At fixed p, every positive even moment about the midpoint decreases strictly as β increases in the positivity range. The corollary also gives a convex-order comparison when the parameter interval meets the stated shape range.",
@@ -35,9 +42,16 @@
     "source": "Corollary 7.1"
   },
   {
+    "id": "level-sets-and-critical-integral-growth",
+    "title": "Level sets and critical integral growth",
+    "statement": "In the positivity range the measure of the set where the transform exceeds s in absolute value is asymptotic to an explicit constant times s^(−1/β). The critical weighted integrals have a logarithmic leading term and a finite constant correction.",
+    "page": 15,
+    "source": "Corollary 7.2"
+  },
+  {
     "id": "a-spectral-probability-threshold-in-three-dimensions",
     "title": "A spectral probability threshold in three dimensions",
-    "statement": "For the three-dimensional extremiser considered there and p ≥ 2, the spectrum is a probability measure precisely up to p = 4. Below four it decomposes into spherical area measures.",
+    "statement": "For the three-dimensional unit-ball spectral problem with p ≥ 2, the extremiser has a probability spectrum exactly for p ≤ 4. Below four it mixes spherical area measures, and at four all mass lies on the unit sphere. Above four the probability constraint strictly increases the minimum.",
     "page": 16,
     "source": "Corollary 7.3"
   }

@@ -1,12 +1,5 @@
 [
   {
-    "id": "rotation-can-improve-correlation-and-harm-decisions",
-    "title": "Rotation can improve correlation and harm decisions",
-    "statement": "For two-bit Cohere codes an orthogonal rotation raised distance rank correlation from 0.75 to 0.91 while increasing nearest-neighbour comparison flips by 51%.",
-    "page": 1,
-    "source": "Abstract"
-  },
-  {
     "id": "a-distribution-free-comparison-bound",
     "title": "A distribution-free comparison bound",
     "statement": "For every positive threshold the flip probability is bounded by the chance of a sufficiently small exact margin plus the chance of a sufficiently large opposing error. The decomposition allows dependence between the two terms.",
@@ -14,11 +7,46 @@
     "source": "Theorem 1"
   },
   {
+    "id": "how-the-near-tie-exponent-sets-the-flip-rate",
+    "title": "How the near-tie exponent sets the flip rate",
+    "statement": "If small-margin probability is O(τ^(β)) and the uncentered error has a sub-Gaussian tail, flip probability is O(r^(β) log(1/r)^(β/2)) as the ratio r of tail scale to calibration slope tends to zero.",
+    "page": 6,
+    "source": "Corollary 2"
+  },
+  {
+    "id": "ranking-with-shared-query-errors",
+    "title": "Ranking with shared-query errors",
+    "statement": "For two distance errors with joint sub-Gaussian proxy K, the ranking contrast has proxy Kxx + Kyy − 2Kxy. Positive cross terms reduce this proxy, and the signed bias shifts the effective margin in the one-sided flip bound.",
+    "page": 6,
+    "source": "Proposition 3"
+  },
+  {
+    "id": "missed-and-spurious-prunes",
+    "title": "Missed and spurious prunes",
+    "statement": "For a fixed RobustPrune triple, sub-Gaussian comparison error gives distinct tail bounds for missing a prune and pruning spuriously. Bias shifts the two effective margins in opposite directions. At an exact tie the action changes precisely for negative comparison error.",
+    "page": 8,
+    "source": "Proposition 4"
+  },
+  {
     "id": "a-replay-identity-for-graph-pruning",
     "title": "A replay identity for graph pruning",
-    "statement": "With identical candidate order, distinct labels, budget and tie rule, a first discrepancy in selection actions occurs exactly when the final neighbour lists differ in the replay setting.",
+    "statement": "For RobustPrune without backfill, with the same order, distinct candidate labels, degree budget and tie rule, the final list changes exactly when a quantized action disagrees on an exact-run prefix. The first disagreement appends a candidate in just one run.",
     "page": 9,
     "source": "Theorem 5"
+  },
+  {
+    "id": "from-individual-blockers-to-action-risk",
+    "title": "From individual blockers to action risk",
+    "statement": "A blocked candidate can be kept only if every exact blocker fails, so the smallest blocker failure bound suffices. For a candidate kept by the exact call, a union bound covers the possible spurious blockers.",
+    "page": 10,
+    "source": "Theorem 5 (cont.), Eq. (13)"
+  },
+  {
+    "id": "survival-of-edges-and-fixed-paths",
+    "title": "Survival of edges and fixed paths",
+    "statement": "Action agreement up to an exact edge’s selection suffices to preserve that edge. Summing the required prefix risks over a fixed path bounds the probability of losing any of its edges without independence across calls.",
+    "page": 10,
+    "source": "Corollary 6"
   },
   {
     "id": "gaussian-sign-covariance",
@@ -28,46 +56,137 @@
     "source": "Theorem 8"
   },
   {
+    "id": "a-strict-magnitude-bit-gain-for-matched-scoring",
+    "title": "A strict magnitude-bit gain for matched scoring",
+    "statement": "For two independent vectors with independent centered Gaussian coordinates and matching positive coordinate variances, adding the fixed-threshold magnitude bit strictly improves Pearson correlation with the inner product at every finite positive threshold.",
+    "page": 12,
+    "source": "Proposition 9"
+  },
+  {
     "id": "a-rare-spike-obstruction",
     "title": "A rare-spike obstruction",
-    "statement": "Isotropy, norm concentration and asymptotically Gaussian fixed-dimensional marginals can coexist with a fourth cumulant of order at least D². These marginal checks alone do not justify a light-tail estimate.",
+    "statement": "With a population radius and fixed population threshold, isotropic inputs with concentrating norms and asymptotically Gaussian fixed marginals can yield ranking error with variance Θ(1/D) and fourth cumulant Ω(D²). A sub-gamma bound at that variance order needs scale at least of order D² times the standard deviation.",
     "page": 14,
     "source": "Theorem 10"
   },
   {
+    "id": "conditional-and-clipped-tail-bounds",
+    "title": "Conditional and clipped tail bounds",
+    "statement": "Revealing the three comparison nodes gives a sub-gamma bound when each increment satisfies its conditional bound. Variance parameters add and the largest scale suffices. Clipping instead adds the exceptional-event probability and shifts the threshold by a bias bound.",
+    "page": 15,
+    "source": "§5.7, Eqs. (21)–(22)"
+  },
+  {
     "id": "certificates-from-independent-evaluation-blocks",
     "title": "Certificates from independent evaluation blocks",
-    "statement": "After fitting the decision rule and tie handling on an independent split, the held-out block construction bounds error among accepted decisions. A companion certificate targets failures directly.",
+    "statement": "After independent fitting, i.i.d. blocks give a simultaneous upper bound on the flip rate among accepted decisions over a fixed rule and threshold grid. Decisions within a block may depend arbitrarily. The target samples a block uniformly, then a decision within it.",
     "page": 16,
     "source": "Theorem 11"
   },
   {
-    "id": "different-errors-dominate-ranking-and-pruning",
-    "title": "Different errors dominate ranking and pruning",
-    "statement": "On independent pools the two-term diagnostic reached Spearman correlations of 0.955 for ranking and 0.983 for pruning. Large errors alone tracked ranking well, while close calls tracked pruning.",
-    "page": 21,
-    "source": "Table 6"
+    "id": "certifying-failures-directly",
+    "title": "Certifying failures directly",
+    "statement": "Counting accepted flips directly gives a simultaneous bound with a multiplicity penalty for acceptance rules alone. It avoids searching over close-call thresholds and requires a positive observed acceptance fraction.",
+    "page": 16,
+    "source": "Corollary 12"
   },
   {
-    "id": "from-comparison-flips-to-whole-list-failures",
-    "title": "From comparison flips to whole-list failures",
-    "statement": "All 960 replayed calls agreed with the action identity. Individual flip rates of 1.92–13.06% coexisted with action disagreement in 99.4–100% of calls.",
-    "page": 22,
-    "source": "Table 7"
+    "id": "predicting-ranking-and-pruning-failures-across-codes",
+    "title": "Predicting ranking and pruning failures across codes",
+    "statement": "Across 24 configurations the calibration-only risk score correlated with held-out ranking and pruning flips at 0.970 and 0.992. Margin-to-noise gave 0.912 and 0.991, while one minus distance rank correlation gave 0.739 and 0.053.",
+    "page": 19,
+    "source": "Table 5"
+  },
+  {
+    "id": "where-shared-query-error-correlation-comes-from",
+    "title": "Where shared-query error correlation comes from",
+    "statement": "For nearest-versus-rest comparisons, the nearest candidate’s error is constant within each query, so all pooled covariance comes from differences between queries. Selecting the nearest 32 candidates instead of random ones increased correlation by a factor of 1.6 to 1.7 on Cohere.",
+    "page": 21,
+    "source": "§8.2"
+  },
+  {
+    "id": "rotation-can-improve-correlation-and-harm-decisions",
+    "title": "Rotation can improve correlation and harm decisions",
+    "statement": "On the same 160 held-out Cohere queries, rotation raised two-bit distance rank correlation from 0.747 to 0.907 while nearest-versus-rest flips rose from 5.83% to 8.81%. Exact margins stayed fixed. Even the direction of the residual variance change depended on how calibration was fitted.",
+    "page": 23,
+    "source": "§8.5"
   },
   {
     "id": "separating-graph-construction-from-navigation",
     "title": "Separating graph construction from navigation",
-    "statement": "On Cohere at width 128, rotation lowered native recall from 95.69% to 88.70%. Full-precision navigation also lost recall on the rotated graph, exposing a construction effect.",
+    "statement": "At width 128 on Cohere, rotation reduced native recall from 95.69% to 88.70% and scored nodes from 3,920 to 3,189. Holding navigation at FP32, recall still fell from 98.69% on the original graph to 93.71% on the rotated graph.",
     "page": 25,
     "source": "§8.8"
   },
   {
+    "id": "equal-distance-correlation-with-different-flip-rates",
+    "title": "Equal distance correlation with different flip rates",
+    "statement": "Two perturbations with the same distance rank correlation of about 0.986 flipped 5.09% and 10.00% of decisions. Concentrating error near the decision boundary produced the higher flip rate despite a lower mean squared error.",
+    "page": 25,
+    "source": "§8.7"
+  },
+  {
     "id": "an-entry-point-with-no-escape",
     "title": "An entry point with no escape",
-    "statement": "On Wolt, one entry reached a closed set of copies of two nearly collinear vectors. Rebuilding only entry edges restored native recall to 88.02% and 85.23% in the two orientations.",
+    "statement": "On Wolt A, pruning followed by backfill left the entry in a closed set of 68 copies of two nearly collinear vectors. Adding one edge from the entry to node 1 yielded native recall of 88.02% on the original axes and 85.23% after rotation at width 128.",
     "page": 26,
     "source": "§8.8"
+  },
+  {
+    "id": "the-correlation-ceiling-for-independent-endpoints",
+    "title": "The correlation ceiling for independent endpoints",
+    "statement": "For i.i.d. nodes and a symmetric square-integrable pair error with positive variance, two errors sharing one endpoint have correlation between zero and one half. The bound relies on the endpoint sampling scheme.",
+    "page": 28,
+    "source": "Appendix A.4, Eq. (30)"
+  },
+  {
+    "id": "preserving-a-top-k-set",
+    "title": "Preserving a top-K set",
+    "statement": "For a fixed candidate set with no exact tie across the cutoff, summing the probabilities that an outsider ties or overtakes an insider bounds the probability of changing the top-K set. Any fixed comparison set determining membership also suffices.",
+    "page": 29,
+    "source": "Appendix A.6, Eq. (36)"
+  },
+  {
+    "id": "where-the-replay-equivalence-ends",
+    "title": "Where the replay equivalence ends",
+    "statement": "If the quantizer also reorders candidates, the output mismatch bound includes the probability of changing order. Under a shared order, deterministic backfill can erase a prior difference between decision records but preserves equality of the original lists.",
+    "page": 31,
+    "source": "Appendix B.3"
+  },
+  {
+    "id": "a-counterexample-with-a-mismatched-readout",
+    "title": "A counterexample with a mismatched readout",
+    "statement": "An eight-dimensional Gaussian example gives a Pearson correlation drop of about 0.163 when a fixed readout adds a magnitude bit. The readout amplifies four high-variance coordinates that the linear target ignores.",
+    "page": 32,
+    "source": "Appendix C.2"
+  },
+  {
+    "id": "exact-variance-for-a-combination-of-pair-errors",
+    "title": "Exact variance for a combination of pair errors",
+    "statement": "For independent identically distributed nodes, the idealized comparison variance splits into first-order variance times the sum of squared net node coefficients and degenerate variance times the sum of squared pair coefficients. The shared query’s first-order term cancels in ranking.",
+    "page": 33,
+    "source": "Appendix C.3, Eq. (52)"
+  },
+  {
+    "id": "a-sharp-factor-of-two-for-replacement-variance",
+    "title": "A sharp factor of two for replacement variance",
+    "statement": "Replacing one node at a time counts each first-order variance once and each degenerate pair variance twice. The population Efron–Stein bound is therefore at most twice the idealized variance, with equality for a nonzero purely degenerate error.",
+    "page": 34,
+    "source": "Appendix C.6, Eq. (61)"
+  },
+  {
+    "id": "cancellation-between-code-and-bilinear-errors",
+    "title": "Cancellation between code and bilinear errors",
+    "statement": "With independent zero-mean Gaussian nodes, the bounded-code and bilinear parts of the idealized error have nonpositive covariance even with correlated coordinates. The proof expresses the cross term through a squared Frobenius norm.",
+    "page": 35,
+    "source": "Appendix C.8, Eq. (64)"
+  },
+  {
+    "id": "a-variance-adaptive-certificate-without-a-threshold-mesh",
+    "title": "A variance-adaptive certificate without a threshold mesh",
+    "statement": "An empirical Bernstein bound applied to the difference between the mechanism indicator fraction and a trial multiple of the acceptance fraction gives a simultaneous upper endpoint. The continuous bound crosses zero at most once, allowing bisection.",
+    "page": 36,
+    "source": "Appendix D.2, pp. 36–37"
   },
   {
     "id": "which-coordinates-benefit-from-a-magnitude-bit",
@@ -77,11 +196,53 @@
     "source": "Appendix H, Table 14"
   },
   {
+    "id": "which-representations-change-under-rotation",
+    "title": "Which representations change under rotation",
+    "statement": "Across 12 datasets the product of sign-entropy deficit and the coefficient of variation of coordinate scales had Spearman correlation 0.930 with the rotation-induced change in two-bit distance rank correlation. Log dimension gave −0.080.",
+    "page": 41,
+    "source": "Appendix H, Table 16"
+  },
+  {
+    "id": "different-errors-dominate-ranking-and-pruning",
+    "title": "Different errors dominate ranking and pruning",
+    "statement": "Across 24 configurations, second-pool scores predicted third-pool flip rates on the smallest-margin fifth with Spearman correlations of 0.955 for ranking and 0.983 for pruning. Large errors alone gave 0.953 for ranking, close calls alone 0.969 for pruning.",
+    "page": 42,
+    "source": "Appendix I.1, Table 19"
+  },
+  {
+    "id": "choosing-among-six-codes-on-one-dataset",
+    "title": "Choosing among six codes on one dataset",
+    "statement": "Comparison-fitted opposing error ranked the six codes by ranking flip rate with Spearman correlation 1.000 on Cohere and 0.943 on MiniLM. Local distance fidelity gave 0.143 and 1.000 respectively. For pruning the opposing score gave 0.943 on all four datasets.",
+    "page": 44,
+    "source": "Appendix I.2, Table 21"
+  },
+  {
+    "id": "from-comparison-flips-to-whole-list-failures",
+    "title": "From comparison flips to whole-list failures",
+    "statement": "All 960 fixed-order RobustPrune replays satisfied the action identity. With two-bit codes, scale-only calibration and no backfill, 1.92% to 13.07% of comparisons flipped across the six configurations, yet 99.4% to 100% of output lists changed.",
+    "page": 46,
+    "source": "Appendix K, Table 23"
+  },
+  {
     "id": "pruning-bounds-can-saturate",
     "title": "Pruning bounds can saturate",
     "statement": "For two-bit RobustPrune on Cohere, MiniLM and GIST, the blocker sum reached one or more in at least 89% of measured cases on each dataset. Its correlation with fixed-order edge loss ranged from 0.69 to 0.81.",
     "page": 46,
     "source": "Table 24"
+  },
+  {
+    "id": "path-loss-over-multiple-hops",
+    "title": "Path loss over multiple hops",
+    "statement": "For unrotated two-bit codes, the fraction of sampled paths losing at least one edge rose from 33.8% to 78.7% on Cohere, 17.7% to 58.7% on MiniLM and 24.0% to 72.3% on GIST between one and four hops.",
+    "page": 47,
+    "source": "Appendix K, Table 25"
+  },
+  {
+    "id": "how-the-calibration-intercept-changes-pruning",
+    "title": "How the calibration intercept changes pruning",
+    "statement": "On unrotated Cohere, scale-only calibration missed 13.06% of comparisons through failed pruning and produced no spurious prunes. Full affine calibration gave 7.85% missed and 0.98% spurious prunes, raising fixed-order output Jaccard from 0.322 to 0.497.",
+    "page": 48,
+    "source": "Appendix K, Table 26"
   },
   {
     "id": "the-acceptance-cost-of-a-tighter-decision-rule",
@@ -96,5 +257,12 @@
     "statement": "Over 28 dataset, coordinate and decision configurations the Efron–Stein bound was 1.21 to 2.04 times the measured variance with median 1.67.",
     "page": 50,
     "source": "Table 30"
+  },
+  {
+    "id": "when-the-population-threshold-approximation-breaks-down",
+    "title": "When the population-threshold approximation breaks down",
+    "statement": "For two-bit codes, threshold-error variance was 1.31% to 4.66% of total error variance on Cohere and MiniLM. On GIST the ratio changed from 100.73% to 2.30% under rotation. Covariance between components lets this ratio exceed one.",
+    "page": 50,
+    "source": "Appendix M, Table 29"
   }
 ]

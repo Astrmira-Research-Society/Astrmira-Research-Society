@@ -14,6 +14,13 @@
     "source": "Theorem 2.4"
   },
   {
+    "id": "a-discontinuity-at-complete-coverage",
+    "title": "A discontinuity at complete coverage",
+    "statement": "Without a production cap, regular pulses at any fixed duty cycle below one leave the full endpoint-only uncertainty in the dense limit for linear and exponential survival. With linear survival, full tiling instead gives a diameter proportional to 1/n.",
+    "page": 6,
+    "source": "Proposition 2.3 (cont.)"
+  },
+  {
     "id": "full-time-coverage-can-miss-a-mass-contrast",
     "title": "Full time coverage can miss a mass contrast",
     "statement": "Three overlapping noiseless windows cover the horizon but leave a disconnected endpoint graph and one direction of cell-mass ambiguity. The example distinguishes prefixes that repair the defect.",
@@ -40,6 +47,13 @@
     "statement": "Away from zero and saturation, uniform identification requires and suffices that survival lie in the weighted L² span of the constant and window indicators. A strictly decreasing survival curve with positive cap density defeats every finite family of windows.",
     "page": 12,
     "source": "Theorem 4.2"
+  },
+  {
+    "id": "an-exact-median-rule-at-half-capacity",
+    "title": "An exact median rule at half capacity",
+    "statement": "For disjoint noiseless pulses under a cap, assigning half the capacity of each pulse and of the combined blind region maximises uncertainty at balanced mass. The matching dual minimises a weighted absolute deviation separately on each class.",
+    "page": 13,
+    "source": "Proposition 4.3"
   },
   {
     "id": "three-regimes-for-dense-duty-cycles",

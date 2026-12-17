@@ -23,9 +23,16 @@
   {
     "id": "near-peak-values-on-the-comparison-grid",
     "title": "Near-peak values on the comparison grid",
-    "statement": "A weighted estimate resolves the individual grid deficits at scale log(p/wⱼ)/p, with aggregate error uniform in the degree.",
+    "statement": "The weighted sum of absolute errors in predicting the scaled grid deficits pδⱼ by log(p/wⱼ) is O(log p/√p), uniformly for d ≥ 2. This gives a weighted estimate across the grid.",
     "page": 13,
     "source": "Proposition 7.1"
+  },
+  {
+    "id": "the-first-correction-to-individual-zero-angles",
+    "title": "The first correction to individual zero angles",
+    "statement": "For each fixed zero index a, the expansion of the scaled upper angle about (a−1/2)π is uniform in degrees d ≥ 2a. The coefficient of the logarithmic correction is positive and given by a cotangent.",
+    "page": 14,
+    "source": "Corollary 7.2"
   },
   {
     "id": "the-paley-wiener-limit",

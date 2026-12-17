@@ -21,13 +21,6 @@
     "source": "Theorem 1.2"
   },
   {
-    "id": "only-two-group-sizes-compete-in-the-limit",
-    "title": "Only two group sizes compete in the limit",
-    "statement": "The limiting variance per spin is the larger per-spin weight at k + 1 and 2k. For k ≥ 2 the winner switches exactly once within the corresponding gap interval.",
-    "page": 3,
-    "source": "§1.2"
-  },
-  {
     "id": "local-decomposition-at-a-fixed-zero",
     "title": "Local decomposition at a fixed zero",
     "statement": "Two incident active edges after contraction permit a strict convex split into arbitrarily close distinct compactified laws preserving the first zero.",
@@ -42,6 +35,34 @@
     "source": "Corollary 2.2"
   },
   {
+    "id": "zeros-determine-a-matching-count",
+    "title": "Zeros determine a matching count",
+    "statement": "For unit spins and π/4 ≤ h < π/2, the number of matching edges internal to a chosen subset has the same distribution in every vertex-mixture representation. It is a sum of independent Bernoulli variables with probabilities determined by the subset’s zeros.",
+    "page": 7,
+    "source": "Corollary 2.3"
+  },
+  {
+    "id": "an-exact-zero-on-a-prescribed-graph",
+    "title": "An exact zero on a prescribed graph",
+    "statement": "On a connected graph with n ≥ 2 and π/(2n) < h < π/2, the closed-cube variance maximum under a first zero at or above h equals the supremum using strictly positive finite couplings and first zero exactly h.",
+    "page": 8,
+    "source": "Proposition 3.2"
+  },
+  {
+    "id": "only-two-group-sizes-compete-in-the-limit",
+    "title": "Only two group sizes compete in the limit",
+    "statement": "The limiting variance per unit spin is the larger per-spin yield at k+1 and 2k, where k = ⌊π/(2h)⌋. For k ≥ 2 the winner switches exactly once from 2k to k+1 as π/(2h) increases from k to k+1.",
+    "page": 9,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "periodic-loss-at-finite-size",
+    "title": "Periodic loss at finite size",
+    "statement": "For any per-spin maximising size A the deficit nL(h) − Dₕ(n) has period A from n = 2k(A−1) onwards. The greatest common divisor of the maximising sizes is also an eventual period.",
+    "page": 9,
+    "source": "Theorem 4.1"
+  },
+  {
     "id": "the-lattice-loss-at-a-small-gap",
     "title": "The lattice loss at a small gap",
     "statement": "For K = k + r with k integral and 0 ≤ r < 1, the leading loss in optimal variance per spin relative to K is min(r,(π/2 − 1)(1−r)). The switch occurs near fractional part 1 − 2/π.",
@@ -54,6 +75,13 @@
     "statement": "After contraction, each component of a compactified maximiser is a single atom, a balanced pair or a triple of equal masses subject to the stated cut-weight identity.",
     "page": 11,
     "source": "Theorem 5.1"
+  },
+  {
+    "id": "when-finite-interactions-attain-the-variance-bound",
+    "title": "When finite interactions attain the variance bound",
+    "statement": "For n ≥ 2, allowing zero bonds, finite couplings attain the bound for every n if π/4 < h ≤ π/2 and for none if 0 < h ≤ π/6. In between, attainment is confined to multiples of three with explicit size-dependent thresholds. Each attainable case permits first zero exactly h.",
+    "page": 13,
+    "source": "Theorem 5.3"
   },
   {
     "id": "which-interaction-graphs-permit-the-full-optimum",
@@ -79,7 +107,7 @@
   {
     "id": "a-computational-transition-at-4",
     "title": "A computational transition at π/4",
-    "statement": "For gap h ≥ π/4 the selected-pair optimisation with unit masses reduces to weighted matching. For every fixed smaller positive h the graph decision problem of attaining nL(h) is NP-complete.",
+    "statement": "For π/4 ≤ h ≤ π/2, maximising the selected-pair objective with unit masses reduces to weighted matching. For each fixed 0 < h < π/4, deciding whether the selected-pair objective reaches nL(h) is NP-complete, with a constant gap on negative instances.",
     "page": 18,
     "source": "Theorem 7.1"
   },

@@ -23,7 +23,7 @@
   {
     "id": "the-smallest-chain-at-coexistence",
     "title": "The smallest chain at coexistence",
-    "statement": "A finite chain with zero and k prescribed positive rates simultaneously optimal needs at least 2k + 3 states. A reversible tree construction attains the bound for every specified common mean.",
+    "statement": "For a finite continuous-time chain started away from one almost-surely hit target, coexistence of zero with k isolated positive global optima requires at least 2k+3 states. A reversible tree attains this bound for arbitrary distinct positive rates and common mean.",
     "page": 6,
     "source": "Corollary 4.1"
   },

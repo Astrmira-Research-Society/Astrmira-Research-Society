@@ -7,6 +7,13 @@
     "source": "Theorem 3.2"
   },
   {
+    "id": "certifying-future-event-decisions-after-retirement",
+    "title": "Certifying future event decisions after retirement",
+    "statement": "Retiring at Hilbert radius 4τ bounds every future event-probability error by τ uniformly over initial priors. An implementation interval wholly above 1/2 + τ or below 1/2 − τ certifies the corresponding strict decision.",
+    "page": 6,
+    "source": "Corollary 3.3"
+  },
+  {
     "id": "handing-a-certificate-to-a-scalar",
     "title": "Handing a certificate to a scalar",
     "statement": "Resetting the block phase allows an active vertex bank to hand its uncertainty bound to one scalar. A stronger condition permits deleting the auxiliary state.",
@@ -14,11 +21,25 @@
     "source": "Proposition 3.4"
   },
   {
+    "id": "deleting-the-last-scalar-tracker",
+    "title": "Deleting the last scalar tracker",
+    "statement": "For length-L contraction ρ < 1 and step error q, compare the current certified radius with Lq/(1−ρ). If the larger value plus (L−1)q fits the Hilbert tolerance, the scalar can be discarded with an all-future guarantee.",
+    "page": 7,
+    "source": "Proposition 3.5"
+  },
+  {
+    "id": "a-necessary-word-precision-test",
+    "title": "A necessary word-precision test",
+    "statement": "The bit width, block length, contraction bound and tolerance must meet an explicit inequality for the specified retirement and scalar deletion guards to pass. Failure prevents certification even at zero measured bank distance.",
+    "page": 8,
+    "source": "Corollary 3.6"
+  },
+  {
     "id": "measured-cost-of-a-hybrid-handoff",
     "title": "Measured cost of a hybrid handoff",
-    "statement": "Across 8,192 replay positions the hybrid and permanent banks certified the same 7,946 predictions. The hybrid used 14,028 kernel calls against 40,704 and retained 16 rather than 48 payload bytes.",
-    "page": 12,
-    "source": "Fig. 1"
+    "statement": "Across 8,192 replay positions the hybrid and permanent banks certified the same 7,946 predictions. The hybrid used 14,028 kernel calls versus 40,704. Its final serialised per-stream payload was 16 versus 48 bytes, excluding shared lookup tables and process memory.",
+    "page": 11,
+    "source": "Table 2"
   },
   {
     "id": "an-eight-frame-hmm-mos-replay",
@@ -47,5 +68,19 @@
     "statement": "Above about 8.9031 × 10⁻⁶ admissible drift, no finite trajectory passes the particular length-eight all-future retirement guard. This threshold applies to that compiled certificate.",
     "page": 19,
     "source": "Theorem 7.2"
+  },
+  {
+    "id": "action-certification-without-retirement",
+    "title": "Action certification without retirement",
+    "statement": "In the 272-row stress comparison, the drift guard at 10⁻⁵ retained 257 live certificates but never retired the bank. Fixed-channel polynomial bounds retained 257 certificates on [0.19,0.21] and 245 on [0.10,0.30].",
+    "page": 21,
+    "source": "Table 5"
+  },
+  {
+    "id": "nominal-certificates-can-fail-on-either-side-of-retirement",
+    "title": "Nominal certificates can fail on either side of retirement",
+    "statement": "Exact witnesses reverse the certified action before retirement at step six and twenty steps after deletion at step 67. Each failure uses a fixed parameter outside the nominal calibration.",
+    "page": 23,
+    "source": "Table 6"
   }
 ]

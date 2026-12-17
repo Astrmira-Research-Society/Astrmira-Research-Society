@@ -2,7 +2,7 @@
   {
     "id": "which-ties-determine-four-dimensional-regret",
     "title": "Which ties determine four-dimensional regret",
-    "statement": "Literal rank two reduces the tests to edges and rank three to two-dimensional faces. Higher rank requires additional four-way ties.",
+    "statement": "Literal ranks two and three require only edges and two-dimensional faces of the winner cells, respectively. At rank four and above, a roster-independent set of interior four-way ties completes the test. The dimensional cutoff is sharp at ranks two through four.",
     "page": 3,
     "source": "Theorem 2.1"
   },
@@ -30,9 +30,9 @@
   {
     "id": "a-strict-hierarchy-of-line-restrictions",
     "title": "A strict hierarchy of line restrictions",
-    "statement": "A rational, box-localised graph construction separates successive levels of the multiline relaxation for arbitrary q.",
+    "statement": "A rational four-dimensional rank-two construction represents graph edges in disjoint utility boxes. For two odd cycles of length 2q+1, the half-vector survives every capped q-line test, while (q+1)-line tests detect infeasibility at the same budget.",
     "page": 7,
-    "source": "Theorem 4.1"
+    "source": "Theorems 4.1–4.2, pp. 7–8"
   },
   {
     "id": "why-two-lines-and-odd-cycles-can-still-fail",
@@ -61,5 +61,26 @@
     "statement": "Prefix and suffix min-plus convolutions rule out local baskets with no affordable completion at any feasible seat count. The pruning requires no price discretisation. Under the ray-coverage condition, fixed proxy baskets preserve both caps.",
     "page": 10,
     "source": "Theorem 5.2"
+  },
+  {
+    "id": "an-off-grid-budget-failure-on-wdbc",
+    "title": "An off-grid budget failure on WDBC",
+    "statement": "For the 569-row four-dimensional WDBC instance at target 19/20, a 455-ray pool admitted a price of 59/8 that failed on an omitted direction. Exact continuous separation certified a minimum of four seats and a price of 67/8 at that size. Target 99/100 required five seats.",
+    "page": 11,
+    "source": "§5.3"
+  },
+  {
+    "id": "exact-continuous-ratios-on-uci-airfoil",
+    "title": "Exact continuous ratios on UCI Airfoil",
+    "statement": "For roster [13, 200, 724] on 1,503 Airfoil records the rank-two ratio was 1,522,166/1,597,031 and the rank-four ratio 7,253/7,329. The rank-two certificate used three edge crossover checks and agreed with the whole-line master.",
+    "page": 11,
+    "source": "§5.3"
+  },
+  {
+    "id": "two-proxy-items-can-succeed-together",
+    "title": "Two proxy items can succeed together",
+    "statement": "On a ten-label four-dimensional example, neither single proxy sufficed. A joint two-item basket priced at 5/3 certified a rank-two target of 3/4 with slack 1/32,768 while respecting the price and seat caps.",
+    "page": 12,
+    "source": "Table 2"
   }
 ]

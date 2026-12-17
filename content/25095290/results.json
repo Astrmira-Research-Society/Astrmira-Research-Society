@@ -72,14 +72,21 @@
   {
     "id": "hardness-of-choosing-the-quotient",
     "title": "Hardness of choosing the quotient",
-    "statement": "Optimising an exact mode quotient is strongly NP-complete already with three blocks under the paper’s partition constraints.",
+    "statement": "On a masked-grid quotient problem, deciding whether three exact blocks suffice is strongly NP-complete even on unmasked instances. The construction makes the minimum block count equal to the chromatic number of a supplied graph.",
     "page": 14,
     "source": "Theorem 3.12"
   },
   {
+    "id": "testing-a-single-mode-block",
+    "title": "Testing a single mode block",
+    "statement": "For polynomially bounded integer fields on a masked grid the recognition procedure returns signs putting all k modes in a single exact block or at most k pairs of rectangles certifying impossibility.",
+    "page": 14,
+    "source": "Proposition 3.11"
+  },
+  {
     "id": "an-additive-certificate-for-approximate-quotients",
     "title": "An additive certificate for approximate quotients",
-    "statement": "The residual budget bounds the loss in each pairwise comparison and each candidate regret, hence also bounds the difference between the original and compressed optima.",
+    "statement": "The additive residual controls every pairwise penalty, each regret and the minimax value. A compressed minimiser stays within this budget in the original problem. For fixed blocks and signs, optimal certificate weights take O(kn² log(kn²+1)) exact rational operations.",
     "page": 15,
     "source": "Proposition 3.14"
   },

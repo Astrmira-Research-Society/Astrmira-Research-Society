@@ -2,7 +2,7 @@
   {
     "id": "the-sharp-halfspace-coefficient",
     "title": "The sharp halfspace coefficient",
-    "statement": "For D ≥ 4 the worst strong 1/R-net size is asymptotic to bR log R with b = ⌊D/2⌋ − 1, uniformly in dimension. The leading coefficients start at 1, 1, 2, 2 in dimensions four through seven.",
+    "statement": "For D ≥ 4 the worst strong 1/R-net size is asymptotic to bR ln R with b = ⌊D/2⌋−1, uniformly in dimension. The coefficients start at 1, 1, 2, 2 in dimensions four through seven.",
     "page": 2,
     "source": "Theorem 1"
   },
@@ -21,6 +21,20 @@
     "source": "Theorem 2"
   },
   {
+    "id": "the-number-of-sites-one-can-omit",
+    "title": "The number of sites one can omit",
+    "statement": "For b = 1, write H for the worst minimum net size. The guaranteed omission count N−H has order N^(1−1/(r−1)) for fixed r ≥ 2. Even for varying r ≥ 2 with N/r tending to infinity, ln(N/(N−H)) ∼ ln(N/r)/(r−1).",
+    "page": 2,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "a-weighted-halfspace-bound",
+    "title": "A weighted halfspace bound",
+    "statement": "For a probability distribution on a finite set in dimension D ≥ 4, one can hit every halfspace of mass at least 1/R with at most R[b ln R + 80D(1 + ln ln(4R))] sites of positive weight, where b = ⌊D/2⌋−1.",
+    "page": 4,
+    "source": "Proposition 5"
+  },
+  {
     "id": "fixing-the-sample-before-the-threshold",
     "title": "Fixing the sample before the threshold",
     "statement": "One sample works for all integer thresholds with r/(b log R) in a prescribed compact positive interval. At a limiting ratio c the required fraction tends to 1 − exp(−1/c).",
@@ -35,10 +49,10 @@
     "source": "Theorem 10"
   },
   {
-    "id": "the-number-of-sites-one-can-omit",
-    "title": "The number of sites one can omit",
-    "statement": "For b = 1 and fixed r ≥ 2, the guaranteed number of omitted sites has order N^(1−1/(r−1)). The finite bounds also track how the constants grow with r.",
-    "page": 17,
-    "source": "Eq. 28"
+    "id": "logarithmic-precision-in-the-dual-ellipse-problem",
+    "title": "Logarithmic precision in the dual ellipse problem",
+    "statement": "The worst number of input axis-parallel ellipses needed to cover all points of relative depth at least 1/R is asymptotic to R ln R. For any fixed relative accuracy the lower witnesses need only O(ln R) bits per dyadic parameter.",
+    "page": 16,
+    "source": "Theorem 10"
   }
 ]

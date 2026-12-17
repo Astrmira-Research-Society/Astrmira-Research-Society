@@ -1,10 +1,31 @@
 [
   {
+    "id": "what-continuous-observation-identifies",
+    "title": "What continuous observation identifies",
+    "statement": "For an absolutely continuous nonnegative state path, pointwise lower and upper loss-flux bounds decide feasibility. Their integrals plus the endpoint change give the exact production interval. Nested dense exact observations converge to this interval.",
+    "page": 5,
+    "source": "Proposition 2.2"
+  },
+  {
     "id": "convex-recovery-with-rectangular-decay-bands",
     "title": "Convex recovery with rectangular decay bands",
     "statement": "The reachable endpoint wedge and the lower and upper production envelopes on a cell assemble into an exact finite convex programme.",
     "page": 6,
     "source": "Theorem 2.4"
+  },
+  {
+    "id": "one-constant-decay-rate-per-cell-suffices",
+    "title": "One constant decay rate per cell suffices",
+    "statement": "Under a constant cap and rate band, any attainable pair of endpoint states and production total can be realised with constant decay and one full-cap production window. Requiring one common decay rate across cells can shrink the attainable set.",
+    "page": 7,
+    "source": "Proposition 2.5"
+  },
+  {
+    "id": "sharp-production-bounds-at-a-fixed-parameter",
+    "title": "Sharp production bounds at a fixed parameter",
+    "statement": "After checking feasibility at every knot, two forward sweeps recover the entire attained production interval in O(m) algebraic stages for m cells given the kernels and inverse evaluations. Checking compatibility at the initial knot alone can miss an infeasible chain.",
+    "page": 10,
+    "source": "Proposition 3.2 (cont.)"
   },
   {
     "id": "an-ordered-family-needs-only-its-endpoints",
@@ -23,16 +44,30 @@
   {
     "id": "certifying-a-rational-proportional-profile",
     "title": "Certifying a rational proportional profile",
-    "statement": "For the rational proportional model the procedure decides emptiness, a singleton or a nontrivial interval and produces rational endpoint enclosures to prescribed accuracy.",
+    "statement": "For rational proportional decay profiles with the stated independent knot boxes, exact arithmetic decides whether the feasible parameter set is empty, a singleton or a nondegenerate interval. When feasible, it also gives rational enclosures of the production endpoints to prescribed accuracy.",
     "page": 15,
     "source": "Theorem 4.2"
   },
   {
     "id": "local-and-global-loss-calibration-differ",
     "title": "Local and global loss calibration differ",
-    "statement": "Independent cumulative-loss intervals on individual cells preserve convex recovery. A single whole-horizon constraint can instead make the projected feasible set nonconvex.",
+    "statement": "Independent per-cell cumulative-loss intervals preserve convex recovery. With a single whole-horizon calibration the joint projection onto knot states and cell productions can already be nonconvex.",
     "page": 18,
-    "source": "Theorem 5.2"
+    "source": "Theorem 5.2 and Proposition 5.5, pp. 18–19"
+  },
+  {
+    "id": "exact-knots-recover-connectedness",
+    "title": "Exact knots recover connectedness",
+    "statement": "With every knot state fixed and a closed convex set of coupled cumulative losses, the total production set is empty or a compact interval even if the joint feasible set is nonconvex.",
+    "page": 18,
+    "source": "Proposition 5.3"
+  },
+  {
+    "id": "a-gap-with-independent-measurement-boxes-and-positive-caps",
+    "title": "A gap with independent measurement boxes and positive caps",
+    "statement": "In the seven-cell construction with two coupled loss constraints, sufficiently small positive perturbations give positive caps and nonzero-width independent knot boxes. Totals 1323/8 and 1563/8 remain attainable while the whole closed interval [701/4, 733/4] stays excluded.",
+    "page": 21,
+    "source": "Theorem 5.6 (cont.)"
   },
   {
     "id": "exponentially-many-isolated-attainable-totals",
@@ -43,8 +78,8 @@
   },
   {
     "id": "weak-np-completeness-with-positive-caps",
-    "title": "Weak NP-completeness with positive caps",
-    "statement": "A six-cells-per-item construction encodes a binary integer instance using rational inputs, positive caps and independent observation boxes. The following theorem covers a halfspace threshold.",
+    "title": "Grid membership with strictly positive caps",
+    "statement": "The rational six-cell-per-item construction makes membership at the designated grid points weakly NP-complete. All grid values corresponding to subset sums are attained, and all feasible totals lie within 0.0235 of the subset-sum lattice. General membership in any class containing these instances is NP-hard.",
     "page": 24,
     "source": "Theorem 6.2"
   },
@@ -54,6 +89,13 @@
     "statement": "In the seven-cell example the interval from 701/4 to 733/4 remains excluded for both tolerances at most 1/6000. Relaxing the calibration tolerance to 3/5 permits the midpoint in the specified model.",
     "page": 25,
     "source": "Theorem 7.1"
+  },
+  {
+    "id": "hardness-at-both-ends-of-the-attainable-range",
+    "title": "Hardness at both ends of the attainable range",
+    "statement": "A weighted loss halfspace turns subset-sum membership into either a lower-endpoint or an upper-endpoint test. The designated threshold problems are NP-complete on the two templates, which are nonempty and attain their extrema.",
+    "page": 25,
+    "source": "Theorem 6.3"
   },
   {
     "id": "calibration-hardness-with-strictly-positive-tolerance",

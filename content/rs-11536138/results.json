@@ -9,7 +9,7 @@
   {
     "id": "source-reconstruction-and-target-relevance",
     "title": "Source reconstruction and target relevance",
-    "statement": "Against source-selected challengers from a 30-configuration search, the full teacher table gained 0.05165, 0.01334 and 0.08793 nDCG@10 on ArguAna, NFCorpus and Android respectively. Revealing more exact rows can also lower relevance along a fixed order.",
+    "statement": "The full teacher table beat the best source-reconstruction model selected from 30 configurations per encoder by 0.05165, 0.01334 and 0.08793 nDCG@10 on ArguAna, NFCorpus and Android respectively. The selected nonlinear models reconstructed source coordinates more accurately than the original affine rule yet scored lower on target relevance.",
     "page": 2,
     "source": "Abstract"
   },
@@ -56,6 +56,13 @@
     "source": "Appendix B.5"
   },
   {
+    "id": "preserving-the-deep-endpoint-during-adaptation",
+    "title": "Preserving the deep endpoint during adaptation",
+    "statement": "A shared shallow and deep objective raised continued-model top-ten overlap with the original teacher from 0.8073 to 0.8428 relative to dedicated shallow training. Their shallow overlaps were 0.3812 and 0.3828 on the 512-query panel.",
+    "page": 29,
+    "source": "Appendix B.8, Table S3"
+  },
+  {
     "id": "calibration-with-exactly-the-same-top-ten",
     "title": "Calibration with exactly the same top ten",
     "statement": "Unit normalisation cut the natural ArguAna ridge model’s teacher KL from 1.887867 to 1.134610. The ordered top ten, nDCG and recall stayed identical on every query.",
@@ -63,9 +70,30 @@
     "source": "Appendix C, Table S6"
   },
   {
+    "id": "locating-transfer-losses-within-the-output-coordinates",
+    "title": "Locating transfer losses within the output coordinates",
+    "statement": "Restoring the frozen tail while keeping the first 256 adapted outputs raised historical ArguAna nDCG from 0.38576 to 0.40934 for dedicated training and from 0.40466 to 0.42022 for shared training. Both hybrids retained most of the source overlap gain.",
+    "page": 34,
+    "source": "Appendix C.5"
+  },
+  {
+    "id": "better-feature-reconstruction-with-worse-rankings",
+    "title": "Better feature reconstruction with worse rankings",
+    "statement": "Fixing format-token mass from the source reduced relative frozen-to-adapted feature reconstruction errors. At width 400, natural ArguAna nDCG fell by 0.12008 for dedicated and 0.12163 for shared prefixes relative to native pooling.",
+    "page": 38,
+    "source": "Appendix C.9, Table S9, pp. 38–39"
+  },
+  {
+    "id": "transfer-gaps-on-new-query-groups",
+    "title": "Transfer gaps on new query groups",
+    "statement": "With the same width-400 ridge readouts, the dedicated and shared deficits relative to a frozen prefix narrowed from 0.03380 and 0.01491 nDCG on the historical population to 0.00537 and 0.00224 on 973 validation queries. Both new intervals include zero.",
+    "page": 39,
+    "source": "Appendix C.10"
+  },
+  {
     "id": "what-token-level-tangent-information-adds",
     "title": "What token-level tangent information adds",
-    "statement": "At depth two on ArguAna, the tangent correction reached 0.44168 nDCG against 0.42730 for the original ridge readout under a common residual target.",
+    "statement": "At depth two on ArguAna, a 384-coefficient token tangent correction reached 0.44168 nDCG@10. The pooled-affine correction with 148,225 coefficients reached 0.42726 under the same residual target, close to the uncorrected ridge score of 0.42730.",
     "page": 41,
     "source": "Table S10"
   },
@@ -84,11 +112,32 @@
     "source": "Appendix E.2"
   },
   {
+    "id": "paired-decisions-on-nevir",
+    "title": "Paired decisions on NevIR",
+    "statement": "The native contextual encoder favored the correct direction of the margin change on 157 of 225 development pairs but answered both questions correctly on only 38. Table ridge solved 27 pairs, with the interval for the native advantage spanning zero.",
+    "page": 47,
+    "source": "Appendix E.2"
+  },
+  {
+    "id": "a-test-of-position-sensitive-token-pooling",
+    "title": "A test of position-sensitive token pooling",
+    "statement": "Reweighting content positions linearly at fixed total mass and refitting the ridge head reduced nDCG from 0.5082 to 0.4441 on ArguAna and from 0.3041 to 0.2700 on NFCorpus relative to uniform pooling.",
+    "page": 49,
+    "source": "Appendix E.4"
+  },
+  {
     "id": "when-adaptive-continuation-pays",
     "title": "When adaptive continuation pays",
-    "statement": "A source-based gate beat the six-action static envelope by 0.01217 nDCG on ArguAna and lost 0.00877 on NFCorpus. Expanding the static menu removed the clear ArguAna advantage.",
+    "statement": "At matched cost, the source-CDF gate beat the six-static envelope by 0.01217 nDCG on ArguAna and trailed it by 0.00877 on NFCorpus. In a separate ArguAna run adding lexical alternatives, the gap against nine static actions was −0.00760 with an interval spanning zero.",
     "page": 57,
-    "source": "Table S15"
+    "source": "Table S15 and Appendix F.10, pp. 57–59"
+  },
+  {
+    "id": "online-allocation-on-a-larger-nfcorpus-population",
+    "title": "Online allocation on a larger NFCorpus population",
+    "statement": "On 2,890 queries, the signed-gain, difficulty and source-CDF rules differed from their cost-matched static envelopes by −0.00031, +0.00296 and −0.00004 nDCG. All three family-adjusted intervals include zero when the entire request is timed.",
+    "page": 60,
+    "source": "Appendix F.11, Table S16"
   },
   {
     "id": "candidate-access-under-a-fixed-reranker",
@@ -105,11 +154,32 @@
     "source": "Appendix G.1"
   },
   {
+    "id": "trading-storage-for-query-time-through-score-compilation",
+    "title": "Trading storage for query time through score compilation",
+    "statement": "Compiling FP32 token–document scores cut mean request CPU time from 0.314 to 0.177 ms while increasing array storage from 53.31 to 443.57 MB. All 323 ordered top tens matched. Four- and eight-bit rows with refinement were slower than the original scorer.",
+    "page": 62,
+    "source": "Appendix G.1"
+  },
+  {
+    "id": "restoring-the-short-input-representation-after-repetition",
+    "title": "Restoring the short-input representation after repetition",
+    "statement": "Correcting positions and both attention and pooling multiplicities reproduced the short-input FP32 outputs within 1.32 × 10⁻⁶ on 16 queries. Position correction alone left much larger relative affine errors for both dedicated and shared prefixes.",
+    "page": 66,
+    "source": "Appendix I, Table S17"
+  },
+  {
+    "id": "prior-and-contextual-increments-on-android",
+    "title": "Prior and contextual increments on Android",
+    "statement": "In the E5 reconstruction, centering on identity at a fixed penalty added 0.06783 Android nDCG with 128 fitting queries. In a separate twelve-layer comparison with source-fitted ridge, full-query context added 0.11228 over the token table.",
+    "page": 72,
+    "source": "Appendix L.2"
+  },
+  {
     "id": "reconstructing-the-android-intervention",
     "title": "Reconstructing the Android intervention",
-    "statement": "A new common-ridge run on C4 increased Android nDCG by 0.06147 with a family-adjusted interval of 0.04864 to 0.07539. The appendix separates that reconstruction from historical artefacts that could not be recovered.",
+    "statement": "In the three-seed C4 reconstruction, replacing the trained KL head with source-only ridge raised mean Android nDCG by 0.06147 (family-adjusted interval 0.04864 to 0.07539). Adapted features with ridge also beat the frozen prefix by 0.01003 on average, with gains in all three seeds.",
     "page": 73,
-    "source": "Appendix M"
+    "source": "Appendix M.1"
   },
   {
     "id": "completing-unseen-token-rows",
@@ -117,5 +187,12 @@
     "statement": "With the same fitted head, the source-only completion scored 0.45658 on ArguAna and 0.29071 on NFCorpus. Supplying all 25,967 additional teacher rows raised these scores to 0.50823 and 0.30405.",
     "page": 77,
     "source": "Table N2, pp. 77–78"
+  },
+  {
+    "id": "acquiring-token-rows-by-source-error",
+    "title": "Acquiring token rows by source error",
+    "statement": "At a budget of 16,384 extra responses, the source-error proxy trailed the mean of three fixed random orders by 0.005499 NFCorpus nDCG. The descriptive interval conditions on those orders. On ArguAna the corresponding interval includes zero.",
+    "page": 78,
+    "source": "Appendix N, Table N3"
   }
 ]

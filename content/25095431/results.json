@@ -35,6 +35,13 @@
     "source": "Theorem 5.1"
   },
   {
+    "id": "when-the-algebraic-degree-bound-is-globally-sharp",
+    "title": "When the algebraic degree bound is globally sharp",
+    "statement": "For a strict rational moment tuple of order M ≥ p−2, every contact index is feasible. For each pole multiplicity partition the worst real optimum degree equals the largest coefficient of (1+z)^(p−d)(1+2z)^(d−1).",
+    "page": 14,
+    "source": "Corollary 5.4"
+  },
+  {
     "id": "faces-of-the-joint-readout-body",
     "title": "Exposed faces of the joint readout body",
     "statement": "For interior old moments through degree n, the p-dimensional body has largest proper exposed face dimension max(0, ⌊(p − n)/2⌋). Boundary readouts have unique representing measures and interior ones have infinitely many.",
@@ -51,9 +58,9 @@
   {
     "id": "gram-compression-with-confluent-poles",
     "title": "Gram compression with confluent poles",
-    "statement": "Hermite interpolation and the polynomial Chinese remainder decomposition reduce the Gram representation to at most three blocks of size at most p, with atom bounds for the joint data.",
-    "page": 18,
-    "source": "Theorem 7.1"
+    "statement": "A triangular Hermite interpolation chart and a Schur complement reduce feasibility to at most three affine matrix blocks of size at most p, independent of the old moment order. The exact minimum common support size is a fixed rank plus the residual Hankel rank.",
+    "page": 19,
+    "source": "Theorem 7.1 (cont.)"
   },
   {
     "id": "marginal-atom-counts-can-be-misleading",

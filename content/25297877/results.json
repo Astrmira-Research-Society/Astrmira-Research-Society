@@ -2,7 +2,7 @@
   {
     "id": "a-coefficient-independent-gain-above-one-half",
     "title": "A coefficient-independent gain above one half",
-    "statement": "For positive integers with a + b = c + d and distinct unordered pairs, [1,N] contains a set of size at least N^(1/2 + 8 × 10⁻¹²) on which ax + by = cz + dw has only constant solutions. The computer-assisted bound allows the threshold N to depend on the coefficients.",
+    "statement": "For fixed positive integer coefficients with a + b = c + d and distinct unordered pairs, every sufficiently large N admits a set of at least N^(1/2 + 8 × 10⁻¹²) integers in [1,N] on which ax + by = cz + dw has only constant solutions. The threshold for N may depend on the coefficients.",
     "page": 1,
     "source": "Theorem 1"
   },
@@ -23,16 +23,23 @@
   {
     "id": "recovering-a-digit-erased-modulo-a-prime",
     "title": "Recovering a digit erased modulo a prime",
-    "statement": "A construction uses later digit positions to recover the variable lost in a modular projection. Local tests and equal-histogram words turn this delayed constraint into an integer-set bound.",
+    "statement": "If a prime p ≥ 5 divides exactly one coefficient, recovering the erased digit at later positions gives an exponent strictly above one half for every positive valuation. For p = 3 the same result holds when the valuation is even.",
     "page": 16,
     "source": "Part III"
   },
   {
     "id": "two-unequal-recovery-delays",
     "title": "Two unequal recovery delays",
-    "statement": "Synchronising the multipliers handles two different delays. The prime two uses separate whole and offset windows and a count of the offset histories.",
+    "statement": "When a prime divides exactly two coefficients to unequal positive orders of the same parity, the construction synchronises two delays and gives an exponent strictly above one half. The prime two requires a separate offset-window argument.",
     "page": 20,
     "source": "Part IV"
+  },
+  {
+    "id": "uniform-compression-at-a-large-isolated-prime",
+    "title": "Uniform compression at a large isolated prime",
+    "statement": "If a prime above two billion divides exactly one coefficient, the exponent exceeds 0.5008. The estimate is uniform in its valuation and the remaining residues and requires no square-product condition.",
+    "page": 25,
+    "source": "Part V"
   },
   {
     "id": "bounding-the-nonsquare-cases",

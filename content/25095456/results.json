@@ -2,7 +2,7 @@
   {
     "id": "three-erased-bytes-and-the-first-unique-layout",
     "title": "Three erased bytes and the first unique layout",
-    "statement": "With known offsets, decoded complement and length, and a trusted Adler-32 trailer, the smallest span permitting universal recovery of three missing bytes is 256. Four or more erased bytes never admit a universally unique layout.",
+    "statement": "With a trusted Adler-32 checksum and all other bytes known, the minimum span permitting universal three-byte recovery is 256. At that span precisely the 128 odd interior offsets work. No layout with four or more erasures has universal uniqueness.",
     "page": 3,
     "source": "Theorem 2.1"
   },
@@ -30,21 +30,28 @@
   {
     "id": "recovery-of-one-nominated-byte",
     "title": "Recovery of one nominated byte",
-    "statement": "The minimax worst-case list is 224 at 31 erasures, 240 at 32 and 255 at 33. It reaches all 256 byte values from 34 onwards.",
+    "statement": "For pairwise distinct offset residues modulo 65,521, the minimax worst-case list for one designated byte has size 224 at 31 erasures, 240 at 32, 255 at 33 and 256 from 34 onwards. This is a worst-case list size over observations.",
     "page": 9,
     "source": "Theorem 4.1 (cont.)"
   },
   {
     "id": "joint-saturation-for-designated-coordinates",
     "title": "Joint saturation for designated coordinates",
-    "statement": "The joint list analysis determines saturation thresholds up to 126 designated coordinates, including m*(33) = 47, m*(70) = 77 and m*(126) = 130.",
+    "statement": "With distinct offset residues, the paper determines the minimum count of additional erased bytes guaranteeing joint saturation across layouts for r designated bytes through r = 126. Examples include m*(33) = 47, m*(70) = 77 and m*(126) = 130.",
     "page": 11,
     "source": "Theorem 5.1"
   },
   {
     "id": "repeated-offset-residues",
     "title": "Repeated offset residues",
-    "statement": "When offsets coincide modulo 65,521 the paper gives classwise uniqueness criteria and separate two-class thresholds of 256 and 257 per class.",
+    "statement": "If all other erasures occupy a single different residue class, one nominated byte remains identifiable regardless of their count. For two other classes, the sharp uniform thresholds for joint saturation are 256 per class for one nominated byte and 257 for two or more.",
+    "page": 12,
+    "source": "Theorem 6.1, pp. 12–13"
+  },
+  {
+    "id": "individual-and-joint-ambiguity-can-differ",
+    "title": "Individual and joint ambiguity can differ",
+    "statement": "In a single residue class with 258 unknown bytes every attainable observation allows all 256 values for each individual byte. At class mass zero there are still pairs of values that two nominated bytes cannot take together.",
     "page": 12,
     "source": "Theorem 6.1"
   }

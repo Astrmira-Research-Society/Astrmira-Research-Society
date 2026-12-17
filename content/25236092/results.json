@@ -2,7 +2,7 @@
   {
     "id": "the-endpoint-coefficient-at-p-1",
     "title": "The endpoint coefficient at p = 1",
-    "statement": "For Fourier support in the Euclidean unit ball the paper establishes the proposed high-dimensional endpoint correction and places c* strictly between 0.8031 and 0.8032.",
+    "statement": "For Fourier support in the Euclidean unit ball, the endpoint constant multiplied by 2^(d) has leading term π/2 and first correction −c* d^(−1/3), with 0.8031 < c* < 0.8032. The coefficient of d^(−2/3) is forced to be (c*)²/π.",
     "page": 1,
     "source": "Theorem 1.1"
   },
@@ -21,10 +21,17 @@
     "source": "Theorem 1.3"
   },
   {
+    "id": "asymptotics-of-the-minimising-profile",
+    "title": "Asymptotics of the minimising profile",
+    "statement": "For fixed dimension and exponent the unique real-on-real minimising profile has a cosine asymptotic in the closed first quadrant after power rescaling. On the positive real axis the error and its derivative have square-summable suprema over successive unit intervals.",
+    "page": 3,
+    "source": "Proposition 2.1"
+  },
+  {
     "id": "certifying-the-numerical-enclosure",
     "title": "Certifying the numerical enclosure",
-    "statement": "The endpoint estimate uses interval arithmetic on two explicit trial functions. The numerical input to the argument consists of inequalities on their energies.",
-    "page": 18,
-    "source": "Proposition 7.2"
+    "statement": "Two piecewise bicubic test functions give certified energy bounds on opposite sides of the endpoint coefficient. Appendix A evaluates their energies with ball arithmetic, without assuming regularity of the exact minimiser.",
+    "page": 15,
+    "source": "Proposition 7.2 and Appendix A"
   }
 ]

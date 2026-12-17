@@ -9,7 +9,7 @@
   {
     "id": "observation-error-and-reversal-error-enter-differently",
     "title": "Observation error and reversal error enter differently",
-    "statement": "The minimum total dimension follows the observation-accuracy scale. The odd dimension follows the same scale evaluated at the larger of the observation and reversal tolerances.",
+    "statement": "Write P(u) = min(N, ln(N/u)) with P(0) = N and K(u) = P(u)(1 + ln(N/P(u))). In the calibrated sampling model the minimum total dimension has order K(ε), while the minimum odd dimension has order K(max(ε,η)) for observation and reversal errors bounded by ε and η below one.",
     "page": 2,
     "source": "Theorem 1"
   },
@@ -35,6 +35,13 @@
     "source": "Lemma 4"
   },
   {
+    "id": "a-dimension-test-from-target-covariances",
+    "title": "A dimension test from target covariances",
+    "statement": "An explicit combination of the target reflection matrix and covariance matrix bounds the required number of odd coordinates by its negative index. The test uses the observation tolerance and an entropy-rate ceiling over the chosen offsets.",
+    "page": 7,
+    "source": "Proposition 6"
+  },
+  {
     "id": "realising-a-rational-covariance-at-both-minima",
     "title": "Realising a rational covariance at both minima",
     "statement": "A stable exponential-polynomial covariance admits an equilibrium realisation with total dimension equal to reflection-kernel rank and odd dimension equal to its negative index. A zero right derivative at the origin gives continuously differentiable positions.",
@@ -42,10 +49,24 @@
     "source": "Lemma 8"
   },
   {
+    "id": "four-odd-coordinates-versus-fifty-two",
+    "title": "Four odd coordinates versus fifty-two",
+    "statement": "A 56-dimensional model with four odd coordinates gives 111 samples whose exact equilibrium realisation needs 52 odd coordinates. Even observing its entire hidden path over the record gives optimal time-direction success below 0.500059.",
+    "page": 10,
+    "source": "§3.3"
+  },
+  {
     "id": "positive-quadrature-with-kinetic-calibration",
     "title": "Positive quadrature with kinetic calibration",
     "statement": "The approximation keeps the first three rate moments, starting with order zero, exact. At exact sampling it also matches all observed lags with at most N/2 + O(1) atoms.",
     "page": 12,
     "source": "Lemma 9"
+  },
+  {
+    "id": "the-extra-obstruction-from-kinetic-calibration",
+    "title": "The extra obstruction from kinetic calibration",
+    "statement": "Under the stated relaxation-density and velocity-variance bounds, the sum of odd dimension and entropy rate is at least a constant times the squared iterated logarithm of the precision scale. This constraint still applies with unrestricted even dimension.",
+    "page": 18,
+    "source": "Appendix A, Proposition 10"
   }
 ]

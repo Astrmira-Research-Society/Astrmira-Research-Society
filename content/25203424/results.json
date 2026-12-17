@@ -21,6 +21,13 @@
     "source": "Lemma 2"
   },
   {
+    "id": "a-reversible-record-that-reveals-every-odd-direction",
+    "title": "A reversible record that reveals every odd direction",
+    "statement": "For a periodic scalar sum of m independent Gaussian rotating pairs, sine probes applied to 5m samples recover all m odd directions almost surely at any fixed error level. The observed scalar law itself is reversible.",
+    "page": 5,
+    "source": "§2.3"
+  },
+  {
     "id": "an-entropy-rate-curve-from-the-same-data",
     "title": "An entropy-rate curve from the same data",
     "statement": "Away from equilibrium, one record gives simultaneous lower bounds on the hidden path’s relative entropy rate for every proposed odd count at least as large as the true count.",
@@ -28,10 +35,31 @@
     "source": "Theorem 3"
   },
   {
+    "id": "a-ceiling-on-what-the-test-can-certify",
+    "title": "A ceiling on what the test can certify",
+    "statement": "At a given window, temporal correction and minimum search charge, the negative index of a single full-space contrast matrix bounds the attainable count even after optimising the metric and probe subspace.",
+    "page": 9,
+    "source": "Eq. (4.10)"
+  },
+  {
     "id": "independent-detector-poles",
     "title": "Independent detector poles",
     "statement": "A joint six-channel matrix allows a uniform test over a different unknown causal pole on each of three axes, retaining the temporal correction for the response window.",
     "page": 12,
     "source": "Proposition 4"
+  },
+  {
+    "id": "a-detector-can-change-the-inferred-count",
+    "title": "A detector can change the inferred count",
+    "statement": "A symmetric three-tap readout of independent Gaussian inputs makes the instantaneous test eventually require an odd direction with probability tending to one. Permitting the response and its delay restores an all-even model.",
+    "page": 14,
+    "source": "§7, Detector example"
+  },
+  {
+    "id": "removing-clusters-of-external-tones",
+    "title": "Removing clusters of external tones",
+    "statement": "A finite-grid polynomial projection bounds the relative residual energy of a sum of nearby tones without a minimum frequency separation. The correction handles near cancellation within a band without fitting the individual frequencies.",
+    "page": 17,
+    "source": "Appendix B, Eq. (B.2)"
   }
 ]

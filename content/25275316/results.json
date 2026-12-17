@@ -40,5 +40,12 @@
     "statement": "Reading q < k distinct raw rows before choosing d tests leaves error of order min(1,d/√(k−q)). For depth-r binary threshold trees the worst transcript error instead has order min(1,2ʳ/√k).",
     "page": 8,
     "source": "Corollary 8.1"
+  },
+  {
+    "id": "allowing-a-third-branch-for-equality",
+    "title": "Allowing a third branch for equality",
+    "statement": "For a depth-r threshold tree with separate negative, zero and positive branches, applying the joint bound to all nodes gives transcript error O(min(1, 3ʳ/√k)). The binary construction supplies a lower bound of order min(1, 2ʳ/√k), leaving the sharp ternary rate open.",
+    "page": 9,
+    "source": "Raw observations and adaptive questions"
   }
 ]

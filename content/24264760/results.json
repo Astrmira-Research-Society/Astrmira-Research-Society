@@ -1,10 +1,17 @@
 [
   {
+    "id": "a-midpoint-approximation-for-arbitrary-admissible-families",
+    "title": "A midpoint approximation for arbitrary admissible families",
+    "statement": "Maximising the nominal score gives regret at most twice optimal for every admissible family. With forbidden cells the nominal solution can be found in cubic time and quadratic space.",
+    "page": 8,
+    "source": "Proposition 2.1"
+  },
+  {
     "id": "an-output-optimal-regret-map",
     "title": "An output-optimal regret map",
-    "statement": "Crossing the 13 Allen interval relations on each axis partitions rectangle pairs into 169 ownership classes. The complete grid map takes O(n⁴) time and can be streamed by row with cubic workspace.",
+    "statement": "Crossing the 13 interval relations per axis gives 169 classes. Every regret and a deterministic worst competitor can be computed in O(n⁴) time. The row-streamed construction uses O(n³) auxiliary space in addition to the retained quartic output.",
     "page": 10,
-    "source": "Theorem 2.4"
+    "source": "Theorem 2.4 and Corollary 2.5, pp. 10–11"
   },
   {
     "id": "merging-two-certificate-streams-online",
@@ -14,11 +21,32 @@
     "source": "Proposition 2.8"
   },
   {
+    "id": "the-minimum-byte-offline-solution",
+    "title": "The minimum-byte offline solution",
+    "statement": "Monotonicity lets a staircase search find the cheapest accepted pair of prefixes or certify infeasibility with at most the two stream lengths plus one certificate evaluation.",
+    "page": 14,
+    "source": "Proposition 2.7"
+  },
+  {
     "id": "one-decision-on-a-masked-grid",
     "title": "One decision on a masked grid",
     "statement": "With arbitrary forbidden cells the minimax selector computes the optimum, a tie-broken minimiser and a competitor in cubic time using cubic space.",
     "page": 15,
     "source": "Theorem 3.1"
+  },
+  {
+    "id": "randomisation-cannot-improve-the-universal-merge-ratio",
+    "title": "Randomisation cannot improve the universal merge ratio",
+    "statement": "On finite two-stream instances under the full-box acceptance rule, two is the best universal expected byte-cost ratio even for randomised policies. Equal-unit-cost chains approach this bound.",
+    "page": 15,
+    "source": "Proposition 2.9"
+  },
+  {
+    "id": "finding-a-regret-optimizer-when-the-value-is-zero",
+    "title": "Finding a regret optimizer when the value is zero",
+    "statement": "With zero uncertainty the minimax regret value vanishes, yet returning an optimizing rectangle solves maximum-weight subarray on the same grid with only O(n²) extra work. This reduction distinguishes the optimizer from the scalar value.",
+    "page": 16,
+    "source": "Proposition 3.4"
   },
   {
     "id": "one-uncertain-face-carries-a-value-reduction",
@@ -40,6 +68,13 @@
     "statement": "For fixed positive ε, a sufficiently deep constant-level checkpoint schedule uses O(n³) time and O(n^(2+ε)) live words. Logarithmically many levels give O(n² log n) live words with O(n³ log n) replay work.",
     "page": 20,
     "source": "Proposition 4.3"
+  },
+  {
+    "id": "arbitrary-max-plus-products-occur-inside-the-suffix-table",
+    "title": "Arbitrary max-plus products occur inside the suffix table",
+    "statement": "A zero-radius, unmasked grid realises suffix products of arbitrary integer matrices. The first full product can require as many max-plus outer products as its matrix order.",
+    "page": 20,
+    "source": "Proposition 4.4"
   },
   {
     "id": "trading-live-storage-for-checkpoints",
@@ -70,6 +105,20 @@
     "source": "Theorem 6.2"
   },
   {
+    "id": "the-quotient-of-score-equivalent-flux-fields",
+    "title": "The quotient of score-equivalent flux fields",
+    "statement": "On an unblocked grid two face fields give identical scores on all rectangles exactly when their cell divergences agree. A linear prefix-sum lift realizes any prescribed balance array as a face field in O(n²) operations.",
+    "page": 27,
+    "source": "Proposition 6.1"
+  },
+  {
+    "id": "a-zero-regret-test-for-nonnegative-balances",
+    "title": "A zero-regret test for nonnegative balances",
+    "statement": "If the whole grid is admissible and all cells have nonnegative balance in every realization, the whole grid has zero regret. For affine modes over a unit box, the condition is equivalent to each baseline balance dominating the sum of absolute mode coefficients at that cell.",
+    "page": 28,
+    "source": "Theorem 6.3"
+  },
+  {
     "id": "a-masked-solver-for-one-coupled-mode",
     "title": "A masked solver for one coupled mode",
     "statement": "A dense nominal field and one signed mode admit exact minimax selection and a worst competitor in O(n³ log(n + 1)) time and quadratic space, including an infeasibility outcome.",
@@ -77,11 +126,18 @@
     "source": "Theorem 7.2"
   },
   {
+    "id": "a-separate-solver-for-two-coupled-modes",
+    "title": "A separate solver for two coupled modes",
+    "statement": "A split into disjoint orthogonal ranges in two coordinate systems solves the masked two-mode problem in O(n³ log²(n+1)) operations and quadratic live storage, preserving lexicographic witnesses.",
+    "page": 32,
+    "source": "Theorem 7.4"
+  },
+  {
     "id": "envelopes-with-imperfect-physical-models",
     "title": "Envelopes with imperfect physical models",
-    "statement": "Six classes of masked intervals give an O(n⁶) envelope computation when the affine balance model has a certified residual.",
+    "statement": "For a two-mode balance approximation with certified cellwise residual bounds, six interval classes give exact lower and upper envelopes and lexicographic competitor and corner witnesses for all legal rectangles in O(n⁶) operations and O(n⁴) space.",
     "page": 33,
-    "source": "§7.3"
+    "source": "Theorem 7.6"
   },
   {
     "id": "streaming-with-quadratic-working-space",
@@ -89,5 +145,12 @@
     "statement": "For the unrestricted rectangle family an alternative construction streams every regret and first attaining competitor in O(n⁶) time using O(n²) working space.",
     "page": 37,
     "source": "Appendix A, Corollary A.2"
+  },
+  {
+    "id": "what-the-residual-envelopes-can-prune",
+    "title": "What the residual envelopes can prune",
+    "statement": "In the nine-rectangle finite-volume example, the envelope test prunes six rectangles and keeps both optimal singletons plus the whole grid. At either optimal singleton the physical regret is four between certified bounds of three and five.",
+    "page": 44,
+    "source": "Table 10"
   }
 ]

@@ -2,7 +2,7 @@
   {
     "id": "quantitative-passage-from-tori-to-euclidean-space",
     "title": "Quantitative passage from tori to Euclidean space",
-    "statement": "The sharp periodic Bernstein–Nikolskii constant converges to the Euclidean one with error O(1/a) for 0 < p < q ≤ ∞, as the period parameter a grows through real values.",
+    "statement": "For a centrally symmetric convex frequency body and a homogeneous constant-coefficient differential operator, the sharp periodic L^(p)-to-L^(q) constant converges to the Euclidean one with error O(1/a) for 0 < p < q ≤ ∞, as the period parameter a grows through real values.",
     "page": 1,
     "source": "Theorem 1.1"
   },
@@ -19,6 +19,13 @@
     "statement": "For p < q the input mass outside radius R around a maximiser of the output is controlled by the deficit plus 1/R. Translated near-extremisers have subsequences converging strongly to a Euclidean extremiser.",
     "page": 2,
     "source": "Theorem 1.2"
+  },
+  {
+    "id": "boundary-concentration-in-frequency-space",
+    "title": "Boundary concentration in frequency space",
+    "statement": "For p = 2 < q, the normalised spectral mass in the width-h boundary layer is at most a constant times the deficit plus h, with an additional 1/a term on sufficiently large tori.",
+    "page": 11,
+    "source": "Corollary 5.1"
   },
   {
     "id": "when-complex-inputs-improve-the-constant",

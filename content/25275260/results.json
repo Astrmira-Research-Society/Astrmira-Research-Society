@@ -28,6 +28,13 @@
     "source": "§6.4"
   },
   {
+    "id": "a-finite-sieve-for-perfect-b-sets",
+    "title": "A finite sieve for perfect B₅ sets",
+    "statement": "Among sizes 4 through 999,999, the first integer test excludes 999,955 values and the second another 33. Only 4, 6, 7, 10, 16, 25, 52 and 64 require the prime-quotient argument. Repeated greatest common divisors suffice for the sieve.",
+    "page": 7,
+    "source": "§6.3, integer certificate"
+  },
+  {
     "id": "explicit-examples-at-every-admissible-size",
     "title": "Explicit examples at every admissible size",
     "statement": "The singleton in the trivial group, the pair {0,1} modulo six and the triple {(0,0),(0,1),(1,2)} in ℤ/3 × ℤ/9 realise all three cardinalities.",

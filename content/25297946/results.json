@@ -16,9 +16,16 @@
   {
     "id": "scaling-the-four-block-loss",
     "title": "Scaling the four-block loss",
-    "statement": "The comparison of matching-root moments can be rescaled by the actual square deficit. This gives a quantitative loss for four blocks beyond the strict extremal comparison.",
-    "page": 5,
-    "source": "Part I"
+    "statement": "For four blocks, k ≥ 2 and n = 4k, let V = n!(3/4)ⁿ. A board inequivalent to the block board loses more than both V/(5000k²) and ΔV/(20000k⁴) extensions, where Δ counts missing four-cycles relative to the block board.",
+    "page": 2,
+    "source": "Part I, Eq. (1)"
+  },
+  {
+    "id": "a-minimum-defect-in-the-three-block-case",
+    "title": "A minimum defect in the three-block case",
+    "statement": "For k ≥ 5, every inequivalent board is missing at least 2(k−1)² four-cycles relative to the three-block board. Its relative extension loss exceeds 1/(1000k²), even at the smallest defect.",
+    "page": 7,
+    "source": "Part II, Eq. (1)"
   },
   {
     "id": "closing-the-signed-three-block-comparison",

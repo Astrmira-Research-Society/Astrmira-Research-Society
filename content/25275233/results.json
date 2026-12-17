@@ -2,7 +2,7 @@
   {
     "id": "exact-subsequence-length-for-every-turn-budget",
     "title": "Exact subsequence length for every turn budget",
-    "statement": "A discrete optimisation over one integer gives the guaranteed maximum subsequence length in a permutation of n keys with at most k changes of direction. The same formula determines the inverse capacity at a prescribed length.",
+    "statement": "For n ≥ 1 and turn budget k ≥ 1, set Nₘ = km(m+1)/2 + ⌊(m+1)²/4⌋. The guaranteed length is the minimum of ⌈(n+Nₘ)/(m+1)⌉ over integers m ≥ 0. The largest n with guarantee at most T is the maximum of (m+1)T − Nₘ over the same indices.",
     "page": 1,
     "source": "Theorem 1.1"
   },
@@ -10,6 +10,13 @@
     "id": "a-uniform-second-order-correction",
     "title": "A uniform second-order correction",
     "statement": "As n/k grows, the guaranteed mass fraction in both models is √((2k+1)/n) − k/(2n) + O((k/n)^(3/2)).",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "exact-weighted-values",
+    "title": "Exact weighted values",
+    "statement": "Both weight models give 2/(m+1) at length Nₘ for m ≥ 1. For r ≥ 1 and 1 ≤ h ≤ k+1 they also give exactly ((2k+1)r+h)/n at length n = N₂ᵣ + (2r+1)h − r.",
     "page": 2,
     "source": "Theorem 1.2"
   },
@@ -26,13 +33,6 @@
     "statement": "Xu’s rounded lower bound is exact at all lengths through six turns. For each fixed k ≥ 7 it falls short by one at infinitely many lengths forming an explicitly counted density-zero set.",
     "page": 7,
     "source": "§7"
-  },
-  {
-    "id": "exact-weighted-values",
-    "title": "Exact weighted values",
-    "statement": "Both the independent-weight and linked-value problems have optimum fraction 2/(m + 1) at every knot Nₘ defined in Theorem 1.1. The construction also determines an infinite family of interior lengths.",
-    "page": 7,
-    "source": "§8"
   },
   {
     "id": "when-the-number-of-turns-is-proportional-to-length",

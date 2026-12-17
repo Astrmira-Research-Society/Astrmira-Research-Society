@@ -23,9 +23,23 @@
   {
     "id": "small-convex-design-problems",
     "title": "Small convex design problems",
-    "statement": "The fixed-error problem reduces to a strictly convex one-dimensional optimisation. Joint-error design admits a two-dimensional convex reduction, with limiting schedules covering strict timing boundaries.",
+    "statement": "For 0 < k < 1 the reduced fixed-error programme has a unique minimiser. With joint errors, adaptive and fixed infima equal a two-variable convex minimum. Strictly chronological schedules can approach this value, even when legal attainment is unresolved.",
     "page": 11,
-    "source": "§3.2"
+    "source": "Theorems 3.1 and 3.5, pp. 7–11"
+  },
+  {
+    "id": "design-before-the-terminal-mass-is-known",
+    "title": "Design before the terminal mass is known",
+    "statement": "If the exact endpoint arrives only after the interior readings, designing for the upper endpoint of a known mass interval is minimax among deterministic policies. This extends to ordinary nonnegative integrable production rates.",
+    "page": 11,
+    "source": "Corollary 3.4"
+  },
+  {
+    "id": "joint-reading-errors-on-physical-time-intervals",
+    "title": "Joint reading errors on physical time intervals",
+    "statement": "With known integrable nonnegative loss and a transformed-mass cap B, the fixed and adaptive infimal diameters agree for both measures and unrestricted integrable rates under rectangular interior and terminal errors. With no loss the value is min(B, 2η) for terminal half-error η.",
+    "page": 12,
+    "source": "Corollary 3.6"
   },
   {
     "id": "a-compact-convex-class-with-an-adaptive-gain",
@@ -37,16 +51,30 @@
   {
     "id": "gluing-smooth-paths-at-a-crossing",
     "title": "Gluing smooth paths at a crossing",
-    "statement": "Closure under maxima on the compact convex smooth class forces derivative matching at crossings. The theorem relates this rigidity to an intrinsic flow description for absolutely continuous paths.",
+    "statement": "For a compact convex smooth class with common endpoints, closure under maxima and matching-jet pastes yields independent ordered one-parameter blocks. In the absolutely continuous setting, a vanishing pairwise Wronskian and value-matched pasting give the corresponding decomposition.",
     "page": 17,
     "source": "Theorem 5.2"
   },
   {
     "id": "approximate-closure-and-stability",
     "title": "Approximate closure and stability",
-    "statement": "Quantitative max closure gives additive control of the envelope. A multilobe construction and a balanced-core condition distinguish that control from stability of the adaptive ratio.",
+    "statement": "With a common Lipschitz bound on derivatives, an error δ in closure under maxima gives a sharp square-root scale for slope mismatch at interior crossings. Even a connected region of positive width can hide arbitrarily many lobes with nearly independent contributions.",
     "page": 18,
     "source": "Theorem 5.3"
+  },
+  {
+    "id": "a-uniform-bound-on-adaptive-gain",
+    "title": "A uniform bound on adaptive gain",
+    "statement": "For a class sandwiched between a centrally symmetric convex class and its concentric copy scaled by ρ, the ratio of fixed to adaptive minimax error is at most 1/ρ at every budget with positive reference error.",
+    "page": 18,
+    "source": "Theorem 5.3(iii)"
+  },
+  {
+    "id": "failure-of-direct-convexity",
+    "title": "Failure of direct convexity",
+    "statement": "An explicit fourteen-step example lies strictly inside the chronological constraints with a unique largest gap. It demonstrates the convexity obstruction in the original chain variables that the reduced design avoids.",
+    "page": 30,
+    "source": "Appendix E"
   },
   {
     "id": "noise-only-at-the-terminal-endpoint",

@@ -9,14 +9,14 @@
   {
     "id": "one-estimate-from-sparse-to-dense-degrees",
     "title": "One estimate from sparse to dense degrees",
-    "statement": "For d ≥ 3 the correction to the exponential base raised to n has order √(n/(1 + log₍d−1₎ n)) with absolute comparison constants. The estimate includes multigraphs and, for d ≤ n, simple graphs.",
+    "statement": "For d ≥ 3 the minimum matching count is within absolute factors of Bⁿ √(n/(1 + log₍d−1₎ n)), where B = (d−1)^(d−1)/d^(d−2). This holds for regular bipartite multigraphs counting edge copies, and for simple graphs when d ≤ n.",
     "page": 1,
     "source": "Theorem 1"
   },
   {
     "id": "weighted-matchings-with-capped-marginals",
     "title": "Weighted matchings with capped marginals",
-    "statement": "A fractional perfect matching with each marginal at most p ≤ 1/2 − δ yields a multiplicative improvement of order √(n/(1 + log₍₁/ₚ₎ n)) over the corresponding entropy product for arbitrary positive edge weights.",
+    "statement": "For arbitrary positive edge weights, a positive fractional perfect matching with all marginals at most p ≤ 1/2 − δ gives a weighted matching sum at least the entropy product times C(δ) √(n/(1 + log₍₁/ₚ₎ n)). Parallel copies allow even p < 1/n.",
     "page": 2,
     "source": "Part I, (2)"
   },
@@ -33,5 +33,12 @@
     "statement": "A coloured configuration calculation controls the first two moments after short cycles are excluded. Applying the first moment to the conditioned family supplies simple extremal examples matching the lower bound in order.",
     "page": 16,
     "source": "Part II"
+  },
+  {
+    "id": "concentration-at-growing-girth",
+    "title": "Concentration at growing girth",
+    "statement": "For uniform labelled simple d-regular bipartite graphs with n vertices per side, d ≥ 3 and girth above a growing even g, suppose g³d²(d−1)^(2g) = o(n). The perfect matching count divided by its mean tends to one in L². Its mean is asymptotic to the configuration-model mean times exp(−H/2), where H is the harmonic number of index g/2.",
+    "page": 16,
+    "source": "Part II, Eq. (2)"
   }
 ]

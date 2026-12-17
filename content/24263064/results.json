@@ -2,16 +2,30 @@
   {
     "id": "pricing-coalesced-ssd-reads",
     "title": "Pricing coalesced SSD reads",
-    "statement": "Expanding page intervals by the request charge turns the optimal single-batch tariff into a union length. An endpoint sweep compiles the coverage representation in O(n log n + Λ) time, including owner incidences.",
+    "statement": "Expanding page intervals by the request charge turns the optimal single-batch tariff into a union length. For n logical actions generating m intervals, an endpoint sweep compiles the representation in O(m log m + n + Λ) time, where Λ counts unforced owner incidences.",
     "page": 6,
     "source": "Proposition 2.1 and Theorem 2.2, pp. 6–7"
   },
   {
+    "id": "optimal-certificates-from-an-alternating-winner-cover",
+    "title": "Optimal certificates from an alternating winner cover",
+    "statement": "With one paid exact level and arbitrary nonnegative monotone set costs, fixing alternating winners in the path–star comparison graph leaves a cheapest forced completion. At most 2^⌈k/2⌉ cost evaluations suffice for k < n and 2^⌊n/2⌋ for full sorting.",
+    "page": 8,
+    "source": "Theorem 3.1"
+  },
+  {
     "id": "an-oracle-lower-bound-for-ordered-ids",
     "title": "An oracle lower bound for ordered IDs",
-    "statement": "For ordered top-k IDs a deterministic optimum-certificate algorithm can require 2^⌈k/2⌉ − 1 monotone-oracle calls when k < n. At k = n the lower bound uses the floor of k/2. The corresponding bound for explicit single-file layouts remains open.",
+    "statement": "Write m = ⌈k/2⌉ for k < n and m = ⌊k/2⌋ for full sorting. Finding an optimal ordered-ID certificate can require 2ᵐ−1 deterministic monotone-oracle queries. Returning its exact cost as well can require all 2ᵐ. The analogous lower bound for explicit single-file layouts remains open.",
     "page": 9,
     "source": "Theorem 3.2"
+  },
+  {
+    "id": "two-file-certificates-by-minimum-cut",
+    "title": "Two-file certificates by minimum cut",
+    "statement": "With two paid levels, weighted coverage costs in each file and nonnegative scoring fees, fixing a comparison-graph vertex cover of size b reduces ordered top-k certificate optimization to at most 3ᵇ ordinary minimum cuts. For k = 10 the alternating cover yields at most 243 cuts.",
+    "page": 10,
+    "source": "Theorem 3.4"
   },
   {
     "id": "output-contracts-and-certificate-complexity",
@@ -35,9 +49,23 @@
     "source": "Theorems 4.2–4.3"
   },
   {
+    "id": "recognising-a-one-cut-case",
+    "title": "Recognising a one-cut case",
+    "statement": "For up to two levels after unary propagation, the stated shared-owner domain condition and a consistent assignment of row polarities allow one minimum cut. A parity traversal checks the sign constraints in linear time in the clause and incidence counts.",
+    "page": 17,
+    "source": "Theorem 4.2 (cont.)"
+  },
+  {
     "id": "three-meanings-of-batch-cost",
     "title": "Three meanings of batch cost",
-    "statement": "Realisable query sequences separate retrospective union cost, irrevocable sequential requests and offline coalesced batch planning. Sequential choices can lock later requests into a more expensive acquisition.",
+    "statement": "With m queries and unit request and page prices, the constructed private-record choices cost 2m under both union and sequential accounting. The joint optimum reads one shared record for cost three, independently of the query order.",
+    "page": 19,
+    "source": "Proposition 4.4"
+  },
+  {
+    "id": "batching-the-initial-reads-can-cost-more",
+    "title": "Batching the initial reads can cost more",
+    "statement": "On three SciFact queries, combining initial seeds before adaptive refinement raised modelled I/O cost by 9.18% or 17.69% relative to the stated sequential order. The cache contents changed which gaps could be bridged.",
     "page": 19,
     "source": "Proposition 4.4"
   },
@@ -51,7 +79,7 @@
   {
     "id": "metering-learned-guidance",
     "title": "Metering learned guidance",
-    "statement": "The online witness method can meter proposed reads against a fallback budget to retain a 2 + ε robustness bound under the paper’s guidance model.",
+    "statement": "With a single paid level, metering arbitrary proposals preserves exact ordering. Cost is at most C₀ + (2+ε)OPT for the fixed-owner baseline, where C₀ is the startup allowance. With the coalesced baseline the multiplier becomes 8+4ε.",
     "page": 22,
     "source": "Theorem 5.2"
   },
@@ -66,7 +94,7 @@
     "id": "where-the-modelled-i-o-savings-come-from",
     "title": "Where the modelled I/O savings come from",
     "statement": "On eight SciFact traces, combining reads of the same rows captured 94.97% of the modelled gap to the offline optimum. Requiring exact scores raised the modelled optimum by 27.46%.",
-    "page": 24,
+    "page": 25,
     "source": "Table 2"
   },
   {
@@ -79,8 +107,29 @@
   {
     "id": "combining-signs-and-projections",
     "title": "Combining signs and projections",
-    "statement": "With the same 40.321 MB memory budget on COCO-128, joint sign and projection bounds reduced source reads from 12.468 to 7.594 MB and wall time from 27.433 to 23.841 ms.",
+    "statement": "On the first COCO-128 panel, changing from standalone residual signs to joint signs and projections at 40.321 MB of resident memory reduced source reads per query from 12.468 to 7.594 MB and wall time from 27.433 to 23.841 ms.",
     "page": 29,
     "source": "Table 4"
+  },
+  {
+    "id": "changing-quantisers-at-fixed-memory",
+    "title": "Changing quantisers at fixed memory",
+    "statement": "On the second COCO-128 panel at 40.355 MB, five-bit scalar Lloyd coding cut wall time from 21.906 to 20.651 ms relative to the five-bit conditional mean. Both returned the exact ordered top ten.",
+    "page": 29,
+    "source": "Table 4"
+  },
+  {
+    "id": "candidate-reduction-on-nfcorpus",
+    "title": "Candidate reduction on NFCorpus",
+    "statement": "On NFCorpus-259, joint signs lowered the average rows per query from 137.1 to 105.4 relative to independent signs. This is a 23.15% reduction in candidate rows. The table reports no transfer latency for this comparison.",
+    "page": 29,
+    "source": "Table 4"
+  },
+  {
+    "id": "the-cost-of-ordering-varies-by-query",
+    "title": "The cost of ordering varies by query",
+    "statement": "On four of the eight SciFact queries the unordered and ordered ID optima coincided. The other four paid an ordering premium. Residual conditioning reduced the 240 feasible cut calls to 13 without changing the modelled optimum.",
+    "page": 35,
+    "source": "Appendix C, Table 5"
   }
 ]

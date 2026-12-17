@@ -23,7 +23,7 @@
   {
     "id": "a-shrinking-airy-regime",
     "title": "A shrinking Airy regime",
-    "statement": "On the subcritical side with ε tending to zero and mε² diverging, deterministic edge spacings have scale m^(−2/3) ε^(1/6). The smaller random translation uses the same shift and requires the full deterministic centre.",
+    "statement": "When ε tends to zero from the subcritical side and mε² diverges, deterministic Airy spacings at fixed ranks have scale m^(−2/3) ε^(1/6). The common random translation has scale 1/(m√ε) and is measured from the full annealed centre.",
     "page": 4,
     "source": "Theorem 1.3"
   },
@@ -40,5 +40,19 @@
     "statement": "The first-order expansion controls the summed residual even with fixed exponential weights in the critical and transverse coordinates, uniformly for bounded detuning.",
     "page": 14,
     "source": "Proposition 5.2"
+  },
+  {
+    "id": "a-fixed-parameter-airy-limit",
+    "title": "A fixed-parameter Airy limit",
+    "statement": "For fixed transmissions in the paper’s subcritical turning-point regime, the annealed centres have Airy spacings. At order 1/m the first finitely many ranks share a random translation whose limit is a functional of the analytic profile.",
+    "page": 19,
+    "source": "Theorem 8.1"
+  },
+  {
+    "id": "transform-bounds-for-the-common-random-shift",
+    "title": "Transform bounds for the common random shift",
+    "statement": "The limiting Lee–Yang shift has exponential moments of every real order, a positive mean and a strictly negative third cumulant. Its characteristic function decays at least exponentially in absolute frequency.",
+    "page": 22,
+    "source": "Proposition 9.1 and Eq. (9.1)"
   }
 ]

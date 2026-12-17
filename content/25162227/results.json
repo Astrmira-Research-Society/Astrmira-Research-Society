@@ -35,6 +35,13 @@
     "source": "Theorem 3"
   },
   {
+    "id": "a-one-vertex-transfer-between-the-two-extremal-problems",
+    "title": "A one-vertex transfer between the two extremal problems",
+    "statement": "For d ≥ 3 at fixed order n ≥ d+1, the largest facet transversal number of an inscribed simplicial d-polytope is at least the Delaunay maximum in dimension d−1 and exceeds it by at most one. At n = d+1 the difference is one.",
+    "page": 4,
+    "source": "Proposition 4"
+  },
+  {
     "id": "a-separate-qualitative-proof-in-lean",
     "title": "A separate qualitative proof in Lean",
     "statement": "The formal construction repeats levels for each pair of labels and uses binary branching to bound independent-set density. Its stated scope is the qualitative existence result.",

@@ -9,7 +9,7 @@
   {
     "id": "a-finite-imaginary-time-comparison",
     "title": "A finite imaginary-time comparison",
-    "statement": "The comparison extends to products of positive imaginary-time evolutions with separate bounds at each step, controlling projective contraction and subleading spectral quantities.",
+    "statement": "For products of positive-time imaginary evolutions with positive transverse fields and positive transverse floors, the reference product bounds projective diameter and the second-to-first ratios for eigenvalue moduli and singular values. The factors need not commute.",
     "page": 2,
     "source": "Theorem 1.2"
   },
@@ -28,11 +28,25 @@
     "source": "Corollary 2.2"
   },
   {
+    "id": "bounding-the-extremal-gap-at-finite-imaginary-time",
+    "title": "Bounding the extremal gap at finite imaginary time",
+    "statement": "Two reference amplitudes between the all-plus and all-minus configurations give a certified interval for the minimum gap at any time t > 0. Its width is at most 2 ln(n)/t for n sites.",
+    "page": 8,
+    "source": "Corollary 4.2"
+  },
+  {
     "id": "strict-monotonicity-on-connected-support",
     "title": "Strict monotonicity on connected support",
     "statement": "For the connected reference model with positive transverse fields, stronger positive bonds strictly decrease the gap and increasing any transverse field strictly increases it. Equality forces saturation of the magnitude bounds.",
     "page": 9,
     "source": "Theorem 5.1"
+  },
+  {
+    "id": "all-minimisers-in-the-aligned-class",
+    "title": "All minimisers in the aligned class",
+    "statement": "If spin flips can make the couplings and longitudinal fields simultaneously nonnegative on connected reference support, equality requires every bond and transverse magnitude to saturate its bound and all longitudinal fields to vanish. These conditions suffice.",
+    "page": 10,
+    "source": "Corollary 5.3"
   },
   {
     "id": "all-two-site-minimisers",
@@ -44,7 +58,7 @@
   {
     "id": "separating-the-first-odd-and-even-excitations",
     "title": "Separating the first odd and even excitations",
-    "statement": "On connected positive-bond support of size at least two the first excitation is simple and odd. The even gap strictly exceeds twice the full gap. For disconnected support equality occurs exactly when two or more components tie for the smallest gap.",
+    "statement": "For the zero-longitudinal-field ferromagnet with positive transverse fields on connected support of at least two sites, the first excitation is simple and odd. The even gap strictly exceeds twice the full gap. On disconnected support equality occurs exactly when components tie for the smallest gap.",
     "page": 12,
     "source": "Theorem 7.1"
   },

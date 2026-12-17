@@ -42,6 +42,20 @@
     "source": "Corollary 2.3"
   },
   {
+    "id": "an-exact-test-on-the-five-vertex-wheel",
+    "title": "An exact test on the five-vertex wheel",
+    "statement": "For positive weights the wheel admits a determinantal power precisely when one of the two specified equalities between Hamilton-cycle amplitude products holds. Its feasible exponents are then exactly the positive even integers.",
+    "page": 6,
+    "source": "Proposition 3.1"
+  },
+  {
+    "id": "parallel-paths-have-an-explicit-least-power",
+    "title": "Parallel paths have an explicit least power",
+    "statement": "For a graph made of m ≥ 2 internally disjoint paths with common endpoints and no other edges, every positive weighting gives the same least exponent 2^⌊(m−1)/2⌋.",
+    "page": 11,
+    "source": "Corollary 5.2"
+  },
+  {
     "id": "a-small-pencil-and-a-large-determinantal-power",
     "title": "A small pencil and a large determinantal power",
     "statement": "The matching cone of K₂,ₘ has a real symmetric pencil of order m² + m + 1 at any positive weights. The least order for a definite determinantal power grows exponentially in m.",
@@ -61,5 +75,33 @@
     "statement": "If both forbidden minors are excluded and the graph contains no K₄ subgraph, the least exponent is independent of the positive edge weights.",
     "page": 17,
     "source": "Corollary 6.3"
+  },
+  {
+    "id": "approximating-a-feasible-exponent",
+    "title": "Approximating a feasible exponent",
+    "statement": "On the shared-edge tetrahedron family, producing a feasible exponent strictly below twice the minimum on every input would compute the exact minimum. A polynomial-time algorithm with that guarantee would imply P = NP.",
+    "page": 19,
+    "source": "Corollary 7.1"
+  },
+  {
+    "id": "independent-edge-variables-change-the-forbidden-minors",
+    "title": "Independent edge variables change the forbidden minors",
+    "statement": "When each edge has its own indeterminate, a definite Hermitian representation of a power exists exactly for graphs with no K₄ minor. On these graphs the feasible powers coincide with those at any fixed positive weighting.",
+    "page": 19,
+    "source": "Theorem 8.1"
+  },
+  {
+    "id": "when-a-real-symmetric-pencil-needs-twice-the-power",
+    "title": "When a real symmetric pencil needs twice the power",
+    "statement": "On the minor-free class, a reduced block with binary polar rank 2h has least real symmetric exponent 2^(h) if its quadratic character sum is positive and 2^(h+1) otherwise. The graph minimum is the largest block minimum.",
+    "page": 20,
+    "source": "Proposition 8.2"
+  },
+  {
+    "id": "an-obstruction-for-high-temperature-ising-polynomials",
+    "title": "An obstruction for high-temperature Ising polynomials",
+    "statement": "If the graph contains either forbidden minor, a nonempty open set of positive weights has a common high-temperature interval on which the spin polynomial lies outside the coefficient closure of normalised determinantal powers.",
+    "page": 21,
+    "source": "§8.3"
   }
 ]

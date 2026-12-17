@@ -2,7 +2,7 @@
   {
     "id": "the-three-pair-threshold-for-infinite-correspondence",
     "title": "The three-pair threshold for infinite correspondence",
-    "statement": "The one-sided infinite Post correspondence problem is Π⁰₁-complete for three distinct pairs of nonempty binary words. Combining this with the known two-pair decision procedure fixes the threshold.",
+    "statement": "The one-sided infinite Post correspondence problem is Π⁰₁-complete for every fixed number of distinct nonempty binary tiles from three upwards. The known decision result for one or two tiles sets the threshold at three.",
     "page": 2,
     "source": "Corollary 1.2"
   },
@@ -33,6 +33,13 @@
     "statement": "The formal predicate requiring agreement at every output bit is equivalent to prefix comparability at every finite stage. The common index sequence has no imposed first tile.",
     "page": 13,
     "source": "Formal verification"
+  },
+  {
+    "id": "a-computable-candidate-even-when-existence-is-undecidable",
+    "title": "A computable candidate even when existence is undecidable",
+    "statement": "A total algorithm returns the jth term of a candidate tile sequence for every input n. Whenever a match exists the candidate is that match. The candidates converge prefix by prefix to an ultimately periodic sequence.",
+    "page": 13,
+    "source": "Corollary 5.4"
   },
   {
     "id": "the-scope-of-the-lean-result",

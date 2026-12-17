@@ -2,7 +2,7 @@
   {
     "id": "a-threshold-for-estimating-a-zero-free-strip",
     "title": "A threshold for estimating a zero-free strip",
-    "statement": "Below the critical variance floor the limiting worst absolute error is half the maximal ambiguity Ω. The lower bound persists for deterministic analytic queries that stop after finitely many observations at every law.",
+    "statement": "For laws on a known unit interval the zero-free strip height is uniformly estimable exactly at variance floors v ≥ 1/16, or v ≥ 1/32 under reflection symmetry. Below threshold the limiting minimax absolute error is half the maximum ambiguity Ω, even allowing deterministic analytic queries with finite stopping at every law.",
     "page": 3,
     "source": "Theorem 1.1"
   },
@@ -16,7 +16,7 @@
   {
     "id": "finite-exact-information-at-one-law",
     "title": "Finite exact information at one law",
-    "statement": "At infinite-support laws, finitely many prescribed exact analytic readings can coexist with the full local range of strip heights. Finite support gives a different limiting ambiguity.",
+    "statement": "At an infinite-support law, finitely many exact analytic readings can preserve the full local range of limiting strip heights. As the number of exact moments grows, the ambiguity converges to the local jump at infinite support and to zero at finite support.",
     "page": 5,
     "source": "Theorem 2.2"
   },
@@ -44,9 +44,16 @@
   {
     "id": "parity-and-exact-moments-for-the-disk",
     "title": "Parity and exact moments for the disk",
-    "statement": "Symmetric classes gain a different sampling exponent at odd reciprocal variance thresholds. For K exact moments the log ambiguity is −K log K / d + O(K), where d = ⌈1/(4v)⌉ − 1 at fixed variance floor v.",
+    "statement": "For a fixed variance floor 0 < v < 1/4, set n = ⌊1/(4v)⌋. With m samples the unrestricted disk risk has order m^(−1/(2n)). At v = 1/(4n) for odd n, the symmetric classes improve to order m^(−1/(2(n−1))). For K exact moments the log ambiguity is −K ln K / d + O(K), with d = ⌈1/(4v)⌉−1.",
     "page": 10,
     "source": "Theorems 3.1–3.3"
+  },
+  {
+    "id": "finite-sample-crossover-near-an-odd-variance-threshold",
+    "title": "Finite-sample crossover near an odd variance threshold",
+    "statement": "For odd n ≥ 3 and variance floor v near 1/(4n), put ρ = max(0, 1/(4n) − v) and u = 1/√m for m samples. On the symmetric classes, expected disk-radius risk has order max(u^(1/(n−1)), (u√ρ)^(1/n)). This quantifies the change in rate as the floor approaches the threshold.",
+    "page": 10,
+    "source": "Theorem 3.2"
   },
   {
     "id": "adapting-at-an-odd-threshold",
@@ -61,5 +68,12 @@
     "statement": "Below the critical floor finite moments leave constant-order ambiguity. At the threshold the ambiguity decays exponentially with the number of exact moments. Above it the logarithmic rate agrees with the disk problem.",
     "page": 18,
     "source": "Theorem 8.1"
+  },
+  {
+    "id": "nearly-indistinguishable-laws-on-the-same-finite-support",
+    "title": "Nearly indistinguishable laws on the same finite support",
+    "statement": "Two laws can match any prescribed finite list of transform derivatives at real fields, share finite support including both endpoints, and be arbitrarily close in total variation while their strip heights differ by nearly the full ambiguity Ω.",
+    "page": 23,
+    "source": "Appendix B, Proposition B.1"
   }
 ]

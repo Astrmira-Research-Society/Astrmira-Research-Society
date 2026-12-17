@@ -2,7 +2,7 @@
   {
     "id": "a-local-test-for-all-even-cumulants",
     "title": "A local test for all sign-adjusted even cumulants",
-    "statement": "For a connected base of cycle rank at least two, an induced ball of cycle rank at most one and the prescribed radius forces strict increase of every rooted sign-adjusted even cumulant under lifting, including repeated labels and every positive coupling choice.",
+    "statement": "For a connected n-vertex base of cycle rank r ≥ 2, an induced ball of radius O(n³ + nr) and cycle rank at most one suffices for strict increase of every rooted sign-adjusted even cumulant. This holds for repeated labels and all positive couplings.",
     "page": 2,
     "source": "Theorem 1.1"
   },
@@ -47,6 +47,13 @@
     "statement": "A system of directed-edge and vertex angle inequalities determines the limiting first zero. It is positive exactly when the weighted nonbacktracking spectral radius ρ is below one.",
     "page": 15,
     "source": "Theorem 7.2"
+  },
+  {
+    "id": "a-lower-edge-approached-by-random-lifts",
+    "title": "A lower edge approached by random lifts",
+    "statement": "On a cyclic base the infimum over all finite covers equals the free-tree limit, yet every finite cover lies strictly above it. Random-lift first zeros converge in probability to this limit uniformly over normalised directions and compact positive coupling sets.",
+    "page": 15,
+    "source": "Theorem 7.1"
   },
   {
     "id": "rates-for-free-tree-balls",

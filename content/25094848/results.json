@@ -14,6 +14,13 @@
     "source": "Proposition 2.1"
   },
   {
+    "id": "checking-tied-top-k-outputs",
+    "title": "Checking tied top-k outputs",
+    "statement": "Given the actual candidate bag and complete sort keys, a LIMIT/OFFSET checker can test legality by peer group, position and row multiplicity. A single golden output can reject other legal selections at a split tie.",
+    "page": 3,
+    "source": "Proposition 2.3"
+  },
+  {
     "id": "legal-answers-that-change-with-thread-count",
     "title": "Legal answers that change with thread count",
     "statement": "On DuckDB with 100 million ClickBench rows, seven of 43 queries changed legal result bags between one and eight threads. Six split ties at LIMIT and one omitted ordering.",
@@ -23,9 +30,16 @@
   {
     "id": "a-tolerance-that-hides-an-integer-error",
     "title": "A tolerance that hides an integer error",
-    "statement": "A 5% numerical tolerance accepted an altered integer in the TPC-DS Q39 study. Comparing numeric fields uniformly can therefore miss a discrete semantic change.",
+    "statement": "CWI’s roundingdiff comparator at 5% tolerance accepted a TPC-DS Q39 result with an item key shifted by one in both columns. Applying a numeric tolerance to identifier fields concealed the change.",
     "page": 7,
-    "source": "Q39"
+    "source": "Table 4 and Finding 2"
+  },
+  {
+    "id": "tightening-tolerance-leaves-two-kinds-of-error",
+    "title": "Tightening tolerance leaves two kinds of error",
+    "statement": "On the ClickBench stress arms, relative tolerances of 10⁻⁵ and 10⁻⁹ both rejected nine of ten legal outputs and accepted ten of nineteen corrupted outputs. Tightening the same tolerance did remove one false acceptance on Q39.",
+    "page": 7,
+    "source": "§4"
   },
   {
     "id": "independent-replication-of-oracle-failures",
@@ -42,10 +56,38 @@
     "source": "§5"
   },
   {
+    "id": "visible-regressions-missed-by-aggregate-checks",
+    "title": "Visible regressions missed by aggregate checks",
+    "statement": "On 29 natural release pairs with visible output differences, row counts missed 25, schema checks missed 23 and column sums missed 12. Exact comparison detected all 29.",
+    "page": 9,
+    "source": "§5, Natural faults"
+  },
+  {
+    "id": "what-an-ordinary-assertion-can-check",
+    "title": "What an ordinary assertion can check",
+    "statement": "Given the same observation witnesses, a Python assertion and a dbt singular test reproduced all 42 ObsEq verdicts in the intervention. The experiment separates the information collected from the comparison tool.",
+    "page": 9,
+    "source": "§5, Witness controls"
+  },
+  {
     "id": "spreadsheet-type-disagreements",
     "title": "Type disagreement in spreadsheet comparisons",
     "statement": "Of 44,695 cells with a type mismatch, 42,042 came from one workbook using TEXTAFTER. The audit traced the discrepancy to formula support in the comparison environment.",
     "page": 10,
     "source": "§6.4"
+  },
+  {
+    "id": "one-sided-conversion-of-64-bit-join-keys",
+    "title": "One-sided conversion of 64-bit join keys",
+    "statement": "Converting one side of a UserID join through float64 and back to integer lost 2,193,366,948 of 2,246,850,803 exact non-null pairs. Counting collisions alone missed this 97.6% loss.",
+    "page": 10,
+    "source": "§6.2"
+  },
+  {
+    "id": "check-only-cost-versus-total-execution-cost",
+    "title": "Check-only cost versus total execution cost",
+    "statement": "At 100 million rows, the specialised checks added less than twice the native producer time, yet serial producer-plus-check totals for the specialised O3 tests reached 2.36 to 2.86 times the producer baseline. Replacement costs use a separate accounting convention.",
+    "page": 11,
+    "source": "Table 7"
   }
 ]

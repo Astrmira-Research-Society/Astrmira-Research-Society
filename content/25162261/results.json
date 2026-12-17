@@ -40,5 +40,12 @@
     "statement": "For subgraphs of real polynomials of degree at most three, primal and dual net sizes have orders Rα(R) and R log(2 + α(R)). The primal argument extends to ordered systems excluding five-term exclusive alternation.",
     "page": 22,
     "source": "Corollary 19"
+  },
+  {
+    "id": "recovering-the-full-logarithmic-leading-term",
+    "title": "Recovering the full logarithmic leading term",
+    "statement": "As R grows, the leading term becomes R ln R when ln ln c grows faster than ln R in the primal problem, or ln c grows faster than ln R in the dual problem. For each fixed relative loss the dual lower bound needs only O(log R) distinct ratios.",
+    "page": 22,
+    "source": "Corollary 20"
   }
 ]
