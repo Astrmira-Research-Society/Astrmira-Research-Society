@@ -10,6 +10,7 @@ export interface Member {
   orcid?: string;
   website?: string;
   email?: string;
+  featured?: string[];
   projects?: { title: Pair; text: Pair; href?: string }[];
   questions?: Pair[];
   collaboration?: Pair;
@@ -29,6 +30,7 @@ export const members: Member[] = [
       'Published preprints explore statistical inference from limited observations, the geometry of navigable graphs, and the effect of quantization on vector search decisions.',
     ],
     orcid: '0009-0003-3054-2054',
+    featured: ['25203424', '25162256', '25203293'],
     motif: [24, 0, 13],
   },
 ];

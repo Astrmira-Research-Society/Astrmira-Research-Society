@@ -5,7 +5,7 @@ import Works from '../../../components/Works.astro';
 import Link from '../../../components/Link.astro';
 import { languagePaths, profileText, text, pick, url, paperTitle, type Language } from '../../../data/site';
 import { members, type Member } from '../../../data/members';
-import { worksOf, topics, selection } from '../../../data/research';
+import { worksOf, topics, selectPapers } from '../../../data/research';
 import ui from '../../../i18n/reader.json';
 export function getStaticPaths() {
   return languagePaths().flatMap(({params,props})=>members.map(member=>({
@@ -17,7 +17,7 @@ const { lang, member: m } = Astro.props;
 const t = text(lang);
 const {name:title,interests,bio,affiliation} = profileText(lang,m);
 const papers = worksOf(m.slug);
-const featured=selection.filter(p=>papers.includes(p));
+const featured=selectPapers(m.featured ?? [], papers);
 const subjects=Array.from(new Set(papers.map(p=>p.topic)));
 const colleagues=Array.from(new Set(papers.flatMap(p=>p.authors.filter(a=>a.member!==m.slug).map(a=>a.name))));
 const orcid = m.orcid && 'https://orcid.org/'+m.orcid;

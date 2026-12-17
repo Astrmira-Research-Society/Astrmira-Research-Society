@@ -1,9 +1,18 @@
 ---
-import { dateLabel, paperTitle, text, url, type Language } from '../data/site';
+import { chinese, dateLabel, paperTitle, text, url, type Language } from '../data/site';
 import { type Paper } from '../data/research';
 import Icon from './Icon.astro';
 interface Props { lang: Language; papers: Paper[] }
 const { lang, papers } = Astro.props;
+// Prefer the cover's phrase break when the Chinese title still fits that layout.
+function titleParts(p: Paper) {
+  const title = paperTitle(lang, p);
+  if (!chinese(lang) || p.cover?.length !== 2) return [title];
+  const cover = p.cover.join('');
+  if (cover !== paperTitle('zh', p) || cover.length !== title.length) return [title];
+  const split = p.cover[0].length;
+  return [title.slice(0, split), title.slice(split)];
+}
 ---
 <ul class="paper-list">
   {papers.map(p => <li>
@@ -11,10 +20,13 @@ const { lang, papers } = Astro.props;
       <span class="mini" style={'--study: study-'+p.id}><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
       <div class="row-copy">
         <div class="notation"><span>{text(lang).fields[p.field]}</span><em></em>{p.venue || text(lang).book.preprint}</div>
-        <h3>{paperTitle(lang,p)}</h3>
+        <h3>{titleParts(p).map(part => <span>{part}</span>)}</h3>
         <div class="byline" dir="ltr">{p.authors.map(a=>a.name).join(', ')}</div>
       </div>
       <time datetime={p.date}>{dateLabel(lang,p.date)}</time><Icon name="arrow" />
     </a>
   </li>)}
 </ul>
+<style>
+  h3 span:not(:only-child) { display: inline-block; max-width: 100%; }
+</style>

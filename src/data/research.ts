@@ -53,10 +53,13 @@ export function related(p: Paper) {
     new Set([...direct, ...inward, ...papers.filter((q) => q.topic === p.topic)]),
   ).filter((q) => q !== p);
 }
-export const selection = ['25203424', '25162256', '25203293'].map((id) => {
-  const paper = papers.find((p) => p.id === id);
-  if (!paper) throw new Error('Unknown featured paper ' + id);
-  return paper;
-});
+export function selectPapers(ids: string[], from = papers) {
+  return ids.map((id) => {
+    const paper = from.find((p) => p.id === id);
+    if (!paper) throw new Error('Unknown featured paper ' + id);
+    return paper;
+  });
+}
+export const homeSelection = selectPapers(['25297734', '25297877', '25156159']);
 export const worksOf = (slug: string) => papers.filter((p) => p.authors.some((a) => a.member === slug));
 export const doiLink = (paper: Paper) => 'https://doi.org/' + paper.doi;
