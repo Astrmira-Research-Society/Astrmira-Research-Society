@@ -5,6 +5,7 @@ import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import PaperFigure from '../../../components/PaperFigure.astro';
+import Bookplate from '../../../components/Bookplate.astro';
 import Works from '../../../components/Works.astro';
 import Icon from '../../../components/Icon.astro';
 import '../../../styles/study.css';
@@ -50,7 +51,12 @@ const cites=citations(p);
       <div class="prose">
         <h1 dir="auto">{title}</h1>
         {title!==p.original && <p lang="en" class="original" dir="ltr">{p.original}</p>}
-        <p class="authors" dir="ltr">{p.authors.map((a,i)=><>{i>0?', ':''}{a.member?<a href={url(lang,'members/'+a.member)}>{a.name}</a>:a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
+        <p class="authors" dir="ltr">{p.authors.map((a,i)=>{
+          const member = members.find(m => m.slug === a.member);
+          return <>{i>0?', ':''}{member
+            ? <a class="member-author" href={url(lang,'members/'+member.slug)}><Bookplate member={member} size="byline"/>{a.name}</a>
+            : a.orcid ? <a href={'https://orcid.org/'+a.orcid}>{a.name}</a> : a.name}</>;
+        })}</p>
         <div class="study-actions">
           <ReadPaper lang={lang} paper={p} />
           {p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}

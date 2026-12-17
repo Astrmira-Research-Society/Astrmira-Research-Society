@@ -4,33 +4,23 @@ import type { Pair } from './site';
 export interface Member {
   slug: string;
   name: Pair;
-  interests: Pair;
-  bio?: Pair;
+  role?: Pair;
   affiliation?: Pair;
   orcid?: string;
   website?: string;
   email?: string;
   featured?: string[];
   projects?: { title: Pair; text: Pair; href?: string }[];
-  questions?: Pair[];
-  collaboration?: Pair;
-  motif?: [number, number, number];
+  motif?: { points: 8 | 10 | 12 | 14; depth: number; twist: number };
 }
 
 export const members: Member[] = [
   {
     slug: 'xu-cao',
     name: ['Xu Cao', 'Xu Cao'],
-    interests: [
-      '计算几何、随机过程与数据系统',
-      'Computational geometry, stochastic processes and data systems',
-    ],
-    bio: [
-      '公开研究涉及有限观测下的统计推断、可导航图的几何性质，以及向量检索中的量化与决策。',
-      'Published preprints explore statistical inference from limited observations, the geometry of navigable graphs, and the effect of quantization on vector search decisions.',
-    ],
+    role: ['独立研究者', 'Independent researcher'],
     orcid: '0009-0003-3054-2054',
     featured: ['25203424', '25162256', '25203293'],
-    motif: [24, 0, 13],
+    motif: { points: 8, depth: 0.14, twist: -0.055 },
   },
 ];

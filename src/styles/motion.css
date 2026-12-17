@@ -169,16 +169,16 @@
     animation-delay: 140ms;
   }
   .paper-row :is(h3, .notation),
-  .person-row h3 {
+  .person-row .person-name {
     transition:
       color 0.27s,
       translate 0.36s var(--glide);
   }
-  :is(.paper-row, .person-row):is(:hover, :focus-visible) h3 {
+  :is(.paper-row, .person-row):is(:hover, :focus-visible) :is(h3,.person-name) {
     color: var(--blue);
     translate: 3px 0;
   }
-  [dir='rtl'] :is(.paper-row, .person-row):is(:hover, :focus-visible) h3 {
+  [dir='rtl'] :is(.paper-row, .person-row):is(:hover, :focus-visible) :is(h3,.person-name) {
     translate: -3px 0;
   }
   @supports not (view-transition-name: root) {

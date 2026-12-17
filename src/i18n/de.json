@@ -39,15 +39,9 @@
     "fallback": "Adresse markiert. Bitte von Hand kopieren."
   },
   "members": {
-    "intro": "Mitglieder stellen hier ihre Interessen, Veröffentlichungen und laufenden Projekte vor.",
-    "directory": "Verzeichnis",
     "note": "Die Aufnahme ins Verzeichnis erfolgt auf eigenen Wunsch.",
-    "join": "Mitgliedschaft",
     "website": "Webseite",
-    "interests": "Forschungsinteressen",
     "projects": "Laufende Projekte",
-    "questions": "Offene Fragen",
-    "collaborate": "Zusammenarbeit",
     "works": "Forschung"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Algorithmische Geometrie, stochastische Prozesse und Datensysteme",
-      "bio": "Die Preprints behandeln statistische Inferenz bei begrenzten Beobachtungen, die Geometrie navigierbarer Graphen und den Einfluss der Quantisierung auf Entscheidungen bei der Vektorsuche."
+      "role": "Unabhängiger Forscher"
     }
   },
   "titles": {

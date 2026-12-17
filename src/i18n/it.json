@@ -39,15 +39,9 @@
     "fallback": "Indirizzo selezionato. Copialo manualmente."
   },
   "members": {
-    "intro": "I soci presentano i loro interessi di ricerca, le pubblicazioni e i progetti in corso.",
-    "directory": "Elenco dei soci",
     "note": "Compaiono solo i soci che lo desiderano.",
-    "join": "Adesione",
     "website": "Sito personale",
-    "interests": "Interessi di ricerca",
     "projects": "Progetti in corso",
-    "questions": "Questioni aperte",
-    "collaborate": "Collaborazioni",
     "works": "Ricerche"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Geometria computazionale, processi stocastici e sistemi di dati",
-      "bio": "I preprint riguardano l’inferenza statistica con osservazioni limitate, la geometria dei grafi navigabili e l’effetto della quantizzazione sulla ricerca vettoriale."
+      "role": "Ricercatore indipendente"
     }
   },
   "titles": {

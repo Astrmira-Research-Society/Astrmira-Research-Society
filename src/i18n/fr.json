@@ -39,15 +39,9 @@
     "fallback": "Adresse sélectionnée. Copiez-la manuellement."
   },
   "members": {
-    "intro": "Les membres présentent ici leurs sujets de recherche, leurs publications et leurs travaux en cours.",
-    "directory": "Annuaire",
     "note": "Seuls les membres qui le souhaitent figurent dans cet annuaire.",
-    "join": "Adhésion",
     "website": "Site personnel",
-    "interests": "Thèmes de recherche",
     "projects": "Projets en cours",
-    "questions": "Questions ouvertes",
-    "collaborate": "Collaborations",
     "works": "Travaux"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Géométrie algorithmique, processus stochastiques et systèmes de données",
-      "bio": "Ses prépublications portent sur l’inférence statistique à partir d’observations limitées, la géométrie des graphes navigables et les effets de la quantification sur la recherche vectorielle."
+      "role": "Chercheur indépendant"
     }
   },
   "titles": {

@@ -1,12 +1,75 @@
 ---
 import type { Member } from '../data/members';
-interface Props { member: Member }
-const { member } = Astro.props;
-const [count, angle, width] = member.motif ?? [24,0,10];
+import { engraving, memberMotif } from '../data/bookplate';
+interface Props { member: Member; size?: 'profile' | 'directory' | 'byline' }
+const { member, size = 'directory' } = Astro.props;
+const motif = memberMotif(member);
+const small = size === 'byline';
+const full = size === 'profile';
+const count = full ? 6 : small ? 1 : 4;
+const id = 'petals-' + member.slug;
+const ticks = full ? 96 : 48;
 ---
-<svg class="bookplate" style={'--study: member-'+member.slug} viewBox="-52 -52 104 104" fill="none" stroke="currentColor" aria-hidden="true">
-  <circle cx="0" cy="0" r="50" stroke-width=".72" />
-  <g stroke-width="1.05">
-    {Array.from({length:count},(_,i) => <ellipse cx="0" cy="-17" rx={width} ry="29" transform={'rotate('+360*i/count+') rotate('+angle+' 0 -17)'} />)}
+<svg class:list={['bookplate', 'engraving-' + size]} style={'--study: member-'+member.slug}
+  viewBox={small ? '-102 -102 204 204' : '-120 -120 240 240'}
+  fill="none" stroke="currentColor" aria-hidden="true">
+  {!small && <g class="dial" stroke-width={full ? 1.15 : 1.9}>
+    <path d="M109.58 9.59A110 110 0 1 1 91.19 -61.51" opacity=".8"/>
+    <path d="M101.73 -21.62A104 104 0 1 1 64.03 -81.96" opacity=".52"/>
+    {full && <path d="M-110.55 31.7A115 115 0 0 1 -25.87 -112.05" opacity=".48"/>}
+    <path opacity=".7" d={Array.from({length:ticks},(_,i)=>{
+      const a = i * 2 * Math.PI / ticks;
+      if (a < .08 || a > 5.69) return '';
+      const long = i % (ticks / 24) === 0;
+      const pos = (r:number) => [r * Math.cos(a),r * Math.sin(a)].map(n=>+n.toFixed(1)).join(' ');
+      return 'M'+pos(110)+'L'+pos(long ? 116 : 112.5);
+    }).join('')} />
+    {[0,90,180,270].map(turn => <circle cx="104" r={full ? 2.5 : 3.5} transform={'rotate('+turn+')'} fill="currentColor" stroke="none" />)}
+    <path class="spark" transform="translate(104 -36)" d="M0 -14Q1 -1 11 0Q1 1 0 14Q-1 1 -11 0Q-1 -1 0 -14Z"/>
+  </g>}
+  <g class="lattice" stroke-linecap="round">
+    <g id={id}>
+      {Array.from({length:count},(_,i) => <path
+        d={engraving(motif, small ? .52 : i / (count - 1))}
+        opacity={i && i < count - 1 ? .78 : 1}
+        stroke-width={small ? 10 : (i === 0 || i === count - 1 ? 1.9 : 1.15) * (full ? 1 : 1.65)}
+      />)}
+    </g>
+    {Array.from({length:motif.points / 2 - 1},(_,i) =>
+      <use href={'#'+id} transform={'rotate('+720*(i+1)/motif.points+')'} />)}
+  </g>
+  <g class="heart">
+    {full && <circle r="21" opacity=".48" />}
+    {full && <path d="M6 6l5 5M6 -6l5 -5M-6 6l-5 5M-6 -6l-5 -5" stroke="var(--brass)" stroke-width="1.25" />}
+    <path class="spark" transform={small ? 'scale(1.9)' : full ? undefined : 'scale(1.17)'} d="M0 -20C1 -4 3 -2 16 0C3 2 1 4 0 20C-1 4 -3 2 -16 0C-3 -2 -1 -4 0 -20Z"/>
   </g>
 </svg>
+<style>
+  .bookplate {
+    --brass: #976325;
+    width: 100%;
+    aspect-ratio: 1;
+    color: var(--blue);
+  }
+  :global([data-theme='dark']) .bookplate { --brass: #e3bd90; color: #c3d7e9; }
+  .spark { fill: var(--brass); stroke: none; }
+  .engraving-byline { width: 1.4em; display: inline-block; vertical-align: -.32em; margin-right: .35em; font-size: inherit; }
+  @container (max-width: 145px) {
+    .engraving-profile .lattice path:nth-child(2),
+    .engraving-profile .lattice path:nth-child(5),
+    .engraving-profile .heart circle { display: none; }
+    .engraving-profile .lattice path { stroke-width: 2; }
+    .engraving-profile .dial { stroke-width: 1.8; }
+  }
+  @container (max-width: 85px) {
+    .engraving-directory .lattice path:not(:first-child,:last-child) { display: none; }
+    .engraving-directory .lattice path { stroke-width: 4; }
+    .engraving-directory .dial { stroke-width: 2.5; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .dial, .lattice, .heart { transform-origin: center; transition: transform 850ms var(--glide); }
+    :global(.person-row:is(:hover,:focus-visible)) .dial, .engraving-profile:hover .dial { transform: rotate(18deg); }
+    :global(.person-row:is(:hover,:focus-visible)) .lattice, .engraving-profile:hover .lattice { transform: rotate(-7deg); }
+    :global(.person-row:is(:hover,:focus-visible)) .heart, .engraving-profile:hover .heart { transform: scale(1.15); }
+  }
+</style>

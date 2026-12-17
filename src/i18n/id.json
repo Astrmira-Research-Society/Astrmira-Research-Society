@@ -39,15 +39,9 @@
     "fallback": "Alamat dipilih. Silakan salin secara manual."
   },
   "members": {
-    "intro": "Anggota memperkenalkan minat, publikasi, dan riset yang sedang mereka kerjakan.",
-    "directory": "Daftar anggota",
     "note": "Hanya anggota yang bersedia ditampilkan di sini.",
-    "join": "Keanggotaan",
     "website": "Situs pribadi",
-    "interests": "Minat riset",
     "projects": "Proyek berjalan",
-    "questions": "Pertanyaan terbuka",
-    "collaborate": "Kolaborasi",
     "works": "Hasil riset"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Geometri komputasional, proses stokastik, dan sistem data",
-      "bio": "Pracetaknya membahas inferensi statistik dari pengamatan terbatas, geometri graf yang dapat dinavigasi, dan pengaruh kuantisasi pada keputusan pencarian vektor."
+      "role": "Peneliti independen"
     }
   },
   "titles": {

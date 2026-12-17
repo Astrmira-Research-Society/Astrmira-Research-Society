@@ -38,7 +38,7 @@ export const locales = {
 export type Language = keyof typeof locales;
 export type Section = keyof typeof en.nav;
 export type Pair = readonly [zh: string, en: string];
-type Profile = { interests: string; bio?: string; name?: string; affiliation?: string };
+type Profile = { role?: string; name?: string; affiliation?: string };
 type Messages = Omit<typeof zh, 'titles'> & {
   titles?: Record<string, string>;
   profiles?: Record<string, Profile>;
@@ -71,8 +71,7 @@ export function profileText(lang: Language, member: Member) {
   const profile = text(lang).profiles?.[member.slug];
   return {
     name: profile?.name ?? pick(lang, member.name),
-    interests: profile?.interests ?? pick(lang, member.interests),
-    bio: profile?.bio ?? (member.bio && pick(lang, member.bio)),
+    role: profile?.role ?? (member.role && pick(lang, member.role)),
     affiliation: profile?.affiliation ?? (member.affiliation && pick(lang, member.affiliation)),
   };
 }

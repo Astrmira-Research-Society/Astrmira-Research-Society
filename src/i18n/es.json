@@ -39,15 +39,9 @@
     "fallback": "Dirección seleccionada. Cópiala manualmente."
   },
   "members": {
-    "intro": "Los miembros presentan aquí sus intereses, sus publicaciones y los proyectos en los que trabajan.",
-    "directory": "Directorio",
     "note": "Solo figuran quienes han pedido aparecer aquí.",
-    "join": "Afiliación",
     "website": "Sitio web",
-    "interests": "Áreas de interés",
     "projects": "Proyectos en curso",
-    "questions": "Preguntas abiertas",
-    "collaborate": "Colaboración",
     "works": "Investigación"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Geometría computacional, procesos estocásticos y sistemas de datos",
-      "bio": "Sus prepublicaciones estudian la inferencia estadística con observaciones limitadas, la geometría de los grafos navegables y el efecto de la cuantización en la búsqueda vectorial."
+      "role": "Investigador independiente"
     }
   },
   "titles": {

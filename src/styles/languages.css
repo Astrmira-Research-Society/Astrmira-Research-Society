@@ -127,7 +127,3 @@ html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) .library .ab-title {
 [dir='rtl'] .library .ab-imprint span:first-child { direction: ltr; }
 [dir='rtl'] :is(.byline,.authors,.original,.ab-by) { text-align: right; }
 [dir='rtl'] .foot-brand { margin-inline: auto 0; }
-@media (max-width: 940px) {
-  [dir='rtl'] .person-title > span { left: auto; right: 0; }
-  [dir='rtl'] :is(.person-title h3,.person-row p) { padding-left: 0; padding-right: 62px; }
-}

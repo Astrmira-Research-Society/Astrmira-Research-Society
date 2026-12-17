@@ -39,15 +39,9 @@
     "fallback": "Đã chọn địa chỉ. Vui lòng sao chép thủ công."
   },
   "members": {
-    "intro": "Thành viên giới thiệu lĩnh vực quan tâm, công trình đã công bố và các dự án đang thực hiện.",
-    "directory": "Danh sách",
     "note": "Chỉ những thành viên muốn công khai thông tin mới có tên ở đây.",
-    "join": "Gia nhập hội",
     "website": "Trang cá nhân",
-    "interests": "Hướng nghiên cứu",
     "projects": "Dự án hiện tại",
-    "questions": "Câu hỏi mở",
-    "collaborate": "Hợp tác",
     "works": "Công trình"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Hình học tính toán, quá trình ngẫu nhiên và hệ thống dữ liệu",
-      "bio": "Các bản thảo nghiên cứu suy luận thống kê từ quan sát hạn chế, hình học của đồ thị có thể định hướng và ảnh hưởng của lượng tử hóa đến quyết định tìm kiếm vectơ."
+      "role": "Nhà nghiên cứu độc lập"
     }
   },
   "titles": {

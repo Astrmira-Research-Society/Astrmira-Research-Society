@@ -39,16 +39,10 @@
     "fallback": "Address selected. Please copy it manually."
   },
   "members": {
-    "intro": "Members who choose to share their work here write about their research interests and current projects.",
-    "directory": "Directory",
     "note": "Members are listed here by request.",
-    "join": "Membership",
     "website": "Website",
-    "interests": "Research interests",
     "projects": "Current projects",
-    "questions": "Open questions",
-    "collaborate": "Collaboration",
-    "works": "Research"
+    "works": "Publications"
   },
   "library": {
     "heading": "Research Library",

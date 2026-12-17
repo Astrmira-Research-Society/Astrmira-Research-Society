@@ -39,15 +39,9 @@
     "fallback": "已选中邮箱地址，请手动复制。"
   },
   "members": {
-    "intro": "成员可以在这里介绍自己的研究兴趣，分享已发表的成果和正在开展的工作。",
-    "directory": "成员名录",
-    "note": "名录仅收录自愿公开资料的成员。",
-    "join": "成为一员",
+    "note": "仅列出选择公开个人主页的成员。",
     "website": "个人网站",
-    "interests": "研究兴趣",
     "projects": "在研项目",
-    "questions": "开放问题",
-    "collaborate": "合作意向",
     "works": "研究成果"
   },
   "library": {

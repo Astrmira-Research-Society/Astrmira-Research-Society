@@ -10,6 +10,7 @@
 .study .prose {
   min-width: 0;
 }
+.authors .member-author { white-space: nowrap; }
 .study .prose h1 {
   overflow-wrap: anywhere;
   text-wrap: pretty;
@@ -115,17 +116,14 @@
   .study .detail-body > aside {
     margin-bottom: 15px;
   }
-  .study .detail-plate {
-    width: 144px;
-    float: inline-end;
-    margin-inline-start: 6px;
+  .study .detail-body aside > .detail-plate:first-child {
+    width: 100%;
+    grid-row: 1/4;
   }
   .study .topic-ref {
-    display: inline;
-  }
-  .study .topic-ref svg {
-    display: inline-block;
-    vertical-align: middle;
-    margin: 0 4px;
+    grid-column: 2;
+    margin-top: 5px;
+    flex-wrap: nowrap;
+    overflow-wrap: anywhere;
   }
 }

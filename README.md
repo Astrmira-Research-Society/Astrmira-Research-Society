@@ -65,6 +65,8 @@ The site works without search service credentials. Existing account owners may p
 
 ### Members
 
-Publish only information the researcher approves for public release. A member needs a stable slug, name and research interests. Affiliation, ORCID, website, email, current projects, open questions and collaboration interests are optional. Omitted sections stay hidden.
+Publish only information the researcher approves for public release. A member needs a stable slug and a name. Role, affiliation, ORCID, website, email and projects are optional. `featured` lists the member's own paper IDs in display order. The complete works list comes from the author credits in the library.
+
+The engraved mark defaults to a pattern derived from the slug. To art-direct it, set `motif` on the member record. `points` sets the number of tips, `depth` is the fractional shortening of alternating tips, and `twist` is the phase shift in radians across the engraved lines. The profile, directory and paper byline share the same design at different levels of detail.
 
 The repository is public. Keep membership correspondence and unpublished material outside it.

@@ -39,15 +39,9 @@
     "fallback": "Adres seçildi. Lütfen elle kopyalayın."
   },
   "members": {
-    "intro": "Üyelerimiz ilgi alanlarını, yayınlarını ve devam eden çalışmalarını burada tanıtıyor.",
-    "directory": "Üye dizini",
     "note": "Yalnızca bilgilerini paylaşmayı seçen üyeler listelenir.",
-    "join": "Üyelik",
     "website": "Kişisel site",
-    "interests": "Araştırma alanları",
     "projects": "Güncel projeler",
-    "questions": "Açık sorular",
-    "collaborate": "İş birliği",
     "works": "Çalışmalar"
   },
   "library": {
@@ -91,8 +85,7 @@
   },
   "profiles": {
     "xu-cao": {
-      "interests": "Hesaplamalı geometri, stokastik süreçler ve veri sistemleri",
-      "bio": "Ön baskılar sınırlı gözlemlerden istatistiksel çıkarımı, gezilebilir grafların geometrisini ve nicemlemenin vektör arama kararlarına etkisini inceliyor."
+      "role": "Bağımsız araştırmacı"
     }
   },
   "titles": {
