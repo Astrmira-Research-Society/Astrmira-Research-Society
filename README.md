@@ -63,6 +63,10 @@ The build emits RSS, Atom, [llms.txt](https://astrmira.org/llms.txt) and [JSON r
 
 The site works without search service credentials. Existing account owners may provide `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` meta tag values in the build environment. The general sitemap is `https://astrmira.org/sitemap-index.xml`. The separate `https://astrmira.org/sitemap-papers.xml` lists only primary academic records. Both are advertised in robots.txt. For IndexNow, set `INDEXNOW_KEY` during the production build to publish the root verification file. After deployment set the same environment variable locally and pass just the changed paper IDs, for example `npm run indexnow -- 25203424`. This is a manual post-deploy action. Building or previewing the site never sends notifications.
 
+Both sitemaps share [page modification dates](src/data/sitemap.ts) from the same Git history. For a paper, the latest commit changing its own record, manuscript or archived files sets `lastmod`. These are the website's content timestamps in UTC. The publication date and the scholarly version dates stay independent. A new paper, a site rebuild or a CSS edit leaves other papers' timestamps alone.
+
+Use a full Git checkout to reproduce the dates locally. Cloudflare Workers Builds fetches missing history when given a shallow checkout. If history is unavailable, the build warns and omits the optional dates. The sitemap index uses the latest date in each generated child sitemap.
+
 #### Discovery and language variants
 
 The [indexing policy](src/data/indexing.ts) is shared by canonical links and the main sitemap. Localized paper views display the same English abstract and link to the same primary academic record. A translated title alone does not create a separate edition. Topic introductions currently have English and Simplified Chinese editions. The language picker retains every view. Add a new edition to the indexing policy when its main text is translated, and include reciprocal language links.

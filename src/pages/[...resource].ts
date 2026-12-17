@@ -3,6 +3,7 @@ import { papers, paperPath, paperByDoi, topics, type Paper } from '../data/resea
 import { metadata, citations, origin, references, workPath } from '../data/bibliography';
 import { pages, markdown } from '../data/manuscript';
 import { markdownViews } from '../data/markdown';
+import { paperSitemap, sitemapDates } from '../data/sitemap';
 const views = markdownViews();
 const xml = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 export function getStaticPaths() {
@@ -16,7 +17,8 @@ export function getStaticPaths() {
     'research/authors.json',
     'research/references.json',
     'research/text.json',
-    'sitemap-papers.xml',
+    // Production writes both sitemaps together from one history snapshot.
+    ...(import.meta.env.DEV ? ['sitemap-papers.xml'] : []),
     'feed.xml',
     'atom.xml',
     'llms.txt',
@@ -34,7 +36,7 @@ export function getStaticPaths() {
   }
   return files.map((resource) => ({ params: { resource } }));
 }
-export const GET: APIRoute = ({ params }) => {
+export const GET: APIRoute = async ({ params }) => {
   const name = params.resource!;
   const view = views.get(name);
   if (view) return new Response(view());
@@ -178,11 +180,9 @@ export const GET: APIRoute = ({ params }) => {
       return new Response(lines.join('\n') + '\n');
     }
     case 'sitemap-papers.xml':
-      return new Response(
-        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
-          all.map((p) => '<url><loc>' + p.url + '</loc></url>').join('') +
-          '</urlset>',
-      );
+      return new Response(paperSitemap(new URL(origin), await sitemapDates()), {
+        headers: { 'Content-Type': 'application/xml; charset=utf-8' },
+      });
     case 'atom.xml':
       return new Response(
         '<feed xmlns="http://www.w3.org/2005/Atom"><title>Astrmira Research Library</title><id>' +
