@@ -1,0 +1,58 @@
+[
+  {
+    "id": "the-full-first-zero-interval",
+    "title": "The full first-zero interval",
+    "statement": "At maximum single-site susceptibility χ > 1 the lower endpoint is arcsin(1/√χ) − √(χ−1)/χ and is never attained. The sharp upper endpoint belongs to the range exactly for χ below two. Requiring all couplings positive leaves the range unchanged.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "equality-at-the-upper-envelope",
+    "title": "Equality at the upper envelope",
+    "statement": "For 1 < χ < 2 a dimer with correlation χ − 1 realises the upper endpoint. The equality analysis locates such a component at a maximally susceptible vertex and constrains the other components’ first zeros.",
+    "page": 8,
+    "source": "Theorem 4.2"
+  },
+  {
+    "id": "locking-near-the-latest-possible-zero",
+    "title": "Locking near the latest possible zero",
+    "statement": "At fixed χ, a first zero within Δ of the upper endpoint forces every sorted maximising correlation row within O(Δ) of the extremal row in ℓ¹. A group of ⌊χ⌋ spins agrees with probability 1 − O(Δ).",
+    "page": 9,
+    "source": "Proposition 4.3"
+  },
+  {
+    "id": "a-local-criterion-for-approaching-the-lower-edge",
+    "title": "A local criterion for approaching the lower edge",
+    "statement": "At fixed susceptibility cap the lower extremal limit admits an equivalent test around a sequence of roots, using transmission-weighted walks of each fixed length.",
+    "page": 10,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "finite-size-displacement-of-the-kth-zero",
+    "title": "Finite-size displacement of the kth zero",
+    "statement": "For fixed χ > 1 and k/n tending to zero, the extremal kth zero exceeds the infinite-size lower edge by order (k/n)^(2/3).",
+    "page": 12,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "a-uniform-scale-across-ranks",
+    "title": "A uniform scale across ranks",
+    "statement": "Writing x = k/n, the extremal kth zero has order max(χ^(−3/2), √(x/χ), x) uniformly for 1 ≤ χ,k ≤ n. When χ/√n diverges the first-zero scale sharpens to π/(2√(nχ)).",
+    "page": 15,
+    "source": "Theorem 6.3"
+  },
+  {
+    "id": "a-cluster-criterion-under-excess-variance",
+    "title": "A cluster criterion under excess variance",
+    "statement": "As excess variance D diverges, the scaled first zero approaches its lower limit π/2 exactly when the largest random cluster divided by √D converges to one in probability.",
+    "page": 20,
+    "source": "Theorem 8.1"
+  },
+  {
+    "id": "sharp-spatial-means-below-order-two",
+    "title": "Sharp spatial means below order two",
+    "statement": "For 1 ≤ p < 2 and diverging effective excess budget D*, the minimum first zero is asymptotic to π/(2√D*). Attainment at this scale is equivalent to concentration of the largest cluster.",
+    "page": 21,
+    "source": "Corollary 8.3"
+  }
+]

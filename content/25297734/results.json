@@ -1,0 +1,51 @@
+[
+  {
+    "id": "the-exact-threshold-for-finite-post-correspondence",
+    "title": "The exact threshold for finite Post correspondence",
+    "statement": "It is undecidable whether three distinct pairs of nonempty binary words admit a nonempty finite match. Together with known decidability for two pairs, this puts the threshold at three.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "undecidability-with-repeated-tile-sides",
+    "title": "Undecidability with repeated tile sides",
+    "statement": "The restricted triples (U,0), (V,0), (U,W) suffice, with U ≠ V and W ≠ 0. The shape stays fixed while the words can all vary with the input.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "ruling-out-all-short-solutions",
+    "title": "Ruling out all short solutions",
+    "statement": "If bounded evaluation fails at the fuel budget B(L) in the witness theorem, the compiled triple has no match of length at most L. Success of that evaluation does not give a deadline for a match.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "converting-a-halt-into-a-finite-match",
+    "title": "Converting a halt into a finite match",
+    "statement": "A second reading of a header consumes the same span while changing the phase of future writes. A simulated halt enables this reading, allowing the remaining lead to be exhausted.",
+    "page": 13,
+    "source": "Part II"
+  },
+  {
+    "id": "an-injective-primitive-recursive-compilation",
+    "title": "An injective primitive-recursive compilation",
+    "statement": "The construction produces literal binary tiles by bounded arithmetic and word operations without deciding whether the simulated program terminates. The encoding preserves distinct inputs.",
+    "page": 15,
+    "source": "Part III"
+  },
+  {
+    "id": "every-match-gives-a-computation-budget",
+    "title": "Every match gives a computation budget",
+    "statement": "From the length of any match for a compiled instance the proof bounds the fuel required for a successful evaluation. This yields a second undecidability argument by diagonalisation.",
+    "page": 16,
+    "source": "Part III"
+  },
+  {
+    "id": "the-literal-lean-interface",
+    "title": "The literal Lean interface",
+    "statement": "The archived reduction and undecidability statements concern lists of pairs of bit lists with a nonempty witness of valid tile indices. The formalisation includes translation from the internal constructors to those indices.",
+    "page": 17,
+    "source": "Formal verification"
+  }
+]

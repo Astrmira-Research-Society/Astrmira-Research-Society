@@ -1,0 +1,487 @@
+[
+  {
+    "id": "strong-epsilon-nets-for-balls-and-ellipses",
+    "title": "Strong ε-nets for balls and ellipses",
+    "statement": "Three-dimensional balls and planar axis-parallel ellipses require order R log R sample points in the worst case, with R = 1/ε. The lower bound persists under strict heaviness.",
+    "page": 10,
+    "source": "Theorem 1.1",
+    "group": "Strong nets and range geometry"
+  },
+  {
+    "id": "unit-spheres-tangent-to-one-line",
+    "title": "Unit spheres tangent to one line",
+    "statement": "The logarithmic lower bound holds for unit balls with boundaries tangent to one line and centres arbitrarily close to a point common to all the open balls.",
+    "page": 21,
+    "source": "Theorem A"
+  },
+  {
+    "id": "translates-beyond-euclidean-balls",
+    "title": "Translates beyond Euclidean balls",
+    "statement": "The construction extends to translates of any C³ body of everywhere positive Gaussian curvature in three dimensions and to all ℓᵖ balls for 1 < p < ∞.",
+    "page": 24,
+    "source": "Theorem B"
+  },
+  {
+    "id": "sites-on-concentric-spheres",
+    "title": "Sites on concentric spheres",
+    "statement": "For N sites on at most m concentric spheres and threshold r, set R = N/r. The worst strong hitting cost has order min(N, R min(m, 1 + log R)) with absolute constants.",
+    "page": 32,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "lower-envelopes-of-cubic-polynomials",
+    "title": "Lower envelopes of cubic polynomials",
+    "statement": "The maximum number of strict winner changes of n full cubics is Θ(nα(n)), with α the inverse Ackermann function. Logarithmic-bit integer coefficients and positive power-of-two leading coefficients suffice for lower envelopes.",
+    "page": 41,
+    "source": "Corollary 4.3",
+    "group": "Envelopes and ellipses"
+  },
+  {
+    "id": "a-shortest-obstruction-to-cubic-realisation",
+    "title": "A shortest obstruction to cubic realisation",
+    "statement": "ACBCBA occurs at six equally spaced samples but has no whole-axis cubic realisation. Every order-three word of length at most five has one with integer coefficients of magnitude at most 13 and unit-spaced prescribed switches.",
+    "page": 42,
+    "source": "Proposition 4.4"
+  },
+  {
+    "id": "joint-restrictions-on-ellipse-shape-and-position",
+    "title": "Joint restrictions on ellipse shape and position",
+    "statement": "The strong-net bounds track ratio span, number of ratios and number of axis-parallel lines carrying the centres simultaneously. One fixed axis ratio gives linear cost in both orientations.",
+    "page": 44,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "three-costs-for-ellipses-near-circles",
+    "title": "Three costs for ellipses near circles",
+    "statement": "For a fixed nondegenerate compact interval of positive ratios, the worst primal strong, dual strong and weak costs have orders Rα(R), R log(2 + α(R)) and R respectively.",
+    "page": 44,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "prescribed-finite-sets-of-axis-ratios",
+    "title": "Prescribed finite sets of axis ratios",
+    "statement": "The ratio profile gives lower bounds even for primal witnesses of unit horizontal semiaxis with a common bottom tangent, or dual witnesses of equal area.",
+    "page": 52,
+    "source": "Theorem 5.3"
+  },
+  {
+    "id": "bit-complexity-near-the-circular-limit",
+    "title": "Bit complexity near the circular limit",
+    "statement": "Dyadically spaced ratios approaching one attain both bounded-interval orders. The necessary maximum integer parameter length has order log R + log J for the specified interval of width 1/J.",
+    "page": 58,
+    "source": "Corollary 5.5"
+  },
+  {
+    "id": "sites-on-a-convex-boundary",
+    "title": "Sites on a convex boundary",
+    "statement": "Even allowing arbitrary ratios, the sharp strong-net orders on convex planar boundaries are R(1 + α(R)) and R log(2 + α(R)). Flat edges are allowed.",
+    "page": 59,
+    "source": "Theorem 5.6"
+  },
+  {
+    "id": "a-curvature-threshold-for-linked-ellipse-axes",
+    "title": "A curvature threshold for linked ellipse axes",
+    "statement": "Under the slope bound λ and second derivative bound μ in the linked-axis model, every fixed law with Lipschitz second derivative admits linear strong nets exactly when μ ≤ 6 − 2λ²/3. At equality the constant can depend on the Lipschitz norm.",
+    "page": 61,
+    "source": "Theorem 5.8"
+  },
+  {
+    "id": "a-slope-threshold-for-linked-axes",
+    "title": "A slope threshold for linked axes",
+    "statement": "For the affine law g(s) = λs + c, both orientations admit linear nets when the absolute slope is at least three. Below three the dual cost is Θ(R log R). At slopes ±1 the primal cost has the same order.",
+    "page": 63,
+    "source": "Theorem 5.10"
+  },
+  {
+    "id": "weak-epsilon-nets-for-axis-parallel-rectangles",
+    "title": "Weak ε-nets for axis-parallel rectangles",
+    "statement": "For every finitely supported probability measure on the plane, at most 74/ε points meet every axis-parallel rectangle of mass at least ε. Disjoint rectangles show that the linear order is optimal. Hits may lie outside the support.",
+    "page": 64,
+    "source": "Chapter 6",
+    "group": "Rectangles and finite hitting sets"
+  },
+  {
+    "id": "piercing-versus-packing-of-rectangles",
+    "title": "Piercing versus packing of rectangles",
+    "statement": "Every finite family of nonempty axis-parallel rectangles satisfies τ* ≤ 8965ν and τ ≤ 74τ*, where ν is the packing number and τ* is fractional piercing cost. Consequently τ ≤ 663410ν.",
+    "page": 64,
+    "source": "Chapter 6"
+  },
+  {
+    "id": "the-first-change-in-three-point-ball-traces",
+    "title": "The first change in three-point ball traces",
+    "statement": "At threshold three in spatial balls the worst strong net needs N − 3 sites for 6 ≤ N ≤ 10 and N − 4 for 11 ≤ N ≤ 15. The latter upper bound continues to hold for larger N.",
+    "page": 71,
+    "source": "Chapter 7"
+  },
+  {
+    "id": "a-finite-fractional-separation",
+    "title": "A finite fractional separation",
+    "statement": "On the specified 66 integer sites at threshold ten the minimum is 20 and the fractional minimum 33/5. The paper reports verification in Lean against all real open balls for this instance.",
+    "page": 72,
+    "source": "Chapter 7"
+  },
+  {
+    "id": "a-necessary-condition-for-twelve-hits-on-sixteen-sites",
+    "title": "A necessary condition for twelve hits on sixteen sites",
+    "statement": "Any sixteen-site example requiring twelve hits at threshold three has at least 68 pairs cut out exactly by balls. The theorem further restricts the induced missing-pair counts at equality.",
+    "page": 77,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "prescribed-triples-versus-all-ball-traces",
+    "title": "Prescribed triples versus all ball traces",
+    "statement": "The computer-assisted minimum for the prescribed triple table is 61. On the 135 integer sites realising it, allowing all bounded open balls raises the minimum to 87. This gives H(135,3) ≥ 87.",
+    "page": 83,
+    "source": "§7.3"
+  },
+  {
+    "id": "how-many-sites-can-always-be-omitted",
+    "title": "How many sites can always be omitted",
+    "statement": "At fixed integer r ≥ 2 the guaranteed omission count has order N^(1−1/(r−1)), including unit balls in three dimensions containing the origin and ellipses tangent to both axes.",
+    "page": 88,
+    "source": "Theorem 8.1",
+    "group": "Thresholds and universal samples"
+  },
+  {
+    "id": "the-halfspace-leading-coefficient",
+    "title": "The halfspace leading coefficient",
+    "statement": "In dimension D ≥ 4 the worst strong 1/R-net size is asymptotic to bR log R with b = ⌊D/2⌋ − 1. This settles Problem 4 of Mustafa and Varadarajan on the leading coefficient.",
+    "page": 94,
+    "source": "Theorem 9.1"
+  },
+  {
+    "id": "from-one-weak-hit-to-logarithmic-strong-cost",
+    "title": "From one weak hit to logarithmic strong cost",
+    "statement": "Unit balls in three dimensions containing the origin have a common weak hit. Restricting hits to sample points gives worst cost asymptotic to R log R, resolving the logarithm question in Handbook Problem 5.",
+    "page": 94,
+    "source": "Theorem 9.1"
+  },
+  {
+    "id": "the-critical-threshold-curve",
+    "title": "The critical threshold curve",
+    "statement": "For R = N/r growing, the worst halfspace cost is asymptotic to N(1 − exp(−b log R/r)). At r asymptotic to b log R, the worst fraction that can be omitted tends to 1/e.",
+    "page": 94,
+    "source": "Theorem 9.1"
+  },
+  {
+    "id": "one-sequence-before-size-and-threshold-are-known",
+    "title": "One sequence before size and threshold are known",
+    "statement": "A bounded rational sequence in four dimensions serves unit balls with a common point. Every N-term arithmetic progression with positive odd stride needs Ω(min(N,R(1 + log R))) hits for every R ≥ 1.",
+    "page": 102,
+    "source": "Theorem 10.1"
+  },
+  {
+    "id": "lower-bounds-after-arbitrary-deletions",
+    "title": "Lower bounds after arbitrary deletions",
+    "statement": "A rational sequence in three dimensions retains multiscale lower bounds after any subset of a consecutive sample is deleted. Hits may even be chosen from the closure of the whole sequence.",
+    "page": 108,
+    "source": "Theorem 10.3"
+  },
+  {
+    "id": "a-band-of-hard-scales-for-an-atomless-law",
+    "title": "A band of hard scales for an atomless law",
+    "statement": "One compactly supported atomless law and a rational sequence support a band of consecutive dyadic thresholds with controlled normalised costs. The width can be tuned by a power of log N.",
+    "page": 113,
+    "source": "Theorem 10.7"
+  },
+  {
+    "id": "precision-on-just-one-coordinate",
+    "title": "Precision on just one coordinate",
+    "statement": "For polynomial tests q(x) < p(y) of fixed degree, let H = 1 + ⌈log₂ S⌉ with S the spread of x coordinates. A strong net of size O(min(N, R(1 + log min(R,H)))) suffices.",
+    "page": 119,
+    "source": "Theorem 11.1",
+    "group": "Precision and quadratic restrictions"
+  },
+  {
+    "id": "fixed-quadratic-restrictions",
+    "title": "Fixed quadratic restrictions",
+    "statement": "In the separated lifted model, residual budget O(γ³) ensures linear cost for every fixed independent pair. One pair breaks linearity for every larger-order budget even with one equation exact.",
+    "page": 125,
+    "source": "Theorem 11.6"
+  },
+  {
+    "id": "a-trichotomy-for-ruled-surfaces",
+    "title": "A trichotomy for ruled surfaces",
+    "statement": "For a one-parameter semialgebraic family of lines in four dimensions, halfspace net cost is bounded for finitely many lines, linear for infinitely many lines locally confined to three-flats, and of order R(1 + α(R)) otherwise.",
+    "page": 126,
+    "source": "Theorem 11.7"
+  },
+  {
+    "id": "two-moving-orthonormal-equations",
+    "title": "Two moving orthonormal equations",
+    "statement": "At separation margin γ, residuals of order γ³ give linear nets and order γ² gives the inverse-Ackermann regime. Both thresholds are sharp even for restrictions varying with the sample.",
+    "page": 127,
+    "source": "Theorem 11.11"
+  },
+  {
+    "id": "approximating-the-whole-residual-set",
+    "title": "Approximating the whole residual set",
+    "statement": "A bounded number of O(γ) neighbourhoods of three-flats and bounded-format semialgebraic curves suffice uniformly exactly for budgets O(γ⁴). This threshold differs from the linear-net threshold.",
+    "page": 127,
+    "source": "Theorem 11.12"
+  },
+  {
+    "id": "from-two-to-thirteen-moving-equations",
+    "title": "From two to thirteen moving equations",
+    "statement": "Linear cost holds exactly for budgets O(γᵖ). The exponents are 3 for two equations, 2 for 3–7, 3/2 for 8–9, 1 for 10–12 and 1/2 for 13.",
+    "page": 127,
+    "source": "Theorem 11.13"
+  },
+  {
+    "id": "mean-residuals-can-replace-uniform-bounds",
+    "title": "Mean residuals can replace uniform bounds",
+    "statement": "Let M be the order-q power mean of the residuals and p the m-equation exponent. For fixed q > 1/p, the strong-net size is bounded up to a q-dependent constant by the minimum of N, R ln(2R) and R(1 + M^(1/p)/γ).",
+    "page": 131,
+    "source": "Corollary 11.15"
+  },
+  {
+    "id": "paired-projections-on-the-three-sphere",
+    "title": "Paired projections on the three-sphere",
+    "statement": "For separated tests and sites of diameter D the bound is O(R log(2 + D²/γ)). Proximity within ρ of an affine two-plane gives O(R log(2 + ρ/γ)).",
+    "page": 132,
+    "source": "Theorem 11.16"
+  },
+  {
+    "id": "power-margin-and-spatial-moments",
+    "title": "Power margin and spatial moments",
+    "statement": "If every nontrivial ball trace has squared-distance margin η, the centred q-moment radius V gives a bound O(R log(2 + V²/η)) for every fixed q > 0.",
+    "page": 134,
+    "source": "Theorem 11.17"
+  },
+  {
+    "id": "false-hits-and-the-precision-of-product-tables",
+    "title": "False hits and the precision of product tables",
+    "statement": "Under the specified column-retention conditions, the optimal precision cost in three dimensions has order L²/log(2 + F/L). Allowing F = O(L) false hits still costs quadratic precision.",
+    "page": 145,
+    "source": "Theorem 11.28"
+  },
+  {
+    "id": "sign-rank-at-depth-eight",
+    "title": "Sign rank at depth eight",
+    "statement": "The full test family at depth eight needs sign rank at least six. A quantitative extension bounds the scales that can share a five-dimensional row representation.",
+    "page": 150,
+    "source": "Corollary 12.5",
+    "group": "Multiple scales and polytope facets"
+  },
+  {
+    "id": "one-sample-across-a-polynomial-threshold-window",
+    "title": "One sample across a polynomial threshold window",
+    "statement": "A rational eight-dimensional sample of N sites requires Ω((N/k) log N) hits for every integer k from N^(1/3) through N^(2/3) simultaneously, for all sufficiently large N.",
+    "page": 155,
+    "source": "Theorem 12.23"
+  },
+  {
+    "id": "a-restricted-obstruction-in-three-dimensions",
+    "title": "A restricted obstruction in three dimensions",
+    "statement": "For polynomial-bit sites on the specified parabolic cylinder, a bounded sample list cannot attain a fixed fraction of the optimum across the polynomial threshold window. Unrestricted three-dimensional sites remain open.",
+    "page": 158,
+    "source": "Corollary 12.27"
+  },
+  {
+    "id": "a-short-list-on-one-cylinder",
+    "title": "A short list on one cylinder",
+    "statement": "O(log N/log log N) samples on one circular cylinder suffice for a positive constant fraction of the spatial ball optimum at every integer threshold, using unit balls containing the origin.",
+    "page": 158,
+    "source": "Theorem 12.28"
+  },
+  {
+    "id": "families-of-rectangles-for-many-thresholds",
+    "title": "Families of rectangles for many thresholds",
+    "statement": "Attaining a fixed fraction strictly between zero and one of the optimum for covering deep points by input rectangles needs and admits Θ(log N) families on the full threshold range and on fixed polynomial windows.",
+    "page": 163,
+    "source": "Theorem 12.39"
+  },
+  {
+    "id": "facets-of-inscribed-four-polytopes",
+    "title": "Facets of inscribed four-polytopes",
+    "statement": "Inscribed simplicial four-polytopes can require a fraction tending to one of their vertices to meet every facet. The construction uses general-position three-dimensional integer sites of logarithmic coordinate length.",
+    "page": 173,
+    "source": "Theorem 13.2"
+  },
+  {
+    "id": "near-total-transversals-without-simplex-facets",
+    "title": "Near-total transversals without simplex facets",
+    "statement": "In every fixed dimension d ≥ 6 the transversal ratio can approach one even with at least d + 1 vertices on each facet.",
+    "page": 177,
+    "source": "Theorem 14.1"
+  },
+  {
+    "id": "kissing-numbers-bound-a-sources-degree",
+    "title": "Kissing numbers bound a source’s degree",
+    "statement": "A single Euclidean source in dimension d needs at most the kissing number of neighbours. Its integrality gap is therefore bounded at every fixed dimension.",
+    "page": 181,
+    "source": "Theorem 15.2",
+    "group": "Navigation and fractional bounds"
+  },
+  {
+    "id": "the-single-circle-navigation-gap",
+    "title": "The single-circle navigation gap",
+    "statement": "On the unit circle the single-source gap has supremum 4/3, unattained by finite sets. At integral optimum three the maximum is 9/7 and is attained.",
+    "page": 182,
+    "source": "Theorem 15.3"
+  },
+  {
+    "id": "moving-off-the-circle-by-an-arbitrarily-small-amount",
+    "title": "Moving off the circle by an arbitrarily small amount",
+    "statement": "For every radial aspect bound above one, rational thin-annulus examples have integral optimum two and LP value tending to one. The paper computes the strengthened SA2 and SDP1 values as well.",
+    "page": 182,
+    "source": "Theorem 15.4"
+  },
+  {
+    "id": "weighted-open-halfplanes",
+    "title": "Weighted open halfplanes",
+    "statement": "For positive weights of total W meeting each open halfplane demand to weight at least one, the minimum number k of selected sites is at most 2W. The inequality is strict whenever k differs from three.",
+    "page": 184,
+    "source": "Theorem 15.5"
+  },
+  {
+    "id": "directed-navigation-in-the-hyperbolic-plane",
+    "title": "Directed navigation in the hyperbolic plane",
+    "statement": "The minimum-edge directed strict navigation problem in the hyperbolic plane admits an exact polynomial algorithm. The single-source gap there is two.",
+    "page": 185,
+    "source": "Theorem 15.6"
+  },
+  {
+    "id": "encoding-halfspace-incidence-in-a-hyperbolic-point-set",
+    "title": "Encoding halfspace incidence in a hyperbolic point set",
+    "statement": "For rational sites and open halfspaces avoiding the origin with no boundary incidences, one extra dimension and one guard realise the incidence relation. When the halfspaces cover all sites, the specified-source optimum differs from the set-cover optimum by at most one.",
+    "page": 187,
+    "source": "Theorem 15.8"
+  },
+  {
+    "id": "the-hyperbolic-dimension-threshold",
+    "title": "The hyperbolic dimension threshold",
+    "statement": "Hyperbolic three-space has single-source gap between 33/14 and 5.99. A rational construction in hyperbolic four-space gives unbounded gap with no guard points.",
+    "page": 188,
+    "source": "Theorems 15.9–15.10"
+  },
+  {
+    "id": "dual-nets-for-spatial-balls-of-vc-dimension-two",
+    "title": "Dual nets for spatial balls of VC dimension two",
+    "statement": "The stereographic construction gives families of open three-dimensional balls of VC dimension two requiring Ω((1/ε) log(1/ε)) dual hits, and a logarithmic fractional covering gap.",
+    "page": 189,
+    "source": "Theorem 15.10 (cont.)"
+  },
+  {
+    "id": "budget-sensitive-navigation",
+    "title": "Budget-sensitive navigation",
+    "statement": "As Euclidean dimension d, site count N and fractional budget w grow, the single-source gap is asymptotic to the minimum of log N, (d/2) log w and (d/2) log κ(d), with κ the kissing number.",
+    "page": 201,
+    "source": "Theorem 16.1"
+  },
+  {
+    "id": "segment-depth-and-the-three-hit-case",
+    "title": "Segment depth and the three-hit case",
+    "statement": "A pair has segment depth at least 3841/50000 in the stated three-dimensional setting. This bounds the integral-to-fractional ratio by 2.76954 for open halfspace systems with integer optimum three.",
+    "page": 215,
+    "source": "Theorem 17.1"
+  },
+  {
+    "id": "weighted-halfspaces-in-three-dimensions",
+    "title": "Weighted halfspaces in three dimensions",
+    "statement": "For tests of mass at least q the minimum transversal size K satisfies qK < 5.99, improving to 5.952 in convex position and 4.88 for K ≤ 12. The Euclidean single-source navigation gap lies between 33/14 and 4.88.",
+    "page": 222,
+    "source": "Theorem 17.2"
+  },
+  {
+    "id": "optimisation-versus-budget-refutation",
+    "title": "Optimisation versus budget refutation",
+    "statement": "For single-source Euclidean navigation in fixed dimension at least two, exact unit-cost optimisation has worst sum-of-squares degree Θ(√n). Adding an explicit infeasible budget K permits refutation at level K + 1.",
+    "page": 227,
+    "source": "§18.1",
+    "group": "Optimisation and complexity"
+  },
+  {
+    "id": "set-cover-embedded-in-integer-coordinates",
+    "title": "Set cover embedded in integer coordinates",
+    "statement": "A deterministic moment-curve and bipolar-code embedding uses dimension twice the smaller of maximum frequency and maximum set size, plus O(log N), to realise the covering instances.",
+    "page": 233,
+    "source": "Theorem 19.1"
+  },
+  {
+    "id": "high-degree-gaps-in-logarithmic-dimension",
+    "title": "High-degree gaps in logarithmic dimension",
+    "statement": "For fixed 0 < δ < 1/2, integer sites in logarithmic dimension give an Ω(δ log N) gap persisting to sum-of-squares degree of order N^(1−δ) for both single-source and directed navigation.",
+    "page": 234,
+    "source": "Theorem 19.2"
+  },
+  {
+    "id": "approximation-hardness-in-fixed-hyperbolic-dimension",
+    "title": "Approximation hardness in fixed hyperbolic dimension",
+    "statement": "For k one more than a prime power, single-source cover in hyperbolic dimension 2k + 1 admits no (k − 1 − ε)-approximation for positive ε unless P = NP. The embedding uses rational Minkowski coordinates.",
+    "page": 236,
+    "source": "Theorem 19.3"
+  },
+  {
+    "id": "undirected-strict-navigation-on-planar-integer-sites",
+    "title": "Undirected strict navigation on planar integer sites",
+    "statement": "Deciding whether K edges suffice is strongly NP-complete with ties allowed. For a connected planar cubic graph on n vertices the reduction gives integer optimum B₀ − α(G) and fractional optimum B₀ − n/2.",
+    "page": 237,
+    "source": "Theorem 19.5"
+  },
+  {
+    "id": "one-approximation-for-both-planar-geometries",
+    "title": "One approximation for both planar geometries",
+    "statement": "For at least three distinct sites in either the Euclidean or the hyperbolic plane, a deterministic polynomial-time algorithm constructs an undirected strictly navigable graph with fewer than 12/7 times the optimal number of edges.",
+    "page": 243,
+    "source": "Theorem 19.6"
+  },
+  {
+    "id": "a-gabriel-graph-need-not-be-navigable",
+    "title": "A Gabriel graph need not be navigable",
+    "statement": "A four-point planar example has a source whose only Gabriel neighbour is farther from the target. The residual directed requirement at every site is at most four after mandatory edges are installed.",
+    "page": 244,
+    "source": "Proposition 19.7"
+  },
+  {
+    "id": "directed-budgets-in-hyperbolic-three-space",
+    "title": "Directed budgets in hyperbolic three-space",
+    "statement": "The specified-source and total directed budgets are NP-complete even with polynomially bounded rational numerators and denominators and all pairwise distances distinct.",
+    "page": 245,
+    "source": "Theorem 19.10"
+  },
+  {
+    "id": "approximating-undirected-navigation-in-the-plane",
+    "title": "Approximating undirected navigation in the plane",
+    "statement": "For each fixed δ > 0 there is a deterministic polynomial-time (68/43 + δ)-approximation allowing ties. A specified parameter choice gives the explicit ratio 19899/12569.",
+    "page": 246,
+    "source": "Theorem 19.12"
+  },
+  {
+    "id": "navigation-in-the-poincar-disk",
+    "title": "Navigation in the Poincaré disk",
+    "statement": "For distinct sites with arbitrary distance ties, the construction uses at most five thirds of the optimal undirected edge count. On rational inputs the algorithm is deterministic and polynomial.",
+    "page": 250,
+    "source": "Theorem 19.14"
+  },
+  {
+    "id": "dimension-as-a-parameter-in-directed-navigation",
+    "title": "Dimension as a parameter in directed navigation",
+    "statement": "The specified-source and total directed budgets are W[1]-hard in dimension even with distinct distances. The whole-graph result excludes the stated parameterised approximation scheme unless FPT = W[1].",
+    "page": 253,
+    "source": "Theorem 19.15"
+  },
+  {
+    "id": "a-separate-gap-for-parity-violations",
+    "title": "A separate gap for parity violations",
+    "statement": "At every fixed Berge girth requirement at least four, distinguishing two constant fractions of violated homogeneous parity checks is NP-hard on simple 3-uniform 3-regular systems under a prescribed linear lower bound on assignment weight.",
+    "page": 262,
+    "source": "Appendix A, Theorem A.1",
+    "group": "Appendices and verification"
+  },
+  {
+    "id": "a-finite-integer-ellipse-certificate",
+    "title": "A finite integer ellipse certificate",
+    "statement": "For a specific instance with 15 sites and 15 integer ellipses the minimum at threshold 1/4 is six. This finite example is separate from the asymptotic construction.",
+    "page": 275,
+    "source": "Appendix B"
+  },
+  {
+    "id": "scope-of-formal-verification",
+    "title": "Scope of formal verification",
+    "statement": "The proof correspondence identifies the extrema, hypotheses and quantitative assertions represented in Lean. Several mathematical statements in the text strengthen their formal counterparts.",
+    "page": 276,
+    "source": "Appendix C"
+  }
+]

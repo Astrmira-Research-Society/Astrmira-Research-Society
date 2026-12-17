@@ -1,0 +1,46 @@
+[
+  {
+    "id": "snapshot-equality-can-hide-intent",
+    "title": "Snapshot equality can hide intent",
+    "statement": "Writing NULL to a field that should have been left unchanged is invisible on an already-NULL snapshot. All 16 tested configurations missed that distinction on the chosen state.",
+    "page": 1
+  },
+  {
+    "id": "what-a-correctness-oracle-can-observe",
+    "title": "What a correctness oracle can observe",
+    "statement": "An oracle consists of an execution observation and a comparison rule. If a legal and an illegal execution share the observation, every rule on that observation misclassifies at least one of them.",
+    "page": 2
+  },
+  {
+    "id": "legal-answers-that-change-with-thread-count",
+    "title": "Legal answers that change with thread count",
+    "statement": "On DuckDB with 100 million ClickBench rows, seven of 43 queries changed legal result bags between one and eight threads. Six split ties at LIMIT and one omitted ordering.",
+    "page": 5
+  },
+  {
+    "id": "a-tolerance-that-hides-an-integer-error",
+    "title": "A tolerance that hides an integer error",
+    "statement": "A 5% numerical tolerance accepted an altered integer in the TPC-DS Q39 study. Comparing numeric fields uniformly can therefore miss a discrete semantic change.",
+    "page": 7,
+    "source": "Q39"
+  },
+  {
+    "id": "independent-replication-of-oracle-failures",
+    "title": "Independent replication of oracle failures",
+    "statement": "On the independently authored cohort, value-comparison configurations rejected variants of six or seven of eight legal mechanisms. Row-count and schema checks accepted all ten fault classes.",
+    "page": 9,
+    "source": "Table 6"
+  },
+  {
+    "id": "recovering-intent-in-the-same-transaction",
+    "title": "Recovering intent in the same transaction",
+    "statement": "An UPDATE OF trigger in SQLite distinguished explicit writes of NULL from untouched columns in matched keep/clear cases whose final stored values were identical.",
+    "page": 9
+  },
+  {
+    "id": "spreadsheet-type-disagreements",
+    "title": "Type disagreement in spreadsheet comparisons",
+    "statement": "Of 44,695 cells with a type mismatch, 42,042 came from one workbook using TEXTAFTER. The audit traced the discrepancy to formula support in the comparison environment.",
+    "page": 10
+  }
+]

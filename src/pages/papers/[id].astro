@@ -11,6 +11,8 @@ import { origin,schema,citations } from '../../data/bibliography';
 import Theme from '../../components/Theme.astro';
 import Icon from '../../components/Icon.astro';
 import CitationHead from '../../components/CitationHead.astro';
+import Contributions from '../../components/Contributions.astro';
+import { resultsOf } from '../../data/results';
 export function getStaticPaths(){return papers.filter(p=>p.pages).map(p=>({params:{id:p.id},props:{p}}))}
 interface Props {p:Paper}
 const {p}=Astro.props;
@@ -67,6 +69,10 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       </button>
     </div>
     <div class="utilities">
+      {resultsOf(p).length > 0 && <button id="show-results" data-title="contributions" aria-controls="contributions">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 6h8M4 12h5M4 18h10M16 4q0 7-6 8 6 1 6 8 0-7 6-8-6-1-6-8Z"/></svg>
+        <span data-ui="results">Results</span>
+      </button>}
       <button data-panel="search" data-title="find"><Icon name="search"/></button>
       <button data-panel="annotations" data-title="notes"><Icon name="notes"/></button>
       <button id="reader-type" data-panel="settings" data-title="settings">Aa</button>
@@ -128,6 +134,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             <h2 id="abstract">Abstract</h2>
             <p id="summary">{p.abstract}</p>
           </div>
+          <Contributions paper={p} reader />
           <div id="typeset" set:html={source}></div>
           {extracted.length > 0 && <section class="extracted-text">
             <p class="text-notice">Text extracted from the PDF. Check equations, tables and figures against the <a href="paper.pdf">original pages</a>.</p>

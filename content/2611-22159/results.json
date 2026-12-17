@@ -1,0 +1,71 @@
+[
+  {
+    "id": "separating-radial-and-angular-precision",
+    "title": "Separating radial and angular precision",
+    "statement": "Pelorus retains radial and conformal quantities in FP32, codes direction with two bits per coordinate and reserves full-vector FP64 evaluation for reranking in hyperbolic space.",
+    "page": 1
+  },
+  {
+    "id": "why-equal-depth-matters-for-comparison-errors",
+    "title": "Why equal depth matters for comparison errors",
+    "statement": "With exact radial scalars and both candidates on the same shell, the positive conformal factor cancels from the directional comparison. At unequal depths the two query-error terms carry different weights.",
+    "page": 5,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "rejecting-candidates-from-radii-alone",
+    "title": "Rejecting candidates from radii alone",
+    "statement": "The radial part of the Poincaré score is a lower bound for every angle between query and candidate. The header test can therefore rule out a candidate whose radial term alone exceeds the current threshold in exact arithmetic.",
+    "page": 6,
+    "source": "Proposition 5"
+  },
+  {
+    "id": "removing-directional-shrinkage",
+    "title": "Removing directional shrinkage",
+    "statement": "Dividing the query’s inner product with the two-level sketch by the sketch’s squared norm removes the multiplicative error along the candidate direction. Only the perpendicular residual remains. The identity holds for deterministic directions.",
+    "page": 7,
+    "source": "Proposition 6"
+  },
+  {
+    "id": "navigation-memory-including-reserved-slots",
+    "title": "Navigation memory including reserved slots",
+    "statement": "On Cohere-1M, navigation used about 485 MB with split two-bit storage and 517 MB with page co-location. The matched FP32 control used about 3,565 MB including its retained two-bit store. These totals cover navigation storage.",
+    "page": 9,
+    "source": "Table 2"
+  },
+  {
+    "id": "navigation-cost-at-fixed-recall",
+    "title": "Navigation cost at fixed recall",
+    "statement": "On Cohere-1M at 99% Recall@10, Pelorus reached 1,930 queries/s on one thread and 42,466 on 24. The same-graph FP32 comparison isolates the cost of representation.",
+    "page": 15,
+    "source": "Table 6"
+  },
+  {
+    "id": "high-recall-on-meru-1m",
+    "title": "High recall on MERU-1M",
+    "statement": "In the single-thread Zen 4 sweep, Pelorus reached 2,547 queries per second at the 99% Recall@10 target and 1,669 at 99.5%. At the 99% target the reported P99 latency was 0.50 ms.",
+    "page": 16,
+    "source": "Table 7"
+  },
+  {
+    "id": "connectivity-and-pruning-play-different-roles",
+    "title": "Connectivity and pruning play different roles",
+    "statement": "Removing spanning-tree chord repair left 518 unreachable islands. Removing QuadriPrune reduced throughput at 99% recall to 394 queries/s and missed the 99.5% target in the sweep.",
+    "page": 17,
+    "source": "Table 8"
+  },
+  {
+    "id": "an-isotropic-narrow-shell-limit",
+    "title": "An isotropic narrow-shell limit",
+    "statement": "Uniform directions on a narrow high-dimensional shell remained difficult. Pelorus reached 64.74% recall there even though it recovered nearly all neighbours on clustered narrow shells.",
+    "page": 19,
+    "source": "Table 9"
+  },
+  {
+    "id": "tangent-cone-ablation-at-fixed-search-budget",
+    "title": "Tangent-cone ablation at fixed search budget",
+    "statement": "With L = 256 and B = 128 on Clustered-Narrow, adding the local cone residual raised recall from 34.22% to 99.37%. The complete configuration reached 99.39%.",
+    "page": 28,
+    "source": "Table 11"
+  }
+]

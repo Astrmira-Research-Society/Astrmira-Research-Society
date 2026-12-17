@@ -1,0 +1,30 @@
+[
+  {
+    "id": "the-endpoint-coefficient-at-p-1",
+    "title": "The endpoint coefficient at p = 1",
+    "statement": "For Fourier support in the Euclidean unit ball the paper establishes the proposed high-dimensional endpoint correction and places c* strictly between 0.8031 and 0.8032.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "only-odd-powers-of-the-cube-root-scale",
+    "title": "Only odd powers of the cube-root scale",
+    "statement": "The logarithm of the normalised sharp constant has an expansion in d^(−(2k+1)/3) with analytic coefficients. It remains uniform after any fixed number of p derivatives on compact exponent intervals starting at one.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "the-sign-changes-at-plancherel",
+    "title": "The sign changes at Plancherel",
+    "statement": "The leading coefficient vanishes simply at two with derivative between 0.600 and 0.601. In large dimensions the sign of the deviation from one matches p − 2 locally, even for sequences approaching two arbitrarily fast.",
+    "page": 2,
+    "source": "Theorem 1.3"
+  },
+  {
+    "id": "certifying-the-numerical-enclosure",
+    "title": "Certifying the numerical enclosure",
+    "statement": "The endpoint estimate uses interval arithmetic on two explicit trial functions. The numerical input to the argument consists of inequalities on their energies.",
+    "page": 18,
+    "source": "Proposition 7.2"
+  }
+]

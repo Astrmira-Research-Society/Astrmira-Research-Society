@@ -1,0 +1,37 @@
+[
+  {
+    "id": "a-strict-form-of-the-instanes-bound",
+    "title": "A strict form of the Instanes bound",
+    "statement": "For every degree d ≥ 1 and finite p ≥ 2 the point-evaluation constant is at most 1 + dp/2 minus c d(p−2), with c = 3/80 through p = 4 and 1/80 above four. The original linear bound is met only at two.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "locating-every-zero-of-the-extremiser",
+    "title": "Locating every zero of the extremiser",
+    "statement": "For 1 ≤ p < ∞ the normalised extremiser is unique and has d simple zeros on the circle. The jth upper-semicircle angle lies above (2j−1)π/d and its displacement from 2jπ/(d+1) has the sign of 2 − p.",
+    "page": 1,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "large-exponents-uniformly-in-the-degree",
+    "title": "Large exponents uniformly in the degree",
+    "statement": "The cosine comparison admits explicit logarithmic and constant corrections at order 1/p with remainder O((log p)²/p²), uniformly over all positive degrees.",
+    "page": 2,
+    "source": "Theorem 1.3"
+  },
+  {
+    "id": "near-peak-values-on-the-comparison-grid",
+    "title": "Near-peak values on the comparison grid",
+    "statement": "A weighted estimate resolves the individual grid deficits at scale log(p/wⱼ)/p, with aggregate error uniform in the degree.",
+    "page": 13,
+    "source": "Proposition 7.1"
+  },
+  {
+    "id": "the-paley-wiener-limit",
+    "title": "The Paley–Wiener limit",
+    "statement": "Passing to the line yields a large-p expansion of the evaluation constant and a locally uniform first correction to the cosine profile of the entire extremiser.",
+    "page": 15,
+    "source": "Corollary 7.3"
+  }
+]

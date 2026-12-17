@@ -1,0 +1,50 @@
+[
+  {
+    "id": "when-a-filter-can-retire-its-bank",
+    "title": "When a filter can retire its bank",
+    "statement": "Positivity, block contraction, nonexpansiveness and a local numerical error bound yield a runtime test guaranteeing the required total-variation control at every future step.",
+    "page": 6,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "handing-a-certificate-to-a-scalar",
+    "title": "Handing a certificate to a scalar",
+    "statement": "Resetting the block phase allows an active vertex bank to hand its uncertainty bound to one scalar. A stronger condition permits deleting the auxiliary state.",
+    "page": 7,
+    "source": "Proposition 3.4"
+  },
+  {
+    "id": "measured-cost-of-a-hybrid-handoff",
+    "title": "Measured cost of a hybrid handoff",
+    "statement": "Across 8,192 replay positions the hybrid and permanent banks certified the same 7,946 predictions. The hybrid used 14,028 kernel calls against 40,704 and retained 16 rather than 48 payload bytes.",
+    "page": 12
+  },
+  {
+    "id": "an-eight-frame-hmm-mos-replay",
+    "title": "An eight-frame HMM-MOS replay",
+    "statement": "On 405 updates across 64 coordinates the permanent and retiring endpoint banks each certified 313 updates. The retiring arm used 4,128 payload byte-rows against 6,144 for the permanent bank.",
+    "page": 14,
+    "source": "Table 4"
+  },
+  {
+    "id": "exact-observable-synchronisation",
+    "title": "Exact observable synchronisation",
+    "statement": "With arbitrary initial subset uncertainty and common upstream inputs, the current state is determined precisely when the lower and upper propagated sets coincide. A counterexample shows that washout need not occur.",
+    "page": 15,
+    "source": "Theorem 6.2"
+  },
+  {
+    "id": "sufficient-state-for-reproducing-later-scans",
+    "title": "Sufficient state for reproducing later scans",
+    "statement": "The stated read-before-write projection is sufficient for matching future label bytes and projected states for every common admitted scan sequence. It retains ordered map records, the required history suffix and the active set.",
+    "page": 16,
+    "source": "Proposition 6.3"
+  },
+  {
+    "id": "a-guard-that-can-never-fire",
+    "title": "A guard that can never fire",
+    "statement": "Above about 8.9031 × 10⁻⁶ admissible drift, no finite trajectory passes the particular length-eight all-future retirement guard. This threshold applies to that compiled certificate.",
+    "page": 19,
+    "source": "Theorem 7.2"
+  }
+]

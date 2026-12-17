@@ -1,0 +1,44 @@
+[
+  {
+    "id": "one-fluctuation-across-zero-ranks",
+    "title": "One fluctuation across zero ranks",
+    "statement": "Near the critical nonbacktracking threshold of a random m-lift, every fixed finite list of Lee–Yang zeros shares one random correction after deterministic rescaling. Physical fluctuations around the annealed centre have order m^(−5/4).",
+    "page": 3,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-non-gaussian-shift-with-a-smooth-density",
+    "title": "A non-Gaussian shift with a smooth density",
+    "statement": "The common shift converges to a non-Gaussian variable with everywhere positive real-analytic density. Ratios of zero differences between independent lifts converge to deterministic sensitivity ratios.",
+    "page": 3,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-same-shift-in-total-variation",
+    "title": "The same shift in total variation",
+    "statement": "Moving the transmission vector by the random order-1/m correction absorbs the leading discrepancy between the sampled and averaged lattice laws, leaving o(m^(−1/2)) error in probability.",
+    "page": 3,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-shrinking-airy-regime",
+    "title": "A shrinking Airy regime",
+    "statement": "On the subcritical side with ε tending to zero and mε² diverging, deterministic edge spacings have scale m^(−2/3) ε^(1/6). The smaller random translation uses the same shift and requires the full deterministic centre.",
+    "page": 4,
+    "source": "Theorem 1.3"
+  },
+  {
+    "id": "a-random-analytic-profile",
+    "title": "A random analytic profile",
+    "statement": "The lattice profile near criticality admits a random holomorphic approximation with exponentially small error in probability on a smaller polydisc. The approximants converge in distribution in the compact-open topology.",
+    "page": 11,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "exponential-weights-in-the-lattice-expansion",
+    "title": "Exponential weights in the lattice expansion",
+    "statement": "The first-order expansion controls the summed residual even with fixed exponential weights in the critical and transverse coordinates, uniformly for bounded detuning.",
+    "page": 14,
+    "source": "Proposition 5.2"
+  }
+]

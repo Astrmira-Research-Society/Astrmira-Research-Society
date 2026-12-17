@@ -116,6 +116,26 @@ const status = section.querySelector<HTMLOutputElement>('#index-status')!;
 const reset = section.querySelector<HTMLButtonElement>('.reset')!;
 const normal = (s: string) => s.normalize('NFKC').toLowerCase().replaceAll(/\s+/g, ' ');
 const corpus = new Map(volumes.map((b) => [b, normal(b.dataset.words!)]));
+type Finding = { id: string; title: string; statement: string; source?: string; page: number };
+const findings = new Map<string, { id: string; title: string; page: number; words: string }[]>();
+let resultRequest: Promise<void> | undefined;
+// Load one shared index on the first query, independent of the full manuscript download.
+function prepareFindings() {
+  return resultRequest ??= (async () => {
+    try {
+      const response = await fetch('/research/results.json');
+      if (!response.ok) return;
+      const works: { id: string; results: Finding[] }[] = await response.json();
+      for (const work of works) {
+        findings.set(work.id, work.results.map(({ id, title, page, statement, source }) => ({
+          id, title, page, words: normal([title, statement, source, id.replaceAll('-', ' ')].join(' ')),
+        })));
+      }
+    } catch {
+      // The embedded catalogue and manuscript search remain available offline.
+    }
+  })();
+}
 let bodies: Record<string, string> | undefined,
   loading = false;
 let page = 1,
@@ -151,12 +171,15 @@ function render(animate = true, bookId?: string) {
   const list = view === 'list';
   const size = pageSize();
   const words = normal(search.value.trim()).split(' ').filter(Boolean);
+  if (words.length && !resultRequest) prepareFindings().then(() => render(false, opened?.dataset.id));
   const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
   matches = volumes.filter((b) => {
     if (field !== 'all' && field !== b.dataset.field) return false;
     if (filters.some((s) => !b.dataset[s.dataset.param!]!.split('|').includes(s.value))) return false;
-    return words.every(
-      (q) => corpus.get(b)!.includes(q) || (allText.checked && bodies?.[b.dataset.id!]?.includes(q)),
+    return words.every((q) =>
+      corpus.get(b)!.includes(q) ||
+      findings.get(b.dataset.id!)?.some(r => r.words.includes(q)) ||
+      (allText.checked && bodies?.[b.dataset.id!]?.includes(q))
     );
   });
   const sort = choices.find((s) => s.dataset.param === 'sort')!.value;
@@ -192,6 +215,22 @@ function render(animate = true, bookId?: string) {
     const row = rows.get(b.dataset.id!)!;
     b.hidden = list || !showing.has(b);
     row.hidden = !list || !showing.has(b);
+    const hits = words.length && showing.has(b)
+      ? findings.get(b.dataset.id!)?.filter(r => words.every(q => r.words.includes(q))) : [];
+    const hit = hits?.length === 1 ? hits[0] : undefined;
+    const details = b.querySelector<HTMLAnchorElement>('.ab-details')!;
+    const hash = hit ? '#result-' + hit.id : '';
+    if (details.hash !== hash) details.hash = hash;
+    row.querySelector('.cat-finding')?.remove();
+    if (list && hit) {
+      const link = document.createElement('a');
+      link.className = 'cat-finding';
+      link.lang = 'en';
+      link.dir = 'ltr';
+      link.href = details.href;
+      link.textContent = hit.title + ' · p. ' + hit.page;
+      row.querySelector('.cat-copy')!.append(link);
+    }
     if (!row.hidden) {
       const a = row.querySelector('h2 a')!;
       const title = b.dataset.title!;
@@ -277,10 +316,10 @@ async function restore() {
   const id = args.get('book') || '';
   // A full-text match may be missing from the title and abstract. Don't
   // discard the selected volume or its page before the text is available.
-  if (allText.checked && search.value.trim() && !bodies) {
+  if (search.value.trim()) {
     const originalURL = location.href;
     shelf.hidden = true;
-    await prepare();
+    await Promise.all([prepareFindings(), prepare()]);
     if (location.href !== originalURL) return;
   }
   render(false, id);

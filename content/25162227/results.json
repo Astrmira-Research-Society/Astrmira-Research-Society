@@ -1,0 +1,44 @@
+[
+  {
+    "id": "almost-every-vertex-can-be-necessary-in-dimension-four",
+    "title": "Almost every vertex can be necessary in dimension four",
+    "statement": "For all sufficiently large n there are inscribed simplicial four-polytopes whose smallest facet transversal has size n − o(n), establishing the Dobbins–Lee conjecture in the inscribed setting.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "delaunay-triangulations-of-a-prescribed-tetrahedron",
+    "title": "Delaunay triangulations of a prescribed tetrahedron",
+    "statement": "The three-dimensional construction can have any prescribed tetrahedron as hull. Alternatively it admits integer coordinates of logarithmic bit length in general position. At most (1 + o(1)) n√(log log n/(2 log n)) vertices can be omitted.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-polynomial-saving-on-omitted-vertices",
+    "title": "A polynomial saving on omitted vertices",
+    "statement": "For fixed d ≥ 5, inscribed simplicial examples have facet independence number O(n^(1−1/D)(log n)²) with D = (d−1)² + 1. The corresponding Delaunay examples have logarithmic coordinate bit length.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "no-fixed-colouring-bound",
+    "title": "No fixed colouring bound",
+    "statement": "Avoiding monochromatic tetrahedra in the constructed triangulations requires at least (1 − o(1))√(2 log n/log log n) colours.",
+    "page": 3,
+    "source": "§1.2"
+  },
+  {
+    "id": "eliminating-simplex-facets",
+    "title": "Eliminating simplex facets",
+    "statement": "In every dimension d ≥ 6 there are polytopes with transversal ratio arbitrarily close to one in which every facet has at least d + 1 vertices.",
+    "page": 3,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "a-separate-qualitative-proof-in-lean",
+    "title": "A separate qualitative proof in Lean",
+    "statement": "The formal construction repeats levels for each pair of labels and uses binary branching to bound independent-set density. Its stated scope is the qualitative existence result.",
+    "page": 15,
+    "source": "Formal statements"
+  }
+]

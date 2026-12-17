@@ -1,0 +1,43 @@
+[
+  {
+    "id": "transferring-scale-gains-across-precision",
+    "title": "Transferring scale gains across precision",
+    "statement": "On Qwen3-1.7B, applying relative gains learned in INT3 to the floating-point base without recipient training retained 90.07% of the self-calibration gain on WikiText and 78.99% on C4.",
+    "page": 6,
+    "source": "Table 2"
+  },
+  {
+    "id": "holding-the-location-of-the-update-fixed",
+    "title": "Holding the location of the update fixed",
+    "statement": "On Llama-3.2-3B, the four-site recipient retained 98.77% and 98.62% of its own gain on the two reported evaluations when supplied gains from the joint context.",
+    "page": 8,
+    "source": "Table 4"
+  },
+  {
+    "id": "counting-the-degrees-of-freedom",
+    "title": "Counting the degrees of freedom",
+    "statement": "The four-site and 196-site interventions train about 0.79 million and 22.02 million scales respectively. Matched-site comparisons separate the effect of surrounding precision from the number of adjustable scales.",
+    "page": 10,
+    "source": "Table 5"
+  },
+  {
+    "id": "choice-scoring-changes-transfer-estimates",
+    "title": "Choice scoring changes transfer estimates",
+    "statement": "On 1,838 PIQA items, transferring floating-point gains to INT3 yielded a 1.03 percentage-point accuracy increase under one scoring rule and a 0.16-point decrease after length normalisation. Both intervals include zero.",
+    "page": 12,
+    "source": "Table 6"
+  },
+  {
+    "id": "an-arc-readout-failure",
+    "title": "An ARC readout failure",
+    "statement": "Across 569 ARC items, the reference model assigned roughly 2.2 × 10⁻⁹ probability to the bare choice labels and 0.9997 to space-prefixed labels. The prompt interface changes what an endpoint comparison measures.",
+    "page": 14,
+    "source": "Table 7"
+  },
+  {
+    "id": "separating-static-choice-bias",
+    "title": "Separating static choice bias",
+    "statement": "Five-fold bias correction at Q600 reduced option KL from 4.1468 to 1.1811 and raised teacher agreement from 33.88% to 57.51%. A substantial item-dependent shift remained.",
+    "page": 15
+  }
+]

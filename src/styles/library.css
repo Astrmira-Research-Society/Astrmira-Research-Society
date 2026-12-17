@@ -1189,6 +1189,15 @@ html .library .ab-volume .ab-front h2.ab-title[lang='en'] {
 .cat-copy details[open] summary:after {
   content: '−';
 }
+.cat-finding {
+  display: block;
+  width: fit-content;
+  padding: 4px 0 12px;
+  color: var(--blue);
+  font: 470 17px/1.4 var(--serif);
+  overflow-wrap: anywhere;
+}
+.cat-finding:hover { text-decoration: underline; text-underline-offset: .2em; }
 .cat-copy p {
   font: 400 18px/1.58 var(--serif);
   color: var(--ink);

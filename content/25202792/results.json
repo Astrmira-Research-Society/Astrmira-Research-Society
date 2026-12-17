@@ -1,0 +1,44 @@
+[
+  {
+    "id": "the-three-pair-threshold-for-infinite-correspondence",
+    "title": "The three-pair threshold for infinite correspondence",
+    "statement": "The one-sided infinite Post correspondence problem is Π⁰₁-complete for three distinct pairs of nonempty binary words. Combining this with the known two-pair decision procedure fixes the threshold.",
+    "page": 2,
+    "source": "Corollary 1.2"
+  },
+  {
+    "id": "one-repetition-count-carries-the-input",
+    "title": "One repetition count carries the input",
+    "statement": "Fixed nonempty binary words t, u, X and Y suffice for the triples (t,0), (u,0), (t,XYⁿ). The set of n admitting an infinite match is Π⁰₁-complete.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "compiling-non-firing-into-an-infinite-match",
+    "title": "Compiling non-firing into an infinite match",
+    "statement": "A cyclic program with a designated instruction and seed compiles into tiles admitting an infinite match exactly when that instruction never fires. The permitted play is unique if it exists.",
+    "page": 5,
+    "source": "Proposition 3.1"
+  },
+  {
+    "id": "uniqueness-and-aperiodicity",
+    "title": "Uniqueness and aperiodicity",
+    "statement": "The repetition family never admits a nonempty finite match. When an infinite match exists it is unique, with neither the index sequence nor its common binary output ultimately periodic.",
+    "page": 9,
+    "source": "Lemma 4.3"
+  },
+  {
+    "id": "prefix-comparability-and-infinite-streams",
+    "title": "Prefix comparability and infinite streams",
+    "statement": "The formal predicate requiring agreement at every output bit is equivalent to prefix comparability at every finite stage. The common index sequence has no imposed first tile.",
+    "page": 13,
+    "source": "Formal verification"
+  },
+  {
+    "id": "the-scope-of-the-lean-result",
+    "title": "The scope of the Lean result",
+    "statement": "The formal development proves completeness for three pairs, a fixed-five-word family and a uniform primitive-recursive reduction. The repetition restriction, uniqueness and aperiodicity use the paper’s separate arithmetic construction.",
+    "page": 14,
+    "source": "Classification3.lean"
+  }
+]

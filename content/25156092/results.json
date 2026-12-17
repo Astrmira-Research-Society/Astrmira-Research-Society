@@ -1,0 +1,65 @@
+[
+  {
+    "id": "a-threshold-for-estimating-a-zero-free-strip",
+    "title": "A threshold for estimating a zero-free strip",
+    "statement": "Below the critical variance floor the limiting worst absolute error is half the maximal ambiguity Ω. The lower bound persists for deterministic analytic queries that stop after finitely many observations at every law.",
+    "page": 3,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "strip-height-and-disk-radius-behave-differently",
+    "title": "Strip height and disk radius behave differently",
+    "statement": "Near a law P, the possible limits of strip heights fill [H(P), T(P)] even under total variation convergence. The nearest-zero disk radius has a unique limit.",
+    "page": 4,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "finite-exact-information-at-one-law",
+    "title": "Finite exact information at one law",
+    "statement": "At infinite-support laws, finitely many prescribed exact analytic readings can coexist with the full local range of strip heights. Finite support gives a different limiting ambiguity.",
+    "page": 5,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "the-price-of-honest-confidence-intervals",
+    "title": "The price of honest confidence intervals",
+    "statement": "Every honest interval at coverage 1 − δ has expected length at least (1 − δ) times the local jump J(P). One sequence attains this lower bound asymptotically.",
+    "page": 6,
+    "source": "Theorem 2.3"
+  },
+  {
+    "id": "consistency-doubles-the-limiting-worst-error",
+    "title": "Consistency doubles the limiting worst error",
+    "statement": "Below the threshold, bounding each fixed law’s limiting risk by b gives optimal limiting worst risk max(Ω/2, Ω − b). Pointwise consistency sets b to zero.",
+    "page": 8,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "risk-of-the-empirical-strip-estimator",
+    "title": "Risk of the empirical strip estimator",
+    "statement": "Below the variance threshold the capped empirical strip height has limiting worst absolute risk exactly Ω. This matches the consistency-constrained lower bound.",
+    "page": 9,
+    "source": "Corollary 2.5"
+  },
+  {
+    "id": "parity-and-exact-moments-for-the-disk",
+    "title": "Parity and exact moments for the disk",
+    "statement": "Symmetric classes gain a different sampling exponent at odd reciprocal variance thresholds. For K exact moments the log ambiguity is −K log K / d + O(K), where d = ⌈1/(4v)⌉ − 1 at fixed variance floor v.",
+    "page": 10,
+    "source": "Theorems 3.1–3.3"
+  },
+  {
+    "id": "adapting-at-an-odd-threshold",
+    "title": "Adapting at an odd threshold",
+    "statement": "An estimator can adapt at the symmetric odd threshold. Demanding improved behaviour at the distinguished fair-sign law introduces a logarithmic cost in the competing risk.",
+    "page": 16,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "three-regimes-of-strip-observability",
+    "title": "Three regimes of strip observability",
+    "statement": "Below the critical floor finite moments leave constant-order ambiguity. At the threshold the ambiguity decays exponentially with the number of exact moments. Above it the logarithmic rate agrees with the disk problem.",
+    "page": 18,
+    "source": "Theorem 8.1"
+  }
+]

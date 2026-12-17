@@ -1,0 +1,43 @@
+[
+  {
+    "id": "exact-subsequence-length-for-every-turn-budget",
+    "title": "Exact subsequence length for every turn budget",
+    "statement": "A discrete optimisation over one integer gives the guaranteed maximum subsequence length in a permutation of n keys with at most k changes of direction. The same formula determines the inverse capacity at a prescribed length.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-uniform-second-order-correction",
+    "title": "A uniform second-order correction",
+    "statement": "As n/k grows, the guaranteed mass fraction in both models is √((2k+1)/n) − k/(2n) + O((k/n)^(3/2)).",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "packing-squares-with-a-linked-rank-condition",
+    "title": "Packing squares with a linked rank condition",
+    "statement": "Separate prices for peaks and valleys encode subsequence bounds as squares in a diagonal strip. The converse construction includes the additional rank constraint when values themselves serve as weights.",
+    "page": 4,
+    "source": "§4"
+  },
+  {
+    "id": "why-rounding-first-fails-at-seven-turns",
+    "title": "Why rounding first fails at seven turns",
+    "statement": "Xu’s rounded lower bound is exact at all lengths through six turns. For each fixed k ≥ 7 it falls short by one at infinitely many lengths forming an explicitly counted density-zero set.",
+    "page": 7,
+    "source": "§7"
+  },
+  {
+    "id": "exact-weighted-values",
+    "title": "Exact weighted values",
+    "statement": "Both the independent-weight and linked-value problems have optimum fraction 2/(m + 1) at every knot Nₘ defined in Theorem 1.1. The construction also determines an infinite family of interior lengths.",
+    "page": 7,
+    "source": "§8"
+  },
+  {
+    "id": "when-the-number-of-turns-is-proportional-to-length",
+    "title": "When the number of turns is proportional to length",
+    "statement": "If k/n tends to λ > 0, the weighted guarantee tends to the minimum of 1/s + (s−1)λ/2 over positive integers s, in both weight models.",
+    "page": 12
+  }
+]

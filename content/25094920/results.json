@@ -1,0 +1,58 @@
+[
+  {
+    "id": "two-distinct-ways-to-relax-the-target",
+    "title": "Two distinct ways to relax the target",
+    "statement": "For the small-tolerance construction, hardness persists at a relaxation approaching two from below. A separate fixed-budget construction makes distinguishing ε from more than 2.606ε NP-hard even when both tolerances give the same minimum cardinality.",
+    "page": 7,
+    "source": "§3"
+  },
+  {
+    "id": "finite-witnesses-in-the-plane",
+    "title": "Finite witnesses in the plane",
+    "statement": "Each uncertain planar user reduces to at most m test points via O(m) linear programmes. The natural covering relaxation can still have an integrality gap of at least 2 − 2/m.",
+    "page": 8,
+    "source": "§4"
+  },
+  {
+    "id": "three-dimensional-approximation-schemes",
+    "title": "Three-dimensional approximation schemes",
+    "statement": "A finite reduction for uncertain users connects the problem to halfspace covering. Under the stated projection assumptions this gives a cardinality PTAS and a weighted quasi-polynomial approximation scheme.",
+    "page": 11,
+    "source": "§5"
+  },
+  {
+    "id": "how-many-utility-types-matter",
+    "title": "How many utility types matter",
+    "statement": "For maximum-utility regret in dimension three, a continuum of users induces Θ(m²) types in the worst case. Uncertain users can require Θ(m³).",
+    "page": 11,
+    "source": "§5"
+  },
+  {
+    "id": "a-four-dimensional-approximation-barrier",
+    "title": "A four-dimensional approximation barrier",
+    "statement": "Classical regret-minimising sets are APX-hard in four dimensions even with positive rational coordinates of polynomial magnitude and inverse-polynomial target tolerance. The reduction extends to higher fixed dimensions.",
+    "page": 17,
+    "source": "Appendix B"
+  },
+  {
+    "id": "convexifying-a-finite-user-domain-forces-selections",
+    "title": "Convexifying a finite user domain forces selections",
+    "statement": "In the graph construction, a convex domain containing every edge user forces all vertices of degree at least two into any selection with additive regret at most one half. On a cubic graph the full set is the only feasible choice.",
+    "page": 25,
+    "source": "Proposition 19"
+  },
+  {
+    "id": "one-selection-serving-all-users",
+    "title": "One selection serving all users",
+    "statement": "A single subset gives uniform additive approximation on the entire utility polytope. Its size depends on the dimension, tolerance and largest utility range of an item.",
+    "page": 26,
+    "source": "Proposition 20"
+  },
+  {
+    "id": "a-parameterised-relaxation",
+    "title": "A parameterised relaxation",
+    "statement": "For fixed dimension and rational λ > 1 the algorithm produces a λε-set of size at most k or certifies that no ε-set of that size exists. The runtime is fixed-parameter tractable in k for polylogarithmic log(1/ε).",
+    "page": 27,
+    "source": "Proposition 21"
+  }
+]

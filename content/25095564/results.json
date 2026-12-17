@@ -1,0 +1,72 @@
+[
+  {
+    "id": "exact-aspect-ratios-under-a-hard-area-cap",
+    "title": "Exact aspect ratios under a hard area cap",
+    "statement": "For K sparse-patch landmarks the exact rational-ratio case admits O(K³ log K) optimisation. Positive-slope affine coupling of the two lengths also permits polynomial bit complexity.",
+    "page": 4,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "intervals-of-allowed-ratios",
+    "title": "Intervals of allowed ratios",
+    "statement": "Two rational ratio bounds reduce to O(K⁴) two-dimensional integer quadratic programmes, retaining the lattice constraint on side lengths.",
+    "page": 5,
+    "source": "Theorem 2.3"
+  },
+  {
+    "id": "a-factorisation-obstruction-from-area-alone",
+    "title": "A factorisation obstruction from area alone",
+    "statement": "Even with no edits, exact area optimisation at positive density can recover integer factors. A signed five-patch construction extends the obstruction to fixed-factor approximation and additive error below two under its zero-incumbent conditions.",
+    "page": 7,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "approximation-without-violating-the-area-cap",
+    "title": "Approximation without violating the area cap",
+    "statement": "Using O((1 + log(U + 1))/ε) calls to the independent span-band solver gives additive error at most εUW under the hard area cap U, with W bounding absolute non-origin cell weights.",
+    "page": 8,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "a-multiplicative-scheme-on-the-detached-region",
+    "title": "A multiplicative scheme on the detached region",
+    "statement": "Nonnegative incumbent-corrected cell weights on the detached region admit a fully polynomial approximation scheme that respects both aspect and area constraints.",
+    "page": 9,
+    "source": "Theorem 3.3"
+  },
+  {
+    "id": "why-conservative-height-trimming-can-fail",
+    "title": "Why conservative height trimming can fail",
+    "statement": "Positive optimal density turns the additive guarantee into a relative one. Without that promise, a single nonnegative patch under an area cap of 32 makes the trimming heuristic return zero against an optimum of 100.",
+    "page": 9,
+    "source": "§3.2"
+  },
+  {
+    "id": "discovering-a-chain-decomposition",
+    "title": "Discovering a chain decomposition",
+    "statement": "For double-centred mixed rank at most two, the algorithm either orders all sources and partitions the queries into at most k anti-Monge chains or certifies impossibility, without expanding the pair matrix.",
+    "page": 11,
+    "source": "Theorem 4.2"
+  },
+  {
+    "id": "mixed-rank-and-simultaneous-ordering",
+    "title": "Mixed rank and simultaneous ordering",
+    "statement": "Double centring strips away independent row and column terms. The double-star search handles arbitrary mixed rank, with normal-fan verification for rank at most three.",
+    "page": 13,
+    "source": "Theorem 4.3"
+  },
+  {
+    "id": "deterministic-anti-monge-recognition",
+    "title": "Deterministic anti-Monge recognition",
+    "statement": "Through mixed rank four, simultaneous ordering of the two lists takes O(N log(N + 2)) exact operations at fixed factor dimension and linear space, preserving duplicate identities and tie priorities.",
+    "page": 14,
+    "source": "Theorem 4.4"
+  },
+  {
+    "id": "a-ternary-max-plus-transform",
+    "title": "A ternary max-plus transform",
+    "statement": "Endpoint landmarks give an exact O(k·3ᵏ) transform for the sparse-radius model and a residual certificate for the additive error when the representation is approximate.",
+    "page": 16,
+    "source": "Theorem 5.1"
+  }
+]

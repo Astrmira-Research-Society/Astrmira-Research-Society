@@ -1,0 +1,37 @@
+[
+  {
+    "id": "the-minimum-for-cubic-bipartite-graphs",
+    "title": "The minimum for cubic bipartite graphs",
+    "statement": "Among cubic bipartite graphs with n vertices per side, the minimum number of perfect matchings has order (4/3)ⁿ √(n/log n). This identifies the growing factor above Schrijver’s exponential lower bound.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "one-estimate-from-sparse-to-dense-degrees",
+    "title": "One estimate from sparse to dense degrees",
+    "statement": "For d ≥ 3 the correction to the exponential base raised to n has order √(n/(1 + log₍d−1₎ n)) with absolute comparison constants. The estimate includes multigraphs and, for d ≤ n, simple graphs.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "weighted-matchings-with-capped-marginals",
+    "title": "Weighted matchings with capped marginals",
+    "statement": "A fractional perfect matching with each marginal at most p ≤ 1/2 − δ yields a multiplicative improvement of order √(n/(1 + log₍₁/ₚ₎ n)) over the corresponding entropy product for arbitrary positive edge weights.",
+    "page": 2,
+    "source": "Part I, (2)"
+  },
+  {
+    "id": "a-sharp-permanent-ratio",
+    "title": "A sharp permanent ratio",
+    "statement": "For doubly stochastic matrices with entries capped at p between 1/n and 1/2 − δ, the minimum permanent of the entrywise products Pᵢⱼ(1−Pᵢⱼ), normalised by the product of all 1−Pᵢⱼ, has the same capped-marginal correction.",
+    "page": 2,
+    "source": "Part I, (1)"
+  },
+  {
+    "id": "conditioning-on-short-cycles",
+    "title": "Conditioning on short cycles",
+    "statement": "A coloured configuration calculation controls the first two moments after short cycles are excluded. Applying the first moment to the conditioned family supplies simple extremal examples matching the lower bound in order.",
+    "page": 16,
+    "source": "Part II"
+  }
+]

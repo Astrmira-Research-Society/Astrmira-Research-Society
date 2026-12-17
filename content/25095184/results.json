@@ -1,0 +1,65 @@
+[
+  {
+    "id": "convex-recovery-with-rectangular-decay-bands",
+    "title": "Convex recovery with rectangular decay bands",
+    "statement": "The reachable endpoint wedge and the lower and upper production envelopes on a cell assemble into an exact finite convex programme.",
+    "page": 6,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "an-ordered-family-needs-only-its-endpoints",
+    "title": "An ordered family needs only its endpoints",
+    "statement": "For pointwise ordered, L¹-continuous profiles with the stated independent observations, the extremal feasible parameters give the entire production interval without an outer optimisation.",
+    "page": 12,
+    "source": "Theorem 3.5"
+  },
+  {
+    "id": "one-ordering-failure-can-disconnect-the-answer",
+    "title": "One ordering failure can disconnect the answer",
+    "statement": "A continuous scalar family that loses pointwise order in one cell can have exactly two attainable totals, 17.625 and 18.09375.",
+    "page": 12,
+    "source": "Proposition 3.6"
+  },
+  {
+    "id": "certifying-a-rational-proportional-profile",
+    "title": "Certifying a rational proportional profile",
+    "statement": "For the rational proportional model the procedure decides emptiness, a singleton or a nontrivial interval and produces rational endpoint enclosures to prescribed accuracy.",
+    "page": 15,
+    "source": "Theorem 4.2"
+  },
+  {
+    "id": "local-and-global-loss-calibration-differ",
+    "title": "Local and global loss calibration differ",
+    "statement": "Independent cumulative-loss intervals on individual cells preserve convex recovery. A single whole-horizon constraint can instead make the projected feasible set nonconvex.",
+    "page": 18,
+    "source": "Theorem 5.2"
+  },
+  {
+    "id": "exponentially-many-isolated-attainable-totals",
+    "title": "Exponentially many isolated attainable totals",
+    "statement": "A calibrated chain of 4m − 1 cells encodes an affine image of subset sums. Choosing weights with distinct subset sums produces 2ᵐ isolated components.",
+    "page": 22,
+    "source": "Proposition 6.1"
+  },
+  {
+    "id": "weak-np-completeness-with-positive-caps",
+    "title": "Weak NP-completeness with positive caps",
+    "statement": "A six-cells-per-item construction encodes a binary integer instance using rational inputs, positive caps and independent observation boxes. The following theorem covers a halfspace threshold.",
+    "page": 24,
+    "source": "Theorem 6.2"
+  },
+  {
+    "id": "a-gap-surviving-measurement-tolerances",
+    "title": "A gap surviving measurement tolerances",
+    "statement": "In the seven-cell example the interval from 701/4 to 733/4 remains excluded for both tolerances at most 1/6000. Relaxing the calibration tolerance to 3/5 permits the midpoint in the specified model.",
+    "page": 25,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "calibration-hardness-with-strictly-positive-tolerance",
+    "title": "Calibration hardness with strictly positive tolerance",
+    "statement": "The rational six-cell gadgets tolerate nonzero error bands of polynomial encoding length. All feasible totals remain close enough to the subset-sum lattice to retain the weak NP-completeness result.",
+    "page": 26,
+    "source": "Theorem 7.2"
+  }
+]

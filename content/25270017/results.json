@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a-local-test-for-all-even-cumulants",
+    "title": "A local test for all sign-adjusted even cumulants",
+    "statement": "For a connected base of cycle rank at least two, an induced ball of cycle rank at most one and the prescribed radius forces strict increase of every rooted sign-adjusted even cumulant under lifting, including repeated labels and every positive coupling choice.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "simultaneous-control-on-random-lifts",
+    "title": "Simultaneous control on random lifts",
+    "statement": "All roots pass the comparison with probability 1 − O(1/m) in a random m-lift of the fixed base. For cycle rank two the failure probability has exact order 1/m.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "an-earlier-first-lee-yang-zero",
+    "title": "An earlier first Lee–Yang zero",
+    "statement": "For a cyclic base on n vertices, one induced tree ball of radius 3n in the cover suffices for strict advance in every nonzero nonnegative field direction. Failure for some coupling and direction has probability exp(−Θ(m log m)) on a random lift.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-free-path-tree-comparison",
+    "title": "A free path-tree comparison",
+    "statement": "The labelled free path tree dominates the rooted response coefficient by coefficient. Its first zero occurs no later than that of the base in each allowed direction.",
+    "page": 5,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "an-extra-copy-test-for-strictness",
+    "title": "An extra-copy test for strictness",
+    "statement": "If an embedded rooted comparison graph dominates the base response and every label also occurs elsewhere in the same component, the rooted inequalities are strict and the first zero advances in all nonzero nonnegative directions.",
+    "page": 6,
+    "source": "Proposition 3.2"
+  },
+  {
+    "id": "covers-twisted-on-a-single-edge",
+    "title": "Covers twisted on a single edge",
+    "statement": "If deleting the exceptional edge leaves the base connected and all other matchings are identities, every component of covering degree above one has strict inequalities. A one-sheet component gives equality.",
+    "page": 14,
+    "source": "Proposition 6.2"
+  },
+  {
+    "id": "a-finite-test-for-the-limiting-zero",
+    "title": "A finite test for the limiting zero",
+    "statement": "A system of directed-edge and vertex angle inequalities determines the limiting first zero. It is positive exactly when the weighted nonbacktracking spectral radius ρ is below one.",
+    "page": 15,
+    "source": "Theorem 7.2"
+  },
+  {
+    "id": "rates-for-free-tree-balls",
+    "title": "Rates for free tree balls",
+    "statement": "At depth L the subcritical excess above the limiting zero is O(1/L). The critical first zero has order L^(−3/2), and the supercritical one has order ρ^(−L), uniformly in normalised directions.",
+    "page": 16,
+    "source": "Proposition 7.3"
+  }
+]

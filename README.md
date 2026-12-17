@@ -41,6 +41,10 @@ Member records keep the Chinese and English text in that order. For other langua
 
 ### Research
 
+An optional `content/<id>/results.json` collects the society's editorial notes on individual results. Each entry has a stable `id` slug, an English `title` and `statement`, and a one-based physical PDF `page` including the front matter. Use `source` for a theorem, table or section label. A `group` starts a new division in a long work. Preserve the scope of the claim and link to the edition that supports it. Keep existing IDs when editing wording so links to `#result-<id>` keep working.
+
+The reader and localized overviews render these notes after the abstract. The [results index](https://astrmira.org/research/results.json) and individual `metadata.json` files include the same statements with separate permalinks and PDF evidence links.
+
 [Records](src/data/records.json) store stable slugs, ordered authors, publication dates, DOIs, licences, version links, archive materials and abstracts. A new release can change the DOI without changing the slug. The external source and its licence govern redistribution. For a record without a local copy, set `pages` to zero and `html` to false. The library then links directly to the repository.
 
 [Covers](src/data/covers.json) assign a topic and an illustration to each work. The cover shows the record’s optional `venue` (a short journal or conference name), defaulting to the localized preprint label. Opening a book reveals its title and links to the paper details and full text. Optional translated titles live under `titles` in each language catalog, keyed by work ID. The original title is the fallback. Abstracts come directly from the records. [Research](src/data/research.ts) selects the homepage highlights and groups works by subject. The map reads the declared relationships.
@@ -75,7 +79,7 @@ The site welcomes indexing, AI input and model training via the wildcard group i
 
 #### Static Markdown on Cloudflare
 
-Each page ending in a slash has a sibling `index.md`. Open that file directly on any static host. Neutral Markdown routes use English. Explicit language paths use the matching catalog. The reader's `index.md` and `paper.md` contain the same transcription. Localized overviews contain the abstract and source links, including links to the full text where available.
+Each page ending in a slash has a sibling `index.md`. Open that file directly on any static host. Neutral Markdown routes use English. Explicit language paths use the matching catalog. The reader's `index.md` includes the editorial results index between the abstract and the paper text when available. Use `paper.md` for the transcription alone. Localized overviews carry the abstract, editorial results and source links.
 
 Cloudflare URL Rewrite Rules handle explicit Markdown requests on the production host. Deploy the static files and [headers](public/_headers) first. Use the following filter in a single rule, with dynamic path `concat(http.request.uri.path, "index.md")` and the query string set to Preserve.
 

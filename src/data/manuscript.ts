@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { type Paper } from './research';
 import { metadata } from './bibliography';
+import { resultMarkdown } from './results';
 export interface Original {
   sizes: number[];
   toc: { title: string; page: number; level: number }[];
@@ -40,7 +41,7 @@ function markdownTable(table: string) {
     '\n\n'
   );
 }
-export function markdown(p: Paper) {
+export function markdown(p: Paper, withIndex = false) {
   const row = metadata(p);
   const heading = [
     '# ' + p.original,
@@ -53,6 +54,10 @@ export function markdown(p: Paper) {
     '## Abstract',
     p.abstract,
   ];
+  if (withIndex) {
+    const index = resultMarkdown(p);
+    if (index) heading.push(index, '---', '## Paper text');
+  }
   if (!p.html)
     return [
       ...heading,

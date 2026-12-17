@@ -1,0 +1,65 @@
+[
+  {
+    "id": "two-forbidden-minors-for-determinantal-powers",
+    "title": "Two forbidden minors for determinantal powers",
+    "statement": "Every positive weighting admits a definite determinantal power of the matching polynomial exactly when the graph excludes the five-vertex wheel and K₄ with two adjacent edges each subdivided once as minors.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "unlimited-exponents-do-not-remove-the-obstruction",
+    "title": "Unlimited exponents do not remove the obstruction",
+    "statement": "Allowing coefficient limits of normalised multiaffine polynomials with unbounded determinantal exponents yields the same graph class under the universal weighting condition.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "all-feasible-powers-from-a-binary-rank",
+    "title": "All feasible powers from a binary rank",
+    "statement": "On the minor-free class the least exponent is the maximum over blocks of two raised to half the rank of a reduced binary alternating form. All and only its positive multiples are feasible.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-hard-decision-on-tetrahedra-sharing-one-edge",
+    "title": "A hard decision on tetrahedra sharing one edge",
+    "statement": "For k copies of K₄ sharing an edge with the specified fixed and rational variable weights, deciding feasibility of exponent 2^(k−1) is NP-complete. The same holds for testing whether the least exponent is at most this threshold.",
+    "page": 3,
+    "source": "Theorem 1.3"
+  },
+  {
+    "id": "a-cycle-test-for-matrix-gains",
+    "title": "A cycle test for matrix gains",
+    "statement": "Weighted cycle identities on the prescribed vertex sets characterise whether the gains represent the matching polynomial power. Sufficiency needs one chosen base vertex per set.",
+    "page": 4,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "blockwise-feasibility",
+    "title": "Blockwise feasibility",
+    "statement": "An exponent works on a graph exactly when it works on every block. This permits separate constructions on blocks, keeping a common exponent.",
+    "page": 5,
+    "source": "Corollary 2.3"
+  },
+  {
+    "id": "a-small-pencil-and-a-large-determinantal-power",
+    "title": "A small pencil and a large determinantal power",
+    "statement": "The matching cone of K₂,ₘ has a real symmetric pencil of order m² + m + 1 at any positive weights. The least order for a definite determinantal power grows exponentially in m.",
+    "page": 12,
+    "source": "Corollary 5.3"
+  },
+  {
+    "id": "real-and-complex-gain-reductions",
+    "title": "Real and complex gain reductions",
+    "statement": "For a weighted block in the reduction, the feasible dimensions coincide with those of the individual cycle condition on the reduced graph. The reduction works for unitary and real orthogonal gains.",
+    "page": 13,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "when-the-weights-cannot-affect-the-answer",
+    "title": "When the weights cannot affect the answer",
+    "statement": "If both forbidden minors are excluded and the graph contains no K₄ subgraph, the least exponent is independent of the positive edge weights.",
+    "page": 17,
+    "source": "Corollary 6.3"
+  }
+]

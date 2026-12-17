@@ -1,0 +1,37 @@
+[
+  {
+    "id": "undecidable-minimum-product-rank",
+    "title": "Undecidable minimum product rank",
+    "statement": "Attainment of rank r ≥ 1 is Σ⁰₁-complete for two generators in dimension at least r + 3 and for three or more in dimension at least r + 2. For rank one this includes two integer matrices of order four.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "hardness-inside-the-full-matrix-algebra",
+    "title": "Hardness inside the full matrix algebra",
+    "statement": "All products in the construction have rank at least r, a specified word of length at most two reaches r + 1 and nonempty products span the full rational matrix algebra. Only one integer generator varies.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "one-diagonal-entry-near-a-fixed-limit",
+    "title": "One diagonal entry near a fixed limit",
+    "statement": "In the rational family one diagonal entry varying along a fractional-linear image of a geometric sequence suffices. Every neighbourhood of the specified rank-r limit retains complete undecidability.",
+    "page": 2,
+    "source": "Corollary 1.2"
+  },
+  {
+    "id": "the-two-generator-skolem-boundary",
+    "title": "The two-generator Skolem boundary",
+    "statement": "At dimension r + 2, the unrestricted two-generator exact-rank problem is equivalent in both directions to zero occurrence in rational linear recurrences of order at most r + 2.",
+    "page": 3,
+    "source": "§2"
+  },
+  {
+    "id": "the-easy-boundary-cases",
+    "title": "The easy boundary cases",
+    "statement": "One generator needs only its first d powers in dimension d. With any number of generators, attainment of ranks d and d − 1 reduces to inspecting individual generators.",
+    "page": 3,
+    "source": "§2"
+  }
+]

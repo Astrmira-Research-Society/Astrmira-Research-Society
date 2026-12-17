@@ -1,0 +1,57 @@
+[
+  {
+    "id": "a-fractured-read-inside-one-sqlite-transaction",
+    "title": "A fractured read inside one SQLite transaction",
+    "statement": "A two-file WAL join observed states that never coexisted. A log-cut interval test characterises coexistence, and m − 1 fresh post-anchor checks are necessary and sufficient in the passive interface without a global log.",
+    "page": 2,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "capturing-transaction-endpoints",
+    "title": "Capturing transaction endpoints",
+    "statement": "Folding edits within a commit preserves endpoint evidence, whereas concatenating changesets across commits can erase intermediate changes. A preupdate-hook adapter covers nullable keys omitted by SQLite Session.",
+    "page": 4
+  },
+  {
+    "id": "compaction-with-logical-history-leases",
+    "title": "Compaction with logical history leases",
+    "statement": "An atomic floor protocol separates the history retained for readers from physical WAL checkpoint progress. The SQLite tests include termination during compaction.",
+    "page": 5,
+    "source": "Theorem 2.3"
+  },
+  {
+    "id": "queries-registered-after-the-history-was-recorded",
+    "title": "Queries registered after the history was recorded",
+    "statement": "Persistent 5 × 5 integer transformations audit arbitrary nonempty LIMIT/OFFSET pages over epoch intervals in O(log U) exact operations and also recover first and second moments of offset deviations.",
+    "page": 6,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "tracking-every-feasible-snapshot-of-a-page-bundle",
+    "title": "Tracking every feasible snapshot of a page bundle",
+    "statement": "Combining row guards gives g disjoint intervals and at most two outstanding existence tests. From a trusted baseline, a mismatch counter and tail counts identify all matching committed epochs in O(log(2g)) comparisons per logged transition.",
+    "page": 8,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "mutable-revisions-versus-append-only-history",
+    "title": "Mutable revisions versus append-only history",
+    "statement": "Keyset reconciliation can require linearly many revision probes across L hidden mutable revisions. Immutability and append-only growth permit two binary searches and O(log L) probes.",
+    "page": 9,
+    "source": "Theorem 4.3"
+  },
+  {
+    "id": "exact-historical-page-equality",
+    "title": "Exact historical page equality",
+    "statement": "Canonical persistent tries compare keyed pages using O(w) metadata probes for w-bit keys. A run-based treap compares payload-only pages without payload reads and preserves correctness under priority collisions.",
+    "page": 10,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "which-statement-boundaries-must-survive",
+    "title": "Which statement boundaries must survive",
+    "statement": "For flat row chronology, ordered per-statement counts suffice to recover transaction fences. The multinomial number of compatible orders gives a matching information requirement tested in SQLite and DuckDB.",
+    "page": 11,
+    "source": "Theorem 6.1"
+  }
+]

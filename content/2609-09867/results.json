@@ -1,0 +1,86 @@
+[
+  {
+    "id": "composition-error-at-fixed-bitrate",
+    "title": "Composition error at fixed bitrate",
+    "statement": "On two Llama GPTQ bases, joint option-KL residuals were 26 and 42 times the summed absolute midpoint pricing errors. Exact singleton prices still predicted negative KL for selected combinations.",
+    "page": 1,
+    "source": "Abstract"
+  },
+  {
+    "id": "midpoint-error-for-a-finite-move",
+    "title": "Midpoint error for a finite move",
+    "statement": "For a displacement d and Hessian Lipschitz constant L along the segment, the midpoint gradient prices the change within L‖d‖³/24.",
+    "page": 3,
+    "source": "Proposition 1"
+  },
+  {
+    "id": "context-reverses-individual-preferences",
+    "title": "Context reverses individual preferences",
+    "statement": "Six of eight replacements on the stratified Qwen3 lattice reversed their ARC-KL effects across contexts with simultaneous intervals excluding zero. This rules out exact monotone additive representation there.",
+    "page": 4,
+    "source": "§4.1"
+  },
+  {
+    "id": "recovering-unseen-pareto-choices",
+    "title": "Recovering unseen Pareto choices",
+    "statement": "A quadratic fit recovered 92% of the stratified large-subset front versus 52% for additive or affine fits. All three recovered 80% on the witness lattice.",
+    "page": 5,
+    "source": "§4.2"
+  },
+  {
+    "id": "endpoints-do-not-determine-gradients",
+    "title": "Endpoints do not determine gradients",
+    "statement": "Functions agreeing on the discrete replacement lattice can differ in their continuous midpoint responses. Pricing at the centre of a larger proposal can therefore misprice its executed subset.",
+    "page": 6,
+    "source": "§5"
+  },
+  {
+    "id": "sequential-midpoint-pricing",
+    "title": "Sequential midpoint pricing",
+    "statement": "Summing prices at each executed segment’s own midpoint gives a pathwise error bound equal to the sum of the segmentwise cubic bounds.",
+    "page": 12,
+    "source": "Proposition 3"
+  },
+  {
+    "id": "front-coverage-after-refitting",
+    "title": "Front coverage after refitting",
+    "statement": "Across 2,000 bootstrap refits on the stratified Qwen lattice, one-standard-error coverage averaged 99.91% for the quadratic and 70.06% for addition. The interval for single-state regret improvement still included zero.",
+    "page": 21,
+    "source": "Table 14"
+  },
+  {
+    "id": "pricing-all-pairs-on-llama-3b",
+    "title": "Pricing all pairs on Llama-3B",
+    "statement": "The base, eight singletons and 28 pairs determine predictions for 219 unqueried states without fitting. Better prediction left the two fronts nearly tied in quality at one standard error.",
+    "page": 23,
+    "source": "Appendix D"
+  },
+  {
+    "id": "a-three-move-sign-reversal",
+    "title": "A three-move sign reversal",
+    "statement": "On the 3B example, adding exact singleton effects predicts an ARC-KL change of −0.002242. Including pairs predicts +0.003262, agreeing in sign with the measured +0.003757.",
+    "page": 24,
+    "source": "Table 17"
+  },
+  {
+    "id": "one-pair-can-affect-two-evaluations-differently",
+    "title": "One pair can affect two evaluations differently",
+    "statement": "For the 4B pair of moves 5 and 17, the ARC option-KL change was −0.04264 with a paired interval excluding zero. The simultaneous NLL change was −0.00127 with an interval spanning zero.",
+    "page": 29,
+    "source": "Table 24"
+  },
+  {
+    "id": "support-matched-selection-on-fresh-data",
+    "title": "Support-matched selection on fresh data",
+    "statement": "A two-move beam improved 3B NLL over the base by 0.00297. Its interval against two-move addition crossed zero, leaving the extra benefit of search unresolved.",
+    "page": 37,
+    "source": "Appendix F"
+  },
+  {
+    "id": "concentrated-response-energy-across-domains",
+    "title": "Concentrated response energy across domains",
+    "statement": "All twelve singular modes cleared the bootstrap noise floor, yet two accounted for 75.9% of response energy. Within-domain NLL and teacher-KL responses correlated only 0.15–0.63.",
+    "page": 38,
+    "source": "Appendix G"
+  }
+]

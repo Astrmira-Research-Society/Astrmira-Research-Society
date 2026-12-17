@@ -1,0 +1,72 @@
+[
+  {
+    "id": "a-finite-programme-for-uncapped-observations",
+    "title": "A finite programme for uncapped observations",
+    "statement": "A compatible-pair linear programme computes the largest possible difference in cumulative production. Restricting production to ordinary nonnegative integrable rates leaves the supremum unchanged.",
+    "page": 4,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "identifiability-from-an-endpoint-graph",
+    "title": "Identifiability from an endpoint graph",
+    "statement": "With noiseless windows and known positive terminal mass, all cell masses are identifiable for every feasible transcript exactly when the endpoint graph including the full-horizon edge is connected.",
+    "page": 6,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "full-time-coverage-can-miss-a-mass-contrast",
+    "title": "Full time coverage can miss a mass contrast",
+    "statement": "Three overlapping noiseless windows cover the horizon but leave a disconnected endpoint graph and one direction of cell-mass ambiguity. The example distinguishes prefixes that repair the defect.",
+    "page": 8,
+    "source": "Proposition 2.5"
+  },
+  {
+    "id": "an-affine-minimax-estimator",
+    "title": "An affine minimax estimator",
+    "statement": "The strong dual of the uncapped recovery programme supplies the coefficients and intercept of an affine estimator attaining the minimax error across admissible reports.",
+    "page": 8,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "an-attained-programme-under-a-rate-cap",
+    "title": "An attained programme under a rate cap",
+    "statement": "Cellwise rearrangement and a stop-loss dual reduce the capped problem to a finite concave maximisation. Extremising allocations attain the resulting width.",
+    "page": 11,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "an-interior-mass-span-test",
+    "title": "An interior-mass span test",
+    "statement": "Away from zero and saturation, uniform identification requires and suffices that survival lie in the weighted L² span of the constant and window indicators. A strictly decreasing survival curve with positive cap density defeats every finite family of windows.",
+    "page": 12,
+    "source": "Theorem 4.2"
+  },
+  {
+    "id": "three-regimes-for-dense-duty-cycles",
+    "title": "Three regimes for dense duty cycles",
+    "statement": "In the dense limit, uncertainty rises with available mass, plateaus, then falls symmetrically with unused capacity. The unobserved fraction sets both transition points.",
+    "page": 14,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "fixed-observation-noise-can-erase-all-pulse-information",
+    "title": "Fixed observation noise can erase all pulse information",
+    "statement": "With fixed positive half-error on every window, sufficiently dense regular pulses give exactly the unmeasured uncertainty diameter at every mass. This holds even for a full tiling.",
+    "page": 16,
+    "source": "Corollary 5.2"
+  },
+  {
+    "id": "a-singular-order-of-limits",
+    "title": "A singular order of limits",
+    "statement": "For positive baseline transformed capacity and fixed mass, the dense regular-pulse limits as capacity grows and coverage tends to one commute exactly when the nonincreasing survival function is constant.",
+    "page": 16,
+    "source": "Theorem 5.3"
+  },
+  {
+    "id": "more-windows-can-initially-widen-uncertainty",
+    "title": "More windows can initially widen uncertainty",
+    "statement": "For reciprocal survival the paper evaluates the widths in radicals and gives an O(1/n) convergence estimate. A nonnested example has a larger width with two windows than with one.",
+    "page": 17,
+    "source": "Proposition 5.4"
+  }
+]

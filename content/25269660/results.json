@@ -1,0 +1,44 @@
+[
+  {
+    "id": "prescribing-motion-beyond-the-first-zero",
+    "title": "Prescribing motion beyond the first zero",
+    "statement": "At finitely many distinct positive couplings, the displacements of zeros two through L and their derivatives through order r can realise any prescribed signs. Simple regular graphs of logarithmic degree suffice under any fixed connectivity requirement.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "repeated-crossings-and-reversals",
+    "title": "Repeated crossings and reversals",
+    "statement": "Alternating prescribed signs forces arbitrarily many strict local extrema and crossings for the second zero in a single sweep. Every minimum edge cut in the construction isolates one vertex.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "approximating-entire-trajectories-at-fixed-degree",
+    "title": "Approximating entire trajectories at fixed degree",
+    "statement": "On translated low-temperature intervals, scaled target trajectories can be approximated together with derivatives through order r at any fixed even degree d ≥ max(32, 4h + 8), with vertex connectivity at least h.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-small-graph-with-a-reversing-second-zero",
+    "title": "A small graph with a reversing second zero",
+    "statement": "Joining two twelve-vertex cliques by two matching edges and adding a leaf gives a unique minimum cut. The second zero crosses 3π/50 at least twice and has at least two strict local extrema.",
+    "page": 3,
+    "source": "Proposition 2.1"
+  },
+  {
+    "id": "local-interpolation-of-displacement-data",
+    "title": "Local interpolation of displacement data",
+    "statement": "At prescribed offsets, an open neighbourhood of zero in the array of values and derivatives is attainable as a limit for higher-zero displacements.",
+    "page": 11,
+    "source": "Theorem 5.2"
+  },
+  {
+    "id": "the-sharp-region-of-relative-displacements",
+    "title": "The sharp region of relative displacements",
+    "statement": "As the first displacement tends to zero, the limiting higher-to-first ratios fill the region K_L defined in the paper. Unequal positive bonds obey the upper inclusion and fixed-degree equal-bond graphs attain every limit point.",
+    "page": 13,
+    "source": "Theorem 6.1"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "three-navigation-lps-share-one-sharp-gap",
+    "title": "Three navigation LPs share one sharp gap",
+    "statement": "As d and N grow, the worst integrality gap is asymptotic to min(log N, (d/2) log κ(d)), where κ is the kissing number. This holds for one source, all directed edges and all undirected edges.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-shared-integer-witness",
+    "title": "A shared integer witness",
+    "statement": "One configuration of N integer sites attains all three lower bounds to any fixed relative accuracy. Each coordinate requires only O(log N) bits at that accuracy.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-fractional-budget-cuts-off-the-gap",
+    "title": "A fractional budget cuts off the gap",
+    "statement": "Bounding a designated source’s fractional optimum by w introduces a third term (d/2) log w in the minimum as d, N and w all grow.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-global-gap-invisible-at-every-source",
+    "title": "A global gap invisible at every source",
+    "statement": "Seven planar sites with no ties from a common source have integral local optima but undirected optimum eight against fractional cost 15/2. The shared-edge gap is 16/15.",
+    "page": 3,
+    "source": "§1"
+  },
+  {
+    "id": "rounding-a-shared-edge-only-once",
+    "title": "Rounding a shared edge only once",
+    "statement": "One draw sequence rounds the undirected variables for both endpoints. Local repair of missed halfspace traces controls the additional cost in the upper bound.",
+    "page": 6
+  },
+  {
+    "id": "distinct-distances-preserve-single-source-hardness",
+    "title": "Distinct distances preserve single-source hardness",
+    "statement": "The single-source asymptotics, including the budget restriction and logarithmic coordinate length, survive requiring all pairwise distances to be different.",
+    "page": 14,
+    "source": "Corollary 10"
+  }
+]

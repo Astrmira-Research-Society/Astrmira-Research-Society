@@ -32,7 +32,8 @@ const primary = Astro.url.pathname === workPath(p);
 <link rel="alternate" type="application/x-research-info-systems" href={base+'citation.ris'}/>
 <link rel="alternate" type="application/vnd.citationstyles.csl+json" href={base+'citation.json'}/>
 {p.pages > 0 && <>
-  <link rel={primary ? 'alternate' : 'related'} type="text/markdown" href={base+'paper.md'}/>
+  {primary && <link rel="alternate" type="text/markdown" href={base+'index.md'}/>}
+  <link rel="related" type="text/markdown" href={base+'paper.md'}/>
   <link rel="alternate" type="application/pdf" href={base+'paper.pdf'}/>
 </>}
 {p.license === 'cc-by-4.0' && <link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/>}

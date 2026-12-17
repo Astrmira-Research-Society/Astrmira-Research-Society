@@ -1,0 +1,51 @@
+[
+  {
+    "id": "which-groups-support-a-unique-multiset-sum",
+    "title": "Which groups support a unique multiset sum",
+    "statement": "Below 2ⁿ the possible group orders are exactly 2ⁿ − 2ʲ for 0 ≤ j < n. At an admissible order the odd part must be cyclic and the Sylow 2-subgroup must have Davenport constant at most n. These conditions suffice.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "genkins-three-order-bounds",
+    "title": "Genkin’s three order bounds",
+    "statement": "The classification yields sharp lower orders 2ⁿ − 1 for odd groups and 3 · 2ⁿ⁻² outside the elementary binary exception for n ≥ 3. A cyclic Sylow 2-subgroup forces order at least 2ⁿ − 2^⌊log₂ n⌋.",
+    "page": 2,
+    "source": "Corollary 1.3"
+  },
+  {
+    "id": "why-reduction-ends-in-a-cyclic-group",
+    "title": "Why reduction ends in a cyclic group",
+    "statement": "Successive quotients at equal doubles reduce admissible label families to cyclic terminals. In the inverse construction, rooted doubling trees control how far carries can be reversed.",
+    "page": 3,
+    "source": "§2"
+  },
+  {
+    "id": "counting-admissible-group-types",
+    "title": "Counting admissible group types",
+    "statement": "A product generating function with factors indexed by 2ᵃ − 1 counts isomorphism types. The leading term of the logarithmic count is (log n)²/(2 log 2).",
+    "page": 7,
+    "source": "Corollary 5.1"
+  },
+  {
+    "id": "affine-classes-at-order-3-2-2",
+    "title": "Affine classes at order 3 · 2ⁿ⁻²",
+    "statement": "For n ≥ 3 the elementary 2-part contributes ⌊n/2⌋ classes. For n ≥ 4 the type with one cyclic factor of order four contributes the binomial coefficient choose(n−2,2).",
+    "page": 8,
+    "source": "Theorem 5.2"
+  },
+  {
+    "id": "the-reach-of-gluing-and-fourfold-lifts",
+    "title": "The reach of gluing and fourfold lifts",
+    "statement": "Starting with cyclic seeds, the two operations reach exactly the admissible groups with at most one elementary divisor of the 2-part of order eight or larger. The first missed group occurs at size 15.",
+    "page": 8,
+    "source": "Proposition 5.3"
+  },
+  {
+    "id": "finite-certificates-for-terminal-rigidity",
+    "title": "Finite certificates for terminal rigidity",
+    "statement": "The remaining 94 finite systems use 56,788 rows in total. The paper specifies how the sparse separation multipliers certify the exclusions and which replacement inequalities enter them.",
+    "page": 22,
+    "source": "Appendix"
+  }
+]

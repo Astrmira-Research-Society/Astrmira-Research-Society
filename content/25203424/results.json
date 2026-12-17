@@ -1,0 +1,36 @@
+[
+  {
+    "id": "optical-trap-calibration-under-two-observation-models",
+    "title": "Optical-trap calibration under two observation models",
+    "statement": "The prespecified instantaneous single-drive analysis gave a 99% lower bound of eight. A retrospective multitone analysis allowing independent poles and symmetric response of one-sample half-width still required four odd directions in the recording model.",
+    "page": 1
+  },
+  {
+    "id": "counting-hidden-velocities-from-one-record",
+    "title": "Counting hidden velocities from one record",
+    "statement": "A test of increments on opposite sides of each observation gives a finite-sample lower confidence bound on the odd state dimension in equilibrium. It allows overlapping windows, unknown mixing time and arbitrarily many even coordinates.",
+    "page": 3,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "searching-for-a-negative-subspace",
+    "title": "Searching for a negative subspace",
+    "statement": "Eigenvalues bound the spherical mass of directions giving a negative contrast on every subspace of the required dimension. The test can search directions within the fixed probe space without assigning an error budget to each vector.",
+    "page": 4,
+    "source": "Lemma 2"
+  },
+  {
+    "id": "an-entropy-rate-curve-from-the-same-data",
+    "title": "An entropy-rate curve from the same data",
+    "statement": "Away from equilibrium, one record gives simultaneous lower bounds on the hidden path’s relative entropy rate for every proposed odd count at least as large as the true count.",
+    "page": 8,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "independent-detector-poles",
+    "title": "Independent detector poles",
+    "statement": "A joint six-channel matrix allows a uniform test over a different unknown causal pole on each of three axes, retaining the temporal correction for the response window.",
+    "page": 12,
+    "source": "Proposition 4"
+  }
+]

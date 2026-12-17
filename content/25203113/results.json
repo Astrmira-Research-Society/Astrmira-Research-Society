@@ -1,0 +1,58 @@
+[
+  {
+    "id": "computable-risks-with-a-noncomputable-decay-exponent",
+    "title": "Computable risks with a noncomputable decay exponent",
+    "statement": "A positive rational 48-state binary hidden Markov process resets after 1111. Its finite-window and optimal limiting error probabilities are computable while the excess classification-error exponent exists and is noncomputable.",
+    "page": 4,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "a-noncomputable-transition-for-proper-losses",
+    "title": "A noncomputable transition for proper losses",
+    "statement": "For a bounded strongly proper loss family the exponent becomes the explicit squared-loss exponent at a noncomputable critical power in (1,2). That threshold can be arbitrarily close to two.",
+    "page": 4,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "one-parameter-can-destroy-exponent-existence",
+    "title": "One parameter can destroy exponent existence",
+    "statement": "Changing a single rational transition parameter preserves every moment exponent, the reset word and emissions. In the companion model the loss exponent exists exactly at and above the same critical power.",
+    "page": 5,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "complexity-of-recognising-a-limiting-rate",
+    "title": "Complexity of recognising a limiting rate",
+    "statement": "On positive rational 48-state binary models, existence of a finite exponent is Π⁰₃-complete for classification and for each fixed rational power from one up to but excluding two.",
+    "page": 5,
+    "source": "Theorem 2.3"
+  },
+  {
+    "id": "forecast-moments-remain-computable",
+    "title": "Forecast moments remain computable",
+    "statement": "For stationary finite rational hidden Markov models with positive transitions, finite Markov order and its least value are decidable. Otherwise all positive forecast moment exponents are finite, positive and uniformly computable.",
+    "page": 5,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "counting-histories-that-can-change-a-decision",
+    "title": "Counting histories that can change a decision",
+    "statement": "For the constructed tree model, the moment cost depends on window depth alone up to constant factors. Classification error also carries the surviving prefix count, while proper losses sum counts from multiple depths.",
+    "page": 7,
+    "source": "Proposition 3.4"
+  },
+  {
+    "id": "computing-entropy-convergence",
+    "title": "Computing entropy convergence",
+    "statement": "A finite rational-matrix approximation gives exponential error control for the common squared and logarithmic loss exponent, also governing the approach of conditional entropy to the entropy rate.",
+    "page": 20,
+    "source": "§7"
+  },
+  {
+    "id": "buying-one-more-bit-of-predictive-accuracy",
+    "title": "Buying one more bit of predictive accuracy",
+    "statement": "For the constructed process a computable sequence of sufficient window lengths is asymptotically optimal for excess error 2⁻ⁿ, despite the noncomputability of its leading constant.",
+    "page": 21,
+    "source": "Corollary 8.1"
+  }
+]

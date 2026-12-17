@@ -1,0 +1,30 @@
+[
+  {
+    "id": "r-nyi-entropy-below-the-shannon-point",
+    "title": "Rényi entropy below the Shannon point",
+    "statement": "For each fixed 0 < q < 1 the entropy of the order of a uniform permutation is asymptotic to an explicit constant times n^((1−q)/(2−q)) (log n)^(−1/(2−q)). At q = 1/2 the constant is approximately 9.15010.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-two-sided-transition-window",
+    "title": "The two-sided transition window",
+    "statement": "At q = 1 − t/log n the entropy divided by (log n)² tends to (eᵗ − 1 − t)/t² uniformly on compact t intervals, with limiting value 1/2 at zero.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "bounding-the-cost-of-merging-cycle-types",
+    "title": "Bounding the cost of merging cycle types",
+    "statement": "A code for cycle types giving the same permutation order bounds the loss of information under the tilted law. On the transition scale the coding loss is lower order.",
+    "page": 5,
+    "source": "§6"
+  },
+  {
+    "id": "large-deviations-of-an-observed-orders-self-information",
+    "title": "Large deviations of an observed order’s self-information",
+    "statement": "Normalised self-information obeys a large-deviation principle at speed log n. Its rate is one at zero and vanishes at one half, with polynomial probability estimates on both sides of the typical value.",
+    "page": 6,
+    "source": "Corollary 7.1"
+  }
+]

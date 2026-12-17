@@ -14,6 +14,7 @@ import { members } from './members';
 import { categories, homeSelection, papers, topics, worksOf, type Paper } from './research';
 import { metadata, origin, workPath } from './bibliography';
 import { topicLanguage } from './indexing';
+import { resultMarkdown } from './results';
 import { introductions } from './introductions';
 import reader from '../i18n/reader.json';
 
@@ -60,6 +61,7 @@ function overview(p: Paper, lang: Language) {
     link(p.pages ? labels.full : labels.abstract, m.url) + ' · ' + resources(p),
     '## ' + labels.abstract,
     p.abstract,
+    resultMarkdown(p),
     p.keywords.join(' · '),
     p.versions.length ? '## ' + labels.versions : undefined,
     p.versions.map((v) => '- ' + link(v.date + ' · v' + v.version + ' · ' + v.title, v.url)).join('\n'),

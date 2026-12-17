@@ -1,0 +1,30 @@
+[
+  {
+    "id": "multiplicity-discounts-in-the-atom-count",
+    "title": "Multiplicity discounts in the atom count",
+    "statement": "For c ≥ 2 disjoint quota intervals and a normaliser with s distinct positive quadratic factors of total multiplicity r, the sharp universal support bounds are c + r + s − 1 at degree 2r and c + r + s at degree 2r + 1.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "which-data-attain-the-support-bound",
+    "title": "Which data attain the support bound",
+    "statement": "Each multiplicity partition and every positive quota vector admit choices of factors, intervals and moments attaining the bound. For one interval Gaussian quadrature instead needs at most r + 1 atoms in either parity.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "certifying-a-neighbourhood-of-feasible-moments",
+    "title": "Certifying a neighbourhood of feasible moments",
+    "statement": "A minimal-support completion argument combines with rational root isolation to certify quantitative inner boxes in the moment data.",
+    "page": 6,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "level-secants-with-full-monodromy",
+    "title": "Level secants with full monodromy",
+    "statement": "An inductive critical-point construction produces even-degree rational maps with symmetric monodromy. Their level sets supply sharp secant witnesses for simple factors.",
+    "page": 8,
+    "source": "Theorem 5.1"
+  }
+]

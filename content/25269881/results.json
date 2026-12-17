@@ -1,0 +1,100 @@
+[
+  {
+    "id": "extreme-laws-with-a-lee-yang-gap",
+    "title": "Extreme laws with a Lee–Yang gap",
+    "statement": "The closed convex hull of zero-field ferromagnetic laws with first zero at least h is a polytope. Its vertices consist of independent locked blocks and matched pairs of blocks with prescribed sign correlations, subject to the mass constraints.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "fixing-the-first-zero-exactly",
+    "title": "Fixing the first zero exactly",
+    "statement": "When attainable, equality at h selects an exposed face. Every law on that face decomposes into vertices with the same first zero, giving a finite maximisation for any spin observable.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-maximum-variance-at-every-size",
+    "title": "The maximum variance at every size",
+    "statement": "With k = ⌊π/(2h)⌋, a recurrence uses locked groups of size at most k and nearly equal correlated pairs up to size 2k. It takes O(n min(n,k)) additions and comparisons after the weights are known.",
+    "page": 3,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "only-two-group-sizes-compete-in-the-limit",
+    "title": "Only two group sizes compete in the limit",
+    "statement": "The limiting variance per spin is the larger per-spin weight at k + 1 and 2k. For k ≥ 2 the winner switches exactly once within the corresponding gap interval.",
+    "page": 3,
+    "source": "§1.2"
+  },
+  {
+    "id": "local-decomposition-at-a-fixed-zero",
+    "title": "Local decomposition at a fixed zero",
+    "statement": "Two incident active edges after contraction permit a strict convex split into arbitrarily close distinct compactified laws preserving the first zero.",
+    "page": 5,
+    "source": "Lemma 2.1"
+  },
+  {
+    "id": "the-smallest-universal-colour-block-cap",
+    "title": "The smallest universal colour-block cap",
+    "statement": "For unit spins put K = π/(2h). The smallest universal bound on block size in fair colour representations is max(⌊K⌋, 2(⌈K⌉ − 1)). Restricting couplings to finite values leaves the answer unchanged.",
+    "page": 6,
+    "source": "Corollary 2.2"
+  },
+  {
+    "id": "the-lattice-loss-at-a-small-gap",
+    "title": "The lattice loss at a small gap",
+    "statement": "For K = k + r with k integral and 0 ≤ r < 1, the leading loss in optimal variance per spin relative to K is min(r,(π/2 − 1)(1−r)). The switch occurs near fractional part 1 − 2/π.",
+    "page": 10,
+    "source": "Corollary 4.2"
+  },
+  {
+    "id": "structure-of-variance-maximisers",
+    "title": "Structure of variance maximisers",
+    "statement": "After contraction, each component of a compactified maximiser is a single atom, a balanced pair or a triple of equal masses subject to the stated cut-weight identity.",
+    "page": 11,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "which-interaction-graphs-permit-the-full-optimum",
+    "title": "Which interaction graphs permit the full optimum",
+    "statement": "In the open gap range a connected graph attains the unrestricted supremum exactly when an optimal partition can be realised by connected small blocks and balanced connected pairs joined by an edge.",
+    "page": 14,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "the-optimal-star",
+    "title": "The optimal star",
+    "statement": "In the open gap range equal finite couplings maximise variance on the star. For at least four sites the optimum is unique even after compactification and lies strictly below the path value.",
+    "page": 15,
+    "source": "Theorem 6.2"
+  },
+  {
+    "id": "matching-size-controls-variance-growth",
+    "title": "Matching size controls variance growth",
+    "statement": "At fixed gap 0 < h < π/2 the excess above independent-spin variance is comparable to maximum matching size. Optimal variance per site tends to one exactly when the matching number is sublinear.",
+    "page": 16,
+    "source": "Theorem 6.3"
+  },
+  {
+    "id": "a-computational-transition-at-4",
+    "title": "A computational transition at π/4",
+    "statement": "For gap h ≥ π/4 the selected-pair optimisation with unit masses reduces to weighted matching. For every fixed smaller positive h the graph decision problem of attaining nL(h) is NP-complete.",
+    "page": 18,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "regularity-does-not-fix-a-graph-restricted-optimum",
+    "title": "Regularity does not fix a graph-restricted optimum",
+    "statement": "At h = π/6 the graph objective reaches 18 on two triangles and 14 on a six-cycle, although both graphs are 2-regular on six sites.",
+    "page": 19,
+    "source": "§7"
+  },
+  {
+    "id": "indivisible-field-masses-change-complexity",
+    "title": "Indivisible field masses change complexity",
+    "statement": "For integer masses of sum M and h = π/(2K), the variance supremum reaches KM exactly for a partition into blocks of mass K. Deciding whether finite couplings exceed KM − K/10 is strongly NP-hard even with all bonds positive.",
+    "page": 19,
+    "source": "Theorem 7.2"
+  }
+]

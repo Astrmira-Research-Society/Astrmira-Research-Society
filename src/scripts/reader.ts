@@ -12,6 +12,9 @@ const { body, documentElement: root } = document;
 const params = new URLSearchParams(location.search);
 const study = body.dataset.study!;
 const flow = body.dataset.flow === 'yes';
+const contributions = document.querySelector<HTMLDetailsElement>('#contributions');
+const findings = many('[data-evidence]', contributions ?? document);
+const isFinding = (id: string) => id === 'contributions' || id.startsWith('result-');
 const primary = el('#primary'),
   pane = el('.reading-pane'),
   article = el('#transcript'),
@@ -153,6 +156,7 @@ function stable(run: () => void) {
 function restorePosition(p: Place) {
   const target = byId(p.id);
   if (!target) return;
+  if (contributions && isFinding(p.id)) contributions.open = true;
   if (p.id === 'start' && !p.fraction) {
     primary.scrollTop = 0;
     return;
@@ -195,6 +199,7 @@ function drawNav() {
         level: Number(h.tagName.slice(1)) - 1,
       }));
   if (!pdf) nav.unshift({ id: 'start', name: el('h1').textContent!, level: 1 });
+  if (!pdf && contributions) nav.splice(2, 0, { id: contributions.id, name: u.contributions, level: 1 });
   toc.replaceChildren();
   section = '';
   for (const item of nav) {
@@ -280,6 +285,7 @@ slider.oninput = () => {
 function atPdf(id: string): Destination {
   if (id.startsWith('page-')) return { page: Number(id.slice(5)), y: 0 };
   let n = byId(id);
+  if (n?.dataset.evidence) return { page: Number(n.dataset.evidence), y: 0 };
   if (n && !n.dataset.page)
     n =
       n.closest<HTMLElement>('[data-page]') ||
@@ -431,10 +437,11 @@ function go(id: string, push = true, percent = 0) {
   const target = byId(id);
   if (!target) return;
   if (push) remember();
+  if (contributions && isFinding(id)) contributions.open = true;
   if (id.startsWith('page-')) mainPdf?.go(+id.slice(5), percent, !!percent);
   else {
     move(target, id === 'start' ? 0 : 45);
-    if (!reduced.matches) pulse(target.matches('.extracted-text section') ? el('h2',target) : target);
+    if (!reduced.matches && target !== contributions) pulse(target.matches('.extracted-text section') ? el('h2',target) : target);
   }
   history.replaceState(null, '', deepLink(id));
   tick();
@@ -582,6 +589,37 @@ async function jumpMode(id?: string) {
   go(pdf ? 'page-' + to.page : textId, false, to.y);
 }
 el('#mode').onclick = () => jumpMode();
+// The index belongs to the HTML edition. Keep a way back to the reader's
+// previous location, including when the paper opened in PDF mode.
+async function visit(id: string) {
+  const toPdf = id.startsWith('page-');
+  if (!ready || (!toPdf && !byId(id))) return;
+  remember();
+  if (pdf !== toPdf) await mode(toPdf);
+  go(id, false);
+  chromeVisibility(false);
+}
+el('#show-results')?.addEventListener('click', () => {
+  if (narrow() && !drawer.hidden) panel('');
+  void visit('contributions');
+});
+contributions?.addEventListener('click', (event) => {
+  const link = (event.target as Element).closest<HTMLAnchorElement>('a');
+  if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !ready) return;
+  event.preventDefault();
+  event.stopPropagation();
+  const source = link.closest<HTMLElement>('[data-evidence]');
+  void visit(source && link.classList.contains('evidence')
+    ? 'page-' + source.dataset.evidence
+    : link.hash.slice(1));
+});
+contributions?.addEventListener('toggle', () => {
+  if (!contributions.open && isFinding(location.hash.slice(1))) {
+    history.replaceState(null, '', deepLink('summary'));
+  }
+  graduations();
+  requestTick();
+});
 for (const button of many('[data-original]')) button.onclick = () => jumpMode(button.dataset.original!);
 many('.pdf-zoom button').forEach(
   (b, i) =>
@@ -847,10 +885,14 @@ function lookup() {
     );
     btn.onclick = () => {
       if (narrow()) panel('');
-      go(id, true, y);
+      if (isFinding(id)) void visit(id);
+      else go(id, true, y);
     };
     results.append(btn);
     number++;
+  }
+  if (q) {
+    for (const row of findings) match(row.id, textOf(row), u.contributions);
   }
   if (q && pdf) {
     info.text.forEach((s, i) =>
@@ -1111,7 +1153,8 @@ async function init() {
   tick();
   window.addEventListener('hashchange', () => {
     const s = decodeURIComponent(location.hash.slice(1));
-    if (byId(s)) go(s);
+    if (isFinding(s) || /^page-\d+$/.test(s)) void visit(s);
+    else if (byId(s)) go(s);
   });
   window.addEventListener('pagehide', () => {
     commitPreferences();

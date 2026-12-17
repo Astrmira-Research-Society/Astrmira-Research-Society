@@ -1,0 +1,127 @@
+[
+  {
+    "id": "sequential-design-at-a-fixed-observation-budget",
+    "title": "Sequential design at a fixed observation budget",
+    "statement": "In the uncapped model the best adaptive and precommitted designs have the same worst-case width. The reduction gives a convex optimisation over survival coordinates.",
+    "page": 9,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "window-observations-and-attainable-totals",
+    "title": "Window observations and attainable totals",
+    "statement": "An endpoint model gives a finite compatible-pair programme. With noiseless observations, connectivity after including terminal information determines uniform identification of cell masses.",
+    "page": 17
+  },
+  {
+    "id": "observing-the-whole-horizon-can-leave-ambiguity",
+    "title": "Observing the whole horizon can leave ambiguity",
+    "statement": "Three overlapping noiseless windows cover every time yet leave two components in the endpoint graph. A suitable prefix restores identification of the cell masses.",
+    "page": 21,
+    "source": "Proposition 5.5"
+  },
+  {
+    "id": "an-optimal-affine-recovery-rule",
+    "title": "An optimal affine recovery rule",
+    "statement": "The dual of the uncapped window problem attains its minimum. The resulting affine estimator achieves half the compatible diameter as worst-case error, matching the best possible nonlinear estimator.",
+    "page": 22,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "exact-identification-at-an-interior-mass",
+    "title": "Exact identification at an interior mass",
+    "statement": "With a rate cap and noiseless windows, the survival function must lie in the span of the constant and the window indicators, up to null sets. This criterion is sufficient as well. At either saturation endpoint the total is already fixed.",
+    "page": 26,
+    "source": "Theorem 7.2"
+  },
+  {
+    "id": "a-median-dual-at-balanced-mass",
+    "title": "A median dual at balanced mass",
+    "statement": "For disjoint noiseless pulses, recovery reduces to allocating mass to windows and the blind complement. At half the total capacity the global dual becomes a weighted L¹ median problem.",
+    "page": 27,
+    "source": "Proposition 7.3"
+  },
+  {
+    "id": "finite-windows-and-the-dense-limit",
+    "title": "The dense duty-cycle limit",
+    "statement": "For a continuous nonincreasing response and duty cycle d between zero and one, the limiting uncertainty width has three regimes. It reaches a plateau for transformed mass between (1−d)B/2 and (1+d)B/2, where B is the total capacity.",
+    "page": 28,
+    "source": "Theorem 8.1"
+  },
+  {
+    "id": "limits-that-cannot-be-interchanged",
+    "title": "Limits that cannot be interchanged",
+    "statement": "For fixed terminal mass and a positive baseline capacity density, removing the rate cap and taking duty cycle to one give different dense-pulse limits exactly when the nonincreasing survival function is nonconstant.",
+    "page": 30,
+    "source": "Theorem 8.2"
+  },
+  {
+    "id": "stitching-cells-under-uncertain-loss",
+    "title": "Stitching cells under uncertain loss",
+    "statement": "Reachable wedges and production envelopes reduce independent rectangular decay bands to finite convex optimisation.",
+    "page": 36,
+    "source": "Theorem 9.4"
+  },
+  {
+    "id": "recovering-a-whole-parameter-sweep",
+    "title": "Recovering a whole parameter sweep",
+    "statement": "For ordered continuous decay profiles, the low and high feasible parameter endpoints determine the production interval. Failure of pointwise ordering can disconnect it.",
+    "page": 42,
+    "source": "Theorem 10.5"
+  },
+  {
+    "id": "exact-classification-for-proportional-decay",
+    "title": "Exact classification for proportional decay",
+    "statement": "Rational proportional inputs allow a decision between an empty set, one value and a nontrivial interval, together with certified endpoint approximations.",
+    "page": 45,
+    "source": "Theorem 11.2"
+  },
+  {
+    "id": "exact-knots-restore-connectedness",
+    "title": "Exact knots restore connectedness",
+    "statement": "With a closed convex set of coupled cumulative losses and every knot state known exactly, the attainable total is empty or a single compact interval. The underlying joint feasible set can still be nonconvex.",
+    "page": 48,
+    "source": "Proposition 12.3"
+  },
+  {
+    "id": "a-disconnected-calibrated-set",
+    "title": "A disconnected calibrated set",
+    "statement": "Two cross-cell calibrations produce a seven-cell instance excluding the whole interval [701/4, 733/4]. The paper traces the gap to a dip in the fourth-knot ceiling.",
+    "page": 50,
+    "source": "Theorem 12.6"
+  },
+  {
+    "id": "exponentially-many-isolated-totals",
+    "title": "Exponentially many isolated totals",
+    "statement": "An arrangement of 4m−1 cells realises an affine image of the subset sums of m positive integers. Distinct subset sums give 2ᵐ isolated attainable totals.",
+    "page": 52,
+    "source": "Proposition 13.1"
+  },
+  {
+    "id": "hardness-under-rational-calibration",
+    "title": "Hardness under rational calibration",
+    "statement": "The calibrated decision problem is weakly NP-complete even with independent rational knot boxes and strictly positive caps. The final appendix verifies the reduction element by element.",
+    "page": 54,
+    "source": "Theorem 13.2"
+  },
+  {
+    "id": "hardness-of-both-sharp-endpoint-tests",
+    "title": "Hardness of both sharp endpoint tests",
+    "statement": "With independent knot boxes and an additional weighted loss halfspace, the two designated threshold problems for the lower and upper endpoints are each NP-complete on their respective templates. The instances remain feasible and attain their endpoints.",
+    "page": 55,
+    "source": "Theorem 13.3"
+  },
+  {
+    "id": "why-the-unreduced-chain-is-insufficient",
+    "title": "Why the unreduced chain is insufficient",
+    "statement": "A fourteen-step example exhibits a convexity obstruction in the original chain variables, explaining the need for the reduced design formulation.",
+    "page": 67,
+    "source": "Appendix E"
+  },
+  {
+    "id": "an-uncertain-endpoint-with-noiseless-interior-data",
+    "title": "An uncertain endpoint with noiseless interior data",
+    "statement": "The optimal adaptive and fixed diameters coincide in a three-regime formula controlled by the terminal uncertainty, mass cap and survival floor. In the last regime a terminal plateau can decide attainment.",
+    "page": 68,
+    "source": "Appendix F, Theorem F.1"
+  }
+]

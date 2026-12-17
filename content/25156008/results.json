@@ -1,0 +1,51 @@
+[
+  {
+    "id": "a-sharp-bound-from-width-and-variance",
+    "title": "A sharp bound from width and variance",
+    "statement": "For a bounded nonconstant real law, nearest Laplace zero modulus R, variance V and support width W satisfy RV ≤ πW/4. Even excluding zeros only from the specified parabolic region suffices.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "all-equality-cases",
+    "title": "All equality cases",
+    "statement": "Equality characterises translated and rescaled fair binomial laws. The ratio RW/π must be a positive integer, and symmetry alone cannot improve either sharp constant.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-switch-between-two-closest-zero-laws",
+    "title": "A switch between two closest-zero laws",
+    "statement": "For symmetric laws with endpoints ±1 and variance 1/q the two candidate branches cross once between six and seven. From the crossing onwards the unique minimiser is supported on −1, 0, 1. Below it, for q > 1, the infimum is unattained.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-two-field-response-inequality",
+    "title": "A two-field response inequality",
+    "statement": "For 0 < s ≤ R the mean difference at fields s and −s divided by W is at most tanh(πs/(2R)). Equality at one such spacing characterises fair binomials.",
+    "page": 3,
+    "source": "Theorem 1.4"
+  },
+  {
+    "id": "the-prescribed-mean-inequality",
+    "title": "The prescribed-mean inequality",
+    "statement": "For relative mean p the sharp bound on RV/W is p(1−p)√(π² + log²((1−p)/p)). The computer-assisted proof identifies precisely the scaled, translated binomials of bias p as extremisers.",
+    "page": 4,
+    "source": "Theorem 1.5"
+  },
+  {
+    "id": "stability-of-the-extremisers",
+    "title": "Stability of the extremisers",
+    "statement": "A small deficit in the zero-free disk inequality controls the distance of the effective order to an integer, the bias from one half and squared Wasserstein distance to a binomial law.",
+    "page": 4,
+    "source": "Theorem 1.6"
+  },
+  {
+    "id": "a-loss-at-noninteger-reciprocal-variance",
+    "title": "A loss at noninteger reciprocal variance",
+    "statement": "For noninteger q the upper-envelope deficit is bounded below by a constant times the distance to an integer. The one-sided upper estimates leave the exact general envelope open.",
+    "page": 18,
+    "source": "Proposition 6.2"
+  }
+]

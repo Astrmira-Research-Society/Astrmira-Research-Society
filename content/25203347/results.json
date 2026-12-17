@@ -1,0 +1,50 @@
+[
+  {
+    "id": "exact-and-approximate-equilibrium-need-different-dimensions",
+    "title": "Exact and approximate equilibrium need different dimensions",
+    "statement": "For N equally spaced fractional-trap positions with calibrated velocity variance, exact equilibrium needs N/2 + O(1) odd coordinates. Limiting the optimal full-path direction guess to success 1/2 + 1/N requires order (log N)².",
+    "page": 1
+  },
+  {
+    "id": "observation-error-and-reversal-error-enter-differently",
+    "title": "Observation error and reversal error enter differently",
+    "statement": "The minimum total dimension follows the observation-accuracy scale. The odd dimension follows the same scale evaluated at the larger of the observation and reversal tolerances.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "deciding-time-direction-from-the-hidden-path",
+    "title": "Deciding time direction from the hidden path",
+    "statement": "Below order (log N)² odd dimensions, in the little-o sense, the optimal observer’s error is at most N^(−1/2 + o(1)). Order (log N)² directions suffice to reduce its advantage to any fixed inverse power even under exact observations.",
+    "page": 3,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "rate-ceilings-and-total-divergence",
+    "title": "Rate ceilings and total divergence",
+    "statement": "With exact samples a fixed positive rate ceiling costs order (log log N)² odd directions. Bounded total divergence costs order (log N)², unchanged for any fixed inverse-power decay of that divergence.",
+    "page": 4,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "finite-path-irreversibility-with-singular-noise",
+    "title": "Finite path irreversibility with singular noise",
+    "statement": "The entropy rate is finite precisely when reversal preserves the noise covariance and the irreversible drift lies in its range. The rate is a squared Frobenius norm on that support.",
+    "page": 5,
+    "source": "Lemma 4"
+  },
+  {
+    "id": "realising-a-rational-covariance-at-both-minima",
+    "title": "Realising a rational covariance at both minima",
+    "statement": "A stable exponential-polynomial covariance admits an equilibrium realisation with total dimension equal to reflection-kernel rank and odd dimension equal to its negative index. A zero right derivative at the origin gives continuously differentiable positions.",
+    "page": 8,
+    "source": "Lemma 8"
+  },
+  {
+    "id": "positive-quadrature-with-kinetic-calibration",
+    "title": "Positive quadrature with kinetic calibration",
+    "statement": "The approximation keeps the first three rate moments, starting with order zero, exact. At exact sampling it also matches all observed lags with at most N/2 + O(1) atoms.",
+    "page": 12,
+    "source": "Lemma 9"
+  }
+]

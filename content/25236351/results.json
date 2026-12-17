@@ -1,0 +1,37 @@
+[
+  {
+    "id": "certifying-a-fraction-versus-the-final-dimension",
+    "title": "Certifying a fraction versus the final dimension",
+    "statement": "For a length p + 1 Gaussian record correlated only at the endpoints, boundedly many replicates certify any fixed fraction below the minimum dimension. Reaching the minimum itself costs exponentially many in √p at fixed endpoint correlation.",
+    "page": 3,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-transition-at-a-square-root-deficit",
+    "title": "A transition at a square-root deficit",
+    "statement": "When excluded models lack p^(γ + o(1)) dimensions, log(1 + log M)/log p tends to min(1/2, 1 − γ) for the replication requirement M. The transition holds for both total and odd counts.",
+    "page": 3,
+    "source": "Corollary 2"
+  },
+  {
+    "id": "attaining-both-exact-counts-together",
+    "title": "Attaining both exact counts together",
+    "statement": "The endpoint law needs p total state dimensions. A stable equilibrium realisation simultaneously attains this minimum and the corresponding sign- and parity-dependent odd minimum.",
+    "page": 5,
+    "source": "Proposition 3"
+  },
+  {
+    "id": "a-neighbourhood-preserving-both-dimensions",
+    "title": "A neighbourhood preserving both dimensions",
+    "statement": "An explicit condition on the interior correlation error and endpoint bounds ensures that both minimum dimensions survive perturbation of the target covariance.",
+    "page": 10,
+    "source": "Theorem 9"
+  },
+  {
+    "id": "statistically-close-lower-dimensional-models",
+    "title": "Statistically close lower-dimensional models",
+    "statement": "The information bound controls covariance perturbations in Frobenius norm for alternatives matching the endpoints and variance. Their small relative entropy supplies the replication lower bound.",
+    "page": 16,
+    "source": "§7.2"
+  }
+]

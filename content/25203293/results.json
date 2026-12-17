@@ -1,0 +1,65 @@
+[
+  {
+    "id": "one-fixed-hidden-markov-monitor",
+    "title": "One fixed hidden Markov monitor",
+    "statement": "Varying only the rational prediction threshold gives Σ⁰₁-complete all-prior window existence, but Σ⁰₂-complete stationary window existence and stationary finite-automaton existence. Independent fair bits and exact hidden mixing after three unobserved steps suffice.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "two-step-mixing-changes-the-upper-bound",
+    "title": "Two-step mixing changes the upper bound",
+    "statement": "For each fixed positive rational binary model mixing in two steps with stationary fair independent observations, stationary window existence is recursively enumerable. A seven-state rank-four model attains this bound arbitrarily near uniformity.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "attractor-geometry-of-a-strict-window",
+    "title": "Attractor geometry of a strict window",
+    "statement": "A strict all-prior window exists precisely when the contracting filter attractor misses the decision hyperplane. The distinction between touching and crossing matters for non-strict conventions.",
+    "page": 5,
+    "source": "Theorem 6"
+  },
+  {
+    "id": "four-hidden-states-suffice",
+    "title": "Four hidden states suffice",
+    "statement": "Without the mixing-time restriction, a four-state rank-three construction retains fair independent observations from every prior and makes stationary window existence and regularity undecidable.",
+    "page": 14,
+    "source": "§7"
+  },
+  {
+    "id": "transition-rank-two-and-m-bius-attractors",
+    "title": "Transition rank two and Möbius attractors",
+    "statement": "The all-prior decision problem is Turing-equivalent to rational membership in interval Möbius attractors under each convention. For a rational known start, any prescribed window is decidable.",
+    "page": 17,
+    "source": "Theorem 15"
+  },
+  {
+    "id": "two-effective-attractor-tests",
+    "title": "Two effective attractor tests",
+    "statement": "The convex hull endpoints of the interval attractor are algebraic of degree at most two. Membership is decidable when the branch images cover the hull or the retained inverse orbit of the target is finite.",
+    "page": 18,
+    "source": "Proposition 16"
+  },
+  {
+    "id": "ordered-phases-restore-decidability",
+    "title": "Ordered phases restore decidability",
+    "statement": "For suffix-closed histories made of fixed blocks in order with effectively semilinear exponent sets, both existence and least length of an all-prior window are decidable.",
+    "page": 19,
+    "source": "Theorem 18"
+  },
+  {
+    "id": "fixing-the-threshold-and-varying-the-prior",
+    "title": "Fixing the threshold and varying the prior",
+    "statement": "A fixed positive model, state and threshold give Σ⁰₂-complete window existence and regularity when only the positive rational prior varies. Each prescribed positive window length gives a co-r.e.-complete test.",
+    "page": 24,
+    "source": "Appendix A, Prop. 22"
+  },
+  {
+    "id": "fixing-emissions-and-varying-only-transitions",
+    "title": "Fixing emissions and varying only transitions",
+    "statement": "With 16 hidden states, threshold 1/2 and fixed emissions, the all-prior problem remains Σ⁰₁-complete even when the squared transition matrix has rank one and entries are arbitrarily near uniform.",
+    "page": 24,
+    "source": "Appendix A, Prop. 23"
+  }
+]

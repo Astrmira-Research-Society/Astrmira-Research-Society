@@ -28,7 +28,7 @@
   Link: </research/index.json>; rel="alternate"; type="application/json", </atom.xml>; rel="alternate"; type="application/atom+xml"
 
 /research/index.json
-  Link: </papers/>; rel="alternate"; type="text/html", </research/identifiers.json>; rel="related"; type="application/json"
+  Link: </papers/>; rel="alternate"; type="text/html", </research/identifiers.json>; rel="related"; type="application/json", </research/results.json>; rel="related"; type="application/json"
 
 /papers/*.bib
   Content-Type: application/x-bibtex; charset=utf-8
@@ -44,4 +44,4 @@
 
 /papers/:id/
   ! Link
-  Link: </papers/:id/paper.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json", </papers/:id/paper.pdf>; rel="alternate"; type="application/pdf"
+  Link: </papers/:id/index.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json", </papers/:id/paper.pdf>; rel="alternate"; type="application/pdf"

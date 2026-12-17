@@ -1,0 +1,78 @@
+[
+  {
+    "id": "pricing-coalesced-ssd-reads",
+    "title": "Pricing coalesced SSD reads",
+    "statement": "Expanding page intervals by the request charge turns the optimal single-batch tariff into a union length. An endpoint sweep compiles the coverage representation in O(n log n + Λ) time, including owner incidences.",
+    "page": 5
+  },
+  {
+    "id": "an-oracle-lower-bound-for-ordered-ids",
+    "title": "An oracle lower bound for ordered IDs",
+    "statement": "A deterministic solver can require 2^⌈k/2⌉ − 1 calls to a black-box monotone cost oracle. The proof leaves the corresponding fixed-k lower bound for explicit line layouts open.",
+    "page": 8
+  },
+  {
+    "id": "output-contracts-and-certificate-complexity",
+    "title": "Output contracts and certificate complexity",
+    "statement": "Unordered top-k IDs admit at most 2k monotone cost evaluations. Ordering the IDs admits 2^⌈k/2⌉ calls, whereas requiring exact scores reduces two-file hindsight optimisation to one global minimum cut.",
+    "page": 12
+  },
+  {
+    "id": "reducing-the-number-of-flow-problems",
+    "title": "Reducing the number of flow problems",
+    "statement": "A path–star dynamic programme minimises feasible conditioning branches in O(N + EL²) time. On the SciFact audit it reduced the average number of cuts from a nominal 59,049 to 1.625.",
+    "page": 16,
+    "source": "§4.1"
+  },
+  {
+    "id": "block-ownership-as-a-tractability-boundary",
+    "title": "Block ownership as a tractability boundary",
+    "statement": "Variable k gives NP-hard physical layouts with 4,096-byte blocks. Arbitrary ownership is already hard at k = 1 with three refinement levels. Nested ownership supports a tree dynamic programme.",
+    "page": 16
+  },
+  {
+    "id": "three-meanings-of-batch-cost",
+    "title": "Three meanings of batch cost",
+    "statement": "Realisable query sequences separate retrospective union cost, irrevocable sequential requests and offline coalesced batch planning. Sequential choices can lock later requests into a more expensive acquisition.",
+    "page": 18
+  },
+  {
+    "id": "online-witness-bounds-for-one-and-two-paid-levels",
+    "title": "Online witness bounds for one and two paid levels",
+    "statement": "With one paid level the ordered-ID algorithm costs at most twice the fixed-owner optimum or eight times the coalesced optimum. With half and raw levels the factors are four and sixteen, including when exact winner scores are required.",
+    "page": 21,
+    "source": "Theorem 5.1 (cont.)"
+  },
+  {
+    "id": "metering-learned-guidance",
+    "title": "Metering learned guidance",
+    "statement": "The online witness method can meter proposed reads against a fallback budget to retain a 2 + ε robustness bound under the paper’s guidance model.",
+    "page": 22
+  },
+  {
+    "id": "bounds-independent-of-precision-depth",
+    "title": "Bounds independent of precision depth",
+    "statement": "For progressive block owners, the ratios to the best direct certificate are at most eight when upgrades reread full prefixes, six with cached prefixes and repeated startup charges, and two for telescoping charges.",
+    "page": 23,
+    "source": "Corollary 5.3"
+  },
+  {
+    "id": "where-the-modelled-i-o-savings-come-from",
+    "title": "Where the modelled I/O savings come from",
+    "statement": "On eight SciFact traces, combining reads of the same rows captured 94.97% of the modelled gap to the offline optimum. Requiring exact scores raised the modelled optimum by 27.46%.",
+    "page": 24,
+    "source": "Table 2"
+  },
+  {
+    "id": "bytes-saved-and-wall-time-saved",
+    "title": "Bytes saved and wall time saved",
+    "statement": "In direct-I/O tests, removing 89.47% of COCO-64 bytes saved only 0.19% of wall time. Selective computation at the same 12.82 MB instead cut wall time by 27.05% in the paired ablation.",
+    "page": 26
+  },
+  {
+    "id": "combining-signs-and-projections",
+    "title": "Combining signs and projections",
+    "statement": "With the same 40.321 MB memory budget on COCO-128, joint sign and projection bounds reduced source reads from 12.468 to 7.594 MB and wall time from 27.433 to 23.841 ms.",
+    "page": 29
+  }
+]

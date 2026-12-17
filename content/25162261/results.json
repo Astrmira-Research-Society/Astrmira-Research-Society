@@ -1,0 +1,43 @@
+[
+  {
+    "id": "the-lower-envelope-of-full-cubics",
+    "title": "The lower envelope of full cubics",
+    "statement": "The construction gives Ω(nα(n)) pieces on the entire real line for n cubics, attaining the order-three Davenport–Schinzel bound and answering the question of Wiernik and Sharir.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-discontinuity-at-circular-ranges",
+    "title": "A discontinuity at circular ranges",
+    "statement": "For fixed aspect allowance c > 1, the worst strong net for heavy axis-parallel ellipses has order Rα(R) with R = 1/ε. The dual order is R log(2 + α(R)). Both become linear at c = 1.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "how-the-axis-ratio-span-changes-the-bounds",
+    "title": "How the axis-ratio span changes the bounds",
+    "statement": "For ratios in [1/c,c], the extra factor beyond the inverse-Ackermann terms is min(log R, log(1 + log c)) in the primal sum and min(log R, log c) in the dual sum. The constants are uniform even for shrinking intervals.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-common-interior-point-and-union-complexity",
+    "title": "A common interior point and union complexity",
+    "statement": "For every fixed c > 1 the maximum union complexity is Θ(nα(n)). When every ellipse contains the origin the same order holds with absolute constants, even without bounding the axis ratio.",
+    "page": 2,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "counting-ratios-instead-of-bounding-their-span",
+    "title": "Counting ratios instead of bounding their span",
+    "statement": "With at most s axis ratios and unrestricted span, the worst dual size is Θ(R min(s, log R)). A geometric progression of ratios suffices for the lower order.",
+    "page": 11
+  },
+  {
+    "id": "strong-nets-for-cubic-subgraphs",
+    "title": "Strong nets for cubic subgraphs",
+    "statement": "For subgraphs of real polynomials of degree at most three, primal and dual net sizes have orders Rα(R) and R log(2 + α(R)). The primal argument extends to ordered systems excluding five-term exclusive alternation.",
+    "page": 22,
+    "source": "Corollary 19"
+  }
+]

@@ -1,5 +1,7 @@
 {
   "en": {
+    "results": "Results",
+    "contributions": "Results & Contributions",
     "bibliography": "Bibliography & downloads",
     "transcript": "Text",
     "shelf": "Bookshelf",
@@ -64,6 +66,8 @@
     "positionLink": "Copy link to this position"
   },
   "zh": {
+    "results": "成果",
+    "contributions": "研究成果与贡献",
     "bibliography": "论文索引与下载",
     "transcript": "文本",
     "shelf": "书架",
@@ -128,6 +132,8 @@
     "positionLink": "复制当前位置链接"
   },
   "zh-hant": {
+    "results": "成果",
+    "contributions": "研究成果與貢獻",
     "bibliography": "論文索引與下載",
     "transcript": "文字",
     "shelf": "書架",
@@ -192,6 +198,8 @@
     "positionLink": "複製目前位置的連結"
   },
   "ja": {
+    "results": "研究成果",
+    "contributions": "研究成果と貢献",
     "bibliography": "論文一覧とダウンロード",
     "transcript": "テキスト",
     "shelf": "本棚",
@@ -256,6 +264,8 @@
     "positionLink": "現在の位置へのリンクをコピー"
   },
   "ko": {
+    "results": "연구 결과",
+    "contributions": "연구 결과와 기여",
     "bibliography": "논문 목록 및 다운로드",
     "transcript": "텍스트",
     "shelf": "책장",
@@ -320,6 +330,8 @@
     "positionLink": "현재 위치 링크 복사"
   },
   "fr": {
+    "results": "Résultats",
+    "contributions": "Résultats et contributions",
     "bibliography": "Bibliographie et téléchargements",
     "transcript": "Texte",
     "shelf": "Rayons",
@@ -384,6 +396,8 @@
     "positionLink": "Copier le lien vers ce passage"
   },
   "de": {
+    "results": "Ergebnisse",
+    "contributions": "Ergebnisse und Beiträge",
     "bibliography": "Literaturverzeichnis und Downloads",
     "transcript": "Text",
     "shelf": "Regal",
@@ -448,6 +462,8 @@
     "positionLink": "Link zu dieser Stelle kopieren"
   },
   "es": {
+    "results": "Resultados",
+    "contributions": "Resultados y aportaciones",
     "bibliography": "Bibliografía y descargas",
     "transcript": "Texto",
     "shelf": "Estantería",
@@ -512,6 +528,8 @@
     "positionLink": "Copiar enlace a este pasaje"
   },
   "pt": {
+    "results": "Resultados",
+    "contributions": "Resultados e contribuições",
     "bibliography": "Bibliografia e downloads",
     "transcript": "Texto",
     "shelf": "Estante",
@@ -576,6 +594,8 @@
     "positionLink": "Copiar link para este trecho"
   },
   "it": {
+    "results": "Risultati",
+    "contributions": "Risultati e contributi",
     "bibliography": "Bibliografia e download",
     "transcript": "Testo",
     "shelf": "Scaffale",
@@ -640,6 +660,8 @@
     "positionLink": "Copia il link a questo punto"
   },
   "ru": {
+    "results": "Результаты",
+    "contributions": "Результаты и вклад",
     "bibliography": "Библиография и загрузки",
     "transcript": "Текст",
     "shelf": "Полка",
@@ -704,6 +726,8 @@
     "positionLink": "Скопировать ссылку на это место"
   },
   "ar": {
+    "results": "النتائج",
+    "contributions": "النتائج والإسهامات",
     "bibliography": "فهرس الأبحاث والتنزيلات",
     "transcript": "النص",
     "shelf": "رف الكتب",
@@ -768,6 +792,8 @@
     "positionLink": "نسخ رابط الموضع الحالي"
   },
   "hi": {
+    "results": "परिणाम",
+    "contributions": "परिणाम और योगदान",
     "bibliography": "शोधपत्र सूची और डाउनलोड",
     "transcript": "पाठ",
     "shelf": "पुस्तक शेल्फ़",
@@ -832,6 +858,8 @@
     "positionLink": "इस स्थान का लिंक कॉपी करें"
   },
   "id": {
+    "results": "Hasil",
+    "contributions": "Hasil dan kontribusi",
     "bibliography": "Bibliografi dan unduhan",
     "transcript": "Teks",
     "shelf": "Rak buku",
@@ -896,6 +924,8 @@
     "positionLink": "Salin tautan ke bagian ini"
   },
   "tr": {
+    "results": "Bulgular",
+    "contributions": "Bulgular ve katkılar",
     "bibliography": "Kaynakça ve indirmeler",
     "transcript": "Metin",
     "shelf": "Raf",
@@ -960,6 +990,8 @@
     "positionLink": "Bu konumun bağlantısını kopyala"
   },
   "vi": {
+    "results": "Kết quả",
+    "contributions": "Kết quả và đóng góp",
     "bibliography": "Thư mục và tải xuống",
     "transcript": "Văn bản",
     "shelf": "Kệ sách",

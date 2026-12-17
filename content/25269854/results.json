@@ -1,0 +1,44 @@
+[
+  {
+    "id": "one-perturbed-site-versus-a-pair",
+    "title": "One perturbed site versus a pair",
+    "statement": "For algebraic edge activities, one positive algebraic irrational increment recovers the complete one-site data from labelled single-site readings. A reading on a specified pair determines its zero-field correlation, and all pairs recover the couplings.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "removing-algebraicity",
+    "title": "Removing algebraicity",
+    "statement": "For arbitrary real ferromagnetic couplings the corresponding conclusions hold with n − 1 distinct increments per site and 2n + 1 per pair.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-first-collision-among-connected-graphs",
+    "title": "The first collision among connected graphs",
+    "statement": "At common positive coupling, the first nonisomorphic connected simple graphs sharing the single-site data have eight vertices. Exact enumeration gives twenty unordered pairs, with a fixed relabelling for every temperature in each pair.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "exponentially-many-graphs-with-identical-responses",
+    "title": "Exponentially many graphs with identical responses",
+    "statement": "Along an infinite sequence of orders there are at least 2^(n/41 − o(n)) nonisomorphic cubic bipartite expanders sharing the data. The ambiguity survives arbitrary simultaneous extra fields within any one designated group of 41 sites.",
+    "page": 2,
+    "source": "Theorem 1.3"
+  },
+  {
+    "id": "unlabelled-measurements-through-eight-vertices",
+    "title": "Unlabelled measurements through eight vertices",
+    "statement": "For the specified activity and increment, the separate multisets of site and pair readings identify every connected simple graph through eight vertices without matching readings across lists.",
+    "page": 8,
+    "source": "Corollary 3.1"
+  },
+  {
+    "id": "conditioning-of-a-two-rate-reconstruction",
+    "title": "Conditioning of a two-rate reconstruction",
+    "statement": "The two-rate design is Lipschitz invertible under the stated width and perturbation bounds. Its number of scalar measurements is minimal among fixed continuous designs, and exponential dependence on the coupling width is necessary.",
+    "page": 14,
+    "source": "Theorem 6.1"
+  }
+]

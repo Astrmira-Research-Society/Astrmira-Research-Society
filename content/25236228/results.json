@@ -1,0 +1,37 @@
+[
+  {
+    "id": "a-common-testing-and-approximation-threshold",
+    "title": "A common testing and approximation threshold",
+    "statement": "For a fractional Gaussian trap with white readout noise, one-track lower certification and full-record approximation have the same leading dimension including its constant. This holds for both total and time-odd counts.",
+    "page": 4,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "mixtures-below-the-threshold",
+    "title": "Mixtures below the threshold",
+    "statement": "Uniform testing bounds persist for mixtures formed by choosing the competing model before the observation. The minimax risk changes regimes within a lower-order window around the common threshold.",
+    "page": 4,
+    "source": "Corollary 2"
+  },
+  {
+    "id": "exact-matching-for-odd-record-lengths",
+    "title": "Exact matching for odd record lengths",
+    "statement": "For 2m + 1 samples without readout noise, the smallest equilibrium odd dimension in the discrete class is exactly m. A stable model attains it.",
+    "page": 6,
+    "source": "Proposition 4"
+  },
+  {
+    "id": "choosing-a-sampling-frequency",
+    "title": "Choosing a sampling frequency",
+    "statement": "For Basset friction with fixed positive noise, the first-order optimal uniform clock has frequency N^(7/57 + o(1)) and duration N^(50/57 + o(1)). The theorem characterises all first-order optimal frequency exponents.",
+    "page": 15,
+    "source": "Theorem 9"
+  },
+  {
+    "id": "certification-at-finite-record-lengths",
+    "title": "Certification at finite record lengths",
+    "statement": "For individual target counts the paper brackets the necessary sample length and supplies sufficient lengths for separately prespecified tests.",
+    "page": 16,
+    "source": "Theorem 10"
+  }
+]

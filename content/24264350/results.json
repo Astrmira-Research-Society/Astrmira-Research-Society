@@ -1,0 +1,78 @@
+[
+  {
+    "id": "retiring-full-history-uncertainty",
+    "title": "Retiring full-history uncertainty",
+    "statement": "A runtime test bounds every future prediction error under the block contraction and local arithmetic hypotheses. Phase reset permits scalar handoff before complete deletion becomes possible.",
+    "page": 7,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "when-the-scalar-tracker-can-also-be-deleted",
+    "title": "When the scalar tracker can also be deleted",
+    "statement": "Once the larger of the current certified radius and the uniform block error floor, plus the worst partial-block error, fits the target radius, the scalar tracker can be discarded for all future times.",
+    "page": 8,
+    "source": "Proposition 3.5"
+  },
+  {
+    "id": "two-causes-of-failed-retirement",
+    "title": "Two causes of failed retirement",
+    "statement": "The 14-bit case failed the analytical precision test. The weakly contracting eight-state case passed the floor test but never retired its bank within the observed 256 steps.",
+    "page": 13,
+    "source": "Table 4"
+  },
+  {
+    "id": "when-upstream-observations-determine-the-state",
+    "title": "When upstream observations determine the state",
+    "statement": "Equality of dynamically propagated lower and upper sets characterises synchronisation for arbitrary subset uncertainty with shared inputs.",
+    "page": 15,
+    "source": "Theorem 6.2"
+  },
+  {
+    "id": "an-explicit-allowance-for-drift",
+    "title": "An explicit allowance for drift",
+    "statement": "Around a nominal channel parameter of 1/5, a perturbation bounded by ε below 1/5 adds at most log((4 + 5ε)/(4 − 20ε)) to the one-step Hilbert error. The block envelope incorporates this term at every update.",
+    "page": 18,
+    "source": "Proposition 7.1"
+  },
+  {
+    "id": "an-exhaustive-suffix-classification",
+    "title": "An exhaustive suffix classification",
+    "statement": "Through depth 12 across three parameter domains, the scaled Bernstein calculation certifies 5,488 contexts for each binary action and identifies 13,597 genuinely ambiguous contexts. All 24,573 are classified.",
+    "page": 22,
+    "source": "Theorem 8.1"
+  },
+  {
+    "id": "trading-a-transition-table-for-suffix-storage",
+    "title": "Trading a transition table for suffix storage",
+    "statement": "Complement symmetry folds the depth-12 original4 action lookup into 1,024 bytes of read-only storage with two bytes of suffix state. The paper compares that representation with minimal Moore quotients.",
+    "page": 24,
+    "source": "Proposition 8.2"
+  },
+  {
+    "id": "an-endpoint-test-for-within-window-drift",
+    "title": "An endpoint test for within-window drift",
+    "statement": "The signed-margin numerator and denominator are multiaffine in the sequence of uncertain parameters. Posterior extrema can therefore be found at endpoint paths and prior vertices.",
+    "page": 25,
+    "source": "Proposition 9.1"
+  },
+  {
+    "id": "constant-uncertainty-and-drift-give-different-certificates",
+    "title": "Constant uncertainty and drift give different certificates",
+    "statement": "Allowing the parameter to move within the suffix reduces certified contexts through depth eight from 132 to 124 on the narrow interval and from 24 to 14 on the wide interval.",
+    "page": 26,
+    "source": "Theorem 9.2"
+  },
+  {
+    "id": "suffix-coverage-on-frozen-traces",
+    "title": "Suffix coverage on frozen traces",
+    "statement": "At depth 12, constant-parameter suffix certificates covered 87.79% of predictions on the narrow domain and 71.85% on the wide domain. These frequencies refer to the recorded traces.",
+    "page": 30
+  },
+  {
+    "id": "an-exact-failure-after-deletion",
+    "title": "An exact failure after deletion",
+    "statement": "At step 67 of trace 06412, twenty steps after deletion, a nominal prediction near 0.3268 certified action zero. Under the fixed parameter 1/10 the verified predictions at the two starting vertices both exceeded 0.63.",
+    "page": 33,
+    "source": "Table 9"
+  }
+]

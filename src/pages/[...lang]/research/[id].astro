@@ -3,6 +3,8 @@ import {paperPath,topics,related} from '../../../data/research';
 import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
+import Contributions from '../../../components/Contributions.astro';
+import { resultsOf } from '../../../data/results';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import PaperFigure from '../../../components/PaperFigure.astro';
 import Bookplate from '../../../components/Bookplate.astro';
@@ -60,11 +62,13 @@ const cites=citations(p);
         <div class="study-actions">
           <ReadPaper lang={lang} paper={p} />
           {p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
+          {resultsOf(p).length > 0 && <a href="#contributions">{u.results}</a>}
           <a href="#cite">{u.cite}</a>
           {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · {lang==='zh'?'时间反演演示':'Time reversal'}</a>}
           <a href={doiLink(p)} dir="ltr" class="doi">{p.doi}</a>
         </div>
         {p.abstract&&<section class="abstract"><h2>{u.abstract}</h2><p lang="en" dir="ltr">{p.abstract}</p></section>}
+        <Contributions lang={lang} paper={p}/>
         {p.keywords.length>0&&<div class="terms">{p.keywords.map(s=><a href={url(lang,'research')+'?q='+encodeURIComponent(s)}>{s}</a>)}</div>}
         <section class="citation" id="cite">
           <h2>{u.cite}</h2>
@@ -99,6 +103,19 @@ const cites=citations(p);
   </article>
 </Site>
 <script>
+function revealResults(){
+ const details = document.querySelector<HTMLDetailsElement>('#contributions');
+ if (details && (location.hash === '#contributions' || location.hash.startsWith('#result-'))) {
+   details.open = true;
+   document.getElementById(location.hash.slice(1))?.scrollIntoView();
+ }
+}
+revealResults();
+document.querySelector('.study-actions a[href="#contributions"]')?.addEventListener('click', () => {
+  const details = document.querySelector<HTMLDetailsElement>('#contributions');
+  if (details) details.open = true;
+});
+window.addEventListener('hashchange',revealResults);
 const btn=document.querySelector<HTMLButtonElement>('.copy-ref')!;
 btn.addEventListener('click',async()=>{
  const node=document.querySelector('#cite p')!;

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "an-observation-volume-surrogate",
+    "title": "An observation-volume surrogate",
+    "statement": "A concave log-lift uses the retained observation-volume information to dominate the edge reciprocal minoriser without another linear solve.",
+    "page": 7
+  },
+  {
+    "id": "boundary-lock-out-in-separated-updates",
+    "title": "Boundary lock-out in separated updates",
+    "statement": "A separated minoriser can permanently exclude activation of a parameter initially at zero even when the coupled precision design permits a profitable move.",
+    "page": 11
+  },
+  {
+    "id": "identical-hessians-can-reverse-finite-decisions",
+    "title": "Identical Hessians can reverse finite decisions",
+    "statement": "Two rational four-dimensional Gaussian models agree at the anchor in value, gradient, evidence Hessian and surrogate Hessian. Both the true evidence and the coupled surrogate rank finite positive steps in opposite orders across the models.",
+    "page": 12,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "exact-compression-and-the-rank-barrier",
+    "title": "Exact compression and the rank barrier",
+    "statement": "Grouping normalised affine denominators gives K sufficient classes. Over an open positive-definite noise family, every fixed linear readout needs rank at least K even if the decoder is nonlinear.",
+    "page": 14
+  },
+  {
+    "id": "third-order-accuracy-over-a-large-action-range",
+    "title": "Third-order accuracy over a large action range",
+    "statement": "Under factor-two scalar remainder control, matching the surrogate through third order can still recover only order 1/T of optimal gain as the relative precision range T increases.",
+    "page": 15
+  },
+  {
+    "id": "a-loss-in-actual-gaussian-evidence",
+    "title": "A loss in actual Gaussian evidence",
+    "statement": "For the two-component example at T ≥ 65 the surrogate maximiser captures at most 99/(2(T−1)) of the optimal true marginal-likelihood gain. The loss persists for specified integer actions.",
+    "page": 17,
+    "source": "Corollary 4.2"
+  },
+  {
+    "id": "two-statistics-per-slope-cell",
+    "title": "Two statistics per slope cell",
+    "statement": "An endpoint minoriser controls additive loss by a sum of squared relative cell widths weighted by cell mass. The bound remains finite along unbounded action rays under the stated partition conditions.",
+    "page": 18
+  },
+  {
+    "id": "certified-gains-beyond-separated-optimisation",
+    "title": "Certified gains beyond separated optimisation",
+    "statement": "On California Housing the separated ceiling was at most 8.473571 and the coupled witness attained at least 20.848355. On Airfoil the respective upper and lower bounds were 22.431913 and 65.135142.",
+    "page": 21,
+    "source": "Table 2"
+  },
+  {
+    "id": "leaving-the-em-ascent-region",
+    "title": "Leaving the EM ascent region",
+    "statement": "In the California Housing 16-QP run with cancelled curvature and response history, eight of the 16 certified evidence-improving steps decreased the classical EM auxiliary objective.",
+    "page": 24,
+    "source": "Table 3"
+  },
+  {
+    "id": "training-gain-and-spatial-prediction",
+    "title": "Training gain and spatial prediction",
+    "statement": "Fitting 57,284 independent edge weights on California Housing gained about 4,684 training nats in 16 steps. Predictive log-RMSE on 5,072 held-out block groups rose from 0.2866820 to 0.2981619.",
+    "page": 27
+  },
+  {
+    "id": "two-paths-to-the-same-training-gain",
+    "title": "Two paths to the same training gain",
+    "statement": "On the FEEMS gray wolf graph at λ = 20, log-weight and softplus fits both gained 12,083.02 nats. The edge minoriser was positive on 63 of 105 log-weight steps and 17 of 82 softplus steps.",
+    "page": 28,
+    "source": "Table 5"
+  },
+  {
+    "id": "matching-derivatives-of-any-prescribed-order",
+    "title": "Matching derivatives of any prescribed order",
+    "statement": "For each finite positive order r the construction gives two coupled surrogates with identical partial derivatives through order r at the anchor. They rank the steps (2,1) and (1,2) in strictly opposite orders.",
+    "page": 31,
+    "source": "Appendix A, Proposition A.2"
+  },
+  {
+    "id": "verifiable-numerical-enclosures",
+    "title": "Verifiable numerical enclosures",
+    "statement": "Given a rational positive-definite precision matrix, a certified spectral floor and a rational Cholesky candidate, residual tests give enclosures for log determinants, selected inverse entries and responses.",
+    "page": 33,
+    "source": "Appendix C, Proposition C.1"
+  }
+]

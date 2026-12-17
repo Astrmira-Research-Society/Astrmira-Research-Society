@@ -1,0 +1,93 @@
+[
+  {
+    "id": "an-output-optimal-regret-map",
+    "title": "An output-optimal regret map",
+    "statement": "Crossing the 13 Allen interval relations on each axis partitions rectangle pairs into 169 ownership classes. The complete grid map takes O(n⁴) time and can be streamed by row with cubic workspace.",
+    "page": 10,
+    "source": "Theorem 2.4"
+  },
+  {
+    "id": "merging-two-certificate-streams-online",
+    "title": "Merging two certificate streams online",
+    "statement": "When an accepting prefix pair exists, greedily balancing cumulative byte costs uses at most twice the optimal byte budget and at most the combined stream lengths in post-startup certificate calls.",
+    "page": 14,
+    "source": "Proposition 2.8"
+  },
+  {
+    "id": "one-decision-on-a-masked-grid",
+    "title": "One decision on a masked grid",
+    "statement": "With arbitrary forbidden cells the minimax selector computes the optimum, a tie-broken minimiser and a competitor in cubic time using cubic space.",
+    "page": 15,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "one-uncertain-face-carries-a-value-reduction",
+    "title": "One uncertain face carries a value reduction",
+    "statement": "A moat construction embeds maximum subarray into the scalar regret on a grid two cells wider. The resulting implication from a faster selector to faster all-pairs shortest paths is one-way in this paper.",
+    "page": 17,
+    "source": "Theorem 3.5"
+  },
+  {
+    "id": "one-suffix-table-for-169-relation-classes",
+    "title": "One suffix table for 169 relation classes",
+    "statement": "Under arbitrary forbidden cells, the suffix-dependent classes share the same right contribution across all vertical relations. A single suffix table replaces 169 allocated copies while class-specific state is retained.",
+    "page": 19,
+    "source": "Proposition 4.1"
+  },
+  {
+    "id": "recursive-checkpoints-for-cubic-time-selection",
+    "title": "Recursive checkpoints for cubic-time selection",
+    "statement": "For fixed positive ε, a sufficiently deep constant-level checkpoint schedule uses O(n³) time and O(n^(2+ε)) live words. Logarithmically many levels give O(n² log n) live words with O(n³ log n) replay work.",
+    "page": 20,
+    "source": "Proposition 4.3"
+  },
+  {
+    "id": "trading-live-storage-for-checkpoints",
+    "title": "Trading live storage for checkpoints",
+    "statement": "Tiling distance products and sharing suffix information reduce simultaneous storage to O(n²√log(n + 1)) cells at the same cubic time bound under arbitrary masks.",
+    "page": 21,
+    "source": "Theorem 4.6"
+  },
+  {
+    "id": "a-three-by-three-counterexample-to-fixed-axis-ownership",
+    "title": "A three-by-three counterexample to fixed-axis ownership",
+    "statement": "With a single uncertain boundary face, two rectangles whose same-oriented horizontal coordinates never agree can still share the full uncertain contribution. Endpoint checks in one axis alone miss it.",
+    "page": 24,
+    "source": "Proposition 5.1"
+  },
+  {
+    "id": "quadratic-space-for-a-transverse-line",
+    "title": "Quadratic space for a transverse line",
+    "statement": "With arbitrary vertical uncertainties and horizontal uncertainty confined to one internal line, cubic-time selection needs only O(n²) workspace.",
+    "page": 25,
+    "source": "Theorem 5.2"
+  },
+  {
+    "id": "when-physical-uncertainty-disappears",
+    "title": "When physical uncertainty disappears",
+    "statement": "Conservation fixing cell divergences fixes all rectangle scores. The transient counterexample later in the chapter shows why that conclusion needs the balance hypothesis.",
+    "page": 27,
+    "source": "Theorem 6.2"
+  },
+  {
+    "id": "a-masked-solver-for-one-coupled-mode",
+    "title": "A masked solver for one coupled mode",
+    "statement": "A dense nominal field and one signed mode admit exact minimax selection and a worst competitor in O(n³ log(n + 1)) time and quadratic space, including an infeasibility outcome.",
+    "page": 31,
+    "source": "Theorem 7.2"
+  },
+  {
+    "id": "envelopes-with-imperfect-physical-models",
+    "title": "Envelopes with imperfect physical models",
+    "statement": "Six classes of masked intervals give an O(n⁶) envelope computation when the affine balance model has a certified residual.",
+    "page": 33,
+    "source": "§7.3"
+  },
+  {
+    "id": "streaming-with-quadratic-working-space",
+    "title": "Streaming with quadratic working space",
+    "statement": "For the unrestricted rectangle family an alternative construction streams every regret and first attaining competitor in O(n⁶) time using O(n²) working space.",
+    "page": 37,
+    "source": "Appendix A, Corollary A.2"
+  }
+]

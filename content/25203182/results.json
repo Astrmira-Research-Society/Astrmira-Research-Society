@@ -1,0 +1,43 @@
+[
+  {
+    "id": "equivalent-covering-numbers-with-different-packing-dimensions",
+    "title": "Equivalent covering numbers with different packing dimensions",
+    "statement": "Two rational planar affine contractions with disjoint images on the attractor give a Cantor family of parallel slices whose covering-number ratios tend uniformly to one. Their packing dimensions take both zero and the same positive upper box dimension β.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-thin-family-in-the-hausdorff-metric",
+    "title": "A thin family in the Hausdorff metric",
+    "statement": "The parameter set has upper box dimension zero, and the slice map is bi-Lipschitz in Hausdorff distance. Every slice in the family has Hausdorff and lower box dimension zero and Assouad dimension 2β.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "universal-topology-on-one-attractor",
+    "title": "Universal topology on one attractor",
+    "statement": "Every closed subset of Cantor space is homeomorphic to a slice of upper box dimension zero. A computable tree gives a rational parameter and a homeomorphism computable in both directions.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "prescribing-dimensions-from-dyadic-data",
+    "title": "Prescribing dimensions from dyadic data",
+    "statement": "For a computable dyadic sequence in [0,1], a computably compact rational slice realises twice β times its lower and upper limits as Hausdorff and packing dimensions respectively.",
+    "page": 8,
+    "source": "§3"
+  },
+  {
+    "id": "different-complexity-for-hausdorff-and-packing-tests",
+    "title": "Different complexity for Hausdorff and packing tests",
+    "statement": "Positive packing dimension and uncountability are complete analytic on real parameters and lightface Σ¹₁-complete on rational ones. Positive Hausdorff dimension is Σ⁰₂-complete on rational parameters.",
+    "page": 12,
+    "source": "§5"
+  },
+  {
+    "id": "which-points-control-the-covering-count",
+    "title": "Which points control the covering count",
+    "statement": "A countable union of packing-dimension-zero pieces accounts for asymptotically all covering numbers. The remainder can still determine the packing dimension.",
+    "page": 17
+  }
+]

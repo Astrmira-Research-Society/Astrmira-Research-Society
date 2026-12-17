@@ -1,0 +1,47 @@
+[
+  {
+    "id": "a-shared-identity-across-four-storage-models",
+    "title": "A shared identity across four storage models",
+    "statement": "TriviumDB uses one NodeId, write-ahead log and checkpoint boundary for vectors, sparse text, documents and graph edges. A shared runtime reserves memory for maintenance across embedded stores.",
+    "page": 1
+  },
+  {
+    "id": "api-and-query-language-throughput",
+    "title": "API and query-language throughput",
+    "statement": "On Cohere-100K, eight clients reached 30,863 vector queries/s through the API and 5,292 through TQL. The corresponding single-client Recall@10 values were 95.0% and 92.5%.",
+    "page": 8,
+    "source": "Table 2"
+  },
+  {
+    "id": "filter-selectivity-changes-the-best-plan",
+    "title": "Filter selectivity changes the best plan",
+    "statement": "At 25% selectivity on Cohere-100K, the default property-first plan had 59.8 times the P95 latency of ANN-first, which reached 97.9% test recall. Property-first was faster at 0.5% and 1% selectivity.",
+    "page": 9,
+    "source": "Fig. 5"
+  },
+  {
+    "id": "reranking-under-a-memory-cap",
+    "title": "Reranking under a memory cap",
+    "statement": "The INT4 SSD configuration reached 94.1% recall with a wider reranking pass. The additional reads matter when comparing its latency with the INT8 path.",
+    "page": 10,
+    "source": "Table 3"
+  },
+  {
+    "id": "isolation-between-co-located-stores",
+    "title": "Isolation between co-located stores",
+    "statement": "Across 50 mounted agent stores, the shared runtime reduced private memory per agent by a factor of 6.2 in the reported comparison.",
+    "page": 10
+  },
+  {
+    "id": "what-the-recovery-tests-establish",
+    "title": "What the recovery tests establish",
+    "statement": "No torn cross-modal state appeared in 120 ext4 writer-termination trials. The experiment exercises process crashes and leaves power-loss behaviour untested.",
+    "page": 11
+  },
+  {
+    "id": "graph-expansion-on-longmemeval-s",
+    "title": "Graph expansion on LongMemEval-S",
+    "statement": "Expanded edges recovered 65 of 72 targets, compared with 50 for M4 and 62 for the recency baseline. The difference from recency was statistically unresolved.",
+    "page": 11
+  }
+]

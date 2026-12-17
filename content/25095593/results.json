@@ -1,0 +1,64 @@
+[
+  {
+    "id": "which-ties-determine-four-dimensional-regret",
+    "title": "Which ties determine four-dimensional regret",
+    "statement": "Literal rank two reduces the tests to edges and rank three to two-dimensional faces. Higher rank requires additional four-way ties.",
+    "page": 3,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "a-reusable-bank-for-rank-two-fibres",
+    "title": "A reusable bank for rank-two fibres",
+    "statement": "For K whitelisted score vectors, a co-anchored continuous rank-two test bank has cubic size independent of which roster is ultimately chosen.",
+    "page": 4,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "a-whole-line-formulation",
+    "title": "A whole-line formulation",
+    "statement": "A directed acyclic graph gives a locally ideal extended formulation on a single utility line. Two whole-line cuts can strictly strengthen the full family of point inequalities.",
+    "page": 5,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "pointwise-constraints-miss-whole-line-restrictions",
+    "title": "Pointwise constraints miss whole-line restrictions",
+    "statement": "A positive rank-four example with six optional items admits a fractional half-vector under every individual direction test. Two whole-line cuts separate it.",
+    "page": 6,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "a-strict-hierarchy-of-line-restrictions",
+    "title": "A strict hierarchy of line restrictions",
+    "statement": "A rational, box-localised graph construction separates successive levels of the multiline relaxation for arbitrary q.",
+    "page": 7,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "why-two-lines-and-odd-cycles-can-still-fail",
+    "title": "Why two lines and odd cycles can still fail",
+    "statement": "In the K₆ construction the uniform vector 2/3 satisfies the exact capped two-line relaxation and every odd-cycle cut at budget four. The true optimum requires five slots.",
+    "page": 8
+  },
+  {
+    "id": "compatible-slopes-make-multiple-lines-tractable",
+    "title": "Compatible slopes make multiple lines tractable",
+    "statement": "For a fixed number of oriented segments, acyclicity of the combined strict slope orders allows a common item order and a product dynamic programme for shared cost.",
+    "page": 8,
+    "source": "Theorem 4.3"
+  },
+  {
+    "id": "the-price-of-an-additional-seat",
+    "title": "The price of an additional seat",
+    "statement": "With cap frequency at most two, complement b-matching computes the exact-count price frontier and establishes discrete convexity. The resulting occupancy bounds also constrain fixed-basket transport.",
+    "page": 9,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "pruning-local-choices-under-two-hard-caps",
+    "title": "Pruning local choices under two hard caps",
+    "statement": "Prefix and suffix min-plus convolutions rule out local baskets with no affordable completion at any feasible seat count. The pruning requires no price discretisation. Under the ray-coverage condition, fixed proxy baskets preserve both caps.",
+    "page": 10,
+    "source": "Theorem 5.2"
+  }
+]

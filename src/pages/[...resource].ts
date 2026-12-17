@@ -4,12 +4,14 @@ import { metadata, citations, origin, references, workPath } from '../data/bibli
 import { pages, markdown } from '../data/manuscript';
 import { markdownViews } from '../data/markdown';
 import { paperSitemap, sitemapDates } from '../data/sitemap';
+import { resultIndex, resultsOf } from '../data/results';
 const views = markdownViews();
 const xml = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 export function getStaticPaths() {
   const files = [
     ...views.keys(),
     'research/index.json',
+    'research/results.json',
     'research/identifiers.json',
     'papers/library.bib',
     'papers/library.ris',
@@ -62,19 +64,24 @@ export const GET: APIRoute = async ({ params }) => {
         return json(pages(p));
       case 'references.json':
         return json(references(p));
-      // Cloudflare can append index.md to any page path. Existing paper.md
-      // links and negotiated responses use exactly the same transcription.
+      // Keep the downloadable manuscript separate from editorial material.
       case 'index.md':
+        return new Response(markdown(p, true));
       case 'paper.md':
         return new Response(markdown(p));
       default:
-        return json(metadata(p));
+        return json({ ...metadata(p), results: resultIndex(p) });
     }
   }
   const all = papers.map(metadata);
   switch (name) {
     case 'research/index.json':
-      return json(all);
+      return json(all.map((m, i) => {
+        const resultCount = resultsOf(papers[i]).length;
+        return { ...m, resultCount, resultsUrl: resultCount ? m.url + '#contributions' : undefined };
+      }));
+    case 'research/results.json':
+      return json(papers.map(p => ({ id: p.id, doi: p.doi, title: p.original, results: resultIndex(p) })));
     case 'research/identifiers.json':
       return json(
         Object.fromEntries(
@@ -150,6 +157,7 @@ export const GET: APIRoute = async ({ params }) => {
         '',
         '- [Bibliography](' + origin + '/papers/)',
         '- [Catalogue with abstracts and full-text links](' + origin + '/research/index.json)',
+        '- [Editorial results index with source pages and permalinks](' + origin + '/research/results.json)',
         '- [DOI lookup, including related versions](' + origin + '/research/identifiers.json)',
         '- [Authors](' + origin + '/research/authors.json)',
         '- [Topics](' + origin + '/research/topics.json)',

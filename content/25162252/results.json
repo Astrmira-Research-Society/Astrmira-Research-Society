@@ -1,0 +1,43 @@
+[
+  {
+    "id": "the-sharp-halfspace-coefficient",
+    "title": "The sharp halfspace coefficient",
+    "statement": "For D ≥ 4 the worst strong 1/R-net size is asymptotic to bR log R with b = ⌊D/2⌋ − 1, uniformly in dimension. The leading coefficients start at 1, 1, 2, 2 in dimensions four through seven.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "unit-balls-through-a-common-point",
+    "title": "Unit balls through a common point",
+    "statement": "The same leading term holds for balls in dimension D − 1 even at unit radius with the origin in every ball. Plane axis-parallel ellipses tangent to both axes achieve the coefficient one.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-full-threshold-profile",
+    "title": "The full threshold profile",
+    "statement": "For N sites, threshold r and R = N/r tending to infinity, the largest minimum net has size asymptotic to N(1 − exp(−b log R/r)). The error is uniform in dimension and integer threshold.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "fixing-the-sample-before-the-threshold",
+    "title": "Fixing the sample before the threshold",
+    "statement": "One sample works for all integer thresholds with r/(b log R) in a prescribed compact positive interval. At a limiting ratio c the required fraction tends to 1 − exp(−1/c).",
+    "page": 15,
+    "source": "Critical window"
+  },
+  {
+    "id": "coordinate-precision-for-the-halfspace-lower-bound",
+    "title": "Coordinate precision for the halfspace lower bound",
+    "statement": "At any fixed relative accuracy the construction can use integer sites and halfspace coefficients with logarithmic bit length. It also accommodates a strict heavy-range threshold.",
+    "page": 16
+  },
+  {
+    "id": "the-number-of-sites-one-can-omit",
+    "title": "The number of sites one can omit",
+    "statement": "For b = 1 and fixed r ≥ 2, the guaranteed number of omitted sites has order N^(1−1/(r−1)). The finite bounds also track how the constants grow with r.",
+    "page": 17,
+    "source": "Eq. 28"
+  }
+]

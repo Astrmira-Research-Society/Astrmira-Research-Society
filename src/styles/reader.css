@@ -122,6 +122,13 @@
 .reader .secondary-tools {
   gap: 3px;
 }
+.reader #show-results {
+  padding-inline: 8px;
+  color: var(--blue);
+}
+@media (max-width: 1100px) {
+  .reader #show-results span { display: none; }
+}
 .reader :is(.utilities, .comp-bar, .drawer-head) button,
 #retrace {
   min-width: 39px;
@@ -1302,10 +1309,11 @@
   .reader .utilities > button,
   #retrace,
   #overview {
-    width: min(12.5vw - 2.5px, 46px);
+    width: min(calc((100vw - 20px) / 9), 46px);
     min-width: 0;
     min-height: 44px;
   }
+  .reader #show-results { padding-inline: 0; }
   .reader .chapter-toggle .icon {
     width: 19px;
     height: 19px;

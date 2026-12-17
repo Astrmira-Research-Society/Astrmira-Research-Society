@@ -1,0 +1,29 @@
+[
+  {
+    "id": "the-corrected-latin-rectangle-conjecture",
+    "title": "The corrected Latin rectangle conjecture",
+    "statement": "For height k and width mk with m,k ≥ 2, the disjoint-block forbidden board uniquely maximises next-row choices up to equivalence except at 2 × 6 and 3 × 9. The paper completes the McKay–Wanless correction by treating three and four blocks.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "stability-from-missing-four-cycles",
+    "title": "Stability from missing four-cycles",
+    "statement": "For three blocks and height k ≥ 5, relative extension loss at most ε forces every nonblock board to have a four-cycle deficit below 2000 k²(k−1)² ε.",
+    "page": 1
+  },
+  {
+    "id": "scaling-the-four-block-loss",
+    "title": "Scaling the four-block loss",
+    "statement": "The comparison of matching-root moments can be rescaled by the actual square deficit. This gives a quantitative loss for four blocks beyond the strict extremal comparison.",
+    "page": 5,
+    "source": "Part I"
+  },
+  {
+    "id": "closing-the-signed-three-block-comparison",
+    "title": "Closing the signed three-block comparison",
+    "statement": "The computer-assisted argument uses positive quadrature for heights 5–20, a signed integral estimate for 21–459 and a uniform comparison from 460 onwards. The certificate check covers closed intervals between evaluation points.",
+    "page": 11,
+    "source": "Part II, §§4–6"
+  }
+]

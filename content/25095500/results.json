@@ -1,0 +1,51 @@
+[
+  {
+    "id": "classifying-two-real-bilinear-constraints",
+    "title": "Classifying two real bilinear constraints",
+    "statement": "The paper determines which product-projector cones cut out by two bilinear orthogonality conditions have a finite semidefinite lift. A pencil with no rank-one member and normal rank at least three is obstructed when both dimensions are at least three.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "small-dimensions-and-a-rank-one-pencil-member",
+    "title": "Small dimensions and a rank-one pencil member",
+    "statement": "A factor of dimension at most two permits any finite number of pairings. With larger factors and a nonzero rank-one pencil member fgᵀ, the liftable shapes are 3 × 3 and, up to transpose, 3 × 4 when the independent member restricted to g⊥ has rank one.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "singular-rank-two-pencils",
+    "title": "Singular rank-two pencils",
+    "statement": "Up to transpose, a single right L₂ block allows shapes 3 × 3 and 4 × 3. The balanced pair of left and right L₁ blocks allows only 3 × 3, and two right L₁ blocks allow none in the table’s regime.",
+    "page": 2,
+    "source": "Table 1"
+  },
+  {
+    "id": "a-regular-conjugate-block",
+    "title": "A regular conjugate block",
+    "statement": "For the regular conjugate 2 × 2 block in the rank-two classification, liftability extends through ambient size four on both sides. The construction uses exposed common-radical branches.",
+    "page": 2,
+    "source": "Table 1"
+  },
+  {
+    "id": "normalised-square-pencils-in-dimension-four-and-above",
+    "title": "Normalised square pencils in dimension four and above",
+    "statement": "For every real square matrix D of size at least four, the cone K(I,D) has no finite semidefinite lift. The proof isolates a forbidden three-dimensional compression on an exposed face.",
+    "page": 8,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "rational-decision-without-canonical-reduction",
+    "title": "Rational decision without canonical reduction",
+    "statement": "Rank tests at five parameter values, minor polynomials and active dimensions decide liftability for independent rational matrices without computing a Kronecker decomposition.",
+    "page": 11,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "rational-trace-descent",
+    "title": "Rational trace descent",
+    "statement": "If the cone from an independent rational pair admits a finite real lift, it also has a finite lift with rational linear matrix inequalities and a rational projection map.",
+    "page": 11,
+    "source": "Theorem 5.2"
+  }
+]

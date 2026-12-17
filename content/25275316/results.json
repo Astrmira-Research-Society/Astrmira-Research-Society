@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sharp-independence-for-joint-halfspace-decisions",
+    "title": "Sharp independence for joint halfspace decisions",
+    "statement": "With k-wise independent input rows the worst total variation distance for d additive threshold signs has order min(1, d/√k). Arbitrary vector contributions, atoms and equality outcomes are allowed without moment assumptions.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "multiscale-transfer-without-independent-levels",
+    "title": "Multiscale transfer without independent levels",
+    "statement": "Under the transfer hypotheses the ternary sign laws differ by O(d/√K) in total variation. The argument permits dependent levels and dependence between the base and the refinement terms.",
+    "page": 3,
+    "source": "Proposition 2.1"
+  },
+  {
+    "id": "a-matching-parity-construction",
+    "title": "A matching parity construction",
+    "statement": "Conditioning k + 1 fair bits on even parity preserves k-wise independence. Parallel cuts of their sum attain the lower bound in its joint dependence on d and k.",
+    "page": 7,
+    "source": "§6"
+  },
+  {
+    "id": "weighted-edge-sums-on-high-girth-graphs",
+    "title": "Weighted edge sums on high-girth graphs",
+    "statement": "Replacing independent edge signs by products of fair vertex signs changes the weighted sum’s distribution function by O(1/√g) on a graph of girth g, without any largest-weight bound. Forests give exact agreement.",
+    "page": 7,
+    "source": "§6"
+  },
+  {
+    "id": "sharp-degree-for-sandwiching-approximations",
+    "title": "Sharp degree for sandwiching approximations",
+    "statement": "On finite alphabets the joint error bound gives matching worst-case row-degree requirements of order d²/ε² for pointwise upper and lower approximations with small mean gap.",
+    "page": 8,
+    "source": "Corollary 7.1"
+  },
+  {
+    "id": "raw-access-and-adaptive-threshold-trees",
+    "title": "Raw access and adaptive threshold trees",
+    "statement": "Reading q < k distinct raw rows before choosing d tests leaves error of order min(1,d/√(k−q)). For depth-r binary threshold trees the worst transcript error instead has order min(1,2ʳ/√k).",
+    "page": 8,
+    "source": "Corollary 8.1"
+  }
+]

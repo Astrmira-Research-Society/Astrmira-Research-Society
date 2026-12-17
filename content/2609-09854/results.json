@@ -1,0 +1,97 @@
+[
+  {
+    "id": "rotation-can-improve-correlation-and-harm-decisions",
+    "title": "Rotation can improve correlation and harm decisions",
+    "statement": "For two-bit Cohere codes an orthogonal rotation raised distance rank correlation from 0.75 to 0.91 while increasing nearest-neighbour comparison flips by 51%.",
+    "page": 1
+  },
+  {
+    "id": "a-distribution-free-comparison-bound",
+    "title": "A distribution-free comparison bound",
+    "statement": "For every positive threshold the flip probability is bounded by the chance of a sufficiently small exact margin plus the chance of a sufficiently large opposing error. The decomposition allows dependence between the two terms.",
+    "page": 5,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-replay-identity-for-graph-pruning",
+    "title": "A replay identity for graph pruning",
+    "statement": "With identical candidate order, distinct labels, budget and tie rule, a first discrepancy in selection actions occurs exactly when the final neighbour lists differ in the replay setting.",
+    "page": 9,
+    "source": "Theorem 5"
+  },
+  {
+    "id": "gaussian-sign-covariance",
+    "title": "Gaussian sign covariance",
+    "statement": "For jointly Gaussian coordinates, the covariance of the sign score with a linear score is a weighted sum of covariance entries. The weight for each signed coordinate depends on its standard deviation and its mean in standard-deviation units.",
+    "page": 11,
+    "source": "Theorem 8"
+  },
+  {
+    "id": "a-rare-spike-obstruction",
+    "title": "A rare-spike obstruction",
+    "statement": "Isotropy, norm concentration and asymptotically Gaussian fixed-dimensional marginals can coexist with a fourth cumulant of order at least D². These marginal checks alone do not justify a light-tail estimate.",
+    "page": 14,
+    "source": "Theorem 10"
+  },
+  {
+    "id": "certificates-from-independent-evaluation-blocks",
+    "title": "Certificates from independent evaluation blocks",
+    "statement": "After fitting the decision rule and tie handling on an independent split, the held-out block construction bounds error among accepted decisions. A companion certificate targets failures directly.",
+    "page": 16,
+    "source": "Theorem 11"
+  },
+  {
+    "id": "different-errors-dominate-ranking-and-pruning",
+    "title": "Different errors dominate ranking and pruning",
+    "statement": "On independent pools the two-term diagnostic reached Spearman correlations of 0.955 for ranking and 0.983 for pruning. Large errors alone tracked ranking well, while close calls tracked pruning.",
+    "page": 21,
+    "source": "Table 6"
+  },
+  {
+    "id": "from-comparison-flips-to-whole-list-failures",
+    "title": "From comparison flips to whole-list failures",
+    "statement": "All 960 replayed calls agreed with the action identity. Individual flip rates of 1.92–13.06% coexisted with action disagreement in 99.4–100% of calls.",
+    "page": 22,
+    "source": "Table 7"
+  },
+  {
+    "id": "separating-graph-construction-from-navigation",
+    "title": "Separating graph construction from navigation",
+    "statement": "On Cohere at width 128, rotation lowered native recall from 95.69% to 88.70%. Full-precision navigation also lost recall on the rotated graph, exposing a construction effect.",
+    "page": 25
+  },
+  {
+    "id": "an-entry-point-with-no-escape",
+    "title": "An entry point with no escape",
+    "statement": "On Wolt, one entry reached a closed set of copies of two nearly collinear vectors. Rebuilding only entry edges restored native recall to 88.02% and 85.23% in the two orientations.",
+    "page": 26
+  },
+  {
+    "id": "which-coordinates-benefit-from-a-magnitude-bit",
+    "title": "Which coordinates benefit from a magnitude bit",
+    "statement": "As the Cohere intervention flattened coordinate scales, the rank-correlation gain from a second bit fell from 0.036 under the strongest amplification to 0.022 under flattening. Both codes improved in absolute correlation.",
+    "page": 40,
+    "source": "Appendix H, Table 14"
+  },
+  {
+    "id": "pruning-bounds-can-saturate",
+    "title": "Pruning bounds can saturate",
+    "statement": "For two-bit RobustPrune on Cohere, MiniLM and GIST, the blocker sum reached one or more in at least 89% of measured cases on each dataset. Its correlation with fixed-order edge loss ranged from 0.69 to 0.81.",
+    "page": 46,
+    "source": "Table 24"
+  },
+  {
+    "id": "the-acceptance-cost-of-a-tighter-decision-rule",
+    "title": "The acceptance cost of a tighter decision rule",
+    "statement": "At 512 certification blocks the direct failure certificate accepted 87.8% of ranking decisions with a measured failure rate of 1.34%. The variance-adaptive mechanism accepted 61.2% with 0.26% failures. These are averages over 24 configurations.",
+    "page": 49,
+    "source": "Table 28"
+  },
+  {
+    "id": "a-variance-bound-audit",
+    "title": "A variance-bound audit",
+    "statement": "Over 28 dataset, coordinate and decision configurations the Efron–Stein bound was 1.21 to 2.04 times the measured variance with median 1.67.",
+    "page": 50,
+    "source": "Table 30"
+  }
+]

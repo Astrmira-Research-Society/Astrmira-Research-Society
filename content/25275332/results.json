@@ -1,0 +1,35 @@
+[
+  {
+    "id": "when-resetting-on-an-interval-helps",
+    "title": "When resetting on an interval helps",
+    "statement": "For the specified regular diffusion with one absorbing and one reflecting endpoint, return to the starting point at a Poisson rate has a unique optimum. It is positive exactly when the unreset hitting time’s coefficient of variation exceeds one.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "prescribing-all-positive-optimal-reset-rates",
+    "title": "Prescribing all positive optimal reset rates",
+    "statement": "A smooth Y-shaped diffusion with one target, one reset point and no vertex holding can realise any nonempty finite set of positive global minimisers and any common positive mean.",
+    "page": 1,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "a-switch-while-zero-remains-locally-optimal",
+    "title": "A switch while zero remains locally optimal",
+    "statement": "In the smooth family, the optimal set changes from zero alone to coexistence and then to the prescribed positive rates alone, even though the coefficient of variation stays below one.",
+    "page": 2,
+    "source": "Theorem 1.2 (cont.)"
+  },
+  {
+    "id": "the-smallest-chain-at-coexistence",
+    "title": "The smallest chain at coexistence",
+    "statement": "A finite chain with zero and k prescribed positive rates simultaneously optimal needs at least 2k + 3 states. A reversible tree construction attains the bound for every specified common mean.",
+    "page": 6
+  },
+  {
+    "id": "restoring-exact-optima-after-smoothing",
+    "title": "Restoring exact optima after smoothing",
+    "statement": "The construction removes vertex masses, controls large rates uniformly and retunes the well depths and locations to keep the prescribed optima exactly.",
+    "page": 8
+  }
+]

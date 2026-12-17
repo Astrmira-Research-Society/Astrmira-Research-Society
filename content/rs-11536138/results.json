@@ -1,0 +1,119 @@
+[
+  {
+    "id": "teacher-information-outside-the-fitting-support",
+    "title": "Teacher information outside the fitting support",
+    "statement": "Changing only teacher responses for tokens unseen in 2,048 fitting queries leaves the source features, cross-validation and fitted coefficients fixed while changing retrieval quality.",
+    "page": 2
+  },
+  {
+    "id": "source-reconstruction-and-target-relevance",
+    "title": "Source reconstruction and target relevance",
+    "statement": "Against source-selected challengers from a 30-configuration search, the full teacher table gained 0.05165, 0.01334 and 0.08793 nDCG@10 on ArguAna, NFCorpus and Android respectively. Revealing more exact rows can also lower relevance along a fixed order.",
+    "page": 2
+  },
+  {
+    "id": "when-more-exact-token-rows-lower-retrieval-quality",
+    "title": "When more exact token rows lower retrieval quality",
+    "statement": "On NFCorpus, one fixed random acquisition order peaked at 0.305889 nDCG with 16,384 extra responses and fell to 0.304053 at full coverage. Downstream relevance can fall even as individual reconstruction errors vanish.",
+    "page": 8,
+    "source": "§3.3"
+  },
+  {
+    "id": "a-readout-prior-invisible-to-the-fitting-set",
+    "title": "A readout prior invisible to the fitting set",
+    "statement": "Adding the part of the original readout orthogonal to the span of 128 fitting queries preserved source predictions to numerical precision. Held-out teacher top-ten overlap rose from 0.1340 to 0.2322.",
+    "page": 9,
+    "source": "§4"
+  },
+  {
+    "id": "prior-centring-at-larger-support",
+    "title": "Prior centring at larger support",
+    "statement": "With 2,048 fitting queries, prior-centred and zero-centred ridge chose the same penalty and had similar source overlap. Prior centring reduced ArguAna nDCG by 0.06482.",
+    "page": 10,
+    "source": "§4"
+  },
+  {
+    "id": "a-fixed-index-comparison",
+    "title": "A fixed-index comparison",
+    "statement": "With a fixed document index, the six-layer dense full-query readout scored 0.5954 on ArguAna and 0.3565 on NFCorpus. The six-layer token table with source ridge gave 0.5082 and 0.3041.",
+    "page": 11,
+    "source": "Table 3"
+  },
+  {
+    "id": "the-support-size-reverses-the-training-comparison",
+    "title": "The support size reverses the training comparison",
+    "statement": "With 128 queries, full-corpus KL training trailed candidate-only training on teacher overlap. With 2,048 queries the full objective led by 0.08522.",
+    "page": 25,
+    "source": "Appendix B, Table S1"
+  },
+  {
+    "id": "where-the-distributional-gain-occurs",
+    "title": "Where the distributional gain occurs",
+    "statement": "At 2,048 queries, the complement of the candidate set accounted for 81% of the held-out KL reduction. The candidate sets contained a median of 11.32% of the teacher probability mass.",
+    "page": 26,
+    "source": "Appendix B.5"
+  },
+  {
+    "id": "calibration-with-exactly-the-same-top-ten",
+    "title": "Calibration with exactly the same top ten",
+    "statement": "Unit normalisation cut the natural ArguAna ridge model’s teacher KL from 1.887867 to 1.134610. The ordered top ten, nDCG and recall stayed identical on every query.",
+    "page": 32,
+    "source": "Appendix C, Table S6"
+  },
+  {
+    "id": "what-token-level-tangent-information-adds",
+    "title": "What token-level tangent information adds",
+    "statement": "At depth two on ArguAna, the tangent correction reached 0.44168 nDCG against 0.42730 for the original ridge readout under a common residual target.",
+    "page": 41,
+    "source": "Table S10"
+  },
+  {
+    "id": "transfer-to-graded-relevance",
+    "title": "Transfer to graded relevance",
+    "statement": "On NFCorpus the tangent correction gained 0.00301 nDCG over the uncorrected model. The reported interval from −0.00088 to 0.00681 includes zero.",
+    "page": 41,
+    "source": "Appendix D.2"
+  },
+  {
+    "id": "offline-depth-and-joint-online-computation",
+    "title": "Offline depth and joint online computation",
+    "statement": "Deepening the offline token table from two layers to six added 0.12414 and 0.03398 nDCG on ArguAna and NFCorpus. With six layers and source ridge in both arms, joint query processing added another 0.07660 and 0.04840 respectively.",
+    "page": 46,
+    "source": "Appendix E.2"
+  },
+  {
+    "id": "when-adaptive-continuation-pays",
+    "title": "When adaptive continuation pays",
+    "statement": "A source-based gate beat the six-action static envelope by 0.01217 nDCG on ArguAna and lost 0.00877 on NFCorpus. Expanding the static menu removed the clear ArguAna advantage.",
+    "page": 57,
+    "source": "Table S15"
+  },
+  {
+    "id": "candidate-access-under-a-fixed-reranker",
+    "title": "Candidate access under a fixed reranker",
+    "statement": "Keeping the cross-encoder and shared-pair logits fixed, replacing the table’s top 20 with the deep model’s candidates raised NFCorpus nDCG from 0.32934 to 0.35583.",
+    "page": 62,
+    "source": "Appendix G.1"
+  },
+  {
+    "id": "a-lexical-alternative-for-the-static-endpoint",
+    "title": "A lexical alternative for the static endpoint",
+    "statement": "Reciprocal rank fusion of BM25 and the token table gained 0.03234 nDCG on NFCorpus over the table alone. Adding BM25 to the deep model left the mean slightly lower in that run.",
+    "page": 62,
+    "source": "Appendix G.1"
+  },
+  {
+    "id": "reconstructing-the-android-intervention",
+    "title": "Reconstructing the Android intervention",
+    "statement": "A new common-ridge run on C4 increased Android nDCG by 0.06147 with a family-adjusted interval of 0.04864 to 0.07539. The appendix separates that reconstruction from historical artefacts that could not be recovered.",
+    "page": 73,
+    "source": "Appendix M"
+  },
+  {
+    "id": "completing-unseen-token-rows",
+    "title": "Completing unseen token rows",
+    "statement": "With the same fitted head, the source-only completion scored 0.45658 on ArguAna and 0.29071 on NFCorpus. Supplying all 25,967 additional teacher rows raised these scores to 0.50823 and 0.30405.",
+    "page": 77,
+    "source": "Table N2, pp. 77–78"
+  }
+]

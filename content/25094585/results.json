@@ -1,0 +1,85 @@
+[
+  {
+    "id": "shared-boundaries-cancel",
+    "title": "Shared boundaries cancel",
+    "statement": "With independent face intervals, equally oriented boundary segments disappear from a candidate–competitor difference. Their overlap can be determined from endpoint order without enumerating flux scenarios.",
+    "page": 4
+  },
+  {
+    "id": "one-certificate-for-every-rectangle",
+    "title": "One certificate for every rectangle",
+    "statement": "O(n) competitors simultaneously certify the regrets of all grid rectangles. Linear size is necessary even for unit radii, and the corresponding box bound in dimension d has order n^(d−1).",
+    "page": 6,
+    "source": "Theorem 5"
+  },
+  {
+    "id": "the-dimension-cost-of-box-certificates",
+    "title": "The dimension cost of box certificates",
+    "statement": "For fixed d ≥ 2, a priority response certificate for any nonempty family of boxes needs at most order n^(d−1) boxes. Even a value-only certificate can require that order on an unmasked grid.",
+    "page": 7,
+    "source": "Theorem 8"
+  },
+  {
+    "id": "minimax-regret-at-distance-product-cost",
+    "title": "Minimax regret at distance-product cost",
+    "statement": "Under the stated regularity assumption, a constant number of min-plus matrix products plus O(n² log⁴(n + 1)) work suffice. Ordinary products give cubic time with quadratic space, including forbidden cells.",
+    "page": 9,
+    "source": "Theorem 13"
+  },
+  {
+    "id": "streaming-the-complete-regret-map",
+    "title": "Streaming the complete regret map",
+    "statement": "Constant-time membership tests suffice to emit all regrets and first worst competitors in any prescribed enumeration order in O(n⁴) time and O(n²) extra space. The same pass finds the minimax solution.",
+    "page": 11,
+    "source": "Theorem 17"
+  },
+  {
+    "id": "a-constant-time-regret-index",
+    "title": "A constant-time regret index",
+    "statement": "Quadratic word space suffices for constant-time individual regret queries and is optimal in the polynomial-integer word model. The full map streams in quartic time and quadratic space.",
+    "page": 12,
+    "source": "Theorem 19"
+  },
+  {
+    "id": "a-separate-reduction-for-interval-cell-weights",
+    "title": "A separate reduction for interval cell weights",
+    "statement": "In dimension d, a unit-radius cell-interval instance on a grid two cells wider encodes signed maximum subarray. The value or a minimiser paired with a worst competitor recovers the answer.",
+    "page": 13,
+    "source": "§6"
+  },
+  {
+    "id": "why-the-shape-matters",
+    "title": "Why the shape matters",
+    "statement": "An orthogonal polygon family using at most eight vertices per shape needs every member in a value certificate. Each member has its own unique worst competitor.",
+    "page": 21,
+    "source": "Appendix B, Proposition 23"
+  },
+  {
+    "id": "a-universal-pair-for-approximate-regret",
+    "title": "A universal pair for approximate regret",
+    "statement": "For finite families scored by incidence vectors, two competitors suffice simultaneously to recover between one half and all of every candidate’s regret.",
+    "page": 21,
+    "source": "Appendix B, Proposition 24"
+  },
+  {
+    "id": "subcubic-equivalence-with-shortest-paths",
+    "title": "Subcubic equivalence with shortest paths",
+    "statement": "The minimax value, a minimising rectangle and a linear certificate are each equivalent to all-pairs shortest paths under subcubic reductions. Hardness for the value already holds with a single uncertain face.",
+    "page": 22,
+    "source": "Appendix C"
+  },
+  {
+    "id": "the-cost-of-membership-only-access",
+    "title": "The cost of membership-only access",
+    "statement": "For general families specified by membership queries the full-map method uses order n⁴ queries, matching the worst-case query requirement.",
+    "page": 24,
+    "source": "Appendix D"
+  },
+  {
+    "id": "explicit-lists-of-candidates-and-competitors",
+    "title": "Explicit lists of candidates and competitors",
+    "statement": "For lists of combined length m the method returns every candidate’s value and first maximising competitor in O(n² + m log(m + 2)) time and O(n² + m) space.",
+    "page": 25,
+    "source": "Appendix D, Proposition 29"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "the-alon-peres-birthday-bound",
+    "title": "The Alon–Peres birthday bound",
+    "statement": "On every simple n-vertex graph of minimum degree at least three, starting with any directed edge, the probability of no repetition after k nonbacktracking steps is at most exp(−ck²/n) once k ≥ C(log n)³, for absolute constants.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "expected-time-to-the-first-repeat",
+    "title": "Expected time to the first repeat",
+    "statement": "Summing the uniform tail gives an O(√n) bound on the expected first repetition time. Previously known examples show this order is optimal.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-sharp-regular-exponent",
+    "title": "The sharp regular exponent",
+    "statement": "For loopless d-regular multigraphs with d ≥ 3 and distinguishable edge copies, the worst-case survival exponent has leading coefficient (d−2)/(2d) on the k²/n scale when log n = o(k) and k = o(n).",
+    "page": 6,
+    "source": "Part II"
+  },
+  {
+    "id": "sharpness-on-simple-bipartite-graphs",
+    "title": "Sharpness on simple bipartite graphs",
+    "statement": "At even orders with d = o(n), simple bipartite graphs attain the regular exponent up to a vanishing coefficient error in the same walk-length regime.",
+    "page": 8,
+    "source": "Part II"
+  }
+]

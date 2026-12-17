@@ -1,0 +1,116 @@
+---
+import Icon from './Icon.astro';
+import { resultIndex } from '../data/results';
+import type { Paper } from '../data/research';
+import type { Language } from '../data/site';
+import ui from '../i18n/reader.json';
+
+interface Props { paper: Paper; lang?: Language; reader?: boolean }
+const { paper, lang = 'en', reader = false } = Astro.props;
+const rows = resultIndex(paper);
+const groups = rows.filter((r, i) => r.group && r.group !== rows[i - 1]?.group);
+const number = (i: number) => String(i).padStart(2, '0');
+// Preserve the plain-text notation in exports and typeset the powers in HTML.
+const powers = /(\^(?:\((?:[^()]|\((?:[^()]|\([^()]*\))*\))*\)|⌈[^⌉]+⌉|⌊[^⌋]+⌋|O\([^)]*\)))/;
+const exponent = (s: string) => s.startsWith('^(') ? s.slice(2, -1) : s.slice(1);
+---
+{rows.length > 0 &&
+  <details id="contributions" class="contributions" open={!reader && !groups.length}>
+    <summary>
+      <span role="heading" aria-level="2">{ui[lang].contributions}</span>
+      <span class="count">{number(rows.length)}</span>
+      <Icon name="chevron"/>
+    </summary>
+    <div class="result-body" dir="ltr" lang="en">
+      <div class="credit">Editorial index by Astrmira Research Society</div>
+      {groups.length > 0 &&
+        <nav aria-label="Result groups">
+          {groups.map(r => <a href={'#result-' + r.id}>{r.group}</a>)}
+        </nav>
+      }
+      <ol role="list">
+        {rows.map((r, i) =>
+          <li id={'result-' + r.id} data-evidence={r.page}>
+            {r.group && r.group !== rows[i - 1]?.group && <div class="division">{r.group}</div>}
+            <div class="finding">
+              <span class="ordinal" aria-hidden="true">{number(i+1)}</span>
+              <div>
+                <h3><a class="permalink" href={reader || !paper.pages ? '#result-' + r.id : r.url}>{r.title}<Icon name="link"/></a></h3>
+                <p>{r.statement.split(powers).map((part, i) => i % 2 ? <sup>{exponent(part)}</sup> : part)}</p>
+                <a class="evidence" href={r.evidence}>
+                  {r.source && <span>{r.source}</span>}
+                  <span>PDF p. {r.page}</span><Icon name="diagonal"/>
+                </a>
+              </div>
+            </div>
+          </li>
+        )}
+      </ol>
+    </div>
+  </details>
+}
+<style>
+  .contributions {
+    --accent: var(--copper, var(--blue));
+    border-block: 1px solid var(--hair);
+    margin: 2em 0 1.8em;
+    scroll-margin-top: 2.5rem;
+    font: 400 clamp(18px, 1.34vw, 21px)/1.56 var(--serif);
+    color: var(--ink);
+    container-type: inline-size;
+  }
+  .reading .contributions { font-size: .96em; }
+  .contributions summary {
+    cursor: pointer; display: flex; gap: .72em; align-items: center;
+    font: 480 1.23em/1.2 var(--serif); letter-spacing: -.015em;
+    padding-block: .86em; list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .count { color: var(--secondary); font: 460 13px var(--sans); font-variant-numeric: tabular-nums; }
+  summary :global(svg) { margin-inline-start: auto; flex: none; width: .78em; color: var(--blue); }
+  [open] > summary :global(svg) { transform: rotate(180deg); }
+  .credit { margin: -.25em 0 1.6em; color: var(--secondary); font: 440 12px/1.45 var(--sans); }
+  nav { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(240px,100%),1fr)); margin: 1.2em 0; gap: .7em 2em; }
+  .contributions nav a { font: 450 14px/1.45 var(--sans); color: var(--blue); text-decoration: none; }
+  .contributions ol { margin: 0; padding: 0; list-style: none; }
+  .contributions li {
+    margin: 0; border-top: 1px solid var(--hair); scroll-margin-top: 2rem;
+    overflow-wrap: anywhere; position: relative;
+  }
+  .division { padding-top: 1.4em; font: 540 14px/1.5 var(--sans); color: var(--blue); }
+  .finding { display: grid; grid-template-columns: 2.65em minmax(0,1fr); padding-block: 1.25em 1em; }
+  .ordinal { font: italic 1em/1.44 var(--serif); font-variant-numeric: tabular-nums; color: var(--accent); }
+  .contributions .finding h3 {
+    font: 485 1.16em/1.23 var(--serif); margin: 0;
+    text-wrap: pretty; letter-spacing: -.016em;
+  }
+  .contributions .finding .permalink { color: inherit; text-decoration: none; }
+  .permalink :global(svg) { color: var(--blue); margin-left: .38em; width: .67em; height: .67em; display: inline; opacity: .48; }
+  .contributions .finding p { color: var(--secondary); margin: .48em 0 .35em; font: inherit; line-height: 1.52; hyphens: none; }
+  .finding sup { font-size: .73em; line-height: 0; }
+  .contributions .evidence {
+    display: inline-flex; align-items: center; gap: .55em; font: 480 13px/1.5 var(--sans);
+    min-height: 32px; color: var(--blue); font-variant-numeric: tabular-nums;
+  }
+  .evidence span + span::before { content: '·'; margin-inline-end: .55em; }
+  .evidence :global(svg) { width: 14px; height: 14px; flex: none; }
+  .contributions .finding .permalink:is(:hover,:focus-visible), li:target .finding h3 { color: var(--blue); }
+  li:target .ordinal, .permalink:is(:hover,:focus-visible) :global(svg) { opacity: 1; }
+  .contributions .evidence:hover, .contributions nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+  @container (max-width: 480px) {
+    .finding { grid-template-columns: 1.85em minmax(0,1fr); }
+    .ordinal { font-size: .89em; }
+    .contributions .finding h3 { font-size: 1.07em; }
+    .contributions .finding p { font-size: .95em; }
+    .contributions .evidence { font-size: 12px; gap: .36em; }
+  }
+  @container (max-width: 340px) {
+    .contributions summary { font-size: 1.05em; gap: .5em; }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    summary :global(svg) { transition: transform .2s; }
+    [open] .result-body { animation: leaf-in .24s ease-out; }
+    @keyframes leaf-in { from { opacity: 0; translate: 0 4px; } }
+  }
+  @media print { .contributions { display:none; } }
+</style>

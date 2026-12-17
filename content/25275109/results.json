@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dissipation-hidden-from-every-shorter-observation",
+    "title": "Dissipation hidden from every shorter observation",
+    "statement": "For each L ≥ 3 a reversible binary record agrees with a symmetric telegraph at every choice of fewer than L times. At any fixed positive spacing its L-frame law forces positive entropy production in every compatible finite Markov model.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-cost-of-rejecting-equilibrium",
+    "title": "The cost of rejecting equilibrium",
+    "statement": "For the constructed family, a test at spacing h solving h = 1 − exp(−2h), approximately 0.796812, achieves the optimal replication order. The lower bound even permits choosing later schedules from completed records.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "the-minimum-hidden-state-count",
+    "title": "The minimum hidden-state count",
+    "statement": "Agreement with the telegraph at all smaller orders followed by any discrepancy at L times requires at least 2L − 2 states. A chain with positive off-diagonal rates attains this count.",
+    "page": 3,
+    "source": "§3"
+  },
+  {
+    "id": "a-reflection-statistic-for-a-composite-null",
+    "title": "A reflection statistic for a composite null",
+    "statement": "Weighting changes of sign accounts for their rarity at short gaps. The resulting reflection witness tests the entire equilibrium class using one equally spaced table.",
+    "page": 3,
+    "source": "§4"
+  },
+  {
+    "id": "a-quantitative-floor-from-a-single-table",
+    "title": "A quantitative floor from a single table",
+    "statement": "A reflection contrast in the constructed L-frame law gives an explicit positive entropy-rate bound. Only the table at one spacing is needed, independently of any bound on the size or rates of the hidden chain.",
+    "page": 4,
+    "source": "Proposition 4.2"
+  },
+  {
+    "id": "a-six-state-four-frame-example",
+    "title": "A six-state four-frame example",
+    "statement": "At L = 4 the six-state sensor preserves all three-time laws but changes the four-sign product expectation by −(εh exp(−h))³ at spacing h.",
+    "page": 5,
+    "source": "§6"
+  }
+]

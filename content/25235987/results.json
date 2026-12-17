@@ -1,0 +1,30 @@
+[
+  {
+    "id": "quantitative-passage-from-tori-to-euclidean-space",
+    "title": "Quantitative passage from tori to Euclidean space",
+    "statement": "The sharp periodic Bernstein–Nikolskii constant converges to the Euclidean one with error O(1/a) for 0 < p < q ≤ ∞, as the period parameter a grows through real values.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "the-equal-exponent-case",
+    "title": "The equal-exponent case",
+    "statement": "For p = q < ∞ the periodic constant never exceeds the Euclidean one. The upper bound on the deficit is O(log(a)/a) for p ≥ 1 and O(a^(−1/(2−p))) for p below one.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "concentration-around-a-derivative-maximum",
+    "title": "Concentration around a derivative maximum",
+    "statement": "For p < q the input mass outside radius R around a maximiser of the output is controlled by the deficit plus 1/R. Translated near-extremisers have subsequences converging strongly to a Euclidean extremiser.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "when-complex-inputs-improve-the-constant",
+    "title": "When complex inputs improve the constant",
+    "statement": "A common phase making the operator coefficients real gives equal real and complex constants. Without such a phase, for 1 ≤ p < ∞ complex inputs give a strict gain at q = ∞ and sufficiently large finite q, also on sufficiently large tori.",
+    "page": 15,
+    "source": "Propositions 7.1–7.2"
+  }
+]

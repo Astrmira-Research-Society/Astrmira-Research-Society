@@ -1,0 +1,44 @@
+[
+  {
+    "id": "the-spectral-frontier-at-a-single-frequency",
+    "title": "The spectral frontier at a single frequency",
+    "statement": "For an instantaneous signal bounded in absolute value by one on a stationary jump chain with even states, the supremum of ωS(ω)/2 at fixed s = σ/ω is 1/2 + 4s/π². This fixes the intercept in Goel’s conjecture.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "fixing-the-centred-variance",
+    "title": "Fixing the centred variance",
+    "statement": "At mean zero and specified variance 0 < V ≤ 1, the sharp frontier is V/2 + 4s/π². No finite chain attains it at positive cost.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-deficit-for-a-finite-state-space",
+    "title": "The deficit for a finite state space",
+    "statement": "For fixed positive s, restricting the chain to N states costs (9/4)^(1/3) s N^(−2/3) to leading order. For s = o(N), minimisation over the active mass describes the crossover when it reaches one.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "the-high-dissipation-limit",
+    "title": "The high-dissipation limit",
+    "statement": "For s growing with N, including s comparable to or larger than N, the peak is asymptotic to (4N/π³) tanh(πs/N).",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "approaching-the-frontier-at-exact-cost",
+    "title": "Approaching the frontier at exact cost",
+    "statement": "A weakly connected circulating ring and reversible two-state background preserve the specified cost and variance while their spectral value approaches the upper bound.",
+    "page": 6,
+    "source": "Part I, §4"
+  },
+  {
+    "id": "beyond-finite-jump-chains",
+    "title": "Beyond finite jump chains",
+    "statement": "The spectral inequality extends to stationary Markov processes with strongly continuous L² semigroup and the stated short-time reversal entropy bound, using an Abel upper limit when necessary.",
+    "page": 7,
+    "source": "Part I, §5"
+  }
+]

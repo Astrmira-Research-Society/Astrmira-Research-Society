@@ -1,0 +1,65 @@
+[
+  {
+    "id": "projective-multidegrees-with-repeated-poles",
+    "title": "Projective multidegrees with repeated poles",
+    "statement": "For total pole order p, d distinct poles and positive integer s the multidegree generating polynomial is (1 + z)^(p−d)(1 + sz)^(d−1). Only the total order and number of distinct poles enter.",
+    "page": 5,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "exact-length-of-the-contact-intersection",
+    "title": "Exact length of the contact intersection",
+    "statement": "For an exterior Hermite-unisolvent subspace of dimension r and a unit residue, the projective contact section avoids the non-unit boundary. Its scheme length is the coefficient of degree r−1 in (1 + z)^(p−d)(1 + 2z)^(d−1).",
+    "page": 8,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "algebraic-degree-beyond-generic-data",
+    "title": "Algebraic degree beyond generic data",
+    "statement": "For rational moment data on a compact rational interval, the largest admissible projective multidegree bounds the optimum’s algebraic degree across exterior-pole multiplicity partitions, including boundary cases.",
+    "page": 9,
+    "source": "Theorem 4.1"
+  },
+  {
+    "id": "three-simple-poles-and-one-mean",
+    "title": "Three simple poles and one mean",
+    "statement": "The global quartic bound can be attained with prescribed mean 1/2 and a unique optimising measure on two interior nodes.",
+    "page": 11,
+    "source": "Proposition 4.2"
+  },
+  {
+    "id": "real-attainment-under-a-contact-pattern",
+    "title": "Real attainment under a contact pattern",
+    "statement": "Under the strict moment and contact hypotheses, rational numerators attaining the exact degree for that contact pattern are dense in the specified real region.",
+    "page": 12,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "faces-of-the-joint-readout-body",
+    "title": "Exposed faces of the joint readout body",
+    "statement": "For interior old moments through degree n, the p-dimensional body has largest proper exposed face dimension max(0, ⌊(p − n)/2⌋). Boundary readouts have unique representing measures and interior ones have infinitely many.",
+    "page": 15,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "rational-optima-can-force-irrational-weights",
+    "title": "Rational optima can force irrational weights",
+    "statement": "For uniform moments through degree four and a single exterior pole, both endpoints of the rational readout interval have unique three-point Gauss–Radau measures with irrational interior nodes and weights.",
+    "page": 17,
+    "source": "Proposition 6.2"
+  },
+  {
+    "id": "gram-compression-with-confluent-poles",
+    "title": "Gram compression with confluent poles",
+    "statement": "Hermite interpolation and the polynomial Chinese remainder decomposition reduce the Gram representation to at most three blocks of size at most p, with atom bounds for the joint data.",
+    "page": 18,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "marginal-atom-counts-can-be-misleading",
+    "title": "Marginal atom counts can be misleading",
+    "statement": "Two exterior-pole readings on the unit interval each admit a one-atom realisation separately. Their joint values require two atoms.",
+    "page": 20,
+    "source": "Proposition 7.2"
+  }
+]

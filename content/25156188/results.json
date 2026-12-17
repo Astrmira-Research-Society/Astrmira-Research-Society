@@ -1,0 +1,58 @@
+[
+  {
+    "id": "the-extremal-transverse-field-hamiltonian",
+    "title": "The extremal transverse-field Hamiltonian",
+    "statement": "With separate upper bounds on absolute bonds and lower bounds on absolute transverse fields, the smallest spectral gap is attained at the ferromagnetic bond bounds, zero longitudinal field and minimal transverse fields.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-finite-imaginary-time-comparison",
+    "title": "A finite imaginary-time comparison",
+    "statement": "The comparison extends to products of positive imaginary-time evolutions with separate bounds at each step, controlling projective contraction and subleading spectral quantities.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "signed-influence-in-arbitrary-fields",
+    "title": "Signed influence in arbitrary fields",
+    "statement": "The zero-field reference ferromagnet bounds absolute covariances of the signed model even in arbitrary real fields. It also controls the magnetisation difference under opposed field perturbations.",
+    "page": 3,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "a-bound-after-common-pinning",
+    "title": "A bound after common pinning",
+    "statement": "After any common conditioning on other spins, switching one spin changes another spin’s positive probability by at most their correlation in the unconditioned reference ferromagnet.",
+    "page": 5,
+    "source": "Corollary 2.2"
+  },
+  {
+    "id": "strict-monotonicity-on-connected-support",
+    "title": "Strict monotonicity on connected support",
+    "statement": "For the connected reference model with positive transverse fields, stronger positive bonds strictly decrease the gap and increasing any transverse field strictly increases it. Equality forces saturation of the magnitude bounds.",
+    "page": 9,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "all-two-site-minimisers",
+    "title": "All two-site minimisers",
+    "statement": "On a single positive edge with positive transverse lower bounds, every minimiser has zero longitudinal fields and saturates all three magnitude constraints. The gap is the difference of the two square roots in (6.1).",
+    "page": 11,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "separating-the-first-odd-and-even-excitations",
+    "title": "Separating the first odd and even excitations",
+    "statement": "On connected positive-bond support of size at least two the first excitation is simple and odd. The even gap strictly exceeds twice the full gap. For disconnected support equality occurs exactly when two or more components tie for the smallest gap.",
+    "page": 12,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "parity-in-a-product-of-evolutions",
+    "title": "Parity in a product of evolutions",
+    "statement": "Under the positivity hypotheses the second eigenvalue in modulus and second singular value are simple and arise in the odd block, extending the parity result to finite products.",
+    "page": 16,
+    "source": "Theorem 8.1"
+  }
+]

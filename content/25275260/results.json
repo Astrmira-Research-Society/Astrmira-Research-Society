@@ -1,0 +1,35 @@
+[
+  {
+    "id": "classifying-perfect-b-sets",
+    "title": "Classifying perfect B₅ sets",
+    "statement": "A perfect B₅ set in a finite abelian group exists exactly at sizes one, two and three. Equivalently, the difference of the third and second discrete simplices tiles by a lattice in positive ranks one and two only.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "effective-finiteness-at-every-odd-order",
+    "title": "Effective finiteness at every odd order",
+    "statement": "For each r ≥ 2 an algorithm bounds the possible sizes of perfect B sets of order 2r − 1. Finite checking then makes the set of possible cardinalities computable from r.",
+    "page": 1,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "repeated-letters-constrain-quotient-images",
+    "title": "Repeated letters constrain quotient images",
+    "statement": "Counting multiplied shifts on both sides of a fibre forces a common repeated letter for a nonzero image. This bounds the image order for large alphabets and supplies the effective cutoff.",
+    "page": 3,
+    "source": "§3"
+  },
+  {
+    "id": "the-last-eight-candidate-sizes",
+    "title": "The last eight candidate sizes",
+    "statement": "A character calculation in the elementary three-quotient and an integer sieve leave eight cases at order five. Prime-quotient tests exclude each one.",
+    "page": 7
+  },
+  {
+    "id": "explicit-examples-at-every-admissible-size",
+    "title": "Explicit examples at every admissible size",
+    "statement": "The singleton in the trivial group, the pair {0,1} modulo six and the triple {(0,0),(0,1),(1,2)} in ℤ/3 × ℤ/9 realise all three cardinalities.",
+    "page": 8
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "no-adaptive-advantage-at-a-finite-budget",
+    "title": "No adaptive advantage at a finite budget",
+    "statement": "For the uncapped decay model, the minimax uncertainty with sequential choice of observation times equals that of an optimally fixed schedule at every finite budget.",
+    "page": 7,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "when-the-entire-design-is-geometric",
+    "title": "When the entire design is geometric",
+    "statement": "Under the threshold inequality (23), the optimal survival coordinates form a geometric progression with common ratio k^(1/(n+1)). The schedule has no additive prefix.",
+    "page": 8,
+    "source": "Corollary 3.2"
+  },
+  {
+    "id": "time-varying-hazards-with-plateaus",
+    "title": "Time-varying hazards with plateaus",
+    "statement": "The survival-coordinate design extends to known nonnegative integrable loss with zero-loss intervals and rectangular observation errors. Equal hazard increments can correspond to unequal clock intervals.",
+    "page": 9,
+    "source": "Theorem 3.3"
+  },
+  {
+    "id": "small-convex-design-problems",
+    "title": "Small convex design problems",
+    "statement": "The fixed-error problem reduces to a strictly convex one-dimensional optimisation. Joint-error design admits a two-dimensional convex reduction, with limiting schedules covering strict timing boundaries.",
+    "page": 11,
+    "source": "§3.2"
+  },
+  {
+    "id": "a-compact-convex-class-with-an-adaptive-gain",
+    "title": "A compact convex class with an adaptive gain",
+    "statement": "On the monotone pyramid example the optimal fixed diameter is two and the adaptive diameter is one without noise. Convexity and monotonicity alone therefore do not explain equality in the decay model.",
+    "page": 15,
+    "source": "Proposition 5.1"
+  },
+  {
+    "id": "gluing-smooth-paths-at-a-crossing",
+    "title": "Gluing smooth paths at a crossing",
+    "statement": "Closure under maxima on the compact convex smooth class forces derivative matching at crossings. The theorem relates this rigidity to an intrinsic flow description for absolutely continuous paths.",
+    "page": 17,
+    "source": "Theorem 5.2"
+  },
+  {
+    "id": "approximate-closure-and-stability",
+    "title": "Approximate closure and stability",
+    "statement": "Quantitative max closure gives additive control of the envelope. A multilobe construction and a balanced-core condition distinguish that control from stability of the adaptive ratio.",
+    "page": 18,
+    "source": "Theorem 5.3"
+  },
+  {
+    "id": "noise-only-at-the-terminal-endpoint",
+    "title": "Noise only at the terminal endpoint",
+    "statement": "With exact interior readings and a noisy terminal value, adaptive and fixed policies have the same infimal diameter in three regimes. A terminal zero-loss plateau can turn an unattained infimum into an attained fixed design.",
+    "page": 31,
+    "source": "Appendix F, Theorem F.1"
+  }
+]
