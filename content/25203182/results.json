@@ -38,6 +38,7 @@
     "id": "which-points-control-the-covering-count",
     "title": "Which points control the covering count",
     "statement": "A countable union of packing-dimension-zero pieces accounts for asymptotically all covering numbers. The remainder can still determine the packing dimension.",
-    "page": 17
+    "page": 17,
+    "source": "§7"
   }
 ]

@@ -3,19 +3,22 @@
     "id": "snapshot-equality-can-hide-intent",
     "title": "Snapshot equality can hide intent",
     "statement": "Writing NULL to a field that should have been left unchanged is invisible on an already-NULL snapshot. All 16 tested configurations missed that distinction on the chosen state.",
-    "page": 1
+    "page": 1,
+    "source": "§1"
   },
   {
     "id": "what-a-correctness-oracle-can-observe",
     "title": "What a correctness oracle can observe",
     "statement": "An oracle consists of an execution observation and a comparison rule. If a legal and an illegal execution share the observation, every rule on that observation misclassifies at least one of them.",
-    "page": 2
+    "page": 2,
+    "source": "Proposition 2.1"
   },
   {
     "id": "legal-answers-that-change-with-thread-count",
     "title": "Legal answers that change with thread count",
     "statement": "On DuckDB with 100 million ClickBench rows, seven of 43 queries changed legal result bags between one and eight threads. Six split ties at LIMIT and one omitted ordering.",
-    "page": 5
+    "page": 5,
+    "source": "§4.1"
   },
   {
     "id": "a-tolerance-that-hides-an-integer-error",
@@ -35,12 +38,14 @@
     "id": "recovering-intent-in-the-same-transaction",
     "title": "Recovering intent in the same transaction",
     "statement": "An UPDATE OF trigger in SQLite distinguished explicit writes of NULL from untouched columns in matched keep/clear cases whose final stored values were identical.",
-    "page": 9
+    "page": 9,
+    "source": "§5"
   },
   {
     "id": "spreadsheet-type-disagreements",
     "title": "Type disagreement in spreadsheet comparisons",
     "statement": "Of 44,695 cells with a type mismatch, 42,042 came from one workbook using TEXTAFTER. The audit traced the discrepancy to formula support in the comparison environment.",
-    "page": 10
+    "page": 10,
+    "source": "§6.4"
   }
 ]

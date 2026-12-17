@@ -31,7 +31,8 @@
     "id": "coordinate-precision-for-the-halfspace-lower-bound",
     "title": "Coordinate precision for the halfspace lower bound",
     "statement": "At any fixed relative accuracy the construction can use integer sites and halfspace coefficients with logarithmic bit length. It also accommodates a strict heavy-range threshold.",
-    "page": 16
+    "page": 16,
+    "source": "Theorem 10"
   },
   {
     "id": "the-number-of-sites-one-can-omit",

@@ -31,7 +31,8 @@
     "id": "rounding-a-shared-edge-only-once",
     "title": "Rounding a shared edge only once",
     "statement": "One draw sequence rounds the undirected variables for both endpoints. Local repair of missed halfspace traces controls the additional cost in the upper bound.",
-    "page": 6
+    "page": 6,
+    "source": "§2.2"
   },
   {
     "id": "distinct-distances-preserve-single-source-hardness",

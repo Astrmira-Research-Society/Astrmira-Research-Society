@@ -3,7 +3,8 @@
     "id": "rotation-can-improve-correlation-and-harm-decisions",
     "title": "Rotation can improve correlation and harm decisions",
     "statement": "For two-bit Cohere codes an orthogonal rotation raised distance rank correlation from 0.75 to 0.91 while increasing nearest-neighbour comparison flips by 51%.",
-    "page": 1
+    "page": 1,
+    "source": "Abstract"
   },
   {
     "id": "a-distribution-free-comparison-bound",
@@ -58,13 +59,15 @@
     "id": "separating-graph-construction-from-navigation",
     "title": "Separating graph construction from navigation",
     "statement": "On Cohere at width 128, rotation lowered native recall from 95.69% to 88.70%. Full-precision navigation also lost recall on the rotated graph, exposing a construction effect.",
-    "page": 25
+    "page": 25,
+    "source": "§8.8"
   },
   {
     "id": "an-entry-point-with-no-escape",
     "title": "An entry point with no escape",
     "statement": "On Wolt, one entry reached a closed set of copies of two nearly collinear vectors. Rebuilding only entry edges restored native recall to 88.02% and 85.23% in the two orientations.",
-    "page": 26
+    "page": 26,
+    "source": "§8.8"
   },
   {
     "id": "which-coordinates-benefit-from-a-magnitude-bit",

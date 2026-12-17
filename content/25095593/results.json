@@ -38,7 +38,8 @@
     "id": "why-two-lines-and-odd-cycles-can-still-fail",
     "title": "Why two lines and odd cycles can still fail",
     "statement": "In the K₆ construction the uniform vector 2/3 satisfies the exact capped two-line relaxation and every odd-cycle cut at budget four. The true optimum requires five slots.",
-    "page": 8
+    "page": 8,
+    "source": "Theorem 4.2"
   },
   {
     "id": "compatible-slopes-make-multiple-lines-tractable",

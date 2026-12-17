@@ -3,7 +3,8 @@
     "id": "optical-trap-calibration-under-two-observation-models",
     "title": "Optical-trap calibration under two observation models",
     "statement": "The prespecified instantaneous single-drive analysis gave a 99% lower bound of eight. A retrospective multitone analysis allowing independent poles and symmetric response of one-sample half-width still required four odd directions in the recording model.",
-    "page": 1
+    "page": 1,
+    "source": "Abstract"
   },
   {
     "id": "counting-hidden-velocities-from-one-record",

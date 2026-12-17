@@ -38,6 +38,7 @@
     "id": "separating-static-choice-bias",
     "title": "Separating static choice bias",
     "statement": "Five-fold bias correction at Q600 reduced option KL from 4.1468 to 1.1811 and raised teacher agreement from 33.88% to 57.51%. A substantial item-dependent shift remained.",
-    "page": 15
+    "page": 15,
+    "source": "Table 8"
   }
 ]

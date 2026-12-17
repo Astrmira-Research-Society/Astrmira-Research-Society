@@ -3,13 +3,15 @@
     "id": "an-observation-volume-surrogate",
     "title": "An observation-volume surrogate",
     "statement": "A concave log-lift uses the retained observation-volume information to dominate the edge reciprocal minoriser without another linear solve.",
-    "page": 7
+    "page": 7,
+    "source": "Theorem 2.3"
   },
   {
     "id": "boundary-lock-out-in-separated-updates",
     "title": "Boundary lock-out in separated updates",
     "statement": "A separated minoriser can permanently exclude activation of a parameter initially at zero even when the coupled precision design permits a profitable move.",
-    "page": 11
+    "page": 11,
+    "source": "§3.1"
   },
   {
     "id": "identical-hessians-can-reverse-finite-decisions",
@@ -22,13 +24,15 @@
     "id": "exact-compression-and-the-rank-barrier",
     "title": "Exact compression and the rank barrier",
     "statement": "Grouping normalised affine denominators gives K sufficient classes. Over an open positive-definite noise family, every fixed linear readout needs rank at least K even if the decoder is nonlinear.",
-    "page": 14
+    "page": 14,
+    "source": "Theorem 3.3"
   },
   {
     "id": "third-order-accuracy-over-a-large-action-range",
     "title": "Third-order accuracy over a large action range",
     "statement": "Under factor-two scalar remainder control, matching the surrogate through third order can still recover only order 1/T of optimal gain as the relative precision range T increases.",
-    "page": 15
+    "page": 15,
+    "source": "Theorem 4.1"
   },
   {
     "id": "a-loss-in-actual-gaussian-evidence",
@@ -41,7 +45,8 @@
     "id": "two-statistics-per-slope-cell",
     "title": "Two statistics per slope cell",
     "statement": "An endpoint minoriser controls additive loss by a sum of squared relative cell widths weighted by cell mass. The bound remains finite along unbounded action rays under the stated partition conditions.",
-    "page": 18
+    "page": 18,
+    "source": "Theorem 4.3"
   },
   {
     "id": "certified-gains-beyond-separated-optimisation",
@@ -61,7 +66,8 @@
     "id": "training-gain-and-spatial-prediction",
     "title": "Training gain and spatial prediction",
     "statement": "Fitting 57,284 independent edge weights on California Housing gained about 4,684 training nats in 16 steps. Predictive log-RMSE on 5,072 held-out block groups rose from 0.2866820 to 0.2981619.",
-    "page": 27
+    "page": 27,
+    "source": "§6.2"
   },
   {
     "id": "two-paths-to-the-same-training-gain",

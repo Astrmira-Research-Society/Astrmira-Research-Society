@@ -3,13 +3,15 @@
     "id": "teacher-information-outside-the-fitting-support",
     "title": "Teacher information outside the fitting support",
     "statement": "Changing only teacher responses for tokens unseen in 2,048 fitting queries leaves the source features, cross-validation and fitted coefficients fixed while changing retrieval quality.",
-    "page": 2
+    "page": 2,
+    "source": "Abstract"
   },
   {
     "id": "source-reconstruction-and-target-relevance",
     "title": "Source reconstruction and target relevance",
     "statement": "Against source-selected challengers from a 30-configuration search, the full teacher table gained 0.05165, 0.01334 and 0.08793 nDCG@10 on ArguAna, NFCorpus and Android respectively. Revealing more exact rows can also lower relevance along a fixed order.",
-    "page": 2
+    "page": 2,
+    "source": "Abstract"
   },
   {
     "id": "when-more-exact-token-rows-lower-retrieval-quality",

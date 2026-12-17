@@ -10,7 +10,8 @@
     "id": "window-observations-and-attainable-totals",
     "title": "Window observations and attainable totals",
     "statement": "An endpoint model gives a finite compatible-pair programme. With noiseless observations, connectivity after including terminal information determines uniform identification of cell masses.",
-    "page": 17
+    "page": 18,
+    "source": "Theorems 5.1 and 5.4, pp. 18–20"
   },
   {
     "id": "observing-the-whole-horizon-can-leave-ambiguity",

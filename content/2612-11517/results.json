@@ -3,7 +3,8 @@
     "id": "a-shared-identity-across-four-storage-models",
     "title": "A shared identity across four storage models",
     "statement": "TriviumDB uses one NodeId, write-ahead log and checkpoint boundary for vectors, sparse text, documents and graph edges. A shared runtime reserves memory for maintenance across embedded stores.",
-    "page": 1
+    "page": 1,
+    "source": "Abstract"
   },
   {
     "id": "api-and-query-language-throughput",
@@ -29,19 +30,22 @@
   {
     "id": "isolation-between-co-located-stores",
     "title": "Isolation between co-located stores",
-    "statement": "Across 50 mounted agent stores, the shared runtime reduced private memory per agent by a factor of 6.2 in the reported comparison.",
-    "page": 10
+    "statement": "Across 50 co-located agent stores with 2,000 vectors of dimension 768 each, DuckDB with VSS used 6.2 times as much private memory per agent as TriviumDB in the isolated-process comparison.",
+    "page": 10,
+    "source": "Fig. 7"
   },
   {
     "id": "what-the-recovery-tests-establish",
     "title": "What the recovery tests establish",
     "statement": "No torn cross-modal state appeared in 120 ext4 writer-termination trials. The experiment exercises process crashes and leaves power-loss behaviour untested.",
-    "page": 11
+    "page": 10,
+    "source": "Table 4"
   },
   {
     "id": "graph-expansion-on-longmemeval-s",
     "title": "Graph expansion on LongMemEval-S",
     "statement": "Expanded edges recovered 65 of 72 targets, compared with 50 for M4 and 62 for the recency baseline. The difference from recency was statistically unresolved.",
-    "page": 11
+    "page": 11,
+    "source": "§6.6"
   }
 ]

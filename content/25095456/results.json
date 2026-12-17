@@ -3,7 +3,8 @@
     "id": "three-erased-bytes-and-the-first-unique-layout",
     "title": "Three erased bytes and the first unique layout",
     "statement": "With known offsets, decoded complement and length, and a trusted Adler-32 trailer, the smallest span permitting universal recovery of three missing bytes is 256. Four or more erased bytes never admit a universally unique layout.",
-    "page": 3
+    "page": 3,
+    "source": "Theorem 2.1"
   },
   {
     "id": "counting-ambiguous-fibres",
@@ -16,26 +17,29 @@
     "id": "exact-saturation-thresholds",
     "title": "Exact saturation thresholds",
     "statement": "Arithmetic-progression offsets first cover all syndrome pairs at length 258. Arbitrary distinct offset residues require 259 to guarantee coverage.",
-    "page": 6
+    "page": 6,
+    "source": "Theorems 3.2 and 3.4"
   },
   {
     "id": "punctured-layouts",
     "title": "Punctured layouts",
-    "statement": "Exactly 2,228 of the 33,670 two-omission layouts saturate all syndrome pairs. The paper also classifies single omissions.",
+    "statement": "Exactly 2,228 of the 33,670 two-omission layouts over 260 consecutive slots cover every syndrome pair. The preceding theorem counts 18 saturating one-omission layouts out of 259.",
     "page": 8,
-    "source": "Theorem 3.5"
+    "source": "Theorems 3.4–3.5"
   },
   {
     "id": "recovery-of-one-nominated-byte",
     "title": "Recovery of one nominated byte",
     "statement": "The minimax worst-case list is 224 at 31 erasures, 240 at 32 and 255 at 33. It reaches all 256 byte values from 34 onwards.",
-    "page": 9
+    "page": 9,
+    "source": "Theorem 4.1 (cont.)"
   },
   {
     "id": "joint-saturation-for-designated-coordinates",
     "title": "Joint saturation for designated coordinates",
     "statement": "The joint list analysis determines saturation thresholds up to 126 designated coordinates, including m*(33) = 47, m*(70) = 77 and m*(126) = 130.",
-    "page": 11
+    "page": 11,
+    "source": "Theorem 5.1"
   },
   {
     "id": "repeated-offset-residues",

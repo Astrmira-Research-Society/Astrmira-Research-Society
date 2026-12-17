@@ -10,7 +10,8 @@
     "id": "stability-from-missing-four-cycles",
     "title": "Stability from missing four-cycles",
     "statement": "For three blocks and height k ≥ 5, relative extension loss at most ε forces every nonblock board to have a four-cycle deficit below 2000 k²(k−1)² ε.",
-    "page": 1
+    "page": 1,
+    "source": "From a defect to an extension loss"
   },
   {
     "id": "scaling-the-four-block-loss",

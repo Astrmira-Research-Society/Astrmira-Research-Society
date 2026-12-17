@@ -19,7 +19,9 @@ export const resultsOf = (p: Paper) => files['../../content/' + p.id + '/results
 export function resultIndex(p: Paper) {
   const entries = resultsOf(p);
   const base = origin + workPath(p);
-  const pdf = p.pages ? base + 'paper.pdf' : p.versions.find(v => v.doi === p.doi)?.url.replace('/abs/', '/pdf/');
+  const pdf = p.pages ? base + 'paper.pdf' : p.versions
+    .find(v => v.doi === p.doi && v.url.startsWith('https://arxiv.org/abs/'))
+    ?.url.replace('/abs/', '/pdf/');
   const ids = new Set<string>();
   let group: string | undefined;
   return entries.map(r => {
@@ -31,6 +33,7 @@ export function resultIndex(p: Paper) {
     if (r.group) group = r.group;
     return {
       ...r, group,
+      kind: 'editorial',
       url: base + '#result-' + r.id,
       evidence: pdf + '#page=' + r.page,
     };

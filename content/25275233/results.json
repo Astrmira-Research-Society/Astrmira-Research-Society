@@ -38,6 +38,7 @@
     "id": "when-the-number-of-turns-is-proportional-to-length",
     "title": "When the number of turns is proportional to length",
     "statement": "If k/n tends to λ > 0, the weighted guarantee tends to the minimum of 1/s + (s−1)λ/2 over positive integers s, in both weight models.",
-    "page": 12
+    "page": 12,
+    "source": "§12"
   }
 ]

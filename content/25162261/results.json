@@ -31,7 +31,8 @@
     "id": "counting-ratios-instead-of-bounding-their-span",
     "title": "Counting ratios instead of bounding their span",
     "statement": "With at most s axis ratios and unrestricted span, the worst dual size is Θ(R min(s, log R)). A geometric progression of ratios suffices for the lower order.",
-    "page": 11
+    "page": 11,
+    "source": "Corollary 9"
   },
   {
     "id": "strong-nets-for-cubic-subgraphs",

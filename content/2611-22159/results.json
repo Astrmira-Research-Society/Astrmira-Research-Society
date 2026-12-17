@@ -3,7 +3,8 @@
     "id": "separating-radial-and-angular-precision",
     "title": "Separating radial and angular precision",
     "statement": "Pelorus retains radial and conformal quantities in FP32, codes direction with two bits per coordinate and reserves full-vector FP64 evaluation for reranking in hyperbolic space.",
-    "page": 1
+    "page": 1,
+    "source": "Abstract"
   },
   {
     "id": "why-equal-depth-matters-for-comparison-errors",

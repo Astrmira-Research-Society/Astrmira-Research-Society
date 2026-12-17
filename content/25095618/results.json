@@ -10,7 +10,8 @@
     "id": "capturing-transaction-endpoints",
     "title": "Capturing transaction endpoints",
     "statement": "Folding edits within a commit preserves endpoint evidence, whereas concatenating changesets across commits can erase intermediate changes. A preupdate-hook adapter covers nullable keys omitted by SQLite Session.",
-    "page": 4
+    "page": 4,
+    "source": "Theorem 2.2"
   },
   {
     "id": "compaction-with-logical-history-leases",

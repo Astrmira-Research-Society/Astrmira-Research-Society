@@ -10,7 +10,8 @@
     "id": "a-limit-of-the-convex-digit-construction",
     "title": "A limit of the convex digit construction",
     "statement": "For 119x + y = 85z + 35w the optimised initial-interval singleton lift reaches only exponent 1/2. The five digits 0, 1, 2, 4 and 15 modulo 23 with role-dependent potentials exceed that rate.",
-    "page": 2
+    "page": 2,
+    "source": "Table 1"
   },
   {
     "id": "reducing-coefficient-divisibility-to-finite-lists",

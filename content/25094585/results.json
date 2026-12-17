@@ -3,7 +3,8 @@
     "id": "shared-boundaries-cancel",
     "title": "Shared boundaries cancel",
     "statement": "With independent face intervals, equally oriented boundary segments disappear from a candidate–competitor difference. Their overlap can be determined from endpoint order without enumerating flux scenarios.",
-    "page": 4
+    "page": 4,
+    "source": "Eq. (3)"
   },
   {
     "id": "one-certificate-for-every-rectangle",

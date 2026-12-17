@@ -73,7 +73,8 @@
     "id": "hardness-of-choosing-the-quotient",
     "title": "Hardness of choosing the quotient",
     "statement": "Optimising an exact mode quotient is strongly NP-complete already with three blocks under the paper’s partition constraints.",
-    "page": 14
+    "page": 14,
+    "source": "Theorem 3.12"
   },
   {
     "id": "an-additive-certificate-for-approximate-quotients",

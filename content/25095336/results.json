@@ -17,7 +17,8 @@
     "id": "measured-cost-of-a-hybrid-handoff",
     "title": "Measured cost of a hybrid handoff",
     "statement": "Across 8,192 replay positions the hybrid and permanent banks certified the same 7,946 predictions. The hybrid used 14,028 kernel calls against 40,704 and retained 16 rather than 48 payload bytes.",
-    "page": 12
+    "page": 12,
+    "source": "Fig. 1"
   },
   {
     "id": "an-eight-frame-hmm-mos-replay",

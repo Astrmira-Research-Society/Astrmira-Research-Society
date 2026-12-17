@@ -24,12 +24,14 @@
     "id": "the-smallest-chain-at-coexistence",
     "title": "The smallest chain at coexistence",
     "statement": "A finite chain with zero and k prescribed positive rates simultaneously optimal needs at least 2k + 3 states. A reversible tree construction attains the bound for every specified common mean.",
-    "page": 6
+    "page": 6,
+    "source": "Corollary 4.1"
   },
   {
     "id": "restoring-exact-optima-after-smoothing",
     "title": "Restoring exact optima after smoothing",
     "statement": "The construction removes vertex masses, controls large rates uniformly and retunes the well depths and locations to keep the prescribed optima exactly.",
-    "page": 8
+    "page": 8,
+    "source": "§6"
   }
 ]

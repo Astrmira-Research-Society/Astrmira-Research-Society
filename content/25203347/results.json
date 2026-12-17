@@ -3,7 +3,8 @@
     "id": "exact-and-approximate-equilibrium-need-different-dimensions",
     "title": "Exact and approximate equilibrium need different dimensions",
     "statement": "For N equally spaced fractional-trap positions with calibrated velocity variance, exact equilibrium needs N/2 + O(1) odd coordinates. Limiting the optimal full-path direction guess to success 1/2 + 1/N requires order (log N)².",
-    "page": 1
+    "page": 1,
+    "source": "Abstract"
   },
   {
     "id": "observation-error-and-reversal-error-enter-differently",

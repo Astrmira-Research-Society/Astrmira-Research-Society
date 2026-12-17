@@ -24,12 +24,14 @@
     "id": "the-last-eight-candidate-sizes",
     "title": "The last eight candidate sizes",
     "statement": "A character calculation in the elementary three-quotient and an integer sieve leave eight cases at order five. Prime-quotient tests exclude each one.",
-    "page": 7
+    "page": 7,
+    "source": "§6.4"
   },
   {
     "id": "explicit-examples-at-every-admissible-size",
     "title": "Explicit examples at every admissible size",
     "statement": "The singleton in the trivial group, the pair {0,1} modulo six and the triple {(0,0),(0,1),(1,2)} in ℤ/3 × ℤ/9 realise all three cardinalities.",
-    "page": 8
+    "page": 8,
+    "source": "§6.5"
   }
 ]
