@@ -198,10 +198,18 @@
     "topic": "motion"
   },
   "2612-11517": {
-    "topic": "systems"
+    "topic": "systems",
+    "cover": [
+      "TriviumDB 智能体的",
+      "嵌入式多模存储"
+    ]
   },
   "2611-22159": {
-    "topic": "systems"
+    "topic": "systems",
+    "cover": [
+      "Pelorus 双曲向量",
+      "搜索的图索引"
+    ]
   },
   "rs-11536138": {
     "topic": "quant"
@@ -213,7 +221,11 @@
     "topic": "quant"
   },
   "2609-09854": {
-    "topic": "quant"
+    "topic": "quant",
+    "cover": [
+      "低比特量化何时",
+      "保留向量检索决策"
+    ]
   },
   "25297734": {
     "topic": "logic",

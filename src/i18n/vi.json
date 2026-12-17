@@ -39,6 +39,7 @@
     "fallback": "Đã chọn địa chỉ. Vui lòng sao chép thủ công."
   },
   "members": {
+    "independent": "Nhà nghiên cứu độc lập",
     "note": "Chỉ những thành viên muốn công khai thông tin mới có tên ở đây.",
     "website": "Trang cá nhân",
     "projects": "Dự án hiện tại",
@@ -82,11 +83,6 @@
     "invitation": "Chúng tôi chào đón các nhà nghiên cứu thuộc mọi lĩnh vực và hoàn cảnh.",
     "body": "Nếu muốn tham gia, bạn hãy viết cho chúng tôi về mối quan tâm, công việc hiện tại hoặc một câu hỏi muốn thảo luận cùng đồng nghiệp. Bạn có thể gửi kèm liên kết đến hồ sơ học thuật hoặc công trình muốn chia sẻ.",
     "reply": "Chúng tôi đọc kỹ từng thư và trả lời qua email."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Nhà nghiên cứu độc lập"
-    }
   },
   "titles": {
     "25156159": "Giới hạn cho nghiệm Lee–Yang từ độ cảm từ",

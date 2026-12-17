@@ -39,6 +39,7 @@
     "fallback": "Alamat dipilih. Silakan salin secara manual."
   },
   "members": {
+    "independent": "Peneliti independen",
     "note": "Hanya anggota yang bersedia ditampilkan di sini.",
     "website": "Situs pribadi",
     "projects": "Proyek berjalan",
@@ -82,11 +83,6 @@
     "invitation": "Kami menyambut peneliti dari segala bidang dan latar belakang.",
     "body": "Untuk bergabung, kirim surel kepada kami. Ceritakan minat, pekerjaan saat ini, atau pertanyaan yang ingin Anda bahas dengan rekan lain. Anda juga boleh menyertakan tautan ke profil akademik atau karya yang ingin dibagikan.",
     "reply": "Kami membaca setiap pesan dengan saksama dan membalas melalui surel."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Peneliti independen"
-    }
   },
   "titles": {
     "25156159": "Batas suseptibilitas untuk nol Lee–Yang",

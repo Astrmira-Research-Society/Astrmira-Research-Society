@@ -39,6 +39,7 @@
     "fallback": "Adresse markiert. Bitte von Hand kopieren."
   },
   "members": {
+    "independent": "Unabhängiger Forscher",
     "note": "Die Aufnahme ins Verzeichnis erfolgt auf eigenen Wunsch.",
     "website": "Webseite",
     "projects": "Laufende Projekte",
@@ -82,11 +83,6 @@
     "invitation": "Wir begrüßen Forschende aller Fachrichtungen und mit unterschiedlichen Werdegängen.",
     "body": "Wenn Sie mitmachen möchten, schreiben Sie uns kurz, was Sie interessiert, woran Sie gerade arbeiten oder welche Fragen Sie gern diskutieren würden. Links zu Ihrer wissenschaftlichen Webseite oder zu eigenen Arbeiten sind willkommen.",
     "reply": "Wir lesen jede Nachricht sorgfältig und antworten per E-Mail."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Unabhängiger Forscher"
-    }
   },
   "titles": {
     "25156159": "Schranken für Lee–Yang-Nullstellen aus der Suszeptibilität",

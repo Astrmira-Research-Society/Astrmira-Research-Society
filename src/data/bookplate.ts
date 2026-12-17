@@ -17,7 +17,8 @@ export function memberMotif(member: Member): Motif {
 // Two counter-rotating arms trace the engraving. Shorten alternate tips so
 // that a pair of lobes is the repeating unit. SVG rotates it around the seal.
 export function engraving({ points, depth, twist }: Motif, line: number) {
-  const winding = points < 12 ? 3 : 5;
+  // A single winding yields six open loops. Higher windings interlace the tips.
+  const winding = points === 6 ? 1 : points < 12 ? 3 : 5;
   const radius = 34 - 10 * line;
   const point = (t: number) => {
     const a = winding * t;

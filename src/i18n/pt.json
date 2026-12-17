@@ -39,6 +39,7 @@
     "fallback": "Endereço selecionado. Copie-o manualmente."
   },
   "members": {
+    "independent": "Pesquisador independente",
     "note": "Só aparecem aqui os membros que solicitaram a inclusão.",
     "website": "Site pessoal",
     "projects": "Projetos em andamento",
@@ -82,11 +83,6 @@
     "invitation": "Recebemos pesquisadores de todas as áreas e trajetórias.",
     "body": "Para participar, escreva para nós. Conte um pouco sobre seus interesses, seu trabalho atual ou uma questão que gostaria de discutir com colegas. Se quiser, inclua um link para seu perfil acadêmico ou para algum trabalho que deseje compartilhar.",
     "reply": "Lemos cada mensagem com atenção e respondemos por e-mail."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Pesquisador independente"
-    }
   },
   "titles": {
     "25156159": "Suscetibilidade e limites ótimos para os zeros de Lee–Yang",

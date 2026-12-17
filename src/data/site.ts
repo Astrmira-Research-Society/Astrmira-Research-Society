@@ -68,10 +68,12 @@ export const paperTitle = (lang: Language, paper: Paper) =>
   text(lang).titles?.[paper.id] ?? paper.original;
 
 export function profileText(lang: Language, member: Member) {
-  const profile = text(lang).profiles?.[member.slug];
+  const t = text(lang);
+  const profile = t.profiles?.[member.slug];
+  const role = member.role === 'independent' ? t.members.independent : member.role && pick(lang, member.role);
   return {
     name: profile?.name ?? pick(lang, member.name),
-    role: profile?.role ?? (member.role && pick(lang, member.role)),
+    role: profile?.role ?? role,
     affiliation: profile?.affiliation ?? (member.affiliation && pick(lang, member.affiliation)),
   };
 }

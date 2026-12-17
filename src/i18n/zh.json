@@ -39,6 +39,7 @@
     "fallback": "已选中邮箱地址，请手动复制。"
   },
   "members": {
+    "independent": "独立研究者",
     "note": "仅列出选择公开个人主页的成员。",
     "website": "个人网站",
     "projects": "在研项目",

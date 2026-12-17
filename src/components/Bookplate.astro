@@ -4,6 +4,7 @@ import { engraving, memberMotif } from '../data/bookplate';
 interface Props { member: Member; size?: 'profile' | 'directory' | 'byline' }
 const { member, size = 'directory' } = Astro.props;
 const motif = memberMotif(member);
+const stars = motif.constellation;
 const small = size === 'byline';
 const full = size === 'profile';
 const count = full ? 6 : small ? 1 : 4;
@@ -37,6 +38,11 @@ const ticks = full ? 96 : 48;
     </g>
     {Array.from({length:motif.points / 2 - 1},(_,i) =>
       <use href={'#'+id} transform={'rotate('+720*(i+1)/motif.points+')'} />)}
+    {!small && stars && <g class="constellation">
+      <polyline points={stars.map(pair=>pair.join(',')).join(' ')} stroke-width={full ? 1.1 : 1.8} opacity=".72"/>
+      {stars.map(([x,y],i) => <circle cx={x} cy={y} r={full ? 2.25 : 3}
+        fill={i === Math.floor(stars.length / 2) ? 'var(--brass)' : 'currentColor'} stroke="none"/>)}
+    </g>}
   </g>
   <g class="heart">
     {full && <circle r="21" opacity=".48" />}
@@ -62,6 +68,7 @@ const ticks = full ? 96 : 48;
     .engraving-profile .dial { stroke-width: 1.8; }
   }
   @container (max-width: 85px) {
+    .constellation { display: none; }
     .engraving-directory .lattice path:not(:first-child,:last-child) { display: none; }
     .engraving-directory .lattice path { stroke-width: 4; }
     .engraving-directory .dial { stroke-width: 2.5; }

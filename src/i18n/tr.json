@@ -39,6 +39,7 @@
     "fallback": "Adres seçildi. Lütfen elle kopyalayın."
   },
   "members": {
+    "independent": "Bağımsız araştırmacı",
     "note": "Yalnızca bilgilerini paylaşmayı seçen üyeler listelenir.",
     "website": "Kişisel site",
     "projects": "Güncel projeler",
@@ -82,11 +83,6 @@
     "invitation": "Her alandan ve farklı geçmişlerden araştırmacıları bekliyoruz.",
     "body": "Katılmak isterseniz bize yazın. İlgi alanlarınızdan, güncel çalışmalarınızdan veya tartışmak istediğiniz bir sorudan söz edebilirsiniz. Dilerseniz akademik profilinize ya da bir çalışmanıza bağlantı ekleyin.",
     "reply": "Her iletiyi dikkatle okuyup e-postayla yanıtlıyoruz."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Bağımsız araştırmacı"
-    }
   },
   "titles": {
     "25156159": "Lee–Yang sıfırları için manyetik alınganlık sınırları",

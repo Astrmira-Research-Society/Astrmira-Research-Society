@@ -39,6 +39,7 @@
     "fallback": "Indirizzo selezionato. Copialo manualmente."
   },
   "members": {
+    "independent": "Ricercatore indipendente",
     "note": "Compaiono solo i soci che lo desiderano.",
     "website": "Sito personale",
     "projects": "Progetti in corso",
@@ -82,11 +83,6 @@
     "invitation": "Astrmira accoglie ricercatori di ogni disciplina e provenienza.",
     "body": "Se vuoi partecipare, scrivici. Raccontaci cosa ti interessa, a cosa stai lavorando o quale domanda vorresti discutere con altri ricercatori. Se vuoi, aggiungi un link al tuo profilo accademico o a un lavoro che desideri condividere.",
     "reply": "Leggiamo ogni messaggio con attenzione e rispondiamo per email."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Ricercatore indipendente"
-    }
   },
   "titles": {
     "25156159": "Suscettività e limiti ottimali per gli zeri di Lee–Yang",

@@ -1,5 +1,6 @@
 import records from './records.json';
 import covers from './covers.json';
+import { members } from './members';
 export const fields = ['physics', 'maths', 'cs'] as const;
 export type Field = (typeof fields)[number];
 export const topics = {
@@ -17,7 +18,10 @@ export const topics = {
 } as const;
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];
-export type Paper = (typeof records)[number] & {
+type PaperRecord = (typeof records)[number];
+type Author = PaperRecord['authors'][number] & { member?: string };
+export type Paper = Omit<PaperRecord, 'authors'> & {
+  authors: Author[];
   field: Field;
   topic: Topic;
   figure: string;
@@ -25,12 +29,18 @@ export type Paper = (typeof records)[number] & {
   cover?: string[];
 };
 
+const membersByOrcid = new Map(members.filter(m => m.orcid).map(m => [m.orcid, m.slug]));
+
 export const papers: Paper[] = records.map(record => {
   const binding = covers[record.id as keyof typeof covers];
   if (!binding || !(binding.topic in topics)) throw new Error('Missing cover for ' + record.id);
   const topic = binding.topic as Topic;
+  const authors = record.authors.map(author => {
+    const member = author.orcid && membersByOrcid.get(author.orcid);
+    return member ? { ...author, member } : author;
+  });
   return {
-    ...record, topic, field: topics[topic][0],
+    ...record, authors, topic, field: topics[topic][0],
     figure: 'figure' in binding ? binding.figure : record.id,
     cover: 'cover' in binding ? binding.cover : undefined,
   };

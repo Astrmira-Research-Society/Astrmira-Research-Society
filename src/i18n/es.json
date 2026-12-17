@@ -39,6 +39,7 @@
     "fallback": "Dirección seleccionada. Cópiala manualmente."
   },
   "members": {
+    "independent": "Investigador independiente",
     "note": "Solo figuran quienes han pedido aparecer aquí.",
     "website": "Sitio web",
     "projects": "Proyectos en curso",
@@ -82,11 +83,6 @@
     "invitation": "Astrmira acoge a investigadores de todas las disciplinas y trayectorias.",
     "body": "Si quieres unirte, escríbenos. Puedes contarnos qué te interesa, en qué trabajas o qué pregunta te gustaría discutir con colegas. Si lo deseas, añade un enlace a tu perfil académico o a algún trabajo que quieras compartir.",
     "reply": "Leemos cada mensaje con atención y respondemos por correo electrónico."
-  },
-  "profiles": {
-    "xu-cao": {
-      "role": "Investigador independiente"
-    }
   },
   "titles": {
     "25156159": "Susceptibilidad y cotas óptimas para los ceros de Lee–Yang",

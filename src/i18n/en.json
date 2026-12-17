@@ -39,6 +39,7 @@
     "fallback": "Address selected. Please copy it manually."
   },
   "members": {
+    "independent": "Independent researcher",
     "note": "Members are listed here by request.",
     "website": "Website",
     "projects": "Current projects",
