@@ -11,7 +11,7 @@ const id = 'petals-' + member.slug;
 const ticks = full ? 96 : 48;
 ---
 <svg class:list={['bookplate', 'engraving-' + size]} style={'--study: member-'+member.slug}
-  viewBox={small ? '-102 -102 204 204' : '-120 -120 240 240'}
+  viewBox={small ? '-102 -102 204 204' : '-122 -122 244 244'}
   fill="none" stroke="currentColor" aria-hidden="true">
   {!small && <g class="dial" stroke-width={full ? 1.15 : 1.9}>
     <path d="M109.58 9.59A110 110 0 1 1 91.19 -61.51" opacity=".8"/>
@@ -67,7 +67,8 @@ const ticks = full ? 96 : 48;
     .engraving-directory .dial { stroke-width: 2.5; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    .dial, .lattice, .heart { transform-origin: center; transition: transform 850ms var(--glide); }
+    /* All three layers are drawn around the SVG user-space origin. */
+    .dial, .lattice, .heart { transform-origin: 0 0; transition: transform 850ms var(--glide); }
     :global(.person-row:is(:hover,:focus-visible)) .dial, .engraving-profile:hover .dial { transform: rotate(18deg); }
     :global(.person-row:is(:hover,:focus-visible)) .lattice, .engraving-profile:hover .lattice { transform: rotate(-7deg); }
     :global(.person-row:is(:hover,:focus-visible)) .heart, .engraving-profile:hover .heart { transform: scale(1.15); }
