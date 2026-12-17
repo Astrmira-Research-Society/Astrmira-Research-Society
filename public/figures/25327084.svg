@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Completing a prescribed face to a simplex surrounding the origin</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="75" r="64" class="f" stroke-width="0.8" opacity="0.69"/>
+<circle cx="182.97" cy="63.54" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M182.97 63.54 87.43 130.09" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="179.16" cy="99.4" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M179.16 99.4 62.81 103.73" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="156.58" cy="127.52" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M156.58 127.52 56.36 68.25" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="122.38" cy="138.96" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M122.38 138.96 70.11 34.92" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="87.43" cy="130.09" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M87.43 130.09 99.7 14.31" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="62.81" cy="103.73" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M62.81 103.73 135.73 12.96" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="56.36" cy="68.25" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M56.36 68.25 166.78 31.32" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="70.11" cy="34.92" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M70.11 34.92 182.97 63.54" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="99.7" cy="14.31" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M99.7 14.31 179.16 99.4" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="135.73" cy="12.96" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M135.73 12.96 156.58 127.52" class="f" stroke-width="0.6" opacity="0.42"/>
+<circle cx="166.78" cy="31.32" r="1.85" class="f" fill="currentColor" stroke="none"/>
+<path d="M166.78 31.32 122.38 138.96" class="f" stroke-width="0.6" opacity="0.42"/>
+<path d="M114 13 52 101" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M114 13 150 130" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M114 13 192 54" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M114 13 120 75" class="f" stroke-width="0.8" opacity="0.8" stroke-dasharray="2 3"/>
+<path d="M52 101 150 130" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M52 101 192 54" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M52 101 120 75" class="f" stroke-width="0.8" opacity="0.8" stroke-dasharray="2 3"/>
+<path d="M150 130 192 54" class="i" stroke-width="1.15" opacity="0.95"/>
+<path d="M150 130 120 75" class="f" stroke-width="0.8" opacity="0.8" stroke-dasharray="2 3"/>
+<path d="M192 54 120 75" class="f" stroke-width="0.8" opacity="0.8" stroke-dasharray="2 3"/>
+<circle cx="114" cy="13" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<path d="M114 13L150 130" class="g trace" stroke-width="1.6" opacity="0.92" pathLength="1" stroke-dasharray="1 1"/>
+<circle cx="52" cy="101" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<path d="M52 101L150 130" class="g trace" stroke-width="1.6" opacity="0.92" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.34s"/>
+<circle cx="192" cy="54" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<path d="M192 54L150 130" class="g trace" stroke-width="1.6" opacity="0.92" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.02s"/>
+<circle cx="150" cy="130" r="3.4" class="g" fill="currentColor" stroke="none"/>
+<circle cx="150" cy="130" r="7" class="g"/>
+<path d="M114 75q6 0 6 -6q0 6 6 6q-6 0 -6 6q0 -6 -6 -6" class="g" stroke-width="0.65" fill="currentColor" fill-opacity="1"/>
+</g>
+</svg>

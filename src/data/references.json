@@ -1,4 +1,368 @@
 {
+  "25332777": [
+    {
+      "page": 7,
+      "text": "V. Halava, T. Harju, J. Karhumäki and M. Latteux. Extension of the decidability of the marked PCP to instances with unique blocks. Theoret. Comput. Sci. 380 (2007), 355–362. doi:10.1016/j.tcs.2007.03.024."
+    },
+    {
+      "page": 7,
+      "text": "H. Wang. Tag systems and lag systems. Math. Ann. 152 (1963), 65–74."
+    },
+    {
+      "page": 7,
+      "text": "T. Neary. Undecidability in binary tag systems and the Post correspondence problem for four pairs of words. arXiv:1312.6700."
+    },
+    {
+      "page": 7,
+      "text": "V. Halava and T. Harju. Infinite solutions of the marked Post correspondence problem. Formal and Natural Computing, LNCS 2300 (2002), 57–68."
+    },
+    {
+      "page": 7,
+      "text": "V. Halava, M. Hirvensalo and R. de Wolf. Marked PCP is decidable. Theoret. Comput. Sci. 255 (2001), 193–204."
+    }
+  ],
+  "25332713": [
+    {
+      "page": 13,
+      "text": "M. A. Breddels and A. Helmi. An analytic distribution function for a massless cored stellar system in a cuspy dark matter halo. arXiv:1308.1690."
+    },
+    {
+      "page": 13,
+      "text": "J. Sánchez Almeida, A. R. Plastino and I. Trujillo. Can cuspy dark matter dominated halos hold cored stellar mass distributions? arXiv:2307.01256."
+    },
+    {
+      "page": 13,
+      "text": "J. Sánchez Almeida, A. R. Plastino and I. Trujillo. Application of the Eddington inversion method to constrain the dark matter halo of galaxies using only observed surface brightness profiles. arXiv:2407.16519."
+    },
+    {
+      "page": 13,
+      "text": "J. F. Navarro, C. S. Frenk and S. D. M. White. A universal density profile from hierarchical clustering. arXiv:astro-ph/9611107."
+    },
+    {
+      "page": 13,
+      "text": "J. H. An and N. W. Evans. A cusp slope–central anisotropy theorem. arXiv:astro-ph/0511686."
+    },
+    {
+      "page": 13,
+      "text": "L. Hernquist. An analytical model for spherical galaxies and bulges. Astrophys. J. 356 (1990), 359–364."
+    }
+  ],
+  "25332687": [
+    {
+      "page": 28,
+      "text": "E. Roldán and J. M. R. Parrondo. Estimating dissipation from single stationary trajectories. Phys. Rev. Lett. 105 (2010), 150607. arXiv:1004.2831."
+    },
+    {
+      "page": 28,
+      "text": "D. J. Skinner and J. Dunkel. Estimating entropy production from waiting time distributions. Phys. Rev. Lett. 127 (2021), 198101."
+    },
+    {
+      "page": 28,
+      "text": "M. Aznagulov. Thermodynamic realizability of hidden Markov processes. Attainment, observable certificates, an architecture-independent floor, and the price of architecture. arXiv:2609.14623."
+    },
+    {
+      "page": 28,
+      "text": "L. Bertini, A. Faggionato and D. Gabrielli. Large deviations of the empirical flow for continuous time Markov chains. arXiv:1210.2004."
+    },
+    {
+      "page": 28,
+      "text": "G. Wolfer and A. Kontorovich. Minimax learning of ergodic Markov chains. Proc. Mach. Learn. Res. 98 (2019). Proceedings."
+    }
+  ],
+  "25332637": [
+    {
+      "page": 18,
+      "text": "P. M. Schindler, T. Guaita, T. Shi, E. Demler and J. I. Cirac. A variational Ansatz for the ground state of the quantum Sherrington–Kirkpatrick model. Phys. Rev. Lett. 129 (2022), 220401. arXiv:2204.02923."
+    },
+    {
+      "page": 18,
+      "text": "C. Manai and S. Warzel. Correlation inequalities for transversal field models with application to quantum glasses. arXiv:2608.23177."
+    },
+    {
+      "page": 18,
+      "text": "T.-D. Vuong. A computational phase diagram for the transverse field Ising model. arXiv:2610.02079."
+    },
+    {
+      "page": 18,
+      "text": "L. Gross. Logarithmic Sobolev inequalities. Amer. J. Math. 97 (1975), 1061–1083."
+    },
+    {
+      "page": 18,
+      "text": "P. Diaconis and L. Saloff-Coste. Logarithmic Sobolev inequalities for finite Markov chains. Ann. Appl. Probab. 6 (1996), 695–750. doi:10.1214/aoap/1034968224."
+    },
+    {
+      "page": 18,
+      "text": "F. Krzakala, A. Rosso, G. Semerjian and F. Zamponi. On the path integral representation for quantum spin models and its application to the quantum cavity method and to Monte Carlo simulations. arXiv:0807.2553."
+    },
+    {
+      "page": 18,
+      "text": "L. Causer, K. Sfairopoulos, J. F. Mair and J. P. Garrahan. Rejection-free quantum Monte Carlo in continuous time from transition path sampling. arXiv:2305.08935."
+    }
+  ],
+  "25332597": [
+    {
+      "page": 15,
+      "text": "F. Bencs, M. Borbényi and P. Csikvári. Random cluster model on locally tree-like graphs for all non-negative \\(q,w\\). arXiv:2612.19358."
+    },
+    {
+      "page": 15,
+      "text": "V. H. Can and R. van der Hofstad. Random cluster models on random graphs. arXiv:2503.17636."
+    },
+    {
+      "page": 15,
+      "text": "A. Dembo, A. Montanari and N. Sun. Factor models on locally tree-like graphs. arXiv:1110.4821."
+    },
+    {
+      "page": 15,
+      "text": "C. M. Fortuin, P. W. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Comm. Math. Phys. 22 (1971), 89–103. doi:10.1007/BF01651330."
+    },
+    {
+      "page": 15,
+      "text": "E. Friedgut. Boolean functions with low average sensitivity depend on few coordinates. Combinatorica 18 (1998), 27–35. doi:10.1007/PL00009809."
+    },
+    {
+      "page": 15,
+      "text": "P. O. Vontobel. Counting in graph covers. A combinatorial characterization of the Bethe entropy function. arXiv:1012.0065."
+    },
+    {
+      "page": 15,
+      "text": "N. Ruozzi. The Bethe partition function of log-supermodular graphical models. arXiv:1202.6035."
+    }
+  ],
+  "25332540": [
+    {
+      "page": 7,
+      "text": "N. Gladkov. Percolation inequalities and decision trees. arXiv:2408.08457, Conjectures 1.4 and 10.2."
+    },
+    {
+      "page": 7,
+      "text": "J. van den Berg and H. Kesten. Inequalities with applications to percolation and reliability. J. Appl. Probab. 22 (1985), 556–569."
+    },
+    {
+      "page": 7,
+      "text": "P. Brändén and J. Huh. Lorentzian polynomials. Ann. of Math. 192 (2020), 821–891. arXiv:1902.03719."
+    },
+    {
+      "page": 7,
+      "text": "J. Ross, H. Süß and T. Wannerer. Dually Lorentzian polynomials. arXiv:2304.08399."
+    },
+    {
+      "page": 7,
+      "text": "L. R. Ford, Jr. and D. R. Fulkerson. Flows in Networks. Princeton University Press, 1962."
+    }
+  ],
+  "25332488": [
+    {
+      "page": 14,
+      "text": "V. Halava, M. Hirvensalo and R. de Wolf. Decidability and undecidability of marked PCP. STACS (1999), 207–216. See the concluding questions."
+    },
+    {
+      "page": 14,
+      "text": "V. Halava, M. Hirvensalo and R. de Wolf. Marked PCP is decidable. Theoret. Comput. Sci. 255 (2001), 193–204. doi:10.1016/S0304-3975(99)00163-2."
+    },
+    {
+      "page": 14,
+      "text": "L. Ciobanu and A. D. Logan. The Post Correspondence Problem and equalisers for certain free group and monoid morphisms. arXiv:2002.07574."
+    },
+    {
+      "page": 14,
+      "text": "V. Halava and T. Harju. Infinite solutions of the marked Post correspondence problem. Formal and Natural Computing, LNCS 2300 (2002), 57–68. doi:10.1007/3-540-45711-9_4."
+    },
+    {
+      "page": 14,
+      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+    }
+  ],
+  "25332340": [
+    {
+      "page": 77,
+      "text": "I. M. Wanless. Maximising the permanent and complementary permanent of \\((0,1)\\)-matrices with constant line sum. Discrete Math. 205 (1999), 191–205. doi:10.1016/S0012-365X(99)00048-5."
+    },
+    {
+      "page": 77,
+      "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
+    },
+    {
+      "page": 77,
+      "text": "E. Davies, M. Jenssen, W. Perkins and B. Roberts. Independent sets, matchings, and occupancy fractions. J. London Math. Soc. 96 (2017), 47–66. doi:10.1112/jlms.12056."
+    },
+    {
+      "page": 77,
+      "text": "E. Davies, M. Jenssen and W. Perkins. A proof of the Upper Matching Conjecture for large graphs. arXiv:2004.06695."
+    },
+    {
+      "page": 77,
+      "text": "I. M. Wanless. A lower bound on the maximum permanent in \\(\\Lambda_n^k\\). Linear Algebra Appl. 373 (2003), 153–167. doi:10.1016/S0024-3795(02)00715-2."
+    }
+  ],
+  "25327411": [
+    {
+      "page": 13,
+      "text": "R. W. Hellings and G. S. Downs. Upper limits on the isotropic gravitational radiation background from pulsar timing analysis. Astrophysical Journal Letters 265 (1983). doi:10.1086/183954."
+    },
+    {
+      "page": 13,
+      "text": "R. N. Manchester, G. B. Hobbs, A. Teoh and M. Hobbs. The ATNF pulsar catalogue. Astronomical Journal 129 (2005). arXiv:astro-ph/0412641."
+    },
+    {
+      "page": 13,
+      "text": "G. Agazie et al. The NANOGrav 15-year data set: Observations and timing of 68 millisecond pulsars. arXiv:2306.16217, 2023."
+    },
+    {
+      "page": 13,
+      "text": "G. Agazie et al. The NANOGrav 15 yr data set: Evidence for a gravitational-wave background. Astrophysical Journal Letters (2023). doi:10.3847/2041-8213/acdac6."
+    },
+    {
+      "page": 13,
+      "text": "G. Agazie et al. The NANOGrav 15 yr data set: Search for anisotropy in the gravitational-wave background. Astrophysical Journal Letters (2023). doi:10.3847/2041-8213/acf4fd."
+    },
+    {
+      "page": 13,
+      "text": "Y. Ali-Haïmoud, T. L. Smith and C. M. F. Mingarelli. Fisher formalism for anisotropic gravitational-wave background searches with pulsar timing arrays. arXiv:2006.14570, 2020."
+    },
+    {
+      "page": 13,
+      "text": "D. Agarwal, J. D. Romano, Y. Ali-Haïmoud and T. L. Smith. Addressing leakage and mode suppression in angular power spectrum estimation for gravitational-wave backgrounds using pulsar timing arrays. arXiv:2602.20075, 2026."
+    },
+    {
+      "page": 13,
+      "text": "D. Agarwal. Equivalence of mapping gravitational wave background anisotropy across bases at equal information content. arXiv:2608.05200, 2026."
+    },
+    {
+      "page": 13,
+      "text": "T. T. Moursy et al. Pulsar timing array sensitivity to anisotropy: empirical sensitivity curves, scaling relations, and the multi-resolution pixel basis. doi:10.3847/1538-4357/ae9759, 2026."
+    },
+    {
+      "page": 13,
+      "text": "S. A. Andrianov and S. M. Kopeikin. Gravitational-wave sky mapping with pulsar timing arrays: the full Earth–pulsar response and resolution operational regimes. arXiv:2607.19329, 2026."
+    },
+    {
+      "page": 13,
+      "text": "K. Zhou and J. Li. Full-Stokes response to a stochastic gravitational-wave background in pulsar timing arrays: fully analytic overlap reduction functions at finite distance and coherence of close pulsar pairs. arXiv:2611.05219, 2026."
+    }
+  ],
+  "25327394": [
+    {
+      "page": 9,
+      "text": "B. Csajbók and Z. L. Nagy. Complete 3-term arithmetic progression free sets of small size in vector spaces and other abelian groups. Journal of Combinatorial Theory, Series A 215 (2025). arXiv:2401.06283."
+    },
+    {
+      "page": 9,
+      "text": "B. Csajbók and Z. L. Nagy. Small complete 3-term progression free sets in cyclic groups and vector spaces. arXiv:2606.30186, 2026."
+    },
+    {
+      "page": 9,
+      "text": "C. Grace and J. F. Voloch. Algebraic capsets. Journal of Combinatorial Designs 34 (2026), 459–463. doi:10.1002/jcd.70024."
+    },
+    {
+      "page": 9,
+      "text": "R. Lidl and H. Niederreiter. Finite Fields. Second edition, Cambridge University Press, 1997."
+    }
+  ],
+  "25327310": [
+    {
+      "page": 13,
+      "text": "P. Borwein and T. Erdélyi. Questions about polynomials with \\(\\{0,-1,+1\\}\\) coefficients. Research Problems 96-3. Constructive Approximation 12 (1996). doi:10.1007/BF02433054."
+    },
+    {
+      "page": 13,
+      "text": "P. Borwein and T. Erdélyi. Markov- and Bernstein-type inequalities for polynomials with restricted coefficients. Ramanujan Journal 1 (1997), 309–323. doi:10.1023/A:1009761214134."
+    },
+    {
+      "page": 13,
+      "text": "P. Borwein and T. Erdélyi. Markov–Bernstein type inequalities under Littlewood-type coefficient constraints. Indagationes Mathematicae 11 (2000), 159–172. doi:10.1016/S0019-3577(00)89074-6."
+    },
+    {
+      "page": 13,
+      "text": "F. Cao and S. Lin. Markov inequalities for polynomials with restricted coefficients. Journal of Inequalities and Applications, 2009, 808720. doi:10.1155/2009/808720."
+    },
+    {
+      "page": 13,
+      "text": "C. S. Güntürk. Approximation by power series with \\(\\pm1\\) coefficients. International Mathematics Research Notices, 2005, 1601–1610. arXiv:math/0503373."
+    }
+  ],
+  "25327137": [
+    {
+      "page": 30,
+      "text": "M. O. Rabin. Probabilistic automata. Information and Control 6 (1963), 230–245. doi:10.1016/S0019-9958(63)90290-0."
+    },
+    {
+      "page": 30,
+      "text": "V. D. Blondel and V. Canterini. Undecidable problems for probabilistic automata of fixed dimension. Theory of Computing Systems 36 (2003), 231–245. doi:10.1007/s00224-003-1061-2."
+    },
+    {
+      "page": 30,
+      "text": "A. Bertoni, G. Mauri and M. Torelli. Some recursively unsolvable problems relating to isolated cutpoints in probabilistic automata. ICALP, LNCS 52 (1977), 87–94."
+    },
+    {
+      "page": 30,
+      "text": "P. C. Bell and P. Semukhin. Decision questions for probabilistic automata on small alphabets. Logical Methods in Computer Science 19(4), article 36 (2023). doi:10.46298/lmcs-19(4:36)2023."
+    },
+    {
+      "page": 30,
+      "text": "G. Rote. Probabilistic finite automaton emptiness is undecidable for a fixed automaton. MFCS, 2025. doi:10.4230/LIPIcs.MFCS.2025.86."
+    },
+    {
+      "page": 30,
+      "text": "V. Halava and V. Salo. The Post correspondence problem with four pairs. arXiv:2612.09469, 2026."
+    },
+    {
+      "page": 30,
+      "text": "R. I. Soare. Recursively Enumerable Sets and Degrees. Springer, 1987."
+    }
+  ],
+  "25327084": [
+    {
+      "page": 12,
+      "text": "A. Holmsen, J. Pach and H. Tverberg. Points surrounding the origin. Combinatorica 28 (2008). doi:10.1007/s00493-008-2427-5."
+    },
+    {
+      "page": 12,
+      "text": "M. G. Dobbins and S. Lee. Polytopes with large transversal ratio. arXiv:2603.16298, 2026."
+    },
+    {
+      "page": 12,
+      "text": "J. Briggs, M. G. Dobbins and S. Lee. Transversals and colorings of simplicial spheres. arXiv:2111.06560."
+    },
+    {
+      "page": 12,
+      "text": "I. Novik and H. Zheng. Transversal numbers of simplicial polytopes, spheres, and pure complexes. arXiv:2407.19693."
+    },
+    {
+      "page": 12,
+      "text": "G. M. Ziegler. Lectures on Polytopes. Graduate Texts in Mathematics 152, Springer, 1995."
+    },
+    {
+      "page": 12,
+      "text": "R. Arratia, L. Goldstein and L. Gordon. Two moments suffice for Poisson approximations: the Chen–Stein method. Annals of Probability 17 (1989), 9–25. doi:10.1214/aop/1176991491."
+    },
+    {
+      "page": 12,
+      "text": "J. M. Steele. An Efron–Stein inequality for nonsymmetric statistics. Annals of Statistics 14 (1986), 753–758. doi:10.1214/aos/1176349952."
+    }
+  ],
+  "25326955": [
+    {
+      "page": 14,
+      "text": "T. Chen and S. Kiefer. On the total variation distance of labelled Markov chains. LICS, 2014. arXiv:1405.2852."
+    },
+    {
+      "page": 14,
+      "text": "S. Kiefer. On computing the total variation distance of hidden Markov models. ICALP, 2018. doi:10.4230/LIPIcs.ICALP.2018.130."
+    },
+    {
+      "page": 14,
+      "text": "N. Piterman. From nondeterministic Büchi and Streett automata to deterministic parity automata. Logical Methods in Computer Science 3(3), 2007. doi:10.2168/LMCS-3(3:5)2007."
+    },
+    {
+      "page": 14,
+      "text": "R. I. Soare. Recursively Enumerable Sets and Degrees. Springer, 1987."
+    },
+    {
+      "page": 14,
+      "text": "X. Cao and W. Xiao. Small probabilistic automata with undecidable acceptance problems. Companion manuscript, 2026."
+    }
+  ],
   "25298006": [
     {
       "page": 20,

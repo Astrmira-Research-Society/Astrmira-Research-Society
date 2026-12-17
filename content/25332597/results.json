@@ -1,0 +1,79 @@
+[
+  {
+    "id": "random-cluster-pressure-from-the-local-limit",
+    "title": "Random-cluster pressure from the local limit",
+    "statement": "For every real q ≥ 1 and w ≥ 0, bounded-degree graphs with converging rooted neighborhood laws have a limiting random-cluster pressure per vertex. The same local limit gives the same pressure, even when it contains cycles.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "one-finite-menu-of-local-rules-for-all-graphs",
+    "title": "One finite menu of local rules for all graphs",
+    "statement": "For bounded local log weights of bounded range on bounded-degree marked graphs, supermodularity of the total log weight suffices. Maximizing expected energy plus binary threshold entropies over a finite list of local rules approximates pressure uniformly from below to any prescribed accuracy.",
+    "page": 3,
+    "source": "§A.1"
+  },
+  {
+    "id": "from-site-dependent-tables-to-one-rule",
+    "title": "From site-dependent tables to one rule",
+    "statement": "Random ordering restricts each threshold to earlier inputs. A common quantile coupling then replaces graph-dependent local tables by a rule shared by every site, controlling the energy loss without requiring each local summand to be supermodular.",
+    "page": 8,
+    "source": "§§C.3–C.4"
+  },
+  {
+    "id": "removing-the-degree-bound",
+    "title": "Removing the degree bound",
+    "statement": "Subtracting the edge contribution log(1+w) per edge before normalizing by vertex count gives a continuous pressure under local convergence to locally finite graphs. Convergence of the mean degree also recovers the original pressure.",
+    "page": 9,
+    "source": "§D.2, Eq. (16)"
+  },
+  {
+    "id": "a-wider-class-of-component-weights",
+    "title": "A wider class of component weights",
+    "statement": "A bounded nonnegative decreasing convex cost of component size can be truncated to a finite-range interaction with uniform per-vertex error at most its upper bound divided by the truncation length. This includes distinguished-color fields for q ≥ 1 on the nonnegative side and q ≥ 2 on the negative side.",
+    "page": 9,
+    "source": "§D.3"
+  },
+  {
+    "id": "attraction-with-fields-of-mixed-signs",
+    "title": "Attraction with fields of mixed signs",
+    "statement": "For ferromagnetic Ising interactions, the local pressure result permits site fields of the form k times degree plus h for arbitrary real k and h. Truncating high degrees extends convergence to uniformly integrable degree sequences.",
+    "page": 10,
+    "source": "§E.1"
+  },
+  {
+    "id": "pressure-convergence-for-random-graph-sequences",
+    "title": "Pressure convergence for random graph sequences",
+    "statement": "For the extended ferromagnetic Ising model under the stated local convergence and finite first-moment conditions, convergence in probability to a deterministic rooted law gives pressure convergence in probability and in L¹. The argument addresses Can and van der Hofstad’s Conjecture 1.18 without requiring a limiting tree.",
+    "page": 10,
+    "source": "§E.1"
+  },
+  {
+    "id": "asymptotic-tightness-of-the-bethe-optimum",
+    "title": "Asymptotic tightness of the Bethe optimum",
+    "statement": "On bounded-degree locally tree-like sequences with positive finite-type attractive binary pair potentials and bounded log weights, the global Bethe maximum differs from log Z by o(n). The statement concerns the optimum over locally consistent tables.",
+    "page": 11,
+    "source": "§E.3, Eq. (21)"
+  },
+  {
+    "id": "independent-sets-on-bipartite-graphs",
+    "title": "Independent sets on bipartite graphs",
+    "statement": "At any fixed positive activity, hard-core pressure has a local limit on bounded-degree bipartite graphs. Softening the constraint and reversing the bits on one side gives an attractive system. Two opposite side markings avoid a convergence assumption on a chosen bipartition.",
+    "page": 12,
+    "source": "§E.4"
+  },
+  {
+    "id": "exponential-concentration-of-local-statistics",
+    "title": "Exponential concentration of local statistics",
+    "statement": "At differentiability points of the limiting pressure in log activity, every fixed bounded local statistic of the open edges has a limiting spatial mean determined by the rooted law. Fixed positive deviations have exponentially small probability in the vertex count.",
+    "page": 12,
+    "source": "§F.1"
+  },
+  {
+    "id": "the-largest-cluster-on-expanding-graphs",
+    "title": "The largest cluster on expanding graphs",
+    "statement": "Under macroscopic edge expansion and at differentiability points where the large-cluster mass is left continuous, the largest cluster contains that limiting fraction of the vertices. The second largest is sublinear, with exponentially small probabilities of macroscopic deviations.",
+    "page": 13,
+    "source": "§F.2"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "identical-plummer-light-with-different-central-masses",
+    "title": "Identical Plummer light with different central masses",
+    "statement": "A self-consistent spherical pair has identical Plummer stellar profiles and exterior potentials beyond h, with one dark halo cored and the other cusped. For 0 < h ≤ 1/5 in projected half-light units, the core-to-cusp enclosed mass ratio at h/5 is below 61/125.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-six-dimensional-limit-on-discrimination",
+    "title": "A six-dimensional limit on discrimination",
+    "statement": "For this pair the one-star phase-space laws differ in total variation by at most h⁴/28. At h = 0.1 even 10,000 independent stars with exact positions and velocities give optimal equal-prior accuracy below 51.8%. Reaching 95% requires at least 644,723 stars for this experiment.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "repairing-the-stellar-density-with-confined-orbits",
+    "title": "Repairing the stellar density with confined orbits",
+    "statement": "The construction rounds the inner force while keeping the exterior potential fixed. A positive mixture of tightly bound orbits supplies exactly the missing light inside h, preserving the entire stellar density profile.",
+    "page": 4,
+    "source": "§A.2"
+  },
+  {
+    "id": "radial-bias-inside-a-flat-stellar-core",
+    "title": "Radial bias inside a flat stellar core",
+    "statement": "An explicit spherical model supports a flat stellar core with radial dispersion bias in a Navarro–Frenk–White dark cusp. The construction includes stellar self-gravity, a positive dark distribution function and an alternative finite-mass continuation beyond the stellar region.",
+    "page": 9,
+    "source": "§§C.2–C.3, pp. 9–10"
+  },
+  {
+    "id": "central-equality-and-failure-away-from-the-center",
+    "title": "Central equality and failure away from the center",
+    "statement": "In the NFW example the central cusp-slope and anisotropy relation holds with equality. The stellar density slope is quadratic in radius near zero while twice the anisotropy grows linearly, violating the global inequality throughout a punctured central neighborhood.",
+    "page": 10,
+    "source": "§C.4"
+  },
+  {
+    "id": "plummer-light-with-isotropic-second-moments-in-a-cusp",
+    "title": "Plummer light with isotropic second moments in a cusp",
+    "statement": "A separate family has an exact Plummer tracer profile in a cusped Hernquist total potential. A correction vanishing to second order on the physical relation permits a positive distribution function while preserving density and second moments, including the isotropic case.",
+    "page": 10,
+    "source": "Part D, pp. 10–12"
+  }
+]

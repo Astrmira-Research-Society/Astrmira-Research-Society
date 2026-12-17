@@ -58,7 +58,8 @@
   "fields": {
     "physics": "Vật lý thống kê",
     "maths": "Toán học",
-    "cs": "Khoa học máy tính"
+    "cs": "Khoa học máy tính",
+    "astro": "Vật lý thiên văn"
   },
   "book": {
     "open": "Mở",

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Branching at equalities with unique continuations between returns</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 75c9 0 8 34 24 34s15 -34 24 -34" class="i" opacity="0.83"/>
+<circle cx="48" cy="109" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M24 75c9 0 8 34 24 34s15 -34 24 -34" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M24 75c9 0 8 -34 24 -34s15 34 24 34" class="i" opacity="0.83"/>
+<circle cx="48" cy="41" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M48 41 48 28" class="f" stroke-width="0.75" opacity="0.65" stroke-dasharray="2 3"/>
+<path d="M72 75c9 0 8 46 24 46s15 -46 24 -46" class="i" opacity="0.83"/>
+<circle cx="96" cy="121" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M96 121 96 134" class="f" stroke-width="0.75" opacity="0.65" stroke-dasharray="2 3"/>
+<path d="M72 75c9 0 8 -46 24 -46s15 46 24 46" class="i" opacity="0.83"/>
+<circle cx="96" cy="29" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M72 75c9 0 8 -46 24 -46s15 46 24 46" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.8s"/>
+<path d="M120 75c9 0 8 34 24 34s15 -34 24 -34" class="i" opacity="0.83"/>
+<circle cx="144" cy="109" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M120 75c9 0 8 34 24 34s15 -34 24 -34" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.6s"/>
+<path d="M120 75c9 0 8 -34 24 -34s15 34 24 34" class="i" opacity="0.83"/>
+<circle cx="144" cy="41" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M144 41 144 28" class="f" stroke-width="0.75" opacity="0.65" stroke-dasharray="2 3"/>
+<path d="M168 75c9 0 8 46 24 46s15 -46 24 -46" class="i" opacity="0.83"/>
+<circle cx="192" cy="121" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M192 121 192 134" class="f" stroke-width="0.75" opacity="0.65" stroke-dasharray="2 3"/>
+<path d="M168 75c9 0 8 -46 24 -46s15 46 24 46" class="i" opacity="0.83"/>
+<circle cx="192" cy="29" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M168 75c9 0 8 -46 24 -46s15 46 24 46" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-2.4s"/>
+<circle cx="24" cy="75" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="75" r="6" class="g" stroke-width="0.9" opacity="0.97"/>
+<circle cx="72" cy="75" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="72" cy="75" r="6" class="g" stroke-width="0.9" opacity="0.97"/>
+<circle cx="120" cy="75" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="75" r="6" class="g" stroke-width="0.9" opacity="0.97"/>
+<circle cx="168" cy="75" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="168" cy="75" r="6" class="g" stroke-width="0.9" opacity="0.97"/>
+<circle cx="216" cy="75" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="216" cy="75" r="6" class="g" stroke-width="0.9" opacity="0.97"/>
+<path d="M14 75 226 75" class="f" stroke-width="0.57" opacity="0.52" stroke-dasharray="1 4"/>
+</g>
+</svg>

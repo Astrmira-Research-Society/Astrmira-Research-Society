@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .drift{animation:drift 5s linear infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .turn{animation:turn 25s linear infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A circulating three-state system weakly linked to a dormant state</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 18 138 117" class="i" stroke-width="1.2"/>
+<path d="M102.08 61.61 106.68 63.54 107.25 58.58" class="g" stroke-width="1.35"/>
+<path d="M106.72 69.53 111.32 71.46 111.89 66.5" class="g" stroke-width="1.35"/>
+<circle cx="80" cy="18" r="3.5" class="i" fill="currentColor" stroke="none"/>
+<circle cx="80" cy="18" r="7" class="f" stroke-width="0.75" opacity="0.7"/>
+<path d="M138 117 22 117" class="i" stroke-width="1.2"/>
+<path d="M88.67 113.97 84.64 117 88.67 120.03" class="g" stroke-width="1.35"/>
+<path d="M79.39 113.97 75.36 117 79.39 120.03" class="g" stroke-width="1.35"/>
+<circle cx="138" cy="117" r="3.5" class="i" fill="currentColor" stroke="none"/>
+<circle cx="138" cy="117" r="7" class="f" stroke-width="0.75" opacity="0.7"/>
+<path d="M22 117 80 18" class="i" stroke-width="1.2"/>
+<path d="M49.25 76.42 48.68 71.46 44.08 73.39" class="g" stroke-width="1.35"/>
+<path d="M53.89 68.5 53.32 63.54 48.72 65.47" class="g" stroke-width="1.35"/>
+<circle cx="22" cy="117" r="3.5" class="i" fill="currentColor" stroke="none"/>
+<circle cx="22" cy="117" r="7" class="f" stroke-width="0.75" opacity="0.7"/>
+<circle cx="80" cy="84" r="20" class="f" stroke-width="0.65" opacity="0.51"/>
+<circle cx="80" cy="84" r="26" class="f" stroke-width="0.65" opacity="0.51"/>
+<circle cx="80" cy="84" r="32" class="f" stroke-width="0.65" opacity="0.51"/>
+<path d="M80 52a32 32 0 1 1-29 18" class="g turn" stroke-width="1.8" style="transform-origin:80px 84px;"/>
+<path d="M138 117Q170 112 184 79T214 43" class="f drift" opacity="0.92" stroke-dasharray="4 6"/>
+<circle cx="198" cy="56" r="6" class="f" stroke-width="0.85" opacity="0.69"/>
+<circle cx="198" cy="56" r="12" class="f" stroke-width="0.85" opacity="0.69"/>
+<circle cx="198" cy="56" r="18" class="f" stroke-width="0.85" opacity="0.69"/>
+<circle cx="198" cy="56" r="3.7" class="g beat" fill="currentColor" stroke="none"/>
+</g>
+</svg>

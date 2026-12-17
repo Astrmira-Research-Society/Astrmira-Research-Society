@@ -1,0 +1,107 @@
+[
+  {
+    "id": "the-exact-maximum-number-of-four-cycles",
+    "title": "The exact maximum number of four-cycles",
+    "statement": "For an n by n binary board with all line sums k, let qᵢ and rᵢ be the quotients and corresponding divisors of the Euclidean algorithm on (n,k). Four times the maximum number of all-one two-by-two submatrices equals the sum of qᵢrᵢ⁴ minus nk(2k−1).",
+    "page": 3,
+    "source": "§A.1, Theorem 1"
+  },
+  {
+    "id": "the-unique-maximizing-board",
+    "title": "The unique maximizing board",
+    "statement": "Writing n = mk+s with 0 ≤ s < k, the optimizer consists of m full k-blocks when s = 0. Otherwise take m−1 full blocks and the complement of the smaller optimal degree-s board of order k+s. Independent row and column permutations give every optimizer.",
+    "page": 3,
+    "source": "§A.1, Theorem 1"
+  },
+  {
+    "id": "a-permanent-extremum-at-fixed-forbidden-degree",
+    "title": "A permanent extremum at fixed forbidden degree",
+    "statement": "Combining the four-cycle theorem with Wanless’s asymptotic comparison gives a unique permanent maximizer up to row and column permutations for line sum n−k at each fixed k and all sufficiently large n. It is the complement of the degree-k four-cycle optimizer.",
+    "page": 4,
+    "source": "§A.1, Permanent consequence"
+  },
+  {
+    "id": "the-three-wanless-four-cycle-conjectures",
+    "title": "The three Wanless four-cycle conjectures",
+    "statement": "The nested complement construction gives identical rows within each terminal block. For rows in different blocks the symmetric difference has size twice the earlier block size. Counting common neighbors yields the proposed block formula with the same equality class.",
+    "page": 5,
+    "source": "§A.3"
+  },
+  {
+    "id": "the-euclidean-recursion-for-real-masses",
+    "title": "The Euclidean recursion for real masses",
+    "statement": "For [0,1]-valued weighted regular kernels with side mass p and line integral d, 0 < d ≤ p, the supremum of the fourth trace is the sum of qᵢrᵢ⁴ from real division of p by d. The series still converges when the algorithm never terminates.",
+    "page": 5,
+    "source": "§A.4"
+  },
+  {
+    "id": "finite-attainment-and-rigidity",
+    "title": "Finite attainment and rigidity",
+    "statement": "A finite weighted space attains the supremum exactly when p/d is rational. Every finite optimizer is obtained by scaling the recursive board and splitting vertices into identical copies. Fractional entries cannot occur at equality.",
+    "page": 5,
+    "source": "§A.4, pp. 5–6"
+  },
+  {
+    "id": "measurable-optimizers-at-irrational-ratios",
+    "title": "Measurable optimizers at irrational ratios",
+    "statement": "On two intervals with Lebesgue measure the supremum is attained for every real mass-to-degree ratio at least one. The nested remainder squares shrink to zero area, producing a regular kernel that is binary almost everywhere.",
+    "page": 6,
+    "source": "§A.4"
+  },
+  {
+    "id": "a-cubic-trace-bound-and-its-equality-cases",
+    "title": "A cubic trace bound and its equality cases",
+    "statement": "For n = mk+s and 0 ≤ s < k, the fourth trace is at most mk⁴+ks³. For positive s equality requires s to divide k and the residual component to be the complement of disjoint full s-blocks. At s = 0 equality requires m full k-blocks.",
+    "page": 9,
+    "source": "Part C"
+  },
+  {
+    "id": "a-rectangular-bound-without-a-missing-degree-penalty",
+    "title": "A rectangular bound without a missing-degree penalty",
+    "statement": "For a finite weighted rectangular kernel taking values in [0,1] with line integrals at most one and mean side mass m+w, m a nonnegative integer and 0 ≤ w < 1, the fourth trace is at most m+w³. Equality requires regularity even though the side masses need not be equal in the hypothesis.",
+    "page": 22,
+    "source": "Part F"
+  },
+  {
+    "id": "quantitative-pooling-and-stability-near-two-units",
+    "title": "Quantitative pooling and stability near two units",
+    "statement": "Let H(b) be the optimal degree-one fourth trace at mass 1+b minus one. For 0 < r ≤ b and b+r ≤ 0.51, pooling increases H over H(b)+H(r) by at least 0.001 b²r². Near-maximizers at mass 2+w in this range have a cut approaching a full unit component.",
+    "page": 26,
+    "source": "Part H, pp. 26–29"
+  },
+  {
+    "id": "strict-pooling-on-the-integer-grid",
+    "title": "Strict pooling on the integer grid",
+    "statement": "For positive integers a ≤ b ≤ k/2, the excess of the best fourth trace above k⁴ at order k+a+b strictly exceeds the sum of the corresponding excesses at k+a and k+b. This forces extraction of full components in the lower half of every remainder interval.",
+    "page": 50,
+    "source": "Part P"
+  },
+  {
+    "id": "the-second-quotient-at-arbitrary-grid-precision",
+    "title": "The second quotient at arbitrary grid precision",
+    "statement": "For weighted degree-one kernels, increasing side mass from 1+w to 2+w raises the supremal fourth trace by exactly one for 0 ≤ w ≤ 1. For w above one half and below one every finite maximizer at 2+w contains a full unit component.",
+    "page": 53,
+    "source": "Part Q"
+  },
+  {
+    "id": "a-sharp-affine-penalty-for-deficient-mass",
+    "title": "A sharp affine penalty for deficient mass",
+    "statement": "On a rectangle of mean side mass 1+w with 0 < w < 1 and line integrals at most one, the affine upper bound charges each unit of missing mass at rate min(w,1−w)². This coefficient is optimal at the stated intercept, with strict inequality for deficits between zero and w(1−w).",
+    "page": 64,
+    "source": "Part T"
+  },
+  {
+    "id": "upper-half-extraction-for-unequal-rectangles",
+    "title": "Upper-half extraction for unequal rectangles",
+    "statement": "For mean side mass m+w with integer m ≥ 1 and 1/2 ≤ w ≤ 1, the fourth trace of a subregular rectangle is at most m plus the optimal trace at degree w on unit mass. Equality forces regularity and m−1 full unit components with an optimal remainder.",
+    "page": 68,
+    "source": "Part U, pp. 68–69"
+  },
+  {
+    "id": "integer-interval-certificates-for-the-continuous-comparisons",
+    "title": "Integer interval certificates for the continuous comparisons",
+    "statement": "The proof checks candidate transport prices by integer intervals. The final nine strata use 432,417 principal boxes in the reference run, followed by additional signed-imbalance subdivisions. The archive distinguishes these inequalities from regression checks on finite boards.",
+    "page": 76,
+    "source": "Certificates and consequences"
+  }
+]

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Binary cylinder refinements and an exceptional word at finite depth</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M23 75C37.44 75 46.56 45 61 45" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M23 75C37.44 75 46.56 45 61 45" class="g" stroke-width="1.64"/>
+<path d="M23 75C37.44 75 46.56 45 61 45" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M23 75C37.44 75 46.56 105 61 105" class="f" stroke-width="0.95" opacity="0.8"/>
+<circle cx="23" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<path d="M61 45C75.44 45 84.56 30 99 30" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M61 45C75.44 45 84.56 60 99 60" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M61 45C75.44 45 84.56 60 99 60" class="g" stroke-width="1.64"/>
+<path d="M61 45C75.44 45 84.56 60 99 60" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.55s"/>
+<circle cx="61" cy="45" r="2.56" class="i" fill="currentColor" stroke="none"/>
+<path d="M61 105C75.44 105 84.56 90 99 90" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M61 105C75.44 105 84.56 120 99 120" class="f" stroke-width="0.95" opacity="0.8"/>
+<circle cx="61" cy="105" r="2.56" class="i" fill="currentColor" stroke="none"/>
+<path d="M99 30C113.44 30 122.56 22.5 137 22.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M99 30C113.44 30 122.56 37.5 137 37.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<circle cx="99" cy="30" r="2.22" class="i" fill="currentColor" stroke="none"/>
+<path d="M99 60C113.44 60 122.56 52.5 137 52.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M99 60C113.44 60 122.56 67.5 137 67.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M99 60C113.44 60 122.56 67.5 137 67.5" class="g" stroke-width="1.64"/>
+<path d="M99 60C113.44 60 122.56 67.5 137 67.5" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.1s"/>
+<circle cx="99" cy="60" r="2.22" class="i" fill="currentColor" stroke="none"/>
+<path d="M99 90C113.44 90 122.56 82.5 137 82.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M99 90C113.44 90 122.56 97.5 137 97.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<circle cx="99" cy="90" r="2.22" class="i" fill="currentColor" stroke="none"/>
+<path d="M99 120C113.44 120 122.56 112.5 137 112.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<path d="M99 120C113.44 120 122.56 127.5 137 127.5" class="f" stroke-width="0.95" opacity="0.8"/>
+<circle cx="99" cy="120" r="2.22" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 22.5C151.44 22.5 160.56 18.75 175 18.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 22.5C151.44 22.5 160.56 26.25 175 26.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="22.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 37.5C151.44 37.5 160.56 33.75 175 33.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 37.5C151.44 37.5 160.56 41.25 175 41.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="37.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 52.5C151.44 52.5 160.56 48.75 175 48.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 52.5C151.44 52.5 160.56 56.25 175 56.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="52.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 67.5C151.44 67.5 160.56 63.75 175 63.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 67.5C151.44 67.5 160.56 63.75 175 63.75" class="g" stroke-width="1.64"/>
+<path d="M137 67.5C151.44 67.5 160.56 63.75 175 63.75" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.65s"/>
+<path d="M137 67.5C151.44 67.5 160.56 71.25 175 71.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="67.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 82.5C151.44 82.5 160.56 78.75 175 78.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 82.5C151.44 82.5 160.56 86.25 175 86.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="82.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 97.5C151.44 97.5 160.56 93.75 175 93.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 97.5C151.44 97.5 160.56 101.25 175 101.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="97.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 112.5C151.44 112.5 160.56 108.75 175 108.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 112.5C151.44 112.5 160.56 116.25 175 116.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="112.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M137 127.5C151.44 127.5 160.56 123.75 175 123.75" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M137 127.5C151.44 127.5 160.56 131.25 175 131.25" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="137" cy="127.5" r="1.88" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 18.75C189.44 18.75 198.56 16.88 213 16.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 18.75C189.44 18.75 198.56 20.62 213 20.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="18.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 26.25C189.44 26.25 198.56 24.38 213 24.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 26.25C189.44 26.25 198.56 28.12 213 28.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="26.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 33.75C189.44 33.75 198.56 31.88 213 31.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 33.75C189.44 33.75 198.56 35.62 213 35.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="33.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 41.25C189.44 41.25 198.56 39.38 213 39.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 41.25C189.44 41.25 198.56 43.12 213 43.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="41.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 48.75C189.44 48.75 198.56 46.88 213 46.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 48.75C189.44 48.75 198.56 50.62 213 50.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="48.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 56.25C189.44 56.25 198.56 54.38 213 54.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 56.25C189.44 56.25 198.56 58.12 213 58.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="56.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 63.75C189.44 63.75 198.56 61.88 213 61.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 63.75C189.44 63.75 198.56 65.62 213 65.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 63.75C189.44 63.75 198.56 65.62 213 65.62" class="g" stroke-width="1.64"/>
+<path d="M175 63.75C189.44 63.75 198.56 65.62 213 65.62" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-2.2s"/>
+<circle cx="175" cy="63.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 71.25C189.44 71.25 198.56 69.38 213 69.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 71.25C189.44 71.25 198.56 73.12 213 73.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="71.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 78.75C189.44 78.75 198.56 76.88 213 76.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 78.75C189.44 78.75 198.56 80.62 213 80.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="78.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 86.25C189.44 86.25 198.56 84.38 213 84.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 86.25C189.44 86.25 198.56 88.12 213 88.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="86.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 93.75C189.44 93.75 198.56 91.88 213 91.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 93.75C189.44 93.75 198.56 95.62 213 95.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="93.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 101.25C189.44 101.25 198.56 99.38 213 99.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 101.25C189.44 101.25 198.56 103.12 213 103.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="101.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 108.75C189.44 108.75 198.56 106.88 213 106.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 108.75C189.44 108.75 198.56 110.62 213 110.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="108.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 116.25C189.44 116.25 198.56 114.38 213 114.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 116.25C189.44 116.25 198.56 118.12 213 118.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="116.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 123.75C189.44 123.75 198.56 121.88 213 121.88" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 123.75C189.44 123.75 198.56 125.62 213 125.62" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="123.75" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<path d="M175 131.25C189.44 131.25 198.56 129.38 213 129.38" class="f" stroke-width="0.64" opacity="0.8"/>
+<path d="M175 131.25C189.44 131.25 198.56 133.12 213 133.12" class="f" stroke-width="0.64" opacity="0.8"/>
+<circle cx="175" cy="131.25" r="1.54" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="16.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="20.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="24.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="28.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="31.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="35.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="39.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="43.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="46.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="50.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="54.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="58.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="61.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="65.62" r="1.23" class="g" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="69.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="73.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="76.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="80.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="84.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="88.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="91.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="95.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="99.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="103.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="106.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="110.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="114.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="118.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="121.88" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="125.62" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="129.38" r="1.23" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="133.12" r="1.23" class="i" fill="currentColor" stroke="none"/>
+</g>
+</svg>

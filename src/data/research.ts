@@ -1,7 +1,7 @@
 import records from './records.json';
 import covers from './covers.json';
 import { members } from './members';
-export const fields = ['physics', 'maths', 'cs'] as const;
+export const fields = ['physics', 'maths', 'cs', 'astro'] as const;
 export type Field = (typeof fields)[number];
 export const topics = {
   motion: ['physics', '时间反演与隐藏动力学', 'Time reversal and hidden dynamics'],
@@ -15,6 +15,7 @@ export const topics = {
   systems: ['cs', '数据系统与检索', 'Data systems and retrieval'],
   regret: ['cs', '最小最大遗憾', 'Minimax regret'],
   quant: ['cs', '量化与检索决策', 'Quantization and retrieval decisions'],
+  astro: ['astro', '天体物理中的观测极限', 'Observational limits in astrophysics'],
 } as const;
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];

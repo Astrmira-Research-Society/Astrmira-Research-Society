@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .turn{animation:turn 25s linear infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Stellar orbits and schematic enclosed-mass profiles of a cusp and a core</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="82" cy="74" rx="58" ry="12" transform="rotate(-66 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="17" transform="rotate(-42 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="22" transform="rotate(-18 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="27" transform="rotate(6 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="32" transform="rotate(30 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="37" transform="rotate(54 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<ellipse cx="82" cy="74" rx="58" ry="42" transform="rotate(78 82 74)" class="f" stroke-width="0.7" opacity="0.51"/>
+<circle cx="82" cy="74" r="59" class="i" stroke-width="0.9" opacity="0.68"/>
+<circle cx="82" cy="74" r="6" class="f" stroke-width="0.5" opacity="0.5"/>
+<circle cx="82" cy="74" r="13" class="f" stroke-width="0.5" opacity="0.5"/>
+<circle cx="82" cy="74" r="20" class="f" stroke-width="0.5" opacity="0.5"/>
+<circle cx="82" cy="74" r="27" class="f" stroke-width="0.5" opacity="0.5"/>
+<circle cx="82" cy="74" r="34" class="f" stroke-width="0.5" opacity="0.5"/>
+<path d="M75 74q7 0 7 -7q0 7 7 7q-7 0 -7 7q0 -7 -7 -7" class="g" stroke-width="0.65" fill="currentColor" fill-opacity="1"/>
+<path d="M82 15a59 59 0 0 1 59 59" class="g turn" stroke-width="1.6" style="transform-origin:82px 74px;"/>
+<path d="M151 26 151 123 225 123" class="f" stroke-width="0.82" opacity="0.67"/>
+<path d="M148 46 154 46" class="f" stroke-width="0.82" opacity="0.67"/>
+<path d="M148 71 154 71" class="f" stroke-width="0.82" opacity="0.67"/>
+<path d="M148 96 154 96" class="f" stroke-width="0.82" opacity="0.67"/>
+<path d="M151 123 152.72 122.94 154.45 122.77 156.18 122.48 157.9 122.07 159.62 121.55 161.35 120.91 163.07 120.15 164.8 119.28 166.53 118.29 168.25 117.19 169.97 115.97 171.7 114.63 173.43 113.18 175.15 111.61 176.88 109.92 178.6 108.12 180.32 106.2 182.05 104.17 183.78 102.02 185.5 99.75 187.22 97.37 188.95 94.87 190.68 92.25 192.4 89.52 194.12 86.67 195.85 83.71 197.57 80.63 199.3 77.43 201.03 74.12 202.75 70.69 204.47 67.14 206.2 63.48 207.93 59.7 209.65 55.81 211.38 51.8 213.1 47.67 214.82 43.43 216.55 39.07 218.28 34.59 220 30" class="g" stroke-width="1.5"/>
+<path d="M151 123 152.72 122.94 154.45 122.77 156.18 122.48 157.9 122.07 159.62 121.55 161.35 120.91 163.07 120.15 164.8 119.28 166.53 118.29 168.25 117.19 169.97 115.97 171.7 114.63 173.43 113.18 175.15 111.61 176.88 109.92 178.6 108.12 180.32 106.2 182.05 104.17 183.78 102.02 185.5 99.75 187.22 97.37 188.95 94.87 190.68 92.25 192.4 89.52 194.12 86.67 195.85 83.71 197.57 80.63 199.3 77.43 201.03 74.12 202.75 70.69 204.47 67.14 206.2 63.48 207.93 59.7 209.65 55.81 211.38 51.8 213.1 47.67 214.82 43.43 216.55 39.07 218.28 34.59 220 30" class="g trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-1s"/>
+<circle cx="192.4" cy="89.52" r="2.4" class="g" fill="currentColor" stroke="none"/>
+<path d="M151 123 152.72 123 154.45 122.99 156.18 122.96 157.9 122.91 159.62 122.82 161.35 122.69 163.07 122.5 164.8 122.26 166.53 121.94 168.25 121.55 169.97 121.07 171.7 120.49 173.43 119.81 175.15 119.01 176.88 118.1 178.6 117.05 180.32 115.86 182.05 114.53 183.78 113.03 185.5 111.38 187.22 109.54 188.95 107.53 190.68 105.32 192.4 102.91 194.12 100.29 195.85 97.46 197.57 94.4 199.3 91.1 201.03 87.56 202.75 83.77 204.47 79.71 206.2 75.38 207.93 70.78 209.65 65.89 211.38 60.7 213.1 55.2 214.82 49.39 216.55 43.26 218.28 36.8 220 30" class="i" stroke-width="1.5"/>
+<path d="M151 123 152.72 123 154.45 122.99 156.18 122.96 157.9 122.91 159.62 122.82 161.35 122.69 163.07 122.5 164.8 122.26 166.53 121.94 168.25 121.55 169.97 121.07 171.7 120.49 173.43 119.81 175.15 119.01 176.88 118.1 178.6 117.05 180.32 115.86 182.05 114.53 183.78 113.03 185.5 111.38 187.22 109.54 188.95 107.53 190.68 105.32 192.4 102.91 194.12 100.29 195.85 97.46 197.57 94.4 199.3 91.1 201.03 87.56 202.75 83.77 204.47 79.71 206.2 75.38 207.93 70.78 209.65 65.89 211.38 60.7 213.1 55.2 214.82 49.39 216.55 43.26 218.28 36.8 220 30" class="i trace" stroke-width="2.4" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.5s"/>
+<circle cx="192.4" cy="102.91" r="2.4" class="i" fill="currentColor" stroke="none"/>
+</g>
+</svg>

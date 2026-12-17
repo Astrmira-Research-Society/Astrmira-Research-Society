@@ -1,0 +1,44 @@
+[
+  {
+    "id": "polynomial-time-for-marked-post-correspondence",
+    "title": "Polynomial time for marked Post correspondence",
+    "statement": "When the initial symbol identifies each tile separately in each row, finite nonempty equality is decidable in deterministic polynomial time even with variable alphabets and tile count. All minimal nonempty equalities admit straight-line programs of polynomial total size.",
+    "page": 2,
+    "source": "§A.1"
+  },
+  {
+    "id": "recovering-the-entire-solution-monoid",
+    "title": "Recovering the entire solution monoid",
+    "statement": "A polynomial bound on successor depth ensures that every minimal solution descends to a one-letter equality. Lifting all final literals through a shared concatenation graph gives exactly the generators, whose nonempty concatenations are all positive solutions.",
+    "page": 7,
+    "source": "§A.9, pp. 7–8"
+  },
+  {
+    "id": "exponential-output-length-with-images-of-length-two",
+    "title": "Exponential output length with images of length two",
+    "statement": "A marked family with every image of length at most two has a unique minimal solution of exponential length in alphabet size. Forced runs first double and then halve, showing why the polynomial output guarantee uses compression.",
+    "page": 8,
+    "source": "§A.10"
+  },
+  {
+    "id": "two-symbols-at-each-end-still-permit-undecidability",
+    "title": "Two symbols at each end still permit undecidability",
+    "statement": "With the first two and last two symbols each identifying the tile in each row, finite nonempty correspondence is Σ⁰₁-complete and right-infinite correspondence is Π⁰₁-complete. Exactly one image has odd length, a fixed word of length three. The alphabet and tile count can both be fixed.",
+    "page": 8,
+    "source": "§B.1, pp. 8–9"
+  },
+  {
+    "id": "the-role-of-parity-and-uniqueness",
+    "title": "The role of parity and uniqueness",
+    "statement": "If every image has even length, grouping adjacent symbols reduces both finite and right-infinite problems to marked correspondence. With one odd exception the finite hard instances can have just one possible first tile and, in positive cases, a unique indecomposable solution.",
+    "page": 9,
+    "source": "§B.1"
+  },
+  {
+    "id": "formal-bounds-for-the-marked-algorithm",
+    "title": "Formal bounds for the marked algorithm",
+    "statement": "The accompanying Lean development proves the marked decision result, generator projection and layer bounds for explicit tables, including a depth bound of 8192 N⁸(1+⌈log₂ N⌉)². The separate undecidability construction uses finite implementation checks.",
+    "page": 13,
+    "source": "Certification and scope"
+  }
+]

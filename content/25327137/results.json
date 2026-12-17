@@ -1,0 +1,51 @@
+[
+  {
+    "id": "a-fixed-six-state-binary-automaton",
+    "title": "A fixed six-state binary automaton",
+    "statement": "For a fixed pair of strictly positive invertible rational stochastic matrices on six states, strict nonemptiness is recursively enumerable complete with only three initial probabilities varying. Reduction instances have no finite ties and accept either no word or a single word.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "five-states-with-a-third-letter",
+    "title": "Five states with a third letter",
+    "statement": "Three input letters suffice for strict nonemptiness hardness on five states under the same positivity, invertibility and three-entry variation restrictions. Both the five- and six-state bounds also hold for a fixed pure start with variable transition data.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "equality-and-isolation-for-a-fixed-three-state-orbit",
+    "title": "Equality and isolation for a fixed three-state orbit",
+    "statement": "For one binary three-state machine with a fixed pure start, hitting a rational cutpoint by a nonempty word is recursively enumerable complete. Membership in the orbit closure and membership in the closure without a finite hit are both co-recursively enumerable complete. All transition entries exceed 1/10.",
+    "page": 1,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-strict-report-test-without-ties",
+    "title": "A strict report test without ties",
+    "statement": "One fixed pair of diagonal maps and a rational line identify the reversed prefixes immediately preceding reports of a specified index. The pattern is computable from the index and successive selected lengths can have ratios tending to infinity when there are infinitely many reports.",
+    "page": 11,
+    "source": "Lemma 3"
+  },
+  {
+    "id": "finiteness-regularity-and-bounded-suffix-memory",
+    "title": "Finiteness, regularity and bounded suffix memory",
+    "statement": "In the binary report family, finiteness, regularity and determination by a bounded suffix coincide. Each decision problem is Σ⁰₂-complete. The obstruction uses a reversed infinite language contained in the prefixes of a fixed aperiodic word.",
+    "page": 15,
+    "source": "§5, Decision consequences"
+  },
+  {
+    "id": "undecidability-of-context-freeness-for-the-rotating-test",
+    "title": "Undecidability of context-freeness for the rotating test",
+    "statement": "On successful simulation, every arithmetic progression of rotation powers contains infinitely many positive and negative tests. The resulting infinite language has no infinite context-free sublanguage, giving an undecidability result for context-freeness in the five-state family.",
+    "page": 22,
+    "source": "§7, Strict signs and consequences"
+  },
+  {
+    "id": "certifying-separation-from-the-orbit",
+    "title": "Certifying separation from the orbit",
+    "statement": "The fixed three-state maps contract total variation by a factor at most 0.7. Enumerating short words and bounding longer images by the three simplex vertices eventually certifies every strictly separated cutpoint.",
+    "page": 29,
+    "source": "§9, Three outcomes and upper bounds"
+  }
+]

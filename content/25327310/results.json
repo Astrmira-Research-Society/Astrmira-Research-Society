@@ -1,0 +1,44 @@
+[
+  {
+    "id": "the-quadratic-bernstein-scale-with-initial-zeros",
+    "title": "The quadratic Bernstein scale with initial zeros",
+    "statement": "As y approaches one from below, the supremum of the derivative modulus divided by the uniform norm on [0,1] has lower limit at least 1/100 after multiplication by (1−y)². Even monomial multiples of Littlewood polynomials suffice, answering Borwein and Erdélyi’s Problem 14.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "sharp-markov-factors-on-the-whole-interval",
+    "title": "Sharp Markov factors on the whole interval",
+    "statement": "Both the normalized endpoint derivative and the global derivative norm are asymptotic in the extremal problem to C n ln n. The constant is 4/π for Littlewood polynomials and for complex coefficients bounded by one with unit constant modulus, and 16/π² for ternary coefficients allowing initial zeros.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-transition-for-polynomially-growing-integer-heights",
+    "title": "A transition for polynomially growing integer heights",
+    "statement": "For integer coefficients bounded in modulus by n^(δ) with a first nonzero coefficient of maximum modulus, the leading n ln n factor is the larger of 4(1+δ)/π and 8(2+δ)/π². The branches cross at δ = (4−π)/(π−2).",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "the-interior-equivalent-at-unit-constant-modulus",
+    "title": "The interior equivalent at unit constant modulus",
+    "statement": "With all degrees allowed, Littlewood polynomials, ternary polynomials with unit constant modulus and the corresponding bounded complex class share the sharp interior equivalent (2/π) ln(1/(1−y))/(1−y). Maximizing over [0,y] gives the same leading term.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-cosine-edge-with-controlled-disk-growth",
+    "title": "A cosine edge with controlled disk growth",
+    "statement": "The construction gives real polynomial seeds normalized at one with interval norm at most 1+o(1) and a controlled exponential bound on the complex disk. At the inverse-square edge scale the rescaled polynomials converge locally uniformly to cos(√v).",
+    "page": 5,
+    "source": "§4 and Appendix A"
+  },
+  {
+    "id": "rounding-with-exact-endpoint-data",
+    "title": "Rounding with exact endpoint data",
+    "statement": "Threefold cumulative rounding preserves the value zero and derivative one at the endpoint while keeping the uniform error below the scale of the ternary extremal construction. A disjoint earlier block enforces the required first-coefficient height.",
+    "page": 7,
+    "source": "§5, pp. 6–7"
+  }
+]

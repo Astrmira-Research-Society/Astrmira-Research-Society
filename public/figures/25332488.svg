@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Matching output letters across staggered tile boundaries</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 75 222 75" class="f" stroke-width="0.76" opacity="0.7" stroke-dasharray="2 3"/>
+<path d="M32 50.3 32 37.7" class="i" opacity="0.94"/>
+<circle cx="32" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M48 37.7 48 50.3" class="i" opacity="0.94"/>
+<circle cx="48" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M64 37.7 64 50.3" class="i" opacity="0.94"/>
+<circle cx="64" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M80 50.3 80 37.7" class="i" opacity="0.94"/>
+<circle cx="80" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M96 37.7 96 50.3" class="i" opacity="0.94"/>
+<circle cx="96" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M112 50.3 112 37.7" class="i" opacity="0.94"/>
+<circle cx="112" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M128 50.3 128 37.7" class="i" opacity="0.94"/>
+<circle cx="128" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M144 37.7 144 50.3" class="i" opacity="0.94"/>
+<circle cx="144" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M160 37.7 160 50.3" class="i" opacity="0.94"/>
+<circle cx="160" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M176 50.3 176 37.7" class="i" opacity="0.94"/>
+<circle cx="176" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M192 50.3 192 37.7" class="i" opacity="0.94"/>
+<circle cx="192" cy="37.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M208 37.7 208 50.3" class="i" opacity="0.94"/>
+<circle cx="208" cy="50.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M25 27h30v34h-30Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M57 27h46v34h-46Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M105 27h62v34h-62Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M169 27h46v34h-46Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M32 112.3 32 99.7" class="i" opacity="0.94"/>
+<circle cx="32" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M48 99.7 48 112.3" class="i" opacity="0.94"/>
+<circle cx="48" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M64 99.7 64 112.3" class="i" opacity="0.94"/>
+<circle cx="64" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M80 112.3 80 99.7" class="i" opacity="0.94"/>
+<circle cx="80" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M96 99.7 96 112.3" class="i" opacity="0.94"/>
+<circle cx="96" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M112 112.3 112 99.7" class="i" opacity="0.94"/>
+<circle cx="112" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M128 112.3 128 99.7" class="i" opacity="0.94"/>
+<circle cx="128" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M144 99.7 144 112.3" class="i" opacity="0.94"/>
+<circle cx="144" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M160 99.7 160 112.3" class="i" opacity="0.94"/>
+<circle cx="160" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M176 112.3 176 99.7" class="i" opacity="0.94"/>
+<circle cx="176" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M192 112.3 192 99.7" class="i" opacity="0.94"/>
+<circle cx="192" cy="99.7" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M208 99.7 208 112.3" class="i" opacity="0.94"/>
+<circle cx="208" cy="112.3" r="2.28" class="i" fill="currentColor" stroke="none"/>
+<path d="M25 89h46v34h-46Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M73 89h62v34h-62Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M137 89h46v34h-46Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M185 89h30v34h-30Z" class="f" stroke-width="0.94" opacity="0.74" fill="currentColor" fill-opacity="0.07"/>
+<path d="M32 62 32 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M32 62 32 88" class="g beat" stroke-width="2.05"/>
+<path d="M48 62 48 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M48 62 48 88" class="g beat" stroke-width="2.05" style="--wait:-0.35s"/>
+<path d="M64 62 64 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M64 62 64 88" class="g beat" stroke-width="2.05" style="--wait:-0.7s"/>
+<path d="M80 62 80 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M80 62 80 88" class="g beat" stroke-width="2.05" style="--wait:-1.05s"/>
+<path d="M96 62 96 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M96 62 96 88" class="g beat" stroke-width="2.05" style="--wait:-1.4s"/>
+<path d="M112 62 112 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M112 62 112 88" class="g beat" stroke-width="2.05" style="--wait:-1.75s"/>
+<path d="M128 62 128 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M128 62 128 88" class="g beat" stroke-width="2.05" style="--wait:-2.1s"/>
+<path d="M144 62 144 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M144 62 144 88" class="g beat" stroke-width="2.05" style="--wait:-2.45s"/>
+<path d="M160 62 160 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M160 62 160 88" class="g beat" stroke-width="2.05" style="--wait:-2.8s"/>
+<path d="M176 62 176 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M176 62 176 88" class="g beat" stroke-width="2.05" style="--wait:-3.15s"/>
+<path d="M192 62 192 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M192 62 192 88" class="g beat" stroke-width="2.05" style="--wait:-3.5s"/>
+<path d="M208 62 208 88" class="g" stroke-width="0.98" opacity="0.54"/>
+<path d="M208 62 208 88" class="g beat" stroke-width="2.05" style="--wait:-3.85s"/>
+<circle cx="24" cy="75" r="2.55" class="g" fill="currentColor" stroke="none"/>
+<circle cx="216" cy="75" r="2.55" class="g" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "which-capacity-laws-preserve-log-concave-flow-tails",
+    "title": "Which capacity laws preserve log-concave flow tails",
+    "statement": "A class of independent nonnegative integer capacity laws gives log-concave maximum-flow tails on every finite network exactly when each individual survival sequence is log-concave. Directed and undirected links may coexist.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "gladkovs-edge-disjoint-path-conjecture",
+    "title": "Gladkov’s edge-disjoint path conjecture",
+    "statement": "For independent Bernoulli edges with arbitrary opening probabilities on a locally finite graph, the probabilities of k edge-disjoint open paths form a log-concave sequence. Their k-th roots are nonincreasing for k ≥ 1.",
+    "page": 2,
+    "source": "§A.1"
+  },
+  {
+    "id": "decoupling-the-two-directions-of-a-link",
+    "title": "Decoupling the two directions of a link",
+    "statement": "For a fixed net demand, feasibility probability is unchanged by varying the dependence between opposite arc capacities with fixed marginals, provided the pair is independent of the remaining network. The joint law across different demands can change.",
+    "page": 2,
+    "source": "§A.2"
+  },
+  {
+    "id": "a-lorentzian-polynomial-of-demand-probabilities",
+    "title": "A Lorentzian polynomial of demand probabilities",
+    "statement": "For independent Bernoulli capacities, a random orientation construction represents all integral net-demand feasibility probabilities together through a Lorentzian polynomial. The associated two-receiver matrix has at most one positive eigenvalue.",
+    "page": 3,
+    "source": "§A.4, pp. 3–4"
+  },
+  {
+    "id": "log-concavity-along-demand-transfers",
+    "title": "Log-concavity along demand transfers",
+    "statement": "For integer capacities with log-concave tails, moving one unit of a single commodity’s net demand between any two vertices in either direction gives neighboring feasibility probabilities whose product is at most the square of the original probability.",
+    "page": 4,
+    "source": "Part B"
+  },
+  {
+    "id": "from-log-concave-tails-to-a-series-network",
+    "title": "From log-concave tails to a series network",
+    "statement": "A bounded integer capacity with log-concave survival has the law of the minimum of its upper endpoint and independent shifted geometric variables indexed by positive increments of the negative log survival ratio. This series representation permits a reduction to log-concave masses.",
+    "page": 5,
+    "source": "§B.2"
+  },
+  {
+    "id": "closure-properties-and-the-distinction-from-mass-log-concavity",
+    "title": "Closure properties and the distinction from mass log-concavity",
+    "statement": "The survival class is closed under independent sums and minima. A geometric law with survival 3⁻ᵏ capped at two has log-concave tails even though its three masses violate log-concavity.",
+    "page": 6,
+    "source": "§B.3"
+  },
+  {
+    "id": "a-sharp-bound-on-reserve-capacity",
+    "title": "A sharp bound on reserve capacity",
+    "statement": "For pₖ = Pr(F ≥ k) with 0 < pₖ < pₖ₋₁, the conditional chance of at least r more units given k is at most (pₖ/pₖ₋₁)^(r). The conditional mean excess is at most pₖ/(pₖ₋₁−pₖ). A single geometric edge attains both bounds.",
+    "page": 6,
+    "source": "What information the transformation preserves"
+  }
+]

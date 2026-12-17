@@ -1,0 +1,51 @@
+[
+  {
+    "id": "finite-correspondence-with-no-live-branching",
+    "title": "Finite correspondence with no live branching",
+    "statement": "Finite nonempty equality is computably enumerable complete under the unique-continuation promise UC3. Hardness persists when even the root and all other live nodes have at most one live child.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "recognizing-the-continuation-promise",
+    "title": "Recognizing the continuation promise",
+    "statement": "Determining whether a table satisfies UC3 is co-computably enumerable complete. A doubled terminal choice exposes a violation precisely when the simulated tag computation halts.",
+    "page": 3,
+    "source": "§A.3"
+  },
+  {
+    "id": "a-unique-possible-infinite-solution",
+    "title": "A unique possible infinite solution",
+    "statement": "Removing the terminal tiles gives a co-computably enumerable complete infinite correspondence problem with at most one infinite solution and no nonempty finite equality.",
+    "page": 3,
+    "source": "§A.4"
+  },
+  {
+    "id": "fixing-the-entire-upper-morphism",
+    "title": "Fixing the entire upper morphism",
+    "statement": "The reductions use nonempty binary tiles with one fixed injective uniform upper morphism in each construction. Only the lower image of the seed varies with the input. Equal-length binary coding preserves and reflects prefix comparability.",
+    "page": 4,
+    "source": "§A.5"
+  },
+  {
+    "id": "first-returns-and-the-topology-of-infinite-matches",
+    "title": "First returns and the topology of infinite matches",
+    "statement": "Every infinite solution concatenates first returns forever or escapes after finitely many returns. With one return and an escape the solution space is countably infinite with a unique accumulation point. Two or more returns give a Cantor perfect kernel.",
+    "page": 5,
+    "source": "§B.1"
+  },
+  {
+    "id": "a-dichotomy-for-turing-degrees",
+    "title": "A dichotomy for Turing degrees",
+    "statement": "Under UC3 every escaping solution is computable. If at most one first return exists, all infinite solutions are computable. Two first returns suffice to encode solutions of every Turing degree.",
+    "page": 5,
+    "source": "§B.1, Effective content"
+  },
+  {
+    "id": "the-complexity-of-counting-infinite-solutions",
+    "title": "The complexity of counting infinite solutions",
+    "statement": "Under the promise, emptiness and uncountability are computably enumerable complete. Having exactly k solutions for fixed positive k, having infinitely many and having countably infinitely many are each complete for differences of computably enumerable sets.",
+    "page": 5,
+    "source": "§B.2"
+  }
+]

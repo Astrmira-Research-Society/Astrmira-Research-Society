@@ -100,6 +100,10 @@ html:not(.js) .library .ab-shelf {
   --dye: light-dark(#e8e6e3, #1f242e);
   --top: light-dark(#f4f2ef, #282e39);
 }
+.library [data-field='astro'] {
+  --dye: light-dark(#e5e5ee, #1c2235);
+  --top: light-dark(#f0f0f5, #252e43);
+}
 .library .ab-book {
   grid-area: 1/1;
   position: relative;
@@ -1367,6 +1371,11 @@ html .library .ab-volume .ab-front h2.ab-title[lang='en'] {
   .filters {
     font-size: 12.5px;
     gap: 4.4cqw;
+  }
+  html:is(:lang(ja), :lang(ko)) .filters {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0 5px;
   }
 }
 @container shelf (max-width:900px) {

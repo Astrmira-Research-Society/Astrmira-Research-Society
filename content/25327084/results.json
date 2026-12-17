@@ -1,0 +1,51 @@
+[
+  {
+    "id": "four-prescribed-vertices-in-dimension-five",
+    "title": "Four prescribed vertices in dimension five",
+    "statement": "In dimension five there are arbitrarily large point sets in linear general position about zero in which any four points extend to a six-vertex simplex containing zero in its interior. Four is optimal even when asking only for a set larger than one simplex.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "integer-configurations-in-every-fixed-dimension",
+    "title": "Integer configurations in every fixed dimension",
+    "statement": "For fixed d ≥ 3 and all sufficiently large n, integer coordinates with O(log n) bits per coordinate suffice to prescribe any d+1−j vertices, where j = ⌈(√(4d+5)−1)/2⌉. Constants may depend on dimension.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-deletion-threshold-for-random-directions",
+    "title": "A deletion threshold for random directions",
+    "statement": "For N independent uniform directions with k prescribed and j remaining vertices, d = k+j−1 and fixed k,j ≥ 2, the chance of needing repair is O(N^(k−j²)) below k = j². Above it, linearly many pairwise disjoint uncompletable sets force linear deletion with probability 1−O(1/N).",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "optimal-repair-at-the-critical-threshold",
+    "title": "Optimal repair at the critical threshold",
+    "statement": "When k = j², with high probability one deletion per bad tuple suffices. Protecting a completion for each fragile but completable tuple prevents new obstructions. The same construction allows extra deletions to reach a prescribed final size.",
+    "page": 5,
+    "source": "§3, Repair and exact cardinality"
+  },
+  {
+    "id": "a-poisson-law-for-critical-defects",
+    "title": "A Poisson law for critical defects",
+    "statement": "At k = j² both the number of bad tuples and the minimum deletion cost converge to the same Poisson law. The paper gives an integral for its finite positive mean μ, so the probability of no repair tends to exp(−μ).",
+    "page": 6,
+    "source": "§4, Eq. (P1)"
+  },
+  {
+    "id": "a-sharp-facet-transversal-number-in-gale-dimension-five",
+    "title": "A sharp facet transversal number in Gale dimension five",
+    "statement": "For all sufficiently large n the largest possible minimum number of vertices meeting every facet of a simplicial (n−6)-polytope on n vertices is five. Gale duality turns completion by positive circuits into the facet condition.",
+    "page": 6,
+    "source": "§3, Facets in the Gale dual"
+  },
+  {
+    "id": "a-linear-obstruction-beyond-uniform-directions",
+    "title": "A linear obstruction beyond uniform directions",
+    "statement": "The supercritical deletion lower bound extends to any fixed bounded angular density. Independent nonidentically distributed directions also qualify under a uniform upper bound and a common positive-area set with a uniform positive lower bound.",
+    "page": 9,
+    "source": "§5, pp. 9–11"
+  }
+]

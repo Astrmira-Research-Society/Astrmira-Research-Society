@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A six-state transition diagram with one accepting state</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M178 75 149 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M178 75Q195.34 118.5 149 125.23" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M178 75 91 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M178 75 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M178 75 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M178 75 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M178 75Q195.34 31.5 149 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M149 125.23 91 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M149 125.23Q120 162 91 125.23" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M149 125.23 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M149 125.23 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M149 125.23 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M91 125.23 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M91 125.23Q44.66 118.5 62 75" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M91 125.23 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M91 125.23 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M62 75 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M62 75Q44.66 31.5 91 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M62 75 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M91 24.77 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
+<path d="M91 24.77Q120 -12 149 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
+<path d="M62 75 149 24.77" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M149 24.77 91 125.23" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.64s"/>
+<path d="M91 125.23 178 75" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.28s"/>
+<circle cx="178" cy="75" r="3.65" class="g" fill="currentColor" stroke="none"/>
+<circle cx="178" cy="75" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="149" cy="125.23" r="3.65" class="i" fill="currentColor" stroke="none"/>
+<circle cx="149" cy="125.23" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="91" cy="125.23" r="3.65" class="i" fill="currentColor" stroke="none"/>
+<circle cx="91" cy="125.23" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="62" cy="75" r="3.65" class="i" fill="currentColor" stroke="none"/>
+<circle cx="62" cy="75" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="91" cy="24.77" r="3.65" class="i" fill="currentColor" stroke="none"/>
+<circle cx="91" cy="24.77" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="149" cy="24.77" r="3.65" class="i" fill="currentColor" stroke="none"/>
+<circle cx="149" cy="24.77" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
+<circle cx="178" cy="75" r="10.4" class="g" stroke-width="1.15"/>
+</g>
+</svg>

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "positive-hidden-cost-behind-a-reversible-signal",
+    "title": "Positive hidden cost behind a reversible signal",
+    "statement": "A three-state chain viewed through two labels gives a reversible alternating renewal record. Its initial dwell-time derivatives rule out a two-state explanation, and boundary-flow inequalities force positive entropy production in every exact realization.",
+    "page": 2,
+    "source": "A reversible example"
+  },
+  {
+    "id": "the-sharp-confidence-limit-at-a-fixed-state-budget",
+    "title": "The sharp confidence limit at a fixed state budget",
+    "statement": "For an ergodic finite-cost target realizable with at most n states, an identifying clock and J independent stationary records, the sharp asymptotic lower limit at confidence 1−α is min(Vₙ, α^(1/J) Vₙ₋₁). Here Vₖ is the least stationary entropy production reproducing the continuous-time signal with at most k states.",
+    "page": 4,
+    "source": "§A.1, pp. 3–4"
+  },
+  {
+    "id": "prespecified-and-anytime-coverage",
+    "title": "Prespecified and anytime coverage",
+    "statement": "One target-independent procedure has uniform coverage at each prescribed length and converges almost surely to the sharp fixed-size limit. Target-specific anytime tests attain that limit too. A universal anytime rule can use any strictly smaller positive coefficient in place of α^(1/J).",
+    "page": 4,
+    "source": "§A.1"
+  },
+  {
+    "id": "exact-probability-of-imitating-a-target",
+    "title": "Exact probability of imitating a target",
+    "statement": "Below budget Vₙ, a model with at most n states and cost at most b can imitate the target’s word frequencies on J independent starts with limiting worst probability (b/Vₙ₋₁)^(J), interpreted as zero for infinite Vₙ₋₁. At b ≥ Vₙ it is one. Searching over all sufficiently late lengths gives the same limit.",
+    "page": 4,
+    "source": "Part B, testing theorem"
+  },
+  {
+    "id": "confidence-without-a-bound-on-hidden-size",
+    "title": "Confidence without a bound on hidden size",
+    "statement": "For unrestricted finite hidden size and independent positive sampling gaps, the sharp limit is α^(1/J) Vobs, where Vobs is the infimal cost of matching the sampled law to arbitrary finite precision. Even deterministic, nonidentifying or infinite-mean gaps are allowed.",
+    "page": 11,
+    "source": "§E.2"
+  },
+  {
+    "id": "the-unrestricted-imitation-probability",
+    "title": "The unrestricted imitation probability",
+    "statement": "With no hidden-size cap and finite positive observed cost v, the limiting worst probability of imitating the target under budget b is min(1,b/v)^(J) for J independent starts. The formula survives a search over late record lengths and a restriction to irreducible alternatives.",
+    "page": 11,
+    "source": "§E.2"
+  },
+  {
+    "id": "repairing-selected-empirical-flows",
+    "title": "Repairing selected empirical flows",
+    "statement": "The proof controls the likelihood cost of selecting atypical records, repairs their empirical flows with a small symmetric addition and constructs a stationary finite chain. The repair keeps future finite-word probabilities close without a uniform lower bound on state occupancies.",
+    "page": 13,
+    "source": "Parts G–H, pp. 13–17"
+  },
+  {
+    "id": "a-finite-poisson-clock-bound",
+    "title": "A finite Poisson-clock bound",
+    "statement": "For a bounded word statistic whose expectation is dominated by entropy production throughout the model class, an explicit correction to its overlapping average yields a finite-length lower bound without state-count, activity or mixing-time inputs.",
+    "page": 19,
+    "source": "§J.1"
+  },
+  {
+    "id": "recovering-continuous-time-laws-without-timestamps",
+    "title": "Recovering continuous-time laws without timestamps",
+    "statement": "If the gap Laplace transform is injective on the open right half-plane, the sampled label law determines the continuous-time label law. Polynomial interpolation in the sampled transition matrix handles hidden modes and repeated eigenvalues.",
+    "page": 21,
+    "source": "Part K"
+  },
+  {
+    "id": "a-shorter-block-test-for-deterministic-labels",
+    "title": "A shorter block test for deterministic labels",
+    "statement": "For two stationary chains of sizes n and m with deterministic labels, equality of sampled blocks of length max(1,n+m−2) implies equality of all sampled words. With independent random emissions, length n+m−1 suffices.",
+    "page": 22,
+    "source": "Part L"
+  },
+  {
+    "id": "the-closure-at-bounded-hidden-dimension",
+    "title": "The closure at bounded hidden dimension",
+    "statement": "For any fixed positive i.i.d. gap law and finite entropy budget, the closure of deterministic-label models of size at most n consists exactly of random-emission models within that budget whose emission support sizes sum to at most n.",
+    "page": 22,
+    "source": "Part M"
+  },
+  {
+    "id": "an-attained-cost-from-one-finite-block",
+    "title": "An attained cost from one finite block",
+    "statement": "For an m-state target and a universal sampling clock, minimizing over n-state alternatives within shrinking tolerance on max(1,n+m−2) labels recovers Vₙ. A finite value is attained at finite rates, and every strict lower bound survives some positive tolerance.",
+    "page": 25,
+    "source": "Part N"
+  },
+  {
+    "id": "computing-the-fixed-size-minimum",
+    "title": "Computing the fixed-size minimum",
+    "statement": "For a target chain with algebraic parameters, a semialgebraic test decides whether Vₙ is infinite. Otherwise lower and upper certificates approximate it to any requested precision. The construction can use an auxiliary Poisson clock to test equality of continuous-time laws.",
+    "page": 25,
+    "source": "Parts N–O, pp. 25–27"
+  }
+]

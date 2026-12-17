@@ -58,7 +58,8 @@
   "fields": {
     "physics": "İstatistiksel fizik",
     "maths": "Matematik",
-    "cs": "Bilgisayar bilimi"
+    "cs": "Bilgisayar bilimi",
+    "astro": "Astrofizik"
   },
   "book": {
     "open": "Aç",

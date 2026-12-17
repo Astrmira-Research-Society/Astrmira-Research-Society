@@ -1,0 +1,65 @@
+[
+  {
+    "id": "a-squared-coupling-law-for-every-cut",
+    "title": "A squared-coupling law for every cut",
+    "statement": "At zero longitudinal field, with transverse fields bounded above and away from zero and a positive semidefinite diagonal completion strictly below the field matrix by a fixed relative margin, each fixed Rényi entropy of order above one, including infinity, is comparable to the sum F of squared couplings across the cut. The constants work simultaneously for all cuts and allow mixed interaction signs.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-volume-law-for-data-dependent-cuts",
+    "title": "A volume law for data-dependent cuts",
+    "statement": "In the quantum Sherrington–Kirkpatrick model at unit transverse field, zero longitudinal field and Gaussian bond scale k/√n with fixed 0 < k < 1/4, all balanced cuts have linear ground-state entanglement with high probability. The cut may be selected after seeing the couplings.",
+    "page": 2,
+    "source": "The mean-field consequence"
+  },
+  {
+    "id": "a-log-sobolev-bound-for-the-ground-state-transform",
+    "title": "A log-Sobolev bound for the ground-state transform",
+    "statement": "For relative completion norm a below one, the paper bounds the log-Sobolev constant by C(a) divided by the smallest transverse field, independently of the longitudinal fields. For a ≤ 2/5 the certificate gives C(a) = 1 + a/(2(1−a)).",
+    "page": 3,
+    "source": "§A.1, Eq. (1)"
+  },
+  {
+    "id": "entropy-contraction-by-updating-a-whole-worldline",
+    "title": "Entropy contraction by updating a whole worldline",
+    "statement": "Under the finite-temperature completion condition aβ < 1, entropy tensorizes over site paths with factor 1/(1−aβ). Resampling one uniformly chosen loop contracts relative entropy by a factor at most 1−(1−aβ)/n.",
+    "page": 6,
+    "source": "§B.1"
+  },
+  {
+    "id": "continuous-and-discrete-worldline-samplers",
+    "title": "Continuous and discrete worldline samplers",
+    "statement": "A two-state bridge recursion updates one loop between events on other sites without a prescribed time grid. A separate mesh error bound yields a finite-grid algorithm with explicit dependence on inverse temperature, the completion margin and target accuracy.",
+    "page": 8,
+    "source": "§§B.3–B.4, pp. 8–9"
+  },
+  {
+    "id": "longitudinal-fields-under-a-magnetization-constraint",
+    "title": "Longitudinal fields under a magnetization constraint",
+    "statement": "The cut comparison extends to arbitrary longitudinal fields when every one-site ground-state magnetization stays uniformly away from saturation. The interpolation varies compensating fields to hold those magnetizations fixed.",
+    "page": 13,
+    "source": "Part D"
+  },
+  {
+    "id": "uniform-control-of-the-imaginary-time-kernel",
+    "title": "Uniform control of the imaginary-time kernel",
+    "statement": "For a certified log-Sobolev constant L and D the log reciprocal of the smallest ground-state probability, the ground-normalized kernel differs from one entrywise by at most exp(2D exp(−2β/L))−1.",
+    "page": 16,
+    "source": "Part E"
+  },
+  {
+    "id": "sharp-logarithmic-envelopes-for-von-neumann-entropy",
+    "title": "Sharp logarithmic envelopes for von Neumann entropy",
+    "statement": "For F > 0 and smaller side size s under the cut-law assumptions, the entropy lies between constant multiples of F log(e+1/F) and F log(e+s/F). Concentrating or spreading the interaction over independent dimers realizes both orders.",
+    "page": 16,
+    "source": "Part F and §F.3, pp. 16–17"
+  },
+  {
+    "id": "schmidt-rank-at-prescribed-fidelity",
+    "title": "Schmidt rank at prescribed fidelity",
+    "statement": "Across each cut in the high-field regime, a vector with squared ground-state overlap at least 1−η needs Schmidt rank at least (1−η)² exp(cF). This lower bound coexists with classical sampling of measurement probabilities in the Z basis.",
+    "page": 18,
+    "source": "Entanglement and sampling"
+  }
+]

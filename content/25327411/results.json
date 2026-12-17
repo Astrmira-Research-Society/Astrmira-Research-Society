@@ -1,0 +1,58 @@
+[
+  {
+    "id": "optimal-earth-term-angular-resolution",
+    "title": "Optimal Earth-term angular resolution",
+    "statement": "For N pulsars and spherical harmonic degree 1 ≤ L ≤ cN, the best minimum gain in uniform norms has order L⁻² exp(−Θ(L²/N)). A two-ring construction on each patch matches the exponential order of the obstruction for every geometry.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-large-space-of-suppressed-skies",
+    "title": "A large space of suppressed skies",
+    "statement": "Every Earth-term array suppresses a subspace of dimension at least a constant times L² orthogonal to all degrees through a fixed fraction of L. It contains a unit-peak perturbation with RMS bounded below by an absolute constant. This obstruction holds up to L = N.",
+    "page": 2,
+    "source": "Theorem 1, part 2"
+  },
+  {
+    "id": "optimal-gains-when-pulsar-phases-are-known",
+    "title": "Optimal gains when pulsar phases are known",
+    "statement": "With complex population cross-spectra, N and the dimensionless distance scale W both sufficiently large multiples of L, one can place distinct pulsars at known distances in [W/2,W] to obtain optimal minimum gains of order 1/L in RMS norms and 1/L² in uniform norms.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "resolution-with-adversarial-pair-errors",
+    "title": "Resolution with adversarial pair errors",
+    "statement": "For mean-one skies between zero and two, the optimal worst reconstruction error in every Lᵖ norm, 1 ≤ p ≤ ∞, has scale min(1, δL² exp(Θ(L²/N))) at per-pair error δ in the Earth-term regime. Polynomial precision N^(−a) with a > 1 gives a bandwidth of order √(N log N).",
+    "page": 3,
+    "source": "§2, Positivity and minimax consequence"
+  },
+  {
+    "id": "a-near-invisible-synthetic-signal-on-67-nanograv-directions",
+    "title": "A near-invisible synthetic signal on 67 NANOGrav directions",
+    "statement": "A positive synthetic sky with 880 nonconstant coefficients at degrees 9 through 30 has RMS anisotropy 0.286751 and a maximum Earth-term pair change of 1.931 × 10⁻⁸ in the numerical replay. The experiment fixes catalog directions and uses no timing residuals.",
+    "page": 4,
+    "source": "§3, Figure 1, pp. 3–4"
+  },
+  {
+    "id": "a-quarter-turn-changes-the-response-by-five-orders-of-magnitude",
+    "title": "A quarter turn changes the response by five orders of magnitude",
+    "statement": "Rotating the same sky by 90 degrees with the array held fixed preserves positivity and every angular power while increasing the peak pair change to 2.621 × 10⁻³. Even a one-degree rotation increases it more than twenty thousandfold.",
+    "page": 4,
+    "source": "§3, Rotation control"
+  },
+  {
+    "id": "recovering-angular-information-from-radial-differences",
+    "title": "Recovering angular information from radial differences",
+    "statement": "Pairing two pulsars at nearby depths along each chosen direction cancels the Earth term in the coherent construction. Transverse baselines provide Fourier samples and two depth offsets separate the two projected hemispheres.",
+    "page": 10,
+    "source": "§6, Exact cancellation"
+  },
+  {
+    "id": "a-distance-obstruction-even-with-coherent-measurements",
+    "title": "A distance obstruction even with coherent measurements",
+    "statement": "For an L²-normalized harmonic of degree L > 4, each coherent response is bounded by a constant times W²(2eW/(L−4))^(L−4). When degree greatly exceeds array depth the response can be very small without vanishing exactly.",
+    "page": 12,
+    "source": "§6, Converse checks and scope"
+  }
+]

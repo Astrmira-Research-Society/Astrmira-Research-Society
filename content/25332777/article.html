@@ -1,0 +1,155 @@
+<h2 data-at="0.4064" data-page="1" id="heading-1">A search tree of width one</h2>
+<p id="para-1">A list of pairs of words gives a tree of attempts to write the same word twice. At a node, append one pair and cancel the longest common prefix of the two rows. A mismatch kills the node. A nonempty remainder on one side keeps the attempt alive. An empty remainder on both sides records a solution, unless we are still at the root.</p>
+<p id="para-2">The number of surviving children of a node and the amount of information in its remainder play different roles. In the construction below the entire surviving tree can be a single ray. All choices of a next tile can be made by testing the explicit list. The undecidable question is whether the remainder will ever again be empty.</p>
+<p id="para-3">Write <span class="math inline">u\sim v</span> for prefix comparability. Given nonerasing <span class="math inline">h,g:I^*\to A^*</span>, call an index word <span class="math inline">w</span> <em>live</em> if <span class="math inline">h(w)\sim g(w)</span>. Following Halava, Harju, Karhumäki and Latteux (HHKL) [<a href="#cite.hhkl">1</a>], the property UC3 is <span class="math display">\left.
+ \begin{array}{l}
+   h(wa)\sim g(wa),\quad h(wb)\sim g(wb),\\
+   a,b\in I,\quad a\ne b
+ \end{array}\right\}\quad\Longrightarrow\quad h(w)=g(w).</span> This definition concerns every finite live prefix, including those that have no chance of reaching a solution. It allows branching after a return to equality. HHKL proved decidability results for other unique-block conditions and singled out UC3 in their final two questions.</p>
+<div class="statement" data-at="0.7384" data-page="1" id="theorem-1"><p id="para-4"><strong>Theorem 1</strong> (The two decision problems). On UC3 inputs, existence of a nonempty finite equality is c.e.-complete. This holds even if every live node, including the root, has at most one live child. Recognizing UC3 on arbitrary tables is co-c.e.-complete. On promised inputs, existence of a right-infinite equality is co-c.e.-complete even when there is no positive finite equality and at most one right-infinite equality.</p></div>
+
+
+<p id="para-5">Here c.e. means computably enumerable. Hardness is by computable many-one reductions, with outputs always meeting the stated promises. For each reduction the output alphabet can be binary, the number of pairs fixed, the upper morphism fixed and uniform with distinct images, and all lower images but one fixed.</p>
+<p id="para-6"><strong>The short-remainder problem.</strong> A tag computation deletes two letters from the front of a queue and appends a word determined by the first deleted symbol. Taking the two letters as the upper image and the appendant as the lower image looks like an immediate reduction. The difficulty is the last step. When the queue has one letter left, an upper image can borrow its second letter from the lower image being tested. A queue containing <span class="math inline">a</span>, for example, can close with either <span class="math inline">(aa,a)</span> or <span class="math inline">(ab,b)</span>. Neither choice represents a legal deletion of two queue letters.</p>
+<p id="para-7">The construction adds one of three colours to the first symbol of each appendant. A colour missing from both symbols of the proposed upper word always exists. Erasing the colours recovers the tag computation exactly, while a short queue now rejects every ordinary tile at the first borrowed position. The remaining freedom at this position proves all three statements.</p>
+<div class="data-table" id="table-1"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Terminal choices per short remainder</th>
+<th style="text-align: left;">Effect at a halt</th>
+<th style="text-align: left;">Encoded question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">One</td>
+<td style="text-align: left;">Return to equality</td>
+<td style="text-align: left;">Finite existence</td>
+</tr>
+<tr>
+<td style="text-align: left;">Two</td>
+<td style="text-align: left;">Fork before equality</td>
+<td style="text-align: left;">Failure of UC3</td>
+</tr>
+<tr>
+<td style="text-align: left;">None</td>
+<td style="text-align: left;">No continuation</td>
+<td style="text-align: left;">Absence of an infinite solution</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-8"><strong>Why the property still has structural force.</strong> An initial choice determines a trajectory until the next return. There are finitely many possible first returns and finitely many trajectories that escape forever without returning. This gives a complete topological description even though the alternatives cannot be recognized uniformly. Part B separates cardinality tests that require a single enumerability test from those requiring a difference of two such tests.</p>
+<h2 data-at="0.4733" data-num="A" data-page="2" id="sec-A">Deterministic continuation and recognition</h2>
+<h3 data-at="0.5118" data-num="A.1" data-page="2" id="sec-A.1">Definitions and source</h3>
+<p id="para-9">Let <span class="math inline">h,g:I^*\to A^*</span> be the two morphisms; compare words by the prefix relation, allowing equality. A word <span class="math inline">w\in I^*</span> is live when <span class="math inline">h(w)</span> and <span class="math inline">g(w)</span> are prefix-comparable. UC3 says that each live <span class="math inline">w</span> with unequal images has at most one live one-letter extension. Non-live prefixes have no live extensions, since a differing pair of symbols cannot be repaired. The property does not demand determinism at equality. Our first construction gives determinism even there.</p>
+<p id="para-10">Use a fixed deterministic 2-tag system with alphabet <span class="math inline">\Sigma</span> and appendants <span class="math inline">F(a)\in\Sigma^{1\ldots3}</span>. On a word <span class="math inline">abw</span> it deletes <span class="math inline">ab</span> and appends <span class="math inline">F(a)</span>, giving <span class="math inline">wF(a)</span>; it halts at length less than two. <a href="https://gwern.net/doc/cs/computable/1963-wang.pdf#page=6" rel="noopener" target="_blank">Wang (1963), Theorem 5 and its proof</a> gives a fixed such system simulating a fixed universal two-symbol Turing machine. The effective map encodes the finite input tape in a tag dataword, so halting on that computable family is r.e.-hard, not just known undecidable. The words fed to this fixed system can be taken nonempty, and a run on nonempty input never produces the empty word: a legal step appends at least one symbol. More generally the construction below works for deterministic nonerasing <span class="math inline">d</span>-tag with <span class="math inline">d\ge2</span>, making every upper word have length <span class="math inline">d</span>. For example <a href="https://arxiv.org/abs/1312.6700" rel="noopener" target="_blank">Neary (2013), Corollary 1</a> gives another binary tag source with nonempty appendants, not needed for the bounds here.</p>
+<h3 data-at="0.8148" data-num="A.2" data-page="2" id="sec-A.2">Colored compiler: nonerasing <span class="math inline">d</span>-tag, unique raw steps</h3>
+<p id="para-11">Fix <span class="math inline">B=\Sigma\times\{0,\ldots,d\}</span>. Write <span class="math inline">\pi:B\to\Sigma</span> for projection and <span class="math inline">\widehat{x}</span> for the all-color-zero lift of a word. Fix distinct fresh symbols <span class="math inline">S,T,T'</span> outside <span class="math inline">B</span>. A bottom-ahead residual <span class="math inline">q</span> means <span class="math inline">g(w)=h(w)q</span>.</p>
+<ul>
+<li id="item-1"><p id="para-12"><strong>Seed.</strong> <span class="math inline">(S^d,S^d\widehat{w_0})</span> for the nonempty input <span class="math inline">w_0</span>.</p></li>
+<li id="item-2"><p id="para-13"><strong>Ordinary.</strong> For each <span class="math inline">u\in B^d</span>, put <span class="math inline">(u,v_u)</span>, where <span class="math inline">\pi(v_u)=F(\pi(u_1))</span> and the first symbol of <span class="math inline">v_u</span> does not occur anywhere in <span class="math inline">u</span>. This is possible: only <span class="math inline">d</span> symbols are forbidden, and the required first source letter has <span class="math inline">d+1</span> colors. Take the least admissible color, and color all remaining symbols zero.</p></li>
+<li id="item-3"><p id="para-14"><strong>Terminal.</strong> For each <span class="math inline">r\in B^+</span> of length <span class="math inline">j&lt;d</span>, put <span class="math inline">(rT^{d-j},T^{d-j})</span>.</p></li>
+</ul>
+<p id="para-15"><strong>Step invariant.</strong> At equality, the seed is the only live extension. An ordinary tile mismatches at its first letter by construction, and a terminal tile starts with a symbol of <span class="math inline">B</span> on top and the fresh <span class="math inline">T</span> on the bottom. Only the seed creates a strict residual here; it is bottom-ahead and equals <span class="math inline">\widehat{w_0}</span>.</p>
+<p id="para-16">At a bottom-ahead <span class="math inline">q\in B^+</span>, the seed is blocked by its initial <span class="math inline">S</span> on top. For an ordinary tile <span class="math inline">u</span>, one compares <span class="math inline">u</span> with <span class="math inline">qv_u</span>. If <span class="math inline">|q|\ge d</span>, exactly the tile with <span class="math inline">u</span> equal to the length-<span class="math inline">d</span> prefix of <span class="math inline">q</span> is live: it leaves <span class="math inline">q</span> with that prefix removed and then <span class="math inline">v_u</span> appended, still in <span class="math inline">B^+</span>, and projection gives precisely one tag step. If <span class="math inline">|q|&lt;d</span>, at coordinate <span class="math inline">|q|+1</span> the upper symbol occurs in <span class="math inline">u</span>, whereas the lower symbol is the first symbol of <span class="math inline">v_u</span>; the choice of its color makes them different. Both positions exist, so this rejects even a <strong>single</strong> prefix-comparable extension, not just a prefix that can eventually close.</p>
+<p id="para-17">For a terminal tile <span class="math inline">r</span>, compare <span class="math inline">rT^{d-j}</span> with <span class="math inline">qT^{d-j}</span>. If <span class="math inline">r=q</span> they agree. Otherwise either the two <span class="math inline">B</span>-words already mismatch or at the first coordinate after the shorter one exactly one side has <span class="math inline">T</span>. Both words extend that far. Hence a terminal tile is live exactly at its designated residual and returns to equality.</p>
+<p id="para-18">By induction on the whole prefix tree, every live prefix is at equality or has the residual of the projected computation after its most recent seed, strictly bottom-ahead. The first positive equality exists exactly when that computation halts. At equality the whole trace restarts, so if it halts the entire positive equality set is <span class="math inline">p^+</span>, for its single first-return word <span class="math inline">p</span>; otherwise it is empty. Every live prefix, including an equality prefix, has at most one live next index. In particular this proves finite PCP r.e.-hard under UC3 promise; for the promise upper bound, enumerate all nonempty index words (or follow the unique live path in the displayed family).</p>
+<p id="para-19">The color is important. Merely checking that <span class="math inline">h</span> has distinct fixed-length images does not stop a short residual from borrowing symbols from the lower side of the very tile being tested. For example the unguarded ordinary tiles with top <span class="math inline">aa,ab</span> and bottom respectively <span class="math inline">a,b</span> both extend a bottom-ahead residual <span class="math inline">a</span> to equality. Even if one avoids defaults that can start at equality, cross-boundary reading can still interfere with the terminal. The construction rejects it at the first coordinate beyond the old residual.</p>
+<h3 data-at="0.6723" data-num="A.3" data-page="3" id="sec-A.3">Recognition is co-r.e.-complete</h3>
+<p id="para-20">In addition to the displayed terminal tile for each <span class="math inline">r</span>, include <span class="math inline">(r(T')^{d-j},(T')^{d-j})</span>. Their upper words and tile pairs are distinct. No step changes until there is a short residual (if one ever arises). At that residual the two different terminal indices are both live while the current images are unequal. Thus the doubled-terminal version is not UC3 if and only if the tag computation halts, although its equality set is not what recognition tests. Conversely, non-UC3 is recursively enumerable by searching all triples <span class="math inline">(w,i,j)</span> with <span class="math inline">i\ne j</span>, <span class="math inline">h(w)\ne g(w)</span>, and both one-letter extensions live. Hence UC3 is co-r.e.-complete.</p>
+<h3 data-at="0.8403" data-num="A.4" data-page="3" id="sec-A.4">Infinite PCP under UC3 promise</h3>
+<p id="para-21">Remove all terminal tiles. The seed still uniquely starts, each legal tag step is uniquely simulated, and a short residual has no live extension at all. There is no positive equality. By nonerasingness, an infinite index trace with all prefixes live has equal infinite streams: every desired finite output length is reached on both rows. Thus this variant reduces nonhalting to the existence of an infinite solution. There is at most one such solution. For any nonerasing instance, absence of an infinite solution is recursively enumerable by searching a depth with no live words. This is correct by König’s lemma, since the live tree is finitely branching. It is not the decidable different property UC2 studied in the source paper.</p>
+<h3 data-at="0.1888" data-num="A.5" data-page="4" id="sec-A.5">Parameters and scope</h3>
+<p id="para-22">For fixed Wang alphabet of size <span class="math inline">m</span>, these are respectively <span class="math inline">9m^2+3m+1,\ 9m^2+6m+1,\ 9m^2+1</span> distinct tiles before and after binary coding. All upper words are distinct of length <span class="math inline">2</span>. Only the seed’s bottom depends on the machine input, with all other bottom lengths in <span class="math inline">\{1,2,3\}</span>. Encode <span class="math inline">B\cup\{S,T,T'\}</span> by distinct fixed-length binary blocks of length <span class="math inline">\ell=\lceil\log_2(3m+3)\rceil</span>. The resulting map preserves <strong>and reflects</strong> prefix comparability and equality: all compared prefixes end at block boundaries, and distinct blocks cannot agree. It preserves the identity of each index and both branches at the doubled terminal. The common top length becomes <span class="math inline">2\ell</span>, and non-seed bottom lengths at most <span class="math inline">3\ell</span>.</p>
+<h2 data-at="0.3757" data-num="B" data-page="4" id="sec-B">The space of infinite solutions</h2>
+<p id="para-23">We count solutions of nonerasing UC3 tables. These are counts of infinite <strong>index words</strong>, not counts of distinct output streams in an arbitrary instance. The lower-bound instances below have injective uniform upper morphisms, so their distinction survives on output streams.</p>
+<p id="para-24">We next examine the topology of the infinite solutions. Root branching plus deterministic motion between equalities permit the entire spectrum of Turing degrees, yet the infinite sets of intermediate cardinality have a very rigid topology. The cardinality tests have exact low levels of the difference hierarchy, despite the possibility of branching at infinitely many successive returns.</p>
+<h3 data-at="0.5551" data-num="B.1" data-page="4" id="sec-B.1">A finite set of exits describes every solution</h3>
+<p id="para-25">Write <span class="math inline">R</span> for the nonempty equality words with <strong>no earlier positive equality</strong> and <span class="math inline">E</span> for the infinite index solutions with <strong>no positive equality prefix</strong>. At each strict live prefix the next tile, if any, is forced. Dead (incomparable) prefixes stay dead. Thus an initial index determines one trial, ending in its first return, dying, or escaping forever. Different elements of <span class="math inline">R\cup E</span> start with different indices, so <span class="math inline">r=|R|</span> and <span class="math inline">e=|E|</span> are finite and <span class="math inline">r+e\le |I|</span>. Whether these finite sets can be uniformly found is a separate question.</p>
+<p id="para-26">Once equality is reached, deleting the common output prefix leaves <strong>the same instance</strong>, not a new residual system. Unique cutting at successive equalities therefore gives the disjoint description <span class="math display">S_\omega=R^\omega\ \sqcup\ R^* E.</span> For the escape alternative there is a unique finite return history and one escape. The finite equality language is <span class="math inline">R^*</span>. Nonerasingness ensures that an infinite live trace is an equality of the output streams: both output prefix lengths diverge. This is not HHKL’s block decomposition; no markedness, UC1, UC2, eventual periodicity or morphicness of escapes is assumed.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Returns</th>
+<th style="text-align: left;">Escapes</th>
+<th style="text-align: left;">Number of infinite index solutions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="math inline">r=0</span></td>
+<td style="text-align: left;">any <span class="math inline">e</span></td>
+<td style="text-align: left;">exactly <span class="math inline">e</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">r=1</span></td>
+<td style="text-align: left;"><span class="math inline">e=0</span></td>
+<td style="text-align: left;">one, periodic</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">r=1</span></td>
+<td style="text-align: left;"><span class="math inline">e&gt;0</span></td>
+<td style="text-align: left;">countably infinite</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">r\ge2</span></td>
+<td style="text-align: left;">any <span class="math inline">e</span></td>
+<td style="text-align: left;">continuum</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-27"><strong>Proof and topology.</strong> Each <span class="math inline">R^*E</span> point is isolated: the prefix ending at the first index of its last, escaping trial forces the rest. For one return <span class="math inline">p</span> and at least one escape, the only accumulation point is <span class="math inline">p^\omega</span>; near it there are isolated points <span class="math inline">p^n x</span> for every escape <span class="math inline">x</span> and unbounded <span class="math inline">n</span>. Any escape after a bounded number of returns is isolated, so there is no second accumulation point. For two or more returns, <span class="math inline">R^\omega</span> is compact, with unique first-index parsing, and is homeomorphic to the full shift on the finite discrete set <span class="math inline">R</span> (as a space, not as an index-time shift). It has no isolated points. Its complement consists only of the isolated points already described; it is exactly the perfect kernel. In the finite cases every point is isolated. In particular the second Cantor–Bendixson derivative always equals the eventual perfect kernel.</p>
+<p id="para-28"><strong>Effective content.</strong> Given the finite table and an <em>actual</em> escape’s first index, we compute its successive indices by trying all one-step extensions. The promise and the fact that it is an escape guarantee exactly one at every proper stage; there is no claim that the set of escaping starts is decidable. All elements of <span class="math inline">R^*E</span> are thus computable. If <span class="math inline">r\le1</span>, every solution is computable. If <span class="math inline">r\ge2</span>, fix two first-return words, encode each bit of an arbitrary binary oracle by one word, and decode by the distinct initial indices and the known finite lengths. The resulting infinite solution has exactly the oracle’s Turing degree. Thus there are either no noncomputable solutions or <strong>all</strong> Turing degrees, and any <em>countable</em> nonempty solution set here consists entirely of computable solutions.</p>
+<h3 data-at="0.5214" data-num="B.2" data-page="5" id="sec-B.2">Cardinality is not a single halting test</h3>
+<p id="para-29">The reductions and upper bounds in this section are <strong>promise</strong> statements: reductions always output UC3 tables; a recognizer need not validate UC3 first. d.c.e. means a difference <span class="math inline">A\setminus B</span> of computably enumerable sets; "complete" uses computable many-one reductions. For fixed <span class="math inline">k\ge1</span>:</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Property of <span class="math inline">S_\omega</span></th>
+<th style="text-align: left;">Exact complexity under the UC3 promise</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Empty</td>
+<td style="text-align: left;">c.e.-complete</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exactly <span class="math inline">k</span> elements</td>
+<td style="text-align: left;">d.c.e.-complete</td>
+</tr>
+<tr>
+<td style="text-align: left;">Infinite</td>
+<td style="text-align: left;">d.c.e.-complete</td>
+</tr>
+<tr>
+<td style="text-align: left;">Countably infinite</td>
+<td style="text-align: left;">d.c.e.-complete</td>
+</tr>
+<tr>
+<td style="text-align: left;">Uncountable</td>
+<td style="text-align: left;">c.e.-complete</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-30"><strong>Upper bounds.</strong> Dovetail all first-index trials. A trial that returns is recorded as a permanent success; a dead trial is recorded as dead. A first index that is not initially live is already dead. Each event is witnessed in finite time. Thus <span class="math inline">r\ge j</span> is c.e.; writing <span class="math inline">s=r+e</span>, <span class="math inline">s\le j</span> is c.e. because it says that at least <span class="math inline">|I|-j</span> starts die. For <span class="math inline">k=1</span>, singleton means <span class="math inline">s=1</span>; for <span class="math inline">k\ge 2</span>, size exactly <span class="math inline">k</span> means <span class="math inline">s=k</span> and <span class="math inline">r=0</span>. In both cases this is c.e. intersected with co-c.e. Emptiness is <span class="math inline">s=0</span>. Infinitude is <span class="math inline">(r\ge1)\land(s\ge2)</span>; countable infinitude adds <span class="math inline">r&lt;2</span>. Uncountability is <span class="math inline">r\ge2</span>. The middle equivalence for infinitude matters: just applying a union bound on complexity to two cases would put it at an unnecessarily high difference level.</p>
+<p id="para-31"><strong>Lower bounds via disjoint trials.</strong> Use the colored 2-tag compiler of <a href="#sec-A">Part A</a>: a closed lane <span class="math inline">C(x)</span> makes one return if the fixed universal machine on <span class="math inline">x</span> halts and one escape otherwise; an open lane <span class="math inline">O(x)</span> has no returns, dying at halt and escaping otherwise. These statements refer to the sole live initial index of that lane; all its other starts are dead. Combine lanes by disjoint copies of <strong>both</strong> index and output alphabets, taking the union of tile tables. At a strict residual in lane <span class="math inline">i</span>, every tile of a different lane has a first symbol mismatching the residual on the shorter side (both rows are nonempty). Hence no cross-lane continuation exists there. Only equality makes a fresh independent lane choice; the promise is preserved. One fixed-width binary code for the total output alphabet preserves and reflects prefix comparison at all tile boundaries. Distinct upper words remain uniform and distinct when using disjoint copies of the compiler.</p>
+<ol>
+<li id="item-4"><p id="para-32"><span class="math inline">O(x)</span> is empty iff <span class="math inline">x</span> halts. A plain always-returning lane (a fresh length-two identical pair), together with <span class="math inline">C(x)</span>, yields continuum iff <span class="math inline">x</span> halts.</p></li>
+<li id="item-5"><p id="para-33"><span class="math inline">C(x)\sqcup O(y)</span> is countably infinite iff <span class="math inline">x</span> halts and <span class="math inline">y</span> does not. It is <strong>never</strong> uncountable: there is at most one return. If <span class="math inline">x</span> does not halt there are just one or two escape solutions; if both halt the one periodic return is the sole solution. Thus the same map proves d.c.e. hardness of both infinitude and <em>countable</em> infinitude. The source pair test is complete, not merely undecidable: for any c.e. <span class="math inline">A,B</span> on input <span class="math inline">z</span>, choose machines waiting for <span class="math inline">z</span> to enter <span class="math inline">A</span> and <span class="math inline">B</span> respectively.</p></li>
+<li id="item-6"><p id="para-34">For exact size <span class="math inline">k</span>, use <span class="math inline">k-1</span> disjoint always-escaping lanes plus <span class="math inline">O(x)</span> and <span class="math inline">O(z)</span>, where <span class="math inline">z</span> halts precisely when <em>both</em> <span class="math inline">x</span> and <span class="math inline">y</span> halt (simulate both). There are no returns. The sizes are <span class="math inline">k+1</span> if <span class="math inline">x</span> does not halt, <span class="math inline">k</span> if <span class="math inline">x</span> alone halts, and <span class="math inline">k-1</span> if both halt. An always-escaping lane is simply a fixed <span class="math inline">O</span> with known nonhalting data. For each fixed <span class="math inline">k</span> all tables can have fixed tile count and fixed binary block code independent of the input. Two seed bottoms suffice for all the d.c.e. reductions.</p></li>
+</ol>
+<h2 data-at="0.5038" data-page="6" id="heading-11">A deterministic path and an undecidable stopping test</h2>
+<p id="para-35">The reductions have a useful consequence about search time. No computable function of the input size bounds the length of the first return on all positive tables in the first construction. Such a bound would let us run the unique trajectory for the prescribed number of steps and decide halting. The same conclusion holds for the maximum length of the uncancelled word before the first return. Indeed, a fixed length bound leaves only finitely many signed residuals. From a given strict residual the legal next tiles and their successor residuals are determined by the table. If a strict residual repeats along the deterministic trajectory, all subsequent steps repeat, so the first return cannot lie beyond the repetition. A computable bound on residual length would thus give a computable bound on the return time. This isolates the resource used by the simulation even on a tree of width one.</p>
+<h2 data-at="0.7347" data-page="6" id="heading-12">What the reductions keep fixed</h2>
+<p id="para-36">The table in Part A implements a fixed tag system of the type constructed by Wang [<a href="#cite.wang">2</a>]. Its universal computation is carried in the uncancelled word. Only the initialization depends on the input. The number of colours is bounded independently of that word. For other connections between tags and word pairs see [<a href="#cite.neary">3</a>]. The marked conditions of [<a href="#cite.hhw">5</a>, <a href="#cite.hh">4</a>] constrain the two dictionaries separately. UC3 tests extensions that are reachable from a common start. The separate copies in Part B vary the possible starts at equality without adding choices at any strict residual. These quantifiers distinguish a deterministic line of live prefixes from mere uniqueness of a successful computation.</p>
+<p id="para-37">The companion programs compare literal prefix extensions against tag updates, test short residuals and check the disjoint-copy constructions. The reductions quantify over all run lengths and do not depend on a finite search horizon.</p>
+<h2 data-at="0.1547" data-page="7" id="heading-13">Preparation and disclosures</h2>
+<p id="para-38">The authors are co-founders of Astrmira Tech.</p>
+<p id="para-39"><em>Use of AI.</em> Generative AI tools assisted with mathematical derivations, verification code, literature searches, figures, and manuscript preparation. The authors are responsible for the results and their presentation.</p>
+<h2 data-at="0.2881" data-page="7" id="heading-14">References</h2>
+<p class="bib" data-at="0.3201" data-page="7" id="cite.hhkl"><strong>[1] </strong>V. Halava, T. Harju, J. Karhumäki and M. Latteux. <a href="https://users.utu.fi/harju/articles/HHKL_unique.pdf" rel="noopener" target="_blank">Extension of the decidability of the marked PCP to instances with unique blocks</a>. <em>Theoret. Comput. Sci.</em> 380 (2007), 355–362. <a href="https://doi.org/10.1016/j.tcs.2007.03.024" rel="noopener" target="_blank">doi:10.1016/j.tcs.2007.03.024</a>.</p>
+<p class="bib" data-at="0.3629" data-page="7" id="cite.wang"><strong>[2] </strong>H. Wang. <a href="https://gwern.net/doc/cs/computable/1963-wang.pdf" rel="noopener" target="_blank">Tag systems and lag systems</a>. <em>Math. Ann.</em> 152 (1963), 65–74.</p>
+<p class="bib" data-at="0.3874" data-page="7" id="cite.neary"><strong>[3] </strong>T. Neary. Undecidability in binary tag systems and the Post correspondence problem for four pairs of words. <a href="https://arxiv.org/abs/1312.6700" rel="noopener" target="_blank">arXiv:1312.6700</a>.</p>
+<p class="bib" data-at="0.4239" data-page="7" id="cite.hh"><strong>[4] </strong>V. Halava and T. Harju. Infinite solutions of the marked Post correspondence problem. <em>Formal and Natural Computing</em>, LNCS 2300 (2002), 57–68.</p>
+<p class="bib" data-at="0.4667" data-page="7" id="cite.hhw"><strong>[5] </strong>V. Halava, M. Hirvensalo and R. de Wolf. Marked PCP is decidable. <em>Theoret. Comput. Sci.</em> 255 (2001), 193–204.</p>

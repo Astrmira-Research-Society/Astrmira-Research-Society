@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .drift{animation:drift 5s linear infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Three edge-disjoint paths through a random network</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M17 75 67 32" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M17 75 67 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M17 75 67 118" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 32 120 14" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 32 120 54" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 32 120 96" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 75 120 14" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 75 120 54" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 75 120 96" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 75 120 136" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 118 120 54" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 118 120 96" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M67 118 120 136" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 14 173 32" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 14 173 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 54 173 32" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 54 173 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 54 173 118" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 96 173 32" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 96 173 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 96 173 118" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 136 173 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M120 136 173 118" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M173 32 223 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M173 75 223 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M173 118 223 75" class="f" stroke-width="0.95" opacity="0.68"/>
+<path d="M17 75 67 32 120 14 173 32 223 75" class="g" stroke-width="1.4" opacity="0.89"/>
+<path d="M17 75 67 32 120 14 173 32 223 75" class="g drift" stroke-width="2.05" stroke-dasharray="4 6"/>
+<path d="M17 75 67 75 120 96 173 75 223 75" class="g" stroke-width="1.4" opacity="0.89"/>
+<path d="M17 75 67 75 120 96 173 75 223 75" class="g drift" stroke-width="2.05" stroke-dasharray="4 6" style="--wait:-1s"/>
+<path d="M17 75 67 118 120 136 173 118 223 75" class="g" stroke-width="1.4" opacity="0.89"/>
+<path d="M17 75 67 118 120 136 173 118 223 75" class="g drift" stroke-width="2.05" stroke-dasharray="4 6" style="--wait:-2s"/>
+<circle cx="17" cy="75" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="67" cy="32" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="67" cy="75" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="67" cy="118" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="14" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="54" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="96" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="136" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="173" cy="32" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="173" cy="75" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="173" cy="118" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="223" cy="75" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="17" cy="75" r="7" class="i"/>
+<circle cx="223" cy="75" r="7" class="i"/>
+</g>
+</svg>

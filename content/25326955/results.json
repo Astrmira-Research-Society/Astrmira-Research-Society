@@ -1,0 +1,51 @@
+[
+  {
+    "id": "liouville-distance-with-a-fair-average-trace",
+    "title": "Liouville distance with a fair average trace",
+    "statement": "One thirteen-state binary edge-labelled Markov chain has strictly positive rational matrices and priors whose trace laws average to an i.i.d. fair coin process but have Liouville total variation distance. An open event attains the distance and no ω-regular event does.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "separating-a-rational-resolvent-from-a-sparse-series",
+    "title": "Separating a rational resolvent from a sparse series",
+    "statement": "The signed contribution to the distance is evaluated by one rational matrix inverse. Positive corrections at exceptional word lengths beginning 4, 8, 23, 268 and 65557 form a lacunary series yielding the Liouville approximation.",
+    "page": 3,
+    "source": "§§2–4, pp. 2–3"
+  },
+  {
+    "id": "rapid-hidden-mixing-with-transcendental-distance",
+    "title": "Rapid hidden mixing with transcendental distance",
+    "statement": "A four-label variant on thirteen states has identical rows after summing the label matrices, yet retains Liouville trace distance. A 52-state move-then-emit realization has identical transition rows after two steps.",
+    "page": 3,
+    "source": "§5, pp. 3–4"
+  },
+  {
+    "id": "joint-algebraic-independence-along-one-line-of-priors",
+    "title": "Joint algebraic independence along one line of priors",
+    "statement": "With the binary chain and uniform reference fixed, distances and right derivatives at distinct real algebraic parameters in [1,101/100] are jointly algebraically independent over the algebraic numbers. At rational parameters every one of these values is Liouville.",
+    "page": 4,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "strict-convexity-with-a-dense-set-of-corners",
+    "title": "Strict convexity with a dense set of corners",
+    "statement": "The distance along this line of priors is strictly convex and has dense rational corners. It is differentiable at every irrational parameter and at each rational parameter with odd reduced denominator.",
+    "page": 4,
+    "source": "Theorem 2 and §6, pp. 4–6"
+  },
+  {
+    "id": "four-exact-questions-at-the-second-arithmetical-level",
+    "title": "Four exact questions at the second arithmetical level",
+    "statement": "Rationality, algebraicity, attainment at finite depth and attainment by an ω-regular test are each Σ⁰₂-complete. Hardness already holds for fixed strictly positive binary label matrices, a uniform reference and a variable positive rational prior.",
+    "page": 6,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "small-near-uniform-realizations-of-all-four-lower-bounds",
+    "title": "Small near-uniform realizations of all four lower bounds",
+    "statement": "Seven states on three letters or thirteen states on two suffice for all four hardness results. Only three prior entries need vary, and the tables and priors can be chosen within any prescribed relative tolerance of uniform.",
+    "page": 10,
+    "source": "Theorem 5"
+  }
+]

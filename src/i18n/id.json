@@ -58,7 +58,8 @@
   "fields": {
     "physics": "Fisika statistik",
     "maths": "Matematika",
-    "cs": "Ilmu komputer"
+    "cs": "Ilmu komputer",
+    "astro": "Astrofisika"
   },
   "book": {
     "open": "Buka",

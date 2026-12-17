@@ -1,4 +1,8 @@
 export const introductions = {
+  astro: [
+    '两座星系的暗物质分布在中心相差很大，恒星的运动却能相似到什么程度？在脉冲星计时阵列中，哪些引力波背景图样很难分辨？这两项研究分别考察了样本数量与观测方向对分辨能力的影响。',
+    'How different can two central dark matter profiles be while producing nearly indistinguishable stellar motions? Which patterns in a gravitational-wave sky can escape a pulsar timing array? These papers examine how sample size and observing geometry limit what we can infer.',
+  ],
   motion: [
     '把一段粒子轨迹倒过来播放，有时统计规律完全相同。这里的研究从两端展开。一端追问哪些隐藏变量必须变号，另一端研究有限而嘈杂的记录究竟能辨出几个。',
     'A particle trajectory can look identical in either direction of time. Which hidden coordinates must nevertheless change sign, and how many can a finite, noisy recording reveal?',

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a-uniform-square-root-bound-for-maximal-progression-free-sets",
+    "title": "A uniform square-root bound for maximal progression-free sets",
+    "statement": "Every finite vector space of positive dimension over a finite field of odd characteristic admits a maximal three-term-progression-free set of size at most 112 times the square root of its cardinality. In characteristic at least 1,025 the factor drops to 40.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "exactly-four-exceptions-to-endpoint-completeness",
+    "title": "Exactly four exceptions to endpoint completeness",
+    "statement": "An endpoint-complete progression-free set exists exactly outside the four additive groups 𝔽₅, 𝔽₁₇, 𝔽₁₉ and 𝔽₅². Every outside point can then be written as 2x−y for distinct set elements x and y, with the same 112√|V| bound on set size.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "assembly-from-two-quadratic-surfaces",
+    "title": "Assembly from two quadratic surfaces",
+    "statement": "Over the prime field of order p ≥ 7, a d-dimensional label system satisfying the assembly conditions gives an endpoint-complete set in dimension 4j+d for j ≥ 1. Its size is at most p^(2j) times the combined label counts of the two surfaces.",
+    "page": 2,
+    "source": "Lemma 2"
+  },
+  {
+    "id": "transferring-redundant-representations-between-moduli",
+    "title": "Transferring redundant representations between moduli",
+    "statement": "A block rounding construction lifts two endpoint-complete cyclic seeds while preserving two distinct representations of each residue in the mixed comparison. With an interval seed spanning [−R,2R] under twice-minus-once, the modulus ratio must exceed 2R+2 and be at most 3R−2.",
+    "page": 3,
+    "source": "§3, Rounding lemma"
+  },
+  {
+    "id": "a-bound-with-fixed-characteristic-and-arbitrary-dimension",
+    "title": "A bound with fixed characteristic and arbitrary dimension",
+    "statement": "Outside the four exceptions, a multiplier of 8p over the square-root scale suffices in characteristic p. A twisted norm construction and explicit lower-dimensional seeds control the cost of padding dimensions in small characteristic.",
+    "page": 5,
+    "source": "Proposition 3"
+  },
+  {
+    "id": "finite-witnesses-for-the-padding-constructions",
+    "title": "Finite witnesses for the padding constructions",
+    "statement": "The appendix gives explicit sets as base-p digit lists. Testing all ordered pairs of distinct entries by digitwise arithmetic recovers exactly the complements of those sets, certifying the endpoint condition.",
+    "page": 8,
+    "source": "Appendix A"
+  }
+]

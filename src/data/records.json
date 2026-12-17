@@ -1,5 +1,949 @@
 [
   {
+    "id": "25332777",
+    "date": "2026-12-17",
+    "original": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332777",
+    "family": "10.5281/zenodo.25332776",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332777",
+    "license": "cc-by-4.0",
+    "abstract": "Halava, Harju, Karhumäki and Latteux asked whether Post correspondence is decidable when every comparable but unequal prefix admits at most one comparable one-letter extension, and whether that property is decidable. We give negative answers to both questions. Finite correspondence is computably enumerable complete under the promise, and recognizing the promise is co-computably enumerable complete. The reductions use nonempty binary pairs, a fixed injective uniform upper morphism and a single variable lower image. The finite construction is deterministic even at equality. Removing its terminal tiles gives an infinite problem with at most one solution and no positive finite return. For general instances satisfying the promise we also determine the possible cardinalities, topology and Turing degrees of the infinite solution sets.",
+    "keywords": [
+      "Post correspondence problem",
+      "Unique equality continuation",
+      "Undecidability",
+      "Tag systems",
+      "Computability theory",
+      "Infinite words"
+    ],
+    "versions": [
+      {
+        "title": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
+        "doi": "10.5281/zenodo.25332777",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332777"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "unique-continuation-pcp-source.zip",
+        "url": "https://zenodo.org/records/25332777/files/unique-continuation-pcp-source.zip"
+      },
+      {
+        "name": "unique-continuation-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25332777/files/unique-continuation-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/j.tcs.2007.03.024"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25332713",
+    "date": "2026-12-17",
+    "original": "How Well Can Stellar Kinematics Distinguish Dark Matter Cores from Cusps?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332713",
+    "family": "10.5281/zenodo.25332712",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332713",
+    "license": "cc-by-4.0",
+    "abstract": "We construct two self-consistent spherical equilibria with identical Plummer light and identical stellar mass profiles. One dark halo has a 1/r cusp, the other a core of finite central density. At 0.02 projected half-light radii their enclosed masses differ by a factor exceeding two. Yet a survey of 10,000 independent members with exact three-dimensional positions and velocities has optimal equal-prior classification accuracy below 51.8% for this pair. The construction alters the force inside a radius h and repairs the stellar density with tightly bound orbits. The resulting difference in the phase-space laws is at most h⁴/28 in total variation. Complementary examples give a flat stellar core with radial dispersion bias in a Navarro–Frenk–White cusp, and exact Plummer light with isotropic second moments in a cusped total potential.",
+    "keywords": [
+      "Dark matter halos",
+      "Cusp–core problem",
+      "Stellar kinematics",
+      "Galactic dynamics",
+      "Distribution functions",
+      "Statistical identifiability"
+    ],
+    "versions": [
+      {
+        "title": "How Well Can Stellar Kinematics Distinguish Dark Matter Cores from Cusps?",
+        "doi": "10.5281/zenodo.25332713",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332713"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stellar-cusp-resolution-source.zip",
+        "url": "https://zenodo.org/records/25332713/files/stellar-cusp-resolution-source.zip"
+      },
+      {
+        "name": "stellar-cusp-resolution-checks.zip",
+        "url": "https://zenodo.org/records/25332713/files/stellar-cusp-resolution-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 13,
+    "html": true
+  },
+  {
+    "id": "25332687",
+    "date": "2026-12-17",
+    "original": "How Much Dissipation Can a Single Trajectory Certify?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332687",
+    "family": "10.5281/zenodo.25332686",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332687",
+    "license": "cc-by-4.0",
+    "abstract": "A long stationary record can look expensive to produce even when the system spends most of its stationary time dormant. We determine the sharp asymptotic lower confidence limit for the stationary path entropy production of a partially observed Markov jump process. With n hidden states allowed, an identifying sampling clock, J independent stationary starts and error probability α, the answer is min{V_n, α^(1/J) V_{n−1}}, where V_k is the minimum cost of reproducing the continuous-time signal with at most k states. With arbitrarily many finite hidden states it is α^(1/J) V_obs, where V_obs is the cost of reproducing the sampled law to arbitrary finite precision. Coverage is uniform over the comparison class, without a mixing-time or rate bound. We derive the limits by identifying the maximum probability of imitating the target from a smaller stationary budget.",
+    "keywords": [
+      "Entropy production",
+      "Stochastic thermodynamics",
+      "Markov jump processes",
+      "Partial observation",
+      "Confidence bounds",
+      "Single-trajectory inference"
+    ],
+    "versions": [
+      {
+        "title": "How Much Dissipation Can a Single Trajectory Certify?",
+        "doi": "10.5281/zenodo.25332687",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332687"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "trajectory-entropy-bounds-source.zip",
+        "url": "https://zenodo.org/records/25332687/files/trajectory-entropy-bounds-source.zip"
+      },
+      {
+        "name": "trajectory-entropy-bounds-checks.zip",
+        "url": "https://zenodo.org/records/25332687/files/trajectory-entropy-bounds-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 28,
+    "html": true
+  },
+  {
+    "id": "25332637",
+    "date": "2026-12-17",
+    "original": "Ground-State Entanglement in High-Field Quantum Ising Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332637",
+    "family": "10.5281/zenodo.25332636",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332637",
+    "license": "cc-by-4.0",
+    "abstract": "For an Ising interaction of either sign in a sufficiently strong transverse field, the sum of squared couplings across a cut determines the order of the ground-state Rényi entropy of every fixed order greater than one. The comparison holds simultaneously for all cuts, with constants independent of system size. In the presence of longitudinal fields it suffices that the one-spin magnetizations stay uniformly away from saturation. For the von Neumann entropy we give two sharp logarithmic envelopes. Applied to the quantum Sherrington–Kirkpatrick model, the result yields a volume law even for balanced cuts selected after observing the couplings. The proof converts purity into an affinity between two classical laws and estimates both the response and the cost of swapping two ground-state replicas.",
+    "keywords": [
+      "Quantum Ising model",
+      "Ground-state entanglement",
+      "Rényi entropy",
+      "Von Neumann entropy",
+      "Quantum spin glasses",
+      "Sherrington–Kirkpatrick model"
+    ],
+    "versions": [
+      {
+        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
+        "doi": "10.5281/zenodo.25332637",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332637"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-cut-entanglement-source.zip",
+        "url": "https://zenodo.org/records/25332637/files/ising-cut-entanglement-source.zip"
+      },
+      {
+        "name": "ising-cut-entanglement-checks.zip",
+        "url": "https://zenodo.org/records/25332637/files/ising-cut-entanglement-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1214/aoap/1034968224"
+      }
+    ],
+    "pages": 18,
+    "html": true
+  },
+  {
+    "id": "25332597",
+    "date": "2026-12-17",
+    "original": "A Local Variational Principle for Attractive Systems",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332597",
+    "family": "10.5281/zenodo.25332596",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332597",
+    "license": "cc-by-4.0",
+    "abstract": "For binary systems of bounded range and degree with bounded local log weights, we prove that supermodularity of the total log weight makes the pressure uniformly approximable by a finite list of local rules. Each rule reads a randomly ordered neighbourhood and uses only earlier random inputs. The variational objective includes an explicit entropy term. Consequently the random-cluster pressure for every real q ≥ 1 and every w ≥ 0 is determined by the local limit on bounded-degree graphs, with no tree assumption. We also obtain convergence for ferromagnetic Ising models with fields of both signs, a Bethe formula on tree limits, and concentration of local random-cluster statistics at differentiability points. The proof localizes conditional sampling thresholds and then removes their dependence on the ambient graph by a common quantile coupling.",
+    "keywords": [
+      "Random-cluster model",
+      "Benjamini–Schramm convergence",
+      "Variational principle",
+      "Supermodularity",
+      "Ising model",
+      "Bethe free energy"
+    ],
+    "versions": [
+      {
+        "title": "A Local Variational Principle for Attractive Systems",
+        "doi": "10.5281/zenodo.25332597",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332597"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "local-pressure-source.zip",
+        "url": "https://zenodo.org/records/25332597/files/local-pressure-source.zip"
+      },
+      {
+        "name": "local-pressure-checks.zip",
+        "url": "https://zenodo.org/records/25332597/files/local-pressure-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01651330"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/PL00009809"
+      }
+    ],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25332540",
+    "date": "2026-12-17",
+    "original": "Log-Concavity of Maximum Flows in Random Networks",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332540",
+    "family": "10.5281/zenodo.25332539",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332540",
+    "license": "cc-by-4.0",
+    "abstract": "Let F be the maximum flow between two vertices of a network with independent nonnegative integer capacities. We prove that Pr(F ≥ k) is log-concave in k whenever the same holds for the tail of each capacity. This condition on the individual laws is necessary for a theorem valid on every network. For Bernoulli edges the result proves Gladkov's conjecture on edge-disjoint open paths. The proof works with all integral net demands at once. We decouple the two directions of an undirected edge, encode transport by orientation reversal, and obtain the feasibility probabilities as coefficients of a Lorentzian polynomial. A series representation extends the argument from log-concave masses to log-concave tails.",
+    "keywords": [
+      "Maximum flow",
+      "Network reliability",
+      "Percolation",
+      "Log-concavity",
+      "Lorentzian polynomials",
+      "Edge-disjoint paths"
+    ],
+    "versions": [
+      {
+        "title": "Log-Concavity of Maximum Flows in Random Networks",
+        "doi": "10.5281/zenodo.25332540",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332540"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "random-network-flows-source.zip",
+        "url": "https://zenodo.org/records/25332540/files/random-network-flows-source.zip"
+      },
+      {
+        "name": "random-network-flows-checks.zip",
+        "url": "https://zenodo.org/records/25332540/files/random-network-flows-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25332488",
+    "date": "2026-12-17",
+    "original": "The Complexity of Marked Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332488",
+    "family": "10.5281/zenodo.25332487",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332488",
+    "license": "cc-by-4.0",
+    "abstract": "A word on a list of pairs is a solution of Post correspondence if the two concatenations agree. When the first letter identifies the tile separately in each row, we give a polynomial-time algorithm that constructs a compressed basis of the entire solution monoid. Both alphabets and the number of tiles are part of the input. The expanded basis may be exponentially long even for tile words of length at most two. When two letters are available for identification, the finite problem is undecidable even if the last two letters also identify the tile in each row. A single fixed word of length three among otherwise even-length words suffices. With no odd word, grouping letters in pairs restores decidability. These results answer two questions of Halava, Hirvensalo and de Wolf.",
+    "keywords": [
+      "Post correspondence problem",
+      "Marked morphisms",
+      "Decidability",
+      "Computational complexity",
+      "Compressed words",
+      "Formal verification"
+    ],
+    "versions": [
+      {
+        "title": "The Complexity of Marked Post Correspondence",
+        "doi": "10.5281/zenodo.25332488",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332488"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "marked-correspondence-source.zip",
+        "url": "https://zenodo.org/records/25332488/files/marked-correspondence-source.zip"
+      },
+      {
+        "name": "marked-correspondence-checks.zip",
+        "url": "https://zenodo.org/records/25332488/files/marked-correspondence-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(99)00163-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/3-540-45711-9_4"
+      }
+    ],
+    "pages": 14,
+    "html": true
+  },
+  {
+    "id": "25332340",
+    "date": "2026-12-17",
+    "original": "The Euclidean Algorithm Maximizes Four-Cycles in Regular Bipartite Graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25332340",
+    "family": "10.5281/zenodo.25332339",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25332340",
+    "license": "cc-by-4.0",
+    "abstract": "How many rectangles can have four black corners on an n by n board with exactly k black squares in each row and column? Run the Euclidean algorithm on (n,k), writing qᵢ for its quotients and rᵢ for the corresponding divisors. We prove that the maximum is (∑ᵢ qᵢ rᵢ⁴ − nk(2k − 1))/4. The maximizing board is unique up to independent row and column permutations. Its construction alternates extraction of full squares with complementation of the remaining square. This resolves the three four-cycle conjectures of Wanless. The proof combines integral exchanges for small remainders with an inequality for rectangles of unequal side masses for large remainders. It uses computer-assisted interval bounds. In the weighted problem the same recursion computes the supremum at real masses, and a finite optimizer exists exactly at rational mass-to-degree ratios.",
+    "keywords": [
+      "Extremal graph theory",
+      "Regular bipartite graphs",
+      "Four-cycles",
+      "Euclidean algorithm",
+      "Binary matrices",
+      "Wanless conjectures"
+    ],
+    "versions": [
+      {
+        "title": "The Euclidean Algorithm Maximizes Four-Cycles in Regular Bipartite Graphs",
+        "doi": "10.5281/zenodo.25332340",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332340"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "euclidean-four-cycles-source.zip",
+        "url": "https://zenodo.org/records/25332340/files/euclidean-four-cycles-source.zip"
+      },
+      {
+        "name": "euclidean-four-cycles-checks.zip",
+        "url": "https://zenodo.org/records/25332340/files/euclidean-four-cycles-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0012-365X(99)00048-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1112/jlms.12056"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0024-3795(02)00715-2"
+      }
+    ],
+    "pages": 77,
+    "html": true
+  },
+  {
+    "id": "25327411",
+    "date": "2026-12-17",
+    "original": "The Angular Resolution of Pulsar Timing Arrays",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25327411",
+    "family": "10.5281/zenodo.25327410",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25327411",
+    "license": "cc-by-4.0",
+    "abstract": "An array of N pulsars supplies N(N − 1)/2 distinct pairs. How many angular modes of a gravitational-wave intensity sky can these pairs recover stably? For the Earth term, the best possible minimum gain in uniform norms up to spherical harmonic degree L is L⁻² exp[−Θ(L²/N)] for 1 ≤ L ≤ cN. Every geometry suppresses an entire subspace of dimension proportional to L². Two rings per patch attain the exponential order. With known pulsar phases and complex population cross-spectra, suitably placed arrays instead achieve gain of order L⁻² up to linear degree. On the 67 directions of the NANOGrav 15-year search, a positive synthetic sky with 28.7% rms anisotropy changes every Earth-term pair by less than 2 × 10⁻⁸. Rotating the same sky by a quarter turn increases the largest change by five orders of magnitude.",
+    "keywords": [
+      "Pulsar timing arrays",
+      "gravitational-wave background",
+      "anisotropy",
+      "angular resolution",
+      "spherical harmonics",
+      "inverse problems"
+    ],
+    "versions": [
+      {
+        "title": "The Angular Resolution of Pulsar Timing Arrays",
+        "doi": "10.5281/zenodo.25327411",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327411"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "pulsar-array-resolution-source.zip",
+        "url": "https://zenodo.org/records/25327411/files/pulsar-array-resolution-source.zip"
+      },
+      {
+        "name": "pulsar-array-resolution-checks.zip",
+        "url": "https://zenodo.org/records/25327411/files/pulsar-array-resolution-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1086/183954"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/acdac6"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/acf4fd"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ae9759"
+      }
+    ],
+    "pages": 13,
+    "html": true
+  },
+  {
+    "id": "25327394",
+    "date": "2026-12-17",
+    "original": "Small Complete Progression-Free Sets in Finite Vector Spaces",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25327394",
+    "family": "10.5281/zenodo.25327393",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25327394",
+    "license": "cc-by-4.0",
+    "abstract": "Every vector space V of odd characteristic and finite positive dimension over a finite field contains a maximal three-term progression-free set of size at most 112√|V|. The constant is independent of both the field and the dimension. In fact we can require every outside point to be the endpoint of a progression whose other two points are in the set. This stronger requirement is possible except in the groups 𝔽₅, 𝔽₁₇, 𝔽₁₉ and 𝔽₅². We combine two quadratic surfaces with complementary roles. Redundant representations in a small label space remove the singularity of a mixed linear equation. A separate construction with a twisted norm handles small characteristic.",
+    "keywords": [
+      "Additive combinatorics",
+      "arithmetic progressions",
+      "finite vector spaces",
+      "complete caps",
+      "finite fields"
+    ],
+    "versions": [
+      {
+        "title": "Small Complete Progression-Free Sets in Finite Vector Spaces",
+        "doi": "10.5281/zenodo.25327394",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327394"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "complete-progression-free-sets-source.zip",
+        "url": "https://zenodo.org/records/25327394/files/complete-progression-free-sets-source.zip"
+      },
+      {
+        "name": "complete-progression-free-sets-checks.zip",
+        "url": "https://zenodo.org/records/25327394/files/complete-progression-free-sets-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/jcd.70024"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25327310",
+    "date": "2026-12-17",
+    "original": "Sharp Markov and Bernstein Inequalities for Restricted Coefficients",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25327310",
+    "family": "10.5281/zenodo.25327309",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25327310",
+    "license": "cc-by-4.0",
+    "abstract": "For polynomials with coefficients in {−1, 0, 1} the normalized derivative at y can grow as (1 − y)⁻². This answers Problem 14 of Borwein and Erdélyi. The lower bound holds even for a monomial times a Littlewood polynomial. If the constant term has modulus one the sharp equivalent is instead (2/π) log(1/(1 − y))/(1 − y). With degree bounded by n, the global Markov factor is asymptotic to (4/π)n log n for Littlewood polynomials and to (16/π²)n log n for ternary polynomials. The constants come from two different extremal profiles. In the ternary case one can round the coefficients while prescribing both the value zero and the derivative one at the endpoint.",
+    "keywords": [
+      "Markov inequalities",
+      "Bernstein inequalities",
+      "Littlewood polynomials",
+      "restricted coefficients",
+      "approximation theory"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Markov and Bernstein Inequalities for Restricted Coefficients",
+        "doi": "10.5281/zenodo.25327310",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327310"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "restricted-coefficient-inequalities-source.zip",
+        "url": "https://zenodo.org/records/25327310/files/restricted-coefficient-inequalities-source.zip"
+      },
+      {
+        "name": "restricted-coefficient-inequalities-checks.zip",
+        "url": "https://zenodo.org/records/25327310/files/restricted-coefficient-inequalities-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02433054"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1023/A:1009761214134"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0019-3577(00)89074-6"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1155/2009/808720"
+      }
+    ],
+    "pages": 13,
+    "html": true
+  },
+  {
+    "id": "25327137",
+    "date": "2026-12-17",
+    "original": "Small Probabilistic Automata with Undecidable Acceptance Problems",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25327137",
+    "family": "10.5281/zenodo.25327136",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25327137",
+    "license": "cc-by-4.0",
+    "abstract": "Fix two strictly positive rational stochastic matrices on six states, one accepting state and a rational cutpoint. Can any finite product send a given distribution above the cutpoint? We construct a fixed pair for which this is undecidable even when only three initial probabilities vary and the accepted language is promised to be empty or a singleton. Three letters suffice on five states. For exact equality and for isolation, two letters suffice on three states with a fixed pure start and only the cutpoint varying. All matrices are invertible. The binary construction recognizes the end of a computation by the sign of a transported quadratic moment. A third letter tests directions of a quadratic form and saves one state.",
+    "keywords": [
+      "Probabilistic finite automata",
+      "undecidability",
+      "cutpoint isolation",
+      "automata theory",
+      "reachability"
+    ],
+    "versions": [
+      {
+        "title": "Small Probabilistic Automata with Undecidable Acceptance Problems",
+        "doi": "10.5281/zenodo.25327137",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327137"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "small-probabilistic-automata-source.zip",
+        "url": "https://zenodo.org/records/25327137/files/small-probabilistic-automata-source.zip"
+      },
+      {
+        "name": "small-probabilistic-automata-checks.zip",
+        "url": "https://zenodo.org/records/25327137/files/small-probabilistic-automata-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0019-9958(63)90290-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00224-003-1061-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.46298/lmcs-19(4:36)2023"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.MFCS.2025.86"
+      }
+    ],
+    "pages": 30,
+    "html": true
+  },
+  {
+    "id": "25327084",
+    "date": "2026-12-17",
+    "original": "Points Surrounding the Origin in High Dimensions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25327084",
+    "family": "10.5281/zenodo.25327083",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25327084",
+    "license": "cc-by-4.0",
+    "abstract": "How many vertices of a simplex surrounding the origin can be prescribed in advance? In dimension five we construct arbitrarily large sets in general position in which every four points extend to such a simplex. Five cannot be prescribed. In dimension d we can prescribe d − O(√d) points. The construction comes from a deletion threshold for random directions. Write j = d + 1 − k for the number of vertices left to choose after prescribing k. The minimum repair cost is zero with high probability for k < j², has a nondegenerate Poisson limit for k = j², and grows linearly for k > j². At criticality one can protect a completion of every surviving fragile set while hitting every obstruction.",
+    "keywords": [
+      "Discrete geometry",
+      "simplicial polytopes",
+      "Gale duality",
+      "random simplices",
+      "Poisson approximation"
+    ],
+    "versions": [
+      {
+        "title": "Points Surrounding the Origin in High Dimensions",
+        "doi": "10.5281/zenodo.25327084",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327084"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "points-surrounding-origin-source.zip",
+        "url": "https://zenodo.org/records/25327084/files/points-surrounding-origin-source.zip"
+      },
+      {
+        "name": "points-surrounding-origin-checks.zip",
+        "url": "https://zenodo.org/records/25327084/files/points-surrounding-origin-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s00493-008-2427-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1214/aop/1176991491"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1214/aos/1176349952"
+      }
+    ],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25326955",
+    "date": "2026-12-17",
+    "original": "Transcendental Distances between Finite Markov Chains",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25326955",
+    "family": "10.5281/zenodo.25326954",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25326955",
+    "license": "cc-by-4.0",
+    "abstract": "Can the distance between two finite stochastic systems with rational data be transcendental? We construct a single thirteen-state labelled Markov chain on two letters and two initial laws whose trace distance is a Liouville number. All entries are positive rationals and the average trace is a fair coin process. The exceptional lengths in the optimal test are 4, 8, 23, 268, 65557, …. On one line of priors the distances and their right derivatives at distinct algebraic parameters are jointly algebraically independent. We also prove Σ⁰₂-completeness for rationality, algebraicity, attainment at finite depth and attainment by an ω-regular test. We give a direct reduction by computation histories and a smaller realization with seven states on three letters or thirteen on two.",
+    "keywords": [
+      "Labelled Markov chains",
+      "total variation distance",
+      "Liouville numbers",
+      "algebraic independence",
+      "computability theory"
+    ],
+    "versions": [
+      {
+        "title": "Transcendental Distances between Finite Markov Chains",
+        "doi": "10.5281/zenodo.25326955",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25326955"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "transcendental-trace-distance-source.zip",
+        "url": "https://zenodo.org/records/25326955/files/transcendental-trace-distance-source.zip"
+      },
+      {
+        "name": "transcendental-trace-distance-checks.zip",
+        "url": "https://zenodo.org/records/25326955/files/transcendental-trace-distance-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2018.130"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2168/LMCS-3(3:5)2007"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25327137"
+      }
+    ],
+    "pages": 14,
+    "html": true
+  },
+  {
     "id": "25298006",
     "date": "2026-12-16",
     "original": "How Few Perfect Matchings Can a Regular Bipartite Graph Have?",

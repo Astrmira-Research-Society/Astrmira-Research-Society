@@ -58,7 +58,8 @@
   "fields": {
     "physics": "Fisica statistica",
     "maths": "Matematica",
-    "cs": "Informatica"
+    "cs": "Informatica",
+    "astro": "Astrofisica"
   },
   "book": {
     "open": "Apri",
