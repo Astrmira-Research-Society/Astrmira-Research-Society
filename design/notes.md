@@ -1,4 +1,4 @@
-# 星芒学社官网维护
+# 星芒研究社官网维护
 
 网站由 Astro 生成静态页面。日常修改内容只需更新 [src/data](../src/data) 中的资料。运行 `npm run dev` 在本机预览。正式输出位于 `dist/`，目录中不包含本文件、插画脚本和设计过程稿。
 
@@ -20,7 +20,7 @@
 - 首页由 [folio.cjs](folio.cjs) 绘制。脚本同时导出静态插画与 `folio-light.webp`，后者记录纸页透光率、底图的冷暖辉光和到银河中心线的距离。[星云着色器](../src/scripts/illustrations/nebula.frag) 使用这张图，只改变星云。缺少 WebGL 2 时保留原插画。
 - 关于页的跨页星图由 [atlas.cjs](atlas.cjs) 绘制。[动画](../src/scripts/illustrations/atlas.ts) 沿用原图的曲面投影，在 `atlas-motion*` 底图上绘制左页曲线、跨页光迹和星点。修改书页弯曲或图案坐标时两处应同步更新。
 - 两幅动图在离开视口、标签页隐藏或系统要求减少动态效果时暂停。仅更新动效素材可分别运行 `node design/folio.cjs --motion-only` 和 `node design/atlas.cjs --motion-only`。
-- 加入页的星图、信封和火漆印由 [correspondence.cjs](correspondence.cjs) 绘制。火漆印用[学社标志](astrmira-society-avatar-full.svg)生成浮雕，明暗两版共用印模。
+- 加入页的星图、信封和火漆印由 [correspondence.cjs](correspondence.cjs) 绘制。火漆印用[研究社标志](astrmira-society-avatar-full.svg)生成浮雕，明暗两版共用印模。
 - 运行 `npm run art` 重新生成整组插画，也可单独运行有关的脚本。仓库已包含生成后的资源，构建站点时不需要重画。
 - 默认跟随浏览器的明暗偏好。用页眉按钮切换后，当前浏览器会记住选择 30 天，期间访问不续期。到期后自动恢复跟随系统。`?theme=light` 和 `?theme=dark` 只预览当前页面，不改写偏好。
 

@@ -1,6 +1,6 @@
 ---
 import Site from '../../layouts/Site.astro';
-import { languagePaths, text, chinese, url, type Language } from '../../data/site';
+import { languagePaths, text, chinese, societyZh, url, type Language } from '../../data/site';
 import { selection } from '../../data/research';
 import Works from '../../components/Works.astro';
 import Link from '../../components/Link.astro';
@@ -15,7 +15,7 @@ const zh = chinese(lang);
     <div class="mira" aria-hidden="true"><canvas width="1774" height="887"></canvas></div>
     <div class="wrap hero">
       <div class="intro">
-        <h1 dir="ltr">{zh ? (lang==='zh' ? '星芒学社' : '星芒學社') : <>Astrmira<br/>Research Society</>}</h1>
+        <h1 dir="ltr">{zh ? societyZh : <>Astrmira<br/>Research Society</>}</h1>
         {zh && <p class="subtitle" lang="en">Astrmira Research Society</p>}
         <p class="welcome">{zh ? t.text.welcome.split(/(?<=。)|(?=在這裡|在这里)/).map((part,i) => part && <>{i>0 && <br/>}{part}</>) : t.text.welcome}</p>
         <Link href={url(lang,'about')}>{t.home.about}</Link>

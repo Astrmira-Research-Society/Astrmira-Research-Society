@@ -52,6 +52,7 @@ export const languages = Object.keys(locales) as Language[];
 export const text = (lang: Language) => messages[lang];
 export const chinese = (lang: Language) => lang === 'zh' || lang === 'zh-hant';
 export const society = 'Astrmira Research Society';
+export const societyZh = '星芒研究社';
 export const contact = 'contact@astrmira.com';
 
 // Unprefixed links stay valid as language-neutral entry points. Explicit URLs never auto-switch.
