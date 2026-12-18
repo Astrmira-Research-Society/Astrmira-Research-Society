@@ -1,0 +1,93 @@
+[
+  {
+    "id": "two-pairs-with-a-binary-bound",
+    "title": "Two pairs with a binary bound",
+    "statement": "For two pairs of explicit nonempty binary words, existence with exactly b or at most b indices is decidable in polynomial time even with b in binary. This includes first returns. Counting index words is in FP for unary bounds, while writing a binary-bound count can require exponentially many digits.",
+    "page": 1,
+    "source": "Theorem 1 and Part IV"
+  },
+  {
+    "id": "three-pairs-with-a-unary-bound",
+    "title": "Three pairs with a unary bound",
+    "statement": "With three distinct nonempty binary pairs, a unary length bound gives NP-complete existence and #P-complete counting of index words. This holds for exact and upper bounds and for all solutions or first returns, even with just two different images in each row.",
+    "page": 1,
+    "source": "Theorem 1 and Part VIII §2"
+  },
+  {
+    "id": "three-pairs-with-a-binary-bound",
+    "title": "Three pairs with a binary bound",
+    "statement": "When the length bound is binary, existence for three pairs is NEXP-complete and counting is #EXP-complete. Synchronizing accepting computations makes the same answer-preserving reduction work for the four combinations of exact or upper bounds and unrestricted or minimal solutions.",
+    "page": 34,
+    "source": "Theorem 1 and Part VIII §2"
+  },
+  {
+    "id": "counting-distinct-common-outputs",
+    "title": "Counting distinct common outputs",
+    "statement": "For three pairs the same completeness results hold when counting distinct common outputs or bounding output length. For the counting upper bound the algorithm guesses the output once and tests it on a grid of paired offsets, avoiding multiplicities from different spellings.",
+    "page": 34,
+    "source": "Part VIII §3"
+  },
+  {
+    "id": "a-shortest-solution-with-four-boundary-words",
+    "title": "A shortest solution with four boundary words",
+    "statement": "Given two input letters, arbitrary explicit boundary words and an unrestricted finite output alphabet, a shortest nonempty w satisfying p g(w) s = q h(w) t can be printed in deterministic polynomial time, or emptiness reported. The algorithm allows erasing images.",
+    "page": 2,
+    "source": "Theorem 2, part 1"
+  },
+  {
+    "id": "a-quartic-bound-on-prefix-lag",
+    "title": "A quartic bound on prefix lag",
+    "statement": "For nonerasing rows with at least one nonperiodic row, the absolute difference of the two output lengths at every prefix of a solution is at most 132 N⁴, where N may be taken as the total length of the eight input words.",
+    "page": 3,
+    "source": "Theorem 4"
+  },
+  {
+    "id": "a-polynomial-count-even-for-dead-residual-states",
+    "title": "A polynomial count even for dead residual states",
+    "statement": "For the marked two-letter rows and strip bounds of Part II, at most 400 K⁴ signed residual states are reachable under cap K. The bound includes paths that never reach acceptance and uses a 64 K⁴ bound on distinct short factors in the auxiliary view.",
+    "page": 10,
+    "source": "Part II §4, Corollary 6 and Lemma 5"
+  },
+  {
+    "id": "an-explicit-automaton-for-the-nonperiodic-case",
+    "title": "An explicit automaton for the nonperiodic case",
+    "statement": "If at least one row is nonperiodic, the complete solution language admits a polynomial-time construction of a deterministic finite automaton. Taking a product with an input automaton yields a shortest solution under a regular constraint.",
+    "page": 12,
+    "source": "Part III §4 and the constrained search consequence on p. 14"
+  },
+  {
+    "id": "recognizing-the-doubly-periodic-exception",
+    "title": "Recognizing the doubly periodic exception",
+    "statement": "If both rows are periodic, one linear equation and a capped total-length condition describe the solutions. The construction gives a polynomial-size deterministic one-counter recognizer and a test of regularity, including cases with infinitely many first returns.",
+    "page": 13,
+    "source": "Part III §5, pp. 12–13"
+  },
+  {
+    "id": "listing-every-ordinary-first-return",
+    "title": "Listing every ordinary first return",
+    "statement": "With empty boundaries and at least one nonperiodic row, every first return has polynomial length and the entire list can be printed in polynomial time. The proof combines a trimmed acyclic automaton with the rank bound for binary equality sets.",
+    "page": 2,
+    "source": "Corollary 3 and Part III §6, pp. 13–14"
+  },
+  {
+    "id": "one-first-return-per-reporting-computation",
+    "title": "One first return per reporting computation",
+    "statement": "A triple of nonempty binary pairs puts first returns in bijection with finite reporting computations of a nondeterministic machine on blank tape. A computation with n configurations uses exactly L(12n² + 48n + 72) indices. A deterministic finite transducer recovers the history, including labeled transition choices.",
+    "page": 25,
+    "source": "Theorem 7"
+  },
+  {
+    "id": "recovering-indices-from-the-common-output",
+    "title": "Recovering indices from the common output",
+    "statement": "In the constructed triples the common binary output determines the indices on solutions. The bottom prefix code identifies every third-tile position. One duration determines all three tile counts, the index length and the output length, including on products of returns.",
+    "page": 31,
+    "source": "Part VII §6"
+  },
+  {
+    "id": "a-polynomial-table-with-one-layer-of-first-returns",
+    "title": "A polynomial table with one layer of first returns",
+    "statement": "The uniform construction chooses a table of polynomial description size and arranges one possible report time. All first returns then have the same length b. Every other nonempty solution has length at least 2b, so counting through b requires no multiplicity correction.",
+    "page": 34,
+    "source": "Part VIII §§1–2, pp. 31–34"
+  }
+]

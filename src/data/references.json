@@ -1,23 +1,35 @@
 {
   "25332777": [
     {
-      "page": 7,
+      "page": 9,
+      "text": "X. Cao and W. Xiao. Post correspondence remains undecidable with unique equality continuation. First version. doi:10.5281/zenodo.25332777."
+    },
+    {
+      "page": 9,
+      "text": "V. Halava, T. Harju, M. Hirvensalo and J. Karhumäki. Post Correspondence Problem for short words. Information Processing Letters (2008). doi:10.1016/j.ipl.2008.04.013."
+    },
+    {
+      "page": 9,
+      "text": "M. Minsky. Recursive unsolvability of Post’s problem of tag and other topics in theory of Turing machines. Ann. of Math. (1961). doi:10.2307/1970290."
+    },
+    {
+      "page": 9,
       "text": "V. Halava, T. Harju, J. Karhumäki and M. Latteux. Extension of the decidability of the marked PCP to instances with unique blocks. Theoret. Comput. Sci. 380 (2007), 355–362. doi:10.1016/j.tcs.2007.03.024."
     },
     {
-      "page": 7,
+      "page": 9,
       "text": "H. Wang. Tag systems and lag systems. Math. Ann. 152 (1963), 65–74."
     },
     {
-      "page": 7,
+      "page": 9,
       "text": "T. Neary. Undecidability in binary tag systems and the Post correspondence problem for four pairs of words. arXiv:1312.6700."
     },
     {
-      "page": 7,
+      "page": 9,
       "text": "V. Halava and T. Harju. Infinite solutions of the marked Post correspondence problem. Formal and Natural Computing, LNCS 2300 (2002), 57–68."
     },
     {
-      "page": 7,
+      "page": 9,
       "text": "V. Halava, M. Hirvensalo and R. de Wolf. Marked PCP is decidable. Theoret. Comput. Sci. 255 (2001), 193–204."
     }
   ],
@@ -71,31 +83,39 @@
   ],
   "25332637": [
     {
-      "page": 18,
+      "page": 32,
+      "text": "X. Cao and W. Xiao. Ground-State Entanglement in High-Field Quantum Ising Models. Version 1. doi:10.5281/zenodo.25332637."
+    },
+    {
+      "page": 32,
+      "text": "Y. Chen and R. Eldan. Localization schemes: A framework for proving mixing bounds for Markov chains. arXiv:2203.04163."
+    },
+    {
+      "page": 32,
       "text": "P. M. Schindler, T. Guaita, T. Shi, E. Demler and J. I. Cirac. A variational Ansatz for the ground state of the quantum Sherrington–Kirkpatrick model. Phys. Rev. Lett. 129 (2022), 220401. arXiv:2204.02923."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "C. Manai and S. Warzel. Correlation inequalities for transversal field models with application to quantum glasses. arXiv:2608.23177."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "T.-D. Vuong. A computational phase diagram for the transverse field Ising model. arXiv:2610.02079."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "L. Gross. Logarithmic Sobolev inequalities. Amer. J. Math. 97 (1975), 1061–1083."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "P. Diaconis and L. Saloff-Coste. Logarithmic Sobolev inequalities for finite Markov chains. Ann. Appl. Probab. 6 (1996), 695–750. doi:10.1214/aoap/1034968224."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "F. Krzakala, A. Rosso, G. Semerjian and F. Zamponi. On the path integral representation for quantum spin models and its application to the quantum cavity method and to Monte Carlo simulations. arXiv:0807.2553."
     },
     {
-      "page": 18,
+      "page": 32,
       "text": "L. Causer, K. Sfairopoulos, J. F. Mair and J. P. Garrahan. Rejection-free quantum Monte Carlo in continuous time from transition path sampling. arXiv:2305.08935."
     }
   ],
@@ -153,23 +173,27 @@
   ],
   "25332488": [
     {
-      "page": 14,
+      "page": 18,
       "text": "V. Halava, M. Hirvensalo and R. de Wolf. Decidability and undecidability of marked PCP. STACS (1999), 207–216. See the concluding questions."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "V. Halava, M. Hirvensalo and R. de Wolf. Marked PCP is decidable. Theoret. Comput. Sci. 255 (2001), 193–204. doi:10.1016/S0304-3975(99)00163-2."
     },
     {
-      "page": 14,
+      "page": 19,
       "text": "L. Ciobanu and A. D. Logan. The Post Correspondence Problem and equalisers for certain free group and monoid morphisms. arXiv:2002.07574."
     },
     {
-      "page": 14,
+      "page": 19,
       "text": "V. Halava and T. Harju. Infinite solutions of the marked Post correspondence problem. Formal and Natural Computing, LNCS 2300 (2002), 57–68. doi:10.1007/3-540-45711-9_4."
     },
     {
-      "page": 14,
+      "page": 19,
+      "text": "X. Cao and W. Xiao. The Complexity of Marked Post Correspondence. Version 1. doi:10.5281/zenodo.25332488."
+    },
+    {
+      "page": 19,
       "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
     }
   ],
@@ -343,24 +367,32 @@
   ],
   "25326955": [
     {
-      "page": 14,
+      "page": 16,
+      "text": "M. Shirmohammadi and J. Worrell. Positivity of second-order nearly linearly recurrent sequences. arXiv:2508.00944v4, Theorem 3."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Transcendental distances between finite Markov chains. First version. doi:10.5281/zenodo.25326955."
+    },
+    {
+      "page": 16,
       "text": "T. Chen and S. Kiefer. On the total variation distance of labelled Markov chains. LICS, 2014. arXiv:1405.2852."
     },
     {
-      "page": 14,
+      "page": 16,
       "text": "S. Kiefer. On computing the total variation distance of hidden Markov models. ICALP, 2018. doi:10.4230/LIPIcs.ICALP.2018.130."
     },
     {
-      "page": 14,
+      "page": 16,
       "text": "N. Piterman. From nondeterministic Büchi and Streett automata to deterministic parity automata. Logical Methods in Computer Science 3(3), 2007. doi:10.2168/LMCS-3(3:5)2007."
     },
     {
-      "page": 14,
+      "page": 16,
       "text": "R. I. Soare. Recursively Enumerable Sets and Degrees. Springer, 1987."
     },
     {
-      "page": 14,
-      "text": "X. Cao and W. Xiao. Small probabilistic automata with undecidable acceptance problems. Companion manuscript, 2026."
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Small probabilistic automata with undecidable acceptance problems. Preprint. doi:10.5281/zenodo.25327137."
     }
   ],
   "25298006": [
@@ -4887,6 +4919,138 @@
     {
       "page": 51,
       "text": "W. Xiao, P. Zhu, and C. Li. QuIVer: Efficient graph indexing with two-bit construction and navigation, 2026. URL https://arxiv.org/abs/2605.02171."
+    }
+  ],
+  "25397511": [
+    {
+      "page": 14,
+      "text": "I. Potapov and P. Semukhin. Decidability of the membership problem for \\(2\\times2\\) integer matrices. arXiv:1604.02303."
+    },
+    {
+      "page": 15,
+      "text": "R. Dong. The identity problem in the special affine group of \\(\\mathbb Z^2\\). Logical Methods in Computer Science 21 (2025)."
+    },
+    {
+      "page": 15,
+      "text": "J. Cassaigne and F. Nicolas. On the decidability of semigroup freeness. RAIRO Theor. Inform. Appl. 46 (2012), 355–399."
+    },
+    {
+      "page": 15,
+      "text": "U. Andrews, S. Lempp, J. S. Miller, K. M. Ng, L. San Mauro and A. Sorbi. Universal computably enumerable equivalence relations. J. Symbolic Logic 79 (2014), 60–88. doi:10.1017/jsl.2013.8."
+    },
+    {
+      "page": 15,
+      "text": "O. Bogopolski, A. Martino and E. Ventura. Orbit decidability and the conjugacy problem for some extensions of groups. arXiv:0712.3104."
+    },
+    {
+      "page": 15,
+      "text": "C. H. Bennett. Logical reversibility of computation. IBM J. Res. Develop. 17 (1973), 525–532."
+    },
+    {
+      "page": 15,
+      "text": "E. Ventura. Group-theoretic orbit decidability. Groups Complexity Cryptology 6 (2014), 133–148. doi:10.1515/gcc-2014-0012."
+    }
+  ],
+  "25397525": [
+    {
+      "page": 43,
+      "text": "G. E. Sacks. Higher Recursion Theory. Springer, 1990."
+    },
+    {
+      "page": 43,
+      "text": "O. Finkel. Three applications to rational relations of the high undecidability of the infinite Post correspondence problem in a regular \\(\\omega\\)-language. arXiv:1107.5886."
+    },
+    {
+      "page": 43,
+      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+    },
+    {
+      "page": 43,
+      "text": "O. Finkel, V. Halava, T. Harju and E. Sahla. On bi-infinite and conjugate Post correspondence problems. RAIRO Theor. Inform. Appl. 57 (2023), article 7. doi:10.1051/ita/2023008."
+    },
+    {
+      "page": 43,
+      "text": "O. Finkel and V. Halava. On the complexity of the bi-infinite Post correspondence problem. arXiv:2606.10930, 2026."
+    },
+    {
+      "page": 43,
+      "text": "V. Halava, M. Hirvensalo and R. de Wolf. Decidability and undecidability of marked PCP. STACS (1999), 207–216."
+    },
+    {
+      "page": 43,
+      "text": "X. Cao and W. Xiao. The exact decidability threshold for the infinite Post correspondence problem. Preprint, 2026. doi:10.5281/zenodo.25202792."
+    }
+  ],
+  "25397533": [
+    {
+      "page": 25,
+      "text": "Š. Holub. Binary equality sets are generated by two words. arXiv:1209.4061."
+    },
+    {
+      "page": 25,
+      "text": "A. D. Logan. The equalizer conjecture for the free group of rank two. arXiv:2003.05270."
+    },
+    {
+      "page": 25,
+      "text": "L. Ciobanu and A. D. Logan. The Post Correspondence Problem and equalisers for certain free group and monoid morphisms. ICALP 2020. doi:10.4230/LIPIcs.ICALP.2020.120."
+    },
+    {
+      "page": 25,
+      "text": "L. Ciobanu and A. D. Logan. Fixed points and stable images of endomorphisms for the free group of rank two. arXiv:2009.04937."
+    },
+    {
+      "page": 25,
+      "text": "A. Carvalho. The Post Correspondence Problem for free groups is undecidable. arXiv:2607.13951."
+    },
+    {
+      "page": 25,
+      "text": "D. J. Collins and E. C. Turner. All automorphisms of free groups with maximal rank fixed subgroups. Math. Proc. Cambridge Philos. Soc. doi:10.1017/S0305004100074466."
+    },
+    {
+      "page": 25,
+      "text": "M. R. Bridson and R. D. Wade. Direct products of free groups in \\(\\operatorname{Aut}(F_N)\\). Geom. Funct. Anal. doi:10.1007/s00039-024-00688-5."
+    },
+    {
+      "page": 25,
+      "text": "I. Mineyev. Submultiplicativity and the Hanna Neumann conjecture. Ann. of Math. 175 (2012), 393–414."
+    }
+  ],
+  "25397557": [
+    {
+      "page": 35,
+      "text": "P. Rudnicki and G. J. Woeginger. The Post Correspondence Problem over a Unary Alphabet. Appl. Math. Lett. 16 (2003), 723–727."
+    },
+    {
+      "page": 35,
+      "text": "X. Cao and W. Xiao. The Post Correspondence Problem Is Undecidable with Three Pairs. doi:10.5281/zenodo.25297734."
+    },
+    {
+      "page": 35,
+      "text": "A. Tarski. A Decision Method for Elementary Algebra and Geometry. University of California Press."
+    },
+    {
+      "page": 35,
+      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+    },
+    {
+      "page": 35,
+      "text": "A. Ehrenfeucht, J. Karhumäki and G. Rozenberg. The (generalized) Post correspondence problem with lists consisting of two words is decidable. Theoret. Comput. Sci. 21 (1982), 119–144."
+    },
+    {
+      "page": 35,
+      "text": "V. Halava, T. Harju and M. Hirvensalo. Binary (generalized) Post correspondence problem. Theoret. Comput. Sci. 276 (2002), 183–204. doi:10.1016/S0304-3975(01)00157-8."
+    },
+    {
+      "page": 35,
+      "text": "V. Halava and Š. Holub. Binary (generalized) Post correspondence problem is in P. TUCS Technical Report 785, 2006."
+    },
+    {
+      "page": 35,
+      "text": "Š. Holub. Binary equality sets are generated by two words. arXiv:1209.4061."
+    },
+    {
+      "page": 35,
+      "text": "Š. Holub. Binary morphisms with stable suffix complexity."
     }
   ]
 }

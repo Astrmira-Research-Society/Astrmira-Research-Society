@@ -97,7 +97,7 @@
     "topic": "geometry"
   },
   "25202792": {
-    "topic": "logic"
+    "topic": "correspondence"
   },
   "25203113": {
     "topic": "logic"
@@ -228,7 +228,7 @@
     ]
   },
   "25297734": {
-    "topic": "logic",
+    "topic": "correspondence",
     "cover": [
       "三对词的波斯特",
       "对应问题不可判定"
@@ -313,7 +313,7 @@
     ]
   },
   "25332777": {
-    "topic": "logic",
+    "topic": "correspondence",
     "cover": [
       "唯一延拓条件下",
       "波斯特对应问题",
@@ -350,7 +350,7 @@
     ]
   },
   "25332488": {
-    "topic": "logic",
+    "topic": "correspondence",
     "cover": [
       "标记波斯特",
       "对应问题的复杂性"
@@ -369,6 +369,38 @@
     "cover": [
       "有限马尔可夫链的",
       "迹距离可以是超越数"
+    ]
+  },
+  "25397511": {
+    "topic": "logic",
+    "cover": [
+      "三维整数矩阵的",
+      "不可判定性：轨道、",
+      "成员资格与自由性"
+    ]
+  },
+  "25397525": {
+    "topic": "correspondence",
+    "cover": [
+      "三对词的无限",
+      "波斯特对应：",
+      "解空间与对齐代价"
+    ]
+  },
+  "25397533": {
+    "topic": "correspondence",
+    "cover": [
+      "秩二自由群上",
+      "波斯特对应问题的",
+      "多项式时间算法"
+    ]
+  },
+  "25397557": {
+    "topic": "correspondence",
+    "cover": [
+      "从两对词到三对词：",
+      "波斯特对应问题的",
+      "解与计数"
     ]
   }
 }

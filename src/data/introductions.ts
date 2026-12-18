@@ -1,4 +1,8 @@
 export const introductions = {
+  correspondence: [
+    '把若干对词排成两行，每一步都在两行末尾接上同一对词。能让上下两行完全相同吗？从两对词增加到三对词，求解和计数的难度都随之改变。若允许两行无限延伸，还得考虑从哪里开始对齐。',
+    'Choose a pair of words at each step and append one word to each of two rows. Can the rows ever match? Going from two pairs to three changes the cost of finding and counting matches. For rows extending infinitely in both directions, the choice of alignment matters too.',
+  ],
   astro: [
     '两座星系的暗物质分布在中心相差很大，恒星的运动却能相似到什么程度？在脉冲星计时阵列中，哪些引力波背景图样很难分辨？这两项研究分别考察了样本数量与观测方向对分辨能力的影响。',
     'How different can two central dark matter profiles be while producing nearly indistinguishable stellar motions? Which patterns in a gravitational-wave sky can escape a pulsar timing array? These papers examine how sample size and observing geometry limit what we can infer.',

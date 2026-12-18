@@ -1,0 +1,86 @@
+[
+  {
+    "id": "all-effectively-closed-binary-classes-with-three-pairs",
+    "title": "All effectively closed binary classes with three pairs",
+    "statement": "For fixed nonempty binary words U, V, X, Y, varying n in the pairs (U, 0), (V, 0), (U, XYⁿ) realizes any effectively closed binary class. The entire space of right-infinite index solutions and the entire space of common outputs are each computably homeomorphic to the given class.",
+    "page": 1,
+    "source": "Theorem 1, part 1"
+  },
+  {
+    "id": "recovering-each-choice-from-two-adjacent-indices",
+    "title": "Recovering each choice from two adjacent indices",
+    "statement": "After the initial A, occurrences of AD and DA decode successive bits. Neither a solution nor its common output is ultimately periodic, and there is no finite nonempty match. The realization preserves individual Turing degrees and permits a nonempty solution space with no computable point.",
+    "page": 7,
+    "source": "Theorem 1, part 2 and Part I §§5–6, pp. 6–8"
+  },
+  {
+    "id": "sparse-branching-without-loss-of-universality",
+    "title": "Sparse branching without loss of universality",
+    "statement": "For any prescribed rational ε > 0 the fixed words can be chosen so that there are at most exp(Cₙ j^(ε)) distinct solution prefixes of length j ≥ 1 for a constant Cₙ. This counts prefixes at the designated origin.",
+    "page": 7,
+    "source": "Theorem 1, part 3 and Part I §5"
+  },
+  {
+    "id": "recurrence-of-a-fixed-adjacent-pair",
+    "title": "Recurrence of a fixed adjacent pair",
+    "statement": "Asking whether some solution contains infinitely many occurrences of AD is Σ¹₁-complete in the three-pair coding. Encoding each child number by a run of ones followed by zero turns infinitely many completed codes into an infinite branch of the given computable tree.",
+    "page": 8,
+    "source": "Part I §6"
+  },
+  {
+    "id": "a-sharp-arity-threshold-for-free-translation",
+    "title": "A sharp arity threshold for free translation",
+    "statement": "When the two outputs on the whole line may be relatively translated, existence is decidable in polynomial time for at most two explicit pairs. It is Σ⁰₂-complete for three distinct binary pairs, even of the form (U, 0), (V, 0), (U, W).",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "one-canonical-origin-in-every-solution-orbit",
+    "title": "One canonical origin in every solution orbit",
+    "statement": "For a separate three-pair construction every solution has exactly one CAC. Placing its A at zero gives a section computably homeomorphic to the prescribed effectively closed class. The full solution space is the disjoint union of its clopen translates.",
+    "page": 3,
+    "source": "Theorem 4"
+  },
+  {
+    "id": "separating-a-common-start-from-a-free-shift",
+    "title": "Separating a common start from a free shift",
+    "statement": "One canonical-section construction has a variable image XYⁿ and no common-start right ray. A split version uses XYⁿZ and has exactly one zero-displacement representative per orbit at a fixed index offset from the marker.",
+    "page": 20,
+    "source": "Part III §4 and Theorem 4"
+  },
+  {
+    "id": "translating-a-symbolic-path-without-spurious-alignments",
+    "title": "Translating a symbolic path without spurious alignments",
+    "statement": "The construction encodes two weighted clocks in three binary pairs. Decoding an arbitrary match recovers a symbolic path and two symbol lines related by a single translation, including when the initial offset is not chosen by the encoding.",
+    "page": 31,
+    "source": "Part V §§6–7, pp. 29–31"
+  },
+  {
+    "id": "two-tests-for-marked-tables-of-fixed-arity",
+    "title": "Two tests for marked tables of fixed arity",
+    "statement": "For r tiles marked in both rows and total written length N, the algorithm tests both unrestricted bi-infinite existence and existence with periodic indices in time (2 + N) raised to O(r). A bounded-displacement cut on recurring tables and growth of return projections control the search.",
+    "page": 31,
+    "source": "Part VI §1, Lemmas 6–7 and the bound on p. 39"
+  },
+  {
+    "id": "hard-alignment-with-one-varying-bifix-image",
+    "title": "Hard alignment with one varying bifix image",
+    "statement": "At a separate fixed arity, all but one binary image stay fixed and the last image is XYᵗ. Successful parameters form a Σ⁰₂-complete set even with both rows prefix- and suffix-incomparable, unique alignment for each solution and no periodic index solution.",
+    "page": 2,
+    "source": "Theorem 3 and Part VII"
+  },
+  {
+    "id": "exact-orbit-displacement-from-a-nonhalting-input",
+    "title": "Exact orbit displacement from a nonhalting input",
+    "statement": "At t = 2ᵉ − 1 the bifix family has one orbit for each n outside the halting domain of program e. Every orbit has a computable representative and least absolute displacement a·2ⁿ + b for fixed positive constants a and b.",
+    "page": 42,
+    "source": "Part VII, pp. 39 and 42, §5"
+  },
+  {
+    "id": "no-computable-shortlist-of-successful-shifts",
+    "title": "No computable shortlist of successful shifts",
+    "statement": "For a prescribed shift, nested finite windows give a Π⁰₁ upper bound. In either hard family no algorithm can supply a finite list guaranteed to contain a successful shift on every positive instance, even when the list may depend on the entire table.",
+    "page": 43,
+    "source": "Three restrictions on the alignment, pp. 42–43"
+  }
+]

@@ -1,0 +1,17 @@
+# New Zenodo edition numbers resolve to the existing work and its reader.
+/papers/25397413 /papers/25332777/ 301
+/papers/25397413/* /papers/25332777/:splat 301
+/:lang/research/25397413 /:lang/research/25332777/ 301
+/:lang/research/25397413/* /:lang/research/25332777/:splat 301
+/papers/25397466 /papers/25326955/ 301
+/papers/25397466/* /papers/25326955/:splat 301
+/:lang/research/25397466 /:lang/research/25326955/ 301
+/:lang/research/25397466/* /:lang/research/25326955/:splat 301
+/papers/25397476 /papers/25332488/ 301
+/papers/25397476/* /papers/25332488/:splat 301
+/:lang/research/25397476 /:lang/research/25332488/ 301
+/:lang/research/25397476/* /:lang/research/25332488/:splat 301
+/papers/25397479 /papers/25332637/ 301
+/papers/25397479/* /papers/25332637/:splat 301
+/:lang/research/25397479 /:lang/research/25332637/ 301
+/:lang/research/25397479/* /:lang/research/25332637/:splat 301

@@ -1,51 +1,79 @@
 [
   {
+    "id": "a-transcendental-distance-witnessed-by-the-first-one",
+    "title": "A transcendental distance witnessed by the first one",
+    "statement": "In a three-state binary source with strictly positive rational label matrices, two rational priors have trace distance approximately 0.02941619. The first occurrence time of one retains the full distance. Its exact value is the sum of |aₙ|/10ⁿ divided by 75, where a₀ = 1, a₁ = −11 and aₙ₊₂ = −aₙ₊₁ − 2aₙ.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "an-effective-reset-dichotomy-through-three-states",
+    "title": "An effective reset dichotomy through three states",
+    "statement": "For a common binary chain with strictly positive rational label matrices, rational priors and rank-one M₁, one can decide whether the trace distance is rational or transcendental in dimensions up to three. Three states are necessary and sufficient for transcendence in this class.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "two-states-exclude-every-regular-optimal-test",
+    "title": "Two states exclude every regular optimal test",
+    "statement": "Without the reset assumption, a two-state positive rational binary source has optimal events of irrational mass under the mean fair-coin law. No ω-regular event attains the distance, even up to null sets. A one-state source cannot have this property.",
+    "page": 3,
+    "source": "Proposition 3, pp. 3–4"
+  },
+  {
     "id": "liouville-distance-with-a-fair-average-trace",
     "title": "Liouville distance with a fair average trace",
     "statement": "One thirteen-state binary edge-labelled Markov chain has strictly positive rational matrices and priors whose trace laws average to an i.i.d. fair coin process but have Liouville total variation distance. An open event attains the distance and no ω-regular event does.",
-    "page": 1,
-    "source": "Theorem 1"
+    "page": 4,
+    "source": "Theorem 4"
   },
   {
     "id": "separating-a-rational-resolvent-from-a-sparse-series",
     "title": "Separating a rational resolvent from a sparse series",
     "statement": "The signed contribution to the distance is evaluated by one rational matrix inverse. Positive corrections at exceptional word lengths beginning 4, 8, 23, 268 and 65557 form a lacunary series yielding the Liouville approximation.",
-    "page": 3,
-    "source": "§§2–4, pp. 2–3"
+    "page": 5,
+    "source": "§§4–6, pp. 4–6"
   },
   {
     "id": "rapid-hidden-mixing-with-transcendental-distance",
     "title": "Rapid hidden mixing with transcendental distance",
     "statement": "A four-label variant on thirteen states has identical rows after summing the label matrices, yet retains Liouville trace distance. A 52-state move-then-emit realization has identical transition rows after two steps.",
-    "page": 3,
-    "source": "§5, pp. 3–4"
+    "page": 6,
+    "source": "§7"
   },
   {
     "id": "joint-algebraic-independence-along-one-line-of-priors",
     "title": "Joint algebraic independence along one line of priors",
     "statement": "With the binary chain and uniform reference fixed, distances and right derivatives at distinct real algebraic parameters in [1,101/100] are jointly algebraically independent over the algebraic numbers. At rational parameters every one of these values is Liouville.",
-    "page": 4,
-    "source": "Theorem 2"
+    "page": 7,
+    "source": "Theorem 5"
   },
   {
     "id": "strict-convexity-with-a-dense-set-of-corners",
     "title": "Strict convexity with a dense set of corners",
     "statement": "The distance along this line of priors is strictly convex and has dense rational corners. It is differentiable at every irrational parameter and at each rational parameter with odd reduced denominator.",
-    "page": 4,
-    "source": "Theorem 2 and §6, pp. 4–6"
+    "page": 7,
+    "source": "Theorem 5 and §8, pp. 7–8"
   },
   {
     "id": "four-exact-questions-at-the-second-arithmetical-level",
     "title": "Four exact questions at the second arithmetical level",
     "statement": "Rationality, algebraicity, attainment at finite depth and attainment by an ω-regular test are each Σ⁰₂-complete. Hardness already holds for fixed strictly positive binary label matrices, a uniform reference and a variable positive rational prior.",
-    "page": 6,
-    "source": "Theorem 3"
+    "page": 9,
+    "source": "Theorem 6"
+  },
+  {
+    "id": "exact-equality-despite-a-rationality-promise",
+    "title": "Exact equality despite a rationality promise",
+    "statement": "Even when the trace distance is promised rational, equality to an input rational is co-c.e.-complete. In the two fixed constructions truncation after successive blocks of three observations has a uniform geometric error bound.",
+    "page": 12,
+    "source": "§10, Exact classifications"
   },
   {
     "id": "small-near-uniform-realizations-of-all-four-lower-bounds",
     "title": "Small near-uniform realizations of all four lower bounds",
     "statement": "Seven states on three letters or thirteen states on two suffice for all four hardness results. Only three prior entries need vary, and the tables and priors can be chosen within any prescribed relative tolerance of uniform.",
-    "page": 10,
-    "source": "Theorem 5"
+    "page": 12,
+    "source": "Theorem 8"
   }
 ]

@@ -1,7 +1,506 @@
 [
   {
+    "id": "25397557",
+    "date": "2026-12-18",
+    "original": "From Two to Three Pairs: Witnesses and Counting in Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397557",
+    "family": "10.5281/zenodo.25397556",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397557",
+    "license": "cc-by-4.0",
+    "abstract": "With two pairs of explicit words, one can print a shortest Post correspondence solution in polynomial time, even with arbitrary boundary words. For ordinary correspondence, an index bound in binary still allows polynomial-time decision. With three pairs of nonempty binary words the bounded problem becomes NP-complete for unary bounds and NEXP-complete for binary bounds. Counting solutions gives the corresponding #P and #EXP completeness results by parsimonious reductions, even when counting distinct common outputs. The hard instances have all first returns at one length. We obtain this property by recovering an entire computation from each return and forcing a unique encoding of each transition history. On the two-pair side a polynomial bound on residual words yields an explicit automaton unless both rows are periodic.",
+    "keywords": [
+      "bounded Post correspondence problem",
+      "counting complexity",
+      "word equations",
+      "parsimonious reductions",
+      "finite automata"
+    ],
+    "versions": [
+      {
+        "title": "From Two to Three Pairs: Witnesses and Counting in Post Correspondence",
+        "doi": "10.5281/zenodo.25397557",
+        "date": "2026-12-18",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25397557"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bounded-correspondence-source.zip",
+        "url": "https://zenodo.org/records/25397557/files/bounded-correspondence-source.zip"
+      },
+      {
+        "name": "bounded-correspondence-checks.zip",
+        "url": "https://zenodo.org/records/25397557/files/bounded-correspondence-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25297734"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      }
+    ],
+    "pages": 35,
+    "html": true
+  },
+  {
+    "id": "25397533",
+    "date": "2026-12-18",
+    "original": "Polynomial-Time Post Correspondence in Free Groups of Source Rank Two",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397533",
+    "family": "10.5281/zenodo.25397532",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397533",
+    "license": "cc-by-4.0",
+    "abstract": "For two homomorphisms from the free group of rank two to any free group, we solve g(w)c=d h(w) in polynomial time on explicit words, even with a rational constraint. With an injective map we print a representative and a basis of the solution coset. The geometry behind the algorithm gives two sharp finite determination results. Among arbitrarily many consistent equations on one word, three determine all solutions. Four suffice to witness inconsistency. Conversely, in any language three words test agreement of all pairs of homomorphisms, and four suffice with constants. Both selections take polynomial time for explicit equations and finite automata. A single configuration gives all four lower bounds.",
+    "keywords": [
+      "free groups",
+      "Post correspondence problem",
+      "equalizers",
+      "rational constraints",
+      "test sets"
+    ],
+    "versions": [
+      {
+        "title": "Polynomial-Time Post Correspondence in Free Groups of Source Rank Two",
+        "doi": "10.5281/zenodo.25397533",
+        "date": "2026-12-18",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25397533"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "rank-two-correspondence-source.zip",
+        "url": "https://zenodo.org/records/25397533/files/rank-two-correspondence-source.zip"
+      },
+      {
+        "name": "rank-two-correspondence-checks.zip",
+        "url": "https://zenodo.org/records/25397533/files/rank-two-correspondence-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1017/S0305004100074466"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00039-024-00688-5"
+      }
+    ],
+    "pages": 25,
+    "html": true
+  },
+  {
+    "id": "25397525",
+    "date": "2026-12-18",
+    "original": "Three Pairs in Infinite Post Correspondence: Solution Spaces and the Cost of Alignment",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397525",
+    "family": "10.5281/zenodo.25397524",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397525",
+    "license": "cc-by-4.0",
+    "abstract": "Three binary word pairs can have infinite matches but no computable infinite match. With a common start, varying just one repetition count realizes every effectively closed binary class as the entire space of infinite index solutions and also as the space of common outputs. Two adjacent indices recover each choice. On a two-sided line a unique marker gives a canonical section with the same universality. Allowing arbitrary relative translation makes existence Σ⁰₂-complete at three pairs, whereas two pairs admit a polynomial-time algorithm. We distinguish choosing a solution from finding an alignment and give a separate fixed-arity bifix construction with a single variable image.",
+    "keywords": [
+      "infinite Post correspondence problem",
+      "effectively closed sets",
+      "computability theory",
+      "symbolic dynamics",
+      "arithmetical hierarchy"
+    ],
+    "versions": [
+      {
+        "title": "Three Pairs in Infinite Post Correspondence: Solution Spaces and the Cost of Alignment",
+        "doi": "10.5281/zenodo.25397525",
+        "date": "2026-12-18",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25397525"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "infinite-correspondence-spaces-source.zip",
+        "url": "https://zenodo.org/records/25397525/files/infinite-correspondence-spaces-source.zip"
+      },
+      {
+        "name": "infinite-correspondence-spaces-checks.zip",
+        "url": "https://zenodo.org/records/25397525/files/infinite-correspondence-spaces-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1051/ita/2023008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25202792"
+      }
+    ],
+    "pages": 43,
+    "html": true
+  },
+  {
+    "id": "25397511",
+    "date": "2026-12-18",
+    "original": "Undecidability in Dimension Three: Orbits, Membership and Freeness of Integral Matrices",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397511",
+    "family": "10.5281/zenodo.25397510",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397511",
+    "license": "cc-by-4.0",
+    "abstract": "A fixed free group of area-preserving integral affine transformations of the plane has a computably enumerable complete vector orbit. We give a single group in which universal orbit equivalence, undecidable stabilizer triviality and a complete forward orbit occur on disjoint sets of inputs. On the forward orbit the unique transporter has a positive spelling. A shear forces a positive product to remove its own linear part, making membership in a fixed semigroup undecidable even on unipotent targets with at most one spelling. In another family only one matrix varies, and the positive semigroup is either free on the tuple or defined by one nonoverlapping relation. Distinguishing the alternatives is undecidable. All matrices have determinant one in dimension three.",
+    "keywords": [
+      "matrix semigroups",
+      "orbit decidability",
+      "semigroup membership",
+      "freeness problem",
+      "affine transformations"
+    ],
+    "versions": [
+      {
+        "title": "Undecidability in Dimension Three: Orbits, Membership and Freeness of Integral Matrices",
+        "doi": "10.5281/zenodo.25397511",
+        "date": "2026-12-18",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25397511"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "affine-matrix-undecidability-source.zip",
+        "url": "https://zenodo.org/records/25397511/files/affine-matrix-undecidability-source.zip"
+      },
+      {
+        "name": "affine-matrix-undecidability-checks.zip",
+        "url": "https://zenodo.org/records/25397511/files/affine-matrix-undecidability-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1017/jsl.2013.8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1515/gcc-2014-0012"
+      }
+    ],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25332637",
+    "date": "2026-12-18",
+    "original": "Ground-State Entanglement in High-Field Quantum Ising Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397479",
+    "family": "10.5281/zenodo.25332636",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397479",
+    "license": "cc-by-4.0",
+    "abstract": "For an Ising interaction of either sign in a sufficiently strong transverse field, the sum of squared couplings across a cut determines the order of the ground-state Rényi entropy of every fixed order greater than one. The comparison holds simultaneously for all cuts, with constants independent of system size. In the presence of longitudinal fields it suffices that the one-spin magnetizations stay uniformly away from saturation. For the von Neumann entropy we give two sharp logarithmic envelopes. For Gaussian quantum Sherrington–Kirkpatrick couplings of variance k²/n, unit transverse fields and zero longitudinal fields, a separate signed argument gives the order k²|A||Aᶜ|/n simultaneously over all cuts and 0 < k ≤ 1/2 + η for some absolute η > 0, with high probability. The proof converts purity into an affinity between two classical laws and estimates both the response and the cost of swapping two ground-state replicas.",
+    "keywords": [
+      "Quantum Ising model",
+      "Ground-state entanglement",
+      "Rényi entropy",
+      "Von Neumann entropy",
+      "Quantum spin glasses",
+      "Sherrington–Kirkpatrick model",
+      "Signed interactions"
+    ],
+    "versions": [
+      {
+        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
+        "doi": "10.5281/zenodo.25397479",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397479"
+      },
+      {
+        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
+        "doi": "10.5281/zenodo.25332637",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332637"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-entanglement-v2-source.zip",
+        "url": "https://zenodo.org/records/25397479/files/ising-entanglement-v2-source.zip"
+      },
+      {
+        "name": "ising-entanglement-v2-checks.zip",
+        "url": "https://zenodo.org/records/25397479/files/ising-entanglement-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1214/aoap/1034968224"
+      }
+    ],
+    "pages": 32,
+    "html": true
+  },
+  {
+    "id": "25332488",
+    "date": "2026-12-18",
+    "original": "The Complexity of Marked Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397476",
+    "family": "10.5281/zenodo.25332487",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397476",
+    "license": "cc-by-4.0",
+    "abstract": "When the first letter of every image identifies its tile separately in each row, we construct a compressed basis of all Post correspondence solutions in polynomial time. For a fixed number of tiles we can also print the entire basis in polynomial time. With r ≥ 2 tiles and total input length N, the generators have length N raised to the power O(r¹²), and the necessary degree grows at least linearly with r. If identification takes two symbols, one fixed odd image among otherwise even images makes finite correspondence undecidable, even with distinct two-letter suffixes in each row. With only even lengths, grouping letters restores the algorithm. The compression and undecidability results answer two questions of Halava, Hirvensalo and de Wolf.",
+    "keywords": [
+      "Post correspondence problem",
+      "Marked morphisms",
+      "Decidability",
+      "Computational complexity",
+      "Compressed words",
+      "Formal verification",
+      "Fixed source rank"
+    ],
+    "versions": [
+      {
+        "title": "The Complexity of Marked Post Correspondence",
+        "doi": "10.5281/zenodo.25397476",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397476"
+      },
+      {
+        "title": "The Complexity of Marked Post Correspondence",
+        "doi": "10.5281/zenodo.25332488",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332488"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "marked-correspondence-v2-source.zip",
+        "url": "https://zenodo.org/records/25397476/files/marked-correspondence-v2-source.zip"
+      },
+      {
+        "name": "marked-correspondence-v2-checks.zip",
+        "url": "https://zenodo.org/records/25397476/files/marked-correspondence-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(99)00163-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/3-540-45711-9_4"
+      }
+    ],
+    "pages": 19,
+    "html": true
+  },
+  {
+    "id": "25326955",
+    "date": "2026-12-18",
+    "original": "Transcendental Distances between Finite Markov Chains",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25397466",
+    "family": "10.5281/zenodo.25326954",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25397466",
+    "license": "cc-by-4.0",
+    "abstract": "Three states suffice for a strictly positive rational binary Markov source to have transcendental total variation distance between two trace laws. The time of the first one retains the entire distance. Within this reset class we prove minimality and an effective rationality versus transcendence dichotomy through dimension three. Without a reset two states already suffice to exclude every regular optimal test. A separate thirteen-state construction gives a Liouville distance and joint algebraic independence along a line of priors. For variable inputs we prove Σ⁰₂-completeness of rationality, algebraicity, finite-depth attainment and attainment by an ω-regular test.",
+    "keywords": [
+      "Labelled Markov chains",
+      "total variation distance",
+      "Liouville numbers",
+      "algebraic independence",
+      "computability theory",
+      "Transcendental numbers"
+    ],
+    "versions": [
+      {
+        "title": "Transcendental Distances between Finite Markov Chains",
+        "doi": "10.5281/zenodo.25397466",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397466"
+      },
+      {
+        "title": "Transcendental Distances between Finite Markov Chains",
+        "doi": "10.5281/zenodo.25326955",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25326955"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "trace-distance-v2-source.zip",
+        "url": "https://zenodo.org/records/25397466/files/trace-distance-v2-source.zip"
+      },
+      {
+        "name": "trace-distance-v2-checks.zip",
+        "url": "https://zenodo.org/records/25397466/files/trace-distance-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2018.130"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2168/LMCS-3(3:5)2007"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25327137"
+      }
+    ],
+    "pages": 16,
+    "html": true
+  },
+  {
     "id": "25332777",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "original": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
     "authors": [
       {
@@ -20,21 +519,29 @@
         "affiliation": "Astrmira Tech."
       }
     ],
-    "doi": "10.5281/zenodo.25332777",
+    "doi": "10.5281/zenodo.25397413",
     "family": "10.5281/zenodo.25332776",
     "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25332777",
+    "sourceUrl": "https://zenodo.org/records/25397413",
     "license": "cc-by-4.0",
-    "abstract": "Halava, Harju, Karhumäki and Latteux asked whether Post correspondence is decidable when every comparable but unequal prefix admits at most one comparable one-letter extension, and whether that property is decidable. We give negative answers to both questions. Finite correspondence is computably enumerable complete under the promise, and recognizing the promise is co-computably enumerable complete. The reductions use nonempty binary pairs, a fixed injective uniform upper morphism and a single variable lower image. The finite construction is deterministic even at equality. Removing its terminal tiles gives an infinite problem with at most one solution and no positive finite return. For general instances satisfying the promise we also determine the possible cardinalities, topology and Turing degrees of the infinite solution sets.",
+    "abstract": "Suppose every comparable unequal prefix in Post correspondence has at most one comparable extension by a tile. Finite existence is c.e.-complete even under this promise, and recognizing the promise is co-c.e.-complete. With every image of length one or two, one growing tile and one shrinking tile suffice for the finite problem. A single growing tile suffices for right-infinite existence, which is co-c.e.-complete. These counts are sharp. In a separate binary construction only one lower image varies. We classify the topology and possible degrees of infinite solutions under the promise.",
     "keywords": [
       "Post correspondence problem",
       "Unique equality continuation",
       "Undecidability",
       "Tag systems",
       "Computability theory",
-      "Infinite words"
+      "Infinite words",
+      "Short words"
     ],
     "versions": [
+      {
+        "title": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
+        "doi": "10.5281/zenodo.25397413",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397413"
+      },
       {
         "title": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
         "doi": "10.5281/zenodo.25332777",
@@ -46,21 +553,29 @@
     "also": [],
     "resources": [
       {
-        "name": "unique-continuation-pcp-source.zip",
-        "url": "https://zenodo.org/records/25332777/files/unique-continuation-pcp-source.zip"
+        "name": "unique-continuation-v2-source.zip",
+        "url": "https://zenodo.org/records/25397413/files/unique-continuation-v2-source.zip"
       },
       {
-        "name": "unique-continuation-pcp-checks.zip",
-        "url": "https://zenodo.org/records/25332777/files/unique-continuation-pcp-checks.zip"
+        "name": "unique-continuation-v2-checks.zip",
+        "url": "https://zenodo.org/records/25397413/files/unique-continuation-v2-checks.zip"
       }
     ],
     "relations": [
       {
         "kind": "cites",
+        "id": "10.1016/j.ipl.2008.04.013"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2307/1970290"
+      },
+      {
+        "kind": "cites",
         "id": "10.1016/j.tcs.2007.03.024"
       }
     ],
-    "pages": 7,
+    "pages": 9,
     "html": true
   },
   {
@@ -179,70 +694,6 @@
     ],
     "relations": [],
     "pages": 28,
-    "html": true
-  },
-  {
-    "id": "25332637",
-    "date": "2026-12-17",
-    "original": "Ground-State Entanglement in High-Field Quantum Ising Models",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25332637",
-    "family": "10.5281/zenodo.25332636",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25332637",
-    "license": "cc-by-4.0",
-    "abstract": "For an Ising interaction of either sign in a sufficiently strong transverse field, the sum of squared couplings across a cut determines the order of the ground-state Rényi entropy of every fixed order greater than one. The comparison holds simultaneously for all cuts, with constants independent of system size. In the presence of longitudinal fields it suffices that the one-spin magnetizations stay uniformly away from saturation. For the von Neumann entropy we give two sharp logarithmic envelopes. Applied to the quantum Sherrington–Kirkpatrick model, the result yields a volume law even for balanced cuts selected after observing the couplings. The proof converts purity into an affinity between two classical laws and estimates both the response and the cost of swapping two ground-state replicas.",
-    "keywords": [
-      "Quantum Ising model",
-      "Ground-state entanglement",
-      "Rényi entropy",
-      "Von Neumann entropy",
-      "Quantum spin glasses",
-      "Sherrington–Kirkpatrick model"
-    ],
-    "versions": [
-      {
-        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
-        "doi": "10.5281/zenodo.25332637",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25332637"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ising-cut-entanglement-source.zip",
-        "url": "https://zenodo.org/records/25332637/files/ising-cut-entanglement-source.zip"
-      },
-      {
-        "name": "ising-cut-entanglement-checks.zip",
-        "url": "https://zenodo.org/records/25332637/files/ising-cut-entanglement-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1214/aoap/1034968224"
-      }
-    ],
-    "pages": 18,
     "html": true
   },
   {
@@ -370,74 +821,6 @@
     ],
     "relations": [],
     "pages": 7,
-    "html": true
-  },
-  {
-    "id": "25332488",
-    "date": "2026-12-17",
-    "original": "The Complexity of Marked Post Correspondence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25332488",
-    "family": "10.5281/zenodo.25332487",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25332488",
-    "license": "cc-by-4.0",
-    "abstract": "A word on a list of pairs is a solution of Post correspondence if the two concatenations agree. When the first letter identifies the tile separately in each row, we give a polynomial-time algorithm that constructs a compressed basis of the entire solution monoid. Both alphabets and the number of tiles are part of the input. The expanded basis may be exponentially long even for tile words of length at most two. When two letters are available for identification, the finite problem is undecidable even if the last two letters also identify the tile in each row. A single fixed word of length three among otherwise even-length words suffices. With no odd word, grouping letters in pairs restores decidability. These results answer two questions of Halava, Hirvensalo and de Wolf.",
-    "keywords": [
-      "Post correspondence problem",
-      "Marked morphisms",
-      "Decidability",
-      "Computational complexity",
-      "Compressed words",
-      "Formal verification"
-    ],
-    "versions": [
-      {
-        "title": "The Complexity of Marked Post Correspondence",
-        "doi": "10.5281/zenodo.25332488",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25332488"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "marked-correspondence-source.zip",
-        "url": "https://zenodo.org/records/25332488/files/marked-correspondence-source.zip"
-      },
-      {
-        "name": "marked-correspondence-checks.zip",
-        "url": "https://zenodo.org/records/25332488/files/marked-correspondence-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1016/S0304-3975(99)00163-2"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1007/3-540-45711-9_4"
-      }
-    ],
-    "pages": 14,
     "html": true
   },
   {
@@ -870,77 +1253,6 @@
       }
     ],
     "pages": 12,
-    "html": true
-  },
-  {
-    "id": "25326955",
-    "date": "2026-12-17",
-    "original": "Transcendental Distances between Finite Markov Chains",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25326955",
-    "family": "10.5281/zenodo.25326954",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25326955",
-    "license": "cc-by-4.0",
-    "abstract": "Can the distance between two finite stochastic systems with rational data be transcendental? We construct a single thirteen-state labelled Markov chain on two letters and two initial laws whose trace distance is a Liouville number. All entries are positive rationals and the average trace is a fair coin process. The exceptional lengths in the optimal test are 4, 8, 23, 268, 65557, …. On one line of priors the distances and their right derivatives at distinct algebraic parameters are jointly algebraically independent. We also prove Σ⁰₂-completeness for rationality, algebraicity, attainment at finite depth and attainment by an ω-regular test. We give a direct reduction by computation histories and a smaller realization with seven states on three letters or thirteen on two.",
-    "keywords": [
-      "Labelled Markov chains",
-      "total variation distance",
-      "Liouville numbers",
-      "algebraic independence",
-      "computability theory"
-    ],
-    "versions": [
-      {
-        "title": "Transcendental Distances between Finite Markov Chains",
-        "doi": "10.5281/zenodo.25326955",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25326955"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "transcendental-trace-distance-source.zip",
-        "url": "https://zenodo.org/records/25326955/files/transcendental-trace-distance-source.zip"
-      },
-      {
-        "name": "transcendental-trace-distance-checks.zip",
-        "url": "https://zenodo.org/records/25326955/files/transcendental-trace-distance-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ICALP.2018.130"
-      },
-      {
-        "kind": "cites",
-        "id": "10.2168/LMCS-3(3:5)2007"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25327137"
-      }
-    ],
-    "pages": 14,
     "html": true
   },
   {

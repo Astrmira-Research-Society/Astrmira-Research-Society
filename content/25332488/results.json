@@ -10,7 +10,7 @@
     "id": "recovering-the-entire-solution-monoid",
     "title": "Recovering the entire solution monoid",
     "statement": "A polynomial bound on successor depth ensures that every minimal solution descends to a one-letter equality. Lifting all final literals through a shared concatenation graph gives exactly the generators, whose nonempty concatenations are all positive solutions.",
-    "page": 7,
+    "page": 8,
     "source": "§A.9, pp. 7–8"
   },
   {
@@ -23,7 +23,7 @@
   {
     "id": "two-symbols-at-each-end-still-permit-undecidability",
     "title": "Two symbols at each end still permit undecidability",
-    "statement": "With the first two and last two symbols each identifying the tile in each row, finite nonempty correspondence is Σ⁰₁-complete and right-infinite correspondence is Π⁰₁-complete. Exactly one image has odd length, a fixed word of length three. The alphabet and tile count can both be fixed.",
+    "statement": "With the first two and last two symbols each identifying the tile in each row, finite nonempty correspondence is Σ⁰₁-complete and right-infinite correspondence is Π⁰₁-complete. Exactly one image has odd length, a fixed word of length three. The alphabet and tile count can both be fixed. Only two words need vary in the finite reduction and one in the infinite reduction.",
     "page": 8,
     "source": "§B.1, pp. 8–9"
   },
@@ -35,10 +35,24 @@
     "source": "§B.1"
   },
   {
+    "id": "printing-the-full-basis-at-fixed-rank",
+    "title": "Printing the full basis at fixed rank",
+    "statement": "For r equal to the number of tiles or two, whichever is larger, every minimal marked equality reaches a literal within O(r¹⁰ log N) successor steps. Its original length is at most N raised to O(r¹²). At fixed r one can print the entire free basis in deterministic polynomial time.",
+    "page": 13,
+    "source": "Theorem 1 and §C.6"
+  },
+  {
+    "id": "a-linear-lower-bound-on-the-degree-in-the-tile-count",
+    "title": "A linear lower bound on the degree in the tile count",
+    "statement": "At even ranks r = 2n + 2, a family marked at both ends has input size Θ(nt) and a forced first return of length at least tⁿ. Any polynomial length bound for explicit generators at these ranks needs degree at least (r − 2)/2.",
+    "page": 18,
+    "source": "§C.7"
+  },
+  {
     "id": "formal-bounds-for-the-marked-algorithm",
     "title": "Formal bounds for the marked algorithm",
-    "statement": "The accompanying Lean development proves the marked decision result, generator projection and layer bounds for explicit tables, including a depth bound of 8192 N⁸(1+⌈log₂ N⌉)². The separate undecidability construction uses finite implementation checks.",
-    "page": 13,
+    "statement": "The Lean development covers the marked decision result, generator projection and layer bounds, with depth at most 8192 N⁸(1+⌈log₂ N⌉)² for the formal procedure. The fixed-rank expansion bound in Part C is a separate mathematical argument.",
+    "page": 18,
     "source": "Certification and scope"
   }
 ]

@@ -7,17 +7,31 @@
     "source": "Theorem 1"
   },
   {
+    "id": "one-growing-tile-and-one-shrinking-tile",
+    "title": "One growing tile and one shrinking tile",
+    "statement": "With an upper prefix code and all image lengths in {1, 2}, a single tile of each imbalance suffices for c.e.-complete finite existence under UC3 and co-c.e.-complete promise recognition. The alphabets and number of tiles may grow. For finite existence a one-sided imbalance leaves only a test for an identical pair.",
+    "page": 1,
+    "source": "Theorem 2, pp. 1–2 and Part C"
+  },
+  {
+    "id": "right-infinite-matching-with-one-growing-tile",
+    "title": "Right-infinite matching with one growing tile",
+    "statement": "One growing tile and otherwise balanced tiles of lengths one or two suffice for co-c.e.-complete right-infinite existence. Even at equality at most one extension stays comparable. With no imbalance at all, an identical pair is necessary and sufficient.",
+    "page": 2,
+    "source": "Theorem 2 and §C.4"
+  },
+  {
     "id": "recognizing-the-continuation-promise",
     "title": "Recognizing the continuation promise",
     "statement": "Determining whether a table satisfies UC3 is co-computably enumerable complete. A doubled terminal choice exposes a violation precisely when the simulated tag computation halts.",
-    "page": 3,
+    "page": 4,
     "source": "§A.3"
   },
   {
     "id": "a-unique-possible-infinite-solution",
     "title": "A unique possible infinite solution",
     "statement": "Removing the terminal tiles gives a co-computably enumerable complete infinite correspondence problem with at most one infinite solution and no nonempty finite equality.",
-    "page": 3,
+    "page": 4,
     "source": "§A.4"
   },
   {
@@ -30,7 +44,7 @@
   {
     "id": "first-returns-and-the-topology-of-infinite-matches",
     "title": "First returns and the topology of infinite matches",
-    "statement": "Every infinite solution concatenates first returns forever or escapes after finitely many returns. With one return and an escape the solution space is countably infinite with a unique accumulation point. Two or more returns give a Cantor perfect kernel.",
+    "statement": "Every infinite solution under UC3 concatenates first returns forever or escapes after finitely many returns. With one return and at least one escape the solution space is countably infinite with a unique accumulation point. Two or more returns give a Cantor perfect kernel.",
     "page": 5,
     "source": "§B.1"
   },
@@ -45,7 +59,14 @@
     "id": "the-complexity-of-counting-infinite-solutions",
     "title": "The complexity of counting infinite solutions",
     "statement": "Under the promise, emptiness and uncountability are computably enumerable complete. Having exactly k solutions for fixed positive k, having infinitely many and having countably infinitely many are each complete for differences of computably enumerable sets.",
-    "page": 5,
-    "source": "§B.2"
+    "page": 6,
+    "source": "§B.2, classification table"
+  },
+  {
+    "id": "no-computable-cutoff-for-the-deterministic-search",
+    "title": "No computable cutoff for the deterministic search",
+    "statement": "Even among positive instances of the deterministic finite construction, no computable function of input size bounds either the first return time or the largest pending word before return. A repeated strict residual would repeat the entire subsequent trajectory.",
+    "page": 8,
+    "source": "A deterministic path and an undecidable stopping test"
   }
 ]
