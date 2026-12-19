@@ -1,0 +1,86 @@
+[
+  {
+    "id": "three-fixed-pairs-generate-every-computably-enumerable-language",
+    "title": "Three fixed pairs generate every computably enumerable language",
+    "statement": "For the pairs (0, 00), (0, 1) and (11, 1), every computably enumerable language is the image of a regular selection of matches under an effectively constructed deterministic sequential transducer. Each output has exactly one accepted preimage, a first return to equality. The reader depends on the language.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "simultaneous-minima-of-three-pairs-two-symbols-and-eight-bits",
+    "title": "Simultaneous minima of three pairs, two symbols and eight bits",
+    "statement": "Among nonerasing universal generators the minimum number of pairs is three, the shortest possible maximum entry length is two and the minimum total length is eight. One binary table attains all three even against arbitrary finite output alphabets. The eight bits count only the six word entries.",
+    "page": 1,
+    "source": "Theorem 2 and §5"
+  },
+  {
+    "id": "a-two-clock-characterization-of-equality",
+    "title": "A two-clock characterization of equality",
+    "statement": "An index string determines two bit tracks, marking occurrences of A or C on one and C on the other. Equality holds exactly when the tracks encode a single movement word under their respective codes. The characterization includes infinite rows. In finite matches, zero lead marks the equality cuts.",
+    "page": 2,
+    "source": "§1, Eq. (2)"
+  },
+  {
+    "id": "independent-data-inside-first-returns",
+    "title": "Independent data inside first returns",
+    "statement": "For every N ≥ 1 there are at least 2ᴺ first returns of length 96N. Two data blocks lasting 48 positions on the fast track and 72 on the slow one share a 24-phase compatibility mask. A finite-state reader recovers the bits from the fast track alone.",
+    "page": 3,
+    "source": "Lemma 3 and the 24-phase mask"
+  },
+  {
+    "id": "a-growing-queue-with-a-deterministic-finite-state-check",
+    "title": "A growing queue with a deterministic finite-state check",
+    "statement": "For b-bit packet names one round uses 144b indices, writing three packets and reading two. The gap between the readings grows by one packet per round. Equality enforces their global consistency while the reader checks local transitions and an unambiguous final drain.",
+    "page": 4,
+    "source": "§§3–4 and Figure 1"
+  },
+  {
+    "id": "why-two-nonempty-pairs-cannot-suffice",
+    "title": "Why two nonempty pairs cannot suffice",
+    "statement": "Every equality language on at most two nonempty pairs is context-free. A periodic row reduces the test to a regular constraint and length balance. With both rows nonperiodic, only finitely many live residuals occur, so the equality language is regular.",
+    "page": 6,
+    "source": "§5, pp. 5–6"
+  },
+  {
+    "id": "a-fixed-regular-suffix-and-one-varying-prefix",
+    "title": "A fixed regular suffix and one varying prefix",
+    "statement": "One regular language R works for all indices e. A computable prefix uₑ gives a slice of the equality language in computable bijection with the enumerated language Wₑ. Every match in that slice is a first return and one fixed suffix transducer recovers the output.",
+    "page": 6,
+    "source": "§6, prefix construction"
+  },
+  {
+    "id": "exact-complexity-of-the-prefix-slices",
+    "title": "Exact complexity of the prefix slices",
+    "statement": "For the fixed table and fixed regular R, testing whether the equality language intersects uR is Σ⁰₁-complete in the prefix u. Finiteness, regularity and context-freeness of the intersection are each Σ⁰₂-complete.",
+    "page": 6,
+    "source": "Proposition 4"
+  },
+  {
+    "id": "an-optimal-fixed-extension-problem-without-a-witness-bound",
+    "title": "An optimal fixed extension problem without a witness bound",
+    "statement": "Deciding if a given prefix admits an extension in R reaching equality is undecidable. Any decrease in pair count, maximum entry length or total length makes this impossible under nonerasure. No computable function of prefix length bounds the shortest successful extension.",
+    "page": 7,
+    "source": "Corollary 5"
+  },
+  {
+    "id": "fixed-safety-and-b-chi-monitors-on-infinite-solutions",
+    "title": "Fixed safety and Büchi monitors on infinite solutions",
+    "statement": "With just the supplied prefix varying, existence of an infinite equality satisfying a fixed safety monitor on the suffix is Π⁰₁-complete. A fixed deterministic Büchi monitor instead gives Σ¹₁-completeness.",
+    "page": 7,
+    "source": "§7, Infinite words"
+  },
+  {
+    "id": "generating-the-effective-analytic-languages",
+    "title": "Generating the effective analytic languages",
+    "statement": "Deterministic Büchi finite-state transducers on the infinite equality set generate exactly the effective analytic languages of infinite words when infinitely many output letters are required.",
+    "page": 8,
+    "source": "§7, concluding characterization"
+  },
+  {
+    "id": "formal-checks-of-the-two-track-encoding",
+    "title": "Formal checks of the two-track encoding",
+    "statement": "The Lean results Eight.sync, Eight.generator, Eight.forced and Eight.exclusive check the track equivalence and the existence, forcing and separation of finite block encodings, including the phase mask. The packet compiler, minimality and infinite transductions use the mathematical arguments in the paper.",
+    "page": 8,
+    "source": "Verification scope"
+  }
+]

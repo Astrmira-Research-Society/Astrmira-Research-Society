@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Exact base-p logarithms of maximal SSP orders at odd primes and at two, ranks 2 through 12</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M18 131 18 125.06" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M38 131 38 119.12" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M58 131 58 117.14" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M78 131 78 107.24" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M98 131 98 95.36" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M118 131 118 93.38" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M138 131 138 79.52" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M158 131 158 77.54" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M178 131 178 61.7" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M198 131 198 59.72" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M218 131 218 41.9" class="f" stroke-width="0.74" opacity="0.5"/>
+<path d="M18 131 218 131" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 111.2 218 111.2" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 91.4 218 91.4" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 71.6 218 71.6" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 51.8 218 51.8" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 32 218 32" class="f" stroke-width="0.58" opacity="0.47" stroke-dasharray="2 4"/>
+<path d="M18 125.06 38 119.12 58 117.14 78 107.24 98 95.36 118 93.38 138 79.52 158 77.54 178 61.7 198 59.72 218 41.9" class="g" stroke-width="1.18" opacity="0.8"/>
+<path d="M18 125.06 38 119.12 58 117.14 78 107.24 98 95.36 118 93.38 138 79.52 158 77.54 178 61.7 198 59.72 218 41.9" class="g trace" stroke-width="1.93" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.4s"/>
+<circle cx="18" cy="125.06" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<circle cx="38" cy="119.12" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="117.14" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<circle cx="78" cy="107.24" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M78 107.24 78 115.16" class="f" opacity="0.8"/>
+<circle cx="98" cy="95.36" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M98 95.36 98 107.24" class="f" opacity="0.8"/>
+<circle cx="118" cy="93.38" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M118 93.38 118 105.26" class="f" opacity="0.8"/>
+<circle cx="138" cy="79.52" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M138 79.52 138 95.36" class="f" opacity="0.8"/>
+<circle cx="158" cy="77.54" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M158 77.54 158 93.38" class="f" opacity="0.8"/>
+<circle cx="178" cy="61.7" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M178 61.7 178 81.5" class="f" opacity="0.8"/>
+<circle cx="198" cy="59.72" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M198 59.72 198 79.52" class="f" opacity="0.8"/>
+<circle cx="218" cy="41.9" r="2.75" class="g" fill="currentColor" stroke="none"/>
+<path d="M218 41.9 218 65.66" class="f" opacity="0.8"/>
+<path d="M18 125.06 38 123.08 58 117.14 78 115.16 98 107.24 118 105.26 138 95.36 158 93.38 178 81.5 198 79.52 218 65.66" class="i" stroke-width="1.18" opacity="0.8"/>
+<path d="M18 125.06 38 123.08 58 117.14 78 115.16 98 107.24 118 105.26 138 95.36 158 93.38 178 81.5 198 79.52 218 65.66" class="i trace" stroke-width="1.93" pathLength="1" stroke-dasharray="1 1" style="--wait:0.15s"/>
+<circle cx="18" cy="125.06" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="38" cy="123.08" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="117.14" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="78" cy="115.16" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="98" cy="107.24" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="118" cy="105.26" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="138" cy="95.36" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="158" cy="93.38" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="178" cy="81.5" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="198" cy="79.52" r="2.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="218" cy="65.66" r="2.75" class="i" fill="currentColor" stroke="none"/>
+</g>
+</svg>

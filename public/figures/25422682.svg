@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Ten free generators from five loop positions for each of two mirror labels</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M15 62 225 62" class="f" stroke-width="0.8" opacity="0.61"/>
+<path d="M36 75 36 62" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M36 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M36 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.4s"/>
+<circle cx="36" cy="62" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="36" cy="23" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<path d="M78 75 78 62" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M78 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M78 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.16s"/>
+<circle cx="78" cy="62" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="78" cy="23" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<path d="M120 75 120 62" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M120 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M120 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.08s"/>
+<circle cx="120" cy="62" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="23" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<path d="M162 75 162 62" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M162 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M162 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.32s"/>
+<circle cx="162" cy="62" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="162" cy="23" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<path d="M204 75 204 62" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M204 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M204 62c-25 0 -23 -39 0 -39c23 0 25 39 0 39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.56s"/>
+<circle cx="204" cy="62" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="204" cy="23" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<path d="M15 88 225 88" class="f" stroke-width="0.8" opacity="0.61"/>
+<path d="M36 75 36 88" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M36 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M36 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.4s"/>
+<circle cx="36" cy="88" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="36" cy="127" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<circle cx="36" cy="75" r="1.4" class="f" fill="currentColor" stroke="none"/>
+<path d="M78 75 78 88" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M78 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M78 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.64s"/>
+<circle cx="78" cy="88" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="78" cy="127" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<circle cx="78" cy="75" r="1.4" class="f" fill="currentColor" stroke="none"/>
+<path d="M120 75 120 88" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M120 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M120 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.88s"/>
+<circle cx="120" cy="88" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="127" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="75" r="1.4" class="f" fill="currentColor" stroke="none"/>
+<path d="M162 75 162 88" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M162 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M162 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:1.12s"/>
+<circle cx="162" cy="88" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="162" cy="127" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<circle cx="162" cy="75" r="1.4" class="f" fill="currentColor" stroke="none"/>
+<path d="M204 75 204 88" class="f" stroke-width="0.9" opacity="0.65"/>
+<path d="M204 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="i" stroke-width="1.12" opacity="0.92"/>
+<path d="M204 88c-25 0 -23 39 0 39c23 0 25 -39 0 -39" class="g trace" stroke-width="1.95" pathLength="1" stroke-dasharray="1 1" style="--wait:1.36s"/>
+<circle cx="204" cy="88" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="204" cy="127" r="1.8" class="g" fill="currentColor" stroke="none"/>
+<circle cx="204" cy="75" r="1.4" class="f" fill="currentColor" stroke="none"/>
+<path d="M15 75 225 75" class="f" stroke-width="0.7" opacity="0.63" stroke-dasharray="3 4"/>
+</g>
+</svg>

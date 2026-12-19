@@ -1,0 +1,65 @@
+[
+  {
+    "id": "the-sharp-nilpotency-class-of-ssp-groups",
+    "title": "The sharp nilpotency class of SSP groups",
+    "statement": "Finite and torsion-free SSP groups have nilpotency class at most three, answering the question of Dantas, de Melo, de Oliveira and Sidki. Class three occurs for each odd prime and for infinite cyclic factors. At the prime two the sharp bound is two.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-finite-derived-subgroup-is-elementary-abelian",
+    "title": "The finite derived subgroup is elementary abelian",
+    "statement": "A support restriction on the shifted commutator coordinates forces the two contributing tails to commute. The basic cross commutators generate the derived subgroup without adjoining conjugates. For flank size b its dimension over the prime field is at most b(b + 1)/2.",
+    "page": 5,
+    "source": "§3, Eqs. (4)–(6)"
+  },
+  {
+    "id": "the-exact-maximum-order-at-odd-primes",
+    "title": "The exact maximum order at odd primes",
+    "statement": "Let r ≥ 2 be the generator budget and k = ⌊r/2⌋. For odd p and r ≥ 6 the largest finite SSP p-group has order p^(2r − (r mod 2) + k(k + 1)/2). At ranks 2, 3, 4 and 5 the exact exponents are 3, 6, 7 and 12. The base-p logarithm is r²/8 + O(r) uniformly in p.",
+    "page": 2,
+    "source": "Theorem 2 and §§4–6"
+  },
+  {
+    "id": "the-class-two-maximum-and-the-prime-two",
+    "title": "The class-two maximum and the prime two",
+    "statement": "For class at most two the sharp exponent is r + k(k + 1)/2 with k = ⌊r/2⌋, attained by the triangular central commutator construction. This gives the unrestricted maximum for p = 2 and also for odd p at r = 2 and 4.",
+    "page": 7,
+    "source": "§§4–5, pp. 5–7"
+  },
+  {
+    "id": "constructing-the-odd-prime-maximizers",
+    "title": "Constructing the odd-prime maximizers",
+    "statement": "Explicit small-rank examples attain orders p⁶ and p¹² on three and five generators. At even rank at least six the construction uses high commutator diagonals to attain the upper bound. Adding one unused central letter increases both generator count and order exponent by one.",
+    "page": 8,
+    "source": "§§5–6, pp. 7–9"
+  },
+  {
+    "id": "from-a-finite-stable-index-to-an-ordered-quotient",
+    "title": "From a finite stable index to an ordered quotient",
+    "statement": "For an isomorphism between two normal index-p subgroups, a stable domain S of finite index is normal in the ambient group. The quotient has an ordered sequence of order-p generators with unique interval coordinates. The partial isomorphism acts by shifting the sequence one place.",
+    "page": 2,
+    "source": "Lemma 4"
+  },
+  {
+    "id": "maximum-finite-stabilization-depth-in-a-free-group",
+    "title": "Maximum finite stabilization depth in a free group",
+    "statement": "For a free group of rank r ≥ 2 the greatest number of strict domain inclusions before stabilization at finite index equals the maximal SSP order exponent Mₚ(r). With m strict steps the stable domain has index pᵐ.",
+    "page": 2,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "lifting-a-maximal-finite-shift-to-free-subgroups",
+    "title": "Lifting a maximal finite shift to free subgroups",
+    "statement": "In a finite p-group any two generating tuples of the same length above the minimum generator count are Nielsen equivalent. Applying this to the endpoint subgroups of the extremal examples lifts the finite shift to an isomorphism in the free group that realizes the full depth.",
+    "page": 9,
+    "source": "Lemma 5 and §7"
+  },
+  {
+    "id": "deciding-finite-index-without-computing-the-limit",
+    "title": "Deciding finite index without computing the limit",
+    "statement": "It suffices to compare the domains of iterates Mₚ(r) and Mₚ(r) + 1. Equality detects a finite-index stable domain. Strict containment there forces infinite index of the limit. In rank five at p = 3 the decisive comparison is between steps twelve and thirteen.",
+    "page": 10,
+    "source": "§7 and A stopping test"
+  }
+]

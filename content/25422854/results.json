@@ -1,0 +1,58 @@
+[
+  {
+    "id": "all-nontrivial-c-e-many-one-degrees-in-one-hnn-extension",
+    "title": "All nontrivial c.e. many-one degrees in one HNN extension",
+    "statement": "A single HNN extension of the rank-two free group with one stable letter and a finitely generated free edge group realizes every computably enumerable many-one degree except those of the empty and universal sets. The class of b^(qⁱ)t⁻¹ is uniformly many-one equivalent to the padded set Wᵢ♯ for a fixed prime q.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "decidable-word-problem-and-complete-conjugacy-problem",
+    "title": "Decidable word problem and complete conjugacy problem",
+    "statement": "The constructed group is torsion-free and has decidable word problem, while its full conjugacy problem is c.e.-complete. Both embeddings of the edge group have infinite-index images in the vertex group.",
+    "page": 1,
+    "source": "Theorem 1 and §2"
+  },
+  {
+    "id": "cyclic-centralizers-and-disjoint-classes",
+    "title": "Cyclic centralizers and disjoint classes",
+    "statement": "For c and d in the vertex group, conjugacy of ct⁻¹ and dt⁻¹ reduces exactly to d = g(w)⁻¹ c h(w). The chosen orbits are disjoint with trivial point stabilizers, so the representatives are pairwise nonconjugate and each generates its full centralizer.",
+    "page": 2,
+    "source": "§2, conjugacy calculation"
+  },
+  {
+    "id": "a-single-query-of-linear-numerical-value",
+    "title": "A single query of linear numerical value",
+    "statement": "Given an arbitrary presentation word of length n, the upper reduction to Wᵢ♯ makes one membership query of numerical value O(n + 1). It handles exponential growth of the base word under Britton reduction by using a logarithmic query bound on that word.",
+    "page": 2,
+    "source": "Theorem 1 and §2"
+  },
+  {
+    "id": "sparse-powers-code-the-enumerable-sets",
+    "title": "Sparse powers code the enumerable sets",
+    "statement": "For a second prime p distinct from q, the power of b with exponent p^(4j + 2)qⁱ lies in the designated orbit for i exactly when j lies in Wᵢ. Conversely, membership of a reduced ambient word d reduces in polynomial time to one query of value O(log(2 + length(d))).",
+    "page": 2,
+    "source": "Proposition 2"
+  },
+  {
+    "id": "unique-recovery-of-a-positive-contact",
+    "title": "Unique recovery of a positive contact",
+    "statement": "Reading the two ends of an arbitrary signed target through the two graph immersions forces the same reverse edge at each successful stripping step. There is at most one literal decomposition with positive contact. This reduces target membership to one colored vertex test.",
+    "page": 6,
+    "source": "§5.1, pp. 5–6"
+  },
+  {
+    "id": "recognizing-an-intermediate-computation-by-bounded-replay",
+    "title": "Recognizing an intermediate computation by bounded replay",
+    "statement": "The two simulations meet with the same history. Progress counters bound the replay needed to recognize a contact inside a pass, even when the computation never halts. The resulting polynomial time bound concerns the explicit ambient target word.",
+    "page": 7,
+    "source": "§§5.2–5.3"
+  },
+  {
+    "id": "removing-delimiters-while-preserving-orbit-data",
+    "title": "Removing delimiters while preserving orbit data",
+    "statement": "A common binary embedding and a basis change send the distinguished letter to b, preserve stabilizers and keep both associated images of infinite index. A finite graph recognizes the coded subgroup, and decoding preserves the time and query bounds of the orbit test.",
+    "page": 8,
+    "source": "§6"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "every-equalizer-rank-through-n-choose-two",
+    "title": "Every equalizer rank through n choose two",
+    "statement": "For every source rank n ≥ 3 and every integer R from zero through n(n − 1)/2, two embeddings into the free group of rank two have equalizer of rank exactly R. All basis images can be positive even when no nonempty positive input is a match.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "rank-ten-from-a-source-of-rank-five",
+    "title": "Rank ten from a source of rank five",
+    "statement": "The case n = 5 gives rank ten against the proposed bound 2n − 2 = 8 of Lei and Zhang. The family rules out every linear bound as n grows. Whether any uniform bound exists at a fixed n ≥ 3 remains open.",
+    "page": 1,
+    "source": "§1 and Theorem 1"
+  },
+  {
+    "id": "a-free-factor-counted-by-loop-edges",
+    "title": "A free factor counted by loop edges",
+    "statement": "Writing n = r + m + 1 with r and m positive, the construction gives an equalizer with a free factor of rank (2r + 1)m. Paths supplied by one set of generators reach many separate loops for each of the other m labels.",
+    "page": 1,
+    "source": "Theorem 2 and §2"
+  },
+  {
+    "id": "when-the-loop-count-is-the-full-rank",
+    "title": "When the loop count is the full rank",
+    "statement": "For p = r − 1, P = 4m + 2 and K = (p + 2)P + 4, taking L ≥ 2K + 2P + 1 excludes all additional circuits. The displayed free factor then exhausts the equalizer.",
+    "page": 3,
+    "source": "Proposition 3 and §3.4"
+  },
+  {
+    "id": "prescribing-the-contribution-of-each-mirror",
+    "title": "Prescribing the contribution of each mirror",
+    "statement": "Divisibility conditions on the lengths of the private cycles determine the admissible even and odd clock coordinates. Choosing the valuations at two and three independently realizes every total from m to (2r + 1)m for r + m = n − 1.",
+    "page": 7,
+    "source": "§§4.2–4.3"
+  },
+  {
+    "id": "two-regular-boundary-orbits-throughout-the-positive-ranks",
+    "title": "Two regular boundary orbits throughout the positive ranks",
+    "statement": "In the sufficiently separated positive-rank family the boundary equalizer consists of the limit set of the group equalizer E and exactly two further E-orbits. Before changing basis they are represented by the two ends of the clock axis.",
+    "page": 8,
+    "source": "§4.4"
+  },
+  {
+    "id": "combining-both-rows-into-one-bifix-dictionary",
+    "title": "Combining both rows into one bifix dictionary",
+    "statement": "Padding two positive embeddings on d generators produces positive binary embeddings on d + 2 generators. Their 2d + 4 images form one prefix- and suffix-free dictionary. The new equalizer is the free product of the old one with an infinite cyclic group, while the positive monoid has no nonempty match.",
+    "page": 8,
+    "source": "Proposition 4, pp. 8–9"
+  },
+  {
+    "id": "quadratic-ranks-under-a-common-bifix-constraint",
+    "title": "Quadratic ranks under a common bifix constraint",
+    "statement": "For n ≥ 5 a single bifix code of 2n distinct binary words realizes every equalizer rank from zero through 1 + (n − 2)(n − 3)/2. Padding a positive-rank example from §4 also preserves its two regular boundary orbits.",
+    "page": 9,
+    "source": "Corollary 5 and §5.1"
+  },
+  {
+    "id": "computing-the-intersection-in-the-lei-zhang-family",
+    "title": "Computing the intersection in the Lei–Zhang family",
+    "statement": "For the earlier linear family the two names agree on the entire image intersection. The based product component has 2n² − 1 vertices and 2(n − 1) independent cycles. The bridge cycles exhibit a basis lying in the image of the equalizer.",
+    "page": 11,
+    "source": "§6, pp. 10–11"
+  }
+]

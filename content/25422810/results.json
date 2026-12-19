@@ -1,0 +1,93 @@
+[
+  {
+    "id": "three-pairs-with-exact-cube-root-delay",
+    "title": "Three pairs with exact cube-root delay",
+    "statement": "For three explicit binary pairs the maximum delay after at most N indices is six times the least n with 1² + ⋯ + n² ≥ N. New record levels differ by six, and successive level durations are consecutive squares. Both rows are injective on finite and right-infinite words.",
+    "page": 1,
+    "source": "Theorem 1 and §1.2"
+  },
+  {
+    "id": "a-single-infinite-match-and-asymmetric-growth",
+    "title": "A single infinite match and asymmetric growth",
+    "statement": "In the (3, 2, 5) packet example all comparable inputs are prefixes of one infinite path or a single dead-end tile. There is no positive finite match. At the suffix end only a bounded initial run survives. Both rows generate the full free group on the two output letters.",
+    "page": 3,
+    "source": "§1.1 and the reverse test on p. 4"
+  },
+  {
+    "id": "a-complete-classification-of-packet-seed-sizes",
+    "title": "A complete classification of packet seed sizes",
+    "statement": "Writing m = kp + r with 0 ≤ r < p, the forward maximum stays bounded for r outside {0, q}. It grows at square-root order for r = 0 or for r = q and k ≥ 2. Exactly r = q and k = 1 gives the cube-root regime.",
+    "page": 4,
+    "source": "§1.3, pp. 4–5"
+  },
+  {
+    "id": "a-lower-bound-from-a-local-charge",
+    "title": "A lower bound from a local charge",
+    "statement": "Suppose a glyph score agrees across each tile, one tile has zero score and all others score at least δ > 0. With B the largest suffix deficit and s = ⌊B/δ⌋, at most O((D + 1)^(s + 1)) signed remainders of length at most D are reachable. The packet family attains the resulting growth bound at s = 2.",
+    "page": 5,
+    "source": "§1.4"
+  },
+  {
+    "id": "exact-state-counts-and-a-non-context-free-history-language",
+    "title": "Exact state counts and a non-context-free history language",
+    "statement": "In the collision regime the authors recover the visit time from the queue state. For u = ⌊D/(m + 1)⌋ there are exactly u(u + 1)(u + 2)/3 nonempty bottom states through lag D. The comparable input language is not context-free even though the graph is one ray and a dead end.",
+    "page": 6,
+    "source": "§1.5, pp. 5–6"
+  },
+  {
+    "id": "a-fourth-tile-brings-cube-root-peaks-onto-finite-matches",
+    "title": "A fourth tile brings cube-root peaks onto finite matches",
+    "statement": "After adding one rule, matches are excursions with a rise from n costing (n + 1)² steps and a fall costing n. The shortest match attaining lag (m + 1)n has length n(n + 1)(n + 2)/3, also for first returns. This extension does not impose injectivity.",
+    "page": 6,
+    "source": "§1.6"
+  },
+  {
+    "id": "quadratic-strip-time-for-two-nonerasing-pairs",
+    "title": "Quadratic strip time for two nonerasing pairs",
+    "statement": "From any signed seed, a path with distinct signed remainders and maximum lag D has length O((D + 1)²), with an effective table-dependent constant. Quadratic time occurs. The sparse cases include nearly linear and linear refinements depending on the letter-count vectors.",
+    "page": 6,
+    "source": "Theorem 2 and §§2.4–2.6"
+  },
+  {
+    "id": "a-sharp-square-root-gap-without-positive-balance",
+    "title": "A sharp square-root gap without positive balance",
+    "statement": "If the three output letter-count difference columns have no strictly positive vector in their kernel, simple paths in the lag band have quadratic length at most. In each direction separately the maximum is bounded or Ω(√N). Binary prefix codes with drifts of both signs attain this exponent.",
+    "page": 10,
+    "source": "Theorem 3 and §3.5"
+  },
+  {
+    "id": "deciding-correspondence-by-a-two-token-cover",
+    "title": "Deciding correspondence by a two-token cover",
+    "statement": "At any fixed factor order, suppose the input paths in each balanced support component are factors of concatenations of at most two fixed words. Then finite correspondence is decidable without a lag promise. Simple paths in a band of width O(D) have length O((D + 1)³), and proposed covers can be checked by automata.",
+    "page": 13,
+    "source": "§4, two-token criterion"
+  },
+  {
+    "id": "integer-certificates-for-the-balanced-support",
+    "title": "Integer certificates for the balanced support",
+    "statement": "Complementary integral circulation and separation witnesses identify the retained edges at a given factor order. Only O(D + 1) moves of a comparison in the lag band can fall outside that support. Higher orders can be restricted to extensions of the preceding support.",
+    "page": 14,
+    "source": "§4.1"
+  },
+  {
+    "id": "square-root-escape-despite-full-balance",
+    "title": "Square-root escape despite full balance",
+    "statement": "A binary prefix-code family has a strictly positive letter balance and limiting input frequencies one third for each letter, yet has square-root forward delay and no positive finite match. Third-order balance forces the two tokens A and BC, and their factors survive every higher-order test.",
+    "page": 15,
+    "source": "§4.3, pp. 15–16"
+  },
+  {
+    "id": "minimum-dictionaries-for-balanced-loops",
+    "title": "Minimum dictionaries for balanced loops",
+    "statement": "In a rooted graph with integer weights and word labels, retain the edges appearing on zero-weight root loops. Forgetting weights on this support preserves the minimum dictionary size for loop outputs. If two balanced outputs do not commute, every minimum dictionary for them and the other balanced outputs covers all retained root loops.",
+    "page": 16,
+    "source": "Lemma 4, pp. 16–17"
+  },
+  {
+    "id": "every-rational-power-on-successful-computations",
+    "title": "Every rational power on successful computations",
+    "statement": "For any rational 0 < α = a/b < 1 in lowest terms, an effective binary table of O(b²) pairs with injective rows has live and all-prefix maxima both asymptotic to cN^(α) for the same computable c > 0. Fixed rise and fall words at each height describe the complete excursion language. Orders zero and one are also attained.",
+    "page": 17,
+    "source": "Theorem 5 and §5.5"
+  }
+]

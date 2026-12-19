@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Two fixed paths and a repeating word in the change of basis</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 75C98.88 92 141.12 92 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 58 141.12 58 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 109 141.12 109 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 41 141.12 41 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 126 141.12 126 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 24 141.12 24 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 143 141.12 143 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 7 141.12 7 208 75" class="f" stroke-width="0.72" opacity="0.5"/>
+<path d="M32 75C98.88 143 141.12 143 208 75" class="i" stroke-width="1.4" opacity="0.96"/>
+<path d="M32 75C98.88 143 141.12 143 208 75" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.25s"/>
+<path d="M32 75C98.88 7 141.12 7 208 75" class="i" stroke-width="1.4" opacity="0.96"/>
+<path d="M32 75C98.88 7 141.12 7 208 75" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.25s"/>
+<circle cx="32" cy="75" r="9" class="f" stroke-width="0.75" opacity="0.84"/>
+<circle cx="32" cy="75" r="3.4" class="g" fill="currentColor" stroke="none"/>
+<circle cx="208" cy="75" r="9" class="f" stroke-width="0.75" opacity="0.84"/>
+<circle cx="208" cy="75" r="3.4" class="g" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="24" r="2.5" class="i" fill="currentColor" stroke="none"/>
+<path d="M120 75c0 29 -28 29 -28 0c0 -29 28 -29 28 0" class="i beat" opacity="0.85"/>
+<path d="M134 75c0 29 -28 29 -28 0c0 -29 28 -29 28 0" class="g beat" opacity="0.85" style="--wait:0.3s"/>
+<path d="M148 75c0 29 -28 29 -28 0c0 -29 28 -29 28 0" class="i beat" opacity="0.85" style="--wait:0.6s"/>
+<circle cx="120" cy="126" r="2.5" class="i" fill="currentColor" stroke="none"/>
+<path d="M42 75 198 75" class="i" opacity="0.84"/>
+</g>
+</svg>

@@ -48,8 +48,10 @@ const drawing: Record<Topic, [number, number, ...Point[]]> = {
   astro: [512, 421, [-40, -16], [43, 18]],
   correspondence: [
     674, 316,
+    [-78, 57], [-45, -87], [0, -99], [24, -51],
     [-48, -37], [-12, -59], [56, 28], [-18, 65], [19, 72], [-34, -4], [9, 36],
   ],
+  groups: [558, 516, [33, 30], [-24, -39], [-12, 39], [10, -44]],
 };
 
 function nextPoint(points: Point[]): Point {

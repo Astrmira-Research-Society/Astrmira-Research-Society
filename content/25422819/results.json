@@ -1,0 +1,100 @@
+[
+  {
+    "id": "a-regular-safety-proof-with-a-complete-reachability-problem",
+    "title": "A regular safety proof with a complete reachability problem",
+    "statement": "One fixed binary Post table has no nonempty solution, a prefix-code top row, a suffix-code bottom row and a unique infinite comparison path without branching. A fixed regular inductive invariant proves safety, yet deciding whether a given word occurs as the bottom excess is c.e.-complete.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-delimiter-invariant-on-a-reversible-queue",
+    "title": "A delimiter invariant on a reversible queue",
+    "statement": "The binary encoding of a regular language counting the control symbol and each delimiter excludes a return to equality. On nonroot states of this certificate the normal dynamics is a partial injection. The matching output suffix identifies the predecessor rule.",
+    "page": 5,
+    "source": "§§2.2–2.3"
+  },
+  {
+    "id": "effective-induction-for-two-tiles",
+    "title": "Effective induction for two tiles",
+    "statement": "For two input letters, safety from a specified seed against finitely many forbidden configurations always admits an effectively constructible regular inductive invariant. The theorem permits finite input control, contexts on both ends and erasing images.",
+    "page": 5,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "two-sufficient-conditions-at-arbitrary-arity",
+    "title": "Two sufficient conditions at arbitrary arity",
+    "statement": "Regular safety certificates can also be constructed for any number of tiles when an integer letter score has strictly positive drift on every tile or when one row is periodic. In the periodic case a unary stack with finite control handles the restricted region, including erasures.",
+    "page": 7,
+    "source": "§§3.3 and 3.6, pp. 7–10"
+  },
+  {
+    "id": "four-tiles-can-defeat-regular-separation",
+    "title": "Four tiles can defeat regular separation",
+    "statement": "A binary table of four nonempty pairs has two injective rows and no nonempty match, yet no regular set contains the reachable residuals and excludes every residual that can reach equality. Reachable and coaccessible powers on one encoded rail defeat every eventual period.",
+    "page": 10,
+    "source": "Theorem 3 and §4.4"
+  },
+  {
+    "id": "interpolation-as-a-bound-on-jumps",
+    "title": "Interpolation as a bound on jumps",
+    "statement": "A chain of k regular interpolants exists exactly when some finite regular coloring prevents a path to equality using at most k jumps between states of the same color. Regular induction requires one coloring that works for every finite jump budget.",
+    "page": 13,
+    "source": "§5.1, coloring lemma"
+  },
+  {
+    "id": "induction-and-fixed-depth-separation-have-different-degrees",
+    "title": "Induction and fixed-depth separation have different degrees",
+    "statement": "Even for negative binary instances with two prefix codes and a unique infinite comparison path, existence of a regular inductive proof is Σ⁰₁-complete. Existence of k regular interpolants is Σ⁰₂-complete for every fixed positive k.",
+    "page": 13,
+    "source": "Theorem 4"
+  },
+  {
+    "id": "all-finite-depths-versus-a-computable-choice",
+    "title": "All finite depths versus a computable choice",
+    "statement": "Having interpolants separately at every finite depth is Π⁰₃-complete. Having a computable procedure selecting them at every depth is Σ⁰₃-complete. The hierarchy from induction through uniform choice and all finite depths down to single separation is strict.",
+    "page": 14,
+    "source": "Theorem 4 and §§5.3–5.5"
+  },
+  {
+    "id": "realizing-arbitrary-decreasing-sequences-of-finite-tests",
+    "title": "Realizing arbitrary decreasing sequences of finite tests",
+    "statement": "A single family with one variable bottom word realizes any uniformly Σ⁰₂ decreasing sequence as the finite separation levels. A Σ⁰₁ subpredicate of their intersection can independently specify when induction holds.",
+    "page": 14,
+    "source": "§§5.3–5.4"
+  },
+  {
+    "id": "computing-interpolants-from-size-majorants",
+    "title": "Computing interpolants from size majorants",
+    "statement": "For the divergent control case with finite enumeration columns, an oracle can choose interpolants at every depth exactly when it can majorize the column sizes pointwise. A bound on sizes suffices without bounds on the enumeration times.",
+    "page": 15,
+    "source": "§5.5"
+  },
+  {
+    "id": "one-table-outgrows-every-computable-certificate-bound",
+    "title": "One table outgrows every computable certificate bound",
+    "statement": "For one fixed table the minimum DFA size of the final interpolant at depth k eventually exceeds every total computable function of k. The construction can also prescribe any c.e. Turing degree as the information needed for size bounds.",
+    "page": 15,
+    "source": "§5.6"
+  },
+  {
+    "id": "effective-synthesis-in-a-linear-regular-corridor",
+    "title": "Effective synthesis in a linear regular corridor",
+    "statement": "Given regular forward and backward enclosures containing equality whose intersection has linear cumulative growth, positive equality is decidable for nonerasing tables. Reachability and returnability inside this intersection are effectively regular, and every negative instance admits a regular inductive proof on the original residuals.",
+    "page": 21,
+    "source": "Theorem 5 and §§7.2–7.3"
+  },
+  {
+    "id": "criteria-using-independent-common-outputs",
+    "title": "Criteria using independent common outputs",
+    "statement": "The linear-corridor result applies when the intersection of the two row image monoids has polynomial growth. Sufficient conditions include image subgroups intersecting in rank at most one or countably many independent common infinite outputs. Injectivity is unnecessary.",
+    "page": 21,
+    "source": "§7.1"
+  },
+  {
+    "id": "the-boundary-between-linear-and-quadratic-enclosures",
+    "title": "The boundary between linear and quadratic enclosures",
+    "statement": "A linear intersection can contain genuinely unbounded reachable excess. Conversely, even a supplied regular forward enclosure with quadratic cumulative growth permits undecidable solvability at fixed arity with two binary prefix codes. Any negative instance lacking a regular invariant needs at least quadratic intersection growth in every such pair of enclosures.",
+    "page": 23,
+    "source": "§§7.3–7.5"
+  }
+]

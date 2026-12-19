@@ -17,6 +17,7 @@ export const topics = {
   quant: ['cs', '量化与检索决策', 'Quantization and retrieval decisions'],
   astro: ['astro', '天体物理中的观测极限', 'Observational limits in astrophysics'],
   correspondence: ['cs', '波斯特对应问题', 'Post correspondence'],
+  groups: ['maths', '群的结构与可判定性', 'Group structure and decidability'],
 } as const;
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];

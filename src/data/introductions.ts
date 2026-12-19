@@ -1,4 +1,8 @@
 export const introductions = {
+  groups: [
+    '两个自由群嵌入在哪些元素上取值相同？这些元素组成的子群叫作等化子。它可以有多大？能否判定其中有非单位元？这里也收录了关于共轭类和自相似群的研究。',
+    'The elements on which two free-group embeddings agree form a subgroup called the equalizer. How large can its rank be? Can we decide whether it contains a nonidentity element? This collection also covers conjugacy classes and self-similar groups.',
+  ],
   correspondence: [
     '把若干对词排成两行，每一步都在两行末尾接上同一对词。能让上下两行完全相同吗？从两对词增加到三对词，求解和计数的难度都随之改变。若允许两行无限延伸，还得考虑从哪里开始对齐。',
     'Choose a pair of words at each step and append one word to each of two rows. Can the rows ever match? Going from two pairs to three changes the cost of finding and counting matches. For rows extending infinitely in both directions, the choice of alignment matters too.',

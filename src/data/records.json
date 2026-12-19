@@ -1,5 +1,494 @@
 [
   {
+    "id": "25422882",
+    "date": "2026-12-19",
+    "original": "An Eight-Bit Generator for the Computably Enumerable Languages",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422882",
+    "family": "10.5281/zenodo.25422881",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422882",
+    "license": "cc-by-4.0",
+    "abstract": "The three pairs (0,00), (0,1) and (11,1) generate every computably enumerable language in the following sense. A deterministic finite-state transducer reads a sequence of pairs whose two strings agree and outputs a word. For each target language one can choose the transducer so that every word of the language has exactly one accepted preimage, a first return to equality. Among nonerasing generators the same table minimizes the number of pairs, maximum entry length and total length. The proof uses the difference between two reading speeds to store an unbounded queue.",
+    "keywords": [
+      "Post correspondence problem",
+      "Computably enumerable languages",
+      "Finite-state transducers",
+      "Equality languages"
+    ],
+    "versions": [
+      {
+        "title": "An Eight-Bit Generator for the Computably Enumerable Languages",
+        "doi": "10.5281/zenodo.25422882",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422882"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "eight-bit-equality-source.zip",
+        "url": "https://zenodo.org/records/25422882/files/eight-bit-equality-source.zip"
+      },
+      {
+        "name": "eight-bit-equality-checks.zip",
+        "url": "https://zenodo.org/records/25422882/files/eight-bit-equality-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25422867",
+    "date": "2026-12-19",
+    "original": "The Nilpotency Class of SSP Groups and the Maximal Order of Finite Examples",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422867",
+    "family": "10.5281/zenodo.25422866",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422867",
+    "license": "cc-by-4.0",
+    "abstract": "Dantas, de Melo, de Oliveira and Sidki asked whether self-similar polycyclic groups of type SSP have nilpotency class at most three. We prove the bound for finite and torsion-free SSP groups. It is sharp at every odd prime and in the torsion-free case. For finite groups we determine the maximum order with a prescribed number of generators. Its base-p logarithm is r²/8 + O(r) uniformly in p, and equals the largest finite stabilization depth of an isomorphism between normal index-p subgroups of a free group of rank r.",
+    "keywords": [
+      "Self-similar groups",
+      "SSP groups",
+      "Nilpotency class",
+      "Finite p-groups",
+      "Free groups"
+    ],
+    "versions": [
+      {
+        "title": "The Nilpotency Class of SSP Groups and the Maximal Order of Finite Examples",
+        "doi": "10.5281/zenodo.25422867",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422867"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ssp-class-and-order-source.zip",
+        "url": "https://zenodo.org/records/25422867/files/ssp-class-and-order-source.zip"
+      },
+      {
+        "name": "ssp-class-and-order-checks.zip",
+        "url": "https://zenodo.org/records/25422867/files/ssp-class-and-order-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/j.jalgebra.2026.05.033"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01180647"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25422854",
+    "date": "2026-12-19",
+    "original": "Conjugacy Degrees in a One-Letter HNN Extension of the Free Group of Rank Two",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422854",
+    "family": "10.5281/zenodo.25422853",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422854",
+    "license": "cc-by-4.0",
+    "abstract": "We construct a single HNN extension of F(a,b) with one stable letter t in which the conjugacy classes of b^(q^i)t⁻¹, for one fixed prime q, realize every nontrivial computably enumerable many-one degree. Each representative generates its own centralizer. The word problem is decidable. The upper reduction takes an arbitrary word in the presentation to one membership question about the corresponding enumerable set. The essential step is to recognize an intermediate configuration of a reversible computation without waiting for that computation to halt.",
+    "keywords": [
+      "HNN extensions",
+      "Conjugacy problem",
+      "Many-one degrees",
+      "Free groups",
+      "Computability theory"
+    ],
+    "versions": [
+      {
+        "title": "Conjugacy Degrees in a One-Letter HNN Extension of the Free Group of Rank Two",
+        "doi": "10.5281/zenodo.25422854",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422854"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "conjugacy-degrees-source.zip",
+        "url": "https://zenodo.org/records/25422854/files/conjugacy-degrees-source.zip"
+      },
+      {
+        "name": "conjugacy-degrees-checks.zip",
+        "url": "https://zenodo.org/records/25422854/files/conjugacy-degrees-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25422819",
+    "date": "2026-12-19",
+    "original": "Regular Proofs and Undecidable Reachability in Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422819",
+    "family": "10.5281/zenodo.25422818",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422819",
+    "license": "cc-by-4.0",
+    "abstract": "One fixed Post correspondence table runs forever along a single comparison path. A finite automaton certifies that the path never returns to equality. Yet deciding whether a given residual word occurs on it is computably enumerable complete. We study what can be inferred from regular sets of residuals. Two tiles always admit inductive proofs of nonexistence, while four tiles can preclude even regular separation. For two prefix codes, existence of an inductive proof is Σ⁰₁-complete and existence of a separator is Σ⁰₂-complete, even on negative instances with a single path. Finally, linear cumulative growth of a supplied regular comparison region permits effective proof synthesis, whereas a quadratic forward region can already contain a universal computation.",
+    "keywords": [
+      "Post correspondence problem",
+      "Regular languages",
+      "Inductive invariants",
+      "Reachability",
+      "Regular separability"
+    ],
+    "versions": [
+      {
+        "title": "Regular Proofs and Undecidable Reachability in Post Correspondence",
+        "doi": "10.5281/zenodo.25422819",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422819"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "regular-proofs-pcp-source.zip",
+        "url": "https://zenodo.org/records/25422819/files/regular-proofs-pcp-source.zip"
+      },
+      {
+        "name": "regular-proofs-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25422819/files/regular-proofs-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1145/3703595.3705886"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(96)00081-3"
+      }
+    ],
+    "pages": 24,
+    "html": true
+  },
+  {
+    "id": "25422810",
+    "date": "2026-12-19",
+    "original": "How Slowly Can Unmatched Output Grow in Post Correspondence?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422810",
+    "family": "10.5281/zenodo.25422809",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422810",
+    "license": "cc-by-4.0",
+    "abstract": "With three pairs of binary words the unmatched suffix can grow without bound yet take a cubic number of steps to reach a prescribed length. We give an example in which two successive records are always six letters apart and the waiting times are exactly the consecutive squares. Two pairs require at least square-root growth whenever the delay is unbounded. We prove the same gap for three pairs lacking a strictly positive balance of output counts. With more pairs, every rational exponent between zero and one occurs even on finite returns.",
+    "keywords": [
+      "Post correspondence problem",
+      "Word combinatorics",
+      "Delay growth",
+      "Binary words"
+    ],
+    "versions": [
+      {
+        "title": "How Slowly Can Unmatched Output Grow in Post Correspondence?",
+        "doi": "10.5281/zenodo.25422810",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422810"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "correspondence-delay-source.zip",
+        "url": "https://zenodo.org/records/25422810/files/correspondence-delay-source.zip"
+      },
+      {
+        "name": "correspondence-delay-checks.zip",
+        "url": "https://zenodo.org/records/25422810/files/correspondence-delay-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      }
+    ],
+    "pages": 21,
+    "html": true
+  },
+  {
+    "id": "25422789",
+    "date": "2026-12-19",
+    "original": "A Sharp Logarithmic Threshold for Injective Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422789",
+    "family": "10.5281/zenodo.25422788",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422789",
+    "license": "cc-by-4.0",
+    "abstract": "For two injective morphisms into the binary free monoid, let L∗(N) measure the largest length difference on prefix-comparable inputs of at most N letters. If lim inf L∗(N)/log₂ N ≤ 1, a finite search computes the entire language of matches. For every rational c > 1, solvability is undecidable in a family with only one varying word and fixed arity. From either end the largest delay is c(log₂ N − log₂ log₂ N) + O(1), uniformly over the family. A strict counting inequality settles the borderline case. The converse uses a reversible computation in which creating more unmatched output requires running a counter on the space already occupied.",
+    "keywords": [
+      "Post correspondence problem",
+      "Injective morphisms",
+      "Delay",
+      "Decidability",
+      "Reversible computation"
+    ],
+    "versions": [
+      {
+        "title": "A Sharp Logarithmic Threshold for Injective Post Correspondence",
+        "doi": "10.5281/zenodo.25422789",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422789"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "injective-pcp-log-threshold-source.zip",
+        "url": "https://zenodo.org/records/25422789/files/injective-pcp-log-threshold-source.zip"
+      },
+      {
+        "name": "injective-pcp-log-threshold-checks.zip",
+        "url": "https://zenodo.org/records/25422789/files/injective-pcp-log-threshold-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 16,
+    "html": true
+  },
+  {
+    "id": "25422772",
+    "date": "2026-12-19",
+    "original": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422772",
+    "family": "10.5281/zenodo.25422771",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422772",
+    "license": "cc-by-4.0",
+    "abstract": "We fix two embeddings G, H: Fₙ ↪ F₂ and one elementary Nielsen transformation T. The set of integers j ≥ 0 for which Eq(G ∘ Tʲ, H) is nontrivial is computably enumerable complete. Both image subgroups are independent of j, and the second has finite index. Every nontrivial equalizer in the family is a cyclic free factor. The construction realizes a computation by two immersions of a common graph. A loop in an identity pass supplies the basis letter whose exponent encodes the input.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Post correspondence problem",
+      "Nielsen transformations",
+      "Undecidability"
+    ],
+    "versions": [
+      {
+        "title": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
+        "doi": "10.5281/zenodo.25422772",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422772"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "two-embedding-pcp-source.zip",
+        "url": "https://zenodo.org/records/25422772/files/two-embedding-pcp-source.zip"
+      },
+      {
+        "name": "two-embedding-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25422772/files/two-embedding-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25422682",
+    "date": "2026-12-19",
+    "original": "Quadratic Ranks of Equalizers of Free-Group Embeddings",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25422682",
+    "family": "10.5281/zenodo.25422681",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25422682",
+    "license": "cc-by-4.0",
+    "abstract": "Two embeddings F₅ → F₂ can have equalizer of rank ten. More generally, for every n ≥ 3 and every integer 0 ≤ R ≤ n(n − 1)/2 we construct embeddings Fₙ → F₂ whose equalizer has rank exactly R. This disproves the proposed bound 2n − 2 of Lei and Zhang and rules out every linear bound in the source rank. All basis images can be positive words even though no nonempty positive input gives equality. We first exhibit a free factor by counting loop edges. An analysis of the full Schreier graph then allows us to prescribe the rank one circuit at a time.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Schreier graphs",
+      "Bifix codes"
+    ],
+    "versions": [
+      {
+        "title": "Quadratic Ranks of Equalizers of Free-Group Embeddings",
+        "doi": "10.5281/zenodo.25422682",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422682"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "equalizers-fourfold-source.zip",
+        "url": "https://zenodo.org/records/25422682/files/equalizers-fourfold-source.zip"
+      },
+      {
+        "name": "equalizers-fourfold-checks.zip",
+        "url": "https://zenodo.org/records/25422682/files/equalizers-fourfold-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 11,
+    "html": true
+  },
+  {
     "id": "25397557",
     "date": "2026-12-18",
     "original": "From Two to Three Pairs: Witnesses and Counting in Post Correspondence",
