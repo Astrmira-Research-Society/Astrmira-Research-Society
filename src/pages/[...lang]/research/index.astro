@@ -3,9 +3,11 @@ import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import Binding from '../../../components/Binding.astro';
+import BookCover from '../../../components/BookCover.astro';
 import LibraryChoice from '../../../components/LibraryChoice.astro';
 import { languagePaths, text, chinese, locales, url, paperTitle, type Language } from '../../../data/site';
 import words from '../../../i18n/reader.json';
+import library from '../../../i18n/library.json';
 import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
 import { resultsOf } from '../../../data/results';
 import ResearchFilter from '../../../components/ResearchFilter.astro';
@@ -42,7 +44,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
         <a href={url(lang,'research/topics')} aria-label={u.map} title={u.map}><Icon name="map"/><span>{u.map}</span></a>
       </div>
     </div>
-    <ResearchFilter lang={lang} categories={categories} label={u.search}>
+    <ResearchFilter lang={lang} label={u.search}>
       <label class="full-search">
         <input type="checkbox" id="whole" />
         <span>{u.full}</span>
@@ -50,6 +52,10 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
     </ResearchFilter>
     <div class="facet">
       <div class="facet-fields">
+        <LibraryChoice name="field" label={library[lang].field}>
+          <option value="">{library[lang].field}</option>
+          {categories.map(id=><option value={id}>{t.fields[id]}</option>)}
+        </LibraryChoice>
         <LibraryChoice name="topic" label={u.topics}>
           <option value="">{t.library.all}</option>
           {subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}
@@ -67,7 +73,8 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
         <Icon name="reset" /><span>{t.library.reset}</span>
       </button>
       <LibraryChoice name="sort" label={u.sort} initial={u.newest}>
-        <option value="">{u.newest}</option>
+          <option value="" data-relevance={library[lang].relevance} data-newest={u.newest}>{u.newest}</option>
+          <option value="desc" hidden>{u.newest}</option>
         <option value="asc">{u.oldest}</option>
         <option value="az">{u.az}</option>
       </LibraryChoice>
@@ -78,15 +85,17 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       const paperName=paperTitle(lang,p);
       const href=url(lang,'research/'+p.id)
       return <article data-item={p.id}>
-        <a class="thumb" href={href} aria-label={paperName}><img alt="" loading="lazy" width="240" height="150" src={'/figures/'+p.figure+'.svg'}/></a>
+        <a class="thumb" href={href} aria-label={paperName}>
+          {p.form==='monograph' ? <BookCover paper={p}/> : <img alt="" loading="lazy" width="240" height="150" src={'/figures/'+p.figure+'.svg'}/>}
+        </a>
         <div class="cat-copy">
-          <div class="cat-meta"><span>{t.fields[p.field]}</span> <time dir="ltr">{p.date}</time></div>
+          <div class="cat-meta"><span>{t.fields[p.field]}</span><span>{library[lang][p.form]}</span><time dir="ltr">{p.date}</time></div>
           <h2><a dir="auto" href={href}>{paperName}</a></h2>
           <div class="cat-by" dir="ltr">{p.authors.map(a=>a.name).join(' · ')}</div>
           {p.abstract&&<details><summary>{u.abstract}</summary><p lang="en" dir="ltr">{p.abstract}</p></details>}
         </div>
         <div class="cat-links">
-          <ReadPaper lang={lang} paper={p} />
+          {p.form==='monograph' ? <a href={href+'#contents'}>{u.contents}</a> : <ReadPaper lang={lang} paper={p} />}
           {resultsOf(p).length > 0 && <a href={href+'#contributions'}>{u.results}</a>}
           {p.pages>0&&<a href={paperPath(p)+'paper.pdf'} target="_blank" rel="noopener noreferrer">PDF <Icon name="diagonal"/></a>}
           <a href={href+'#cite'}>{u.cite}</a>

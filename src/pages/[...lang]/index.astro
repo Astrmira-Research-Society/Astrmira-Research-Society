@@ -1,7 +1,9 @@
 ---
 import Site from '../../layouts/Site.astro';
 import { languagePaths, text, chinese, societyZh, url, type Language } from '../../data/site';
-import { homeSelection } from '../../data/research';
+import { homeSelection, featuredBook } from '../../data/research';
+import library from '../../i18n/library.json';
+import BookFeature from '../../components/BookFeature.astro';
 import Works from '../../components/Works.astro';
 import Link from '../../components/Link.astro';
 export const getStaticPaths = languagePaths;
@@ -30,6 +32,14 @@ const zh = chinese(lang);
     </div>
     <Works lang={lang} papers={homeSelection} />
   </section>
+  {featuredBook && <section class="wrap split highlights volume-selection">
+    <div class="side">
+      <h2>{library[lang].monograph}</h2>
+      {zh && <p class="side-en" lang="en">Research monographs</p>}
+      <Link href={url(lang,'research')+'?form=monograph'}>{t.home.library}</Link>
+    </div>
+    <BookFeature lang={lang} paper={featuredBook}/>
+  </section>}
   <section class="wrap split company">
     <div class="side">
       <h2>{t.home.members}</h2>

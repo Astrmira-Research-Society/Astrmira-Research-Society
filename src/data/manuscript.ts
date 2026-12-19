@@ -2,14 +2,15 @@ import { readFileSync } from 'node:fs';
 import { type Paper } from './research';
 import { metadata } from './bibliography';
 import { resultMarkdown } from './results';
+import { chaptersOf, chapterCitation, volumeOf, type Edition } from './monographs';
 export interface Original {
   sizes: number[];
-  toc: { title: string; page: number; level: number }[];
+  toc: { title: string; page: number; level: number; at?: number }[];
   anchors: [string, number, number][];
   text: string[];
 }
-export function pages(p: Paper): Original {
-  return JSON.parse(readFileSync('content/' + p.id + '/pages.json', 'utf8'));
+export function pages(p: Paper, edition: Edition = 'main'): Original {
+  return JSON.parse(readFileSync('content/' + p.id + (edition === 'main' ? '/pages.json' : '/expanded.json'), 'utf8'));
 }
 export function manuscript(p: Paper) {
   return p.html ? readFileSync('content/' + p.id + '/article.html', 'utf8') : '';
@@ -41,30 +42,38 @@ function markdownTable(table: string) {
     '\n\n'
   );
 }
-export function markdown(p: Paper, withIndex = false) {
+export function markdown(p: Paper, withIndex = false, edition: Edition = 'main', chapter?: string) {
   const row = metadata(p);
+  const volume=volumeOf(p);
+  const current=row.editions?.find(e=>e.edition===edition);
+  const chapters=volume && chaptersOf(volume,edition);
+  const selected=chapters?.find(c=>c.key===chapter);
+  const pdf=current?.pdf ?? row.pdf;
   const heading = [
     '# ' + p.original,
     p.authors.map((a) => a.name).join(', '),
     p.date + ' · Preprint · [DOI ' + p.doi + '](https://doi.org/' + p.doi + ')',
     ...(row.conceptDoi ? [`[All versions of this work](https://doi.org/${row.conceptDoi})`] : []),
-    `[Article](${row.url}) · [PDF](${row.pdf}) · [Metadata](${row.metadata}) · [BibTeX](${row.citation})`,
+    `[Full text](${current?.url ?? row.url}) · [PDF](${pdf}) · [Metadata](${row.metadata}) · [BibTeX](${row.citation})`,
+    ...(current ? [(edition==='expanded'?'Expanded':'Main')+' edition · '+current.pageCount+' PDF pages · [Contents]('+row.contents+')'] : []),
     `[${p.source}](${p.sourceUrl})` +
       (p.license === 'cc-by-4.0' ? ' · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' : ''),
-    '## Abstract',
-    p.abstract,
+    ...(selected ? ['## '+selected.title,chapterCitation(p,selected,edition)] : ['## Abstract',p.abstract]),
   ];
   if (withIndex) {
-    const index = resultMarkdown(p);
+    if (current && chapters && volume) heading.push('## Contents',
+      chapters.map(c=>'- ['+c.number+' '+c.title+']('+current.url+'#'+c.key+') · [Markdown]('+current.url+'chapters/'+c.key+'.md)').join('\n'),
+      '## Open questions',volume.questions.map(q=>'- ['+q.question+']('+current.url+'#'+q.key+')').join('\n'));
+    const index = edition==='main' ? resultMarkdown(p) : '[Results and contributions with main-edition evidence]('+row.url+'#contributions)';
     if (index) heading.push(index, '---', '## Paper text');
   }
   if (!p.html)
     return [
       ...heading,
       'Text extracted from the original PDF. Check equations, figures and tables against the linked original pages.',
-      ...pages(p).text.map(
-        (t, i) => '## [Page ' + (i + 1) + '](' + row.pdf + '#page=' + (i + 1) + ')\n\n' + t.trim(),
-      ),
+      ...pages(p,edition).text.map(
+        (t, i) => '## [Page ' + (i + 1) + '](' + pdf + '#page=' + (i + 1) + ')\n\n' + t.trim(),
+      ).slice((selected?.page ?? 1)-1,selected?.last),
     ].join('\n\n');
   return [
     ...heading,

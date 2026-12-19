@@ -2,11 +2,11 @@ import { indicator } from './indicator';
 
 const section = document.querySelector<HTMLElement>('.library')!;
 const search = section.querySelector<HTMLInputElement>('#search')!;
-const fields = Array.from(section.querySelectorAll<HTMLButtonElement>('.filters button'));
+const forms = Array.from(section.querySelectorAll<HTMLButtonElement>('.filters button'));
 const volumes = Array.from(section.querySelectorAll<HTMLElement>('.ab-volume'));
 const none = section.querySelector<HTMLElement>('.empty')!;
 const languageLinks = document.querySelectorAll<HTMLAnchorElement>('a[data-language]');
-let field = 'all';
+let form = 'all';
 let opened: HTMLElement | null = null;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const mark = indicator(section.querySelector<HTMLElement>('.filters')!, 'button[aria-pressed="true"]');
@@ -47,7 +47,7 @@ function revealPage(book: HTMLElement, animate: boolean) {
   });
 }
 for (const book of volumes) {
-  book.querySelector('.ab-book')!.addEventListener('click', () => {
+  book.querySelector('.ab-book')?.addEventListener('click', () => {
     const same = book === opened;
     close();
     if (!same) {
@@ -68,7 +68,9 @@ document.addEventListener('keydown', (event) => {
   if (event.defaultPrevented || event.isComposing) return;
   if (
     event.key === '/' &&
-    !event.ctrlKey && !event.metaKey && !event.altKey &&
+    !event.ctrlKey &&
+    !event.metaKey &&
+    !event.altKey &&
     target instanceof HTMLElement &&
     !target.isContentEditable &&
     !target.closest('input, textarea, select, dialog, details[open]')
@@ -121,23 +123,51 @@ const findings = new Map<string, { id: string; title: string; page: number; word
 let resultRequest: Promise<void> | undefined;
 // Load one shared index on the first query, independent of the full manuscript download.
 function prepareFindings() {
-  return resultRequest ??= (async () => {
+  return (resultRequest ??= (async () => {
     try {
       const response = await fetch('/research/results.json');
       if (!response.ok) return;
       const works: { id: string; results: Finding[] }[] = await response.json();
       for (const work of works) {
-        findings.set(work.id, work.results.map(({ id, title, page, statement, source }) => ({
-          id, title, page, words: normal([title, statement, source, id.replaceAll('-', ' ')].join(' ')),
-        })));
+        findings.set(
+          work.id,
+          work.results.map(({ id, title, page, statement, source }) => ({
+            id,
+            title,
+            page,
+            words: normal([title, statement, source, id.replaceAll('-', ' ')].join(' ')),
+          })),
+        );
       }
     } catch {
       // The embedded catalogue and manuscript search remain available offline.
     }
-  })();
+  })());
 }
 let bodies: Record<string, string> | undefined,
   loading = false;
+const bookPages = new Map<string, string[]>();
+function matchEdition(b: HTMLElement, row: HTMLElement, q: string, list: boolean) {
+  const id = b.dataset.id!;
+  b.querySelector('.page-match')?.remove();
+  row.querySelector('.page-match')?.remove();
+  if (!allText.checked || !bodies?.[id] || !q) return;
+  if (!bookPages.has(id)) bookPages.set(id, bodies[id].split('\n'));
+  const index = bookPages.get(id)!.findIndex((s) => s.includes(q));
+  if (index < 0) return;
+  const main = Number(b.querySelector<HTMLElement>('[data-main-pages]')!.dataset.mainPages);
+  const edition = index < main ? 'main' : 'expanded';
+  const link = b.querySelector<HTMLAnchorElement>('[data-version="' + edition + '"]')!;
+  const page = index + 1 - (index < main ? 0 : main);
+  const href = new URL(link.href);
+  href.hash = 'page-' + page;
+  href.searchParams.set('q', q);
+  const found = document.createElement('a');
+  found.className = 'page-match';
+  found.textContent = link.dataset.label + ' · PDF ' + page + ' →';
+  found.href = href.href;
+  (list ? row.querySelector('.cat-copy') : b.querySelector('.info'))!.append(found);
+}
 let page = 1,
   view = 'shelf',
   matches = volumes;
@@ -146,8 +176,15 @@ function shelfPageSize() {
   return Math.max(12, columns * 3);
 }
 let shelfSize = shelfPageSize();
-const pageSize = () => view === 'list' ? 18 : shelfSize;
-let lastSort = '';
+const pageSize = () => (view === 'list' ? 18 : shelfSize);
+let lastOrder = volumes.map((b) => b.dataset.id).join(',');
+const sortChoice = choices.find((s) => s.dataset.param === 'sort')!;
+function rank(b: HTMLElement, phrase: string) {
+  if (normal(b.dataset.title!).includes(phrase)) return 4;
+  if (corpus.get(b)!.includes(phrase)) return 3;
+  if (findings.get(b.dataset.id!)?.some((r) => r.words.includes(phrase))) return 2;
+  return Number(allText.checked && !!bodies?.[b.dataset.id!]?.includes(phrase));
+}
 async function prepare() {
   if (!allText.checked || bodies || loading) return;
   loading = true;
@@ -169,25 +206,37 @@ function render(animate = true, bookId?: string) {
   if (animate && !reduced.matches)
     for (const b of volumes) if (!b.hidden) prior.set(b, b.getBoundingClientRect());
   const list = view === 'list';
+  if (section.dataset.form !== form) {
+    section.dataset.form = form;
+    shelfSize = shelfPageSize();
+  }
   const size = pageSize();
   const words = normal(search.value.trim()).split(' ').filter(Boolean);
   if (words.length && !resultRequest) prepareFindings().then(() => render(false, opened?.dataset.id));
   const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
   matches = volumes.filter((b) => {
-    if (field !== 'all' && field !== b.dataset.field) return false;
+    if (form !== 'all' && form !== b.dataset.form) return false;
     if (filters.some((s) => !b.dataset[s.dataset.param!]!.split('|').includes(s.value))) return false;
-    return words.every((q) =>
-      corpus.get(b)!.includes(q) ||
-      findings.get(b.dataset.id!)?.some(r => r.words.includes(q)) ||
-      (allText.checked && bodies?.[b.dataset.id!]?.includes(q))
+    return words.every(
+      (q) =>
+        corpus.get(b)!.includes(q) ||
+        findings.get(b.dataset.id!)?.some((r) => r.words.includes(q)) ||
+        (allText.checked && bodies?.[b.dataset.id!]?.includes(q)),
     );
   });
-  const sort = choices.find((s) => s.dataset.param === 'sort')!.value;
+  const initial = sortChoice.options[0];
+  initial.textContent = words.length ? initial.dataset.relevance! : initial.dataset.newest!;
+  sortChoice.options[1].hidden = !words.length;
+  if (!words.length && sortChoice.value === 'desc') sortChoice.value = '';
+  syncChoice(sortChoice);
+  const sort = sortChoice.value;
   if (sort === 'az')
-    matches.sort((a, b) =>
-      a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang),
-    );
+    matches.sort((a, b) => a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang));
   else if (sort === 'asc') matches.reverse();
+  else if (!sort && words.length) {
+    const scores = new Map(matches.map((b) => [b, rank(b, words.join(' '))]));
+    matches.sort((a, b) => scores.get(b)! - scores.get(a)!);
+  }
   if (bookId) {
     const i = matches.findIndex((b) => b.dataset.id === bookId);
     if (i >= 0) page = Math.floor(i / size) + 1;
@@ -196,16 +245,11 @@ function render(animate = true, bookId?: string) {
   page = Math.min(Math.max(1, pages), Math.max(1, page));
   const showing = new Set(matches.slice((page - 1) * size, page * size));
   if (opened && (!showing.has(opened) || list)) close();
-  if (sort !== lastSort) {
-    const ordered = [...volumes];
-    if (sort === 'az')
-      ordered.sort((a, b) =>
-        a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang),
-      );
-    else if (sort === 'asc') ordered.reverse();
-    shelf.append(...ordered);
-    catalogue.append(...ordered.map((b) => rows.get(b.dataset.id!)!));
-    lastSort = sort;
+  const order = matches.map((b) => b.dataset.id).join(',');
+  if (order !== lastOrder) {
+    shelf.append(...matches);
+    catalogue.append(...matches.map((b) => rows.get(b.dataset.id!)!));
+    lastOrder = order;
   }
   catalogue.hidden = !list;
   shelf.hidden = list;
@@ -215,8 +259,11 @@ function render(animate = true, bookId?: string) {
     const row = rows.get(b.dataset.id!)!;
     b.hidden = list || !showing.has(b);
     row.hidden = !list || !showing.has(b);
-    const hits = words.length && showing.has(b)
-      ? findings.get(b.dataset.id!)?.filter(r => words.every(q => r.words.includes(q))) : [];
+    if (b.dataset.form === 'monograph' && showing.has(b)) matchEdition(b, row, words.join(' '), list);
+    const hits =
+      words.length && showing.has(b)
+        ? findings.get(b.dataset.id!)?.filter((r) => words.every((q) => r.words.includes(q)))
+        : [];
     const hit = hits?.length === 1 ? hits[0] : undefined;
     const details = b.querySelector<HTMLAnchorElement>('.ab-details')!;
     const hash = hit ? '#result-' + hit.id : '';
@@ -244,8 +291,8 @@ function render(animate = true, bookId?: string) {
       }
     }
   }
-  fields.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.field === field)));
-  reset.hidden = !filters.length && field === 'all' && !sort && !allText.checked;
+  forms.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.form === form)));
+  reset.hidden = !filters.length && form === 'all' && !sort && !allText.checked;
   paging.hidden = pages < 2;
   paging.querySelector('span')!.textContent = page + ' / ' + pages;
   paging
@@ -283,9 +330,8 @@ function render(animate = true, bookId?: string) {
 }
 function syncURL() {
   const target = new URL(location.href);
-  const set = (k: string, v?: string) =>
-    v ? target.searchParams.set(k, v) : target.searchParams.delete(k);
-  set('field', field === 'all' ? '' : field);
+  const set = (k: string, v?: string) => (v ? target.searchParams.set(k, v) : target.searchParams.delete(k));
+  set('form', form === 'all' ? '' : form);
   set('q', search.value.trim());
   set('book', opened?.dataset.id);
   set('view', view === 'list' ? 'list' : undefined);
@@ -298,7 +344,7 @@ function syncURL() {
 }
 async function restore() {
   const args = new URLSearchParams(location.search);
-  field = fields.find((b) => b.dataset.field === args.get('field'))?.dataset.field || 'all';
+  form = forms.find((b) => b.dataset.form === args.get('form'))?.dataset.form || 'all';
   search.value = args.get('q') || '';
   for (const s of choices) {
     s.value = args.get(s.dataset.param!) || '';
@@ -326,7 +372,7 @@ async function restore() {
   const b = volumes.find((b) => !b.hidden && b.dataset.id === id);
   if (b !== opened) {
     close();
-    if (b) {
+    if (b?.querySelector('.ab-book')) {
       b.classList.add('restoring');
       setBook(b, true);
       requestAnimationFrame(() =>
@@ -344,9 +390,9 @@ function update() {
   render();
   syncURL();
 }
-fields.forEach((b) =>
+forms.forEach((b) =>
   b.addEventListener('click', () => {
-    field = b.dataset.field!;
+    form = b.dataset.form!;
     update();
   }),
 );
@@ -382,7 +428,7 @@ paging.querySelectorAll('button').forEach((b) =>
 );
 for (const button of [reset, none.querySelector('button')!])
   button.addEventListener('click', () => {
-    field = 'all';
+    form = 'all';
     search.value = '';
     for (const s of choices) {
       s.value = '';

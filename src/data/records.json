@@ -246,7 +246,8 @@
       }
     ],
     "pages": 24,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25422810",
@@ -308,7 +309,8 @@
       }
     ],
     "pages": 21,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25422789",
@@ -553,7 +555,8 @@
       }
     ],
     "pages": 35,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25397533",
@@ -624,7 +627,8 @@
       }
     ],
     "pages": 25,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25397525",
@@ -691,7 +695,8 @@
       }
     ],
     "pages": 43,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25397511",
@@ -758,7 +763,8 @@
       }
     ],
     "pages": 15,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25332637",
@@ -830,7 +836,8 @@
       }
     ],
     "pages": 32,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25332488",
@@ -985,7 +992,8 @@
       }
     ],
     "pages": 16,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25332777",
@@ -1183,7 +1191,8 @@
     ],
     "relations": [],
     "pages": 28,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25332597",
@@ -1382,7 +1391,8 @@
       }
     ],
     "pages": 77,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25327411",
@@ -2443,7 +2453,8 @@
     ],
     "relations": [],
     "pages": 21,
-    "html": true
+    "html": true,
+    "form": "study"
   },
   {
     "id": "25270058",
@@ -2861,7 +2872,8 @@
       }
     ],
     "pages": 24,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "25242533",
@@ -2952,7 +2964,8 @@
       }
     ],
     "pages": 291,
-    "html": false
+    "html": false,
+    "form": "monograph"
   },
   {
     "id": "25203347",
@@ -4025,7 +4038,8 @@
     ],
     "relations": [],
     "pages": 22,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "25156092",
@@ -4780,7 +4794,8 @@
       }
     ],
     "pages": 41,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "25095184",
@@ -5185,7 +5200,8 @@
     "resources": [],
     "relations": [],
     "pages": 38,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "24264350",
@@ -5307,7 +5323,8 @@
       }
     ],
     "pages": 46,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "24264578",
@@ -5374,7 +5391,8 @@
       }
     ],
     "pages": 81,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "24263537",
@@ -5435,7 +5453,8 @@
     "resources": [],
     "relations": [],
     "pages": 37,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "rs-11536138",
@@ -5468,7 +5487,8 @@
     "resources": [],
     "relations": [],
     "pages": 80,
-    "html": false
+    "html": false,
+    "form": "study"
   },
   {
     "id": "2610-22771",
@@ -5612,6 +5632,7 @@
     "resources": [],
     "relations": [],
     "pages": 51,
-    "html": true
+    "html": true,
+    "form": "study"
   }
 ]

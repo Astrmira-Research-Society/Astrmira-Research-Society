@@ -11,6 +11,8 @@ export const topicLanguage = (lang: string) => (lang === 'zh' ? 'zh' : 'en');
 // A translated title or toolbar still presents the same English abstract.
 // Keep the localized views navigable, without publishing each as a new edition.
 export function canonicalPath(path: string) {
+  const edition = path.match(/^\/papers\/([^/]+)\/expanded\/$/);
+  if (edition) return works.get(edition[1]) ?? path;
   const detail = path.match(/^\/([^/]+)\/research\/(topics\/)?([^/]+)\/$/);
   if (detail) {
     const [, lang, topic, id] = detail;

@@ -1,0 +1,313 @@
+---
+import { chaptersOf, chapterCitation, volumeOf, editionPath } from '../data/monographs';
+import { resultsOf } from '../data/results';
+import type { Paper } from '../data/research';
+import type { Language } from '../data/site';
+import labels from '../i18n/library.json';
+import ui from '../i18n/reader.json';
+import Icon from './Icon.astro';
+interface Props {
+  paper: Paper;
+  lang: Language;
+}
+const { paper, lang } = Astro.props,
+  book = volumeOf(paper)!;
+const l = labels[lang],
+  u = ui[lang];
+const parts = book.outline.filter((d) => d.key.startsWith('part-'));
+const editions = ['main', 'expanded'] as const;
+const main = chaptersOf(book, 'main');
+const href = (ed: (typeof editions)[number], key: string) =>
+  editionPath(paper, ed) + '?lang=' + lang + '#' + key;
+---
+<section id="contents" class="contents" data-work={paper.id} data-copied={u.copied}>
+  <header><h2>{u.contents}</h2><span>{l.structure}</span></header>
+  <div class="editions" role="group" aria-label={u.contents}>
+    {editions.map(ed=><button data-ed={ed} aria-pressed={ed==='main'}>{l[ed]} <bdi>{book[ed]} {l.pages}</bdi></button>)}
+  </div>
+  {editions.map(ed=>{
+    const chapters=chaptersOf(book,ed);
+    return <div class="index" data-index={ed} hidden={ed!=='main'}>
+      <div class="preface">
+        <a class="resume" hidden>{u.resume} <span></span> <Icon name="arrow"/></a>
+        <a href={href(ed,'results')} lang="en">What Has Been Resolved?</a>
+        <a href={href(ed,'introduction')} lang="en">What is being selected?</a>
+        <a href={editionPath(paper,ed)+'paper.pdf'}>PDF <Icon name="diagonal"/></a>
+      </div>
+      {parts.map((part,i)=><details open={i===0} class="part" dir="ltr">
+        <summary lang="en"><em>{part.key==='part-A'?'A–D':part.key.slice(5)}</em><span>{part.title}</span><Icon name="chevron"/></summary>
+        {chapters.map((c,j)=>{
+          if(c.page<part[ed] || c.page>=(parts[i+1]?.[ed]??Infinity))return null;
+          const notes=resultsOf(paper).filter(r=>r.page>=main[j].page && r.page<=main[j].last);
+          return <div class="entry" data-chapter={c.key}>
+            <a href={href(ed,c.key)} lang="en" class="chapter"><em>{c.number}</em><span>{c.title}</span><small>{c.page}–{c.last}</small></a>
+            <div class="extra">
+              <a hidden aria-label={l.progress} class="progress"></a>
+              {notes.length>0 && <a href={'#result-'+notes[0].id}>{u.results} · {notes.length}</a>}
+              <button type="button" data-citation={chapterCitation(paper,c,ed)}><Icon name="copy"/><span>{l.cite}</span></button>
+            </div>
+          </div>
+        })}
+      </details>)}
+      <details class="part questions" id={ed==='main'?'questions':'questions-expanded'}>
+        <summary><em>✧</em><span>{l.questions}</span><Icon name="chevron"/></summary>
+        {book.questions.map(q=><a class="question" dir="ltr" lang="en" href={href(ed,q.key)}><strong>{q.title}</strong>{q.question}<Icon name="arrow"/></a>)}
+      </details>
+      <a class="references-link" href={href(ed,'references')}>{u.references}<Icon name="arrow"/></a>
+    </div>
+  })}
+</section>
+<style>
+  .contents {
+    margin: 38px 0 28px;
+    scroll-margin-top: 26px;
+    container-type: inline-size;
+  }
+  .contents header,
+  .editions,
+  .preface,
+  .preface a,
+  .extra,
+  .extra button,
+  .references-link {
+    display: flex;
+    align-items: center;
+    gap: 8px 1.55em;
+    flex-wrap: wrap;
+    color: var(--blue);
+    font: 480 14px/1.55 var(--sans);
+  }
+  .contents header {
+    color: var(--fine);
+    justify-content: space-between;
+    gap: 8px 20px;
+    font-size: 13px;
+  }
+  .contents header h2 {
+    margin: 0;
+    color: var(--ink);
+  }
+  .editions {
+    border-bottom: 1px solid var(--hair);
+    margin-top: 12px;
+  }
+  .editions button {
+    padding: 12px 0;
+    color: var(--secondary);
+    border-bottom: 1px solid transparent;
+  }
+  .editions [aria-pressed='true'] {
+    border-color: var(--blue);
+    color: var(--ink);
+    font-weight: 580;
+  }
+  .editions bdi {
+    font: 400 13px var(--sans);
+    margin-inline-start: 0.3em;
+    color: var(--fine);
+  }
+  .preface {
+    margin: 12px 0;
+    font-size: 13px;
+    gap: 0 20px;
+  }
+  .preface a,
+  .extra button,
+  .references-link {
+    gap: 7px;
+    font-size: inherit;
+    min-height: 34px;
+  }
+  .preface .resume {
+    flex-basis: 100%;
+    color: var(--ink);
+  }
+  .preface a:last-child {
+    margin-inline-start: auto;
+  }
+  .part {
+    border-top: 1px solid var(--hair);
+    --indent: clamp(38px, 7cqw, 60px);
+  }
+  .part summary,
+  .chapter {
+    display: grid;
+    gap: 4px;
+    grid-template-columns: var(--indent) 1fr auto;
+    align-items: baseline;
+    font: 470 clamp(19px, 3.1cqw, 24px)/1.32 var(--serif);
+    padding: 20px 0;
+    cursor: pointer;
+    list-style: none;
+    text-wrap: pretty;
+  }
+  .part summary::-webkit-details-marker {
+    display: none;
+  }
+  .part summary :global(svg) {
+    width: 16px;
+    align-self: center;
+    color: var(--fine);
+  }
+  .part[open] summary :global(svg) {
+    transform: rotate(180deg);
+  }
+  .part em {
+    color: var(--blue);
+    font: italic 420 0.94em var(--serif);
+  }
+  .entry {
+    padding: 12px 0 8px;
+    border-top: 1px solid var(--hair);
+  }
+  .chapter {
+    font: 410 clamp(17px, 2.7cqw, 21px)/1.32 var(--serif);
+    padding: 0;
+    border: 0;
+  }
+  .chapter small {
+    color: var(--fine);
+    font: 400 13px var(--sans);
+    font-variant-numeric: tabular-nums;
+  }
+  .extra {
+    padding-left: calc(var(--indent) + 4px);
+    font-size: 13px;
+    gap: 0 18px;
+  }
+  .extra button {
+    color: var(--fine);
+  }
+  .extra button:hover,
+  .part summary:hover {
+    color: var(--blue);
+  }
+  .extra :global(svg),
+  .preface :global(svg) {
+    width: 14px;
+    height: 14px;
+  }
+  .questions {
+    border-bottom: 1px solid var(--hair);
+  }
+  .question {
+    display: block;
+    padding: 14px 0;
+    border-top: 1px solid var(--hair);
+    font: 400 19px/1.4 var(--serif);
+  }
+  .question strong {
+    display: block;
+    color: var(--blue);
+    font: 500 14px var(--sans);
+    margin-bottom: 10px;
+  }
+  .question :global(svg) {
+    display: inline;
+    width: 16px;
+    margin-left: 9px;
+  }
+  .references-link {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+  @container (max-width:450px) {
+    .editions {
+      gap: 0 14px;
+    }
+    .editions button,
+    .editions bdi,
+    .extra,
+    .chapter small {
+      font-size: 12px;
+    }
+    .part summary {
+      padding: 16px 0;
+    }
+    .part {
+      --indent: 31px;
+    }
+    .extra {
+      column-gap: 12px;
+    }
+  }
+</style>
+<script>
+  const root = document.querySelector<HTMLElement>('#contents')!;
+  const switches = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-ed]'));
+  const indexes = Array.from(root.querySelectorAll<HTMLElement>('[data-index]'));
+  function choose(edition: string) {
+    const current = indexes.find((e) => !e.hidden)!;
+    const states = Array.from(current.querySelectorAll('details'), (d) => d.open);
+    for (const el of indexes) {
+      el.hidden = el.dataset.index !== edition;
+      if (!el.hidden) el.querySelectorAll('details').forEach((d, i) => (d.open = states[i]));
+    }
+    switches.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ed === edition)));
+  }
+  if (new URLSearchParams(location.search).get('edition') === 'expanded') choose('expanded');
+  switches.forEach(
+    (b) =>
+      (b.onclick = () => {
+        choose(b.dataset.ed!);
+        const url = new URL(location.href);
+        if (b.dataset.ed === 'expanded') url.searchParams.set('edition', 'expanded');
+        else url.searchParams.delete('edition');
+        history.replaceState(history.state, '', url);
+      }),
+  );
+  for (const button of root.querySelectorAll<HTMLButtonElement>('[data-citation]')) {
+    button.onclick = async () => {
+      const citation = button.dataset.citation!;
+      try {
+        await navigator.clipboard.writeText(citation);
+      } catch {
+        window.prompt(button.textContent!, citation);
+        return;
+      }
+      const label = button.querySelector('span')!;
+      const old = label.textContent;
+      button.disabled = true;
+      label.textContent = root.dataset.copied!;
+      setTimeout(() => {
+        label.textContent = old;
+        button.disabled = false;
+      }, 1600);
+    };
+  }
+  function progress() {
+    for (const el of indexes) {
+      try {
+        const key = 'ars-chapters-' + root.dataset.work + '-' + el.dataset.index;
+        const saved = JSON.parse(localStorage.getItem(key) || '{}');
+        for (const row of el.querySelectorAll<HTMLElement>('[data-chapter]')) {
+          const p = saved[row.dataset.chapter!];
+          if (!p) continue;
+          const dest = new URL(row.querySelector<HTMLAnchorElement>('.chapter')!.href);
+          if (p.at) dest.searchParams.set('at', String(p.at));
+          dest.hash = 'page-' + p.page;
+          const href = dest.href;
+          const link = row.querySelector<HTMLAnchorElement>('.progress')!;
+          link.hidden = false;
+          link.href = href;
+          link.textContent = p.percent + '%';
+          link.setAttribute(
+            'aria-label',
+            link.getAttribute('aria-label')!.replace(/ \d+%$/, '') + ' ' + link.textContent,
+          );
+          if (row.dataset.chapter === saved.last) {
+            const resume = el.querySelector<HTMLAnchorElement>('.resume')!;
+            resume.href = href;
+            resume.hidden = false;
+            resume.querySelector('span')!.textContent =
+              row.querySelector('.chapter span')!.textContent + ' · ' + p.percent + '%';
+          }
+        }
+      } catch {}
+    }
+  }
+  progress();
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) progress();
+  });
+</script>

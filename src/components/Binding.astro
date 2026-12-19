@@ -2,6 +2,10 @@
 import { text, paperTitle, chinese, languages, url, type Language } from '../data/site';
 import Icon from './Icon.astro';
 import ReadPaper from './ReadPaper.astro';
+import BookFeature from './BookFeature.astro';
+import { resultsOf, groupTitle } from '../data/results';
+import { volumeOf } from '../data/monographs';
+import library from '../i18n/library.json';
 import { type Paper } from '../data/research';
 
 interface Props { lang: Language; paper: Paper }
@@ -15,13 +19,16 @@ const cover = lang === 'zh' && p.cover?.join('').replaceAll(' ', '') === title.r
 const href = url(lang,'research/'+p.id);
 const figure = '/figures/'+(p.figure||'default')+'.svg';
 const titles = new Set(languages.map(code => paperTitle(code, p)));
+const sections = p.form === 'study' ? resultsOf(p).filter(r => r.group) : [];
+const volume = volumeOf(p);
 const words = [...titles,p.doi,p.family,...p.also,...p.authors.flatMap(a=>[a.name,a.orcid]),
+  ...(volume?.outline.map(c=>c.title) ?? []), ...sections.map(r=>groupTitle(r,lang)),
   ...p.keywords,p.abstract,
   ...p.versions.flatMap(v=>[v.title,v.doi]),p.topic,fields[p.field]].join(' ').toLowerCase();
 const long = !chinese(lang) && title.length>65;
 ---
-<article class="ab-volume" data-id={p.id} style={'--study: study-'+p.id} data-field={p.field} data-topic={p.topic} data-month={p.date.slice(0,7)} data-author={p.authors.map(a=>a.name).join('|')} data-words={words} data-title={title}>
-  <div class="ab-block">
+<article class="ab-volume" data-id={p.id} style={'--study: study-'+p.id} data-form={p.form} data-field={p.field} data-topic={p.topic} data-month={p.date.slice(0,7)} data-author={p.authors.map(a=>a.name).join('|')} data-words={words} data-title={title}>
+  {volume ? <div data-main-pages={volume.main}><BookFeature lang={lang} paper={p} /></div> : <div class="ab-block">
     <button class="ab-book" type="button" aria-expanded="false" aria-controls={'leaf-'+p.id}
       aria-label={book.open+' · '+title}>
       <span class="ab-close"><Icon name="close" /></span>
@@ -36,16 +43,20 @@ const long = !chinese(lang) && title.length>65;
       <a class="ab-details" href={href} aria-label={book.details+' · '+title}>
         <span class="ab-caption">{book.details}<Icon name="arrow" /></span>
         <span class="ab-drawing"><img src={figure+'#cover'} alt="" loading="lazy" width="240" height="150" /></span>
-        <span class:list={['ab-half-title', {long, dense:title.length>108}]} dir="auto" lang={title===p.original?'en':undefined}>
+        {!sections.length && <span class:list={['ab-half-title', {long, dense:title.length>108}]} dir="auto" lang={title===p.original?'en':undefined}>
           {lines ? <>{lines[0]}<wbr/>{lines[1]}</> : title}
-        </span>
+        </span>}
       </a>
+      {sections.length>0 && <nav class="study-route" aria-label={library[lang].themes} dir="ltr" lang={chinese(lang)?lang:'en'}>
+        {sections.map((r,i)=><a href={href+'#result-'+r.id}><i>0{i+1}</i>{groupTitle(r,lang)}</a>)}
+      </nav>}
       <div class="ab-actions"><ReadPaper lang={lang} paper={p} /></div>
     </div>
     <span class="ab-fly" aria-hidden="true"></span>
     <span class="ab-fly ab-endpaper" aria-hidden="true"></span>
     <div class="ab-lid">
       <div class="ab-front">
+        {sections.length>0 && <span class="study-bands" aria-hidden="true"></span>}
         <div class="ab-top"><span>{fields[p.field]}</span><time dir="ltr" datetime={p.date}>{p.date.replaceAll('-','.')}</time></div>
         <h2 dir="auto" lang={title===p.original?'en':undefined} class:list={['ab-title', {long, medium:lang==='en'&&!long&&title.length>50, dense:title.length>108, wide:cover?.some(line=>line.length>=10)}]}>
           {!cover ? title : cover.map(line=><span>{line}</span>)}
@@ -58,5 +69,5 @@ const long = !chinese(lang) && title.length>65;
         </div>
       </div>
     </div>
-  </div>
+  </div>}
 </article>

@@ -22,8 +22,11 @@ export const topics = {
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];
 type PaperRecord = (typeof records)[number];
+export const forms = ['article', 'study', 'monograph'] as const;
+export type Form = (typeof forms)[number];
 type Author = PaperRecord['authors'][number] & { member?: string };
-export type Paper = Omit<PaperRecord, 'authors'> & {
+export type Paper = Omit<PaperRecord, 'authors' | 'form'> & {
+  form: Form;
   authors: Author[];
   field: Field;
   topic: Topic;
@@ -42,8 +45,10 @@ export const papers: Paper[] = records.map(record => {
     const member = author.orcid && membersByOrcid.get(author.orcid);
     return member ? { ...author, member } : author;
   });
+  const form = forms.find(f => f === (record.form ?? 'article'));
+  if (!form) throw new Error('Unknown work type for ' + record.id);
   return {
-    ...record, authors, topic, field: topics[topic][0],
+    ...record, authors, form, topic, field: topics[topic][0],
     figure: 'figure' in binding ? binding.figure : record.id,
     cover: 'cover' in binding ? binding.cover : undefined,
   };
@@ -74,5 +79,6 @@ export function selectPapers(ids: string[], from = papers) {
   });
 }
 export const homeSelection = selectPapers(['25297734', '25297877', '25156159']);
+export const featuredBook = papers.find(p => p.form === 'monograph');
 export const worksOf = (slug: string) => papers.filter((p) => p.authors.some((a) => a.member === slug));
 export const doiLink = (paper: Paper) => 'https://doi.org/' + paper.doi;

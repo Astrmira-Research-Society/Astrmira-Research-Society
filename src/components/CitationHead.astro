@@ -7,6 +7,8 @@ const base = origin + paperPath(p);
 const work = origin + workPath(p);
 // Only the primary record carries Highwire tags. Its PDF must be a sibling.
 const primary = Astro.url.pathname === workPath(p);
+const expanded = Astro.url.pathname === paperPath(p)+'expanded/';
+const current = expanded ? base+'expanded/' : base;
 ---
 {primary && <>
   <meta name="citation_title" content={p.original}/>
@@ -32,8 +34,9 @@ const primary = Astro.url.pathname === workPath(p);
 <link rel="alternate" type="application/x-research-info-systems" href={base+'citation.ris'}/>
 <link rel="alternate" type="application/vnd.citationstyles.csl+json" href={base+'citation.json'}/>
 {p.pages > 0 && <>
-  {primary && <link rel="alternate" type="text/markdown" href={base+'index.md'}/>}
-  <link rel="related" type="text/markdown" href={base+'paper.md'}/>
-  <link rel="alternate" type="application/pdf" href={base+'paper.pdf'}/>
+  {(primary||expanded) && <link rel="alternate" type="text/markdown" href={current+'index.md'}/>}
+  <link rel="related" type="text/markdown" href={current+'paper.md'}/>
+  <link rel="alternate" type="application/pdf" href={current+'paper.pdf'}/>
+  {p.form==='monograph' && <link rel="contents" type="application/json" href={base+'chapters.json'}/>}
 </>}
 {p.license === 'cc-by-4.0' && <link rel="license" href="https://creativecommons.org/licenses/by/4.0/"/>}

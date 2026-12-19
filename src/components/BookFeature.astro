@@ -1,0 +1,134 @@
+---
+import BookCover from './BookCover.astro';
+import Icon from './Icon.astro';
+import { type Paper } from '../data/research';
+import { chinese, paperTitle, url, text, type Language } from '../data/site';
+import { volumeOf, editionPath } from '../data/monographs';
+import labels from '../i18n/library.json';
+import ui from '../i18n/reader.json';
+interface Props {
+  lang: Language;
+  paper: Paper;
+}
+const { lang, paper } = Astro.props;
+const title = paperTitle(lang, paper),
+  href = url(lang, 'research/' + paper.id);
+const split =
+  chinese(lang) &&
+  paper.cover?.join('') === paperTitle('zh', paper) &&
+  paper.cover.join('').length === title.length
+    ? paper.cover[0].length
+    : 0;
+const volume = volumeOf(paper)!,
+  l = labels[lang],
+  u = ui[lang];
+---
+<div class="feature">
+  <div class="spread">
+    <a href={href} aria-label={title} class="art"><BookCover paper={paper}/></a>
+    <div class="info">
+      <div class="facts">{l.structure}<span>{paper.venue || text(lang).book.preprint}</span></div>
+      <h2><a class="ab-details" href={href} dir="auto">{split ? <><span>{title.slice(0,split)}</span><span>{title.slice(split)}</span></> : title}</a></h2>
+      <p dir="ltr" lang="en">{paper.authors.map(a=>a.name).join(' · ')}</p>
+      <div class="routes">
+        <a href={href+'#contents'}><Icon name="list"/>{u.contents}</a>
+        {(['main','expanded'] as const).map(ed=><a data-version={ed} data-label={l[ed]} href={editionPath(paper,ed)+'?lang='+lang}>{l[ed]} <bdi>{volume[ed]} {l.pages}</bdi><Icon name="arrow"/></a>)}
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .feature {
+    container-type: inline-size;
+    min-width: 0;
+  }
+  .spread {
+    display: grid;
+    grid-template-columns: minmax(0, 31%) 1fr;
+    align-items: center;
+    gap: 8%;
+    max-width: 1070px;
+    margin-inline: auto;
+    padding: 1.4% 1% 2%;
+  }
+  .art {
+    display: block;
+    width: 100%;
+    max-width: 296px;
+    justify-self: center;
+  }
+  .info {
+    min-width: 0;
+  }
+  .facts,
+  .routes,
+  .routes a {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 1.6em;
+    font: 500 14px/1.5 var(--sans);
+    color: var(--blue);
+  }
+  .facts span {
+    color: var(--fine);
+    padding-inline-start: 1.6em;
+    border-inline-start: 1px solid var(--hair);
+  }
+  .info h2 {
+    margin: clamp(13px, 2.2cqw, 26px) 0 16px;
+    font: 460 clamp(25px, 4.15cqw, 44px)/1.15 var(--serif);
+    letter-spacing: -0.025em;
+    text-wrap: balance;
+  }
+  .info h2:lang(zh) {
+    line-height: 1.45;
+    letter-spacing: 0.03em;
+  }
+  .info h2 span:not(:only-child) {
+    display: block;
+  }
+  .info p {
+    font: 400 clamp(16px, 2.1cqw, 21px)/1.55 var(--serif);
+    color: var(--secondary);
+    text-align: match-parent;
+  }
+  .routes {
+    margin-top: clamp(18px, 3.5cqw, 38px);
+    padding-top: 12px;
+    border-top: 1px solid var(--hair);
+    gap: 0 1.8em;
+  }
+  .routes a {
+    gap: 0.56em;
+    min-height: 44px;
+  }
+  .routes a:hover,
+  .info h2 a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.28em;
+  }
+  .routes bdi {
+    font: 400 13px var(--sans);
+    color: var(--fine);
+  }
+  @container (max-width:620px) {
+    .spread {
+      grid-template-columns: 1fr;
+      gap: 34px;
+      padding: 2% 0 0;
+    }
+    .art {
+      width: min(65%, 244px);
+    }
+    .routes {
+      column-gap: 1.5em;
+    }
+    .facts,
+    .routes a {
+      font-size: 13px;
+    }
+  }
+</style>

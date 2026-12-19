@@ -36,6 +36,13 @@
 /papers/:id/paper.pdf
   Link: </papers/:id/>; rel="alternate"; type="text/html", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
 
+/papers/:id/expanded/
+  ! Link
+  Link: </papers/:id/expanded/index.md>; rel="alternate"; type="text/markdown", </papers/:id/metadata.json>; rel="describedby"; type="application/json", </papers/:id/expanded/paper.pdf>; rel="alternate"; type="application/pdf"
+
+/papers/:id/expanded/paper.pdf
+  Link: </papers/:id/expanded/>; rel="alternate"; type="text/html", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
+
 /papers/:id/paper.md
   Link: </papers/:id/>; rel="canonical", </papers/:id/metadata.json>; rel="describedby"; type="application/json"
 

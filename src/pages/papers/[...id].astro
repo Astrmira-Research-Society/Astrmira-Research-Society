@@ -13,11 +13,35 @@ import Icon from '../../components/Icon.astro';
 import CitationHead from '../../components/CitationHead.astro';
 import Contributions from '../../components/Contributions.astro';
 import { resultsOf } from '../../data/results';
-export function getStaticPaths(){return papers.filter(p=>p.pages).map(p=>({params:{id:p.id},props:{p}}))}
-interface Props {p:Paper}
-const {p}=Astro.props;
+import { chaptersOf, chapterCitation, volumeOf, editionPath, type Edition } from '../../data/monographs';
+export function getStaticPaths(){
+  return papers.filter(p=>p.pages).flatMap(p=>
+    (volumeOf(p) ? ['main','expanded'] as const : ['main'] as const).map(edition=>({
+      params:{id:p.id+(edition==='expanded'?'/expanded':'')},props:{p,edition}
+    }))
+  );
+}
+interface Props {p:Paper;edition:Edition}
+const {p,edition}=Astro.props;
+const book=volumeOf(p), expanded=edition==='expanded', other=expanded?'main':'expanded';
+const original=p.html ? undefined : pages(p,edition);
+const extracted = original?.text ?? [];
+const otherToc=book ? pages(p,other).toc : [];
+const outline=book?.outline.slice();
+const anchors=book && original?.toc.map((entry,i)=>{
+  const alt=otherToc[i];
+  const division=entry.level<3 ? outline!.shift() : undefined;
+  const key=division?.key ?? 'section-'+entry.title.split(' ')[0];
+  if(alt?.title!==entry.title || (division && (division[edition]!==entry.page || division[other]!==alt.page)))
+    throw new Error('Unaligned editions at '+entry.title);
+  return {key, page:entry.page, at:entry.at??0, other:alt.page+(alt.at??0)};
+});
+const volume=book && anchors && {
+  edition, other, href:editionPath(p,other), last:book[edition], otherLast:book[other],
+  anchors, questions:book.questions.map(q=>({key:q.key,page:q[edition],at:q.at})),
+  chapters:chaptersOf(book,edition).map(c=>({key:c.key,page:c.page,last:c.last,citation:chapterCitation(p,c,edition)})),
+};
 const canonical=origin+paperPath(p);
-const extracted = p.html ? [] : pages(p).text;
 const source=manuscript(p).replace(/<math\b[^>]*>[\s\S]*?<\/math>/g,math=>'<span class="native-equation">'+math+'</span>').replace(/<span class="math (inline|display)"([^>]*)>([^<]*)<\/span>/g,(_,kind,attrs,raw)=>{
  const tex=raw.replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&amp;','&');
  // Inline expressions are numerous. Native MathML retains the TeX annotation
@@ -37,7 +61,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
 <head>
   <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
   <style is:inline>@media (prefers-reduced-motion:no-preference){ @view-transition { navigation: auto; } }</style>
-  <title>{p.original} · Astrmira</title>
+  <title>{p.original}{expanded?' · Expanded edition':''} · Astrmira</title>
   <meta name="description" content={p.abstract}/>
   <meta property="og:type" content="article"/>
   <meta property="og:url" content={canonical}/>
@@ -58,7 +82,8 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
     } catch {}
   </script>
 </head>
-<body class="reader" data-study={p.id} data-pages={p.pages} data-flow={p.html?'yes':'no'}>
+<body class="reader" data-study={p.id} data-pages={book?.[edition]??p.pages} data-flow={p.html?'yes':'no'}>
+  {volume && <script is:inline id="volume-data" type="application/json" set:html={JSON.stringify(volume).replaceAll('<','\\u003c')}/>}
   <header class="reader-bar">
     <a id="overview" href={'/en/research/'+p.id+'/'} data-title="back"><Icon name="back"/><span></span>Astrmira</a>
     <button id="retrace" data-title="retrace" hidden><Icon name="retrace"/></button>
@@ -69,7 +94,9 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       </button>
     </div>
     <div class="utilities">
-      {resultsOf(p).length > 0 && <button id="show-results" data-title="contributions" aria-controls="contributions">
+      {book && <a class="switch-edition" href={editionPath(p,other)}><span>{expanded?'Main edition':'Expanded edition'}</span> ⇄</a>}
+      {expanded && <a class="main-results" href={paperPath(p)+'#contributions'} data-ui="results">Results</a>}
+      {!expanded && resultsOf(p).length > 0 && <button id="show-results" data-title="contributions" aria-controls="contributions">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 6h8M4 12h5M4 18h10M16 4q0 7-6 8 6 1 6 8 0-7 6-8-6-1-6-8Z"/></svg>
         <span data-ui="results">Results</span>
       </button>}
@@ -89,6 +116,11 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <button id="more" data-title="more" popovertarget="reader-actions"><Icon name="more"/></button>
       <div id="reader-actions" popover="auto">
         <button class="mobile-chapter" data-panel="toc"><Icon name="list"/><span></span></button>
+        {book && <>
+          <a class="switch-edition mobile-switch" href={editionPath(p,other)}>⇄ <span></span></a>
+          <a class="book-index" href={'/en/research/'+p.id+'/#contents'}><Icon name="list"/><span data-ui="contents"></span></a>
+          <button id="cite-chapter" hidden><Icon name="copy"/><span></span></button>
+        </>}
         <button id="copy-position"><Icon name="link"/><span data-ui="positionLink"></span></button>
         <a href="paper.pdf" download><Icon name="download"/><span><span data-ui="download"></span> PDF</span></a>
         <a class="read-doi" href={p.sourceUrl} target="_blank" rel="noopener noreferrer">
@@ -99,7 +131,9 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
   </header>
   <main class="desk">
     <aside class="drawer" hidden>
-      <div class="drawer-head"><h2></h2><button data-title="close"><Icon name="close"/></button></div>
+      <div class="drawer-head"><h2></h2><button data-title="close"><Icon name="close"/></button>
+        {volume && <div id="chapter-progress" hidden></div>}
+      </div>
       <div role="navigation" id="toc" hidden></div>
       <div id="search" hidden>
         <input type="search" id="find-text" data-title="find" placeholder="Find in paper"/>
@@ -122,23 +156,30 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <section id="primary" aria-label="Paper">
         <article class="reading" id="transcript">
           <div class="opening" id="start">
-            <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint</div>
+            <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint{book && <><i></i>{expanded?'Expanded edition':'Main edition'}</>}</div>
             <h1>{p.original}</h1>
             <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
             <div class="reading-access">
               <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
               <a href="paper.md">Markdown</a>
-              <a href="citation.bib" download>BibTeX</a>
+              <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>
+              {book && <a href={editionPath(p,other)}>{expanded?'Main edition':'Expanded edition'}</a>}
               <a href={p.sourceUrl}>{p.doi}</a>
             </div>
             <h2 id="abstract">Abstract</h2>
             <p id="summary">{p.abstract}</p>
           </div>
-          <Contributions paper={p} reader />
+          {volume && <details class="print-contents" id="contents">
+            <summary>Contents · {expanded?'Expanded edition':'Main edition'}</summary>
+            {book!.outline.map(c=><a href={'#'+c.key}>{c.key.startsWith('chapter-')?c.key.slice(8)+' · ':''}{c.title}<small>{c[edition]}</small></a>)}
+            {book!.questions.map(q=><a href={'#'+q.key}>{q.question}<small>{q[edition]}</small></a>)}
+          </details>}
+          {!expanded && <Contributions paper={p} reader />}
           <div id="typeset" set:html={source}></div>
           {extracted.length > 0 && <section class="extracted-text">
             <p class="text-notice">Text extracted from the PDF. Check equations, tables and figures against the <a href="paper.pdf">original pages</a>.</p>
             {extracted.map((page, i) => <section id={'text-'+(i+1)} data-page={i+1} data-at="0">
+              {volume && [...volume.anchors,...volume.questions].filter(a=>a.page===i+1).map(a=><span id={a.key}></span>)}
               <h2 id={'text-heading-'+(i+1)}><a href={'paper.pdf#page='+(i+1)}>Page {i+1}</a></h2>
               <p id={'text-body-'+(i+1)}>{page.trim().replace(/([^\n])\n(?!\n)/g,'$1 ')}</p>
             </section>)}

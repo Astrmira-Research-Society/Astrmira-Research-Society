@@ -4,6 +4,10 @@ import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
 import Contributions from '../../../components/Contributions.astro';
+import BookContents from '../../../components/BookContents.astro';
+import BookCover from '../../../components/BookCover.astro';
+import { editionPath, volumeOf } from '../../../data/monographs';
+import library from '../../../i18n/library.json';
 import { resultsOf } from '../../../data/results';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import PaperFigure from '../../../components/PaperFigure.astro';
@@ -36,6 +40,7 @@ const u=ui[lang];
 const base=paperPath(p),topic=topics[p.topic][lang==='zh'?1:2];
 const ride=related(p);
 const cites=citations(p);
+const book=volumeOf(p), l=library[lang];
 ---
 <Site lang={lang} section="research" slug={p.id} title={title} description={p.abstract || p.original} schema={schema(p)}>
   <CitationHead slot="head" paper={p}/>
@@ -43,10 +48,10 @@ const cites=citations(p);
     <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
     <div class="split detail-body">
       <aside>
-        <div class="detail-plate" style={'--study: study-'+p.id}>
+        {book ? <div class="detail-plate"><BookCover paper={p}/></div> : <div class="detail-plate" style={'--study: study-'+p.id}>
           <PaperFigure figure={p.figure} />
-        </div>
-        <div class="legend">{t.fields[p.field]}</div>
+        </div>}
+        <div class="legend">{t.fields[p.field]} · <a href={url(lang,'research')+'?form='+p.form}>{l[p.form]}</a></div>
         <div class="date">{p.venue || t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
         <a class="topic-ref" href={url(lang,'research/topics/'+p.topic)}>{topic}<Icon name="arrow"/></a>
       </aside>
@@ -60,13 +65,15 @@ const cites=citations(p);
             : a.orcid ? <a href={'https://orcid.org/'+a.orcid}>{a.name}</a> : a.name}</>;
         })}</p>
         <div class="study-actions">
-          <ReadPaper lang={lang} paper={p} />
-          {p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
+          {book ? (['main','expanded'] as const).map(ed=><Link href={editionPath(p,ed)+'?lang='+lang}>{l[ed]} · {book[ed]} {l.pages}</Link>) : <ReadPaper lang={lang} paper={p} />}
+          {book && <a href="#contents">{u.contents}</a>}
+          {!book && p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
           {resultsOf(p).length > 0 && <a href="#contributions">{u.results}</a>}
           <a href="#cite">{u.cite}</a>
           {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · {lang==='zh'?'时间反演演示':'Time reversal'}</a>}
           <a href={doiLink(p)} dir="ltr" class="doi">{p.doi}</a>
         </div>
+        {book && <BookContents paper={p} lang={lang}/>}
         {p.abstract&&<section class="abstract"><h2>{u.abstract}</h2><p lang="en" dir="ltr">{p.abstract}</p></section>}
         <Contributions lang={lang} paper={p}/>
         {p.keywords.length>0&&<div class="terms">{p.keywords.map(s=><a href={url(lang,'research')+'?q='+encodeURIComponent(s)}>{s}</a>)}</div>}
@@ -79,6 +86,7 @@ const cites=citations(p);
             <a href={base+'citation.json'} download>CSL-JSON</a>
             <a href={base+'metadata.json'}>JSON</a>
             {p.pages>0&&<a href={base+'paper.md'} download>Markdown</a>}
+            {book && <a href={base+'expanded/paper.md'} download>{l.expanded} · Markdown</a>}
           </div>
           <p dir="ltr">{cites.plain}</p>
         </section>

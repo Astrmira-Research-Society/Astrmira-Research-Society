@@ -4,7 +4,10 @@
     "title": "Two pairs with a binary bound",
     "statement": "For two pairs of explicit nonempty binary words, existence with exactly b or at most b indices is decidable in polynomial time even with b in binary. This includes first returns. Counting index words is in FP for unary bounds, while writing a binary-bound count can require exponentially many digits.",
     "page": 1,
-    "source": "Theorem 1 and Part IV"
+    "source": "Theorem 1 and Part IV",
+    "group": "Decision and counting",
+    "groupZh": "判定与计数",
+    "groupHant": "判定與計數"
   },
   {
     "id": "three-pairs-with-a-unary-bound",
@@ -32,7 +35,10 @@
     "title": "A shortest solution with four boundary words",
     "statement": "Given two input letters, arbitrary explicit boundary words and an unrestricted finite output alphabet, a shortest nonempty w satisfying p g(w) s = q h(w) t can be printed in deterministic polynomial time, or emptiness reported. The algorithm allows erasing images.",
     "page": 2,
-    "source": "Theorem 2, part 1"
+    "source": "Theorem 2, part 1",
+    "group": "Shortest witnesses",
+    "groupZh": "最短解与自动机",
+    "groupHant": "最短解與自動機"
   },
   {
     "id": "a-quartic-bound-on-prefix-lag",
@@ -74,7 +80,10 @@
     "title": "One first return per reporting computation",
     "statement": "A triple of nonempty binary pairs puts first returns in bijection with finite reporting computations of a nondeterministic machine on blank tape. A computation with n configurations uses exactly L(12n² + 48n + 72) indices. A deterministic finite transducer recovers the history, including labeled transition choices.",
     "page": 25,
-    "source": "Theorem 7"
+    "source": "Theorem 7",
+    "group": "Encoding a computation",
+    "groupZh": "计算过程的编码",
+    "groupHant": "計算過程的編碼"
   },
   {
     "id": "recovering-indices-from-the-common-output",

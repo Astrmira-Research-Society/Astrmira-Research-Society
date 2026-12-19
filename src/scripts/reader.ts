@@ -2,6 +2,7 @@ import ui from '../i18n/reader.json';
 import { linkToLibrary } from './linkToLibrary';
 import type { Original } from '../data/manuscript';
 import type { stack } from './pdf';
+import type { volumeReader } from './volumeReader';
 
 const el = <T extends HTMLElement = HTMLElement>(s: string, base: ParentNode = document) =>
   base.querySelector<T>(s)!;
@@ -74,7 +75,9 @@ actions.addEventListener('click', (event) => {
 });
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
 const narrow = () => innerWidth <= 1050;
-const currentKey = 'position-' + study;
+const readingId = study + (location.pathname.endsWith('/expanded/') ? '-expanded' : '');
+const currentKey = 'position-' + readingId;
+let volume: ReturnType<typeof volumeReader> | undefined;
 const pref = load('reading', { size: 20, width: 792, spacing: 1.65, font: 'Newsreader', stock: '' });
 type Place = { id: string; pdf: boolean; fraction: number };
 type Destination = { page: number; y: number };
@@ -88,9 +91,11 @@ let ready = false,
   zoom = 1;
 let pins: string[] = [],
   previewId = '';
-let nav: { name: string; id: string; level: number }[] = [];
+type NavItem = { name: string; id: string; level: number; at?: number; key?: string };
+let nav: NavItem[] = [];
+const navButtons: HTMLButtonElement[] = [];
 const historyTrail: Place[] = [];
-const notes: RecordNote[] = load('notes-' + study, []);
+const notes: RecordNote[] = load('notes-' + readingId, []);
 const find = el<HTMLInputElement>('#find-text');
 find.placeholder = u.find;
 let hideToast: number;
@@ -135,9 +140,7 @@ function position(): Place {
   const box = node.getBoundingClientRect();
   return { id: node.id, pdf, fraction: (rect.top - box.top) / Math.max(1, box.height) };
 }
-const blocks = many<HTMLElement>(
-  '#transcript :is(h1,h2,h3,h4,p,figure,.statement,.proof,.ar-equation)[id]',
-);
+const blocks = many<HTMLElement>('#transcript :is(h1,h2,h3,h4,p,figure,.statement,.proof,.ar-equation)[id]');
 function blockAt(y: number) {
   let l = 0,
     r = blocks.length - 1;
@@ -185,33 +188,64 @@ function here() {
 }
 const toc = el('#toc');
 function drawNav() {
-  nav = pdf
-    ? info?.toc.length
-      ? info.toc.map((item) => ({ name: item.title, id: 'page-' + item.page, level: item.level }))
-      : Array.from({ length: Number(body.dataset.pages) }, (_, i) => ({
-          name: u.page + ' ' + (i + 1),
-          id: 'page-' + (i + 1),
-          level: 1,
-        }))
-    : many('#transcript :is(h2,h3,h4)[id]').map((h) => ({
-        name: (h.dataset.num ? h.dataset.num + '  ' : '') + textOf(h),
-        id: h.id,
-        level: Number(h.tagName.slice(1)) - 1,
-      }));
+  nav = volume
+    ? info.toc.map((item, i) => ({
+        name: item.title,
+        level: item.level,
+        id: (pdf ? 'page-' : 'text-') + item.page,
+        at: item.at,
+        key: volume!.data.anchors[i].key,
+      }))
+    : pdf
+      ? info?.toc.length
+        ? info.toc.map((item) => ({ name: item.title, id: 'page-' + item.page, level: item.level }))
+        : Array.from({ length: Number(body.dataset.pages) }, (_, i) => ({
+            name: u.page + ' ' + (i + 1),
+            id: 'page-' + (i + 1),
+            level: 1,
+          }))
+      : many('#transcript :is(h2,h3,h4)[id]').map((h) => ({
+          name: (h.dataset.num ? h.dataset.num + '  ' : '') + textOf(h),
+          id: h.id,
+          level: Number(h.tagName.slice(1)) - 1,
+        }));
   if (!pdf) nav.unshift({ id: 'start', name: el('h1').textContent!, level: 1 });
-  if (!pdf && contributions) nav.splice(2, 0, { id: contributions.id, name: u.contributions, level: 1 });
+  if (!pdf && contributions)
+    nav.splice(volume ? 1 : 2, 0, { id: contributions.id, name: u.contributions, level: 1 });
   toc.replaceChildren();
+  navButtons.length = 0;
+  let group: HTMLElement | undefined;
   section = '';
-  for (const item of nav) {
+  for (const [i, item] of nav.entries()) {
     const b = document.createElement('button');
     b.textContent = item.name;
     b.dataset.level = String(item.level);
-    b.dataset.target = item.id;
+    b.dataset.target = item.key || item.id;
     b.onclick = () => {
       if (narrow()) panel('');
-      go(item.id);
+      go(item.key || item.id);
     };
-    toc.append(b);
+    navButtons.push(b);
+    if (volume && item.level < 3) group = undefined;
+    if (volume && item.level === 2 && nav[i + 1]?.level === 3) {
+      const row = document.createElement('div'),
+        children = document.createElement('div');
+      row.className = 'chapter-row';
+      const toggle = document.createElement('button');
+      toggle.ariaLabel = item.name;
+      children.id = 'children-' + item.key;
+      toggle.setAttribute('aria-controls', children.id);
+      function setOpen(open: boolean) {
+        toggle.ariaExpanded = String(open);
+        children.hidden = !open;
+      }
+      setOpen(false);
+      toggle.onclick = () => setOpen(!!children.hidden);
+      b.addEventListener('click', () => setOpen(true));
+      row.append(b, toggle);
+      toc.append(row, children);
+      group = children;
+    } else (group ?? toc).append(b);
   }
   graduations();
   tick();
@@ -223,12 +257,12 @@ function graduations() {
   const div = el('.graduations'),
     total = Math.max(primary.scrollHeight - primary.clientHeight, 1);
   const y = pane.getBoundingClientRect().top;
-  marks = nav.map((a) =>
-    Math.max(
-      0,
-      Math.min(1, ((byId(a.id)?.getBoundingClientRect().top ?? y) - y + primary.scrollTop - 68) / total),
-    ),
-  );
+  const focus = volume ? primary.clientHeight * 0.22 : 68;
+  marks = nav.map((a) => {
+    const box = byId(a.id)?.getBoundingClientRect();
+    const offset = box ? box.top - y + (a.at ?? 0) * box.height : 0;
+    return Math.max(0, Math.min(1, (offset + primary.scrollTop - focus) / total));
+  });
   div.replaceChildren();
   marks.forEach((f, i) => {
     const item = document.createElement('i');
@@ -295,9 +329,7 @@ function atPdf(id: string): Destination {
 }
 const mapped = many('#transcript [data-page]');
 function atWeb(page: number, y: number) {
-  const before = mapped.findLast(
-    (el) => Number(el.dataset.page) + Number(el.dataset.at) <= page + y + 0.02,
-  );
+  const before = mapped.findLast((el) => Number(el.dataset.page) + Number(el.dataset.at) <= page + y + 0.02);
   const first = mapped.find((el) => Number(el.dataset.page) === page);
   return (!y && first ? first : before)?.id || 'start';
 }
@@ -323,7 +355,7 @@ function tick() {
     marks.findLastIndex((n) => n <= f + 0.0001),
   );
   const item = nav[idx];
-  const cur = pdf ? here() : '';
+  const cur = volume ? 'page-' + readingPoint().page : pdf ? here() : '';
   if (ready && pairedPdf && lock.getAttribute('aria-pressed') === 'true') {
     const loc = atPdf(cur || here());
     pairedPdf.go(loc.page, loc.y);
@@ -336,15 +368,24 @@ function tick() {
   if (item && section !== idx + cur) {
     section = idx + cur;
     toc.querySelector('.current')?.classList.remove('current');
-    toc.children[idx]?.classList.add('current');
-    chapterLabel = (pdf ? cur.slice(5) + ' / ' + info?.sizes.length + '　' : '') + item.name;
+    navButtons[idx]?.classList.add('current');
+    const prefix = volume
+      ? volume.chapterLabel(+cur.slice(5)) + '　'
+      : pdf
+        ? cur.slice(5) + ' / ' + info?.sizes.length + '　'
+        : '';
+    chapterLabel = prefix + item.name;
     el('#chapter').textContent = item.id === 'start' ? u.contents : chapterLabel;
     el('.mobile-chapter span').textContent = chapterLabel;
   }
   if (ready && !embedded) {
     clearTimeout(resumeTimer);
-    resumeTimer = window.setTimeout(() => store(currentKey, position()), 380);
+    resumeTimer = window.setTimeout(savePosition, 380);
   }
+}
+function savePosition() {
+  store(currentKey, position());
+  volume?.save();
 }
 primary.addEventListener(
   'scroll',
@@ -416,7 +457,15 @@ function panel(id: string) {
   for (const b of many('[data-panel]'))
     b.setAttribute('aria-expanded', String(!close && id === b.dataset.panel));
   if (!close && id === 'search') find.focus();
-  if (!close && id === 'toc') el('.current', toc)?.scrollIntoView({ block: 'nearest' });
+  if (!close && id === 'toc') {
+    const current = el('.current', toc);
+    const parent = current?.parentElement;
+    const row = parent?.classList.contains('chapter-row') ? parent : parent?.previousElementSibling;
+    if (row?.classList.contains('chapter-row')) {
+      row.querySelector<HTMLButtonElement>('button[aria-expanded=false]')?.click();
+    }
+    current?.scrollIntoView({ block: volume ? 'center' : 'nearest' });
+  }
 }
 for (const btn of many('[data-panel]')) btn.onclick = () => panel(btn.dataset.panel!);
 el('.drawer-head button', drawer).onclick = () => panel('');
@@ -426,24 +475,33 @@ function remember() {
   el('#retrace').hidden = false;
   return current;
 }
-function deepLink(id: string) {
+function deepLink(id: string, at = 0) {
   const address = new URL(location.href);
   address.hash = id;
+  address.searchParams.delete('at');
+  if (at && volume && id.startsWith('page-')) address.searchParams.set('at', at.toFixed(5));
   if (pdf) address.searchParams.set('format', 'pdf');
+  else if (volume?.landmarks.has(id)) address.searchParams.set('format', 'text');
   else address.searchParams.delete('format');
   return address.href;
 }
 function go(id: string, push = true, percent = 0) {
-  const target = byId(id);
+  const landmark = volume?.landmarks.get(id);
+  const target = byId(landmark ? (pdf ? 'page-' : 'text-') + landmark.page : id);
   if (!target) return;
   if (push) remember();
   if (contributions && isFinding(id)) contributions.open = true;
-  if (id.startsWith('page-')) mainPdf?.go(+id.slice(5), percent, !!percent);
+  if (target instanceof HTMLDetailsElement) target.open = true;
+  if (landmark) {
+    if (pdf) mainPdf?.go(landmark.page, landmark.at);
+    else move(target, primary.clientHeight * 0.22 - target.getBoundingClientRect().height * landmark.at);
+  } else if (id.startsWith('page-')) mainPdf?.go(+id.slice(5), percent, !!percent && !volume);
   else {
     move(target, id === 'start' ? 0 : 45);
-    if (!reduced.matches && target !== contributions) pulse(target.matches('.extracted-text section') ? el('h2',target) : target);
+    if (!reduced.matches && target !== contributions)
+      pulse(target.matches('.extracted-text section') ? el('h2', target) : target);
   }
-  history.replaceState(null, '', deepLink(id));
+  history.replaceState(null, '', deepLink(id, percent));
   tick();
 }
 el('#retrace').onclick = async () => {
@@ -536,7 +594,24 @@ primary.addEventListener('click', (e) => {
   )
     focusMode();
 });
-el('#copy-position').onclick = () => copy(deepLink(here()));
+function readingPoint() {
+  if (pdf && mainPdf) return mainPdf.readingPoint();
+  const p = atPdf(here());
+  const box = byId('text-' + p.page)?.getBoundingClientRect();
+  if (box?.height)
+    p.y = Math.max(
+      0,
+      Math.min(
+        0.9999,
+        (pane.getBoundingClientRect().top + primary.clientHeight * 0.22 - box.top) / box.height,
+      ),
+    );
+  return p;
+}
+el('#copy-position').onclick = () => {
+  const point = volume && pdf && readingPoint();
+  copy(point ? deepLink('page-' + point.page, point.y) : deepLink(here()));
+};
 function showMode() {
   article.hidden = pdf;
   original.hidden = !pdf;
@@ -556,14 +631,7 @@ async function mode(next: boolean) {
   } else if (pdf && !mainPdf) {
     const m = await import('./pdf');
     if (!pdf || mainPdf) return;
-    mainPdf = m.stack(
-      original,
-      primary,
-      info,
-      (p, y) => go('page-' + p, true, y),
-      schedulePaint,
-      u.error,
-    );
+    mainPdf = m.stack(original, primary, info, (p, y) => go('page-' + p, true, y), schedulePaint, u.error);
   }
   primary.scrollTop = 0;
   drawNav();
@@ -592,7 +660,7 @@ el('#mode').onclick = () => jumpMode();
 // The index belongs to the HTML edition. Keep a way back to the reader's
 // previous location, including when the paper opened in PDF mode.
 async function visit(id: string) {
-  const toPdf = id.startsWith('page-');
+  const toPdf = id.startsWith('page-') || !!volume?.landmarks.has(id);
   if (!ready || (!toPdf && !byId(id))) return;
   remember();
   if (pdf !== toPdf) await mode(toPdf);
@@ -609,9 +677,9 @@ contributions?.addEventListener('click', (event) => {
   event.preventDefault();
   event.stopPropagation();
   const source = link.closest<HTMLElement>('[data-evidence]');
-  void visit(source && link.classList.contains('evidence')
-    ? 'page-' + source.dataset.evidence
-    : link.hash.slice(1));
+  void visit(
+    source && link.classList.contains('evidence') ? 'page-' + source.dataset.evidence : link.hash.slice(1),
+  );
 });
 contributions?.addEventListener('toggle', () => {
   if (!contributions.open && isFinding(location.hash.slice(1))) {
@@ -671,7 +739,7 @@ async function pairing() {
     const frame = document.createElement('iframe');
     frame.title = pair.selectedOptions[0].text;
     frame.src =
-      '/papers/' + (id === 'same' ? study : id) + '/?lang=' + lang + (id === 'same' ? '#' + here() : '');
+      id === 'same' ? location.pathname + '?lang=' + lang + '#' + here() : '/papers/' + id + '/?lang=' + lang;
     second.append(frame);
   }
 }
@@ -757,7 +825,9 @@ for (const base of [article, margin])
     const link = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
     if (!link || e.metaKey || e.ctrlKey) return;
     e.preventDefault();
-    preview(decodeURIComponent(link.hash.slice(1)));
+    const id = decodeURIComponent(link.hash.slice(1));
+    if (volume?.landmarks.has(id)) go(id);
+    else preview(id);
   });
 el('#pin').onclick = () => {
   const id = previewId;
@@ -855,10 +925,7 @@ function indexSections() {
     .filter((node) => !node.matches('.statement,.proof') || !node.querySelector('p'))
     .map((node) => {
       const label =
-        node.dataset.num ||
-        node.dataset.eq ||
-        node.querySelector<HTMLElement>('[data-eq]')?.dataset.eq ||
-        '';
+        node.dataset.num || node.dataset.eq || node.querySelector<HTMLElement>('[data-eq]')?.dataset.eq || '';
       return { id: node.id, label, content: (label + ' ' + textOf(node)).trim() };
     });
 }
@@ -895,9 +962,7 @@ function lookup() {
     for (const row of findings) match(row.id, textOf(row), u.contributions);
   }
   if (q && pdf) {
-    info.text.forEach((s, i) =>
-      match('page-' + (i + 1), s.replace(/\s+/g, ' '), u.page + ' ' + (i + 1)),
-    );
+    info.text.forEach((s, i) => match('page-' + (i + 1), s.replace(/\s+/g, ' '), u.page + ' ' + (i + 1)));
     info.anchors.forEach(([n, p, y]) => match('page-' + p, n.replace('.', ' '), u.page + ' ' + p, y));
   } else if (q) {
     sections ??= indexSections();
@@ -950,7 +1015,7 @@ function drawNotes() {
   }
 }
 function saveNotes() {
-  if (!store('notes-' + study, notes)) notify(u.error);
+  if (!store('notes-' + readingId, notes)) notify(u.error);
   else notify(u.notes + ' · ' + notes.length);
   drawNotes();
   paint();
@@ -1046,8 +1111,7 @@ function paint() {
   else CSS.highlights.delete('notes');
   if (query) {
     const results = new Highlight();
-    for (const scope of pdf ? many('.textLayer', original) : [article])
-      addMatches(results, scope, query);
+    for (const scope of pdf ? many('.textLayer', original) : [article]) addMatches(results, scope, query);
     CSS.highlights.set('results', results);
   } else CSS.highlights.delete('results');
 }
@@ -1099,8 +1163,7 @@ toolbar.onclick = async (e) => {
   toolbar.hidden = true;
   if (action === 'copy') await copy(item.quote!);
   else if (action === 'link') await copy(deepLink(item.place.id));
-  else if (action === 'cite')
-    await copy('“' + item.quote + '” — ' + el('.source-citation').textContent);
+  else if (action === 'cite') await copy('“' + item.quote + '” — ' + el('.source-citation').textContent);
   else {
     if (action === 'note') {
       const area = el<HTMLTextAreaElement>('textarea', draft);
@@ -1136,14 +1199,29 @@ document.addEventListener('keydown', (e) => {
 });
 async function init() {
   applyPrefs();
+  const data = byId('volume-data');
+  if (data)
+    volume = (await import('./volumeReader')).volumeReader(
+      JSON.parse(data.textContent!),
+      lang,
+      study,
+      readingPoint,
+      copy,
+    );
   const res = await fetch('pages.json');
   if (!res.ok) throw new Error('Missing page metadata');
   info = await res.json();
   const id = decodeURIComponent(location.hash.slice(1));
   const last = !embedded && !id && !params.has('format') ? load<Place | null>(currentKey, null) : null;
-  await mode(id ? id.startsWith('page-') : (last?.pdf ?? pdf));
+  if (volume && params.has('q')) find.value = params.get('q')!;
+  await mode(
+    id
+      ? id.startsWith('page-') || (params.get('format') !== 'text' && !!volume?.landmarks.has(id))
+      : (last?.pdf ?? pdf),
+  );
   await document.fonts.ready;
-  if (id && byId(id)) go(id, false);
+  const offset = Number(params.get('at'));
+  if (id && byId(id)) go(id, false, volume && offset > 0 && offset <= 1 ? offset : 0);
   else if (last && byId(last.id)) {
     restorePosition(last);
     if (primary.scrollTop > 120) notify(u.resume);
@@ -1153,12 +1231,12 @@ async function init() {
   tick();
   window.addEventListener('hashchange', () => {
     const s = decodeURIComponent(location.hash.slice(1));
-    if (isFinding(s) || /^page-\d+$/.test(s)) void visit(s);
+    if (isFinding(s) || /^page-\d+$/.test(s) || volume?.landmarks.has(s)) void visit(s);
     else if (byId(s)) go(s);
   });
   window.addEventListener('pagehide', () => {
     commitPreferences();
-    if (!embedded) store(currentKey, position());
+    if (!embedded) savePosition();
   });
 }
 init().catch((e) => {

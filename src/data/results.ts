@@ -8,6 +8,8 @@ interface Result {
   page: number;
   source?: string;
   group?: string;
+  groupZh?: string;
+  groupHant?: string;
 }
 
 const files = import.meta.glob<Result[]>('../../content/*/results.json', {
@@ -15,6 +17,8 @@ const files = import.meta.glob<Result[]>('../../content/*/results.json', {
 });
 
 export const resultsOf = (p: Paper) => files['../../content/' + p.id + '/results.json'] ?? [];
+export const groupTitle = (row: Result, lang: string) =>
+  (lang === 'zh' ? row.groupZh : lang === 'zh-hant' ? row.groupHant : undefined) ?? row.group;
 
 export function resultIndex(p: Paper) {
   const entries = resultsOf(p);
@@ -31,8 +35,9 @@ export function resultIndex(p: Paper) {
     }
     ids.add(r.id);
     if (r.group) group = r.group;
+    const { groupZh, groupHant, ...entry } = r;
     return {
-      ...r, group,
+      ...entry, group,
       kind: 'editorial',
       url: base + '#result-' + r.id,
       evidence: pdf + '#page=' + r.page,

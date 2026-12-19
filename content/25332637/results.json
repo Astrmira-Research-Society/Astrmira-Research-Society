@@ -4,7 +4,10 @@
     "title": "A squared-coupling law for every cut",
     "statement": "At zero longitudinal field, with transverse fields bounded above and away from zero and a positive semidefinite diagonal completion strictly below the field matrix by a fixed relative margin, each fixed Rényi entropy of order above one, including infinity, is comparable to the sum F of squared couplings across the cut. The constants work simultaneously for all cuts and allow mixed interaction signs.",
     "page": 1,
-    "source": "Theorem 1"
+    "source": "Theorem 1",
+    "group": "Entanglement across cuts",
+    "groupZh": "割与纠缠",
+    "groupHant": "割與糾纏"
   },
   {
     "id": "a-volume-law-for-data-dependent-cuts",
@@ -18,7 +21,10 @@
     "title": "A log-Sobolev bound for the ground-state transform",
     "statement": "For relative completion norm a below one, the paper bounds the log-Sobolev constant by C(a) divided by the smallest transverse field, independently of the longitudinal fields. For a ≤ 2/5 the certificate gives C(a) = 1 + a/(2(1−a)).",
     "page": 3,
-    "source": "§A.1, Eq. (1)"
+    "source": "§A.1, Eq. (1)",
+    "group": "Entropy and sampling",
+    "groupZh": "熵与采样",
+    "groupHant": "熵與取樣"
   },
   {
     "id": "entropy-contraction-by-updating-a-whole-worldline",
@@ -39,7 +45,10 @@
     "title": "Longitudinal fields under a magnetization constraint",
     "statement": "The cut comparison extends to arbitrary longitudinal fields when every one-site ground-state magnetization stays uniformly away from saturation. The interpolation varies compensating fields to hold those magnetizations fixed.",
     "page": 14,
-    "source": "Part D"
+    "source": "Part D",
+    "group": "Fields and entropy bounds",
+    "groupZh": "外场与熵界",
+    "groupHant": "外場與熵界"
   },
   {
     "id": "uniform-control-of-the-imaginary-time-kernel",
@@ -60,7 +69,10 @@
     "title": "A deterministic cut criterion using principal submatrices",
     "statement": "At unit transverse field and zero longitudinal field, Proposition 3 controls the order-two entropy on every cut by the squared coupling sum. It uses a bounded operator norm, a strict bound on the norm of the entrywise square, a positive restricted row-mass margin R(K), and sufficiently small entries and spectral excess.",
     "page": 18,
-    "source": "Proposition 3"
+    "source": "Proposition 3",
+    "group": "Signed interactions",
+    "groupZh": "有符号相互作用",
+    "groupHant": "有符號交互作用"
   },
   {
     "id": "one-margin-for-every-cut-interpolation",

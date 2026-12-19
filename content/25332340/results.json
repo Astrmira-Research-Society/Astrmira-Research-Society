@@ -4,7 +4,10 @@
     "title": "The exact maximum number of four-cycles",
     "statement": "For an n by n binary board with all line sums k, let qᵢ and rᵢ be the quotients and corresponding divisors of the Euclidean algorithm on (n,k). Four times the maximum number of all-one two-by-two submatrices equals the sum of qᵢrᵢ⁴ minus nk(2k−1).",
     "page": 3,
-    "source": "§A.1, Theorem 1"
+    "source": "§A.1, Theorem 1",
+    "group": "Extremal graphs",
+    "groupZh": "极值图",
+    "groupHant": "極值圖"
   },
   {
     "id": "the-unique-maximizing-board",
@@ -32,7 +35,10 @@
     "title": "The Euclidean recursion for real masses",
     "statement": "For [0,1]-valued weighted regular kernels with side mass p and line integral d, 0 < d ≤ p, the supremum of the fourth trace is the sum of qᵢrᵢ⁴ from real division of p by d. The series still converges when the algorithm never terminates.",
     "page": 5,
-    "source": "§A.4"
+    "source": "§A.4",
+    "group": "Euclidean recursion",
+    "groupZh": "欧几里得递推",
+    "groupHant": "歐幾里得遞推"
   },
   {
     "id": "finite-attainment-and-rigidity",
@@ -53,7 +59,10 @@
     "title": "A cubic trace bound and its equality cases",
     "statement": "For n = mk+s and 0 ≤ s < k, the fourth trace is at most mk⁴+ks³. For positive s equality requires s to divide k and the residual component to be the complement of disjoint full s-blocks. At s = 0 equality requires m full k-blocks.",
     "page": 9,
-    "source": "Part C"
+    "source": "Part C",
+    "group": "Cubic bounds",
+    "groupZh": "三次界",
+    "groupHant": "三次界"
   },
   {
     "id": "a-rectangular-bound-without-a-missing-degree-penalty",
@@ -81,7 +90,10 @@
     "title": "The second quotient at arbitrary grid precision",
     "statement": "For weighted degree-one kernels, increasing side mass from 1+w to 2+w raises the supremal fourth trace by exactly one for 0 ≤ w ≤ 1. For w above one half and below one every finite maximizer at 2+w contains a full unit component.",
     "page": 53,
-    "source": "Part Q"
+    "source": "Part Q",
+    "group": "Remainders and rigidity",
+    "groupZh": "余数与刚性",
+    "groupHant": "餘數與剛性"
   },
   {
     "id": "a-sharp-affine-penalty-for-deficient-mass",

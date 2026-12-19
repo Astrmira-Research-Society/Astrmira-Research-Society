@@ -4,7 +4,10 @@
     "title": "Extreme laws with a Lee–Yang gap",
     "statement": "The closed convex hull of zero-field ferromagnetic laws with first zero at least h is a polytope. Its vertices consist of independent locked blocks and matched pairs of blocks with prescribed sign correlations, subject to the mass constraints.",
     "page": 2,
-    "source": "Theorem 1.1"
+    "source": "Theorem 1.1",
+    "group": "Extremal laws",
+    "groupZh": "极值分布",
+    "groupHant": "極值分布"
   },
   {
     "id": "fixing-the-first-zero-exactly",
@@ -46,7 +49,10 @@
     "title": "An exact zero on a prescribed graph",
     "statement": "On a connected graph with n ≥ 2 and π/(2n) < h < π/2, the closed-cube variance maximum under a first zero at or above h equals the supremum using strictly positive finite couplings and first zero exactly h.",
     "page": 8,
-    "source": "Proposition 3.2"
+    "source": "Proposition 3.2",
+    "group": "Finite-size effects",
+    "groupZh": "有限尺寸效应",
+    "groupHant": "有限尺寸效應"
   },
   {
     "id": "only-two-group-sizes-compete-in-the-limit",
@@ -81,7 +87,10 @@
     "title": "When finite interactions attain the variance bound",
     "statement": "For n ≥ 2, allowing zero bonds, finite couplings attain the bound for every n if π/4 < h ≤ π/2 and for none if 0 < h ≤ π/6. In between, attainment is confined to multiples of three with explicit size-dependent thresholds. Each attainable case permits first zero exactly h.",
     "page": 13,
-    "source": "Theorem 5.3"
+    "source": "Theorem 5.3",
+    "group": "Interaction graphs",
+    "groupZh": "相互作用图",
+    "groupHant": "交互作用圖"
   },
   {
     "id": "which-interaction-graphs-permit-the-full-optimum",

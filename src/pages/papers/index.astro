@@ -46,6 +46,10 @@ const schema = {
                 {p.pages > 0 ? <>
                   <a href={paperPath(p)+'paper.pdf'}>PDF</a>
                   <a href={paperPath(p)+'paper.md'}>Markdown</a>
+                  {p.form==='monograph' && <>
+                    <a href={'/en/research/'+p.id+'/#contents'}>Contents</a>
+                    <a href={paperPath(p)+'expanded/'}>Expanded edition</a>
+                  </>}
                 </> : <a href={p.sourceUrl}>{p.source}</a>}
                 <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>
                 <a href={paperPath(p)+'citation.ris'} download>RIS</a>

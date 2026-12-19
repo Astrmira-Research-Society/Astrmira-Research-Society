@@ -5,7 +5,7 @@ export function linkToLibrary(link: HTMLAnchorElement, path: string) {
   const from = new URL(document.referrer);
   if (from.origin !== location.origin || from.pathname !== path) return;
   const target = new URL(path, location.origin);
-  for (const key of ['q', 'field', 'book', 'topic', 'author', 'month', 'sort', 'full', 'view', 'page']) {
+  for (const key of ['q', 'form', 'field', 'book', 'topic', 'author', 'month', 'sort', 'full', 'view', 'page']) {
     const value = from.searchParams.get(key);
     if (value) target.searchParams.set(key, value);
   }

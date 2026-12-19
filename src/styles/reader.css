@@ -208,8 +208,37 @@
   font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
+#reader-actions .mobile-switch,
 #reader-actions .mobile-chapter {
   display: none;
+}
+.utilities > :is(.switch-edition,.main-results) {font:500 13px/1.4 var(--sans);padding:10px 7px;color:var(--blue)}
+.reader .print-contents {margin-block:2em;border-block:1px solid var(--hair);padding:1em 0}
+.reader .print-contents summary {cursor:pointer}
+.reader .print-contents a {display:flex;justify-content:space-between;gap:1em;padding-block:.33em;font-size:.9em}
+.reader .print-contents small {color:var(--secondary)}
+.reader .drawer .drawer-head:has(#chapter-progress) {
+  position:sticky;top:-14px;z-index:1;flex-wrap:wrap;row-gap:2px;
+  margin-top:-14px;padding-top:14px;background:var(--sheet);
+}
+.drawer:has(#toc[hidden]) #chapter-progress {display:none}
+#chapter-progress {
+  flex-basis:100%;padding:0 0 12px;font:440 13px/1.4 var(--sans);color:var(--blue);
+  background:linear-gradient(90deg,var(--copper) var(--read),var(--hair) var(--read)) left bottom / 100% 1px no-repeat;
+}
+.drawer #toc .chapter-row {display:flex;align-items:center;gap:6px;border-block-start:1px solid var(--hair)}
+.drawer #toc .chapter-row button[aria-expanded] {width:36px;min-height:40px;text-align:center;color:var(--blue);flex:none}
+.drawer #toc .chapter-row button[aria-expanded]::after {content:'+'}
+.drawer #toc .chapter-row button[aria-expanded=true]::after {content:'−'}
+.drawer #toc .chapter-row button[data-level='2'] {font:480 16px/1.36 var(--serif);padding:10px 0;color:var(--ink);border:0}
+.drawer #toc .chapter-row:has(+ div .current) button[data-level='2'],
+.drawer #toc .chapter-row button[data-level='2'].current {color:var(--copper)}
+.drawer:has(#chapter-progress) #toc button[data-level='1'] {font:500 13px/1.5 var(--sans);padding:18px 0 12px;color:var(--blue)}
+.drawer:has(#chapter-progress) #toc button[data-level='1'].current {color:var(--copper)}
+@media(max-width:900px) {
+  #reader-actions .mobile-switch {display:flex}
+  .utilities > .switch-edition {display:none}
+  .utilities > .main-results {padding-inline:0}
 }
 #reader-actions .mobile-chapter span {
   display: -webkit-box;

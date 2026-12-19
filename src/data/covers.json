@@ -162,7 +162,8 @@
     "topic": "motion"
   },
   "25242533": {
-    "topic": "geometry"
+    "topic": "geometry",
+    "cover": ["不同尺度下的", "几何横截与可导航图"]
   },
   "25269660": {
     "topic": "ising"

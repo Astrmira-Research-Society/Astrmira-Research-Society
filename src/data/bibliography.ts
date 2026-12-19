@@ -1,6 +1,7 @@
 import { paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
 import { workPath } from './indexing';
+import { chaptersOf, volumeOf, editionPath } from './monographs';
 export { workPath };
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
 export const references = (p: Paper) => refs[p.id] || [];
@@ -69,6 +70,7 @@ export function citations(p: Paper) {
 }
 export function metadata(p: Paper) {
   const base = origin + paperPath(p);
+  const volume = volumeOf(p);
   return {
     id: p.id,
     title: p.original,
@@ -77,6 +79,13 @@ export function metadata(p: Paper) {
     authors: p.authors,
     language: 'en',
     type: 'preprint',
+    form: p.form,
+    contents: volume ? base + 'chapters.json' : undefined,
+    editions: volume && (['main','expanded'] as const).map(edition => {
+      const url = origin + editionPath(p, edition);
+      return { edition, url, pageCount: volume[edition], pagesUrl: url + 'pages.json',
+        pdf: url + 'paper.pdf', markdown: url + 'paper.md' };
+    }),
     doi: p.doi,
     conceptDoi: p.family !== p.doi ? p.family : undefined,
     source: p.source,
@@ -108,9 +117,14 @@ export function metadata(p: Paper) {
 }
 export function schema(p: Paper) {
   const row = metadata(p);
+  const volume = volumeOf(p);
   return {
     '@context': 'https://schema.org',
     '@type': 'ScholarlyArticle',
+    genre: volume ? 'Research monograph' : p.form==='study' ? 'Systematic study' : 'Research article',
+    hasPart: volume && chaptersOf(volume, 'main').map(c => ({
+      '@type': 'Chapter', name:c.title, url:row.url+'#'+c.key, pageStart:c.page, pageEnd:c.last,
+    })),
     '@id': 'https://doi.org/' + p.doi,
     identifier: p.doi,
     // A Zenodo concept DOI identifies the work across releases. Keep the
@@ -148,6 +162,10 @@ export function schema(p: Paper) {
       ? [
           { '@type': 'MediaObject', contentUrl: row.pdf, encodingFormat: 'application/pdf' },
           { '@type': 'MediaObject', contentUrl: row.markdown, encodingFormat: 'text/markdown' },
+          ...(row.editions?.slice(1).flatMap(e=>[
+            { '@type':'MediaObject', name:e.edition, contentUrl:e.pdf, encodingFormat:'application/pdf' },
+            { '@type':'MediaObject', name:e.edition, contentUrl:e.markdown, encodingFormat:'text/markdown' },
+          ]) ?? []),
         ]
       : undefined,
     citation: p.relations.filter((r) => r.kind === 'cites').map((r) => 'https://doi.org/' + r.id),

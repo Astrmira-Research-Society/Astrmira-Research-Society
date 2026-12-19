@@ -1,0 +1,103 @@
+import type { Edition } from '../data/monographs';
+import type { Language } from '../data/site';
+import labels from '../i18n/library.json';
+
+type Point = { page: number; at: number; key: string };
+type VolumeData = {
+  edition: Edition;
+  other: Edition;
+  last: number;
+  otherLast: number;
+  href: string;
+  anchors: (Point & { other: number })[];
+  questions: Point[];
+  chapters: { key: string; page: number; last: number; citation: string }[];
+};
+type Destination = { page: number; y: number };
+
+export function volumeReader(
+  data: VolumeData,
+  lang: Language,
+  work: string,
+  point: () => Destination,
+  copy: (s: string) => void,
+) {
+  const words = labels[lang],
+    base = '/' + lang + '/research/' + work + '/';
+  const landmarks = new Map([...data.anchors, ...data.questions].map((a) => [a.key, a]));
+  const links = document.querySelectorAll<HTMLAnchorElement>('.switch-edition');
+  const index = document.querySelector<HTMLAnchorElement>('.book-index')!;
+  index.href = base + (data.edition === 'expanded' ? '?edition=expanded' : '') + '#contents';
+  const results = document.querySelector<HTMLAnchorElement>('.main-results');
+  if (results) results.href = '/papers/' + work + '/?lang=' + lang + '#contributions';
+  const cite = document.querySelector<HTMLButtonElement>('#cite-chapter')!;
+  cite.querySelector('span')!.textContent = words.cite;
+  const chapterAt = (p: number) => data.chapters.find((c) => c.page <= p && p <= c.last);
+  cite.onclick = () => {
+    const chapter = chapterAt(point().page);
+    if (chapter) copy(chapter.citation);
+  };
+  const key = 'ars-chapters-' + work + '-' + data.edition;
+  const chapterLabel = (p: number) => {
+    const chapter = chapterAt(p);
+    cite.hidden = !chapter;
+    const meter = document.getElementById('chapter-progress');
+    if (meter) {
+      meter.hidden = !chapter;
+      if (chapter) {
+        const percent = Math.round(((p - chapter.page + 1) * 100) / (chapter.last - chapter.page + 1));
+        meter.textContent =
+          words.progress + ' · ' + (p - chapter.page + 1) + ' / ' + (chapter.last - chapter.page + 1);
+        meter.style.setProperty('--read', percent + '%');
+      }
+    }
+    return words[data.edition] + ' · ' + p + ' / ' + data.last;
+  };
+
+  // Each PDF has the same section headings but different pagination. Interpolate
+  // only between the two adjacent headings, including front and back matter.
+  const pairs = [
+    { from: 1, to: 1 },
+    ...data.anchors.map((a) => ({ from: a.page + a.at, to: a.other })),
+    { from: data.last + 1, to: data.otherLast + 1 },
+  ];
+  function counterpart() {
+    const { page, y } = point();
+    const x = Math.max(1, Math.min(data.last + 0.9999, page + y));
+    const j = pairs.findIndex((p) => p.from > x);
+    const a = pairs[j - 1],
+      b = pairs[j];
+    const dest = a.to + ((b.to - a.to) * (x - a.from)) / (b.from - a.from);
+    const link = new URL(data.href, location.href);
+    link.searchParams.set('lang', lang);
+    link.searchParams.set('at', (dest % 1).toFixed(5));
+    link.hash = 'page-' + Math.floor(dest);
+    return link.href;
+  }
+  for (const a of links) {
+    a.querySelector('span')!.textContent = words[data.other];
+    a.title = words[data.edition] + ' → ' + words[data.other];
+    const update = () => {
+      a.href = counterpart();
+    };
+    a.addEventListener('focus', update);
+    a.addEventListener('pointerdown', update);
+    a.addEventListener('click', update);
+  }
+  function save() {
+    const { page, y } = point(),
+      c = chapterAt(page);
+    if (!c) return;
+    try {
+      const progress = JSON.parse(localStorage.getItem(key) || '{}');
+      const percent = Math.min(
+        100,
+        Math.max(1, Math.round((100 * (page + y - c.page)) / (c.last - c.page + 1))),
+      );
+      progress[c.key] = { page, percent, at: Number(y.toFixed(5)) };
+      progress.last = c.key;
+      localStorage.setItem(key, JSON.stringify(progress));
+    } catch {}
+  }
+  return { data, landmarks, save, chapterLabel };
+}

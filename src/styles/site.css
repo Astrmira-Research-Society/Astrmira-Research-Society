@@ -617,6 +617,7 @@ html:not(:lang(zh)) :is(.side h2, .chapter h2, .page-title h1) {
   line-height: 1.13;
 }
 .company,
+.volume-selection,
 .profile-research,
 .next {
   border-top: 1px solid var(--hair);

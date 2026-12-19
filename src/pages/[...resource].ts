@@ -5,6 +5,7 @@ import { pages, markdown } from '../data/manuscript';
 import { markdownViews } from '../data/markdown';
 import { paperSitemap, sitemapDates } from '../data/sitemap';
 import { resultIndex, resultsOf } from '../data/results';
+import { chaptersOf, chapterCitation, volumeOf } from '../data/monographs';
 const views = markdownViews();
 const xml = (s: string) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 export function getStaticPaths() {
@@ -26,12 +27,15 @@ export function getStaticPaths() {
     'llms.txt',
   ];
   for (const p of papers) {
+    const volume=volumeOf(p);
     for (const path of [
       'metadata.json',
       'citation.bib',
       'citation.ris',
       'citation.json',
       ...(p.pages ? ['paper.md', 'index.md', 'pages.json', 'references.json'] : []),
+      ...(volume ? ['expanded/paper.md','expanded/index.md','expanded/pages.json','chapters.json',
+        ...chaptersOf(volume,'main').flatMap(c=>['chapters/','expanded/chapters/'].map(path=>path+c.key+'.md'))] : []),
     ]) {
       files.push(paperPath(p).slice(1) + path);
     }
@@ -50,7 +54,10 @@ export const GET: APIRoute = async ({ params }) => {
     );
   }
   if (name.startsWith('papers/')) {
-    const [, id, f] = name.split('/');
+    const [, id, ...segments] = name.split('/');
+    const edition=segments[0]==='expanded' ? 'expanded' : 'main';
+    if(edition==='expanded') segments.shift();
+    const [f,chapter] = segments;
     const p = papers.find((x) => x.id === id)!;
     const { bibtex, ris, csl } = citations(p);
     switch (f) {
@@ -61,14 +68,29 @@ export const GET: APIRoute = async ({ params }) => {
       case 'citation.json':
         return json(csl);
       case 'pages.json':
-        return json(pages(p));
+        return json(pages(p,edition));
+      case 'chapters':
+        return new Response(markdown(p,false,edition,chapter.slice(0,-3)));
+      case 'chapters.json': {
+        const volume=volumeOf(p)!;
+        const {doi,url,editions}=metadata(p);
+        const results=resultIndex(p);
+        const main=chaptersOf(volume,'main');
+        return json({doi,url,outline:volume.outline,questions:volume.questions,editions:editions!.map(ed=>({
+          ...ed,chapters:chaptersOf(volume,ed.edition).map((c,i)=>({
+            key:c.key,title:c.title,page:c.page,last:c.last,url:ed.url+'#'+c.key,
+            markdown:ed.url+'chapters/'+c.key+'.md',citation:chapterCitation(p,c,ed.edition),
+            results:results.filter(r=>r.page>=main[i].page && r.page<=main[i].last).map(r=>r.url),
+          })),
+        }))});
+      }
       case 'references.json':
         return json(references(p));
       // Keep the downloadable manuscript separate from editorial material.
       case 'index.md':
-        return new Response(markdown(p, true));
+        return new Response(markdown(p, true,edition));
       case 'paper.md':
-        return new Response(markdown(p));
+        return new Response(markdown(p,false,edition));
       default:
         return json({ ...metadata(p), results: resultIndex(p) });
     }
@@ -143,7 +165,10 @@ export const GET: APIRoute = async ({ params }) => {
             .filter((p) => p.pages)
             .map((p) => [
               p.id,
-              pages(p).text.join(' ').normalize('NFKC').toLowerCase().replace(/\s+/g, ' '),
+              // A line per physical page lets the client link to a matching edition
+              // without downloading a second copy of either transcript.
+              [...pages(p).text,...(volumeOf(p)?pages(p,'expanded').text:[])]
+                .map(s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ')).join('\n'),
             ]),
         ),
       );

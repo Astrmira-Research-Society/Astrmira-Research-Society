@@ -4,7 +4,10 @@
     "title": "One fixed hidden Markov monitor",
     "statement": "Varying only the rational prediction threshold gives Σ⁰₁-complete all-prior window existence, but Σ⁰₂-complete stationary window existence and stationary finite-automaton existence. Independent fair bits and exact hidden mixing after three unobserved steps suffice.",
     "page": 2,
-    "source": "Theorem 1"
+    "source": "Theorem 1",
+    "group": "Decision windows",
+    "groupZh": "决策窗口",
+    "groupHant": "決策視窗"
   },
   {
     "id": "two-step-mixing-changes-the-upper-bound",
@@ -32,7 +35,10 @@
     "title": "Four hidden states suffice",
     "statement": "One fixed positive four-state rank-three model with fair independent bits from every prior makes all-prior window existence Σ⁰₁-complete under every tie convention. Stationary window existence and regularity are undecidable.",
     "page": 14,
-    "source": "Theorem 14"
+    "source": "Theorem 14",
+    "group": "States and memory",
+    "groupZh": "状态与记忆",
+    "groupHant": "狀態與記憶"
   },
   {
     "id": "no-computable-bound-on-required-memory",
@@ -46,7 +52,10 @@
     "title": "Transition rank two and Möbius attractors",
     "statement": "The all-prior decision problem is Turing-equivalent to rational membership in interval Möbius attractors under each convention. For a rational known start, any prescribed window is decidable.",
     "page": 17,
-    "source": "Theorem 15"
+    "source": "Theorem 15",
+    "group": "Attractor geometry",
+    "groupZh": "吸引子几何",
+    "groupHant": "吸引子幾何"
   },
   {
     "id": "two-effective-attractor-tests",
@@ -88,7 +97,10 @@
     "title": "Fixing the threshold and varying the prior",
     "statement": "A fixed positive model, state and threshold give Σ⁰₂-complete window existence and regularity when only the positive rational prior varies. Each prescribed positive window length gives a co-r.e.-complete test.",
     "page": 24,
-    "source": "Appendix A, Prop. 22"
+    "source": "Appendix A, Prop. 22",
+    "group": "Fixed parameters",
+    "groupZh": "固定参数",
+    "groupHant": "固定參數"
   },
   {
     "id": "fixing-emissions-and-varying-only-transitions",

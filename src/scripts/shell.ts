@@ -50,7 +50,7 @@ if (picker) {
 
 // Keep the cover art still until the reader points to a particular work.
 const motion = matchMedia('(prefers-reduced-motion: no-preference)');
-for (const row of document.querySelectorAll<HTMLElement>('.paper-row,.ab-volume')) {
+for (const row of document.querySelectorAll<HTMLElement>('.paper-row,.ab-volume:not([data-form="monograph"])')) {
   const img = row.querySelector<HTMLImageElement>('.mini img, .ab-front img')!;
   const still = img.src;
   const playing = still.endsWith('#cover')

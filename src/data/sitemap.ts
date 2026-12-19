@@ -4,7 +4,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { workPath, topicLanguages } from './indexing';
 import records from './records.json';
 import { languages, url } from './site';
-import { categories, homeSelection, papers, worksOf } from './research';
+import { categories, featuredBook, homeSelection, papers, worksOf } from './research';
 import { members } from './members';
 
 const catalogue = 'src/data/records.json';
@@ -81,7 +81,7 @@ async function history() {
       const items: typeof records = data;
       const list = items.map(p => {
         track('record/' + p.id, p, date);
-        const entry = [p.id, p.original, p.date, p.doi, p.authors.map(a => a.name), !!p.pages];
+        const entry = [p.id, p.original, p.date, p.doi, p.authors.map(a => a.name), !!p.pages, p.form];
         track('entry/' + p.id, entry, date);
         return entry;
       });
@@ -124,7 +124,8 @@ export async function sitemapDates() {
   for (const p of records) add(workPath(p), 'text/' + p.id, 'record/' + p.id);
   add('/papers/', 'list');
   for (const lang of languages) {
-    add(url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id));
+    add(url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id),
+      ...(featuredBook ? ['entry/' + featuredBook.id, 'text/' + featuredBook.id] : []));
     add(url(lang, 'about'), lang + '/about');
     add(url(lang, 'join'), lang + '/join');
     add(url(lang, 'members'), lang + '/members', profiles);

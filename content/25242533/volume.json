@@ -1,0 +1,244 @@
+{
+  "main": 291,
+  "expanded": 440,
+  "outline": [
+    {
+      "key": "results",
+      "title": "What Has Been Resolved?",
+      "main": 2,
+      "expanded": 2
+    },
+    {
+      "key": "introduction",
+      "title": "What is being selected?",
+      "main": 6,
+      "expanded": 6
+    },
+    {
+      "key": "part-I",
+      "title": "Strong nets at a prescribed threshold",
+      "main": 9,
+      "expanded": 9
+    },
+    {
+      "key": "chapter-1",
+      "title": "One incidence table, three geometries",
+      "main": 10,
+      "expanded": 10
+    },
+    {
+      "key": "chapter-2",
+      "title": "Equal radii and curvature",
+      "main": 21,
+      "expanded": 21
+    },
+    {
+      "key": "chapter-3",
+      "title": "Shallow cuts and joint bounds",
+      "main": 31,
+      "expanded": 31
+    },
+    {
+      "key": "part-II",
+      "title": "Aspect ratios and envelopes",
+      "main": 36,
+      "expanded": 38
+    },
+    {
+      "key": "chapter-4",
+      "title": "Cubic graphs and local ellipses",
+      "main": 37,
+      "expanded": 39
+    },
+    {
+      "key": "chapter-5",
+      "title": "Three selection problems for one family",
+      "main": 44,
+      "expanded": 46
+    },
+    {
+      "key": "chapter-6",
+      "title": "Weighted piercing of rectangles",
+      "main": 64,
+      "expanded": 90
+    },
+    {
+      "key": "part-III",
+      "title": "Finite transversals and limiting profiles",
+      "main": 70,
+      "expanded": 96
+    },
+    {
+      "key": "chapter-7",
+      "title": "Eleven points and finite certificates",
+      "main": 71,
+      "expanded": 97
+    },
+    {
+      "key": "chapter-8",
+      "title": "How many sites may be omitted?",
+      "main": 88,
+      "expanded": 131
+    },
+    {
+      "key": "chapter-9",
+      "title": "The leading term and the critical curve",
+      "main": 94,
+      "expanded": 137
+    },
+    {
+      "key": "part-IV",
+      "title": "One sample at many thresholds",
+      "main": 101,
+      "expanded": 144
+    },
+    {
+      "key": "chapter-10",
+      "title": "Prefixes, sequences and a fixed law",
+      "main": 102,
+      "expanded": 145
+    },
+    {
+      "key": "chapter-11",
+      "title": "Precision, entropy and separation",
+      "main": 119,
+      "expanded": 183
+    },
+    {
+      "key": "chapter-12",
+      "title": "Counting the samples needed across scales",
+      "main": 148,
+      "expanded": 269
+    },
+    {
+      "key": "part-V",
+      "title": "Empty spheres and supporting faces",
+      "main": 172,
+      "expanded": 321
+    },
+    {
+      "key": "chapter-13",
+      "title": "Empty tetrahedra and inscribed polytopes",
+      "main": 173,
+      "expanded": 322
+    },
+    {
+      "key": "chapter-14",
+      "title": "Polytopes without simplex facets",
+      "main": 177,
+      "expanded": 326
+    },
+    {
+      "key": "part-VI",
+      "title": "Navigable graphs and covering relaxations",
+      "main": 180,
+      "expanded": 329
+    },
+    {
+      "key": "chapter-15",
+      "title": "Strict navigation in two geometries",
+      "main": 181,
+      "expanded": 330
+    },
+    {
+      "key": "chapter-16",
+      "title": "Sharing a hard instance across sources",
+      "main": 190,
+      "expanded": 339
+    },
+    {
+      "key": "chapter-17",
+      "title": "Depth and sampling in dimension three",
+      "main": 209,
+      "expanded": 358
+    },
+    {
+      "key": "chapter-18",
+      "title": "Exactness with and without a budget",
+      "main": 227,
+      "expanded": 376
+    },
+    {
+      "key": "chapter-19",
+      "title": "Graph decisions and approximation",
+      "main": 233,
+      "expanded": 382
+    },
+    {
+      "key": "open-questions",
+      "title": "What remains open",
+      "main": 259,
+      "expanded": 408
+    },
+    {
+      "key": "part-A",
+      "title": "Technical appendices",
+      "main": 261,
+      "expanded": 410
+    },
+    {
+      "key": "appendix-A",
+      "title": "Parity constraints and cuts",
+      "main": 262,
+      "expanded": 411
+    },
+    {
+      "key": "appendix-B",
+      "title": "Certificates and independent calculations",
+      "main": 269,
+      "expanded": 418
+    },
+    {
+      "key": "appendix-C",
+      "title": "Formal statements and proof correspondence",
+      "main": 276,
+      "expanded": 425
+    },
+    {
+      "key": "appendix-D",
+      "title": "Result and source index",
+      "main": 286,
+      "expanded": 435
+    },
+    {
+      "key": "references",
+      "title": "References",
+      "main": 289,
+      "expanded": 438
+    }
+  ],
+  "questions": [
+    {
+      "key": "question-sample",
+      "title": "Prescribing the sample",
+      "question": "Can a bounded number of samples in three dimensions attain a fixed fraction of the optimum at every threshold?",
+      "main": 259,
+      "expanded": 408,
+      "at": 0.243
+    },
+    {
+      "key": "question-shape",
+      "title": "Prescribing the shape",
+      "question": "Which order-three Davenport–Schinzel sequences occur on envelopes of full cubic polynomials?",
+      "main": 259,
+      "expanded": 408,
+      "at": 0.606
+    },
+    {
+      "key": "question-omitted",
+      "title": "Counting the omitted points",
+      "question": "Is H(16, 3) equal to eleven or twelve?",
+      "main": 259,
+      "expanded": 408,
+      "at": 0.787
+    },
+    {
+      "key": "question-navigation",
+      "title": "Self-induced covering",
+      "question": "Does strong NP-completeness of the undirected planar budget problem persist when all distances from each site are distinct?",
+      "main": 260,
+      "expanded": 409,
+      "at": 0.084
+    }
+  ]
+}

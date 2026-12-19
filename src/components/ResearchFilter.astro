@@ -1,18 +1,25 @@
 ---
 import Icon from './Icon.astro';
 import { text, type Language } from '../data/site';
-import type { Field } from '../data/research';
+import { forms, type Field } from '../data/research';
+import library from '../i18n/library.json';
 import words from '../i18n/reader.json';
 import '../styles/library.css';
-interface Props { lang: Language; categories: Field[]; label: string }
-const { lang, categories, label } = Astro.props;
-const t = text(lang);
+interface Props { lang: Language; categories?: Field[]; label: string }
+const { lang, label, categories } = Astro.props;
+const t = library[lang];
+const site = text(lang);
 const u = words[lang];
 ---
 <div class="tools">
-  <div class="filters" role="group" aria-label={t.library.filter}>
-    <button type="button" data-field="all" aria-pressed="true">{t.library.all}</button>
-    {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{t.fields[key]}</button>)}
+  <div class="filters" role="group" aria-label={categories ? site.library.filter : t.form}>
+    {categories ? <>
+      <button type="button" data-field="all" aria-pressed="true">{site.library.all}</button>
+      {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{site.fields[key]}</button>)}
+    </> : <>
+      <button type="button" data-form="all" aria-pressed="true">{t.all}</button>
+      {forms.map(key=><button type="button" data-form={key} aria-pressed="false">{t[key]}</button>)}
+    </>}
     <span class="section-line" aria-hidden="true">
       <svg viewBox="0 0 12 12" fill="currentColor"><path d="M6 0C6.8 4.7 7.3 5.2 12 6 7.3 6.8 6.8 7.3 6 12 5.2 7.3 4.7 6.8 0 6 4.7 5.2 5.2 4.7 6 0Z"/></svg>
     </span>

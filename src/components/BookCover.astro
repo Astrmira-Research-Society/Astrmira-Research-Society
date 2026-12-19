@@ -1,0 +1,187 @@
+---
+import type { Paper } from '../data/research';
+interface Props {
+  paper: Paper;
+}
+const { paper } = Astro.props;
+const angles = Array.from({ length: 21 }, (_, i) => (i - 10) * 4);
+const ticks = Array.from({ length: 96 }, (_, i) => i);
+---
+<div class="binding" aria-hidden="true" dir="ltr" lang="en">
+  <div class="boards">
+    <div class="spine"><b>{paper.original.split(':')[0]}</b></div>
+    <div class="edge"></div>
+    <div class="face">
+      <div class="frame">
+        <div class="name">{paper.original.split(':')[0]}</div>
+        <svg viewBox="-112 -103 224 206" fill="none" stroke="currentColor">
+          <g stroke-width=".65" opacity=".62">
+            <circle r="87"/><circle r="78"/>
+            {ticks.map(n=><path transform={'rotate('+3.75*n+')'} d={n%8?'M0 -87v3':'M0 -87v7'}/>)}
+          </g>
+          <g transform="rotate(-24)" stroke-width=".57">
+            {angles.map(a=><ellipse rx={73*Math.cos(a*Math.PI/140)} ry={35+0.37*a} transform={'rotate('+a+')'} opacity=".76"/>)}
+            <path d="M-106 0H106 M0 -95V95 M-57 -79L57 79" opacity=".66"/>
+            <path d="M-92 45 69 -58 94 8 -92 45Z" stroke-width="1.2"/>
+            {[[-92,45],[69,-58],[94,8],[-22,0],[0,0]].map(([x,y])=><circle cx={x} cy={y} r="2.5" fill="currentColor"/>)}
+          </g>
+        </svg>
+        <div class="press"><i></i>Astrmira</div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .binding {
+    container-type: inline-size;
+    perspective: 920px;
+    width: 100%;
+    padding: 5% 5% 13% 11%;
+    pointer-events: auto;
+  }
+  .boards {
+    position: relative;
+    transform-style: preserve-3d;
+    aspect-ratio: 0.73;
+    transform: rotateX(14deg) rotateY(25deg) rotateZ(-2deg);
+    transition: transform 0.65s cubic-bezier(0.25, 0.65, 0.3, 1);
+    color: #e7cca2;
+    font-family: var(--serif);
+    --depth: 28cqw;
+  }
+  .boards::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 0 1.5cqw 1.5cqw 0;
+    background: #102630;
+    transform: translateZ(calc(-1 * var(--depth)));
+    box-shadow:
+      0 4cqw 5cqw -2cqw #040d165e,
+      0 12cqw 12cqw -6cqw #06122470;
+  }
+  .face,
+  .spine,
+  .edge {
+    position: absolute;
+    inset: 0;
+  }
+  .face,
+  .spine {
+    background: linear-gradient(120deg, #294658, #152f40 65%, #112637);
+    box-shadow:
+      inset 0 0 0 0.35cqw #e3e5d329,
+      inset 0.8cqw 0 1cqw #050f1859;
+  }
+  .face:after,
+  .spine:after {
+    position: absolute;
+    content: '';
+    inset: 0;
+    background: url('/assets/cloth.png');
+    opacity: 0.25;
+    mix-blend-mode: soft-light;
+  }
+  .spine {
+    width: var(--depth);
+    transform-origin: left;
+    transform: rotateY(90deg);
+    border-radius: 3cqw 0 0 3cqw;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(90deg, #102330, #243f51 40%, #183345 70%, #10232f);
+  }
+  .spine b {
+    writing-mode: vertical-rl;
+    white-space: nowrap;
+    font-size: 4.85cqw;
+    font-weight: 470;
+    letter-spacing: 0.02em;
+    padding-block: 1cqw;
+  }
+  .spine:before {
+    content: '';
+    position: absolute;
+    inset: 7% 0;
+    border-block: 1.8cqw double #bfa57e;
+    box-shadow:
+      0 -1.2cqw 1.3cqw -1.35cqw #ccdbe4,
+      0 1.4cqw 1.4cqw -1cqw #060e16;
+  }
+  .edge {
+    top: 100%;
+    height: var(--depth);
+    transform: rotateX(-90deg);
+    transform-origin: top;
+    background:
+      linear-gradient(#161d27a3, transparent 28%, #151b2438),
+      repeating-linear-gradient(#dacfb9 0 1px, #c9bba7 1px 2px);
+    border: 1.7cqw solid #102737;
+    border-left-width: 4cqw;
+  }
+  .face {
+    border-radius: 1cqw 1.6cqw 1.6cqw 1cqw;
+    padding: 6% 5.5% 6% 9%;
+  }
+  .face:before {
+    position: absolute;
+    content: '';
+    inset: 0;
+    background: linear-gradient(90deg, #dbe8f419, transparent 2%, #040e1b61 4%, #e5edf118 5.5%, transparent 7%);
+  }
+  .frame {
+    border: 0.45cqw solid #c6ab7e;
+    outline: 0.28cqw solid #c6ab7e88;
+    outline-offset: -1.7cqw;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10% 5% 6%;
+    text-align: center;
+  }
+  .name {
+    font-size: 10.5cqw;
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    color: #f2deb8;
+    text-shadow: 0.2cqw 0.4cqw 0.4cqw #0008;
+    text-wrap: balance;
+  }
+  svg {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+  }
+  .press {
+    display: flex;
+    align-items: center;
+    gap: 1.7cqw;
+    font-size: 5.7cqw;
+  }
+  .press i {
+    width: 6cqw;
+    height: 6cqw;
+    mask: url('/assets/astrmira-ink.png') center/contain no-repeat;
+    background: currentColor;
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .binding:hover .boards,
+    .binding:focus-within .boards {
+      transform: rotateX(var(--pitch, 5deg)) rotateY(var(--yaw, 12deg)) rotateZ(-1deg);
+      transition-duration: 0.28s;
+    }
+  }
+</style>
+<script>
+  const motion = matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)');
+  for (const cover of document.querySelectorAll<HTMLElement>('.binding')) {
+    cover.addEventListener('pointermove', (event) => {
+      if (!motion.matches) return;
+      const r = cover.getBoundingClientRect();
+      cover.style.setProperty('--yaw', 18 - ((event.clientX - r.left) / r.width) * 12 + 'deg');
+      cover.style.setProperty('--pitch', 2 + ((event.clientY - r.top) / r.height) * 7 + 'deg');
+    });
+  }
+</script>

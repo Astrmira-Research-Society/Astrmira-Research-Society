@@ -4,7 +4,10 @@
     "title": "Positive hidden cost behind a reversible signal",
     "statement": "A three-state chain viewed through two labels gives a reversible alternating renewal record. Its initial dwell-time derivatives rule out a two-state explanation, and boundary-flow inequalities force positive entropy production in every exact realization.",
     "page": 2,
-    "source": "A reversible example"
+    "source": "A reversible example",
+    "group": "Confidence limits",
+    "groupZh": "置信界",
+    "groupHant": "信賴界"
   },
   {
     "id": "the-sharp-confidence-limit-at-a-fixed-state-budget",
@@ -25,7 +28,10 @@
     "title": "Exact probability of imitating a target",
     "statement": "Below budget Vₙ, a model with at most n states and cost at most b can imitate the target’s word frequencies on J independent starts with limiting worst probability (b/Vₙ₋₁)^(J), interpreted as zero for infinite Vₙ₋₁. At b ≥ Vₙ it is one. Searching over all sufficiently late lengths gives the same limit.",
     "page": 4,
-    "source": "Part B, testing theorem"
+    "source": "Part B, testing theorem",
+    "group": "Imitating a trajectory",
+    "groupZh": "轨迹模拟",
+    "groupHant": "軌跡模擬"
   },
   {
     "id": "confidence-without-a-bound-on-hidden-size",
@@ -53,7 +59,10 @@
     "title": "A finite Poisson-clock bound",
     "statement": "For a bounded word statistic whose expectation is dominated by entropy production throughout the model class, an explicit correction to its overlapping average yields a finite-length lower bound without state-count, activity or mixing-time inputs.",
     "page": 19,
-    "source": "§J.1"
+    "source": "§J.1",
+    "group": "Time and hidden states",
+    "groupZh": "时间与隐藏状态",
+    "groupHant": "時間與隱藏狀態"
   },
   {
     "id": "recovering-continuous-time-laws-without-timestamps",

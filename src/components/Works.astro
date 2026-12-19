@@ -2,6 +2,7 @@
 import { chinese, dateLabel, paperTitle, text, url, type Language } from '../data/site';
 import { type Paper } from '../data/research';
 import Icon from './Icon.astro';
+import library from '../i18n/library.json';
 interface Props { lang: Language; papers: Paper[] }
 const { lang, papers } = Astro.props;
 // Prefer the cover's phrase break when the Chinese title still fits that layout.
@@ -19,7 +20,7 @@ function titleParts(p: Paper) {
     <a class="paper-row" href={url(lang,'research/'+p.id)}>
       <span class="mini" style={'--study: study-'+p.id}><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
       <div class="row-copy">
-        <div class="notation"><span>{text(lang).fields[p.field]}</span><em></em>{p.venue || text(lang).book.preprint}</div>
+        <div class="notation"><span>{text(lang).fields[p.field]}</span>{p.form!=='article' && <><em></em>{library[lang][p.form]}</>}<em></em>{p.venue || text(lang).book.preprint}</div>
         <h3>{titleParts(p).map(part => <span>{part}</span>)}</h3>
         <div class="byline" dir="ltr">{p.authors.map(a=>a.name).join(', ')}</div>
       </div>

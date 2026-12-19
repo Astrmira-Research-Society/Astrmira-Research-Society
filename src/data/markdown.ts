@@ -11,7 +11,8 @@ import {
   type Language,
 } from './site';
 import { members } from './members';
-import { categories, homeSelection, papers, topics, worksOf, type Paper } from './research';
+import { categories, featuredBook, homeSelection, papers, topics, worksOf, type Paper } from './research';
+import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
 import { topicLanguage } from './indexing';
 import { resultMarkdown } from './results';
@@ -35,6 +36,8 @@ const resources = (p: Paper) => {
     link(m.source, m.sourceUrl),
     m.pdf && link('PDF', m.pdf),
     m.markdown && link('Markdown', m.markdown),
+    m.contents && link('Contents',m.contents),
+    m.editions && link('Expanded edition',m.editions[1].url),
     link('JSON', m.metadata),
     link('BibTeX', m.citation),
     link('RIS', m.ris),
@@ -46,7 +49,7 @@ const resources = (p: Paper) => {
 
 function list(lang: Language, works: Paper[]) {
   return works
-    .map((p) => '- ' + link(paperTitle(lang, p), workPath(p)) + ' — ' + authorLine(p) + '\n  ' + resources(p))
+    .map((p) => '- ' + link(paperTitle(lang, p), workPath(p)) + ' — ' + library[lang][p.form] + ' · ' + authorLine(p) + '\n  ' + resources(p))
     .join('\n');
 }
 
@@ -114,6 +117,8 @@ export function markdownViews() {
         ].join(' · '),
         '## ' + t.home.selected,
         list(lang, homeSelection),
+        featuredBook && '## '+library[lang].monograph,
+        featuredBook && list(lang,[featuredBook]),
         [
           link(u.bibliography, '/papers/'),
           link('JSON', '/research/index.json'),
