@@ -99,5 +99,5 @@ if (motion.matches && 'IntersectionObserver' in window) {
 }
 
 // On a direct visit the article's parent link stays a plain library URL.
-const returnLink = document.querySelector<HTMLAnchorElement>('[data-page="research"] .detail > .return');
-if (returnLink) linkToLibrary(returnLink, returnLink.pathname);
+const returnLink = document.querySelector<HTMLAnchorElement>('[data-page="research"] :is(.detail, .sky-head) > .return');
+if (returnLink && !returnLink.hash) linkToLibrary(returnLink, returnLink.pathname);

@@ -18,7 +18,7 @@ const bylines=Array.from(new Set(group.flatMap(p=>p.authors.map(a=>a.name))));
 ---
 <Site lang={lang} title={title} section="research" slug={'topics/'+topic} description={group.map(p=>p.original).slice(0,2).join(' · ')}>
   <article class="wrap inside detail">
-    <Link type="return" href={url(lang,'research/topics')}>{u.map}</Link>
+    <Link type="return" href={url(lang,'research/topics')+'#'+topic}>{u.map}</Link>
     <div class="split detail-body">
       <aside><div class="detail-plate"><PaperFigure figure={group[0].figure} /></div></aside>
       <div class="prose" lang={edition}><h1 dir="auto">{title}</h1><p class="authors" dir="ltr">{bylines.join(' · ')}</p><p dir="auto">{introductions[topic][edition==='zh'?0:1]}</p></div>

@@ -15,7 +15,8 @@
 
 ## 视觉素材
 
-- 研究星图的[底纹](sky.cjs)由坐标噪声和细小光点绘成，运行 `node design/sky.cjs` 可生成日间与夜间两版。专题和论文由 [StarChart.astro](../src/components/StarChart.astro) 单独绘制。图上的距离只用于排版，[连线](../src/data/sky.ts)依据论文记录的关联 DOI 生成，同一对论文只连一次。
+- 研究星图的[银河](sky.cjs)由两条旋臂、细线与星尘绘成，运行 `node design/sky.cjs` 生成日间与夜间底图。各学科从首页选读中取一篇作为入口，没有入选作品时取该学科最新一篇。
+- [专题图版](../src/scripts/sky/plates.ts)根据专题和论文数绘制。星点的位置只用于排版，增补论文时会自动重排。[文献关联](../src/data/sky.ts)通过 DOI 识别同一作品的不同版本，区分引用、被引及其他关系。连线只显示当前论文在图版内的关联，跨专题的论文列在下方。用 `#ising` 定位专题，`#ising/25156159` 定位具体论文。
 
 - 首页由 [folio.cjs](folio.cjs) 绘制。脚本同时导出静态插画与 `folio-light.webp`，后者记录纸页透光率、底图的冷暖辉光和到银河中心线的距离。[星云着色器](../src/scripts/illustrations/nebula.frag) 使用这张图，只改变星云。缺少 WebGL 2 时保留原插画。
 - 关于页的跨页星图由 [atlas.cjs](atlas.cjs) 绘制。[动画](../src/scripts/illustrations/atlas.ts) 沿用原图的曲面投影，在 `atlas-motion*` 底图上绘制左页曲线、跨页光迹和星点。修改书页弯曲或图案坐标时两处应同步更新。

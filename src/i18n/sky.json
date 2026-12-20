@@ -5,7 +5,9 @@
     "zoomIn": "Zoom in",
     "zoomOut": "Zoom out",
     "resetView": "Reset view",
-    "viewTopic": "View topic"
+    "viewTopic": "View topic",
+    "cites": "Cites",
+    "citedBy": "Cited by"
   },
   "zh": {
     "points": "论文",
@@ -13,7 +15,9 @@
     "zoomIn": "放大",
     "zoomOut": "缩小",
     "resetView": "复位",
-    "viewTopic": "查看专题"
+    "viewTopic": "查看专题",
+    "cites": "引用了",
+    "citedBy": "被引用于"
   },
   "zh-hant": {
     "points": "論文",
@@ -21,7 +25,9 @@
     "zoomIn": "放大",
     "zoomOut": "縮小",
     "resetView": "重設視圖",
-    "viewTopic": "查看專題"
+    "viewTopic": "查看專題",
+    "cites": "引用了",
+    "citedBy": "被引用於"
   },
   "ja": {
     "points": "論文",
@@ -29,7 +35,9 @@
     "zoomIn": "拡大",
     "zoomOut": "縮小",
     "resetView": "表示をリセット",
-    "viewTopic": "テーマを見る"
+    "viewTopic": "テーマを見る",
+    "cites": "引用文献",
+    "citedBy": "引用元の論文"
   },
   "ko": {
     "points": "논문",
@@ -37,7 +45,9 @@
     "zoomIn": "확대",
     "zoomOut": "축소",
     "resetView": "보기 재설정",
-    "viewTopic": "주제 보기"
+    "viewTopic": "주제 보기",
+    "cites": "인용 문헌",
+    "citedBy": "인용한 논문"
   },
   "fr": {
     "points": "Articles",
@@ -45,7 +55,9 @@
     "zoomIn": "Agrandir",
     "zoomOut": "Réduire",
     "resetView": "Réinitialiser la vue",
-    "viewTopic": "Voir le thème"
+    "viewTopic": "Voir le thème",
+    "cites": "Références citées",
+    "citedBy": "Cité par"
   },
   "de": {
     "points": "Arbeiten",
@@ -53,7 +65,9 @@
     "zoomIn": "Vergrößern",
     "zoomOut": "Verkleinern",
     "resetView": "Ansicht zurücksetzen",
-    "viewTopic": "Zum Thema"
+    "viewTopic": "Zum Thema",
+    "cites": "Zitiert",
+    "citedBy": "Zitiert von"
   },
   "es": {
     "points": "Artículos",
@@ -61,7 +75,9 @@
     "zoomIn": "Acercar",
     "zoomOut": "Alejar",
     "resetView": "Restablecer vista",
-    "viewTopic": "Ver tema"
+    "viewTopic": "Ver tema",
+    "cites": "Cita a",
+    "citedBy": "Citado por"
   },
   "pt": {
     "points": "Artigos",
@@ -69,7 +85,9 @@
     "zoomIn": "Ampliar",
     "zoomOut": "Reduzir",
     "resetView": "Restaurar vista",
-    "viewTopic": "Ver tema"
+    "viewTopic": "Ver tema",
+    "cites": "Cita",
+    "citedBy": "Citado por"
   },
   "it": {
     "points": "Articoli",
@@ -77,7 +95,9 @@
     "zoomIn": "Ingrandisci",
     "zoomOut": "Riduci",
     "resetView": "Ripristina vista",
-    "viewTopic": "Vedi tema"
+    "viewTopic": "Vedi tema",
+    "cites": "Cita",
+    "citedBy": "Citato da"
   },
   "ru": {
     "points": "Работы",
@@ -85,7 +105,9 @@
     "zoomIn": "Увеличить",
     "zoomOut": "Уменьшить",
     "resetView": "Сбросить вид",
-    "viewTopic": "Открыть тему"
+    "viewTopic": "Открыть тему",
+    "cites": "Цитирует",
+    "citedBy": "Цитируется в"
   },
   "ar": {
     "points": "الأبحاث",
@@ -93,7 +115,9 @@
     "zoomIn": "تكبير",
     "zoomOut": "تصغير",
     "resetView": "إعادة ضبط العرض",
-    "viewTopic": "عرض الموضوع"
+    "viewTopic": "عرض الموضوع",
+    "cites": "يستشهد بـ",
+    "citedBy": "استشهد به"
   },
   "hi": {
     "points": "शोधपत्र",
@@ -101,7 +125,9 @@
     "zoomIn": "ज़ूम इन",
     "zoomOut": "ज़ूम आउट",
     "resetView": "दृश्य रीसेट करें",
-    "viewTopic": "विषय देखें"
+    "viewTopic": "विषय देखें",
+    "cites": "उद्धृत शोधपत्र",
+    "citedBy": "इन शोधपत्रों में उद्धृत"
   },
   "id": {
     "points": "Makalah",
@@ -109,7 +135,9 @@
     "zoomIn": "Perbesar",
     "zoomOut": "Perkecil",
     "resetView": "Atur ulang tampilan",
-    "viewTopic": "Lihat topik"
+    "viewTopic": "Lihat topik",
+    "cites": "Mengutip",
+    "citedBy": "Dikutip oleh"
   },
   "tr": {
     "points": "Makaleler",
@@ -117,7 +145,9 @@
     "zoomIn": "Yakınlaştır",
     "zoomOut": "Uzaklaştır",
     "resetView": "Görünümü sıfırla",
-    "viewTopic": "Konuyu görüntüle"
+    "viewTopic": "Konuyu görüntüle",
+    "cites": "Atıf yapılanlar",
+    "citedBy": "Atıf yapanlar"
   },
   "vi": {
     "points": "Bài báo",
@@ -125,6 +155,8 @@
     "zoomIn": "Phóng to",
     "zoomOut": "Thu nhỏ",
     "resetView": "Đặt lại chế độ xem",
-    "viewTopic": "Xem chủ đề"
+    "viewTopic": "Xem chủ đề",
+    "cites": "Trích dẫn",
+    "citedBy": "Được trích dẫn bởi"
   }
 }

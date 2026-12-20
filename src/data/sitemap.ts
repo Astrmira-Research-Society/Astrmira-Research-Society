@@ -12,7 +12,8 @@ const covers = 'src/data/covers.json';
 const profiles = 'src/data/members.ts';
 const selections = 'src/data/research.ts';
 const introductions = 'src/data/introductions.ts';
-const sources = [catalogue, covers, profiles, selections, introductions, 'content', 'public/papers',
+const sky = 'src/data/sky.ts';
+const sources = [catalogue, covers, profiles, selections, introductions, sky, 'content', 'public/papers',
   ...languages.map(lang => 'src/i18n/' + lang + '.json')];
 
 function git(...args: string[]) {
@@ -86,6 +87,7 @@ async function history() {
         return entry;
       });
       track('list', list, date);
+      track('sky-links', items.map(p => [p.id, p.relations]), date);
     } else if (path === covers) {
       const bindings: Record<string, { topic: string }> = data;
       const groups = new Map<string, string[]>();
@@ -134,7 +136,7 @@ export async function sitemapDates() {
         ...worksOf(m.slug).map(p => 'entry/' + p.id));
     }
     add(url(lang, 'research'), lang + '/research', 'list', 'topics');
-    add(url(lang, 'research/topics'), 'topics', 'list');
+    add(url(lang, 'research/topics'), 'topics', 'list', sky, 'sky-links');
   }
   for (const lang of topicLanguages) {
     for (const topic of categories) {
