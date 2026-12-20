@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>The secant and tangent of a single high-temperature magnetization curve</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M21 14 21 125 225 125" class="f" opacity="0.86"/>
+<path d="M21 125 24.65 120.4 28.3 115.81 31.94 111.27 35.59 106.78 39.24 102.36 42.89 98.03 46.54 93.81 50.19 89.71 53.83 85.73 57.48 81.89 61.13 78.2 64.78 74.66 68.43 71.28 72.07 68.05 75.72 64.99 79.37 62.09 83.02 59.35 86.67 56.77 90.31 54.34 93.96 52.07 97.61 49.93 101.26 47.94 104.91 46.08 108.56 44.35 112.2 42.74 115.85 41.25 119.5 39.86 123.15 38.58 126.8 37.39 130.44 36.3 134.09 35.28 137.74 34.35 141.39 33.49 145.04 32.7 148.69 31.97 152.33 31.3 155.98 30.69 159.63 30.12 163.28 29.6 166.93 29.13 170.57 28.69 174.22 28.29 177.87 27.92 181.52 27.59 185.17 27.28 188.81 27 192.46 26.74 196.11 26.5 199.76 26.29 203.41 26.09 207.06 25.91 210.7 25.75 214.35 25.59 218 25.46" class="i" stroke-width="1.62" opacity="0.99"/>
+<path d="M21 125 145 16.88" class="g" stroke-width="1.1" opacity="0.89"/>
+<path d="M25 75.49 199 9.87" class="i" stroke-width="0.97" opacity="0.9"/>
+<path d="M118 125 118 40.42" class="f" stroke-width="0.85" opacity="0.85" stroke-dasharray="2 4"/>
+<path d="M95.39 60.14 95.11 59.81 94.83 59.48 94.55 59.13 94.26 58.77 93.98 58.39 93.69 58.01 93.41 57.6 93.12 57.19 92.84 56.76 92.55 56.31 92.27 55.85 91.99 55.38 91.72 54.88 91.44 54.38 91.18 53.85 90.91 53.32 90.66 52.76 90.41 52.19 90.16 51.61 89.93 51.01" class="g trace" opacity="0.82" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M87.1 67.37 86.72 66.92 86.33 66.46 85.95 65.99 85.56 65.49 85.17 64.98 84.78 64.45 84.39 63.9 84 63.34 83.61 62.75 83.22 62.14 82.84 61.51 82.46 60.86 82.08 60.19 81.71 59.49 81.34 58.78 80.98 58.04 80.63 57.29 80.29 56.51 79.96 55.71 79.64 54.89" class="g trace" opacity="0.82" pathLength="1" stroke-dasharray="1 1" style="--wait:0.23s"/>
+<path d="M78.81 74.59 78.32 74.03 77.84 73.45 77.35 72.85 76.86 72.22 76.37 71.57 75.87 70.9 75.38 70.2 74.88 69.48 74.39 68.74 73.9 67.97 73.41 67.17 72.92 66.34 72.44 65.49 71.97 64.61 71.51 63.71 71.05 62.77 70.6 61.81 70.17 60.82 69.75 59.81 69.34 58.77" class="g trace" opacity="0.82" pathLength="1" stroke-dasharray="1 1" style="--wait:0.46s"/>
+<path d="M70.52 81.82 69.93 81.14 69.34 80.44 68.75 79.71 68.16 78.95 67.56 78.16 66.96 77.35 66.36 76.51 65.76 75.63 65.16 74.73 64.57 73.79 63.97 72.83 63.39 71.83 62.81 70.79 62.23 69.73 61.67 68.63 61.12 67.5 60.58 66.34 60.05 65.14 59.54 63.91 59.05 62.65" class="g trace" opacity="0.82" pathLength="1" stroke-dasharray="1 1" style="--wait:0.69s"/>
+<circle cx="118" cy="40.42" r="6.2" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="118" cy="40.42" r="3.2" class="g" fill="currentColor" stroke="none"/>
+<circle cx="21" cy="125" r="2.5" class="g" fill="currentColor" stroke="none"/>
+</g>
+</svg>

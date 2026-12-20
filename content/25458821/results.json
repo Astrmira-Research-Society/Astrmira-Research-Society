@@ -1,0 +1,44 @@
+[
+  {
+    "id": "literal-word-orbits-and-conjugacy-orbits-separate",
+    "title": "Literal word orbits and conjugacy orbits separate",
+    "statement": "A finitely generated free subgroup of Aut(F₃) has decidable orbits on words while its orbit relation on conjugacy classes is universal for computably enumerable equivalence relations.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "universality-on-primitive-elements",
+    "title": "Universality on primitive elements",
+    "statement": "A computable sequence of primitive elements of the form tzᵐ already supports the universal relation. A single conjugacy orbit has c.e.-complete membership and trivial stabilizer.",
+    "page": 1,
+    "source": "Theorem 1 and §3"
+  },
+  {
+    "id": "arbitrarily-deep-in-the-andreadakis-filtration",
+    "title": "Arbitrarily deep in the Andreadakis filtration",
+    "statement": "The example can act trivially on any prescribed lower central quotient of class c. The distinguished primitive elements have the same image there. The conclusions persist in higher ranks.",
+    "page": 1,
+    "source": "Theorem 1 and §4"
+  },
+  {
+    "id": "the-first-marked-letter-determines-the-candidate",
+    "title": "The first marked letter determines the candidate",
+    "statement": "For literal equality the position and sign of the first distinguished letter constrain the preceding free-group prefix. This supplies the candidate test absent when cyclic changes of basepoint are allowed.",
+    "page": 6,
+    "source": "§3, literal orbit algorithm"
+  },
+  {
+    "id": "a-determinant-preserving-anosov-action",
+    "title": "A determinant-preserving Anosov action",
+    "statement": "The same embedding construction gives a finitely generated free, strongly irreducible projective Anosov subgroup of SL₄(ℤ) acting on integral two-by-two matrices and preserving determinant.",
+    "page": 1,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "different-orbit-complexity-on-two-determinant-levels",
+    "title": "Different orbit complexity on two determinant levels",
+    "statement": "The matrix action has decidable orbits on the null cone and a universal c.e. orbit relation on the determinant-one locus. One orbit has complete membership and trivial stabilizer.",
+    "page": 7,
+    "source": "§6 and Theorem 2"
+  }
+]

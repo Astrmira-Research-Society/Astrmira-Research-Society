@@ -1,0 +1,44 @@
+[
+  {
+    "id": "moving-ranks-in-a-sparsely-planted-lift",
+    "title": "Moving ranks in a sparsely planted lift",
+    "statement": "In the specified random lift of K₄ with bond transmission 1/2, let f be the planted fraction and Lⱼ = log₂ log(m/j). For deterministic j with m/j → ∞ and fLⱼ → a in (0,∞], the rescaled jth zero Lⱼ^(3/2) τⱼ converges in probability to λ(a).",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-sharp-transition-below-the-density-edge",
+    "title": "A sharp transition below the density edge",
+    "statement": "The moving-rank limit follows the bulk value a^(3/2)/54 up to a critical parameter approximately 11.19333. Above it the limit solves a unit travel-time equation strictly below the bulk value.",
+    "page": 2,
+    "source": "Theorem 1.1, Eq. (T2)"
+  },
+  {
+    "id": "the-saturated-height",
+    "title": "The saturated height",
+    "statement": "For fLⱼ → ∞ the rescaled height has the finite limit 2(2π/(3√3))^(3/2), approximately 2.65936. The first height divided by f^(3/2) can therefore vanish even when mf² diverges.",
+    "page": 2,
+    "source": "Theorem 1.1, large parameter limit"
+  },
+  {
+    "id": "the-small-planting-regime",
+    "title": "The small planting regime",
+    "statement": "When mf² → ∞, j = o(mf²) and fLⱼ → 0, the jth positive zero divided by f^(3/2) converges in probability to 1/54.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "counting-early-zeros-on-two-logarithmic-scales",
+    "title": "Counting early zeros on two logarithmic scales",
+    "statement": "Between the rare onset and the bulk edge, log log(m/H) divided by log log m converges to the travel time, where H counts actual zeros through the test height. The count exceeds every fixed sublinear power of m with high probability while remaining o(mf²).",
+    "page": 2,
+    "source": "§1.2, Eq. (T4), pp. 2–3"
+  },
+  {
+    "id": "separating-bulk-and-exceptional-neighbourhoods",
+    "title": "Separating bulk and exceptional neighbourhoods",
+    "statement": "Real magnetization determines the density edge. Conditional concentration excludes premature ranks, while isolated tree neighbourhoods force zeros of the actual finite graph below that edge.",
+    "page": 6,
+    "source": "§§3–5"
+  }
+]

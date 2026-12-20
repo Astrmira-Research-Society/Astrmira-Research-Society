@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a-sharp-index-bound-over-all-twists",
+    "title": "A sharp index bound over all twists",
+    "statement": "For two immersions of the same marked core graph of rank n, the positive parts of the twisted indices sum to at most n − 1. The index adds half the number of regular common-end orbits to the equalizer rank and subtracts one.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "at-most-twice-the-rank-in-regular-orbits",
+    "title": "At most twice the rank in regular orbits",
+    "statement": "Each twist admits at most 2n regular orbits. Both bounds are sharp and allow arbitrary base connectors and common marked refinements by forest collapses.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "charging-branches-of-the-coincidence-hull",
+    "title": "Charging branches of the coincidence hull",
+    "statement": "The hull of the common ends relates branch directions in the source to the contributions of the finite equalizer and the regular ends. The accounting works across twist classes.",
+    "page": 2,
+    "source": "§2"
+  },
+  {
+    "id": "quadratically-many-ends-with-trivial-equalizer",
+    "title": "Quadratically many ends with trivial equalizer",
+    "statement": "For n ≥ 3, positive embeddings from Fₙ to F₂ with trivial equalizer can have precisely 2 + 2j common ends for every integer j from zero to n(n − 1)/2. All are rational. Zero common ends is also attainable.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "large-index-at-each-prescribed-rank",
+    "title": "Large index at each prescribed rank",
+    "statement": "For every equalizer rank from zero to n(n − 1)/2 the index can be kept at least n(n − 1)/2 − 2⌊(n − 1)/2⌋.",
+    "page": 2,
+    "source": "Theorem 2, prescribed rank"
+  },
+  {
+    "id": "trading-a-circuit-for-two-ends",
+    "title": "Trading a circuit for two ends",
+    "statement": "Opening finite circuits into pairs of rays preserves their combined index. The construction varies the equalizer rank and counts the new common ends explicitly.",
+    "page": 7,
+    "source": "§4"
+  }
+]

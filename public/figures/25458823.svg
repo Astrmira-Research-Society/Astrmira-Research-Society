@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Transport between two designated states of a five-state permutation automaton</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="75" r="54" class="f" stroke-width="0.8" opacity="0.74"/>
+<path d="M120 21Q120 75 171.36 58.31" class="i" opacity="0.88"/>
+<path d="M120 21Q120 75 151.74 118.69" class="f" stroke-width="0.8" opacity="0.78"/>
+<circle cx="120" cy="21" r="8" class="i" stroke-width="0.93" opacity="0.9"/>
+<circle cx="120" cy="21" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M171.36 58.31Q120 75 151.74 118.69" class="i" opacity="0.88"/>
+<path d="M171.36 58.31Q120 75 88.26 118.69" class="f" stroke-width="0.8" opacity="0.78"/>
+<circle cx="171.36" cy="58.31" r="8" class="i" stroke-width="0.93" opacity="0.9"/>
+<circle cx="171.36" cy="58.31" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M151.74 118.69Q120 75 88.26 118.69" class="i" opacity="0.88"/>
+<path d="M151.74 118.69Q120 75 68.64 58.31" class="f" stroke-width="0.8" opacity="0.78"/>
+<circle cx="151.74" cy="118.69" r="8" class="i" stroke-width="0.93" opacity="0.9"/>
+<circle cx="151.74" cy="118.69" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M88.26 118.69Q120 75 68.64 58.31" class="i" opacity="0.88"/>
+<path d="M88.26 118.69Q120 75 120 21" class="f" stroke-width="0.8" opacity="0.78"/>
+<circle cx="88.26" cy="118.69" r="8" class="i" stroke-width="0.93" opacity="0.9"/>
+<circle cx="88.26" cy="118.69" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M68.64 58.31Q120 75 120 21" class="i" opacity="0.88"/>
+<path d="M68.64 58.31Q120 75 171.36 58.31" class="f" stroke-width="0.8" opacity="0.78"/>
+<circle cx="68.64" cy="58.31" r="8" class="i" stroke-width="0.93" opacity="0.9"/>
+<circle cx="68.64" cy="58.31" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M120 21Q120 75 151.74 118.69" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M151.74 118.69Q120 75 68.64 58.31" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1" style="--wait:0.43s"/>
+<path d="M68.64 58.31Q120 75 171.36 58.31" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1" style="--wait:0.86s"/>
+<path d="M171.36 58.31Q120 75 88.26 118.69" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1" style="--wait:1.29s"/>
+<path d="M88.26 118.69Q120 75 120 21" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1" style="--wait:1.72s"/>
+<circle cx="120" cy="21" r="6" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="120" cy="21" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="171.36" cy="58.31" r="6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.3s"/>
+<circle cx="171.36" cy="58.31" r="3" class="g" fill="currentColor" stroke="none"/>
+</g>
+</svg>

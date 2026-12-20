@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A word of weight two returns after five shifts</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="120" cy="75" r="48" class="f" stroke-width="0.8" opacity="0.8"/>
+<path d="M120 27 165.65 60.17" class="i" opacity="0.8"/>
+<path d="M120 27 165.65 60.17" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1"/>
+<path d="M120 14 132.36 22.98 127.64 37.52 112.36 37.52 107.64 22.98 120 14" class="f" stroke-width="0.8" opacity="0.8"/>
+<circle cx="120" cy="14" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="120" cy="14" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="132.36" cy="22.98" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="127.64" cy="37.52" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="127.64" cy="37.52" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="112.36" cy="37.52" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="107.64" cy="22.98" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M165.65 60.17 148.21 113.83" class="i" opacity="0.8"/>
+<path d="M165.65 60.17 148.21 113.83" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.4s"/>
+<path d="M165.65 47.17 178.01 56.15 173.29 70.68 158.01 70.68 153.29 56.15 165.65 47.17" class="f" stroke-width="0.8" opacity="0.8"/>
+<circle cx="165.65" cy="47.17" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="178.01" cy="56.15" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.4s"/>
+<circle cx="178.01" cy="56.15" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="173.29" cy="70.68" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="158.01" cy="70.68" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.4s"/>
+<circle cx="158.01" cy="70.68" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="153.29" cy="56.15" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M148.21 113.83 91.79 113.83" class="i" opacity="0.8"/>
+<path d="M148.21 113.83 91.79 113.83" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.8s"/>
+<path d="M148.21 100.83 160.58 109.82 155.85 124.35 140.57 124.35 135.85 109.82 148.21 100.83" class="f" stroke-width="0.8" opacity="0.8"/>
+<circle cx="148.21" cy="100.83" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="160.58" cy="109.82" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="155.85" cy="124.35" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.8s"/>
+<circle cx="155.85" cy="124.35" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="140.57" cy="124.35" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="135.85" cy="109.82" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.8s"/>
+<circle cx="135.85" cy="109.82" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<path d="M91.79 113.83 74.35 60.17" class="i" opacity="0.8"/>
+<path d="M91.79 113.83 74.35 60.17" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:1.2s"/>
+<path d="M91.79 100.83 104.15 109.82 99.43 124.35 84.15 124.35 79.42 109.82 91.79 100.83" class="f" stroke-width="0.8" opacity="0.8"/>
+<circle cx="91.79" cy="100.83" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.2s"/>
+<circle cx="91.79" cy="100.83" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="104.15" cy="109.82" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="99.43" cy="124.35" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="84.15" cy="124.35" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.2s"/>
+<circle cx="84.15" cy="124.35" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="79.42" cy="109.82" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M74.35 60.17 120 27" class="i" opacity="0.8"/>
+<path d="M74.35 60.17 120 27" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:1.6s"/>
+<path d="M74.35 47.17 86.71 56.15 81.99 70.68 66.71 70.68 61.99 56.15 74.35 47.17" class="f" stroke-width="0.8" opacity="0.8"/>
+<circle cx="74.35" cy="47.17" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="86.71" cy="56.15" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.6s"/>
+<circle cx="86.71" cy="56.15" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="81.99" cy="70.68" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="66.71" cy="70.68" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="61.99" cy="56.15" r="5.3" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.6s"/>
+<circle cx="61.99" cy="56.15" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="75" r="12" class="f" stroke-width="0.83" opacity="0.75"/>
+<path d="M120 63a12 12 0 1 1-12 12" class="g trace" stroke-width="1.42" pathLength="1" stroke-dasharray="1 1"/>
+</g>
+</svg>

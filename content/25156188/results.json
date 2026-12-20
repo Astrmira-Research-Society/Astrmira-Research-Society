@@ -7,17 +7,31 @@
     "source": "Theorem 1.1"
   },
   {
+    "id": "all-minimizers-with-arbitrary-disorder",
+    "title": "All minimizers with arbitrary disorder",
+    "statement": "For connected positive reference support and strictly positive transverse lower bounds, equality requires and suffices that all magnitude bounds are saturated, the longitudinal field vanishes and bond signs are removable by sitewise flips.",
+    "page": 1,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "linear-and-quadratic-costs-near-the-minimizers",
+    "title": "Linear and quadratic costs near the minimizers",
+    "statement": "Let D add the transverse slack, the least bond distance to a spin-flipped reference and the squared longitudinal norm. For a fixed reference the excess gap lies between c min(1,D) and C D. In particular its longitudinal Hessian at the ferromagnet is positive definite.",
+    "page": 1,
+    "source": "Theorem 1.2 and §9"
+  },
+  {
     "id": "a-finite-imaginary-time-comparison",
     "title": "A finite imaginary-time comparison",
     "statement": "For products of positive-time imaginary evolutions with positive transverse fields and positive transverse floors, the reference product bounds projective diameter and the second-to-first ratios for eigenvalue moduli and singular values. The factors need not commute.",
     "page": 2,
-    "source": "Theorem 1.2"
+    "source": "Theorem 1.3"
   },
   {
     "id": "signed-influence-in-arbitrary-fields",
     "title": "Signed influence in arbitrary fields",
     "statement": "The zero-field reference ferromagnet bounds absolute covariances of the signed model even in arbitrary real fields. It also controls the magnetisation difference under opposed field perturbations.",
-    "page": 3,
+    "page": 4,
     "source": "Theorem 2.1"
   },
   {
@@ -26,6 +40,13 @@
     "statement": "After any common conditioning on other spins, switching one spin changes another spin’s positive probability by at most their correlation in the unconditioned reference ferromagnet.",
     "page": 5,
     "source": "Corollary 2.2"
+  },
+  {
+    "id": "four-boundary-weights",
+    "title": "Four boundary weights",
+    "statement": "An absolute log cross-ratio comparison for four boundary conditions controls the projective diameter of the imaginary-time transfer product.",
+    "page": 6,
+    "source": "Proposition 3.1"
   },
   {
     "id": "bounding-the-extremal-gap-at-finite-imaginary-time",
@@ -63,10 +84,17 @@
     "source": "Theorem 7.1"
   },
   {
+    "id": "strict-derivatives-including-absent-bonds",
+    "title": "Strict derivatives, including absent bonds",
+    "statement": "Quantitative lower bounds show that the reference gap has strictly negative bond derivatives, even at a missing bond between distinct sites, and strictly positive transverse derivatives.",
+    "page": 15,
+    "source": "Proposition 8.1"
+  },
+  {
     "id": "parity-in-a-product-of-evolutions",
     "title": "Parity in a product of evolutions",
     "statement": "Under the positivity hypotheses the second eigenvalue in modulus and second singular value are simple and arise in the odd block, extending the parity result to finite products.",
-    "page": 16,
-    "source": "Theorem 8.1"
+    "page": 20,
+    "source": "Theorem 10.1"
   }
 ]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "unbounded-periodic-rank-at-source-rank-three",
+    "title": "Unbounded periodic rank at source rank three",
+    "statement": "For every odd k ≥ 3, two embeddings F₃ → F₂ induce a partial isomorphism whose periodic subgroup has rank equal to the central binomial coefficient C(k, (k − 1)/2).",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-common-least-period-without-fixed-points",
+    "title": "A common least period without fixed points",
+    "statement": "Every nonidentity periodic element has least period k. Every one-step twisted equalizer has rank at most one, and the untwisted fixed subgroup is trivial.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "selecting-the-returning-basis-elements",
+    "title": "Selecting the returning basis elements",
+    "statement": "A rotation on a Schreier basis and a selection of words that remain in the domain at every phase give an explicit basis count and control the possible periods.",
+    "page": 2,
+    "source": "§§2–3"
+  },
+  {
+    "id": "a-computable-basis-and-an-ambient-independent-bound",
+    "title": "A computable basis and an ambient-independent bound",
+    "statement": "When the map extends to an endomorphism of a finite-rank ambient free group, a periodic basis is computable. The maximal rank R at source rank n satisfies log log R = Θ(√(n log n)) independently of ambient rank.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-sharp-change-between-indices-two-and-three",
+    "title": "A sharp change between indices two and three",
+    "statement": "At ambient rank d and index two the exact maximum is 1 + (d − 1)2ᵈ. At index three the double logarithm of the maximum is asymptotic to √(d log d). Restrictions of automorphisms suffice for the lower bounds.",
+    "page": 2,
+    "source": "Theorem 2, finite index"
+  }
+]

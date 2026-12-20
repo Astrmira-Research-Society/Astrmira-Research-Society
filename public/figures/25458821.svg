@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .drift{animation:drift 5s linear infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>The same cyclic word read from two different marked starting points</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="61" cy="75" r="50" class="f" stroke-width="0.7" opacity="0.72"/>
+<circle cx="61" cy="75" r="35" class="f" stroke-width="0.75" opacity="0.57"/>
+<path d="M104 75C100.88 75 98.91 100.27 95.79 100.27" class="i" opacity="0.88"/>
+<circle cx="104" cy="75" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M95.79 100.27C87.62 100.27 82.46 115.9 74.29 115.9" class="i" opacity="0.88"/>
+<circle cx="95.79" cy="100.27" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M74.29 115.9C64.19 115.9 57.81 115.9 47.71 115.9" class="i" opacity="0.88"/>
+<path d="M74.29 115.9 47.71 115.9" class="g" stroke-width="2.6"/>
+<circle cx="74.29" cy="115.9" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M47.71 115.9C39.54 115.9 34.38 100.27 26.21 100.27" class="i" opacity="0.88"/>
+<circle cx="47.71" cy="115.9" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M26.21 100.27C23.09 100.27 21.12 75 18 75" class="i" opacity="0.88"/>
+<circle cx="26.21" cy="100.27" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M18 75C21.12 75 23.09 49.73 26.21 49.73" class="i" opacity="0.88"/>
+<circle cx="18" cy="75" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M26.21 49.73C34.38 49.73 39.54 34.1 47.71 34.1" class="i" opacity="0.88"/>
+<path d="M26.21 49.73 47.71 34.1" class="g" stroke-width="2.6"/>
+<circle cx="26.21" cy="49.73" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M47.71 34.1C57.81 34.1 64.19 34.1 74.29 34.1" class="i" opacity="0.88"/>
+<path d="M47.71 34.1 74.29 34.1" class="g" stroke-width="2.6"/>
+<circle cx="47.71" cy="34.1" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M74.29 34.1C82.46 34.1 87.62 49.73 95.79 49.73" class="i" opacity="0.88"/>
+<circle cx="74.29" cy="34.1" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M95.79 49.73C98.91 49.73 100.88 75 104 75" class="i" opacity="0.88"/>
+<circle cx="95.79" cy="49.73" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="104" cy="75" r="6.1" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="104" cy="75" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="179" cy="75" r="50" class="f" stroke-width="0.7" opacity="0.72"/>
+<circle cx="179" cy="75" r="35" class="f" stroke-width="0.75" opacity="0.57"/>
+<path d="M222 75C218.88 75 216.91 100.27 213.79 100.27" class="i" opacity="0.88"/>
+<path d="M222 75 213.79 100.27" class="g" stroke-width="2.6"/>
+<circle cx="222" cy="75" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M213.79 100.27C205.62 100.27 200.46 115.9 192.29 115.9" class="i" opacity="0.88"/>
+<circle cx="213.79" cy="100.27" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M192.29 115.9C182.19 115.9 175.81 115.9 165.71 115.9" class="i" opacity="0.88"/>
+<circle cx="192.29" cy="115.9" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M165.71 115.9C157.54 115.9 152.38 100.27 144.21 100.27" class="i" opacity="0.88"/>
+<circle cx="165.71" cy="115.9" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M144.21 100.27C141.09 100.27 139.12 75 136 75" class="i" opacity="0.88"/>
+<circle cx="144.21" cy="100.27" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M136 75C139.12 75 141.09 49.73 144.21 49.73" class="i" opacity="0.88"/>
+<path d="M136 75 144.21 49.73" class="g" stroke-width="2.6"/>
+<circle cx="136" cy="75" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M144.21 49.73C152.38 49.73 157.54 34.1 165.71 34.1" class="i" opacity="0.88"/>
+<circle cx="144.21" cy="49.73" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M165.71 34.1C175.81 34.1 182.19 34.1 192.29 34.1" class="i" opacity="0.88"/>
+<circle cx="165.71" cy="34.1" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M192.29 34.1C200.46 34.1 205.62 49.73 213.79 49.73" class="i" opacity="0.88"/>
+<circle cx="192.29" cy="34.1" r="3" class="i" fill="currentColor" stroke="none"/>
+<path d="M213.79 49.73C216.91 49.73 218.88 75 222 75" class="i" opacity="0.88"/>
+<path d="M213.79 49.73 222 75" class="g" stroke-width="2.6"/>
+<circle cx="213.79" cy="49.73" r="1.8" class="i" fill="currentColor" stroke="none"/>
+<circle cx="222" cy="75" r="6.1" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.62s"/>
+<circle cx="222" cy="75" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<path d="M222 75A43 43 0 0 1 165.71 115.9" class="g trace" stroke-width="1.8" pathLength="1" stroke-dasharray="1 1"/>
+<circle cx="165.71" cy="115.9" r="6" class="g" opacity="0.88"/>
+<path d="M105 75 135 75" class="f drift" stroke-width="0.9" opacity="0.85" stroke-dasharray="4 6"/>
+<path d="M131.61 72.87 135 75 131.61 77.13" class="i" stroke-width="1.2"/>
+</g>
+</svg>

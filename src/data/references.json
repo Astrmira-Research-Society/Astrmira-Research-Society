@@ -709,72 +709,96 @@
   ],
   "25270058": [
     {
-      "page": 26,
+      "page": 42,
       "text": "V. H. Can. Critical behavior of the annealed Ising model on random regular graphs. arXiv:1701.08628 (2017)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "C. Chester, B. Friedman and F. Ursell. An extension of the method of steepest descents. Proceedings of the Cambridge Philosophical Society 53 (1957), 599–611. doi:10.1017/S0305004100032655."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "R. S. Ellis and C. M. Newman. The statistics of Curie–Weiss models. Journal of Statistical Physics 19 (1978), 149–161. doi:10.1007/BF01012508."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "H.-O. Georgii. Gibbs Measures and Phase Transitions. Second edition, De Gruyter, 2011."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "C. Greenhill, S. Janson and A. Ruciński. On the number of perfect matchings in random lifts. arXiv:0907.0958 (2009)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "Q. Hou, J. Jiang and C. M. Newman. Motion of Lee–Yang zeros. Journal of Statistical Physics 190 (2023), article 56. doi:10.1007/s10955-023-03066-x."
     },
     {
-      "page": 26,
-      "text": "S. Janson. Random regular graphs: asymptotic distributions and contiguity. Combinatorics, Proba- bility and Computing 4 (1995), 369–405. doi:10.1017/S0963548300001735."
+      "page": 42,
+      "text": "S. Janson. Random regular graphs: asymptotic distributions and contiguity. Combinatorics, Probability and Computing 4 (1995), 369–405. doi:10.1017/S0963548300001735."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Physical Review 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "S. Li, T. Hu and D. Wang. Plancherel–Rotach asymptotics of unitary Hermite polynomials and distribution of Lee–Yang zeros of Curie–Weiss model. arXiv:2612.00653 (2026)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "C. Lucibello, F. Morone, G. Parisi, F. Ricci-Tersenghi and T. Rizzo. Finite size corrections to disordered Ising models on random regular graphs. arXiv:1403.6049 (2014)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "C. M. Newman. Zeros of the partition function for generalized Ising systems. Communications on Pure and Applied Mathematics 27 (1974), 143–159. doi:10.1002/cpa.3160270203."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "F. W. J. Olver et al., eds. NIST Digital Library of Mathematical Functions. Chapter 9, Airy and related functions. Integral representations and zeros."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "H. Peters and G. Regts. Location of zeros for the partition function of the Ising model on bounded degree graphs. Journal of the London Mathematical Society 101 (2020), 765–785. doi:10.1112/jlms.12286."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "K.-I. Prodromidis and A. Sly. Distribution of the magnetization of the critical Ising model on sparse random graphs. arXiv:2603.28702 (2026)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "L. N. Trefethen and J. A. C. Weideman. The exponentially convergent trapezoidal rule. SIAM Review 56 (2014), 385–458. doi:10.1137/130932132."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "P. O. Vontobel. Counting in graph covers: a combinatorial characterization of the Bethe entropy function. arXiv:1012.0065 (2010)."
     },
     {
-      "page": 26,
+      "page": 42,
       "text": "Y. Watanabe and K. Fukumizu. Graph zeta function in the Bethe free energy and loopy belief propagation. arXiv:1002.3307 (2010)."
+    },
+    {
+      "page": 42,
+      "text": "X. Cao and W. Xiao. Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge. First version (2026). doi:10.5281/zenodo.25270058."
+    },
+    {
+      "page": 42,
+      "text": "X. Cao and W. Xiao. Ising cumulants and the first Lee–Yang zero on random lifts. Zenodo (2026). doi:10.5281/zenodo.25270017."
+    },
+    {
+      "page": 42,
+      "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542v1."
+    },
+    {
+      "page": 42,
+      "text": "R. Mori and T. Tanaka. New generalizations of the Bethe approximation via asymptotic expansion. arXiv:1210.2592."
+    },
+    {
+      "page": 42,
+      "text": "S. Tamaryan, A. Sudbery and L. Tamaryan. Duality and the geometric measure of entanglement of general multiqubit W states. arXiv:1002.3049."
+    },
+    {
+      "page": 42,
+      "text": "H. Zhu, L. Chen and M. Hayashi. Additivity and non-additivity of multipartite entanglement measures. arXiv:1002.2511."
     }
   ],
   "25275332": [
@@ -873,44 +897,52 @@
   ],
   "25269660": [
     {
-      "page": 15,
+      "page": 21,
+      "text": "X. Cao and W. Xiao. Programmable motion of Lee–Yang zeros beyond the first. First version (2026). doi:10.5281/zenodo.25269660."
+    },
+    {
+      "page": 21,
+      "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542, Lemma 2.5 (2026)."
+    },
+    {
+      "page": 21,
       "text": "M. Biskup, C. Borgs, J. T. Chayes, L. J. Kleinwaks and R. Kotecký. Partition function zeros at first-order phase transitions: A general analysis. Communications in Mathematical Physics 251 (2004), 79–131. doi:10.1007/s00220-004-1169-5."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "C. Bordenave. A new proof of Friedman’s second eigenvalue theorem and its extension to random lifts. arXiv:1502.04482 (2015)."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "F. Camia, J. Jiang and C. M. Newman. Monotonicity of Ursell functions in the Ising model. Communications in Mathematical Physics 401 (2023), 2459–2482. doi:10.1007/s00220-023-04693-x."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151 (2026)."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "J. Friedman. A proof of Alon’s second eigenvalue conjecture and related problems. arXiv:cs/0405020 (2004)."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "Q. Hou, J. Jiang and C. M. Newman. Motion of Lee–Yang zeros. Journal of Statistical Physics 190 (2023), article 56. doi:10.1007/s10955-023-03066-x. arXiv:2208.00917."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "S. Kang. The principal Lee–Yang zeros of the Ising model need not decrease with the coupling. Zenodo preprint (2026). doi:10.5281/zenodo.24810657."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "R. Kotecký and D. Preiss. Cluster expansion for abstract polymer models. Communications in Mathematical Physics 103 (1986), 491–498. doi:10.1007/BF01211762."
     },
     {
-      "page": 15,
+      "page": 21,
       "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Physical Review 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
     },
     {
-      "page": 15,
-      "text": "H. Nishimori and R. B. Griffiths. Structure and motion of the Lee–Yang zeros. Journal of Mathe- matical Physics 24 (1983), 2637–2647. doi:10.1063/1.525638."
+      "page": 21,
+      "text": "H. Nishimori and R. B. Griffiths. Structure and motion of the Lee–Yang zeros. Journal of Mathematical Physics 24 (1983), 2637–2647. doi:10.1063/1.525638."
     }
   ],
   "25203424": [
@@ -2411,133 +2443,145 @@
   ],
   "25156188": [
     {
-      "page": 20,
-      "text": "M. Aizenman. Geometric analysis of φ4 fields and Ising models. Parts I and II. Communications in Mathematical Physics 86 (1982), 1–48. doi:10.1007/BF01205659."
+      "page": 24,
+      "text": "X. Cao and W. Xiao. Ferromagnets minimize the transverse-field Ising gap. First version. doi:10.5281/zenodo.25156188."
     },
     {
-      "page": 20,
-      "text": "R. Cavazos-Cadena. An alternative derivation of Birkhoff’s formula for the contraction co- efficient of a positive matrix. Linear Algebra and its Applications 375 (2003), 291–297. doi:10.1016/j.laa.2003.05.002."
+      "page": 24,
+      "text": "M. Aizenman. Geometric analysis of φ⁴ fields and Ising models. Parts I and II. Communications in Mathematical Physics 86 (1982), 1–48. doi:10.1007/BF01205659."
     },
     {
-      "page": 20,
+      "page": 24,
+      "text": "R. Cavazos-Cadena. An alternative derivation of Birkhoff’s formula for the contraction coefficient of a positive matrix. Linear Algebra and its Applications 375 (2003), 291–297. doi:10.1016/j.laa.2003.05.002."
+    },
+    {
+      "page": 24,
       "text": "J. E. Björnberg and G. R. Grimmett. The phase transition of the quantum Ising model is sharp. Journal of Statistical Physics (2009). doi:10.1007/s10955-009-9788-z. arXiv:0901.0328."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "N. Crawford and D. Ioffe. Random current representation for transverse field Ising models. arXiv:0812.4834 (2008)."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "J. Ding, J. Song and R. Sun. A new correlation inequality for Ising models with external fields. Probability Theory and Related Fields 186 (2023), 477–492. arXiv:2107.09243."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "D. S. Fisher. Critical behavior of random transverse-field Ising spin chains. Physical Review B 51 (1995), 6411–6461. doi:10.1103/PhysRevB.51.6411."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "C. M. Fortuin, P. W. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Communications in Mathematical Physics 22 (1971), 89–103. doi:10.1007/BF01651330."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. Journal of Mathematical Physics 11 (1970), 790–795. doi:10.1063/1.1665211."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "F.-H. Ho. The Ding–Song–Sun inequality via a maximum principle. arXiv:2609.10528 (2026)."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "R. Juhász. Exact bounds on the energy gap of transverse-field Ising chains by mapping to random walks. Physical Review B 106 (2022), 064204. doi:10.1103/PhysRevB.106.064204. arXiv:2206.11575."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "D. G. Kelly and S. Sherman. General Griffiths’ inequalities on correlations in Ising ferromagnets. Journal of Mathematical Physics 9 (1968), 466–484. doi:10.1063/1.1664600."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "C. Manai and S. Warzel. Correlation inequalities for transversal field models with application to quantum glasses. arXiv:2608.23177 (2026)."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "S. Ott and Y. Velenik. Asymptotics of even-even correlations in the Ising model. Probability Theory and Related Fields 175 (2019), 309–340. doi:10.1007/s00440-018-0890-5. arXiv:1804.08323."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "P. Pfeuty. The one-dimensional Ising model with a transverse field. Annals of Physics 57 (1970), 79–90. doi:10.1016/0003-4916(70)90270-8."
     },
     {
-      "page": 20,
-      "text": "M. Suzuki. Relationship between d-dimensional quantal spin systems and (d + 1)-dimensional Ising systems: Equivalence, critical exponents and systematic approximants of the partition function and spin correlations. Progress of Theoretical Physics 56 (1976), 1454–1469. doi:10.1143/PTP.56.1454."
+      "page": 24,
+      "text": "M. Suzuki. Relationship between d-dimensional quantal spin systems and (d+1)-dimensional Ising systems: Equivalence, critical exponents and systematic approximants of the partition function and spin correlations. Progress of Theoretical Physics 56 (1976), 1454–1469. doi:10.1143/PTP.56.1454."
     }
   ],
   "25156159": [
     {
-      "page": 24,
-      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and φ4 4 models. Annals of Mathematics 194 (2021), 163–235. doi:10.4007/annals.2021.194.1.3. arXiv:1912.07973."
+      "page": 51,
+      "text": "X. Cao and W. Xiao. Sharp susceptibility bounds for Lee–Yang zeros. First version (2026). doi:10.20944/preprints202612.1650.v1."
     },
     {
-      "page": 24,
+      "page": 51,
+      "text": "X. Cao and W. Xiao. Which linear combinations of Lee–Yang zeros are monotone? Companion manuscript, Theorem 1.1."
+    },
+    {
+      "page": 51,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models. Annals of Mathematics 194 (2021), 163–235. doi:10.4007/annals.2021.194.1.3. arXiv:1912.07973."
+    },
+    {
+      "page": 51,
       "text": "P. Buys, A. Galanis, V. Patel and G. Regts. Lee–Yang zeros and the complexity of the ferromagnetic Ising model on bounded-degree graphs. arXiv:2006.14828 (2020)."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "F. Camia, J. Jiang and C. M. Newman. Monotonicity of Ursell functions in the Ising model. Communications in Mathematical Physics 401 (2023), 2459–2482. doi:10.1007/s00220-023-04693-x."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151 (2026)."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "J. Ding, J. Song and R. Sun. A new correlation inequality for Ising models with external fields. arXiv:2107.09243 (2021)."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Physical Review D 38 (1988), 2009–2012. doi:10.1103/PhysRevD.38.2009."
     },
     {
-      "page": 24,
-      "text": "M. E. Fisher. Yang–Lee edge singularity and φ3 field theory. Physical Review Letters 40 (1978), 1610–1613. doi:10.1103/PhysRevLett.40.1610."
+      "page": 51,
+      "text": "M. E. Fisher. Yang–Lee edge singularity and φ³ field theory. Physical Review Letters 40 (1978), 1610–1613. doi:10.1103/PhysRevLett.40.1610."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "J. Jiang and C. M. Newman. Thermodynamic limit of the first Lee–Yang zero. arXiv:2210.03602 (2022)."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "Z. Kabluchko. Lee–Yang zeroes of the Curie–Weiss ferromagnet, unitary Hermite polynomials, and the backward heat flow. arXiv:2203.05533 (2022)."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "P. J. Kortman and R. B. Griffiths. Density of zeros on the Lee–Yang circle for two Ising ferromagnets. Physical Review Letters 27 (1971), 1439–1442. doi:10.1103/PhysRevLett.27.1439."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Physical Review 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "J. L. Lebowitz and O. Penrose. Analytic and clustering properties of thermodynamic functions and distribution functions for classical lattice and continuum systems. Communications in Mathematical Physics 11 (1968), 99–124. doi:10.1007/BF01645899."
     },
     {
-      "page": 24,
-      "text": "S. Li, T. Hu and D. Wang. Plancherel–Rotach asymptotics of unitary Hermite polyno- mials and distribution of Lee–Yang zeros of Curie–Weiss model. arXiv:2612.00653 (2026). doi:10.7523/j.ucas.2026.018."
+      "page": 51,
+      "text": "S. Li, T. Hu and D. Wang. Plancherel–Rotach asymptotics of unitary Hermite polynomials and distribution of Lee–Yang zeros of Curie–Weiss model. arXiv:2612.00653 (2026). doi:10.7523/j.ucas.2026.018."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "J. Liu, A. Sinclair and P. Srivastava. Fisher zeros and correlation decay in the Ising model. In ITCS 2019, LIPIcs 124, article 55 (2019). doi:10.4230/LIPIcs.ITCS.2019.55."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "C. M. Newman. Inequalities for Ising models and field theories which obey the Lee–Yang theorem. Communications in Mathematical Physics 41 (1975), 1–9. doi:10.1007/BF01608542."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "H. Peters and G. Regts. Location of zeros for the partition function of the Ising model on bounded degree graphs. Journal of the London Mathematical Society 101 (2020), 765–785. doi:10.1112/jlms.12286."
     },
     {
-      "page": 24,
+      "page": 51,
       "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542v1 (2026)."
     }
   ],
@@ -5421,6 +5465,580 @@
     {
       "page": 11,
       "text": "W. Parry. On the β-expansions of real numbers. Acta Math. Acad. Sci. Hungar. 11 (1960), 401–416."
+    }
+  ],
+  "25458426": [
+    {
+      "page": 16,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Physical Review 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Which linear combinations of Lee–Yang zeros are monotone? Companion manuscript, Theorem 1.1."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Lee–Yang zeros on random lifts. doi:10.5281/zenodo.25270058 (2026)."
+    },
+    {
+      "page": 16,
+      "text": "Y. R. Pei. Critical and near-critical influence bounds for ferromagnetic Ising models. arXiv:2609.20866, Lemma 2.1."
+    },
+    {
+      "page": 16,
+      "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542 (2026)."
+    },
+    {
+      "page": 16,
+      "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. Journal of Mathematical Physics 11 (1970), 790–795."
+    }
+  ],
+  "25458504": [
+    {
+      "page": 7,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 7,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models. arXiv:1912.07973."
+    },
+    {
+      "page": 7,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and φ⁴ models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 7,
+      "text": "F. Camia, J. Jiang and C. M. Newman. The effect of free boundary conditions on the Ising model in high dimensions. arXiv:2011.02814. See also their erratum on monotonicity of Ursell functions, arXiv:2611.09151."
+    },
+    {
+      "page": 7,
+      "text": "T. C. Huang. A one-bubble inequality and non-Gaussian limits of the critical three-dimensional Ising model. Hexagon 2612.01421v1 (2026)."
+    },
+    {
+      "page": 7,
+      "text": "X. Li, W. Mei and A. Xia. Scaling relations for the three-dimensional Ising model. arXiv:2612.27027."
+    },
+    {
+      "page": 7,
+      "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. Journal of Mathematical Physics 11 (1970), 790–795."
+    }
+  ],
+  "25458535": [
+    {
+      "page": 11,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 11,
+      "text": "N. Gladkov. Percolation inequalities and decision trees. arXiv:2408.08457."
+    },
+    {
+      "page": 11,
+      "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. J. Math. Phys. 11 (1970), 790–795. doi:10.1063/1.1665211."
+    }
+  ],
+  "25458550": [
+    {
+      "page": 20,
+      "text": "A. B. Harris. Nature of the Griffiths singularity in dilute magnets. Phys. Rev. B 12 (1975), 203. doi:10.1103/PhysRevB.12.203."
+    },
+    {
+      "page": 20,
+      "text": "J. L. Cardy and A. J. McKane. Field theoretic approach to the study of Yang–Lee and Griffiths singularities in the randomly diluted Ising model. Nucl. Phys. B 257 (1985). doi:10.1016/0550-3213(85)90352-9."
+    },
+    {
+      "page": 20,
+      "text": "C. Laumann, A. Scardicchio and S. L. Sondhi. Griffiths–McCoy singularities, Lee–Yang zeros and the cavity method in a solvable diluted ferromagnet. arXiv:0712.3540."
+    },
+    {
+      "page": 20,
+      "text": "S. Dommers, C. Giardinà and R. van der Hofstad. Ising critical exponents on random trees and graphs. arXiv:1211.3005."
+    },
+    {
+      "page": 20,
+      "text": "X. Cao and W. Xiao. Which linear combinations of Lee–Yang zeros are monotone? Companion manuscript, Theorem 1.1."
+    },
+    {
+      "page": 20,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419."
+    }
+  ],
+  "25458574": [
+    {
+      "page": 68,
+      "text": "R. Arratia, L. Goldstein and L. Gordon. Two moments suffice for Poisson approximations. The Chen–Stein method. Ann. Probab. 17 (1989), 9–25."
+    },
+    {
+      "page": 68,
+      "text": "X. Cao and W. Xiao. Sharp susceptibility bounds and rigidity of Lee–Yang zeros. Revised manuscript."
+    },
+    {
+      "page": 68,
+      "text": "X. Cao and W. Xiao. Where is the Lee–Yang edge in a gapless ferromagnet? Companion manuscript."
+    },
+    {
+      "page": 68,
+      "text": "S. Dommers, C. Giardinà and R. van der Hofstad. Ising critical exponents on random trees and graphs. arXiv:1211.3005."
+    },
+    {
+      "page": 68,
+      "text": "S. Janson. The probability that a random multigraph is simple. arXiv:math/0609802."
+    },
+    {
+      "page": 68,
+      "text": "C. Laumann, A. Scardicchio and S. L. Sondhi. Griffiths–McCoy singularities, Lee–Yang zeros and the cavity method in a solvable diluted ferromagnet. arXiv:0712.3540."
+    },
+    {
+      "page": 68,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419."
+    }
+  ],
+  "25458801": [
+    {
+      "page": 10,
+      "text": "A. D. Logan. The equalizer conjecture for the free group of rank two. Q. J. Math. 73 (2022). arXiv:2003.05270."
+    },
+    {
+      "page": 10,
+      "text": "J. R. Stallings. Topology of finite graphs. Invent. Math. 71 (1983), 551–565."
+    },
+    {
+      "page": 10,
+      "text": "I. Mineyev. Submultiplicativity and the Hanna Neumann conjecture. Ann. of Math. 175 (2012), 393–414."
+    },
+    {
+      "page": 10,
+      "text": "A. Carvalho. The Post Correspondence Problem for free groups is undecidable. arXiv:2607.13951."
+    },
+    {
+      "page": 10,
+      "text": "J. Lei and T. Zhang. Colored Stallings graphs and counterexamples to Stallings equalizer conjecture. arXiv:2604.24502."
+    },
+    {
+      "page": 10,
+      "text": "J. P. Mutanguha. Constructing stable images."
+    },
+    {
+      "page": 10,
+      "text": "L. Bartholdi and I. Mitrofanov. The word and order problems for self-similar and automata groups. arXiv:1710.10109."
+    }
+  ],
+  "25458819": [
+    {
+      "page": 16,
+      "text": "A. Carvalho and P. V. Silva. On fixed points and equalizers of injective endomorphisms of the free group at infinity. arXiv:2604.01107."
+    },
+    {
+      "page": 16,
+      "text": "A. D. Logan. The equalizer conjecture for the free group of rank two. Q. J. Math. 73 (2022). arXiv:2003.05270."
+    },
+    {
+      "page": 16,
+      "text": "I. Mineyev. Submultiplicativity and the Hanna Neumann conjecture. Ann. of Math. 175 (2012), 393–414."
+    },
+    {
+      "page": 16,
+      "text": "J. R. Stallings. Topology of finite graphs. Invent. Math. 71 (1983), 551–565."
+    },
+    {
+      "page": 16,
+      "text": "A. Carvalho. The Post Correspondence Problem for free groups is undecidable. arXiv:2607.13951."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Undecidable equalizers of free-group embeddings with fixed images. doi:10.5281/zenodo.25422772."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Polynomial-time Post correspondence in free groups of source rank two. Including technical supplement. doi:10.5281/zenodo.25397533."
+    },
+    {
+      "page": 16,
+      "text": "R. Z. Goldstein and E. C. Turner. Monomorphisms of finitely generated free groups have finitely generated equalizers. Invent. Math. 82 (1985), 283–289."
+    },
+    {
+      "page": 16,
+      "text": "A. Jaeger and M. Lustig. Free group automorphisms with many fixed points at infinity. arXiv:0904.1533."
+    },
+    {
+      "page": 16,
+      "text": "J. P. Mutanguha. Constructing stable images."
+    },
+    {
+      "page": 16,
+      "text": "J. P. Mutanguha. Hyperbolic immersions of free groups. arXiv:1809.04761."
+    },
+    {
+      "page": 16,
+      "text": "P. V. Silva. Fixed points of endomorphisms of virtually free groups. arXiv:1203.1355."
+    },
+    {
+      "page": 16,
+      "text": "Q. Zhang and X. Zhao. Fixed point indices and fixed words at infinity of selfmaps of graphs. arXiv:2003.13940."
+    }
+  ],
+  "25458821": [
+    {
+      "page": 10,
+      "text": "U. Andrews, S. Lempp, J. S. Miller, K. M. Ng, L. San Mauro and A. Sorbi. Universal computably enumerable equivalence relations. J. Symbolic Logic 79 (2014), 60–88. doi:10.1017/jsl.2013.8."
+    },
+    {
+      "page": 10,
+      "text": "O. Bogopolski, A. Martino and E. Ventura. Orbit decidability and the conjugacy problem for some extensions of groups. arXiv:0712.3104."
+    },
+    {
+      "page": 10,
+      "text": "C. H. Bennett. Logical reversibility of computation. IBM J. Res. Develop. 17 (1973), 525–532."
+    },
+    {
+      "page": 10,
+      "text": "E. Ventura. Group-theoretic orbit decidability. Groups Complexity Cryptology 6 (2014), 133–148. doi:10.1515/gcc-2014-0012."
+    },
+    {
+      "page": 10,
+      "text": "Z. Šunić and E. Ventura. The conjugacy problem in automaton groups is not solvable. arXiv:1010.1993."
+    },
+    {
+      "page": 10,
+      "text": "M. R. Bridson and A. W. Reid. Nilpotent completions of groups, Grothendieck pairs, and four problems of Baumslag. arXiv:1211.0493."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Undecidable equalizers of free-group embeddings with fixed images. doi:10.5281/zenodo.25422772."
+    },
+    {
+      "page": 10,
+      "text": "A. Carvalho. The Post Correspondence Problem for free groups is undecidable. arXiv:2607.13951."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Undecidability in dimension three: orbits, membership and freeness of integral matrices. doi:10.5281/zenodo.25397511."
+    },
+    {
+      "page": 10,
+      "text": "J. Bochi, R. Potrie and A. Sambarino. Anosov representations and dominated splittings. arXiv:1605.01742."
+    }
+  ],
+  "25458823": [
+    {
+      "page": 9,
+      "text": "D. A. Barrington. Bounded-width polynomial-size branching programs recognize exactly those languages in NC¹. J. Comput. System Sci. 38 (1989), 150–164."
+    },
+    {
+      "page": 9,
+      "text": "L. Bartholdi, M. Figelius, M. Lohrey and A. Weiß. Groups with ALOGTIME-hard word problems and PSPACE-complete compressed word problems. arXiv:1909.13781."
+    },
+    {
+      "page": 9,
+      "text": "A. Carvalho. The Post Correspondence Problem for free groups is undecidable. arXiv:2607.13951."
+    },
+    {
+      "page": 9,
+      "text": "X. Cao and W. Xiao. Polynomial-time Post correspondence in free groups of source rank two. Technical supplement. doi:10.5281/zenodo.25397533."
+    },
+    {
+      "page": 9,
+      "text": "X. Cao and W. Xiao. The complexity of marked Post correspondence. doi:10.5281/zenodo.25397476."
+    },
+    {
+      "page": 9,
+      "text": "X. Cao and W. Xiao. Undecidable equalizers of free-group embeddings with fixed images. doi:10.5281/zenodo.25422772."
+    },
+    {
+      "page": 9,
+      "text": "L. Ciobanu and A. D. Logan. The Post Correspondence Problem and equalisers for certain free group and monoid morphisms. arXiv:2002.07574."
+    },
+    {
+      "page": 9,
+      "text": "L. Ciobanu and A. D. Logan. Variations on the Post Correspondence Problem for free groups. arXiv:2104.05772."
+    },
+    {
+      "page": 9,
+      "text": "P. C. Staecker. Remnant inequalities and doubly-twisted conjugacy in free groups. arXiv:0806.4687."
+    }
+  ],
+  "25458838": [
+    {
+      "page": 9,
+      "text": "P. Hertling and C. Spandl. Shifts with decidable language and non-computable entropy. Discrete Math. Theor. Comput. Sci."
+    },
+    {
+      "page": 9,
+      "text": "M. Hochman and T. Meyerovitch. A characterization of the entropies of multidimensional shifts of finite type. arXiv:math/0703206."
+    },
+    {
+      "page": 9,
+      "text": "K. Morita. Universality of a reversible two-counter machine. Theor. Comput. Sci. 168 (1996), 303–320. doi:10.1016/S0304-3975(96)00081-3."
+    },
+    {
+      "page": 9,
+      "text": "K. Morita. A universal reversible Turing machine that directly simulates reversible counter machines. Computer Science Journal of Moldova 32 (2024). doi:10.56415/csjm.v32.22."
+    },
+    {
+      "page": 9,
+      "text": "X. Cao and W. Xiao. The complexity of marked Post correspondence. doi:10.5281/zenodo.25397476."
+    },
+    {
+      "page": 9,
+      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+    }
+  ],
+  "25458842": [
+    {
+      "page": 9,
+      "text": "A. Carvalho and P. V. Silva. On fixed points and equalizers of injective endomorphisms of the free group at infinity. arXiv:2604.01107."
+    },
+    {
+      "page": 9,
+      "text": "J. Lei and T. Zhang. Colored Stallings graphs and counterexamples to Stallings equalizer conjecture. arXiv:2604.24502."
+    },
+    {
+      "page": 9,
+      "text": "X. Cao and W. Xiao. Quadratic ranks of equalizers of free-group embeddings. doi:10.5281/zenodo.25422682."
+    },
+    {
+      "page": 9,
+      "text": "R. Z. Goldstein and E. C. Turner. Monomorphisms of finitely generated free groups have finitely generated equalizers. Invent. Math. 82 (1985), 283–289."
+    },
+    {
+      "page": 9,
+      "text": "N. J. Fine and H. S. Wilf. Uniqueness theorems for periodic functions. Proc. Amer. Math. Soc. 16 (1965), 109–114."
+    },
+    {
+      "page": 9,
+      "text": "J. R. Stallings. Topology of finite graphs. Invent. Math. 71 (1983), 551–565."
+    }
+  ],
+  "25458840": [
+    {
+      "page": 8,
+      "text": "Y. Antolín and A. Jaikin-Zapirain. The Hanna Neumann conjecture for surface groups. Compos. Math. doi:10.1112/S0010437X22007709."
+    },
+    {
+      "page": 8,
+      "text": "A. Karrass, A. Pietrowski and D. Solitar. Finite and infinite cyclic extensions of free groups. J. Austral. Math. Soc. 16 (1973)."
+    },
+    {
+      "page": 8,
+      "text": "G. Levitt and J.-L. Nicolas. On the maximum order of torsion elements in GL(n, ℤ) and Aut(Fₙ). J. Algebra."
+    },
+    {
+      "page": 8,
+      "text": "J.-L. Nicolas. Ordre maximal d’un élément du groupe des permutations et highly composite numbers. Bull. Soc. Math. France 97 (1969)."
+    },
+    {
+      "page": 8,
+      "text": "J. P. Mutanguha. Constructing stable images."
+    },
+    {
+      "page": 8,
+      "text": "J.-P. Serre. Trees. Springer, 1980."
+    },
+    {
+      "page": 8,
+      "text": "M. Takahasi. Note on chain conditions in free groups. doi:10.18910/5052."
+    },
+    {
+      "page": 8,
+      "text": "I. Mineyev. Submultiplicativity and the Hanna Neumann conjecture. Ann. of Math. 175 (2012), 393–414."
+    }
+  ],
+  "25458861": [
+    {
+      "page": 7,
+      "text": "X. Cao and W. Xiao. A sharp logarithmic threshold for injective Post correspondence: the cost of approaching the threshold. Version 2. doi:10.5281/zenodo.25456098."
+    },
+    {
+      "page": 7,
+      "text": "J. Engelfriet and G. Rozenberg. Equality languages and fixed point languages. Information and Control (1979). doi:10.1016/S0019-9958(79)90082-2."
+    },
+    {
+      "page": 7,
+      "text": "R. Gilman. A shrinking lemma for indexed languages. arXiv:math/9509205."
+    },
+    {
+      "page": 7,
+      "text": "R. Z. Goldstein and E. C. Turner. Fixed subgroups of homomorphisms of free groups. Bull. London Math. Soc. 18 (1986), 468–470."
+    },
+    {
+      "page": 7,
+      "text": "R. J. Parikh. On context-free languages. J. ACM 13 (1966), 570–581."
+    },
+    {
+      "page": 7,
+      "text": "A. D. Logan. The equalizer conjecture for the free group of rank two. Q. J. Math. 73 (2022). arXiv:2003.05270."
+    }
+  ],
+  "25458863": [
+    {
+      "page": 9,
+      "text": "C. Bandt and A. Kravchenko. Differentiability of fractal curves. arXiv:1010.0881."
+    },
+    {
+      "page": 9,
+      "text": "A. Block Gorman and C. Schulz. Fractal dimensions of k-automatic sets. arXiv:2205.02915."
+    },
+    {
+      "page": 9,
+      "text": "D.-J. Feng and A. Käenmäki. Self-affine sets in analytic curves and algebraic surfaces. arXiv:1612.07136."
+    },
+    {
+      "page": 9,
+      "text": "E. Hrushovski, J. Ouaknine, A. Pouly and J. Worrell. Polynomial invariants for affine programs. LICS, 2018. arXiv:1802.01810."
+    },
+    {
+      "page": 9,
+      "text": "R. D. Mauldin and S. C. Williams. Hausdorff dimension in graph directed constructions. Trans. Amer. Math. Soc. 309 (1988), 811–829."
+    }
+  ],
+  "25459127": [
+    {
+      "page": 16,
+      "text": "A. Dembo and A. Montanari. Ising models on locally tree-like graphs. Ann. Appl. Probab. 20 (2010), 565–592. arXiv:0804.4726."
+    },
+    {
+      "page": 16,
+      "text": "S. Dommers, C. Giardinà and R. van der Hofstad. Ising critical exponents on random trees and graphs. arXiv:1211.3005."
+    },
+    {
+      "page": 16,
+      "text": "C. Giardinà, C. Giberti, R. van der Hofstad and M. L. Prioriello. Quenched central limit theorems for the Ising model on random graphs. arXiv:1412.5081."
+    },
+    {
+      "page": 16,
+      "text": "M. Krasnytska, B. Berche, Yu. Holovatch and R. Kenna. Partition function zeros for the Ising model on complete graphs and on annealed scale-free networks. arXiv:1510.00534."
+    },
+    {
+      "page": 16,
+      "text": "X. Cao and W. Xiao. Which linear combinations of Lee–Yang zeros are monotone? Version 2.0 (2026), Theorem 1.1. doi:10.5281/zenodo.25458369."
+    },
+    {
+      "page": 16,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 16,
+      "text": "S. Janson. The probability that a random multigraph is simple. arXiv:math/0609802."
+    }
+  ],
+  "25459231": [
+    {
+      "page": 17,
+      "text": "A. Dembo and A. Montanari. Ising models on locally tree-like graphs. Ann. Appl. Probab. 20 (2010), 565–592. arXiv:0804.4726."
+    },
+    {
+      "page": 17,
+      "text": "S. Dommers, C. Giardinà and R. van der Hofstad. Ising critical exponents on random trees and graphs. arXiv:1211.3005."
+    },
+    {
+      "page": 17,
+      "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. J. Math. Phys. 11 (1970), 790–795."
+    },
+    {
+      "page": 17,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 17,
+      "text": "X. Cao and W. Xiao. One hub, many Lee–Yang zeros. Version 1.0 (2026), Theorem 4 and Section 7. doi:10.5281/zenodo.25459127."
+    }
+  ],
+  "25459233": [
+    {
+      "page": 20,
+      "text": "M. Abért, P. Csikvári and T. Hubai. Matching measure, Benjamini–Schramm convergence and the monomer–dimer free energy. Manuscript."
+    },
+    {
+      "page": 20,
+      "text": "I. Chio, C. He, A. L. Ji and R. K. W. Roeder. Limiting measure of Lee–Yang zeros for the Cayley tree. arXiv:1806.00403."
+    },
+    {
+      "page": 20,
+      "text": "M. Wiesmann. Lee–Yang phenomena in edge-coloured graph counting. arXiv:2601.02525."
+    },
+    {
+      "page": 20,
+      "text": "R. Mori and T. Tanaka. New generalizations of the Bethe approximation via asymptotic expansion. arXiv:1210.2592."
+    },
+    {
+      "page": 20,
+      "text": "X. Cao and W. Xiao. Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge. doi:10.5281/zenodo.25270058."
+    },
+    {
+      "page": 20,
+      "text": "H. Zhu, L. Chen and M. Hayashi. Additivity and non-additivity of multipartite entanglement measures. arXiv:1002.2511."
+    }
+  ],
+  "25459235": [
+    {
+      "page": 10,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 10,
+      "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542v1."
+    },
+    {
+      "page": 10,
+      "text": "J. Ding, J. Song and R. Sun. A new correlation inequality for Ising models with external fields. arXiv:2107.09243."
+    }
+  ],
+  "25459237": [
+    {
+      "page": 11,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 11,
+      "text": "J. Jiang and C. M. Newman. Thermodynamic limit of the first Lee–Yang zero. arXiv:2210.03602."
+    },
+    {
+      "page": 11,
+      "text": "F. Camia, J. Jiang and C. M. Newman. The effect of free boundary conditions on the Ising model in high dimensions. arXiv:2011.02814."
+    },
+    {
+      "page": 11,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and φ⁴₄ models. arXiv:1912.07973."
+    },
+    {
+      "page": 11,
+      "text": "N. Borgnia, J.-H. Chung and J. Shapiro. Comparing the Lee–Yang gap with the mass gap in the sub-critical planar Ising model. arXiv:2609.25348. See also the author version, v7, Lemma 4.1."
+    },
+    {
+      "page": 11,
+      "text": "T. C. Huang. A one-bubble inequality and non-Gaussian limits of the critical three-dimensional Ising model. Hexagon 2612.01421v1, Theorem 4.2."
+    },
+    {
+      "page": 11,
+      "text": "X. Cao and W. Xiao. Which linear combinations of Lee–Yang zeros are monotone? Version 2.0 (2026), Theorem 1.1. doi:10.5281/zenodo.25458369."
+    },
+    {
+      "page": 11,
+      "text": "X. Cao and W. Xiao. Sharp susceptibility bounds for Lee–Yang zeros. doi:10.5281/zenodo.25156159."
+    },
+    {
+      "page": 11,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and φ⁴ models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 11,
+      "text": "R. Panis. Mass scaling of the near-critical Ising model in dimensions d ≥ 4. arXiv:2608.24868."
+    },
+    {
+      "page": 11,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 11,
+      "text": "X. Zhang and Z. Cui. Convergence of the normalized Lee–Yang edge in the planar Ising model. Public submission PC-90110, December 2026, Section 2."
+    },
+    {
+      "page": 11,
+      "text": "M. Aizenman and R. Graham. On the renormalized coupling constant and the susceptibility in φ⁴₄ field theory and the Ising model in four dimensions. doi:10.1016/0550-3213(83)90053-6."
+    },
+    {
+      "page": 11,
+      "text": "R. Fernández, J. Fröhlich and A. D. Sokal. Random Walks, Critical Phenomena, and Triviality in Quantum Field Theory. Springer, 1992."
     }
   ]
 }

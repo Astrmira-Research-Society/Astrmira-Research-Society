@@ -1,0 +1,77 @@
+[
+  {
+    "id": "computing-all-fixed-ends-of-one-injection",
+    "title": "Computing all fixed ends of one injection",
+    "statement": "For an injective free-group endomorphism one can compute the fixed subgroup and a finite list of regular fixed-end orbits. Together with the subgroup limit set they describe all fixed ends.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "One injection",
+    "groupZh": "单个单射的不动端",
+    "groupHant": "單個單射的不動端"
+  },
+  {
+    "id": "attraction-and-repulsion",
+    "title": "Attraction and repulsion",
+    "statement": "An effective exit test distinguishes attracting and repelling regular orbits. Repelling ends are recovered by passing to the stable boundary and computing the reverse list.",
+    "page": 5,
+    "source": "§3, pp. 5–7"
+  },
+  {
+    "id": "fixed-ends-in-a-prescribed-cylinder",
+    "title": "Fixed ends in a prescribed cylinder",
+    "statement": "The orbit description decides whether a fixed end begins with a given reduced prefix. If the source, fixed subgroup and stable image have ranks n, r and s, the attracting and repelling orbit counts are bounded separately by 2(n − r) and 2(s − r).",
+    "page": 7,
+    "source": "§3, bounds and cylinder test"
+  },
+  {
+    "id": "detecting-periodic-tails",
+    "title": "Detecting periodic tails",
+    "statement": "A finite pullback calculation determines which regular fixed-end representatives are ultimately periodic. An isolated irrational end obstructs recognition by an ω-regular language.",
+    "page": 8,
+    "source": "§4"
+  },
+  {
+    "id": "agreement-at-infinity-with-trivial-finite-equalizer",
+    "title": "Agreement at infinity with trivial finite equalizer",
+    "statement": "For two injective endomorphisms of a fixed free group, nonemptiness of the boundary equalizer and existence of a regular point are Π⁰₁-complete, even with the empty basis supplied for the ordinary equalizer and at most one common end.",
+    "page": 1,
+    "source": "Theorem 2",
+    "group": "Two embeddings",
+    "groupZh": "两个嵌入的判定障碍",
+    "groupHant": "兩個嵌入的判定障礙"
+  },
+  {
+    "id": "one-varying-positive-codeword",
+    "title": "One varying positive codeword",
+    "statement": "The hard instances have positive bifix image lists, with only one word of the second list varying. The unique common end, when present, is irrational.",
+    "page": 1,
+    "source": "Theorem 2 and §2"
+  },
+  {
+    "id": "recovering-ends-lost-by-subgroup-intersection",
+    "title": "Recovering ends lost by subgroup intersection",
+    "statement": "The procedure recovers exceptional orbits of isolated ends lying in every iterated image boundary but outside the limit set of the stable subgroup.",
+    "page": 10,
+    "source": "§5, pp. 10–11",
+    "group": "Surviving ends",
+    "groupZh": "拉回中的孤立端",
+    "groupHant": "拉回中的孤立端"
+  },
+  {
+    "id": "computing-the-boundary-equalizer-in-rank-two",
+    "title": "Computing the boundary equalizer in rank two",
+    "statement": "For a rank-two source one can compute a basis of the ordinary equalizer and representatives of the regular boundary orbits by following the pullbacks of ends.",
+    "page": 2,
+    "source": "Theorem 3 and §6",
+    "group": "Rank two",
+    "groupZh": "秩二的算法与锐界",
+    "groupHant": "秩二的演算法與銳界"
+  },
+  {
+    "id": "four-regular-orbits-are-optimal",
+    "title": "Four regular orbits are optimal",
+    "statement": "At most four regular orbits occur in source rank two, even for a finite family of maps. The upper bound is attained.",
+    "page": 13,
+    "source": "§7 and Theorem 3"
+  }
+]

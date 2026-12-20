@@ -1,58 +1,100 @@
 [
   {
+    "id": "monotonicity-of-every-initial-sum",
+    "title": "Monotonicity of every initial sum",
+    "statement": "Along any fixed nonzero nonnegative field direction, increasing ferromagnetic bonds cannot increase the sum of the first k positive Lee–Yang zeros, counted with multiplicity. Outward motion of the second zero costs at least as much inward motion of the first.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "when-a-sum-stays-constant",
+    "title": "When a sum stays constant",
+    "statement": "For connected positive support, scaling all bonds makes the initial sum strictly decrease unless every kλᵢ/L is integral, where L is the sum of the field rates λᵢ. In the exceptional case the sum is identically πk²/(2L).",
+    "page": 2,
+    "source": "Theorem 1.1, equality case"
+  },
+  {
+    "id": "the-entire-cone-of-zero-velocities",
+    "title": "The entire cone of zero velocities",
+    "statement": "For uniform fields on connected simple 32-regular graphs, the closure of positive rescalings of the first K velocities consists of all vectors with nonpositive initial sums. Connectivity at least 16, singleton minimum cuts and arbitrarily large coupling suffice.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "all-universal-linear-statistics",
+    "title": "All universal linear statistics",
+    "statement": "A linear combination of the first K zeros is nonincreasing under every ferromagnetic bond increase exactly when its coefficients are nonnegative and nonincreasing. Necessity already follows from common couplings at degree 32.",
+    "page": 2,
+    "source": "Corollary 1.3"
+  },
+  {
+    "id": "comparison-on-the-phase-torus",
+    "title": "Comparison on the phase torus",
+    "statement": "For real h ≥ |k| coordinatewise, the modulus of the partition function at k + iφ divided by its value at k is at most the corresponding ratio at h, for every real phase vector φ.",
+    "page": 2,
+    "source": "Lemma 2.1"
+  },
+  {
     "id": "prescribing-motion-beyond-the-first-zero",
     "title": "Prescribing motion beyond the first zero",
     "statement": "At finitely many distinct positive couplings, the displacements of zeros two through L and their derivatives through order r can realise any prescribed signs. Simple regular graphs of logarithmic degree suffice under any fixed connectivity requirement.",
-    "page": 2,
-    "source": "Theorem 1.1"
+    "page": 6,
+    "source": "Theorem 3.1"
   },
   {
     "id": "repeated-crossings-and-reversals",
     "title": "Repeated crossings and reversals",
     "statement": "Alternating prescribed signs forces arbitrarily many strict local extrema and crossings for the second zero in a single sweep. Every minimum edge cut in the construction isolates one vertex.",
-    "page": 2,
-    "source": "Theorem 1.1"
+    "page": 6,
+    "source": "Theorem 3.1 and §8"
   },
   {
     "id": "approximating-entire-trajectories-at-fixed-degree",
     "title": "Approximating entire trajectories at fixed degree",
     "statement": "On translated low-temperature intervals, scaled target trajectories can be approximated together with derivatives through order r at any fixed even degree d ≥ max(32, 4h + 8), with vertex connectivity at least h.",
-    "page": 2,
-    "source": "Theorem 1.2"
+    "page": 7,
+    "source": "Theorem 3.2"
   },
   {
     "id": "a-small-graph-with-a-reversing-second-zero",
     "title": "A small graph with a reversing second zero",
     "statement": "Joining two twelve-vertex cliques by two matching edges and adding a leaf gives a unique minimum cut. The second zero crosses 3π/50 at least twice and has at least two strict local extrema.",
-    "page": 3,
-    "source": "Proposition 2.1"
+    "page": 8,
+    "source": "Proposition 4.1"
+  },
+  {
+    "id": "expansion-of-the-regular-block-chain",
+    "title": "Expansion of the regular block chain",
+    "statement": "The chain has vertex connectivity at least d/2 and only singleton minimum edge cuts. A uniform comparison controls the contribution from minority spins as the degree, number of blocks and coupling widths vary.",
+    "page": 9,
+    "source": "Lemmas 5.1–5.2"
   },
   {
     "id": "real-targets-beyond-sign-patterns",
     "title": "Real targets beyond sign patterns",
     "statement": "At finitely many prescribed couplings, scaled displacements of zeros two through L and their first r derivatives can converge to arbitrary real arrays. The positive scales vanish and can be chosen independently of the target values.",
-    "page": 7,
-    "source": "Theorem 4.1"
+    "page": 13,
+    "source": "Theorem 7.1"
   },
   {
     "id": "local-interpolation-of-displacement-data",
     "title": "Local interpolation of displacement data",
     "statement": "At finitely many offsets an open neighbourhood of the zero array of displacements and derivatives is attainable in the limit. This holds both on translated intervals at fixed degree and in a rescaled neighbourhood of any fixed positive coupling.",
-    "page": 11,
-    "source": "Theorem 5.2"
+    "page": 17,
+    "source": "Theorem 8.2"
   },
   {
     "id": "the-sharp-region-of-relative-displacements",
     "title": "The sharp region of relative displacements",
     "statement": "As the first displacement tends to zero, the limiting higher-to-first ratios fill the region K_L defined in the paper. Unequal positive bonds obey the upper inclusion and fixed-degree equal-bond graphs attain every limit point.",
-    "page": 13,
-    "source": "Theorem 6.1"
+    "page": 19,
+    "source": "Theorem 9.1"
   },
   {
     "id": "the-joint-range-for-zeros-two-and-three",
     "title": "The joint range for zeros two and three",
     "statement": "As the first displacement tends to zero, the limits a = D₂/D₁ and b = D₃/D₁ fill exactly the region −1 ≤ a ≤ 3 and a² − a − 1 ≤ b ≤ a + 2.",
-    "page": 13,
-    "source": "Corollary 6.2"
+    "page": 19,
+    "source": "Corollary 9.2"
   }
 ]

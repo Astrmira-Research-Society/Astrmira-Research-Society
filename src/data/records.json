@@ -1,5 +1,1686 @@
 [
   {
+    "id": "25269660",
+    "date": "2026-12-21",
+    "original": "Which linear combinations of Lee–Yang zeros are monotone?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458369",
+    "family": "10.5281/zenodo.25269659",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458369",
+    "license": "cc-by-4.0",
+    "abstract": "The second Lee–Yang zero of a ferromagnet can reverse direction arbitrarily many times as the common coupling increases. Whenever it moves outwards, the first zero must move inwards by at least as much. We characterize all linear constraints of this kind. Write t₁, t₂, … for the positive zeros in a fixed nonzero, nonnegative field direction, in increasing order and with multiplicities. A finite weighted sum of the first K zeros is nonincreasing under every increase of ferromagnetic couplings on every finite graph if and only if the weights satisfy a₁ ≥ a₂ ≥ … ≥ a_K ≥ 0. Necessity already holds for a uniform field and a common coupling on simple 32-regular graphs. We also determine when a sum of the first k zeros stays constant and construct regular graphs on which prescribed higher zeros follow prescribed smooth trajectories up to a common small amplitude on a translated low-temperature interval.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "ferromagnetism",
+      "regular graphs",
+      "low-temperature expansion",
+      "zero trajectories",
+      "monotonicity",
+      "majorization"
+    ],
+    "versions": [
+      {
+        "title": "Which linear combinations of Lee–Yang zeros are monotone?",
+        "doi": "10.5281/zenodo.25458369",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25458369"
+      },
+      {
+        "title": "Programmable motion of Lee–Yang zeros beyond the first",
+        "doi": "10.5281/zenodo.25269660",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25269660"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "monotone-lee-yang-statistics-source.zip",
+        "url": "https://zenodo.org/records/25458369/files/monotone-lee-yang-statistics-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s00220-004-1169-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00220-023-04693-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10955-023-03066-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.24810657"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01211762"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1063/1.525638"
+      }
+    ],
+    "pages": 21,
+    "html": true
+  },
+  {
+    "id": "25156159",
+    "date": "2026-12-21",
+    "original": "Sharp susceptibility bounds and rigidity of Lee–Yang zeros",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458427",
+    "family": "10.5281/zenodo.25156158",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458427",
+    "license": "cc-by-4.0",
+    "abstract": "How much of the low spectrum of a finite Ising ferromagnet is determined by making its first Lee–Yang zero as early as possible? Under a fixed upper bound on the zero-field susceptibility of each site, we prove that the Curie–Weiss model gives the sharp first finite-size correction over all graphs. Every sequence attaining this correction has the same Airy limits at every fixed rank, and the normalized site responses of each such zero converge in mean square to a uniform profile. Under a bound on a fixed spatial moment of order 1 ≤ p ≤ 4, optimal first zeros instead force rⱼ/r₁ → 2j − 1. We determine the leading constant throughout this range and the exact infimum for a mean constraint at all sufficiently large sizes. For every finite p ≥ 1 we determine the order of the smallest possible jth zero uniformly in j, using a fractional spectral moment bound for inhomogeneous systems.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "Magnetic susceptibility",
+      "Curie–Weiss model",
+      "Finite-size scaling",
+      "Random-cluster model",
+      "Airy zeros",
+      "spectral rigidity"
+    ],
+    "versions": [
+      {
+        "title": "Sharp susceptibility bounds and rigidity of Lee–Yang zeros",
+        "doi": "10.5281/zenodo.25458427",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25458427"
+      },
+      {
+        "title": "Sharp susceptibility bounds for Lee–Yang zeros",
+        "doi": "10.5281/zenodo.25156159",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156159"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1650.v1"
+    ],
+    "resources": [
+      {
+        "name": "susceptibility-and-rigidity-source.zip",
+        "url": "https://zenodo.org/records/25458427/files/susceptibility-and-rigidity-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/cpa.20155"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4007/annals.2021.194.1.3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00220-023-04693-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevD.38.2009"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevLett.40.1610"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevLett.27.1439"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01645899"
+      },
+      {
+        "kind": "cites",
+        "id": "10.7523/j.ucas.2026.018"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ITCS.2019.55"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01608542"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1112/jlms.12286"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458369"
+      }
+    ],
+    "pages": 51,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458426",
+    "date": "2026-12-21",
+    "original": "Almost linearly many Lee–Yang zeros below the bulk edge of a random lift",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458426",
+    "family": "10.5281/zenodo.25458425",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458426",
+    "license": "cc-by-4.0",
+    "abstract": "A random lift of K₄ with a vanishing fraction of planted triangles has a sharp transition in the location of its first Lee–Yang zero. Beyond the transition, the limiting density misses more than m^(1−ε) zeros for each ε > 0 on m sheets. We determine the transition, the density edge and the count below it by comparing a typical neighbourhood with an exceptional one.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "random lifts",
+      "random regular graphs",
+      "spectral edge",
+      "planted triangles"
+    ],
+    "versions": [
+      {
+        "title": "Almost linearly many Lee–Yang zeros below the bulk edge of a random lift",
+        "doi": "10.5281/zenodo.25458426",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458426"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "zeros-below-the-bulk-edge-source.zip",
+        "url": "https://zenodo.org/records/25458426/files/zeros-below-the-bulk-edge-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25270058"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458369"
+      }
+    ],
+    "pages": 16,
+    "html": true
+  },
+  {
+    "id": "25458504",
+    "date": "2026-12-21",
+    "original": "A logarithmic enhancement of the wired one-arm probability in four-dimensional FK-Ising",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458504",
+    "family": "10.5281/zenodo.25458503",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458504",
+    "license": "cc-by-4.0",
+    "abstract": "Let πʷ(L) be the probability that the origin is connected to the boundary of a box of radius L in the critical nearest-neighbour FK-Ising model on ℤ⁴ with wired boundary conditions. We prove that Lπʷ(L) diverges at least as a positive power of log L. More precisely, for some ε > 0 it lies between c(log L)^ε and C(log L)^(3/2−ε). The lower bound follows from a fourth-cumulant estimate at a susceptibility scale chosen to match the box. The upper bound uses a finite-graph one-bubble inequality and a variational separator. Averaging translates of a field supported on a boundary patch lets us control the cost of the separator by a bulk magnetization estimate.",
+    "keywords": [
+      "FK-Ising model",
+      "random-cluster model",
+      "one-arm probability",
+      "critical phenomena",
+      "upper critical dimension",
+      "logarithmic corrections"
+    ],
+    "versions": [
+      {
+        "title": "A logarithmic enhancement of the wired one-arm probability in four-dimensional FK-Ising",
+        "doi": "10.5281/zenodo.25458504",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458504"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "wired-one-arm-in-four-dimensions-source.zip",
+        "url": "https://zenodo.org/records/25458504/files/wired-one-arm-in-four-dimensions-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25156188",
+    "date": "2026-12-21",
+    "original": "Minimizers and stability of the transverse-field Ising gap",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458430",
+    "family": "10.5281/zenodo.25156187",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458430",
+    "license": "cc-by-4.0",
+    "abstract": "Fix a finite graph, an upper bound on the magnitude of each Ising interaction and a positive lower bound on the magnitude of each transverse field. Allow arbitrary bond signs and real longitudinal fields. We determine all Hamiltonians that minimize the gap between the two lowest energies, counted with multiplicity. On a connected reference graph every minimizer saturates all magnitude bounds, has zero longitudinal field and has bond signs that can be made positive by sitewise spin flips. For a fixed reference, the excess gap near the minimum is comparable to the total slack in the magnitudes plus the squared norm of the longitudinal field. In particular the longitudinal Hessian at the ferromagnet is positive definite. The proof uses ordered products in imaginary time to detect a strict loss that persists in the spectral limit.",
+    "keywords": [
+      "Transverse-field Ising model",
+      "Spectral gap",
+      "Ferromagnetism",
+      "Quantum spin systems",
+      "Correlation inequalities",
+      "Transfer matrices",
+      "longitudinal fields",
+      "stability of minimizers"
+    ],
+    "versions": [
+      {
+        "title": "Minimizers and stability of the transverse-field Ising gap",
+        "doi": "10.5281/zenodo.25458430",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25458430"
+      },
+      {
+        "title": "Ferromagnets minimize the transverse-field Ising gap",
+        "doi": "10.5281/zenodo.25156188",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25156188"
+      }
+    ],
+    "also": [
+      "10.20944/preprints202612.1660.v1"
+    ],
+    "resources": [
+      {
+        "name": "minimizers-of-the-ising-gap-source.zip",
+        "url": "https://zenodo.org/records/25458430/files/minimizers-of-the-ising-gap-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01205659"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.laa.2003.05.002"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10955-009-9788-z"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevB.51.6411"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01651330"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1063/1.1665211"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevB.106.064204"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1063/1.1664600"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00440-018-0890-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0003-4916(70)90270-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1143/PTP.56.1454"
+      }
+    ],
+    "pages": 24,
+    "html": true
+  },
+  {
+    "id": "25458535",
+    "date": "2026-12-21",
+    "original": "How large can three-point connectivity be in FK-Ising?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458535",
+    "family": "10.5281/zenodo.25458534",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458535",
+    "license": "cc-by-4.0",
+    "abstract": "Fix the three pair connection probabilities a, b, c of three vertices in a finite FK-Ising network. We determine the exact supremum of the probability T that all three belong to the same cluster. The upper surface has a representation in terms of a single Gaussian variable. In the interior of the feasible region every finite network lies strictly below it, yet finite networks can approach it while keeping all three pair probabilities fixed exactly. We also prove the sharp inequality T² ≤ (8/π)abc. The constant remains optimal on simple cubic graphs with a common bond parameter allowed to vary between graphs.",
+    "keywords": [
+      "FK-Ising model",
+      "random-cluster model",
+      "three-point connectivity",
+      "correlation inequalities",
+      "extremal probabilities",
+      "cubic graphs"
+    ],
+    "versions": [
+      {
+        "title": "How large can three-point connectivity be in FK-Ising?",
+        "doi": "10.5281/zenodo.25458535",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458535"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "sharp-three-point-connectivity-source.zip",
+        "url": "https://zenodo.org/records/25458535/files/sharp-three-point-connectivity-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1063/1.1665211"
+      }
+    ],
+    "pages": 11,
+    "html": true
+  },
+  {
+    "id": "25458550",
+    "date": "2026-12-21",
+    "original": "Where is the Lee–Yang edge in a gapless ferromagnet?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458550",
+    "family": "10.5281/zenodo.25458549",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458550",
+    "license": "cc-by-4.0",
+    "abstract": "The limiting Lee–Yang measure of a diluted ferromagnet can charge every neighbourhood of zero while its leading critical scaling limit has a gap. We locate the onset of the collective spectrum for bounded-degree graphs with a branching tree limit, approached from the high-temperature side of the Curie point. We determine the logarithmic cost of zeros below the onset and prove an integrated 3/2-power law above it down to exponentially small distances on the rescaled axis. The location requires a correction beyond the leading cubic equation. Two degree laws with identical first five moments already put the uncorrected edge on opposite sides of the transition. The cumulative mass there is algebraically small in one model and exponentially small in the other.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Griffiths singularities",
+      "diluted ferromagnets",
+      "Ising model",
+      "critical scaling",
+      "branching processes"
+    ],
+    "versions": [
+      {
+        "title": "Where is the Lee–Yang edge in a gapless ferromagnet?",
+        "doi": "10.5281/zenodo.25458550",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458550"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "a-gapless-lee-yang-edge-source.zip",
+        "url": "https://zenodo.org/records/25458550/files/a-gapless-lee-yang-edge-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevB.12.203"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0550-3213(85)90352-9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458369"
+      }
+    ],
+    "pages": 20,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458574",
+    "date": "2026-12-21",
+    "original": "Which zero comes first? Poisson precursors in a diluted Ising ferromagnet",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458574",
+    "family": "10.5281/zenodo.25458573",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458574",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the probability that the first Lee–Yang zero in a single diluted random regular graph comes from a rare region before the collective spectrum begins. Retain edges independently with probability p on a uniform simple (d + 1)-regular graph on M vertices, with 1 < dp < d. As the Curie point is approached from the high-temperature side, we identify the intensity of the early zeros with the thermodynamic cumulative zero count per site multiplied by M. In the crossover window, a Poisson number of early zeros is followed with high probability by an empty interval and then by a narrow interval containing a diverging number of zeros. The site responses distinguish the two populations even when their rescaled heights approach the same limit.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Griffiths singularities",
+      "Poisson approximation",
+      "diluted Ising model",
+      "random regular graphs",
+      "rare regions"
+    ],
+    "versions": [
+      {
+        "title": "Which zero comes first? Poisson precursors in a diluted Ising ferromagnet",
+        "doi": "10.5281/zenodo.25458574",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458574"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "poisson-precursors-source.zip",
+        "url": "https://zenodo.org/records/25458574/files/poisson-precursors-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458427"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458550"
+      }
+    ],
+    "pages": 68,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458801",
+    "date": "2026-12-21",
+    "original": "Undecidable Membership in Stable Domains of Free-Group Embeddings",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458801",
+    "family": "10.5281/zenodo.25458800",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458801",
+    "license": "cc-by-4.0",
+    "abstract": "Two embeddings of free groups with index-two images can have a stable domain of infinite rank. The smallest source rank for this phenomenon is three. At a larger fixed rank we construct one such pair for which membership in the stable domain is undecidable, even on conjugates of a basis letter whose squares all belong to the domain. Testing whether a cyclic subgroup meets the same domain nontrivially is complete at the second existential level of the arithmetical hierarchy. When the successive domains have bounded rank, we compute their entire sequence of intersections with any given cyclic subgroup, without knowing a rank bound.",
+    "keywords": [
+      "Free groups",
+      "Stable domains",
+      "Subgroup membership problem",
+      "Undecidability",
+      "Arithmetical hierarchy",
+      "Cyclic subgroups"
+    ],
+    "versions": [
+      {
+        "title": "Undecidable Membership in Stable Domains of Free-Group Embeddings",
+        "doi": "10.5281/zenodo.25458801",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458801"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stable-domains-source.zip",
+        "url": "https://zenodo.org/records/25458801/files/stable-domains-source.zip"
+      },
+      {
+        "name": "stable-domains-checks.zip",
+        "url": "https://zenodo.org/records/25458801/files/stable-domains-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25458819",
+    "date": "2026-12-21",
+    "original": "Fixed Points and Equalizers at Infinity in Free Groups",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458819",
+    "family": "10.5281/zenodo.25458818",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458819",
+    "license": "cc-by-4.0",
+    "abstract": "Suppose two embeddings of free groups agree on no nonidentity element. Do they agree on an infinite reduced word? Even with at most one such word, this problem is Π⁰₁-complete. We give algorithms on either side of this obstruction. For a single injective endomorphism we compute the fixed subgroup and all orbits of regular fixed ends. For a pair with source of rank two we compute the analogous description of the boundary equalizer. There are at most four regular orbits in rank two, and four occur. A key step is to recover the isolated ends that survive every finite pullback but disappear from the limit subgroup.",
+    "keywords": [
+      "Free groups",
+      "Boundary equalizers",
+      "Fixed subgroups",
+      "Infinite reduced words",
+      "Injective endomorphisms",
+      "Decidability"
+    ],
+    "versions": [
+      {
+        "title": "Fixed Points and Equalizers at Infinity in Free Groups",
+        "doi": "10.5281/zenodo.25458819",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458819"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ends-of-free-groups-source.zip",
+        "url": "https://zenodo.org/records/25458819/files/ends-of-free-groups-source.zip"
+      },
+      {
+        "name": "ends-of-free-groups-checks.zip",
+        "url": "https://zenodo.org/records/25458819/files/ends-of-free-groups-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422772"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397533"
+      }
+    ],
+    "pages": 16,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458821",
+    "date": "2026-12-21",
+    "original": "Decidable Word Orbits and Universal Conjugacy Orbits",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458821",
+    "family": "10.5281/zenodo.25458820",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458821",
+    "license": "cc-by-4.0",
+    "abstract": "A finitely generated free subgroup of Aut(F₃) has decidable orbits on words but a universal computably enumerable orbit relation on conjugacy classes. The latter assertion already holds on primitive elements tzᵐ with t, z fixed. We can put the group at any prescribed depth of the Andreadakis filtration. The same pair of free-group embeddings yields a strongly irreducible projective Anosov subgroup of SL₄(ℤ). Acting on integral two-by-two matrices, it has decidable orbits on the null cone and universal orbits on the determinant-one locus. In both constructions a single orbit has complete membership problem and trivial stabilizer.",
+    "keywords": [
+      "Free groups",
+      "Orbit decidability",
+      "Conjugacy classes",
+      "Computably enumerable equivalence relations",
+      "Andreadakis filtration",
+      "Anosov subgroups"
+    ],
+    "versions": [
+      {
+        "title": "Decidable Word Orbits and Universal Conjugacy Orbits",
+        "doi": "10.5281/zenodo.25458821",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458821"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "word-and-conjugacy-orbits-source.zip",
+        "url": "https://zenodo.org/records/25458821/files/word-and-conjugacy-orbits-source.zip"
+      },
+      {
+        "name": "word-and-conjugacy-orbits-checks.zip",
+        "url": "https://zenodo.org/records/25458821/files/word-and-conjugacy-orbits-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1017/jsl.2013.8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1515/gcc-2014-0012"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422772"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397511"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25458823",
+    "date": "2026-12-21",
+    "original": "Five States and One Twist in Doubly Twisted Conjugacy",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458823",
+    "family": "10.5281/zenodo.25458822",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458823",
+    "license": "cc-by-4.0",
+    "abstract": "Given two immersions of roses U, V, the equation U(x)c = dV(x) is decidable in polynomial time. Requiring the solution to move one state to another in a five-state permutation automaton makes the problem PSPACE-complete. Hardness holds for xc = cσ(x) with σ a letter permutation and c a positive word without repeated letters. At fixed source rank arbitrary rational constraints admit a polynomial algorithm. Allowing general embeddings changes even the unfiltered problem: for two fixed embeddings into the free group of rank two, one with finite-index image, a single varying power of a basis letter as twist suffices for undecidability of nontrivial stabilizer.",
+    "keywords": [
+      "Doubly twisted conjugacy",
+      "Free groups",
+      "Graph immersions",
+      "Rational constraints",
+      "Permutation automata",
+      "PSPACE-completeness",
+      "Undecidability"
+    ],
+    "versions": [
+      {
+        "title": "Five States and One Twist in Doubly Twisted Conjugacy",
+        "doi": "10.5281/zenodo.25458823",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458823"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "twisted-transport-source.zip",
+        "url": "https://zenodo.org/records/25458823/files/twisted-transport-source.zip"
+      },
+      {
+        "name": "twisted-transport-checks.zip",
+        "url": "https://zenodo.org/records/25458823/files/twisted-transport-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397533"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422772"
+      }
+    ],
+    "pages": 9,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458838",
+    "date": "2026-12-21",
+    "original": "The Dynamics of a Unique Infinite Post Correspondence Solution",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458838",
+    "family": "10.5281/zenodo.25458837",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458838",
+    "license": "cc-by-4.0",
+    "abstract": "A unique infinite solution of a nonerasing Post correspondence table is computable. Its windows need not have simple statistics. Given a nonempty one-sided subshift with Π⁰₂ language, we construct a table whose unique solution has an orbit closure containing two disjoint copies of the subshift. These copies and finitely many fixed points carry all invariant probabilities. The entropy is exactly that of the prescribed system. Consequently the entropies of such orbit closures are precisely the finite nonnegative reals right-c.e. relative to the halting set. Two symbols of lookahead from either end distinguish each row.",
+    "keywords": [
+      "Infinite Post correspondence problem",
+      "Symbolic dynamics",
+      "Topological entropy",
+      "Subshifts",
+      "Invariant measures",
+      "Computability theory"
+    ],
+    "versions": [
+      {
+        "title": "The Dynamics of a Unique Infinite Post Correspondence Solution",
+        "doi": "10.5281/zenodo.25458838",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458838"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "singleton-shift-entropy-source.zip",
+        "url": "https://zenodo.org/records/25458838/files/singleton-shift-entropy-source.zip"
+      },
+      {
+        "name": "singleton-shift-entropy-checks.zip",
+        "url": "https://zenodo.org/records/25458838/files/singleton-shift-entropy-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(96)00081-3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.56415/csjm.v32.22"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25458842",
+    "date": "2026-12-21",
+    "original": "Finite Equalizers and Regular Ends of Free-Group Embeddings",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458842",
+    "family": "10.5281/zenodo.25458841",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458842",
+    "license": "cc-by-4.0",
+    "abstract": "We compare the rank of an equalizer with the number of orbits of common ends outside its limit set. When the two embeddings are realized by immersions of the same marked graph of rank n, the sum of the positive indices over all twists is at most n − 1, each regular orbit counting one half. For unrestricted embeddings Fₙ → F₂, even positive ones, a trivial equalizer can coexist with exactly n(n − 1) + 2 common ends. We obtain these examples by opening finite circuits in pairs of rays, preserving the combined index. At every prescribed equalizer rank between zero and n(n − 1)/2 the index can be kept within O(n) of n(n − 1)/2.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Regular ends",
+      "Graph immersions",
+      "Boundary dynamics",
+      "Subgroup rank"
+    ],
+    "versions": [
+      {
+        "title": "Finite Equalizers and Regular Ends of Free-Group Embeddings",
+        "doi": "10.5281/zenodo.25458842",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458842"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "equalizers-and-regular-ends-source.zip",
+        "url": "https://zenodo.org/records/25458842/files/equalizers-and-regular-ends-source.zip"
+      },
+      {
+        "name": "equalizers-and-regular-ends-checks.zip",
+        "url": "https://zenodo.org/records/25458842/files/equalizers-and-regular-ends-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25458840",
+    "date": "2026-12-21",
+    "original": "Large Periodic Subgroups without Nontrivial Fixed Points",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458840",
+    "family": "10.5281/zenodo.25458839",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458840",
+    "license": "cc-by-4.0",
+    "abstract": "Two embeddings of a free group of rank three determine a partial isomorphism between their images. For every odd k ≥ 3 we construct such a pair whose periodic subgroup has rank binom(k, (k − 1)/2) and whose nonidentity periodic elements all have least period k. Every one-step twisted equalizer has rank at most one. If the comparison extends to an endomorphism of an ambient free group, the largest legal periodic rank at source rank n is exp(exp(Θ(√(n log n)))), independently of ambient rank. Index three suffices for the lower bound, whereas index two admits an exact singly exponential maximum.",
+    "keywords": [
+      "Free groups",
+      "Periodic subgroups",
+      "Partial isomorphisms",
+      "Fixed subgroups",
+      "Twisted equalizers",
+      "Subgroup rank"
+    ],
+    "versions": [
+      {
+        "title": "Large Periodic Subgroups without Nontrivial Fixed Points",
+        "doi": "10.5281/zenodo.25458840",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458840"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "periodic-subgroups-source.zip",
+        "url": "https://zenodo.org/records/25458840/files/periodic-subgroups-source.zip"
+      },
+      {
+        "name": "periodic-subgroups-checks.zip",
+        "url": "https://zenodo.org/records/25458840/files/periodic-subgroups-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1112/S0010437X22007709"
+      },
+      {
+        "kind": "cites",
+        "id": "10.18910/5052"
+      }
+    ],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25458861",
+    "date": "2026-12-21",
+    "original": "What Can Tile Counts Tell Us about Post Correspondence?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458861",
+    "family": "10.5281/zenodo.25458860",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458861",
+    "license": "cc-by-4.0",
+    "abstract": "Prescribing every tile count makes membership in the count set of a correspondence language decidable by finite search. Prescribing just two counts can encode an arbitrary computably enumerable set, while every single count is ultimately periodic. More generally the projections onto d counts are precisely the computably enumerable additive submonoids of ℕᵈ. We characterize exactly the triples of table size, joint group rank and dimension for which the full count set can fail to be semilinear. On one family, semilinearity is Σ⁰₂-complete for full counts and Σ⁰₃-complete after projection to two coordinates.",
+    "keywords": [
+      "Post correspondence problem",
+      "Parikh images",
+      "Semilinear sets",
+      "Computably enumerable sets",
+      "Arithmetical hierarchy",
+      "Formal languages"
+    ],
+    "versions": [
+      {
+        "title": "What Can Tile Counts Tell Us about Post Correspondence?",
+        "doi": "10.5281/zenodo.25458861",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458861"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tile-count-projections-source.zip",
+        "url": "https://zenodo.org/records/25458861/files/tile-count-projections-source.zip"
+      },
+      {
+        "name": "tile-count-projections-checks.zip",
+        "url": "https://zenodo.org/records/25458861/files/tile-count-projections-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456098"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0019-9958(79)90082-2"
+      }
+    ],
+    "pages": 7,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458863",
+    "date": "2026-12-21",
+    "original": "Zariski Closures of Graph-Directed Similarities",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25458863",
+    "family": "10.5281/zenodo.25458862",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25458863",
+    "license": "cc-by-4.0",
+    "abstract": "A finite graph of contracting similarities in the plane reads infinite paths, with a Büchi condition selecting the allowed ones. We prove that the Zariski closure of the resulting set is a finite union of affine spaces, even with arbitrary rotations and no separation condition. In three dimensions a single transient loop can produce an irreducible quadratic cone. We characterize the compact angular actions which preserve this finite-union property on every linear exit space. In all dimensions the closure at a recurrent vertex is invariant under dilations about every point of its internal affine hull. We describe the remaining directions by the return action on a quotient. For rational data with finite projective returns on quotients of dimension above two, dimension takes 2^{O(d)} times polynomial bit complexity. With variable d, density is NP-complete already for scalar maps of common ratio 2/3.",
+    "keywords": [
+      "Zariski closure",
+      "Graph-directed systems",
+      "Contracting similarities",
+      "Büchi automata",
+      "Affine subspaces",
+      "Computational complexity"
+    ],
+    "versions": [
+      {
+        "title": "Zariski Closures of Graph-Directed Similarities",
+        "doi": "10.5281/zenodo.25458863",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458863"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "affine-closures-source.zip",
+        "url": "https://zenodo.org/records/25458863/files/affine-closures-source.zip"
+      },
+      {
+        "name": "affine-closures-checks.zip",
+        "url": "https://zenodo.org/records/25458863/files/affine-closures-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25459127",
+    "date": "2026-12-21",
+    "original": "One hub, many Lee–Yang zeros",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459127",
+    "family": "10.5281/zenodo.25459126",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459127",
+    "license": "cc-by-4.0",
+    "abstract": "We study the low Lee–Yang zeros of the ferromagnetic Ising model on a sampled configuration graph with regularly varying degrees of survival exponent γ > 2. Throughout the strictly subcritical regime at fixed coupling, the Poisson process of extreme degrees generates a cluster process of zeros. Each extreme degree contributes an entire odd harmonic progression. For every fixed rank, the site residues approach the normalized zero-field correlation row of the generating vertex in total variation. The odd harmonics also determine the cumulative zero count between the first zero and the bulk. At the thermodynamic level we prove a converse. Regular variation of the positive zero mass at the origin is equivalent to regular variation of the degree tail, with an explicit relation between the two asymptotic equivalents.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "Configuration model",
+      "Regular variation",
+      "Extreme degrees",
+      "Poisson cluster processes",
+      "Localization"
+    ],
+    "versions": [
+      {
+        "title": "One hub, many Lee–Yang zeros",
+        "doi": "10.5281/zenodo.25459127",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25459127"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "one-hub-many-zeros-source.zip",
+        "url": "https://zenodo.org/records/25459127/files/one-hub-many-zeros-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458369"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      }
+    ],
+    "pages": 16,
+    "html": true
+  },
+  {
+    "id": "25459231",
+    "date": "2026-12-21",
+    "original": "Ordered susceptibility from a single high-temperature isotherm",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459231",
+    "family": "10.5281/zenodo.25459230",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459231",
+    "license": "cc-by-4.0",
+    "abstract": "For an Ising ferromagnet on a uniformly sparse graph sequence with a unimodular Galton–Watson tree limit, we express the ordered susceptibility near the Curie point in terms of the mean degree and a single fixed disordered magnetization curve. The forward degree has finite mean greater than one and need not have a tail exponent. The prediction uses the difference between a secant and a tangent of the measured curve. With infinite fourth degree moment the same construction also determines the leading spontaneous magnetization. We obtain a necessary and sufficient condition for the inverse-distance susceptibility bound and prove the ordered exponent under the finite-moment and power-law assumptions of Dommers, Giardinà and van der Hofstad. In the nonclassical range the ordered-to-disordered amplitude ratio and the tail exponent of the high-temperature Lee–Yang measure determine one another.",
+    "keywords": [
+      "Ising model",
+      "Magnetic susceptibility",
+      "Critical exponents",
+      "Magnetization",
+      "Galton–Watson trees",
+      "Locally tree-like graphs",
+      "Lee–Yang zeros"
+    ],
+    "versions": [
+      {
+        "title": "Ordered susceptibility from a single high-temperature isotherm",
+        "doi": "10.5281/zenodo.25459231",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25459231"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ordered-susceptibility-source.zip",
+        "url": "https://zenodo.org/records/25459231/files/ordered-susceptibility-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25459127"
+      }
+    ],
+    "pages": 17,
+    "html": true
+  },
+  {
+    "id": "25459233",
+    "date": "2026-12-21",
+    "original": "Recovering short cycles from a window of polynomial zeros",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459233",
+    "family": "10.5281/zenodo.25459232",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459233",
+    "license": "cc-by-4.0",
+    "abstract": "A short interval of consecutive matching roots on a random regular graph determines, with probability tending to one, the number of cycles of each fixed length. The same information is present in the Lee–Yang zeros at one known temperature. We give sufficient observation precisions for positions and for spacings. After unfolding, both spectra are regular grids to leading order. The next term is a smooth random phase, given explicitly by the same short cycles in the two models. We prove a joint functional limit for this phase and for the spacing corrections, and give extensions to random lifts. The inverse result uses the injectivity of an analytic map on the support of the limiting cycle law.",
+    "keywords": [
+      "Random regular graphs",
+      "Matching polynomials",
+      "Lee–Yang zeros",
+      "Short cycles",
+      "Inverse spectral problems",
+      "Random lifts",
+      "Zero spacing"
+    ],
+    "versions": [
+      {
+        "title": "Recovering short cycles from a window of polynomial zeros",
+        "doi": "10.5281/zenodo.25459233",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25459233"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "recovering-short-cycles-source.zip",
+        "url": "https://zenodo.org/records/25459233/files/recovering-short-cycles-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25270058"
+      }
+    ],
+    "pages": 20,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25459235",
+    "date": "2026-12-21",
+    "original": "The first Lee–Yang zero in a frustrated Ising model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459235",
+    "family": "10.5281/zenodo.25459234",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459235",
+    "license": "cc-by-4.0",
+    "abstract": "On a finite graph prescribe the sign and an upper bound on the magnitude of every Ising coupling. How close can a partition zero come to the real field space when the real fields are arbitrary? For any coordinatewise budget on the imaginary parts we give the exact threshold as a minimum over ferromagnetic subgraphs. Each subgraph retains all edges consistent with one choice of vertex signs, at their full strengths. We classify equality also when some sites have no imaginary field. For positive budgets the first boundary has strictly positive curvature transversely to the radial direction, and near equality the excess controls the squared real field and the linear losses in both the bonds and the angles.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "Frustration",
+      "Signed graphs",
+      "Partition functions",
+      "Zero-free regions",
+      "Stability"
+    ],
+    "versions": [
+      {
+        "title": "The first Lee–Yang zero in a frustrated Ising model",
+        "doi": "10.5281/zenodo.25459235",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25459235"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "zeros-under-frustration-source.zip",
+        "url": "https://zenodo.org/records/25459235/files/zeros-under-frustration-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25459237",
+    "date": "2026-12-21",
+    "original": "How many Lee–Yang zeros lie on the first scale?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459237",
+    "family": "10.5281/zenodo.25459236",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459237",
+    "license": "cc-by-4.0",
+    "abstract": "In a critical Ising cube with free boundary, count the Lee–Yang zeros through a sufficiently large constant times L⁻³, where L is the side length. For d > 4 there are order L^(d−4) such zeros. In four dimensions the interval is eventually empty for every fixed constant. Above four dimensions we determine the order of every rank uniformly in the volume and in the approach to the critical point from high temperature. In four dimensions we give logarithmic bounds. We also show that the infinite-volume Lee–Yang edge divided by the cube of the axial mass diverges in dimension four. The argument for this last assertion controls the growth of cumulants of unbounded order.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "Free boundary conditions",
+      "Finite-size scaling",
+      "Upper critical dimension",
+      "Critical phenomena",
+      "Cumulants"
+    ],
+    "versions": [
+      {
+        "title": "How many Lee–Yang zeros lie on the first scale?",
+        "doi": "10.5281/zenodo.25459237",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25459237"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "first-scale-in-free-boxes-source.zip",
+        "url": "https://zenodo.org/records/25459237/files/first-scale-in-free-boxes-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458369"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25156159"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0550-3213(83)90053-6"
+      }
+    ],
+    "pages": 11,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25270058",
+    "date": "2026-12-21",
+    "original": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25459192",
+    "family": "10.5281/zenodo.25270057",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25459192",
+    "license": "cc-by-4.0",
+    "abstract": "The first two Lee–Yang zeros of a random graph fluctuate. How much of this variation survives in their gap? We answer the question for a ferromagnetic Ising model on a random m-sheeted lift of a fixed graph. At every fixed positive finite subcritical coupling vector, the first spacings are of order m^(−2/3) and follow the Airy zeros. Relative to the zeros of the expected partition function, each fixed rank has the same random displacement at order m^(−1). It cancels from every fixed gap. Short cycles give an explicit Poisson law. On a regular base with uniform couplings and field, one variable predicts the displacements at all fixed subcritical temperatures in any finite list. On a fixed two-vertex base, heterogeneous couplings can give arbitrarily large covariance rank. We obtain this result from a compact integral at the imaginary field edge and a norm bound that allows correlated copies. In the critical window the zeros are of order m^(−3/4). A single random perturbation of the quadratic coefficient of a quartic density gives their order m^(−5/4) fluctuations and the first correction to the full lattice law of the fibre magnetizations. We follow this perturbation out of the window until the sensitivities of the zeros become equal.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "Ising model",
+      "random lifts",
+      "critical phenomena",
+      "Airy function",
+      "finite-size scaling",
+      "Poisson fluctuations",
+      "Subcritical couplings",
+      "Covariance rank"
+    ],
+    "versions": [
+      {
+        "title": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
+        "doi": "10.5281/zenodo.25459192",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25459192"
+      },
+      {
+        "title": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
+        "doi": "10.5281/zenodo.25270058",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25270058"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "a-common-random-shift-revised-source.zip",
+        "url": "https://zenodo.org/records/25459192/files/a-common-random-shift-revised-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1017/S0305004100032655"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01012508"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10955-023-03066-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1017/S0963548300001735"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1002/cpa.3160270203"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1112/jlms.12286"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/130932132"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25270017"
+      }
+    ],
+    "pages": 42,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25456015",
     "date": "2026-12-20",
     "original": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
@@ -2953,62 +4634,6 @@
     "form": "study"
   },
   {
-    "id": "25270058",
-    "date": "2026-12-16",
-    "original": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25270058",
-    "family": "10.5281/zenodo.25270057",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25270058",
-    "license": "cc-by-4.0",
-    "abstract": "Consider a ferromagnetic Ising model on a random m-sheeted lift of a fixed graph, with a separate coupling for each edge type. At the critical nonbacktracking threshold the first Lee–Yang zeros are of order m^(−3/4). We identify their sample-to-sample fluctuations. After centering at the zeros of the averaged partition function, every fixed rank and every nonnegative field direction has the same random correction, up to an explicit deterministic factor, at order m^(−5/4). This holds jointly throughout the bounded critical window. On leaving the window on the subcritical side, the deterministic spacings follow the Airy zeros. The same random variable now translates all fixed ranks by an equal amount to first order. We also obtain Airy asymptotics at fixed subcritical parameters sufficiently close to the threshold. The common shift is a non-Gaussian sum of compensated Poisson cycle counts with an everywhere positive analytic density. It also describes the first random correction to the full lattice law of the fibre magnetizations in total variation. The proof identifies a smooth random function of the prescribed magnetizations by a two-copy calculation. Its value cancels under Gibbs normalization. Its curvature survives.",
-    "keywords": [
-      "Lee–Yang zeros",
-      "Ising model",
-      "random lifts",
-      "critical phenomena",
-      "Airy function",
-      "finite-size scaling",
-      "Poisson fluctuations"
-    ],
-    "versions": [
-      {
-        "title": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
-        "doi": "10.5281/zenodo.25270058",
-        "date": "2026-12-16",
-        "version": "1",
-        "url": "https://zenodo.org/records/25270058"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "a-common-random-shift-source-and-checks.zip",
-        "url": "https://zenodo.org/records/25270058/files/a-common-random-shift-source-and-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 26,
-    "html": true
-  },
-  {
     "id": "25275332",
     "date": "2026-12-16",
     "original": "One Junction Suffices for Arbitrarily Many Optimal Resetting Rates",
@@ -3171,61 +4796,6 @@
     ],
     "relations": [],
     "pages": 8,
-    "html": true
-  },
-  {
-    "id": "25269660",
-    "date": "2026-12-16",
-    "original": "Programmable motion of Lee–Yang zeros beyond the first",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25269660",
-    "family": "10.5281/zenodo.25269659",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25269660",
-    "license": "cc-by-4.0",
-    "abstract": "As the common coupling of an Ising ferromagnet increases, the first Lee–Yang zero moves toward the origin. The second can change direction arbitrarily many times even on simple 32-regular graphs whose minimum cuts all isolate single vertices. This answers two questions of Kang. More generally, at any finite set of prescribed positive couplings, one regular graph can realize independent signs for the displacements from the zero-temperature limits and for any finite number of derivatives of any finite list of higher zeros. On translated low-temperature intervals we prove smooth approximation of arbitrary trajectories up to a common amplitude, with the degree fixed in advance. The proof separates local spin defects from reversals of large blocks. We also determine the sharp joint region of higher displacements relative to the first near complete alignment.",
-    "keywords": [
-      "Lee–Yang zeros",
-      "Ising model",
-      "ferromagnetism",
-      "regular graphs",
-      "low-temperature expansion",
-      "zero trajectories"
-    ],
-    "versions": [
-      {
-        "title": "Programmable motion of Lee–Yang zeros beyond the first",
-        "doi": "10.5281/zenodo.25269660",
-        "date": "2026-12-16",
-        "version": "1",
-        "url": "https://zenodo.org/records/25269660"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "programmable-lee-yang-zeros-source-and-checks.zip",
-        "url": "https://zenodo.org/records/25269660/files/programmable-lee-yang-zeros-source-and-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 15,
     "html": true
   },
   {
@@ -4597,120 +6167,6 @@
       }
     ],
     "pages": 31,
-    "html": false
-  },
-  {
-    "id": "25156188",
-    "date": "2026-12-13",
-    "original": "Ferromagnets minimize the transverse-field Ising gap",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25156188",
-    "family": "10.5281/zenodo.25156187",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25156188",
-    "license": "cc-by-4.0",
-    "abstract": "On any finite graph, impose separate upper bounds on the absolute Ising couplings and positive lower bounds on the transverse field magnitudes. The smallest full spectral gap over all bond signs, allowed strengths and real longitudinal fields is attained by the zero-longitudinal-field ferromagnet with every bound saturated. Two amplitudes at imaginary time t locate the minimum in an interval of width at most 2 log(n)/t on n sites. A signed extension of the Ding–Song–Sun inequality yields a comparison of all boundary cross ratios, and hence of eigenvalue and singular-value ratios for ordered products. In the connected reference system the first excitation is odd and the lowest even excitation lies strictly above twice the full gap. Odd dominance persists for products of different ferromagnets with connected union. A frustrated four-spin model reverses the factor-two inequality.",
-    "keywords": [
-      "Transverse-field Ising model",
-      "Spectral gap",
-      "Ferromagnetism",
-      "Quantum spin systems",
-      "Correlation inequalities",
-      "Transfer matrices"
-    ],
-    "versions": [
-      {
-        "title": "Ferromagnets minimize the transverse-field Ising gap",
-        "doi": "10.5281/zenodo.25156188",
-        "date": "2026-12-13",
-        "version": "1",
-        "url": "https://zenodo.org/records/25156188"
-      }
-    ],
-    "also": [
-      "10.20944/preprints202612.1660.v1"
-    ],
-    "resources": [
-      {
-        "name": "minimum-transverse-field-ising-gap-checks.zip",
-        "url": "https://zenodo.org/records/25156188/files/minimum-transverse-field-ising-gap-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 20,
-    "html": false
-  },
-  {
-    "id": "25156159",
-    "date": "2026-12-13",
-    "original": "Sharp susceptibility bounds for Lee–Yang zeros",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25156159",
-    "family": "10.5281/zenodo.25156158",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25156159",
-    "license": "cc-by-4.0",
-    "abstract": "How close to zero can the first Lee–Yang zero of a finite Ising ferromagnet lie if every spin has zero-field susceptibility at most χ > 1? The exact infimum in a uniform field is arcsin(1/√χ) − √(χ − 1)/χ. Curie–Weiss models approach it. Fixing the actual maximum gives a sharp opposite endpoint, approached by locking spins together. Every intermediate angle occurs on a connected graph. At fixed χ the smallest excess of the kth zero above the lower endpoint on n sites has order (k/n)^(2/3). Controlling the spatial mean instead changes the scale completely. At mean susceptibility at most L > 1, the smallest first zero is asymptotic to π/(2√(n(L − 1))), as realized by a star. We characterize near equality by the size of the largest random cluster and determine the decay exponents for all spatial moments.",
-    "keywords": [
-      "Lee–Yang zeros",
-      "Ising model",
-      "Magnetic susceptibility",
-      "Curie–Weiss model",
-      "Finite-size scaling",
-      "Random-cluster model"
-    ],
-    "versions": [
-      {
-        "title": "Sharp susceptibility bounds for Lee–Yang zeros",
-        "doi": "10.5281/zenodo.25156159",
-        "date": "2026-12-13",
-        "version": "1",
-        "url": "https://zenodo.org/records/25156159"
-      }
-    ],
-    "also": [
-      "10.20944/preprints202612.1650.v1"
-    ],
-    "resources": [
-      {
-        "name": "susceptibility-and-lee-yang-zeros-checks.zip",
-        "url": "https://zenodo.org/records/25156159/files/susceptibility-and-lee-yang-zeros-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 24,
     "html": false
   },
   {

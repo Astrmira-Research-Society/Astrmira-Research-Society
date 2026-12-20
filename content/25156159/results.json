@@ -1,79 +1,161 @@
 [
   {
+    "id": "sharp-first-correction-at-a-sitewise-cap",
+    "title": "Sharp first correction at a sitewise cap",
+    "statement": "With susceptibility at every site at most χ > 1, the minimum first zero is rχ + cχ n^(−2/3)(a₁ + o(1)), where a₁ is the first positive root of Ai(−a) and cχ = √(1 − 1/χ) χ^(−1/6). Curie–Weiss models attain this correction asymptotically.",
+    "page": 1,
+    "source": "Theorem 1.1",
+    "group": "Airy rigidity",
+    "groupZh": "谱边与 Airy 刚性",
+    "groupHant": "譜邊與 Airy 剛性"
+  },
+  {
+    "id": "rigidity-of-all-fixed-ranks",
+    "title": "Rigidity of all fixed ranks",
+    "statement": "If the first zero falls within o(n^(−2/3)) of the infimum, every fixed-rank zero is eventually simple. Its scaled displacement converges to the corresponding Airy root.",
+    "page": 1,
+    "source": "Theorem 1.1 and §13"
+  },
+  {
+    "id": "uniform-site-responses-at-the-edge",
+    "title": "Uniform site responses at the edge",
+    "statement": "At the same precision, the responses of each fixed-rank zero to individual angular fields become uniform. The mean square of nωᵢⱼ − 1 over sites tends to zero.",
+    "page": 1,
+    "source": "Theorem 1.1, site weights"
+  },
+  {
     "id": "the-full-first-zero-interval",
     "title": "The full first-zero interval",
     "statement": "At maximum single-site susceptibility χ > 1 the lower endpoint is arcsin(1/√χ) − √(χ−1)/χ and is never attained. The sharp upper endpoint belongs to the range exactly for χ below two. Requiring all couplings positive leaves the range unchanged.",
     "page": 2,
-    "source": "Theorem 1.1"
+    "source": "Theorem 1.3",
+    "group": "Extremal response",
+    "groupZh": "响应的两端",
+    "groupHant": "響應的兩端"
+  },
+  {
+    "id": "three-point-comparison-and-cumulants",
+    "title": "Three-point comparison and cumulants",
+    "statement": "A coefficientwise three-point estimate gives a cubic majorant for site responses and bounds sums of absolute even cumulants under the sitewise susceptibility cap.",
+    "page": 5,
+    "source": "Proposition 2.2 and Corollary 2.3"
   },
   {
     "id": "sharp-response-bounds-below-the-lower-edge",
     "title": "Sharp response bounds below the lower edge",
     "statement": "Under the susceptibility cap, a common envelope controls every site response, its derivative and the partition-function modulus in a complex polydisc. Complete graphs approach all three bounds and the extremal first zero simultaneously.",
-    "page": 6,
+    "page": 7,
     "source": "Theorem 3.1"
   },
   {
     "id": "equality-at-the-upper-envelope",
     "title": "Equality at the upper envelope",
     "statement": "For 1 < χ < 2 a dimer with correlation χ − 1 realises the upper endpoint. The equality analysis locates such a component at a maximally susceptible vertex and constrains the other components’ first zeros.",
-    "page": 8,
+    "page": 9,
     "source": "Theorem 4.2"
   },
   {
     "id": "locking-near-the-latest-possible-zero",
     "title": "Locking near the latest possible zero",
     "statement": "At fixed χ, a first zero within Δ of the upper endpoint forces every sorted maximising correlation row within O(Δ) of the extremal row in ℓ¹. A group of ⌊χ⌋ spins agrees with probability 1 − O(Δ).",
-    "page": 9,
+    "page": 10,
     "source": "Proposition 4.3"
   },
   {
     "id": "a-local-criterion-for-approaching-the-lower-edge",
     "title": "A local criterion for approaching the lower edge",
     "statement": "At fixed susceptibility cap the lower extremal limit admits an equivalent test around a sequence of roots, using transmission-weighted walks of each fixed length.",
-    "page": 10,
+    "page": 11,
     "source": "Theorem 5.1"
   },
   {
     "id": "finite-size-displacement-of-the-kth-zero",
     "title": "Finite-size displacement of the kth zero",
     "statement": "For fixed χ > 1 and k/n tending to zero, the extremal kth zero exceeds the infinite-size lower edge by order (k/n)^(2/3).",
-    "page": 12,
+    "page": 13,
     "source": "Theorem 6.1"
   },
   {
     "id": "a-uniform-scale-across-ranks",
     "title": "A uniform scale across ranks",
     "statement": "Writing x = k/n, the extremal kth zero has order max(χ^(−3/2), √(x/χ), x) uniformly for 1 ≤ χ,k ≤ n. When χ/√n diverges the first-zero scale sharpens to π/(2√(nχ)).",
-    "page": 15,
-    "source": "Theorem 6.3"
+    "page": 31,
+    "source": "Theorem 13.1"
   },
   {
     "id": "two-transitions-for-spatial-susceptibility-moments",
     "title": "Two transitions for spatial susceptibility moments",
     "statement": "For a fixed spatial pth-mean bound above one, the smallest first zero has order n^(−a). The exponent a is 1/2 through p = 2, then 1/p through p = 4, then 3/(2p+4). A star suffices through order four and a tuned critical block gives the higher-order scale.",
-    "page": 17,
-    "source": "Theorem 7.1"
+    "page": 33,
+    "source": "Theorem 14.1",
+    "group": "Spatial moments",
+    "groupZh": "空间矩与最优常数",
+    "groupHant": "空間矩與最優常數"
   },
   {
     "id": "a-cluster-criterion-under-excess-variance",
     "title": "A cluster criterion under excess variance",
     "statement": "As excess variance D diverges, the scaled first zero approaches its lower limit π/2 exactly when the largest random cluster divided by √D converges to one in probability.",
-    "page": 20,
-    "source": "Theorem 8.1"
+    "page": 36,
+    "source": "Theorem 15.1"
   },
   {
     "id": "sharp-spatial-means-below-order-two",
     "title": "Sharp spatial means below order two",
     "statement": "For 1 ≤ p < 2 and diverging effective excess budget D*, the minimum first zero is asymptotic to π/(2√D*). Attainment at this scale is equivalent to concentration of the largest cluster.",
-    "page": 21,
-    "source": "Corollary 8.3"
+    "page": 37,
+    "source": "Corollary 15.3"
+  },
+  {
+    "id": "uniform-rank-estimates-at-every-finite-moment",
+    "title": "Uniform rank estimates at every finite moment",
+    "statement": "For fixed χ > 1 and finite p ≥ 1, the infimum of the jth zero has order (j/n)^(γ) uniformly from j = 1 through n. The exponent is 1/2 up to p = 2, then 1/p through p = 4, then 3/(2p + 4).",
+    "page": 38,
+    "source": "§16.1, Eq. (MA)"
   },
   {
     "id": "narrow-bounds-for-the-intermediate-moment-constants",
-    "title": "Narrow bounds for the intermediate moment constants",
-    "statement": "For fixed spatial pth mean above one and 2 ≤ p < 4, the asymptotic upper and lower constants for the first-zero scale differ by a factor below 1.00365, including a separate pair of bounds at p = 2.",
-    "page": 22,
-    "source": "Proposition 8.4"
+    "title": "Sharp first-zero constants through order four",
+    "statement": "Writing the leading first-zero scale as π/(2 aₚ n^(γ)), the optimal aₚ equals √(χ − 1) for p < 2, √((√(5 + 4χ²) − 3)/2) for p = 2 and (χ^(p) − 1)^(1/p) for 2 < p ≤ 4. Weakly coupled stars attain the constants.",
+    "page": 38,
+    "source": "§16.1, Eq. (MB)"
+  },
+  {
+    "id": "exact-infimum-under-a-fixed-mean",
+    "title": "Exact infimum under a fixed mean",
+    "statement": "For all sufficiently large n, set B = n(χ − 1), choose k with k(k − 1) ≤ B < k(k + 1) and set α = (B − k(k − 1))/(2k). The infimum solves kr + arctan(α tan r) = π/2. A frozen block and one partially coupled spin attain it in the closure.",
+    "page": 38,
+    "source": "§16.1, Eq. (MC) and §18"
+  },
+  {
+    "id": "odd-multiples-instead-of-airy-spacings",
+    "title": "Odd multiples instead of Airy spacings",
+    "statement": "At a fixed spatial moment of order 1 ≤ p ≤ 4, asymptotic optimality of the first zero forces rⱼ/r₁ → 2j − 1 for each fixed j.",
+    "page": 2,
+    "source": "Theorem 1.2",
+    "group": "Near equality",
+    "groupZh": "近极值下的结构",
+    "groupHant": "近極值下的結構"
+  },
+  {
+    "id": "a-large-response-at-one-site",
+    "title": "A large response at one site",
+    "statement": "At p = 2 one vertex has susceptibility asymptotic to a₂√n and the others converge in mean square to 1 + a₂². For 2 < p < 4 a single vertex consumes asymptotically all the excess row moment.",
+    "page": 39,
+    "source": "§16.2 and §21"
+  },
+  {
+    "id": "a-limit-law-for-the-spin-sum",
+    "title": "A limit law for the spin sum",
+    "statement": "For p ≤ 2, attaining the sharp constant forces the rescaled spin sum to converge to a standard Gaussian plus an independent fair sign of amplitude aₚ.",
+    "page": 39,
+    "source": "§16.2"
+  },
+  {
+    "id": "fractional-spectral-moments",
+    "title": "Fractional spectral moments",
+    "statement": "Local integer moment estimates are interpolated while keeping track of a marked site. The resulting fractional trace bound recovers the rank estimates without rounding the moment order.",
+    "page": 45,
+    "source": "§§19–20"
   }
 ]

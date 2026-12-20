@@ -1,0 +1,44 @@
+[
+  {
+    "id": "a-logarithmic-enhancement-of-the-wired-arm",
+    "title": "A logarithmic enhancement of the wired arm",
+    "statement": "For critical nearest-neighbour FK-Ising on ℤ⁴, the probability of connecting the origin to the wired boundary of a box of radius n, multiplied by n, lies between c(log n)^ε and C(log n)^(3/2−ε) for some ε > 0.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "bounds-using-the-susceptibility-and-the-bubble-sum",
+    "title": "Bounds using the susceptibility and the bubble sum",
+    "statement": "Writing B(n) for the truncated sum of squared correlations and qₙ for the truncated susceptibility, the lower bound has order B(n)^(α/2)/√qₙ and the upper bound has order √log(e + n) B(n)^(1−α/2)/n for a common 0 < α < 1/2.",
+    "page": 1,
+    "source": "Theorem 1.1, bubble bounds"
+  },
+  {
+    "id": "the-critical-isotherm",
+    "title": "The critical isotherm",
+    "statement": "For small positive field h the magnetization is bounded below by c h^(1/3) B(1/h)^(α/3) and above by C h^(1/3) B(1/h)^(1/3).",
+    "page": 1,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "from-a-fourth-cumulant-to-a-wired-boundary",
+    "title": "From a fourth cumulant to a wired boundary",
+    "statement": "A fourth-cumulant estimate at a susceptibility scale adapted to the box yields a lower bound on the central response by comparing a larger free box to a smaller wired one.",
+    "page": 2,
+    "source": "§§2–3"
+  },
+  {
+    "id": "one-bubble-in-a-positive-field",
+    "title": "One bubble in a positive field",
+    "statement": "A finite-graph comparison for the graph remaining in a positive field controls the upper isotherm with one bubble factor.",
+    "page": 3,
+    "source": "§§4–5"
+  },
+  {
+    "id": "a-separator-priced-by-the-bulk-magnetization",
+    "title": "A separator priced by the bulk magnetization",
+    "statement": "Averaging translates of a field supported on a boundary patch bounds the cost of a variational separator by a bulk response and transfers the isotherm estimate to the wired arm.",
+    "page": 5,
+    "source": "§6"
+  }
+]

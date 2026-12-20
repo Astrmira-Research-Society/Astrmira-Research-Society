@@ -1,0 +1,98 @@
+[
+  {
+    "id": "a-poisson-population-an-empty-interval-and-a-collective-packet",
+    "title": "A Poisson population, an empty interval and a collective packet",
+    "statement": "Retain edges independently on a uniform simple (d + 1)-regular graph with 1 < dp < d. In the crossover Mqτ → λ in (0,∞), the number of early zeros tends to Poisson(λ). With high probability the next interval is empty and the following narrow packet contains a diverging number of zeros.",
+    "page": 1,
+    "source": "Theorem 1.1",
+    "group": "First arrival",
+    "groupZh": "首零的出现尺度",
+    "groupHant": "首零的出現尺度"
+  },
+  {
+    "id": "which-population-supplies-rank-j",
+    "title": "Which population supplies rank j?",
+    "statement": "The probability that rank j falls in the collective packet tends to the Poisson probability of fewer than j precursors. In particular the first zero belongs to a rare region with limiting probability 1 − exp(−λ).",
+    "page": 1,
+    "source": "Theorem 1.1, fixed ranks"
+  },
+  {
+    "id": "a-logarithmic-threshold-for-the-first-height",
+    "title": "A logarithmic threshold for the first height",
+    "statement": "At fixed rescaled height strictly below the limiting edge, comparing log M with the rare activation cost gives a zero-one law away from equality. Above the threshold the first height retains the phase of the branching cost.",
+    "page": 4,
+    "source": "Part I, Eqs. (P1)–(P2)"
+  },
+  {
+    "id": "an-additive-window-from-grouped-local-events",
+    "title": "An additive window from grouped local events",
+    "statement": "Grouping nearby alerts removes repeated detections of a single rare region. Their local rate calibrates the additive sample-size window for the first physical zero.",
+    "page": 18,
+    "source": "Part II, §§7–13",
+    "group": "Poisson counts",
+    "groupZh": "从局部事件到泊松计数",
+    "groupHant": "從局部事件到泊松計數"
+  },
+  {
+    "id": "counting-zeros-with-multiplicity",
+    "title": "Counting zeros with multiplicity",
+    "statement": "The comparison is extended from a first hit to the actual number of zeros. In the bounded-intensity regime the distribution is within vanishing total variation of the Poisson law with the local group mean.",
+    "page": 30,
+    "source": "§14"
+  },
+  {
+    "id": "a-unit-rate-process-for-ordered-heights",
+    "title": "A unit-rate process for ordered heights",
+    "statement": "In deterministic local-rate coordinates, counts on disjoint successive intervals converge jointly in total variation to independent Poisson counts. This identifies the arrival distribution for every fixed rank.",
+    "page": 33,
+    "source": "§15, Eq. (H22)"
+  },
+  {
+    "id": "thermodynamic-calibration-to-relative-accuracy",
+    "title": "Thermodynamic calibration to relative accuracy",
+    "statement": "At a fixed interior subedge scale, the per-site cumulative mass, its left limit and the grouped local rate are asymptotically equivalent. The first-height survival probability is exp(−M Nτ(θ)) + o(1) in the logarithmic window.",
+    "page": 36,
+    "source": "Part III, Eqs. (I1)–(I2)",
+    "group": "Thermodynamic intensity",
+    "groupZh": "热力学强度与交叉区",
+    "groupHant": "熱力學強度與交叉區"
+  },
+  {
+    "id": "one-zero-per-regular-insertion",
+    "title": "One zero per regular insertion",
+    "statement": "A local averaging argument in the many-centre comparison identifies the cost of a regular insertion as one zero. It permits the finite-sample intensity to be matched to the thermodynamic count.",
+    "page": 42,
+    "source": "§19"
+  },
+  {
+    "id": "a-plateau-up-to-the-corrected-fold",
+    "title": "A plateau up to the corrected fold",
+    "statement": "The cumulative mass evaluated a sufficiently high power of τ below the corrected edge is asymptotic to its value exponentially close to that edge from below. Increasing the fixed power does not change the leading intensity.",
+    "page": 44,
+    "source": "Part IV, Eq. (CA)"
+  },
+  {
+    "id": "the-onset-in-one-random-graph",
+    "title": "The onset in one random graph",
+    "statement": "A finite-graph recursion resolves the square-root onset and connects the Poisson count below the fold with a diverging collective count in an exponentially narrow rescaled interval.",
+    "page": 49,
+    "source": "§§22–24"
+  },
+  {
+    "id": "separation-by-inverse-participation",
+    "title": "Separation by inverse participation",
+    "statement": "With high probability the early zeros are simple and have inverse participation at least a fixed power of τ. The collective packet has inverse participation at most exponentially small in L, even where the two populations have the same limiting rescaled height.",
+    "page": 2,
+    "source": "Theorem 1.2 and Part V",
+    "group": "Site participation",
+    "groupZh": "零点的格点响应",
+    "groupHant": "零點的格點響應"
+  },
+  {
+    "id": "a-simultaneous-bound-for-the-whole-packet",
+    "title": "A simultaneous bound for the whole packet",
+    "statement": "The exponential upper bound holds even for the total unnormalized residue at any one site summed over all zeros in the collective packet.",
+    "page": 65,
+    "source": "§29"
+  }
+]

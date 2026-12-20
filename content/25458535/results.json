@@ -1,0 +1,44 @@
+[
+  {
+    "id": "pair-data-leave-a-free-parameter",
+    "title": "Pair data leave a free parameter",
+    "statement": "A triangle and a star can have the same three pair connection probabilities, all equal to 3/7, but triple probabilities 2/7 and (3/7)^(3/2) respectively.",
+    "page": 1,
+    "source": "§1"
+  },
+  {
+    "id": "the-exact-upper-surface",
+    "title": "The exact upper surface",
+    "statement": "For each feasible triple of pair probabilities, the supremum of the probability of a common cluster is an explicit function of those probabilities with a representation using a single Gaussian variable.",
+    "page": 2,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "strictness-and-exact-pair-matching",
+    "title": "Strictness and exact pair matching",
+    "statement": "In the interior every finite FK-Ising network lies strictly below the surface. Finite networks with three tunable vertices approach it while preserving each prescribed pair probability exactly.",
+    "page": 2,
+    "source": "Theorem 2.1 and §5"
+  },
+  {
+    "id": "the-sharp-curve-at-a-fixed-ratio",
+    "title": "The sharp curve at a fixed ratio",
+    "statement": "For c > 0 and q = ab/c, the supremum of T/c is the integral g(q) in Theorem 3.1. Equality holds at the endpoints and the bound is strict on finite networks for 0 < q < 1.",
+    "page": 4,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "optimal-constant-on-simple-cubic-graphs",
+    "title": "Optimal constant on simple cubic graphs",
+    "statement": "The triple probability satisfies T² ≤ (8/π)abc. The constant remains sharp for simple cubic graphs with one common bond parameter per graph, allowed to vary along the sequence.",
+    "page": 4,
+    "source": "Theorem 3.1 and §4"
+  },
+  {
+    "id": "weighted-hitting-probabilities",
+    "title": "Weighted hitting probabilities",
+    "statement": "Averaging the distinguished-vertex bound and applying Cauchy–Schwarz gives a lower bound on the probability of reaching a weighted target. Under the stated power-law two-point assumption it gives the half-exponent lower bound for reaching an annulus.",
+    "page": 7,
+    "source": "Eq. (R7)"
+  }
+]

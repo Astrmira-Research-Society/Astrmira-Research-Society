@@ -1,0 +1,67 @@
+[
+  {
+    "id": "the-same-cycles-displace-two-spectra",
+    "title": "The same cycles displace two spectra",
+    "statement": "For random regular graphs, matching roots and Lee–Yang zeros at any fixed finite list of temperatures share a functional limit driven by the same short-cycle counts. After unfolding, the displacement from the regular grid at scale 1/n converges to a smooth random phase with an explicit sign.",
+    "page": 2,
+    "source": "Theorem 1",
+    "group": "Joint spectra",
+    "groupZh": "两种谱的共同修正",
+    "groupHant": "兩種譜的共同修正"
+  },
+  {
+    "id": "spacing-corrections-from-the-phase-derivative",
+    "title": "Spacing corrections from the phase derivative",
+    "statement": "At scale 1/n², consecutive unfolded spacing errors converge jointly to −π times the phase derivative. On compact bulk intervals the zeros are simple with high probability. The ordered Ising regime allows all ranks.",
+    "page": 2,
+    "source": "Theorem 1, Eq. (B)"
+  },
+  {
+    "id": "local-clocks-and-smooth-statistics",
+    "title": "Local clocks and smooth statistics",
+    "statement": "The number of roots in a bulk subinterval differs from its phase prediction by a uniformly tight error. The local law along subsequences is a translated lattice, and compactly supported smooth statistics have infinitely divisible limiting fluctuations.",
+    "page": 3,
+    "source": "Theorem 1 and §6"
+  },
+  {
+    "id": "an-arbitrarily-short-fixed-window-identifies-cycles",
+    "title": "An arbitrarily short fixed window identifies cycles",
+    "statement": "Consecutive positions in either spectrum with uniform error smaller in probability than 1/n, or unfolded spacings with error smaller than 1/n², recover every cycle count up to any fixed length with probability tending to one.",
+    "page": 3,
+    "source": "Theorem 2",
+    "group": "The inverse problem",
+    "groupZh": "短环反演",
+    "groupHant": "短環反演"
+  },
+  {
+    "id": "identifiability-from-relative-phase",
+    "title": "Identifiability from relative phase",
+    "statement": "A centered phase or its derivative determines the cycle data. The analytic expansion recovers the counts successively, since the correction at each length involves only earlier proper divisors.",
+    "page": 18,
+    "source": "§6, Observation in the limit"
+  },
+  {
+    "id": "estimators-for-finite-graphs",
+    "title": "Estimators for finite graphs",
+    "statement": "Compact sets of count sequences carrying arbitrarily high probability turn injectivity into a finite-graph recovery statement. The same observations predict the limiting random corrections at other fixed temperatures.",
+    "page": 19,
+    "source": "§6, From injectivity to finite-graph recovery"
+  },
+  {
+    "id": "regular-bases-and-conditioning",
+    "title": "Regular bases and conditioning",
+    "statement": "The forward and inverse laws extend to spin zeros on uniform lifts of connected loopless regular bases and to matching roots for nonbipartite bases. The base nonbacktracking determinant supplies the correction, and conditioning on connectivity preserves the conclusions.",
+    "page": 3,
+    "source": "Theorem 3",
+    "group": "Random lifts",
+    "groupZh": "随机提升图",
+    "groupHant": "隨機提升圖"
+  },
+  {
+    "id": "an-exact-local-representation-for-general-lifts",
+    "title": "An exact local representation for general lifts",
+    "statement": "For eligible weighted bases and intervals satisfying the model-specific tests, an exact filter separates the oscillatory polynomial into two waves. The smooth random amplitude is indexed by projected cycles and gives one simple root per phase level with high probability.",
+    "page": 3,
+    "source": "Theorem 4 and §5"
+  }
+]

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "a-polynomial-transport-algorithm-as-input",
+    "title": "A polynomial transport algorithm as input",
+    "statement": "For rose immersions the paper uses the earlier polynomial-time transport algorithm for U(x)c = dV(x), including the option x ≠ 1. It builds a description of the whole solution coset from this starting point.",
+    "page": 2,
+    "source": "Lemma 3 and §2",
+    "group": "Unrestricted transport",
+    "groupZh": "无约束的扭曲方程",
+    "groupHant": "無約束的扭曲方程"
+  },
+  {
+    "id": "space-bound-for-rational-constraints",
+    "title": "Space bound for rational constraints",
+    "statement": "A compressed description of the solution coset permits a polynomial-space intersection test with a rational constraint.",
+    "page": 2,
+    "source": "§2, pp. 2–3"
+  },
+  {
+    "id": "five-states-suffice-for-pspace-completeness",
+    "title": "Five states suffice for PSPACE-completeness",
+    "statement": "Requiring a solution to send state one to state two in a five-state permutation automaton gives PSPACE-hardness even for xc = cσ(x), with σ a basis permutation and c a positive word with no repeated letter. The general constrained problem is PSPACE-complete.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "Five states",
+    "groupZh": "五状态约束",
+    "groupHant": "五狀態約束"
+  },
+  {
+    "id": "an-infinite-cyclic-stabilizer-as-a-clock",
+    "title": "An infinite cyclic stabilizer as a clock",
+    "statement": "The unfiltered solution group in the hard family is infinite cyclic. Its period encodes a long permutation computation through a shallow address function and a single explicit block.",
+    "page": 4,
+    "source": "§3"
+  },
+  {
+    "id": "a-polynomial-algorithm-at-fixed-source-rank",
+    "title": "A polynomial algorithm at fixed source rank",
+    "statement": "For every fixed source rank the problem for rose immersions with arbitrary rational constraints is in P.",
+    "page": 1,
+    "source": "Theorem 1, fixed rank"
+  },
+  {
+    "id": "undecidable-stabilizers-for-two-fixed-embeddings",
+    "title": "Undecidable stabilizers for two fixed embeddings",
+    "statement": "For fixed embeddings into F(A,b), one of finite index, and a fixed prime p, existence of a nonidentity solution with twist b raised to pᵉ is c.e.-complete as a problem in e.",
+    "page": 1,
+    "source": "Theorem 2",
+    "group": "One varying twist",
+    "groupZh": "单个可变扭曲量",
+    "groupHant": "單個可變扭曲量"
+  },
+  {
+    "id": "a-primitive-generator-is-the-only-possible-witness-needed",
+    "title": "A primitive generator is the only possible witness needed",
+    "statement": "Finite-index completion preserves the variable twists. Each resulting stabilizer is either trivial or cyclic with a primitive generator, despite the undecidable nontriviality test.",
+    "page": 6,
+    "source": "§4 and Theorem 2"
+  }
+]

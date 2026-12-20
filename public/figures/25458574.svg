@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Isolated Poisson precursors separated by an empty interval from a collective packet of zeros</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M12 108 228 108" class="i" stroke-width="0.85" opacity="0.9"/>
+<path d="M21 108 21 83" class="i" opacity="0.9"/>
+<circle cx="21" cy="83" r="5.6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.35s"/>
+<circle cx="21" cy="83" r="2.6" class="g" fill="currentColor" stroke="none"/>
+<path d="M49 108 49 69" class="i" opacity="0.9"/>
+<circle cx="49" cy="69" r="5.6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.82s"/>
+<circle cx="49" cy="69" r="2.6" class="g" fill="currentColor" stroke="none"/>
+<path d="M65 108 65 89" class="i" opacity="0.9"/>
+<circle cx="65" cy="89" r="5.6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.08s"/>
+<circle cx="65" cy="89" r="2.6" class="g" fill="currentColor" stroke="none"/>
+<path d="M79 108 79 74" class="i" opacity="0.9"/>
+<circle cx="79" cy="74" r="5.6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:1.32s"/>
+<circle cx="79" cy="74" r="2.6" class="g" fill="currentColor" stroke="none"/>
+<path d="M123 108 123 108" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="123" cy="108" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M132.47 108 132.47 88.06" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="132.47" cy="88.06" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M138.28 108 138.28 80.18" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="138.28" cy="80.18" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M143.21 108 143.21 74.39" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="143.21" cy="74.39" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M147.65 108 147.65 69.73" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="147.65" cy="69.73" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M151.75 108 151.75 65.82" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="151.75" cy="65.82" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M155.61 108 155.61 62.45" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="155.61" cy="62.45" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M159.27 108 159.27 59.52" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="159.27" cy="59.52" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M162.77 108 162.77 56.93" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="162.77" cy="56.93" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M166.14 108 166.14 54.64" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="166.14" cy="54.64" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M169.39 108 169.39 52.61" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="169.39" cy="52.61" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M172.54 108 172.54 50.8" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="172.54" cy="50.8" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M175.61 108 175.61 49.19" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="175.61" cy="49.19" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M178.6 108 178.6 47.76" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="178.6" cy="47.76" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M181.51 108 181.51 46.49" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="181.51" cy="46.49" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M184.37 108 184.37 45.38" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="184.37" cy="45.38" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M187.16 108 187.16 44.4" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="187.16" cy="44.4" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M189.9 108 189.9 43.56" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="189.9" cy="43.56" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M192.59 108 192.59 42.83" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="192.59" cy="42.83" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M195.24 108 195.24 42.22" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="195.24" cy="42.22" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M197.84 108 197.84 41.72" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="197.84" cy="41.72" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M200.4 108 200.4 41.31" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="200.4" cy="41.31" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M202.93 108 202.93 41.01" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="202.93" cy="41.01" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M205.42 108 205.42 40.8" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="205.42" cy="40.8" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M207.87 108 207.87 40.67" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="207.87" cy="40.67" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M210.3 108 210.3 40.63" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="210.3" cy="40.63" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M212.69 108 212.69 40.67" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="212.69" cy="40.67" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M215.06 108 215.06 40.79" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="215.06" cy="40.79" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M217.4 108 217.4 40.98" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="217.4" cy="40.98" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M219.71 108 219.71 41.25" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="219.71" cy="41.25" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M222 108 222 41.58" class="f" stroke-width="0.82" opacity="0.83"/>
+<circle cx="222" cy="41.58" r="1.52" class="i" fill="currentColor" stroke="none"/>
+<path d="M123 108 124.83 101.86 126.67 97.87 128.5 94.45 130.33 91.36 132.17 88.51 134 85.85 135.83 83.33 137.67 80.95 139.5 78.68 141.33 76.52 143.17 74.45 145 72.46 146.83 70.56 148.67 68.73 150.5 66.98 152.33 65.3 154.17 63.68 156 62.13 157.83 60.64 159.67 59.21 161.5 57.85 163.33 56.54 165.17 55.28 167 54.09 168.83 52.94 170.67 51.86 172.5 50.82 174.33 49.84 176.17 48.91 178 48.03 179.83 47.21 181.67 46.43 183.5 45.7 185.33 45.03 187.17 44.4 189 43.82 190.83 43.29 192.67 42.81 194.5 42.38 196.33 42 198.17 41.66 200 41.37 201.83 41.13 203.67 40.94 205.5 40.79 207.33 40.69 209.17 40.64 211 40.63 212.83 40.67 214.67 40.76 216.5 40.9 218.33 41.08 220.17 41.31 222 41.58" class="g trace" stroke-width="1.7" opacity="0.95" pathLength="1" stroke-dasharray="1 1" style="--wait:0.68s"/>
+<path d="M80 119v5h43v-5" class="g" stroke-width="0.93" opacity="0.9"/>
+</g>
+</svg>

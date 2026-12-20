@@ -1,0 +1,60 @@
+[
+  {
+    "id": "a-critical-count-that-changes-at-dimension-four",
+    "title": "A critical count that changes at dimension four",
+    "statement": "In a critical Ising cube of side L with free boundary and dimension d > 4, the number of Lee–Yang zeros up to C L⁻³ has order L^(d − 4) for sufficiently large fixed C. In four dimensions the same window is eventually empty for each fixed C.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "The first band",
+    "groupZh": "首个零点带",
+    "groupHant": "首個零點帶"
+  },
+  {
+    "id": "separation-from-the-gaussian-field-scale",
+    "title": "Separation from the Gaussian field scale",
+    "statement": "Above four dimensions the first critical height exceeds the inverse standard deviation of total spin by a factor of order L^((d − 4)/2).",
+    "page": 1,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-single-estimate-through-the-thermal-crossover",
+    "title": "A single estimate through the thermal crossover",
+    "statement": "For d > 4 set R to the smaller of L and the inverse square root of the distance to criticality from the high-temperature side. The jth height has order max{R⁻³, (j/V)^(3/4)} uniformly over all ranks in volume V.",
+    "page": 1,
+    "source": "Theorem 2, all ranks",
+    "group": "Uniform rank bounds",
+    "groupZh": "各阶一致估计",
+    "groupHant": "各階一致估計"
+  },
+  {
+    "id": "counting-from-real-field-response",
+    "title": "Counting from real-field response",
+    "statement": "The real-field comparison bounds the number in the first band by constant multiples of V/R⁴ and excludes roots below a smaller constant times R⁻³.",
+    "page": 2,
+    "source": "§2 and Theorem 2"
+  },
+  {
+    "id": "logarithmic-bounds-in-four-dimensions",
+    "title": "Logarithmic bounds in four dimensions",
+    "statement": "Uniform upper and lower bounds retain logarithmic factors in the size, thermal distance and rank scales. In particular the first critical zero is bounded below by L⁻³ times a positive power of log L.",
+    "page": 2,
+    "source": "Theorem 3, finite cubes"
+  },
+  {
+    "id": "the-cubic-mass-scale-above-four-dimensions",
+    "title": "The cubic mass scale above four dimensions",
+    "statement": "On the subcritical side the thermodynamic edge has order m³ for axial mass m, equivalently the inverse susceptibility to power 3/2.",
+    "page": 1,
+    "source": "Theorem 2, infinite volume",
+    "group": "Thermodynamic edge",
+    "groupZh": "热力学极限的谱边",
+    "groupHant": "熱力學極限的譜邊"
+  },
+  {
+    "id": "divergence-relative-to-the-cubic-scale",
+    "title": "Divergence relative to the cubic scale",
+    "statement": "In dimension four, control of cumulants of unbounded order gives an infinite-volume edge whose ratio to m³ diverges on approach to criticality.",
+    "page": 7,
+    "source": "§4 and Theorem 3"
+  }
+]

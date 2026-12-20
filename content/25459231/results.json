@@ -1,0 +1,58 @@
+[
+  {
+    "id": "predicting-across-the-curie-point",
+    "title": "Predicting across the Curie point",
+    "statement": "On uniformly sparse graphs with a unimodular Galton–Watson limit and finite forward mean above one, the mean degree and one high-temperature magnetization curve determine the leading ordered susceptibility. The prediction uses a secant slope minus the tangent slope at the same field.",
+    "page": 2,
+    "source": "Theorem 1, Eqs. (S1)–(S2)"
+  },
+  {
+    "id": "when-the-same-curve-predicts-magnetization",
+    "title": "When the same curve predicts magnetization",
+    "statement": "An infinite fourth degree moment makes the field selected by the secant rule sufficient for the leading spontaneous magnetization. A three-regular tree exhibits the obstruction at finite fourth moment.",
+    "page": 2,
+    "source": "Theorem 1, Eq. (S3) and p. 3"
+  },
+  {
+    "id": "ordered-susceptibility-exponent-one",
+    "title": "Ordered susceptibility exponent one",
+    "statement": "Finite third offspring moment or two-sided degree power bounds with 3 < τ ≤ 5 give inverse-distance growth on the ordered side. At τ = 5 the susceptibility estimate has no logarithmic correction.",
+    "page": 3,
+    "source": "Theorem 2, Eq. (A1)"
+  },
+  {
+    "id": "the-singular-part-of-the-heat-response",
+    "title": "The singular part of the heat response",
+    "statement": "After subtraction of the analytic disordered background, the excess heat response has constant order at finite third offspring moment, inverse logarithmic order at the power-law borderline and a power decay below it.",
+    "page": 3,
+    "source": "Theorem 2, Eq. (A3) and §5"
+  },
+  {
+    "id": "a-necessary-and-sufficient-tail-test",
+    "title": "A necessary and sufficient tail test",
+    "statement": "For every finite forward mean above one the inverse-distance lower bound holds. The matching upper bound is equivalent to a comparison of the excess first-moment tail with the truncated third moment and the tail probability.",
+    "page": 9,
+    "source": "§4.1, Eq. (T2)"
+  },
+  {
+    "id": "the-amplitude-ratio-detects-regular-variation",
+    "title": "The amplitude ratio detects regular variation",
+    "statement": "With regularly varying forward tail of index −p in the nonclassical regime, the ordered-to-disordered amplitude ratio is 1/(p − 1). The converse recovers the tail index from the ratio.",
+    "page": 10,
+    "source": "§§4.2–4.3"
+  },
+  {
+    "id": "the-critical-zero-measure",
+    "title": "The critical zero measure",
+    "statement": "The scaled thermodynamic Lee–Yang measure has an explicit boundary-value parametrization. On the disordered side the cubic scaling law has a gap with square-root onset, while the nonclassical law extends to zero.",
+    "page": 15,
+    "source": "§§7.1–7.2"
+  },
+  {
+    "id": "an-inverse-law-from-high-temperature-zeros",
+    "title": "An inverse law from high-temperature zeros",
+    "statement": "For 2 < γ < 4, regular variation of the high-temperature zero mass with index γ is equivalent to a limiting ordered-to-disordered susceptibility ratio of 1/(γ − 2) at equal distances from criticality.",
+    "page": 16,
+    "source": "§7.3, pp. 16–17"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "prescribed-dynamics-in-a-single-infinite-solution",
+    "title": "Prescribed dynamics in a single infinite solution",
+    "statement": "For every nonempty one-sided subshift X with Π⁰₂ language, a nonerasing Post correspondence table has a unique infinite solution whose orbit closure contains two disjoint conjugate copies of X. Two symbols of lookahead from either end distinguish each row.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "scheduling-the-visible-windows",
+    "title": "Scheduling the visible windows",
+    "statement": "A computable schedule displays the allowed windows with arbitrarily large margins. A bounded number of interfaces separates the displays from the rest of the computation.",
+    "page": 2,
+    "source": "§§1–2"
+  },
+  {
+    "id": "no-excess-entropy-in-the-trace",
+    "title": "No excess entropy in the trace",
+    "statement": "Counting the windows of the entire observable trace, including those crossing interfaces, gives the matching upper bound. The orbit closure has exactly the entropy of X.",
+    "page": 5,
+    "source": "§3"
+  },
+  {
+    "id": "all-invariant-probabilities",
+    "title": "All invariant probabilities",
+    "statement": "Every invariant probability is a mixture of measures on the two copies and point masses at finitely many background fixed points. Every such mixture occurs.",
+    "page": 5,
+    "source": "§4 and Theorem 1"
+  },
+  {
+    "id": "two-ergodic-measures-of-maximal-entropy",
+    "title": "Two ergodic measures of maximal entropy",
+    "statement": "When X has positive entropy and a unique measure of maximal entropy, the orbit closure has exactly two ergodic measures of maximal entropy.",
+    "page": 7,
+    "source": "Corollary 3"
+  },
+  {
+    "id": "the-spectrum-of-attainable-entropies",
+    "title": "The spectrum of attainable entropies",
+    "statement": "The possible entropies are precisely the finite nonnegative reals right-c.e. relative to the halting set. For any integer b ≥ 2, fixed finite alphabets suffice throughout the range from zero to log b.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "complexity-of-the-entropy-comparison",
+    "title": "Complexity of the entropy comparison",
+    "statement": "For every fixed nonnegative computable threshold, deciding whether entropy exceeds it is Σ⁰₃-complete under the promise of a unique infinite solution.",
+    "page": 6,
+    "source": "§5 and Theorem 2"
+  },
+  {
+    "id": "forward-simulation-with-two-separators",
+    "title": "Forward simulation with two separators",
+    "statement": "The appendix gives the forward correspondence table explicitly, including the two separator tiles that carry the simulation between successive displays.",
+    "page": 7,
+    "source": "Appendix A"
+  }
+]

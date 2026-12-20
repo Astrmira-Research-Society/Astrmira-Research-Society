@@ -1,0 +1,58 @@
+[
+  {
+    "id": "infinite-rank-at-the-smallest-possible-source-rank",
+    "title": "Infinite rank at the smallest possible source rank",
+    "statement": "Two embeddings F₃ → F₂ with index-two images have successive domains given by divisibility of the x-exponent by 2ⁱ. Their intersection is the infinite-rank kernel of that exponent. Source rank two cannot exhibit this behaviour.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "changing-the-order-of-the-embeddings",
+    "title": "Changing the order of the embeddings",
+    "statement": "Reversing the two maps gives the kernel of the y-exponent. The ordinary equalizer in the example has rank only two.",
+    "page": 1,
+    "source": "Theorem 1 and Appendix A"
+  },
+  {
+    "id": "undecidable-membership-with-every-square-admitted",
+    "title": "Undecidable membership with every square admitted",
+    "statement": "For one fixed pair with distinct index-two images, stable-domain membership on specified conjugates of a basis letter is Π⁰₁-complete even though every tested element has its square in the domain.",
+    "page": 2,
+    "source": "Theorem 2, Eq. (1)"
+  },
+  {
+    "id": "cyclic-intersection-at-the-second-level",
+    "title": "Cyclic intersection at the second level",
+    "statement": "For the same domain, asking whether a second family of conjugates has any positive power in the domain is Σ⁰₂-complete. The stable domain has no computably enumerable generating set.",
+    "page": 2,
+    "source": "Theorem 2, Eq. (1a)"
+  },
+  {
+    "id": "a-fixed-rank-two-target",
+    "title": "A fixed rank-two target",
+    "statement": "The undecidability conclusions also hold with target F₂ when both images are required to have finite index.",
+    "page": 2,
+    "source": "Theorem 2 and §3"
+  },
+  {
+    "id": "computing-the-entire-cyclic-intersection-tower",
+    "title": "Computing the entire cyclic intersection tower",
+    "statement": "If the successive domain ranks are bounded, a basis of the stable intersection with any given cyclic subgroup is computable without a supplied rank bound.",
+    "page": 6,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "three-possible-tails-for-least-exponents",
+    "title": "Three possible tails for least exponents",
+    "statement": "After an effective finite prefix, least positive exponents in the successive domains are either all infinite, constant and finite, or finite and multiplied by the same integer greater than one after each fixed-length period.",
+    "page": 6,
+    "source": "Theorem 3, eventual behaviour"
+  },
+  {
+    "id": "isolated-ends-of-bounded-rank-intersections",
+    "title": "Isolated ends of bounded-rank intersections",
+    "statement": "In a decreasing tower of ranks at most r, boundary points surviving outside the limit set of the intersection S are isolated. For at least two surviving points their S-orbit count q satisfies 2 rank(S) + q − 2 ≤ max(0,2r − 2).",
+    "page": 6,
+    "source": "Lemma 4"
+  }
+]

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A planted triangular cycle surrounded by locally branching neighbourhoods</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M120 53 120 32" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M120 32 96.88 22.48" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M96.88 22.48 84.04 28.05" class="f" opacity="0.9"/>
+<circle cx="84.04" cy="28.05" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M96.88 22.48 91.69 9.48" class="f" opacity="0.9"/>
+<circle cx="91.69" cy="9.48" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="96.88" cy="22.48" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M120 32 143.12 22.48" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M143.12 22.48 148.31 9.48" class="f" opacity="0.9"/>
+<circle cx="148.31" cy="9.48" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M143.12 22.48 155.96 28.05" class="f" opacity="0.9"/>
+<circle cx="155.96" cy="28.05" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="143.12" cy="22.48" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="32" r="2.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M139.05 86 157.24 96.5" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M157.24 96.5 177.04 81.24" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M177.04 81.24 178.64 67.33" class="f" opacity="0.9"/>
+<circle cx="178.64" cy="67.33" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M177.04 81.24 190.9 83.25" class="f" opacity="0.9"/>
+<circle cx="190.9" cy="83.25" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="177.04" cy="81.24" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M157.24 96.5 153.93 121.28" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M153.93 121.28 162.59 132.28" class="f" opacity="0.9"/>
+<circle cx="162.59" cy="132.28" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M153.93 121.28 142.68 129.62" class="f" opacity="0.9"/>
+<circle cx="142.68" cy="129.62" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="153.93" cy="121.28" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<circle cx="157.24" cy="96.5" r="2.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M100.95 86 82.76 96.5" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M82.76 96.5 86.07 121.28" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M86.07 121.28 97.32 129.62" class="f" opacity="0.9"/>
+<circle cx="97.32" cy="129.62" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M86.07 121.28 77.41 132.28" class="f" opacity="0.9"/>
+<circle cx="77.41" cy="132.28" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="86.07" cy="121.28" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<path d="M82.76 96.5 62.96 81.24" class="i" stroke-width="1.1" opacity="0.9"/>
+<path d="M62.96 81.24 49.1 83.25" class="f" opacity="0.9"/>
+<circle cx="49.1" cy="83.25" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<path d="M62.96 81.24 61.36 67.33" class="f" opacity="0.9"/>
+<circle cx="61.36" cy="67.33" r="1.75" class="i" fill="currentColor" stroke="none"/>
+<circle cx="62.96" cy="81.24" r="2.7" class="i" fill="currentColor" stroke="none"/>
+<circle cx="82.76" cy="96.5" r="2.8" class="i" fill="currentColor" stroke="none"/>
+<path d="M120 53 139.05 86 100.95 86 120 53" class="i" stroke-width="1.4"/>
+<path d="M120 53 139.05 86 100.95 86 120 53" class="g trace" stroke-width="2.1" pathLength="1" stroke-dasharray="1 1"/>
+<circle cx="120" cy="53" r="6" class="g beat" stroke-width="0.85" opacity="0.9"/>
+<circle cx="120" cy="53" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="139.05" cy="86" r="6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.45s"/>
+<circle cx="139.05" cy="86" r="3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="100.95" cy="86" r="6" class="g beat" stroke-width="0.85" opacity="0.9" style="--wait:0.9s"/>
+<circle cx="100.95" cy="86" r="3" class="g" fill="currentColor" stroke="none"/>
+</g>
+</svg>

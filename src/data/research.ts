@@ -19,6 +19,8 @@ export const topics = {
   correspondence: ['cs', '波斯特对应问题', 'Post correspondence'],
   groups: ['maths', '群的结构与可判定性', 'Group structure and decidability'],
   adic: ['maths', 'p 进分析与分形几何', 'p-adic analysis and fractal geometry'],
+  rare: ['physics', '无序铁磁体与稀有零点', 'Disordered ferromagnets and rare zeros'],
+  fk: ['physics', 'FK–伊辛模型的连通概率', 'Connectivity in FK–Ising models'],
 } as const;
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];

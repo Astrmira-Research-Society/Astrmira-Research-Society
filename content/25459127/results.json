@@ -1,0 +1,58 @@
+[
+  {
+    "id": "an-odd-progression-from-each-hub",
+    "title": "An odd progression from each hub",
+    "statement": "On sampled configuration graphs with degree survival exponent γ > 2 at a fixed strictly subcritical coupling, the extreme Lee–Yang zeros converge jointly with the extreme degrees. A Poisson degree point X contributes all odd multiples of c/X.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-smallest-zero-and-the-maximum-degree",
+    "title": "The smallest zero and the maximum degree",
+    "statement": "The product of the first zero and the largest degree converges in probability to c. In the extreme-degree normalization the first zero has limiting survival probability exp(−(y/c)^(γ)).",
+    "page": 2,
+    "source": "Theorem 1, first rank"
+  },
+  {
+    "id": "an-entire-function-limit",
+    "title": "An entire-function limit",
+    "statement": "Removing finitely many quenched log cumulants gives locally uniform convergence at the extreme scale, so the limiting cluster process also describes the zeros near the origin.",
+    "page": 7,
+    "source": "§4 and Theorem 1"
+  },
+  {
+    "id": "residues-locate-the-generating-hub",
+    "title": "Residues locate the generating hub",
+    "statement": "At any fixed rank, with high probability the zero is simple and the responsible hub is uniquely matched. The site residues approach its normalized zero-field correlation row in total variation.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-geometric-profile-by-distance",
+    "title": "A geometric profile by distance",
+    "statement": "The limiting residue mass at positive distance ℓ is (1 − tν)(tν)^(ℓ − 1). The generating vertex itself carries only a vanishing fraction of the mass.",
+    "page": 10,
+    "source": "§5 and Theorem 2"
+  },
+  {
+    "id": "counts-at-intermediate-ranks",
+    "title": "Counts at intermediate ranks",
+    "statement": "For shrinking windows containing a diverging expected number of extreme degrees, the zero count divided by n times the degree tail at reciprocal window size converges to c^(−γ)(1 − 2^(−γ))ζ(γ).",
+    "page": 2,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "when-the-first-roots-share-a-source",
+    "title": "When the first roots share a source",
+    "statement": "For i.i.d. degrees, a single hub generates all the first k roots with limiting probability (2k − 1)^(−γ). This gives an atom at three in the limiting second-to-first ratio.",
+    "page": 12,
+    "source": "Corollary 5"
+  },
+  {
+    "id": "recovering-the-degree-tail",
+    "title": "Recovering the degree tail",
+    "statement": "At a fixed strictly subcritical temperature, regular variation of the thermodynamic zero mass at zero with index γ > 2 is equivalent to the corresponding degree-tail law. The same odd-harmonic constant relates their asymptotic equivalents.",
+    "page": 13,
+    "source": "§7 and Theorem 4"
+  }
+]
