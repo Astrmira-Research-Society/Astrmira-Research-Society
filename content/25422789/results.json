@@ -4,7 +4,10 @@
     "title": "A strict logarithmic gap for all comparable prefixes",
     "statement": "For two injective morphisms into the binary free monoid, unbounded maximal delay L∗ over prefix-comparable inputs forces lim inf L∗(N)/log₂ N > 1. At or below coefficient one, exploration of the reachable signed remainders terminates and computes an automaton for all matches without a supplied onset or additive constant.",
     "page": 1,
-    "source": "Theorem 1"
+    "source": "Theorem 1",
+    "group": "The logarithmic boundary",
+    "groupZh": "对数分界",
+    "groupHant": "對數分界"
   },
   {
     "id": "what-changes-on-prefixes-of-actual-matches",
@@ -28,25 +31,59 @@
     "source": "§2, following Eq. (2)"
   },
   {
+    "id": "an-exact-criterion-for-eventual-delay-envelopes",
+    "title": "An exact criterion for eventual delay envelopes",
+    "statement": "For a fixed nonnegative envelope f and the promise L∗(N) ≤ f(N) eventually, solvability is decidable exactly when lim inf f(N)/log₂ N ≤ 1. The criterion is unchanged if the promise is imposed at both ends.",
+    "page": 2,
+    "source": "Corollary 4"
+  },
+  {
+    "id": "the-price-of-an-epsilon-margin",
+    "title": "The price of an ε margin",
+    "statement": "As positive rational ε tends to zero, the minimum arity for a complete problem under a leading coefficient at most 1 + ε is Θ(log₂(1/ε)). The order is the same when the delay bound is required at both ends.",
+    "page": 2,
+    "source": "Theorem 2",
+    "group": "The cost in pairs",
+    "groupZh": "逼近阈值的代价",
+    "groupHant": "逼近閾值的代價"
+  },
+  {
+    "id": "an-explicit-obstruction-from-the-length-lists",
+    "title": "An explicit obstruction from the length lists",
+    "statement": "For n ≥ 2 pairs with unequal row length lists, the Kraft sum for the average lengths falls short of one by at least δ 2⁻ⁿ, where δ = (1 − 1/√2)²/2. Unbounded delay forces the liminf coefficient to be at least 1 + δ 2⁻ⁿ/ln n. This yields a lower bound log₂(1/ε) − O(log log(1/ε)) on the necessary arity.",
+    "page": 16,
+    "source": "§6, arity-only gap"
+  },
+  {
+    "id": "packing-a-large-radix-into-few-rules",
+    "title": "Packing a large radix into few rules",
+    "statement": "A reversible odometer uses two digits of each bit cost from 2 through k. Fixed-cost words form its cells, giving a large radix with only linearly many local rules in k. The digit code can be read uniquely from either end.",
+    "page": 16,
+    "source": "§6, dense reversible odometer, pp. 16–18"
+  },
+  {
+    "id": "the-matched-upper-bound-at-both-ends",
+    "title": "The matched upper bound at both ends",
+    "statement": "With cell capacity P, overhead L and radix D, the replacement clocks realize the coefficient (P + L)/(1 + log₂ D). It can be placed in (1, 1 + ε] with O(log(1/ε)) pairs while retaining one varying image and the bijective first-return representation.",
+    "page": 21,
+    "source": "§6, cost calculation"
+  },
+  {
     "id": "a-sharp-two-ended-profile-above-the-threshold",
     "title": "A sharp two-ended profile above the threshold",
     "statement": "For every rational c > 1 a fixed-arity family with binary output and both rows injective has maximal delay c(log₂ N − log₂ log₂ N) + O(1) at each end. The error is uniform over the parameter, and only one image uvᵉw varies.",
-    "page": 1,
-    "source": "Theorem 2 and §5.7"
+    "page": 2,
+    "source": "Theorem 3 and §5.7",
+    "group": "Two-ended constructions",
+    "groupZh": "双向构造",
+    "groupHant": "雙向構造"
   },
   {
     "id": "bijective-generation-at-near-logarithmic-delay",
     "title": "Bijective generation at near-logarithmic delay",
     "statement": "For an effective enumeration of computably enumerable languages, a projection keeping one tile per output letter maps first returns of table e bijectively to the words of language e. Retaining the starter as a delimiter also describes all concatenated returns.",
-    "page": 1,
-    "source": "Theorem 2 and the first-return decomposition on p. 2"
-  },
-  {
-    "id": "an-exact-criterion-for-eventual-delay-envelopes",
-    "title": "An exact criterion for eventual delay envelopes",
-    "statement": "For a fixed nonnegative envelope f and the promise L∗(N) ≤ f(N) eventually, solvability is decidable exactly when lim inf f(N)/log₂ N ≤ 1. The criterion is unchanged if the promise is imposed at both ends.",
     "page": 2,
-    "source": "Corollary 3"
+    "source": "Theorem 3 and the first-return decomposition"
   },
   {
     "id": "a-counter-realizing-the-second-logarithm",
@@ -56,24 +93,27 @@
     "source": "§§3.1–3.2, pp. 4–5"
   },
   {
+    "id": "two-uses-of-the-variable-tile-and-sparse-returns",
+    "title": "Two uses of the variable tile and sparse returns",
+    "statement": "Uniform bounds at each fixed length from both ends force any match using the variable tile to use it at least twice once the repeated segment reaches the opposite image length. The construction uses exactly two tests, changes the leading row once and has only O(log log(N + 4)) first returns through length N.",
+    "page": 10,
+    "source": "§5.1 and §5.7"
+  },
+  {
     "id": "undecidability-with-at-most-one-first-return",
     "title": "Undecidability with at most one first return",
     "statement": "For every rational ε > 0, a family with one variable image has an effective uniform bound L∗(N) ≤ (1 + ε)log₂(N + 1) + K. Solvability is Σ⁰₁-complete even though each equality language contains only the empty word or is generated by one nonempty match.",
     "page": 5,
-    "source": "Theorem 4, part 1"
+    "source": "Theorem 5, first family",
+    "group": "Decision problems near the boundary",
+    "groupZh": "阈值附近的判定问题",
+    "groupHant": "閾值附近的判定問題"
   },
   {
     "id": "regularity-and-bounded-live-delay",
     "title": "Regularity and bounded live delay",
     "statement": "In a second fixed-arity family under the same all-prefix bound, regularity of the equality language is equivalent to bounded live delay. Both tests are Σ⁰₂-complete, while nonempty solvability is Σ⁰₁-complete.",
     "page": 5,
-    "source": "Theorem 4, part 2"
-  },
-  {
-    "id": "two-uses-of-the-variable-tile-and-sparse-returns",
-    "title": "Two uses of the variable tile and sparse returns",
-    "statement": "Uniform bounds at each fixed length from both ends force any match using the variable tile to use it at least twice once the repeated segment reaches the opposite image length. The construction uses exactly two tests, changes the leading row once and has only O(log log(N + 4)) first returns through length N.",
-    "page": 10,
-    "source": "§5.1 and §5.7"
+    "source": "Theorem 5, second family"
   }
 ]

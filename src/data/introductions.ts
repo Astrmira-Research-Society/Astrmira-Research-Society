@@ -1,4 +1,8 @@
 export const introductions = {
+  adic: [
+    '在 2 进整数中，两个集合相加，和集可以有满维数，测度却仍为零。改变其中一个集合的伸缩比例，这种现象在哪些方向上会出现？',
+    'In the 2-adic integers, a sum of two sets can have full dimension and still have Haar measure zero. For which multipliers c does this happen to K + cK?',
+  ],
   groups: [
     '两个自由群嵌入在哪些元素上取值相同？这些元素组成的子群叫作等化子。它可以有多大？能否判定其中有非单位元？这里也收录了关于共轭类和自相似群的研究。',
     'The elements on which two free-group embeddings agree form a subgroup called the equalizer. How large can its rank be? Can we decide whether it contains a nonidentity element? This collection also covers conjugacy classes and self-similar groups.',

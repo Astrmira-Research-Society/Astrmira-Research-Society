@@ -1,0 +1,51 @@
+[
+  {
+    "id": "finite-equality-at-width-two",
+    "title": "Finite equality at width two",
+    "statement": "For elementary endomorphisms of a common variable alphabet, existence of a nonempty finite match is c.e.-complete even when both lists are bifix codes and each image has length one or two.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-right-infinite-problem",
+    "title": "The right-infinite problem",
+    "statement": "Under the same restrictions, equality of the two infinite outputs starting at their first symbols is co-c.e.-complete.",
+    "page": 1,
+    "source": "Theorem 1, infinite words"
+  },
+  {
+    "id": "hardness-near-a-pair-of-free-bases",
+    "title": "Hardness near a pair of free bases",
+    "statement": "Both hardness results survive a uniform bound on the number of common indices that must be deleted to make each remaining row independently extendible to a free group basis.",
+    "page": 1,
+    "source": "Theorem 1 and §7"
+  },
+  {
+    "id": "a-representative-test-for-elementarity",
+    "title": "A representative test for elementarity",
+    "statement": "A list of distinct words of lengths one or two is elementary exactly when each word can be assigned an occurrence of a letter and the assigned letters are pairwise distinct.",
+    "page": 2,
+    "source": "Lemma 2"
+  },
+  {
+    "id": "reversible-gates-with-short-images",
+    "title": "Reversible gates with short images",
+    "statement": "The construction realizes reversible operations in layers of width-two tiles. A seam gate exchanges payloads in adjacent columns, and a movable wall inserts and removes columns while maintaining distinct representatives.",
+    "page": 3,
+    "source": "§§2–4"
+  },
+  {
+    "id": "controlling-the-algebraic-defect",
+    "title": "Controlling the algebraic defect",
+    "statement": "Completion to endomorphisms preserves bifix coding. Square relations normally generate the kernel of each row map, and the rational nullity of each incidence matrix equals the number of its squares, uniformly bounded over the reduction.",
+    "page": 7,
+    "source": "§7, square completion"
+  },
+  {
+    "id": "one-row-with-an-effective-left-inverse",
+    "title": "One row with an effective left inverse",
+    "statement": "If one induced free group morphism has a computable left inverse, a fixed subgroup calculation and a folded intersection compute the entire positive equality language as a regular language. This applies to a single basis-extendible row or bifix forest row.",
+    "page": 7,
+    "source": "§7, converse, pp. 7–8"
+  }
+]

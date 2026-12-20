@@ -24,17 +24,24 @@
     "source": "Theorem 2"
   },
   {
+    "id": "polynomial-proofs-for-controlled-two-tile-tables",
+    "title": "Polynomial proofs for controlled two-tile tables",
+    "statement": "In expanded input size the invariant has a polynomial-size nondeterministic automaton. When neither row is periodic, a deterministic automaton of polynomial size can be constructed in polynomial time.",
+    "page": 5,
+    "source": "Theorem 2 and §3.6"
+  },
+  {
     "id": "two-sufficient-conditions-at-arbitrary-arity",
     "title": "Two sufficient conditions at arbitrary arity",
     "statement": "Regular safety certificates can also be constructed for any number of tiles when an integer letter score has strictly positive drift on every tile or when one row is periodic. In the periodic case a unary stack with finite control handles the restricted region, including erasures.",
     "page": 7,
-    "source": "§§3.3 and 3.6, pp. 7–10"
+    "source": "§§3.3 and 3.6, pp. 7–11"
   },
   {
     "id": "four-tiles-can-defeat-regular-separation",
     "title": "Four tiles can defeat regular separation",
     "statement": "A binary table of four nonempty pairs has two injective rows and no nonempty match, yet no regular set contains the reachable residuals and excludes every residual that can reach equality. Reachable and coaccessible powers on one encoded rail defeat every eventual period.",
-    "page": 10,
+    "page": 11,
     "source": "Theorem 3 and §4.4"
   },
   {
@@ -42,7 +49,7 @@
     "title": "Interpolation as a bound on jumps",
     "statement": "A chain of k regular interpolants exists exactly when some finite regular coloring prevents a path to equality using at most k jumps between states of the same color. Regular induction requires one coloring that works for every finite jump budget.",
     "page": 13,
-    "source": "§5.1, coloring lemma",
+    "source": "§5.1, coloring criterion",
     "group": "Proof hierarchies",
     "groupZh": "证明的层级",
     "groupHant": "證明的層級"
@@ -58,7 +65,7 @@
     "id": "all-finite-depths-versus-a-computable-choice",
     "title": "All finite depths versus a computable choice",
     "statement": "Having interpolants separately at every finite depth is Π⁰₃-complete. Having a computable procedure selecting them at every depth is Σ⁰₃-complete. The hierarchy from induction through uniform choice and all finite depths down to single separation is strict.",
-    "page": 14,
+    "page": 13,
     "source": "Theorem 4 and §§5.3–5.5"
   },
   {
@@ -66,7 +73,7 @@
     "title": "Realizing arbitrary decreasing sequences of finite tests",
     "statement": "A single family with one variable bottom word realizes any uniformly Σ⁰₂ decreasing sequence as the finite separation levels. A Σ⁰₁ subpredicate of their intersection can independently specify when induction holds.",
     "page": 14,
-    "source": "§§5.3–5.4"
+    "source": "§§5.3–5.4 and §6"
   },
   {
     "id": "computing-interpolants-from-size-majorants",
@@ -90,7 +97,7 @@
     "source": "Theorem 5 and §§7.2–7.3",
     "group": "Regular enclosures",
     "groupZh": "正则包络",
-    "groupHant": "正規包絡"
+    "groupHant": "正則包絡"
   },
   {
     "id": "criteria-using-independent-common-outputs",
@@ -105,5 +112,29 @@
     "statement": "A linear intersection can contain genuinely unbounded reachable excess. Conversely, even a supplied regular forward enclosure with quadratic cumulative growth permits undecidable solvability at fixed arity with two binary prefix codes. Any negative instance lacking a regular invariant needs at least quadratic intersection growth in every such pair of enclosures.",
     "page": 23,
     "source": "§§7.3–7.5"
+  },
+  {
+    "id": "quasipolynomial-exact-reachability-versus-polynomial-induction",
+    "title": "Quasipolynomial exact reachability versus polynomial induction",
+    "statement": "For a family of unsolvable three-pair binary tables of written length N with no infinite path, the minimum NFA size b for the exact signed reachable set satisfies log₂ b = Θ((log₂ N)²). A polynomial-size DFA suffices for an inductive safety proof.",
+    "page": 24,
+    "source": "Theorem 6",
+    "group": "Finite comparison trees",
+    "groupZh": "有限比较树",
+    "groupHant": "有限比較樹"
+  },
+  {
+    "id": "a-finite-queue-that-forces-large-exact-automata",
+    "title": "A finite queue that forces large exact automata",
+    "statement": "Successive expansions of a queue of gap lengths force a long residual before the first obstructing odd price stops the path. Pumping and a trie bound give both estimates, including log₂ b ≥ (1 − o(1))(log₂ N)².",
+    "page": 25,
+    "source": "§8, Eqs. (8.2)–(8.3), pp. 25–26"
+  },
+  {
+    "id": "polynomial-guards-on-the-original-words",
+    "title": "Polynomial guards on the original words",
+    "statement": "Short gap patterns persist or rule out continuation. A deterministic automaton checks these guards directly on signed residuals without an auxiliary queue, computation history or extra track.",
+    "page": 26,
+    "source": "§8, short guard patterns, pp. 26–27"
   }
 ]

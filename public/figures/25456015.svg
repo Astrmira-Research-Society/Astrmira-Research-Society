@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Three joint ranks at six pairs: the hard interval runs from two through eight</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 12 30 138" class="g" stroke-width="0.9" opacity="0.9" stroke-dasharray="2 4"/>
+<circle cx="30" cy="14" r="2" class="g" fill="currentColor" stroke="none"/>
+<circle cx="30" cy="136" r="2" class="g" fill="currentColor" stroke="none"/>
+<path d="M156 12 156 138" class="g" stroke-width="0.9" opacity="0.9" stroke-dasharray="2 4"/>
+<circle cx="156" cy="14" r="2" class="g" fill="currentColor" stroke="none"/>
+<circle cx="156" cy="136" r="2" class="g" fill="currentColor" stroke="none"/>
+<path d="M21 22 21 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M39 22 39 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M57 22 57 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M75 22 75 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M93 22 93 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M111 22 111 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M129 22 129 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M147 22 147 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M165 22 165 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M183 22 183 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M201 22 201 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M219 22 219 128" class="f" stroke-width="0.55" opacity="0.51"/>
+<path d="M21 39C27.84 27 32.16 27 39 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M21 39C27.84 51 32.16 51 39 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 39C45.84 27 50.16 27 57 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 39C45.84 51 50.16 51 57 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 39C63.84 27 68.16 27 75 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 39C63.84 51 68.16 51 75 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 39C81.84 27 86.16 27 93 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 39C81.84 51 86.16 51 93 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 39C99.84 27 104.16 27 111 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 39C99.84 51 104.16 51 111 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 39C117.84 27 122.16 27 129 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 39C117.84 51 122.16 51 129 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 39C135.84 27 140.16 27 147 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 39C135.84 51 140.16 51 147 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 39C153.84 27 158.16 27 165 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 39C153.84 51 158.16 51 165 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 39C171.84 27 176.16 27 183 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 39C171.84 51 176.16 51 183 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 39C189.84 27 194.16 27 201 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 39C189.84 51 194.16 51 201 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 39C207.84 27 212.16 27 219 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 39C207.84 51 212.16 51 219 39" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M14 39 226 39" class="i" stroke-width="0.8" opacity="0.8"/>
+<path d="M39 39 147 39" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1"/>
+<circle cx="21" cy="39" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="39" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="39" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="57" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="57" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="75" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="75" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="93" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="93" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="111" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="111" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="129" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="129" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="147" cy="39" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="147" cy="39" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="165" cy="39" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="183" cy="39" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="201" cy="39" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="219" cy="39" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<path d="M21 75C27.84 70 32.16 70 39 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M21 75C27.84 80 32.16 80 39 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 75C45.84 70 50.16 70 57 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 75C45.84 80 50.16 80 57 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 75C63.84 70 68.16 70 75 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 75C63.84 80 68.16 80 75 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 75C81.84 70 86.16 70 93 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 75C81.84 80 86.16 80 93 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 75C99.84 70 104.16 70 111 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 75C99.84 80 104.16 80 111 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 75C117.84 70 122.16 70 129 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 75C117.84 80 122.16 80 129 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 75C135.84 70 140.16 70 147 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 75C135.84 80 140.16 80 147 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 75C153.84 70 158.16 70 165 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 75C153.84 80 158.16 80 165 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 75C171.84 70 176.16 70 183 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 75C171.84 80 176.16 80 183 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 75C189.84 70 194.16 70 201 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 75C189.84 80 194.16 80 201 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 75C207.84 70 212.16 70 219 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 75C207.84 80 212.16 80 219 75" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M14 75 226 75" class="i" stroke-width="0.8" opacity="0.8"/>
+<path d="M39 75 147 75" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.27s"/>
+<circle cx="21" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="39" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="39" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="57" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="57" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="75" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="75" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="93" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="93" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="111" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="111" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="129" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="129" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="147" cy="75" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="147" cy="75" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="165" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="183" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="201" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="219" cy="75" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<path d="M21 111C27.84 119 32.16 119 39 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M21 111C27.84 103 32.16 103 39 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 111C45.84 119 50.16 119 57 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M39 111C45.84 103 50.16 103 57 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 111C63.84 119 68.16 119 75 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M57 111C63.84 103 68.16 103 75 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 111C81.84 119 86.16 119 93 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M75 111C81.84 103 86.16 103 93 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 111C99.84 119 104.16 119 111 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M93 111C99.84 103 104.16 103 111 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 111C117.84 119 122.16 119 129 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M111 111C117.84 103 122.16 103 129 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 111C135.84 119 140.16 119 147 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M129 111C135.84 103 140.16 103 147 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 111C153.84 119 158.16 119 165 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M147 111C153.84 103 158.16 103 165 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 111C171.84 119 176.16 119 183 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M165 111C171.84 103 176.16 103 183 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 111C189.84 119 194.16 119 201 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M183 111C189.84 103 194.16 103 201 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 111C207.84 119 212.16 119 219 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M201 111C207.84 103 212.16 103 219 111" class="f" stroke-width="0.78" opacity="0.74"/>
+<path d="M14 111 226 111" class="i" stroke-width="0.8" opacity="0.8"/>
+<path d="M39 111 147 111" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.54s"/>
+<circle cx="21" cy="111" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="39" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="39" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="57" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="57" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="75" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="75" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="93" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="93" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="111" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="111" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="129" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="129" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="147" cy="111" r="5" class="g" stroke-width="0.9" opacity="0.94"/>
+<circle cx="147" cy="111" r="2.3" class="g" fill="currentColor" stroke="none"/>
+<circle cx="165" cy="111" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="183" cy="111" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="201" cy="111" r="2.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="219" cy="111" r="2.9" class="i" fill="currentColor" stroke="none"/>
+</g>
+</svg>

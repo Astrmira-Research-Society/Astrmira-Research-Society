@@ -1,0 +1,51 @@
+[
+  {
+    "id": "two-matrices-suffice",
+    "title": "Two matrices suffice",
+    "statement": "Two explicit matrices generate a torsion-free, residually finite Howson subgroup of SL₃(ℤ). Every finitely generated subgroup is finitely presented.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "exact-unbounded-ranks-for-fixed-input-ranks",
+    "title": "Exact unbounded ranks for fixed input ranks",
+    "statement": "A fixed rank-two free subgroup H meets Kⱼ, a two-generator subgroup isomorphic to the ambient group, in a free group of rank 1 + 49ʲ for every j ≥ 0. The first ranks are 2, 50 and 2402.",
+    "page": 1,
+    "source": "Theorem 1, Eq. (1)"
+  },
+  {
+    "id": "a-translation-lattice-and-a-finite-stabilizer-core",
+    "title": "A translation lattice and a finite stabilizer core",
+    "statement": "The orientation-preserving subgroup splits over its translation lattice. For faithful projections, subtracting the two translation cocycles reduces intersection to a stabilizer, whose reduced return paths have bounded excursions.",
+    "page": 2,
+    "source": "§§1–2"
+  },
+  {
+    "id": "the-finite-orbit-behind-the-rank-formula",
+    "title": "The finite orbit behind the rank formula",
+    "statement": "The intersection index in H equals the size of the affine orbit of zero modulo 7ʲ. Two independent translations modulo seven lift through all powers, yielding the full orbit of size 49ʲ.",
+    "page": 3,
+    "source": "§3, pp. 3–4"
+  },
+  {
+    "id": "an-effective-affine-trichotomy",
+    "title": "An effective affine trichotomy",
+    "statement": "A finitely generated integral affine group in dimension two is strongly Howson if its translation kernel is trivial or its linear projection virtually cyclic. Otherwise it is Howson but not strongly Howson when the projection has no parabolic, and fails the Howson property when a parabolic occurs.",
+    "page": 4,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "stabilizers-for-faithful-affine-lifts",
+    "title": "Stabilizers for faithful affine lifts",
+    "statement": "For a faithful projection to a parabolic-free subgroup of SL₂(ℤ), the origin stabilizer is finitely generated. The proof uses a bounded core for reduced return paths.",
+    "page": 4,
+    "source": "Lemma 3, pp. 4–6"
+  },
+  {
+    "id": "detecting-the-two-failure-modes",
+    "title": "Detecting the two failure modes",
+    "statement": "In the non-virtually-cyclic case with translations, finite quotients witness the failure of a uniform intersection bound. A parabolic supplies an infinitely generated intersection. Passing to congruence subgroups and folding makes the classification effective.",
+    "page": 6,
+    "source": "§4, final two cases and decision tests"
+  }
+]

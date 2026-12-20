@@ -1,5 +1,627 @@
 [
   {
+    "id": "25456015",
+    "date": "2026-12-20",
+    "original": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456015",
+    "family": "10.5281/zenodo.25456014",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456015",
+    "license": "cc-by-4.0",
+    "abstract": "Can six words arranged in three pairs be spelled using just two dictionary words? If they cannot, finite Post correspondence for the table is decidable. For every fixed n ≥ 3 we determine the decision boundary at every feasible rank of the 2n entries. Rank may mean the rank of the generated group, the size of the basis of the free hull, or minimum dictionary size. All three give the same answer. Rank one and ranks at least 2n − 3 admit decision. Every rank from two through 2n − 4 gives a computably enumerable complete problem. The boundary also agrees when the two row ranks are prescribed below n. On the hard side all pairs can be indispensable and the letter frequencies of a solution can be known in advance. On the upper side the main step is to turn a bound on subgroup intersection into an algorithm for positive words on a graph of cycle rank at most three.",
+    "keywords": [
+      "Post correspondence problem",
+      "Decidability",
+      "Free groups",
+      "Free monoids",
+      "Combinatorics on words",
+      "Subgroup intersections"
+    ],
+    "versions": [
+      {
+        "title": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
+        "doi": "10.5281/zenodo.25456015",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456015"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "rank-threshold-pcp-source.zip",
+        "url": "https://zenodo.org/records/25456015/files/rank-threshold-pcp-source.zip"
+      },
+      {
+        "name": "rank-threshold-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25456015/files/rank-threshold-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25297734"
+      }
+    ],
+    "pages": 22,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25456175",
+    "date": "2026-12-20",
+    "original": "Post Correspondence Is Undecidable for Elementary Morphisms of Width Two",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456175",
+    "family": "10.5281/zenodo.25456174",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456175",
+    "license": "cc-by-4.0",
+    "abstract": "Even when each letter has an image of length one or two, equality of two elementary morphisms on a nonempty word is c.e.-complete. This answers a question of Halava, Hirvensalo and de Wolf. Both morphisms can be bifix endomorphisms of the same variable alphabet. On right-infinite words the problem is co-c.e.-complete. A bounded number of deletions makes both rows subsets of free group bases. With no deletions in even one row the entire finite equality language is effectively regular. The reduction uses a reversible array whose gates admit distinct letter representatives on each side.",
+    "keywords": [
+      "Post correspondence problem",
+      "Elementary morphisms",
+      "Bifix codes",
+      "Undecidability",
+      "Infinite words",
+      "Reversible computation"
+    ],
+    "versions": [
+      {
+        "title": "Post Correspondence Is Undecidable for Elementary Morphisms of Width Two",
+        "doi": "10.5281/zenodo.25456175",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456175"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "elementary-correspondence-source.zip",
+        "url": "https://zenodo.org/records/25456175/files/elementary-correspondence-source.zip"
+      },
+      {
+        "name": "elementary-correspondence-checks.zip",
+        "url": "https://zenodo.org/records/25456175/files/elementary-correspondence-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      }
+    ],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25456187",
+    "date": "2026-12-20",
+    "original": "A Two-Generator Howson Group with Unbounded Intersection Ranks",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456187",
+    "family": "10.5281/zenodo.25456186",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456187",
+    "license": "cc-by-4.0",
+    "abstract": "In a torsion-free Howson subgroup of SL₃(ℤ) generated by two explicit matrices, a fixed free subgroup of rank two meets isomorphic copies of the ambient group in free groups of ranks 1 + 49ʲ. The group is residually finite and coherent. We classify finitely generated integral affine groups in dimension two by the two Howson properties.",
+    "keywords": [
+      "Howson property",
+      "Strongly Howson groups",
+      "Subgroup intersections",
+      "Affine groups",
+      "Residual finiteness",
+      "Free groups"
+    ],
+    "versions": [
+      {
+        "title": "A Two-Generator Howson Group with Unbounded Intersection Ranks",
+        "doi": "10.5281/zenodo.25456187",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456187"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "howson-two-generators-source.zip",
+        "url": "https://zenodo.org/records/25456187/files/howson-two-generators-source.zip"
+      },
+      {
+        "name": "howson-two-generators-checks.zip",
+        "url": "https://zenodo.org/records/25456187/files/howson-two-generators-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25422789",
+    "date": "2026-12-20",
+    "original": "A Sharp Logarithmic Threshold for Injective Post Correspondence: The Cost of Approaching the Threshold",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456098",
+    "family": "10.5281/zenodo.25422788",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456098",
+    "license": "cc-by-4.0",
+    "abstract": "For two injective morphisms into the binary free monoid, let L_*(N) measure the largest length difference on prefix-comparable inputs of at most N letters. If liminf L_*(N)/log₂ N ≤ 1, a finite search computes the entire language of matches. For every rational c > 1, solvability is undecidable in a family with only one varying word and fixed arity. From either end the largest delay is c(log₂ N − log₂ log₂ N) + O(1), uniformly over the family. We determine the price of approaching the threshold. The least number of pairs permitting a complete problem with leading coefficient at most 1 + ε is Θ(log(1/ε)). The lower bound uses only the two length lists. A reversible clock whose digits have different bit costs attains the order from both ends at once.",
+    "keywords": [
+      "Post correspondence problem",
+      "Injective morphisms",
+      "Delay",
+      "Decidability",
+      "Reversible computation",
+      "Arity bounds",
+      "Reversible clocks"
+    ],
+    "versions": [
+      {
+        "title": "A Sharp Logarithmic Threshold for Injective Post Correspondence: The Cost of Approaching the Threshold",
+        "doi": "10.5281/zenodo.25456098",
+        "date": "2026-12-20",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25456098"
+      },
+      {
+        "title": "A Sharp Logarithmic Threshold for Injective Post Correspondence",
+        "doi": "10.5281/zenodo.25422789",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422789"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "injective-pcp-log-threshold-v2-source.zip",
+        "url": "https://zenodo.org/records/25456098/files/injective-pcp-log-threshold-v2-source.zip"
+      },
+      {
+        "name": "injective-pcp-log-threshold-v2-checks.zip",
+        "url": "https://zenodo.org/records/25456098/files/injective-pcp-log-threshold-v2-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 22,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25456189",
+    "date": "2026-12-20",
+    "original": "When No Computable Invariant Proves Nonexistence in Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456189",
+    "family": "10.5281/zenodo.25456188",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456189",
+    "license": "cc-by-4.0",
+    "abstract": "For one fixed unsolvable binary Post correspondence table, the reachable remainders and the remainders from which equality can be reached form an effectively inseparable pair. No inductive set of signed remainders proving safety has decidable membership. The oracles computing such a set are exactly those computing a binary diagonally noncomputable function. We also prove that existence of a computable invariant is Σ⁰₃-complete. Hardness persists among unsolvable tables of fixed arity with one varying image. The upper row is a prefix code and the lower row a suffix code. The construction retains a visible numerical label during reversible simulation, permitting an exact reachability decision in the positive cases of the index reduction.",
+    "keywords": [
+      "Post correspondence problem",
+      "Computability theory",
+      "Inductive invariants",
+      "Effective inseparability",
+      "Arithmetical hierarchy",
+      "Reversible computation"
+    ],
+    "versions": [
+      {
+        "title": "When No Computable Invariant Proves Nonexistence in Post Correspondence",
+        "doi": "10.5281/zenodo.25456189",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456189"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "computable-pcp-invariants-source.zip",
+        "url": "https://zenodo.org/records/25456189/files/computable-pcp-invariants-source.zip"
+      },
+      {
+        "name": "computable-pcp-invariants-checks.zip",
+        "url": "https://zenodo.org/records/25456189/files/computable-pcp-invariants-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(96)00081-3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3703595.3705886"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422819"
+      }
+    ],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25422819",
+    "date": "2026-12-20",
+    "original": "Regular Proofs and Undecidable Reachability in Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456104",
+    "family": "10.5281/zenodo.25422818",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456104",
+    "license": "cc-by-4.0",
+    "abstract": "One fixed Post correspondence table runs forever along a single comparison path. A finite automaton certifies that the path never returns to equality. Yet deciding whether a given residual word occurs on it is computably enumerable complete. We study what can be inferred from regular sets of residuals. Even on finite three-tile trees, exact representation can require quasipolynomially many nondeterministic states where a polynomial deterministic automaton proves safety. Two tiles always admit inductive proofs of nonexistence, while four tiles can preclude even regular separation. For two prefix codes, existence of an inductive proof is Σ⁰₁-complete and existence of a separator is Σ⁰₂-complete, even on negative instances with a single path. Finally, linear cumulative growth of a supplied regular comparison region permits effective proof synthesis, whereas a quadratic forward region can already contain a universal computation.",
+    "keywords": [
+      "Post correspondence problem",
+      "Regular languages",
+      "Inductive invariants",
+      "Reachability",
+      "Regular separability",
+      "State complexity",
+      "Regular model checking"
+    ],
+    "versions": [
+      {
+        "title": "Regular Proofs and Undecidable Reachability in Post Correspondence",
+        "doi": "10.5281/zenodo.25456104",
+        "date": "2026-12-20",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25456104"
+      },
+      {
+        "title": "Regular Proofs and Undecidable Reachability in Post Correspondence",
+        "doi": "10.5281/zenodo.25422819",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422819"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "regular-proofs-pcp-v2-source.zip",
+        "url": "https://zenodo.org/records/25456104/files/regular-proofs-pcp-v2-source.zip"
+      },
+      {
+        "name": "regular-proofs-pcp-v2-checks.zip",
+        "url": "https://zenodo.org/records/25456104/files/regular-proofs-pcp-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397557"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3703595.3705886"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(96)00081-3"
+      }
+    ],
+    "pages": 28,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25456226",
+    "date": "2026-12-20",
+    "original": "When Is an Equality Language Context-Free?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456226",
+    "family": "10.5281/zenodo.25456225",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456226",
+    "license": "cc-by-4.0",
+    "abstract": "For nonerasing morphisms, the language of matches is context-free if and only if the unmatched suffixes along successful comparisons have bounded period. Equivalently, one deterministic counter suffices. With erasures one trims bounded ends before testing the periods. The characterization survives regular restrictions. If either row is injective, even a multiple context-free grammar for the matches forces regularity. For an unrestricted regular equalizer of maximum live lag B, the syntactic monoid stabilizes at the sharp exponent 2B + 1.",
+    "keywords": [
+      "Equality languages",
+      "Context-free languages",
+      "One-counter automata",
+      "Multiple context-free grammars",
+      "Combinatorics on words",
+      "Star-free languages"
+    ],
+    "versions": [
+      {
+        "title": "When Is an Equality Language Context-Free?",
+        "doi": "10.5281/zenodo.25456226",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456226"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "grammar-of-equality-source.zip",
+        "url": "https://zenodo.org/records/25456226/files/grammar-of-equality-source.zip"
+      },
+      {
+        "name": "grammar-of-equality-checks.zip",
+        "url": "https://zenodo.org/records/25456226/files/grammar-of-equality-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1145/321356.321364"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/322123.322136"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(91)90374-B"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0019-9958(65)90108-7"
+      }
+    ],
+    "pages": 8,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25456228",
+    "date": "2026-12-20",
+    "original": "Two Cyclic Directions in Free-Group Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456228",
+    "family": "10.5281/zenodo.25456227",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456228",
+    "license": "cc-by-4.0",
+    "abstract": "Consider two embeddings of the fundamental group of a finite graph into a free group. Suppose that at every vertex of every reduced based equalizing loop the difference between the two readings is a product of two specified cyclic powers. For two ambient free factors we compute a free basis and bound the total reduced rank. On a rose of rank n ≥ 2 the sharp component bound is 2n − 2. For two conjugate maximal cyclic subgroups even nontriviality is c.e.-complete on a fixed marked graph, with each equalizer trivial or generated by a primitive element.",
+    "keywords": [
+      "Free groups",
+      "Post correspondence problem",
+      "Equalizers",
+      "Cyclic subgroups",
+      "Algorithmic group theory",
+      "Undecidability"
+    ],
+    "versions": [
+      {
+        "title": "Two Cyclic Directions in Free-Group Correspondence",
+        "doi": "10.5281/zenodo.25456228",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456228"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "cyclic-directions-pcp-source.zip",
+        "url": "https://zenodo.org/records/25456228/files/cyclic-directions-pcp-source.zip"
+      },
+      {
+        "name": "cyclic-directions-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25456228/files/cyclic-directions-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422772"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      }
+    ],
+    "pages": 11,
+    "html": true
+  },
+  {
+    "id": "25456232",
+    "date": "2026-12-20",
+    "original": "Critical Projections of 2-adic Mahler Sets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25456232",
+    "family": "10.5281/zenodo.25456231",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25456232",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the cap at which sums of unit dilates of a closed Mahler digit set pass from dimension below one in every direction to positive Haar measure in almost every direction. For two copies at the critical cap, almost every projection has dimension one and Haar measure zero. For every higher multiplicity we obtain the same conclusion on a positive-measure set of directions. For three copies we also exhibit four open parameter cylinders on each of which the conclusion holds almost everywhere. A common renewal decomposition turns positivity at criticality into uniform separation of finite projected words.",
+    "keywords": [
+      "2-adic analysis",
+      "Mahler sets",
+      "Haar measure",
+      "Fractal projections",
+      "Beta expansions",
+      "Hausdorff dimension"
+    ],
+    "versions": [
+      {
+        "title": "Critical Projections of 2-adic Mahler Sets",
+        "doi": "10.5281/zenodo.25456232",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456232"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "mahler-critical-projections-source.zip",
+        "url": "https://zenodo.org/records/25456232/files/mahler-critical-projections-source.zip"
+      },
+      {
+        "name": "mahler-critical-projections-checks.zip",
+        "url": "https://zenodo.org/records/25456232/files/mahler-critical-projections-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02020954"
+      }
+    ],
+    "pages": 11,
+    "html": true
+  },
+  {
     "id": "25422882",
     "date": "2026-12-19",
     "original": "An Eight-Bit Generator for the Computably Enumerable Languages",
@@ -182,74 +804,6 @@
     "html": true
   },
   {
-    "id": "25422819",
-    "date": "2026-12-19",
-    "original": "Regular Proofs and Undecidable Reachability in Post Correspondence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25422819",
-    "family": "10.5281/zenodo.25422818",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25422819",
-    "license": "cc-by-4.0",
-    "abstract": "One fixed Post correspondence table runs forever along a single comparison path. A finite automaton certifies that the path never returns to equality. Yet deciding whether a given residual word occurs on it is computably enumerable complete. We study what can be inferred from regular sets of residuals. Two tiles always admit inductive proofs of nonexistence, while four tiles can preclude even regular separation. For two prefix codes, existence of an inductive proof is Σ⁰₁-complete and existence of a separator is Σ⁰₂-complete, even on negative instances with a single path. Finally, linear cumulative growth of a supplied regular comparison region permits effective proof synthesis, whereas a quadratic forward region can already contain a universal computation.",
-    "keywords": [
-      "Post correspondence problem",
-      "Regular languages",
-      "Inductive invariants",
-      "Reachability",
-      "Regular separability"
-    ],
-    "versions": [
-      {
-        "title": "Regular Proofs and Undecidable Reachability in Post Correspondence",
-        "doi": "10.5281/zenodo.25422819",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422819"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "regular-proofs-pcp-source.zip",
-        "url": "https://zenodo.org/records/25422819/files/regular-proofs-pcp-source.zip"
-      },
-      {
-        "name": "regular-proofs-pcp-checks.zip",
-        "url": "https://zenodo.org/records/25422819/files/regular-proofs-pcp-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1145/3703595.3705886"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/S0304-3975(96)00081-3"
-      }
-    ],
-    "pages": 24,
-    "html": true,
-    "form": "study"
-  },
-  {
     "id": "25422810",
     "date": "2026-12-19",
     "original": "How Slowly Can Unmatched Output Grow in Post Correspondence?",
@@ -311,64 +865,6 @@
     "pages": 21,
     "html": true,
     "form": "study"
-  },
-  {
-    "id": "25422789",
-    "date": "2026-12-19",
-    "original": "A Sharp Logarithmic Threshold for Injective Post Correspondence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25422789",
-    "family": "10.5281/zenodo.25422788",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25422789",
-    "license": "cc-by-4.0",
-    "abstract": "For two injective morphisms into the binary free monoid, let L∗(N) measure the largest length difference on prefix-comparable inputs of at most N letters. If lim inf L∗(N)/log₂ N ≤ 1, a finite search computes the entire language of matches. For every rational c > 1, solvability is undecidable in a family with only one varying word and fixed arity. From either end the largest delay is c(log₂ N − log₂ log₂ N) + O(1), uniformly over the family. A strict counting inequality settles the borderline case. The converse uses a reversible computation in which creating more unmatched output requires running a counter on the space already occupied.",
-    "keywords": [
-      "Post correspondence problem",
-      "Injective morphisms",
-      "Delay",
-      "Decidability",
-      "Reversible computation"
-    ],
-    "versions": [
-      {
-        "title": "A Sharp Logarithmic Threshold for Injective Post Correspondence",
-        "doi": "10.5281/zenodo.25422789",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422789"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "injective-pcp-log-threshold-source.zip",
-        "url": "https://zenodo.org/records/25422789/files/injective-pcp-log-threshold-source.zip"
-      },
-      {
-        "name": "injective-pcp-log-threshold-checks.zip",
-        "url": "https://zenodo.org/records/25422789/files/injective-pcp-log-threshold-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 16,
-    "html": true
   },
   {
     "id": "25422772",

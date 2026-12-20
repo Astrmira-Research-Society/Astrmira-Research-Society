@@ -1,0 +1,79 @@
+[
+  {
+    "id": "the-critical-cap-for-m-copies",
+    "title": "The critical cap for m copies",
+    "statement": "For m ≥ 2 the critical cap τₘ is obtained by reading the quasi-greedy expansion of one in base 2^(1/m) with weights (2/3)^(i+1). It is the infimum for positive Haar measure both in some unit direction and in almost every direction.",
+    "page": 1,
+    "source": "§1, Eq. (1) and Theorem 1"
+  },
+  {
+    "id": "uniform-dimension-deficit-and-typical-density",
+    "title": "Uniform dimension deficit and typical density",
+    "statement": "Below the cap, Hausdorff dimension stays uniformly below one for every direction. Above it, almost every unit direction admits a convolution with square-integrable density.",
+    "page": 2,
+    "source": "Theorem 1 and §2"
+  },
+  {
+    "id": "an-exact-symbolic-model",
+    "title": "An exact symbolic model",
+    "statement": "At the cap encoded by a base γ between 1 and 3/2, the closed Mahler digit set is exactly the 2-adic image of the closed γ-shift. Cylinder counts and a mass estimate give dimension log₂ γ.",
+    "page": 2,
+    "source": "§2, Eq. (2), pp. 2–3"
+  },
+  {
+    "id": "full-dimension-at-the-threshold",
+    "title": "Full dimension at the threshold",
+    "statement": "At criticality the slope-averaged collision probability modulo 2ⁿ is at most (1 + 2n)2⁻ⁿ. Finite energy at each exponent below one gives dimension one for the projected measure in almost every direction.",
+    "page": 4,
+    "source": "§2, projection proof"
+  },
+  {
+    "id": "the-size-and-asymptotics-of-the-threshold",
+    "title": "The size and asymptotics of the threshold",
+    "statement": "The two-copy cap lies between 0.886831418769 and 0.886831418772. As m grows, log(τₘ − 2/3) = −(log(3/2)/log 2) m log m + O(m), from the position of the second nonzero digit.",
+    "page": 4,
+    "source": "§2, size of the cap"
+  },
+  {
+    "id": "positive-measure-forces-uniform-separation",
+    "title": "Positive measure forces uniform separation",
+    "statement": "Simultaneous renewal times provide common full words. Positive Haar measure at criticality forces a uniform upper bound on the valuation of the difference of distinct projected full-word translations minus their common word length.",
+    "page": 4,
+    "source": "Lemma 3 and §3"
+  },
+  {
+    "id": "two-copies-have-full-dimension-and-zero-measure-almost-everywhere",
+    "title": "Two copies have full dimension and zero measure almost everywhere",
+    "statement": "Every parameter cylinder contains a rational collision direction. Suitable descendants give arbitrarily large normalized near-collisions, forcing nullity for almost every unit multiplier at the critical cap.",
+    "page": 5,
+    "source": "§4, pp. 5–7"
+  },
+  {
+    "id": "a-dimension-bound-on-the-exceptional-sets",
+    "title": "A dimension bound on the exceptional sets",
+    "statement": "For two copies at criticality, the directions yielding positive measure lie in a countable union of closed sets, each of upper box dimension strictly less than one.",
+    "page": 7,
+    "source": "§4, exceptional directions"
+  },
+  {
+    "id": "a-positive-measure-set-of-singular-directions-in-higher-products",
+    "title": "A positive-measure set of singular directions in higher products",
+    "statement": "For every m ≥ 3 a difference-code construction gives a slope incidence measure with square-integrable density. Lifting it to finite near-collisions yields a positive-measure family of directions with dimension one and zero Haar measure at criticality.",
+    "page": 7,
+    "source": "§5, pp. 7–9"
+  },
+  {
+    "id": "four-explicit-cylinders-for-three-copies",
+    "title": "Four explicit cylinders for three copies",
+    "statement": "For m = 3 almost every direction in each cylinder c₂ ≡ ±1, c₃ ≡ ±1 modulo 2²¹ has full dimension and zero measure at criticality. The signs are independent. The argument uses a finite reset cover and lifts it to infinite expansions.",
+    "page": 9,
+    "source": "§6, Eqs. (10)–(12), pp. 9–11"
+  },
+  {
+    "id": "rational-collisions-in-the-three-copy-construction",
+    "title": "Rational collisions in the three-copy construction",
+    "statement": "An odd pivot yields dense rational collision directions in the cylinder where both slopes are 1 modulo 2²¹. A positive fraction of each smaller cylinder realizes a prescribed finite separation surplus.",
+    "page": 10,
+    "source": "§6, odd pivot and Eq. (12)"
+  }
+]

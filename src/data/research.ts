@@ -18,6 +18,7 @@ export const topics = {
   astro: ['astro', '天体物理中的观测极限', 'Observational limits in astrophysics'],
   correspondence: ['cs', '波斯特对应问题', 'Post correspondence'],
   groups: ['maths', '群的结构与可判定性', 'Group structure and decidability'],
+  adic: ['maths', 'p 进分析与分形几何', 'p-adic analysis and fractal geometry'],
 } as const;
 export type Topic = keyof typeof topics;
 export const categories = Object.keys(topics) as Topic[];

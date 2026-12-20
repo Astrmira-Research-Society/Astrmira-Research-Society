@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A width-two exchange across a column boundary followed by restoration of the two guards</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="18" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M36.3 19 36.3 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M52.6 19 52.6 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M68.9 19 68.9 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M85.2 19 85.2 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M101.5 19 101.5 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<rect x="20" y="61" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M36.3 62 36.3 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M52.6 62 52.6 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M68.9 62 68.9 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M85.2 62 85.2 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M101.5 62 101.5 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<rect x="20" y="104" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M36.3 105 36.3 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M52.6 105 52.6 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M68.9 105 68.9 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M85.2 105 85.2 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M101.5 105 101.5 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<rect x="122" y="18" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M138.3 19 138.3 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M154.6 19 154.6 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M170.9 19 170.9 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M187.2 19 187.2 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M203.5 19 203.5 45" class="f" stroke-width="0.6" opacity="0.33"/>
+<rect x="122" y="61" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M138.3 62 138.3 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M154.6 62 154.6 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M170.9 62 170.9 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M187.2 62 187.2 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M203.5 62 203.5 88" class="f" stroke-width="0.6" opacity="0.33"/>
+<rect x="122" y="104" width="98" height="28" rx="2.5" class="i" stroke-width="0.85" opacity="0.8"/>
+<path d="M138.3 105 138.3 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M154.6 105 154.6 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M170.9 105 170.9 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M187.2 105 187.2 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M203.5 105 203.5 131" class="f" stroke-width="0.6" opacity="0.33"/>
+<path d="M118 9 118 141" class="f" stroke-width="0.57" opacity="0.8" stroke-dasharray="2 5"/>
+<path d="M122 9 122 141" class="f" stroke-width="0.57" opacity="0.8" stroke-dasharray="2 5"/>
+<path d="M98 32 C98 52 142 55 142 75 S195 99 195 118" class="i" stroke-width="1.45" opacity="0.92"/>
+<path d="M98 32 C98 52 142 55 142 75 S195 99 195 118" class="i trace" stroke-width="2.65" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.14s"/>
+<circle cx="98" cy="32" r="3.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="98" cy="32" r="7.2" class="i" opacity="0.82"/>
+<circle cx="142" cy="75" r="3.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="142" cy="75" r="7.2" class="i" opacity="0.82"/>
+<circle cx="195" cy="118" r="3.9" class="i" fill="currentColor" stroke="none"/>
+<circle cx="195" cy="118" r="7.2" class="i" opacity="0.82"/>
+<circle cx="195" cy="32" r="3.5" class="f" opacity="0.76"/>
+<circle cx="195" cy="75" r="3.5" class="f" opacity="0.76"/>
+<circle cx="142" cy="118" r="3.5" class="f" opacity="0.76"/>
+<path d="M142 32 C142 52 98 55 98 75 S45 99 45 118" class="g" stroke-width="1.45" opacity="0.92"/>
+<path d="M142 32 C142 52 98 55 98 75 S45 99 45 118" class="g trace" stroke-width="2.65" pathLength="1" stroke-dasharray="1 1" style="--wait:0.14s"/>
+<circle cx="142" cy="32" r="3.9" class="g" fill="currentColor" stroke="none"/>
+<circle cx="142" cy="32" r="7.2" class="g" opacity="0.82"/>
+<circle cx="98" cy="75" r="3.9" class="g" fill="currentColor" stroke="none"/>
+<circle cx="98" cy="75" r="7.2" class="g" opacity="0.82"/>
+<circle cx="45" cy="118" r="3.9" class="g" fill="currentColor" stroke="none"/>
+<circle cx="45" cy="118" r="7.2" class="g" opacity="0.82"/>
+<circle cx="45" cy="32" r="3.5" class="f" opacity="0.76"/>
+<circle cx="45" cy="75" r="3.5" class="f" opacity="0.76"/>
+<circle cx="98" cy="118" r="3.5" class="f" opacity="0.76"/>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>Two disjoint orbits on the same sequence of observable checkpoint labels</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M27 18 27 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M58 18 58 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M89 18 89 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M120 18 120 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M151 18 151 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M182 18 182 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M213 18 213 132" class="f" stroke-width="0.73" opacity="0.7" stroke-dasharray="2 4"/>
+<path d="M213 37C196.26 37 198.74 107 182 107C165.26 107 167.74 54 151 54C134.26 54 136.74 117 120 117C103.26 117 105.74 60 89 60C72.26 60 74.74 104 58 104C41.26 104 43.74 37 27 37" class="i" stroke-width="1.45" opacity="0.95"/>
+<path d="M213 37C196.26 37 198.74 107 182 107C165.26 107 167.74 54 151 54C134.26 54 136.74 117 120 117C103.26 117 105.74 60 89 60C72.26 60 74.74 104 58 104C41.26 104 43.74 37 27 37" class="i trace" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.6s"/>
+<circle cx="213" cy="37" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="37" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75"/>
+<circle cx="213" cy="37" r="10" class="i" opacity="0.9"/>
+<circle cx="182" cy="107" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="182" cy="107" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:0.37s"/>
+<circle cx="151" cy="54" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="151" cy="54" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:0.74s"/>
+<circle cx="120" cy="117" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="117" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:1.11s"/>
+<circle cx="89" cy="60" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="89" cy="60" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:1.48s"/>
+<circle cx="58" cy="104" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="104" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:1.85s"/>
+<circle cx="27" cy="37" r="3.1" class="i" fill="currentColor" stroke="none"/>
+<circle cx="27" cy="37" r="6.8" class="i beat" stroke-width="0.78" opacity="0.75" style="--wait:2.22s"/>
+<path d="M27 113C43.74 113 41.26 46 58 46C74.74 46 72.26 90 89 90C105.74 90 103.26 33 120 33C136.74 33 134.26 96 151 96C167.74 96 165.26 43 182 43C198.74 43 196.26 113 213 113" class="g" stroke-width="1.45" opacity="0.95"/>
+<path d="M27 113C43.74 113 41.26 46 58 46C74.74 46 72.26 90 89 90C105.74 90 103.26 33 120 33C136.74 33 134.26 96 151 96C167.74 96 165.26 43 182 43C198.74 43 196.26 113 213 113" class="g trace" stroke-width="2.6" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.6s"/>
+<circle cx="27" cy="113" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="27" cy="113" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75"/>
+<circle cx="27" cy="113" r="10" class="g" opacity="0.9"/>
+<circle cx="58" cy="46" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="46" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:0.37s"/>
+<circle cx="89" cy="90" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="89" cy="90" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:0.74s"/>
+<circle cx="120" cy="33" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="33" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:1.11s"/>
+<circle cx="151" cy="96" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="151" cy="96" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:1.48s"/>
+<circle cx="182" cy="43" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="182" cy="43" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:1.85s"/>
+<circle cx="213" cy="113" r="3.1" class="g" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="113" r="6.8" class="g beat" stroke-width="0.78" opacity="0.75" style="--wait:2.22s"/>
+<path d="M24 14 216 14" class="f" stroke-width="0.55" opacity="0.63"/>
+<circle cx="27" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="89" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="151" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="182" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="14" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<path d="M24 136 216 136" class="f" stroke-width="0.55" opacity="0.63"/>
+<circle cx="27" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="58" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="89" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="120" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="151" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="182" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+<circle cx="213" cy="136" r="1.35" class="f" fill="currentColor" stroke="none"/>
+</g>
+</svg>

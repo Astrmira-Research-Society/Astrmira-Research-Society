@@ -1,0 +1,98 @@
+[
+  {
+    "id": "regularity-by-a-length-bound",
+    "title": "Regularity by a length bound",
+    "statement": "For a regular restriction of the inputs, equality is regular exactly when the unmatched output has bounded length at cuts on accepted words. The restriction to such live cuts matters.",
+    "page": 2,
+    "source": "Opening comparison and §1",
+    "group": "Live remainders",
+    "groupZh": "可完成比较的余词",
+    "groupHant": "可完成比較的餘詞"
+  },
+  {
+    "id": "context-freeness-by-a-period-bound",
+    "title": "Context-freeness by a period bound",
+    "statement": "For nonerasing morphisms, also with a regular input restriction, equality is context-free exactly when the least periods of all live remainders are uniformly bounded. The period need not divide the word length.",
+    "page": 3,
+    "source": "§1, characterization"
+  },
+  {
+    "id": "erasing-images-and-bounded-trimming",
+    "title": "Erasing images and bounded trimming",
+    "statement": "If images may be empty, bounded period is required only after trimming bounded ends. The other equivalent descriptions by one-counter recognition, finite periodic templates and slender regular residuals persist.",
+    "page": 3,
+    "source": "§1, characterization and refinements"
+  },
+  {
+    "id": "slender-residuals-and-finite-templates",
+    "title": "Slender residuals and finite templates",
+    "statement": "The signed live residual language is regular with a bounded number of words of each length exactly in the context-free case. Equivalently, a finite union of languages of the form x y* z covers the live residuals.",
+    "page": 5,
+    "source": "§1, the live residual language"
+  },
+  {
+    "id": "a-relative-test-for-periodicity",
+    "title": "A relative test for periodicity",
+    "statement": "For nonerasing morphisms it suffices that every sufficiently long live residual r have least period at most α times its length, for some fixed α < 1/2. Overlap propagates a bounded period along each long excursion.",
+    "page": 5,
+    "source": "§2"
+  },
+  {
+    "id": "a-deterministic-counter-suffices",
+    "title": "A deterministic counter suffices",
+    "statement": "A period cover allows deterministic one-counter recognition. Finite control stores the template, the short cases and a residue of the absolute balance, while the counter stores its quotient.",
+    "page": 4,
+    "source": "§1, deterministic counter construction",
+    "group": "Counter recognition",
+    "groupZh": "计数器识别",
+    "groupHant": "計數器識別"
+  },
+  {
+    "id": "an-effective-bound-for-sublanguages",
+    "title": "An effective bound for sublanguages",
+    "statement": "Given a context-free grammar whose language is promised to lie in the equalizer, the grammar and morphisms yield a period bound on every cut of every generated word. The erasing case uses bounded trimming.",
+    "page": 3,
+    "source": "§1, refinements and pumping, pp. 3–4"
+  },
+  {
+    "id": "an-increasing-one-counter-exhaustion",
+    "title": "An increasing one-counter exhaustion",
+    "statement": "For fixed morphisms, imposing successively larger bounds throughout a computation exhausts the equalizer by deterministic one-counter sublanguages. Each context-free sublanguage is contained in one stage.",
+    "page": 3,
+    "source": "§1, refinements"
+  },
+  {
+    "id": "balance-in-simultaneous-pumping",
+    "title": "Balance in simultaneous pumping",
+    "statement": "If one row is injective and simultaneous repetition of several fixed blocks always gives a match for every positive exponent, each repeated block has zero length balance.",
+    "page": 6,
+    "source": "Lemma 1",
+    "group": "Injective rows",
+    "groupZh": "单射行与多重文法",
+    "groupHant": "單射與多重文法"
+  },
+  {
+    "id": "multiple-context-free-grammars-collapse-to-a-lag-bound",
+    "title": "Multiple context-free grammars collapse to a lag bound",
+    "statement": "With one injective row, every multiple context-free sublanguage of the unrestricted equalizer has bounded prefix lag, effectively from the grammar and morphisms under the inclusion promise. An exact grammar for the equalizer or its nonempty first returns yields a finite automaton for the equalizer.",
+    "page": 6,
+    "source": "Theorem 2, pp. 6–7"
+  },
+  {
+    "id": "a-sharp-aperiodicity-exponent",
+    "title": "A sharp aperiodicity exponent",
+    "statement": "For an unrestricted regular equality language of maximum live lag B, every syntactic monoid element satisfies x^(2B+1) = x^(2B+2). In particular the language is star-free.",
+    "page": 7,
+    "source": "Theorem 3",
+    "group": "Syntactic monoids",
+    "groupZh": "句法幺半群的指数",
+    "groupHant": "句法幺半群的指數"
+  },
+  {
+    "id": "three-indices-attain-every-exponent",
+    "title": "Three indices attain every exponent",
+    "statement": "For each B ≥ 1 a pair of injective binary-output morphisms on three indices realizes maximum live lag B and witnesses that the exponent 2B + 1 cannot be lowered.",
+    "page": 8,
+    "source": "Theorem 3, sharpness example"
+  }
+]

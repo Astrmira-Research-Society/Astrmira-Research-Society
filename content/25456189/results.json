@@ -1,0 +1,58 @@
+[
+  {
+    "id": "an-unsolvable-table-without-a-computable-invariant",
+    "title": "An unsolvable table without a computable invariant",
+    "statement": "For a fixed unsolvable binary table, the reachable signed remainders and those from which equality can be reached are effectively inseparable. No inductive invariant over the raw remainders proving nonexistence has decidable membership.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "effective-inseparability-at-literal-checkpoints",
+    "title": "Effective inseparability at literal checkpoints",
+    "statement": "The construction realizes two disjoint computably enumerable sets as observations on disjoint forward and backward orbits. A reversible counter simulation transfers these checkpoints to literal comparisons with a prefix upper row and a suffix lower row.",
+    "page": 2,
+    "source": "§2 and §3"
+  },
+  {
+    "id": "exact-oracle-requirement",
+    "title": "Exact oracle requirement",
+    "statement": "An oracle computes a safety invariant for the fixed table exactly when it computes a binary diagonally noncomputable function. Reading selected membership bits gives necessity.",
+    "page": 5,
+    "source": "§4, pp. 5–6"
+  },
+  {
+    "id": "uniform-choice-of-an-invariant",
+    "title": "Uniform choice of an invariant",
+    "statement": "A binary diagonally noncomputable function also suffices uniformly on all unsolvable finite tables. It selects an infinite path through the finitely branching tree of consistent finite membership assignments.",
+    "page": 6,
+    "source": "§4, infinite paths through the tree of partial assignments"
+  },
+  {
+    "id": "the-index-problem-for-computable-induction",
+    "title": "The index problem for computable induction",
+    "statement": "Existence of a computable invariant is Σ⁰₃-complete under computable many-one reductions. Hardness holds among unsolvable fixed-arity binary tables with a single infinite trajectory, with only the bottom word of the initial tile varying.",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "a-family-controlled-by-cofiniteness",
+    "title": "A family controlled by cofiniteness",
+    "statement": "Moving markers turn cofiniteness into a choice between decidable checkpoint information and an inseparability obstruction. A single terminal orbit serves the family through paired parameter and checkpoint labels.",
+    "page": 6,
+    "source": "§5, pp. 6–7"
+  },
+  {
+    "id": "a-numerical-label-survives-simulation",
+    "title": "A numerical label survives simulation",
+    "statement": "Between genuine checkpoints with keys x,y ≥ 2, every raw remainder retains at least min(x,y) − 2 counter-unit glyphs after the phase and binary encodings are removed. The bound controls intermediate states as well as the checkpoints.",
+    "page": 7,
+    "source": "Lemma 3"
+  },
+  {
+    "id": "decidability-of-the-exact-reachable-set",
+    "title": "Decidability of the exact reachable set",
+    "statement": "The label bound reduces a membership query in the cofinite case to finitely many candidate trajectory segments. On the same family, computability of the reachable set is Σ⁰₃-complete, independently of the question of selecting finite-depth regular proofs.",
+    "page": 8,
+    "source": "§6, pp. 8–9 and Theorem 2"
+  }
+]

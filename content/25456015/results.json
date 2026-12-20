@@ -1,0 +1,119 @@
+[
+  {
+    "id": "the-joint-rank-threshold",
+    "title": "The joint rank threshold",
+    "statement": "For every fixed n ≥ 3, finite Post correspondence is decidable at joint rank 1 and at ranks at least 2n − 3. At every feasible rank from 2 through 2n − 4 it is computably enumerable complete. The same classification holds separately for generated group rank, free hull rank and minimum dictionary size.",
+    "page": 1,
+    "source": "Theorem 1, first row",
+    "group": "Rank thresholds",
+    "groupZh": "三种秩的分界",
+    "groupHant": "三種秩的分界"
+  },
+  {
+    "id": "fixing-the-smaller-row-rank",
+    "title": "Fixing the smaller row rank",
+    "statement": "When the smaller row rank d is prescribed with 2 ≤ d < n, the first decidable high joint rank is n + d − 2. Every feasible joint rank from 2 through n + d − 3 gives a c.e.-complete problem.",
+    "page": 1,
+    "source": "Theorem 1, second row"
+  },
+  {
+    "id": "fixing-both-row-ranks",
+    "title": "Fixing both row ranks",
+    "statement": "For prescribed row ranks 2 ≤ a,b < n the dividing line is a + b − 1. Joint ranks up to a + b − 2 are c.e.-complete and higher ranks are decidable. The statement leaves out the case of a full-rank row.",
+    "page": 1,
+    "source": "Theorem 1, third row"
+  },
+  {
+    "id": "distinct-ranks-with-identical-decision-boundaries",
+    "title": "Distinct ranks with identical decision boundaries",
+    "statement": "The three words a, aba and abba have group and dictionary rank two but free hull rank three. The equal thresholds therefore carry information beyond equality of the rank functions.",
+    "page": 2,
+    "source": "Example 2 and §1"
+  },
+  {
+    "id": "regularity-of-positive-equalizing-loops",
+    "title": "Regularity of positive equalizing loops",
+    "statement": "Two sufficient linear tests give an effective automaton for directed equalizing loops. The second treats a one-dimensional nonnegative kernel where the successive equations starting on that kernel fail by the third link.",
+    "page": 2,
+    "source": "Lemma 3 and §2",
+    "group": "Positive paths and dictionaries",
+    "groupZh": "正路径与词典",
+    "groupHant": "正路徑與詞典"
+  },
+  {
+    "id": "one-counter-or-a-finite-automaton",
+    "title": "One counter or a finite automaton",
+    "statement": "At joint group rank at least 2n − 3, the algorithm computes the equality language. A cyclic output intersection can be handled by a signed counter. If either row embeds the source free group, the language is effectively regular.",
+    "page": 3,
+    "source": "§2, cyclic and embedded cases"
+  },
+  {
+    "id": "from-subgroup-intersections-to-directed-walks",
+    "title": "From subgroup intersections to directed walks",
+    "statement": "For noncyclic intersections at joint group rank at least 2n − 3 the rank budget confines positive solutions to a folded control graph of cycle rank at most three. Restriction to the positive root component allows the path test to decide the original word problem.",
+    "page": 3,
+    "source": "§2, rank budget and positive input graph"
+  },
+  {
+    "id": "computing-the-free-hull-by-forced-cuts",
+    "title": "Computing the free hull by forced cuts",
+    "statement": "Synchronized factorizations identify cuts shared by all readings. Passing to the resulting blocks and resolving ambiguities computes a free basis for the hull and supplies a lift for the decision algorithm.",
+    "page": 5,
+    "source": "§3, pp. 5–6"
+  },
+  {
+    "id": "changing-the-allowed-end-cuts",
+    "title": "Changing the allowed end cuts",
+    "statement": "Prefix, suffix and bifix hull bases are computable by length-decreasing deletions. Their ranks lie between group and free hull rank, and the decision argument also works with these parsing conventions.",
+    "page": 7,
+    "source": "§3, parsing conventions"
+  },
+  {
+    "id": "bifix-dictionaries-attain-the-minimum",
+    "title": "Bifix dictionaries attain the minimum",
+    "statement": "Starting with a smallest unrestricted dictionary, deletion of a known prefix or suffix from a longer entry preserves coverage without increasing the size. At termination this gives a bifix dictionary of the same minimum size.",
+    "page": 7,
+    "source": "§3, minimum dictionary size"
+  },
+  {
+    "id": "hardness-with-a-prescribed-frequency-ray",
+    "title": "Hardness with a prescribed frequency ray",
+    "statement": "The source triple has two independent letter-count constraints. The splitting construction retains hardness at the upper hard endpoint even when every match uses every tile and its count vector lies on a supplied ray.",
+    "page": 7,
+    "source": "§4, Eqs. (S1)–(S2), pp. 7–11",
+    "group": "Hard instances",
+    "groupZh": "困难实例的构造",
+    "groupHant": "困難實例的構造"
+  },
+  {
+    "id": "prescribing-ranks-in-the-reductions",
+    "title": "Prescribing ranks in the reductions",
+    "statement": "Separate splittings control free hulls and minimum dictionaries while preserving the existence of positive matches. The rank-two endpoint uses weighted pieces whose maximal runs in a match have total weight divisible by a common modulus.",
+    "page": 9,
+    "source": "§4, pp. 9–11"
+  },
+  {
+    "id": "finite-searches-at-open-cuts",
+    "title": "Finite searches at open cuts",
+    "statement": "Tree corrections, a positive length estimate and ordered word identities convert the linear tests into searches over comparable prefixes. The bounds concern partial paths as well as returns to the base.",
+    "page": 13,
+    "source": "Appendix A, §§A.1–A.5",
+    "group": "Termination of the path test",
+    "groupZh": "路径搜索的终止性",
+    "groupHant": "路徑搜尋的終止性"
+  },
+  {
+    "id": "a-rational-census-at-the-third-link",
+    "title": "A rational census at the third link",
+    "statement": "Height counts and two ordered tests constrain the normalized census of a return. Rational linear algebra recovers the candidate in the remaining singular case, and a moving-zero argument restricts its shape.",
+    "page": 18,
+    "source": "Appendix B and §C.1"
+  },
+  {
+    "id": "opposite-searches-cannot-both-be-unbounded",
+    "title": "Opposite searches cannot both be unbounded",
+    "statement": "For the final obstruction the exceptional rational shape has a unique pair of parameters. Forward and backward unboundedness require opposite signs of the same parameter, so at least one of the two height-restricted searches is bounded.",
+    "page": 22,
+    "source": "§C.2, Eq. (16)"
+  }
+]

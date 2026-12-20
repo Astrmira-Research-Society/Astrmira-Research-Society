@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
+@keyframes drift{to{stroke-dashoffset:-60}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+:is(#preview,#play):target~.plate .beat{animation:beat 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+}
+]]></style>
+<title>A live remainder can grow by repetitions while its period stays bounded</title>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
+<path d="M23 18 217 18" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="98" y="12" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="104" cy="18" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="114.7" cy="18" r="2.25" class="g beat" fill="currentColor" stroke="none"/>
+<circle cx="125.4" cy="18" r="2.25" class="g beat" fill="currentColor" stroke="none"/>
+<circle cx="136.1" cy="18" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M97 18 74 37" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 37 217 37" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="75" y="31" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="81" cy="37" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="91.7" cy="37" r="2.25" class="g beat" style="--wait:-0.26s" fill="currentColor" stroke="none"/>
+<circle cx="102.4" cy="37" r="2.25" class="g beat" style="--wait:-0.26s" fill="currentColor" stroke="none"/>
+<circle cx="113.1" cy="37" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="121" y="31" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="127" cy="37" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="137.7" cy="37" r="2.25" class="g beat" style="--wait:-0.46s" fill="currentColor" stroke="none"/>
+<circle cx="148.4" cy="37" r="2.25" class="g beat" style="--wait:-0.46s" fill="currentColor" stroke="none"/>
+<circle cx="159.1" cy="37" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M74 37 51 56" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 56 217 56" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="52" y="50" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="58" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="68.7" cy="56" r="2.25" class="g beat" style="--wait:-0.52s" fill="currentColor" stroke="none"/>
+<circle cx="79.4" cy="56" r="2.25" class="g beat" style="--wait:-0.52s" fill="currentColor" stroke="none"/>
+<circle cx="90.1" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="98" y="50" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="104" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="114.7" cy="56" r="2.25" class="g beat" style="--wait:-0.72s" fill="currentColor" stroke="none"/>
+<circle cx="125.4" cy="56" r="2.25" class="g beat" style="--wait:-0.72s" fill="currentColor" stroke="none"/>
+<circle cx="136.1" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="144" y="50" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="150" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="160.7" cy="56" r="2.25" class="g beat" style="--wait:-0.92s" fill="currentColor" stroke="none"/>
+<circle cx="171.4" cy="56" r="2.25" class="g beat" style="--wait:-0.92s" fill="currentColor" stroke="none"/>
+<circle cx="182.1" cy="56" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M51 56 28 75" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 75 217 75" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="29" y="69" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="35" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="45.7" cy="75" r="2.25" class="g beat" style="--wait:-0.78s" fill="currentColor" stroke="none"/>
+<circle cx="56.4" cy="75" r="2.25" class="g beat" style="--wait:-0.78s" fill="currentColor" stroke="none"/>
+<circle cx="67.1" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="75" y="69" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="81" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="91.7" cy="75" r="2.25" class="g beat" style="--wait:-0.98s" fill="currentColor" stroke="none"/>
+<circle cx="102.4" cy="75" r="2.25" class="g beat" style="--wait:-0.98s" fill="currentColor" stroke="none"/>
+<circle cx="113.1" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="121" y="69" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="127" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="137.7" cy="75" r="2.25" class="g beat" style="--wait:-1.18s" fill="currentColor" stroke="none"/>
+<circle cx="148.4" cy="75" r="2.25" class="g beat" style="--wait:-1.18s" fill="currentColor" stroke="none"/>
+<circle cx="159.1" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="167" y="69" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="173" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="183.7" cy="75" r="2.25" class="g beat" style="--wait:-1.38s" fill="currentColor" stroke="none"/>
+<circle cx="194.4" cy="75" r="2.25" class="g beat" style="--wait:-1.38s" fill="currentColor" stroke="none"/>
+<circle cx="205.1" cy="75" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M28 75 51 94" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 94 217 94" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="52" y="88" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="58" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="68.7" cy="94" r="2.25" class="g beat" style="--wait:-1.04s" fill="currentColor" stroke="none"/>
+<circle cx="79.4" cy="94" r="2.25" class="g beat" style="--wait:-1.04s" fill="currentColor" stroke="none"/>
+<circle cx="90.1" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="98" y="88" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="104" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="114.7" cy="94" r="2.25" class="g beat" style="--wait:-1.24s" fill="currentColor" stroke="none"/>
+<circle cx="125.4" cy="94" r="2.25" class="g beat" style="--wait:-1.24s" fill="currentColor" stroke="none"/>
+<circle cx="136.1" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="144" y="88" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="150" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="160.7" cy="94" r="2.25" class="g beat" style="--wait:-1.44s" fill="currentColor" stroke="none"/>
+<circle cx="171.4" cy="94" r="2.25" class="g beat" style="--wait:-1.44s" fill="currentColor" stroke="none"/>
+<circle cx="182.1" cy="94" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M51 94 74 113" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 113 217 113" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="75" y="107" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="81" cy="113" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="91.7" cy="113" r="2.25" class="g beat" style="--wait:-1.3s" fill="currentColor" stroke="none"/>
+<circle cx="102.4" cy="113" r="2.25" class="g beat" style="--wait:-1.3s" fill="currentColor" stroke="none"/>
+<circle cx="113.1" cy="113" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<rect x="121" y="107" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="127" cy="113" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="137.7" cy="113" r="2.25" class="g beat" style="--wait:-1.5s" fill="currentColor" stroke="none"/>
+<circle cx="148.4" cy="113" r="2.25" class="g beat" style="--wait:-1.5s" fill="currentColor" stroke="none"/>
+<circle cx="159.1" cy="113" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<path d="M74 113 97 132" class="f" stroke-width="0.77" opacity="0.67"/>
+<path d="M23 132 217 132" class="f" stroke-width="0.7" opacity="0.44" stroke-dasharray="1 4"/>
+<rect x="98" y="126" width="44" height="12" rx="2" class="i" stroke-width="0.8" opacity="0.82"/>
+<circle cx="104" cy="132" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+<circle cx="114.7" cy="132" r="2.25" class="g beat" style="--wait:-1.56s" fill="currentColor" stroke="none"/>
+<circle cx="125.4" cy="132" r="2.25" class="g beat" style="--wait:-1.56s" fill="currentColor" stroke="none"/>
+<circle cx="136.1" cy="132" r="2.1" class="i" stroke-width="0.9" opacity="0.95"/>
+</g>
+</svg>
