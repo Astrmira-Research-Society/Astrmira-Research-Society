@@ -9,7 +9,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "indexnow": "node scripts/indexnow.mjs",
-    "art": "node design/folio.cjs && node design/atlas.cjs && node design/correspondence.cjs && node design/figures.cjs && node design/sky.cjs"
+    "art": "node design/folio.cjs && node design/atlas.cjs && node design/correspondence.cjs && node design/figures.cjs"
   },
   "engines": {
     "node": ">=22.23.4"

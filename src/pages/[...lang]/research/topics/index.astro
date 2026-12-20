@@ -5,8 +5,9 @@ import Icon from '../../../../components/Icon.astro';
 import StarChart from '../../../../components/StarChart.astro';
 import legends from '../../../../i18n/sky.json';
 import words from '../../../../i18n/reader.json';
+import library from '../../../../i18n/library.json';
 import {languagePaths,url,type Language,text,paperTitle,chinese,dateLabel} from '../../../../data/site';
-import {topics,type Topic} from '../../../../data/research';
+import {topics, paperPath, type Topic} from '../../../../data/research';
 import {regions,connections} from '../../../../data/sky';
 import '../../../../styles/sky.css';
 export const getStaticPaths = languagePaths;
@@ -14,78 +15,76 @@ interface Props {lang:Language}
 const {lang} = Astro.props, u=words[lang], legend=legends[lang], t=text(lang);
 const topicTitle = (id: Topic) => topics[id][lang==='zh'?1:2];
 const topicUrl = (id: Topic) => url(lang,'research/topics/'+id);
+const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.read, loading:u.loading, error:u.error};
 ---
 <Site lang={lang} title={u.map} section="research" slug="topics">
-  <article class="wrap inside detail sky">
+  <article class="wrap detail sky" data-labels={JSON.stringify(labels)} data-zh={chinese(lang) || undefined}>
+    <nav class="sky-head" aria-label={u.map}>
+      <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
+      <button class="sky-back" type="button" hidden><Icon name="back"/><bdi></bdi></button>
+      <div class="sky-path"></div>
+    </nav>
     <div class="sky-stage">
-      <div class="sky-head">
-        <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
-        <button class="sky-back" type="button" hidden><Icon name="back"/>{u.map}</button>
-        <h1>
-          <span class="sky-title">{u.map}</span>
-          {chinese(lang) && <span aria-hidden="true" class="side-en" lang="en">Research Map</span>}
-        </h1>
-      </div>
       <div class="sky-index">
-        {regions.map(({field,groups})=>(
-          <section data-region={field} data-name={t.fields[field]} data-en={text('en').fields[field]}>
-            <h2>{t.fields[field]}</h2>
-            {groups.map(({id,papers})=>(
-              <a class="sky-topic" data-topic={id} href={topicUrl(id)}>
-                <span dir="auto">{topicTitle(id)}</span><i dir="ltr">{papers.length}</i>
-              </a>
-            ))}
-          </section>
-        ))}
+        <div class="sky-heading">
+          <div aria-live="polite" aria-atomic="true">
+            <h1 tabindex="-1" dir="auto">{u.map}</h1>
+            <span class="sky-original" lang="en" dir="ltr" hidden></span>
+            <div class="sky-count"></div>
+          </div>
+          <a class="sky-visit" hidden>{legend.viewTopic}<Icon name="arrow"/></a>
+          <div class="sky-actions" hidden>
+            <a class="sky-view">{t.book.details}<Icon name="arrow"/></a>
+            <a class="sky-read"><span>{u.read}</span><Icon name="arrow"/></a>
+            <button type="button" class="sky-abstract" aria-expanded="false" aria-controls="sky-excerpt">
+              {u.abstract}<Icon name="chevron"/>
+            </button>
+          </div>
+        </div>
+        <div class="sky-entries">
+          <div class="sky-related" hidden></div>
+          <div class="sky-list"></div>
+          <div class="sky-pager" hidden>
+            <button type="button" aria-label={u.previous} data-turn="-1"><Icon name="back"/></button>
+            <span dir="ltr" aria-live="polite"></span>
+            <button type="button" aria-label={u.next} data-turn="1"><Icon name="arrow"/></button>
+          </div>
+        </div>
       </div>
       <StarChart lang={lang}/>
     </div>
-    <section class="sky-desk" hidden>
-      <div class="sky-caption">
-        <span class="sky-spark" aria-hidden="true"></span>
-        <span class="sky-subject" dir="auto"></span>
-        <span class="sky-rule"></span>
-        <span class="sky-featured">{t.home.selected}</span>
-        <a class="sky-visit" hidden>{legend.viewTopic}<Icon name="arrow"/></a>
-      </div>
-      <div class="sky-pager" dir="ltr">
-        <button type="button" data-turn="-1" aria-label={u.previous}><Icon name="back"/></button>
-        <span class="sky-page"></span>
-        <button type="button" data-turn="1" aria-label={u.next}><Icon name="arrow"/></button>
-      </div>
-      <div class="sky-paper" aria-live="polite" aria-atomic="true">
-        <h2><a class="sky-open"><bdi></bdi><Icon name="arrow"/></a></h2>
-        <div class="sky-by"><bdi dir="ltr"></bdi><time></time></div>
-      </div>
-      <button type="button" class="sky-browse" hidden aria-controls="sky-catalogue" aria-expanded="false">
-        <Icon name="list"/>{u.list}<Icon name="chevron"/>
-      </button>
+    <section id="sky-excerpt" hidden>
+      <h2>{u.abstract}</h2>
+      <div><p lang="en" dir="ltr" aria-live="polite"></p><a dir="ltr"></a></div>
     </section>
-    <div class="sky-relations" hidden>
-      {(['cites','citedBy','related'] as const).map(kind=>(
-        <section data-kind={kind}><h3>{kind==='related'?legend.links:legend[kind]}</h3><ul></ul></section>
-      ))}
-    </div>
+    <template id="sky-arrow"><Icon name="arrow"/></template>
+    {/* This linked catalogue doubles as the data source for the interactive view. */}
     <div id="sky-catalogue">
-      {regions.flatMap(region=>region.groups).map(({id,papers})=>(
-        <section data-list={id}>
-          <h2><a href={topicUrl(id)}>{topicTitle(id)}</a></h2>
-          <ol>
-            {papers.map(p=>{
-              const links=connections.get(p.id)!;
-              return (
-                <li>
-                  <a class="sky-work" data-work={p.id} href={url(lang,'research/'+p.id)}
-                    data-by={p.authors.map(a=>a.name).join(' · ')} data-date={dateLabel(lang,p.date)}
-                    data-cites={[...links.cites].join(' ')||undefined}
-                    data-cited-by={[...links.citedBy].join(' ')||undefined}
-                    data-related={[...links.related].join(' ')||undefined}>
-                    <span dir="auto">{paperTitle(lang,p)}</span><Icon name="arrow"/>
-                  </a>
-                </li>
-              )
-            })}
-          </ol>
+      {regions.map(({field,groups})=>(
+        <section data-field={field} data-en={text('en').fields[field]}>
+          <h2>{t.fields[field]}</h2>
+          {groups.map(({id,papers})=>(
+            <section data-topic={id} data-en={topics[id][2]}>
+              <h3><a href={topicUrl(id)}>{topicTitle(id)}</a></h3>
+              <ol>
+                {papers.map(p=>{
+                  const links=connections.get(p.id)!;
+                  return (
+                    <li>
+                      <a class="sky-work" data-work={p.id} href={url(lang,'research/'+p.id)}
+                        data-original={p.original} data-pages={p.pages} data-doi={p.doi}
+                        data-read={p.pages?paperPath(p):p.sourceUrl} data-source={p.pages?undefined:p.source}
+                        data-by={p.authors.map(a=>a.name).join(' · ')} data-date={dateLabel(lang,p.date)}
+                        data-cites={[...links.cites].join(' ')||undefined}
+                        data-cited-by={[...links.citedBy].join(' ')||undefined}
+                        data-related={[...links.related].join(' ')||undefined}
+                        dir="auto">{paperTitle(lang,p)}</a>
+                    </li>
+                  )
+                })}
+              </ol>
+            </section>
+          ))}
         </section>
       ))}
     </div>

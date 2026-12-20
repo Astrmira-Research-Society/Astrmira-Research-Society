@@ -1,16 +1,17 @@
-import { categories, fields, homeSelection, papers, paperByDoi, topics } from './research';
+import { categories, fields, papers, paperByDoi, topics } from './research';
 
-export const regions = fields.map((field) => {
-  const groups = categories
-    .filter((id) => topics[id][0] === field)
-    .map((id) => ({
-      id,
-      papers: papers.filter((paper) => paper.topic === id),
-    }));
-  const works = groups.flatMap((group) => group.papers);
-  const featured = homeSelection.find((paper) => paper.field === field) ?? works[0];
-  return { field, groups, featured, count: works.length };
-});
+export const regions = fields
+  .map((field) => {
+    const groups = categories
+      .filter((id) => topics[id][0] === field)
+      .map((id) => ({
+        id,
+        papers: papers.filter((paper) => paper.topic === id),
+      }))
+      .filter((group) => group.papers.length);
+    return { field, groups };
+  })
+  .filter((region) => region.groups.length);
 
 // Match all known editions. A follow-up or a derived work is not a citation.
 export const connections = new Map(

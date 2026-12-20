@@ -7,7 +7,13 @@
     "resetView": "Reset view",
     "viewTopic": "View topic",
     "cites": "Cites",
-    "citedBy": "Cited by"
+    "citedBy": "Cited by",
+    "drag": "Drag to rotate",
+    "pause": "Pause motion",
+    "play": "Resume motion",
+    "empty": "No links in this library yet",
+    "overview": "Overview",
+    "previous": "Previous paper"
   },
   "zh": {
     "points": "论文",
@@ -17,7 +23,13 @@
     "resetView": "复位",
     "viewTopic": "查看专题",
     "cites": "引用了",
-    "citedBy": "被引用于"
+    "citedBy": "被引用于",
+    "drag": "拖动旋转",
+    "pause": "暂停流动",
+    "play": "继续流动",
+    "empty": "暂无站内文献关联",
+    "overview": "全景",
+    "previous": "上一篇论文"
   },
   "zh-hant": {
     "points": "論文",
@@ -27,7 +39,13 @@
     "resetView": "重設視圖",
     "viewTopic": "查看專題",
     "cites": "引用了",
-    "citedBy": "被引用於"
+    "citedBy": "被引用於",
+    "drag": "拖曳旋轉",
+    "pause": "暫停流動",
+    "play": "繼續流動",
+    "empty": "暫無站內文獻關聯",
+    "overview": "全景",
+    "previous": "上一篇論文"
   },
   "ja": {
     "points": "論文",
@@ -37,7 +55,13 @@
     "resetView": "表示をリセット",
     "viewTopic": "テーマを見る",
     "cites": "引用文献",
-    "citedBy": "引用元の論文"
+    "citedBy": "引用元の論文",
+    "drag": "ドラッグで回転",
+    "pause": "動きを止める",
+    "play": "動きを再開",
+    "empty": "文庫内に関連論文はありません",
+    "overview": "全体図",
+    "previous": "前の論文"
   },
   "ko": {
     "points": "논문",
@@ -47,7 +71,13 @@
     "resetView": "보기 재설정",
     "viewTopic": "주제 보기",
     "cites": "인용 문헌",
-    "citedBy": "인용한 논문"
+    "citedBy": "인용한 논문",
+    "drag": "드래그하여 회전",
+    "pause": "움직임 일시 정지",
+    "play": "움직임 재개",
+    "empty": "문고에 연결된 논문이 없습니다",
+    "overview": "전체 보기",
+    "previous": "이전 논문"
   },
   "fr": {
     "points": "Articles",
@@ -57,7 +87,13 @@
     "resetView": "Réinitialiser la vue",
     "viewTopic": "Voir le thème",
     "cites": "Références citées",
-    "citedBy": "Cité par"
+    "citedBy": "Cité par",
+    "drag": "Glisser pour tourner",
+    "pause": "Suspendre l’animation",
+    "play": "Reprendre l’animation",
+    "empty": "Aucun lien dans la bibliothèque",
+    "overview": "Vue d’ensemble",
+    "previous": "Article précédent"
   },
   "de": {
     "points": "Arbeiten",
@@ -67,7 +103,13 @@
     "resetView": "Ansicht zurücksetzen",
     "viewTopic": "Zum Thema",
     "cites": "Zitiert",
-    "citedBy": "Zitiert von"
+    "citedBy": "Zitiert von",
+    "drag": "Ziehen zum Drehen",
+    "pause": "Animation anhalten",
+    "play": "Animation fortsetzen",
+    "empty": "Noch keine Verknüpfungen in der Bibliothek",
+    "overview": "Übersicht",
+    "previous": "Vorherige Arbeit"
   },
   "es": {
     "points": "Artículos",
@@ -77,7 +119,13 @@
     "resetView": "Restablecer vista",
     "viewTopic": "Ver tema",
     "cites": "Cita a",
-    "citedBy": "Citado por"
+    "citedBy": "Citado por",
+    "drag": "Arrastra para girar",
+    "pause": "Pausar animación",
+    "play": "Reanudar animación",
+    "empty": "Sin enlaces en la biblioteca",
+    "overview": "Vista general",
+    "previous": "Artículo anterior"
   },
   "pt": {
     "points": "Artigos",
@@ -87,7 +135,13 @@
     "resetView": "Restaurar vista",
     "viewTopic": "Ver tema",
     "cites": "Cita",
-    "citedBy": "Citado por"
+    "citedBy": "Citado por",
+    "drag": "Arraste para girar",
+    "pause": "Pausar animação",
+    "play": "Retomar animação",
+    "empty": "Sem relações na biblioteca",
+    "overview": "Visão geral",
+    "previous": "Artigo anterior"
   },
   "it": {
     "points": "Articoli",
@@ -97,7 +151,13 @@
     "resetView": "Ripristina vista",
     "viewTopic": "Vedi tema",
     "cites": "Cita",
-    "citedBy": "Citato da"
+    "citedBy": "Citato da",
+    "drag": "Trascina per ruotare",
+    "pause": "Pausa animazione",
+    "play": "Riprendi animazione",
+    "empty": "Nessun collegamento nella biblioteca",
+    "overview": "Panoramica",
+    "previous": "Articolo precedente"
   },
   "ru": {
     "points": "Работы",
@@ -107,7 +167,13 @@
     "resetView": "Сбросить вид",
     "viewTopic": "Открыть тему",
     "cites": "Цитирует",
-    "citedBy": "Цитируется в"
+    "citedBy": "Цитируется в",
+    "drag": "Тяните для вращения",
+    "pause": "Приостановить движение",
+    "play": "Продолжить движение",
+    "empty": "В библиотеке пока нет связей",
+    "overview": "Общий вид",
+    "previous": "Предыдущая работа"
   },
   "ar": {
     "points": "الأبحاث",
@@ -117,7 +183,13 @@
     "resetView": "إعادة ضبط العرض",
     "viewTopic": "عرض الموضوع",
     "cites": "يستشهد بـ",
-    "citedBy": "استشهد به"
+    "citedBy": "استشهد به",
+    "drag": "اسحب للتدوير",
+    "pause": "إيقاف الحركة مؤقتًا",
+    "play": "استئناف الحركة",
+    "empty": "لا توجد روابط داخل المكتبة بعد",
+    "overview": "نظرة عامة",
+    "previous": "البحث السابق"
   },
   "hi": {
     "points": "शोधपत्र",
@@ -127,7 +199,13 @@
     "resetView": "दृश्य रीसेट करें",
     "viewTopic": "विषय देखें",
     "cites": "उद्धृत शोधपत्र",
-    "citedBy": "इन शोधपत्रों में उद्धृत"
+    "citedBy": "इन शोधपत्रों में उद्धृत",
+    "drag": "घुमाने के लिए खींचें",
+    "pause": "गति रोकें",
+    "play": "गति फिर से शुरू करें",
+    "empty": "संग्रह में अभी कोई संबंधित शोधपत्र नहीं है",
+    "overview": "अवलोकन",
+    "previous": "पिछला शोधपत्र"
   },
   "id": {
     "points": "Makalah",
@@ -137,7 +215,13 @@
     "resetView": "Atur ulang tampilan",
     "viewTopic": "Lihat topik",
     "cites": "Mengutip",
-    "citedBy": "Dikutip oleh"
+    "citedBy": "Dikutip oleh",
+    "drag": "Seret untuk memutar",
+    "pause": "Jeda animasi",
+    "play": "Lanjutkan animasi",
+    "empty": "Belum ada kaitan di pustaka",
+    "overview": "Ikhtisar",
+    "previous": "Makalah sebelumnya"
   },
   "tr": {
     "points": "Makaleler",
@@ -147,7 +231,13 @@
     "resetView": "Görünümü sıfırla",
     "viewTopic": "Konuyu görüntüle",
     "cites": "Atıf yapılanlar",
-    "citedBy": "Atıf yapanlar"
+    "citedBy": "Atıf yapanlar",
+    "drag": "Döndürmek için sürükleyin",
+    "pause": "Hareketi duraklat",
+    "play": "Hareketi sürdür",
+    "empty": "Kütüphanede henüz bağlantı yok",
+    "overview": "Genel görünüm",
+    "previous": "Önceki makale"
   },
   "vi": {
     "points": "Bài báo",
@@ -157,6 +247,12 @@
     "resetView": "Đặt lại chế độ xem",
     "viewTopic": "Xem chủ đề",
     "cites": "Trích dẫn",
-    "citedBy": "Được trích dẫn bởi"
+    "citedBy": "Được trích dẫn bởi",
+    "drag": "Kéo để xoay",
+    "pause": "Tạm dừng chuyển động",
+    "play": "Tiếp tục chuyển động",
+    "empty": "Chưa có liên hệ trong thư viện",
+    "overview": "Tổng quan",
+    "previous": "Bài trước"
   }
 }
