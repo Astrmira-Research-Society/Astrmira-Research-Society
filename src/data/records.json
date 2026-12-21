@@ -1,5 +1,638 @@
 [
   {
+    "id": "25501803",
+    "date": "2026-12-21",
+    "original": "When Contracting Runs Makes Pattern Avoidance Undecidable",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501803",
+    "family": "10.5281/zenodo.25501802",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501803",
+    "license": "cc-by-4.0",
+    "abstract": "We fix four pairs of binary words. Both rows are uniquely decipherable. Given a finite list of forbidden factors, the existence of a nonempty match avoiding them is NL-complete. Applying exactly the same test to the sequence of runs makes existence computably enumerable complete, even with at most one surviving match. The distinction comes from a walk in the quadrant. A long gap erases the memory of a bounded window, whereas after contraction the window can test a counter. On three pairs we obtain a dichotomy for unary encodings of the individual gaps.",
+    "keywords": [
+      "Post correspondence problem",
+      "Pattern avoidance",
+      "Formal languages",
+      "Undecidability",
+      "Computational complexity"
+    ],
+    "versions": [
+      {
+        "title": "When Contracting Runs Makes Pattern Avoidance Undecidable",
+        "doi": "10.5281/zenodo.25501803",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25501803"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "01-contracting-runs-source.zip",
+        "url": "https://zenodo.org/records/25501803/files/01-contracting-runs-source.zip"
+      },
+      {
+        "name": "01-contracting-runs-checks.zip",
+        "url": "https://zenodo.org/records/25501803/files/01-contracting-runs-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.FSCD.2022.16"
+      }
+    ],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25422772",
+    "date": "2026-12-21",
+    "original": "Undecidable Equalizers with Fixed Images and a Prescribed Conjugacy Class",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501813",
+    "family": "10.5281/zenodo.25422771",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501813",
+    "license": "cc-by-4.0",
+    "abstract": "Fix two embeddings of a free group and a basis letter y. Conjugate the first image of y by a power of another basis image, leaving all other images fixed. We construct a family in which every nontrivial equalizer is conjugate to ⟨y⟩, yet deciding nontriviality is computably enumerable complete. The image subgroups generate the rank-two target and one has finite index. The induced maps on abelianizations do not change. A second construction uses a single Nielsen transvection, and a third allows only positive basis images.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Post correspondence problem",
+      "Nielsen transformations",
+      "Undecidability",
+      "Partial conjugation"
+    ],
+    "versions": [
+      {
+        "title": "Undecidable Equalizers with Fixed Images and a Prescribed Conjugacy Class",
+        "doi": "10.5281/zenodo.25501813",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25501813"
+      },
+      {
+        "title": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
+        "doi": "10.5281/zenodo.25422772",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422772"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "02-two-embedding-pcp-v2-source.zip",
+        "url": "https://zenodo.org/records/25501813/files/02-two-embedding-pcp-v2-source.zip"
+      },
+      {
+        "name": "02-two-embedding-pcp-v2-checks.zip",
+        "url": "https://zenodo.org/records/25501813/files/02-two-embedding-pcp-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458821"
+      }
+    ],
+    "pages": 13,
+    "html": true
+  },
+  {
+    "id": "25501859",
+    "date": "2026-12-21",
+    "original": "Equalizer Rank Can Jump While All Finite Tree Ranks Stay Fixed",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501859",
+    "family": "10.5281/zenodo.25501858",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501859",
+    "license": "cc-by-4.0",
+    "abstract": "We compare two embeddings of free groups by putting an independent source variable at every vertex of a finite tree and equating images along edges. Adjoining roots simultaneously in source and target preserves all such ranks under a coprimality condition, even with prescribed old conjugations. Yet a single prime root extension can change the rank of the ordinary equalizer from zero to ⌊(n−1)²/2⌋ for each source rank n ≥ 3. All noncyclic double-coset intersection ranks are preserved. The enlarged equalizer is malnormal in the source.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Bass–Serre theory",
+      "Root extensions",
+      "Subgroup intersections"
+    ],
+    "versions": [
+      {
+        "title": "Equalizer Rank Can Jump While All Finite Tree Ranks Stay Fixed",
+        "doi": "10.5281/zenodo.25501859",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25501859"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "03-equalizer-root-extensions-source.zip",
+        "url": "https://zenodo.org/records/25501859/files/03-equalizer-root-extensions-source.zip"
+      },
+      {
+        "name": "03-equalizer-root-extensions-checks.zip",
+        "url": "https://zenodo.org/records/25501859/files/03-equalizer-root-extensions-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25422882",
+    "date": "2026-12-21",
+    "original": "An Eight-Bit Generator and a Graph Criterion for Universality",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501857",
+    "family": "10.5281/zenodo.25422881",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501857",
+    "license": "cc-by-4.0",
+    "abstract": "The pairs (0,00), (0,1), (11,1) generate every computably enumerable language by deterministic finite-state transduction of their matches. They minimize the number of pairs, the longest entry and the total length among nonerasing generators. We characterize all generators whose entries are powers of individual letters, allowing empty images. A graph test separates the regular, nonregular deterministic one-counter and universal cases. In exactly the universal case, asking for a nonempty match avoiding a supplied finite list of factors is undecidable, even when at most one match survives.",
+    "keywords": [
+      "Post correspondence problem",
+      "Computably enumerable languages",
+      "Finite-state transducers",
+      "Equality languages",
+      "Letter powers",
+      "Forbidden factors"
+    ],
+    "versions": [
+      {
+        "title": "An Eight-Bit Generator and a Graph Criterion for Universality",
+        "doi": "10.5281/zenodo.25501857",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25501857"
+      },
+      {
+        "title": "An Eight-Bit Generator for the Computably Enumerable Languages",
+        "doi": "10.5281/zenodo.25422882",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422882"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "04-eight-bit-equality-v2-source.zip",
+        "url": "https://zenodo.org/records/25501857/files/04-eight-bit-equality-v2-source.zip"
+      },
+      {
+        "name": "04-eight-bit-equality-v2-checks.zip",
+        "url": "https://zenodo.org/records/25501857/files/04-eight-bit-equality-v2-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 25,
+    "html": true
+  },
+  {
+    "id": "25501869",
+    "date": "2026-12-21",
+    "original": "How Often Must a Variable Tile Be Used in Post Correspondence?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501869",
+    "family": "10.5281/zenodo.25501868",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501869",
+    "license": "cc-by-4.0",
+    "abstract": "We vary one entry W of a binary three-tile correspondence table. For the rows (0^r 1^s, 1^m, 1^j) and (0, 1, W), with r, m ≥ 2 and s, j ≥ 1, solvability and the shortest length take linear time for each fixed template. If W contains a zero and admits a match, all matches are powers of one word. The minimum number of uses of the variable tile for these words takes every positive value precisely when m divides j. Otherwise at most two uses suffice. Only O(n) words of length n admit a match, and this order is attained. We construct gap multisets whose solvable orderings are indexed by coprime integers.",
+    "keywords": [
+      "Post correspondence problem",
+      "Combinatorics on words",
+      "Substitutions",
+      "Linear-time algorithms",
+      "Word equations"
+    ],
+    "versions": [
+      {
+        "title": "How Often Must a Variable Tile Be Used in Post Correspondence?",
+        "doi": "10.5281/zenodo.25501869",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25501869"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "05-variable-tile-reuse-source.zip",
+        "url": "https://zenodo.org/records/25501869/files/05-variable-tile-reuse-source.zip"
+      },
+      {
+        "name": "05-variable-tile-reuse-checks.zip",
+        "url": "https://zenodo.org/records/25501869/files/05-variable-tile-reuse-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25297734"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25202792"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1142/S0129054107005066"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.MFCS.2025.86"
+      }
+    ],
+    "pages": 13,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25501959",
+    "date": "2026-12-21",
+    "original": "One Nonregular Degree for Three-Tile Correspondence with Bounded Marker Lag",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501959",
+    "family": "10.5281/zenodo.25501958",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501959",
+    "license": "cc-by-4.0",
+    "abstract": "Take three nonerasing word pairs, with one row a code. Impose a fixed bound on the discrepancy in the number of marked letters at every input cut, allowing fixed end words. All nonregular solution languages so obtained are equivalent under rational transductions. A representative is the language of Dyck walks printing their height after every step. In every nonregular case the maximum lag on solutions of length at most n is an explicit constant times √n, up to bounded error. Intersection with a given DFA is PSPACE-complete, whereas avoiding a list of factors is in NL.",
+    "keywords": [
+      "Post correspondence problem",
+      "Dyck languages",
+      "Rational transductions",
+      "One-counter automata",
+      "Formal languages"
+    ],
+    "versions": [
+      {
+        "title": "One Nonregular Degree for Three-Tile Correspondence with Bounded Marker Lag",
+        "doi": "10.5281/zenodo.25501959",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25501959"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "06-bounded-marker-lag-source.zip",
+        "url": "https://zenodo.org/records/25501959/files/06-bounded-marker-lag-source.zip"
+      },
+      {
+        "name": "06-bounded-marker-lag-checks.zip",
+        "url": "https://zenodo.org/records/25501959/files/06-bounded-marker-lag-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397557"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456226"
+      }
+    ],
+    "pages": 12,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25501995",
+    "date": "2026-12-21",
+    "original": "The Least Frequent Tile Controls Delay in Injective Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25501995",
+    "family": "10.5281/zenodo.25501994",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25501995",
+    "license": "cc-by-4.0",
+    "abstract": "In a successful three-tile correspondence with both rows injective, the maximum length of the unmatched suffix is at most C^(1+k), where k counts the least frequent tile. The constant is effective and may depend on the two rows and fixed endpoint residuals, but not on the finite control. A fixed binary example with the same nonempty residual at both ends attains exponential growth. A budget on any one tile permits construction of an automaton for the entire successful language and regular inductive certificates on negative instances.",
+    "keywords": [
+      "Post correspondence problem",
+      "Injective morphisms",
+      "Word equations",
+      "Decidability",
+      "Finite automata"
+    ],
+    "versions": [
+      {
+        "title": "The Least Frequent Tile Controls Delay in Injective Post Correspondence",
+        "doi": "10.5281/zenodo.25501995",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25501995"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "07-least-frequent-tile-source.zip",
+        "url": "https://zenodo.org/records/25501995/files/07-least-frequent-tile-source.zip"
+      },
+      {
+        "name": "07-least-frequent-tile-checks.zip",
+        "url": "https://zenodo.org/records/25501995/files/07-least-frequent-tile-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422810"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25456228",
+    "date": "2026-12-21",
+    "original": "Two Cyclic Directions and One Unmatched Marker in Free-Group Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25502073",
+    "family": "10.5281/zenodo.25456227",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25502073",
+    "license": "cc-by-4.0",
+    "abstract": "Two cyclic coordinates suffice to describe both sides of a decidability boundary for equalizers of free-group embeddings. With two independent ambient free factors we compute bases and obtain the sharp component rank bound 2n−2 on a rose of rank n ≥ 2. With conjugate cyclic factors even nontriviality is c.e.-complete on a fixed marked graph. We realize the distinction by counting markers in two positive graph immersions. Agreement of the counts at every edge cut of every reduced equalizing loop permits basis computation. A discrepancy of one suffices for undecidability at some fixed rank, even with only trivial or primitive cyclic equalizers. In source rank at most three we compute a basis for the subgroup of loops obeying the one-marker bound.",
+    "keywords": [
+      "Free groups",
+      "Post correspondence problem",
+      "Equalizers",
+      "Cyclic subgroups",
+      "Algorithmic group theory",
+      "Undecidability",
+      "Graph immersions",
+      "Marker lag"
+    ],
+    "versions": [
+      {
+        "title": "Two Cyclic Directions and One Unmatched Marker in Free-Group Correspondence",
+        "doi": "10.5281/zenodo.25502073",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25502073"
+      },
+      {
+        "title": "Two Cyclic Directions in Free-Group Correspondence",
+        "doi": "10.5281/zenodo.25456228",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456228"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "08-cyclic-directions-pcp-v2-source.zip",
+        "url": "https://zenodo.org/records/25502073/files/08-cyclic-directions-pcp-v2-source.zip"
+      },
+      {
+        "name": "08-cyclic-directions-pcp-v2-checks.zip",
+        "url": "https://zenodo.org/records/25502073/files/08-cyclic-directions-pcp-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422772"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      }
+    ],
+    "pages": 17,
+    "html": true
+  },
+  {
+    "id": "25456015",
+    "date": "2026-12-21",
+    "original": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25502066",
+    "family": "10.5281/zenodo.25456014",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25502066",
+    "license": "cc-by-4.0",
+    "abstract": "Can six words arranged in three pairs be spelled using just two dictionary words? If they cannot, finite Post correspondence for the table is decidable. For every fixed n ≥ 3 we determine the decision boundary at every feasible rank of the 2n entries. Rank may mean the rank of the generated group, the size of the basis of the free hull, or minimum dictionary size. All three give the same answer. Rank one and ranks at least 2n−3 admit decision. Every rank from two through 2n−4 gives a computably enumerable complete problem. At the last hard group rank 2n−4 we allow a different higher-rank table for each solution, with a common projection of both rows back to the given entries. Even with erasing projections the solutions so obtained form an effective finite union of regular and deterministic one-counter languages. After all of them are excluded, correspondence remains c.e.-complete with both row ranks n−1.",
+    "keywords": [
+      "Post correspondence problem",
+      "Decidability",
+      "Free groups",
+      "Free monoids",
+      "Combinatorics on words",
+      "Subgroup intersections",
+      "Erasing morphisms",
+      "One-counter languages"
+    ],
+    "versions": [
+      {
+        "title": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
+        "doi": "10.5281/zenodo.25502066",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25502066"
+      },
+      {
+        "title": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
+        "doi": "10.5281/zenodo.25456015",
+        "date": "2026-12-20",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25456015"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "09-rank-threshold-pcp-v2-source.zip",
+        "url": "https://zenodo.org/records/25502066/files/09-rank-threshold-pcp-v2-source.zip"
+      },
+      {
+        "name": "09-rank-threshold-pcp-v2-checks.zip",
+        "url": "https://zenodo.org/records/25502066/files/09-rank-threshold-pcp-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25297734"
+      }
+    ],
+    "pages": 26,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25269660",
     "date": "2026-12-21",
     "original": "Which linear combinations of Lee–Yang zeros are monotone?",
@@ -1681,71 +2314,6 @@
     "form": "study"
   },
   {
-    "id": "25456015",
-    "date": "2026-12-20",
-    "original": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25456015",
-    "family": "10.5281/zenodo.25456014",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25456015",
-    "license": "cc-by-4.0",
-    "abstract": "Can six words arranged in three pairs be spelled using just two dictionary words? If they cannot, finite Post correspondence for the table is decidable. For every fixed n ≥ 3 we determine the decision boundary at every feasible rank of the 2n entries. Rank may mean the rank of the generated group, the size of the basis of the free hull, or minimum dictionary size. All three give the same answer. Rank one and ranks at least 2n − 3 admit decision. Every rank from two through 2n − 4 gives a computably enumerable complete problem. The boundary also agrees when the two row ranks are prescribed below n. On the hard side all pairs can be indispensable and the letter frequencies of a solution can be known in advance. On the upper side the main step is to turn a bound on subgroup intersection into an algorithm for positive words on a graph of cycle rank at most three.",
-    "keywords": [
-      "Post correspondence problem",
-      "Decidability",
-      "Free groups",
-      "Free monoids",
-      "Combinatorics on words",
-      "Subgroup intersections"
-    ],
-    "versions": [
-      {
-        "title": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
-        "doi": "10.5281/zenodo.25456015",
-        "date": "2026-12-20",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25456015"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "rank-threshold-pcp-source.zip",
-        "url": "https://zenodo.org/records/25456015/files/rank-threshold-pcp-source.zip"
-      },
-      {
-        "name": "rank-threshold-pcp-checks.zip",
-        "url": "https://zenodo.org/records/25456015/files/rank-threshold-pcp-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25297734"
-      }
-    ],
-    "pages": 22,
-    "html": true,
-    "form": "study"
-  },
-  {
     "id": "25456175",
     "date": "2026-12-20",
     "original": "Post Correspondence Is Undecidable for Elementary Morphisms of Width Two",
@@ -2167,78 +2735,6 @@
     "form": "study"
   },
   {
-    "id": "25456228",
-    "date": "2026-12-20",
-    "original": "Two Cyclic Directions in Free-Group Correspondence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25456228",
-    "family": "10.5281/zenodo.25456227",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25456228",
-    "license": "cc-by-4.0",
-    "abstract": "Consider two embeddings of the fundamental group of a finite graph into a free group. Suppose that at every vertex of every reduced based equalizing loop the difference between the two readings is a product of two specified cyclic powers. For two ambient free factors we compute a free basis and bound the total reduced rank. On a rose of rank n ≥ 2 the sharp component bound is 2n − 2. For two conjugate maximal cyclic subgroups even nontriviality is c.e.-complete on a fixed marked graph, with each equalizer trivial or generated by a primitive element.",
-    "keywords": [
-      "Free groups",
-      "Post correspondence problem",
-      "Equalizers",
-      "Cyclic subgroups",
-      "Algorithmic group theory",
-      "Undecidability"
-    ],
-    "versions": [
-      {
-        "title": "Two Cyclic Directions in Free-Group Correspondence",
-        "doi": "10.5281/zenodo.25456228",
-        "date": "2026-12-20",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25456228"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "cyclic-directions-pcp-source.zip",
-        "url": "https://zenodo.org/records/25456228/files/cyclic-directions-pcp-source.zip"
-      },
-      {
-        "name": "cyclic-directions-pcp-checks.zip",
-        "url": "https://zenodo.org/records/25456228/files/cyclic-directions-pcp-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ICALP.2020.120"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25422772"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25422682"
-      }
-    ],
-    "pages": 11,
-    "html": true
-  },
-  {
     "id": "25456232",
     "date": "2026-12-20",
     "original": "Critical Projections of 2-adic Mahler Sets",
@@ -2300,63 +2796,6 @@
       }
     ],
     "pages": 11,
-    "html": true
-  },
-  {
-    "id": "25422882",
-    "date": "2026-12-19",
-    "original": "An Eight-Bit Generator for the Computably Enumerable Languages",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25422882",
-    "family": "10.5281/zenodo.25422881",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25422882",
-    "license": "cc-by-4.0",
-    "abstract": "The three pairs (0,00), (0,1) and (11,1) generate every computably enumerable language in the following sense. A deterministic finite-state transducer reads a sequence of pairs whose two strings agree and outputs a word. For each target language one can choose the transducer so that every word of the language has exactly one accepted preimage, a first return to equality. Among nonerasing generators the same table minimizes the number of pairs, maximum entry length and total length. The proof uses the difference between two reading speeds to store an unbounded queue.",
-    "keywords": [
-      "Post correspondence problem",
-      "Computably enumerable languages",
-      "Finite-state transducers",
-      "Equality languages"
-    ],
-    "versions": [
-      {
-        "title": "An Eight-Bit Generator for the Computably Enumerable Languages",
-        "doi": "10.5281/zenodo.25422882",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422882"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "eight-bit-equality-source.zip",
-        "url": "https://zenodo.org/records/25422882/files/eight-bit-equality-source.zip"
-      },
-      {
-        "name": "eight-bit-equality-checks.zip",
-        "url": "https://zenodo.org/records/25422882/files/eight-bit-equality-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 8,
     "html": true
   },
   {
@@ -2546,69 +2985,6 @@
     "pages": 21,
     "html": true,
     "form": "study"
-  },
-  {
-    "id": "25422772",
-    "date": "2026-12-19",
-    "original": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25422772",
-    "family": "10.5281/zenodo.25422771",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25422772",
-    "license": "cc-by-4.0",
-    "abstract": "We fix two embeddings G, H: Fₙ ↪ F₂ and one elementary Nielsen transformation T. The set of integers j ≥ 0 for which Eq(G ∘ Tʲ, H) is nontrivial is computably enumerable complete. Both image subgroups are independent of j, and the second has finite index. Every nontrivial equalizer in the family is a cyclic free factor. The construction realizes a computation by two immersions of a common graph. A loop in an identity pass supplies the basis letter whose exponent encodes the input.",
-    "keywords": [
-      "Free groups",
-      "Equalizers",
-      "Post correspondence problem",
-      "Nielsen transformations",
-      "Undecidability"
-    ],
-    "versions": [
-      {
-        "title": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
-        "doi": "10.5281/zenodo.25422772",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422772"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "two-embedding-pcp-source.zip",
-        "url": "https://zenodo.org/records/25422772/files/two-embedding-pcp-source.zip"
-      },
-      {
-        "name": "two-embedding-pcp-checks.zip",
-        "url": "https://zenodo.org/records/25422772/files/two-embedding-pcp-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ICALP.2020.120"
-      }
-    ],
-    "pages": 9,
-    "html": true
   },
   {
     "id": "25422682",

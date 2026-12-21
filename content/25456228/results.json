@@ -17,8 +17,8 @@
     "id": "transition-geometry-in-the-independent-chart",
     "title": "Transition geometry in the independent chart",
     "statement": "An edge gives a translation on the plane, a transition confined to a line, or a relation on at most two points. Two directional templates and finite connectors recover the marked loops.",
-    "page": 2,
-    "source": "§2, Eq. (2), pp. 2–3"
+    "page": 3,
+    "source": "§2, exact transitions, p. 3"
   },
   {
     "id": "the-sharp-bound-on-a-rose",
@@ -54,5 +54,33 @@
     "statement": "In a rank-two source example a single two-factor product covers all actual prefix residuals with a fixed edge-type budget. A cover by maximal cyclic right cosets requires at least ⌈(N + 1)/2⌉ sheets, since no one coset contains three of the N + 1 residuals.",
     "page": 11,
     "source": "§5"
+  },
+  {
+    "id": "exact-marker-synchronization-permits-basis-computation",
+    "title": "Exact marker synchronization permits basis computation",
+    "statement": "For the positive graph immersions, count occurrences of the marker and its inverse together at each whole-edge cut. If the counts agree on every reduced based equalizing loop, a unary difference with zero tests at shared markers suffices to compute a basis in every rank.",
+    "page": 11,
+    "source": "Theorem 3 and §6"
+  },
+  {
+    "id": "one-unmatched-marker-suffices-for-undecidability",
+    "title": "One unmatched marker suffices for undecidability",
+    "statement": "Relaxing the marker discrepancy bound to one makes ordinary equalizer nontriviality c.e.-complete on a fixed finite source graph. The construction still gives only trivial or primitive cyclic equalizers.",
+    "page": 12,
+    "source": "Theorem 3 and §6, pp. 12–14"
+  },
+  {
+    "id": "an-unconditional-restricted-basis-algorithm-through-rank-three",
+    "title": "An unconditional restricted basis algorithm through rank three",
+    "statement": "At source rank at most three, the subgroup of equalizing loops satisfying the one-marker bound has a computable basis. This requires no promise on other equalizing loops. Forced positive continuations reduce the computation to first returns and a finite checkpoint analysis.",
+    "page": 14,
+    "source": "§7 and Theorem 3"
+  },
+  {
+    "id": "a-checkable-marker-condition-and-a-rank-three-example",
+    "title": "A checkable marker condition and a rank-three example",
+    "statement": "A vertex potential with values zero and one whose increments give the signed edge discrepancies ensures the ordinary one-marker promise. A five-edge cycle with two common loops realizes an ordinary rank-two equalizer in source rank three.",
+    "page": 17,
+    "source": "§7, final example"
   }
 ]

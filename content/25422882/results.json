@@ -18,14 +18,14 @@
     "title": "A two-clock characterization of equality",
     "statement": "An index string determines two bit tracks, marking occurrences of A or C on one and C on the other. Equality holds exactly when the tracks encode a single movement word under their respective codes. The characterization includes infinite rows. In finite matches, zero lead marks the equality cuts.",
     "page": 2,
-    "source": "§1, Eq. (2)"
+    "source": "§1, Eq. (2), pp. 2–3"
   },
   {
     "id": "independent-data-inside-first-returns",
     "title": "Independent data inside first returns",
     "statement": "For every N ≥ 1 there are at least 2ᴺ first returns of length 96N. Two data blocks lasting 48 positions on the fast track and 72 on the slow one share a 24-phase compatibility mask. A finite-state reader recovers the bits from the fast track alone.",
-    "page": 3,
-    "source": "Lemma 3 and the 24-phase mask"
+    "page": 4,
+    "source": "Lemma 5 and §2, pp. 3–4"
   },
   {
     "id": "a-growing-queue-with-a-deterministic-finite-state-check",
@@ -38,7 +38,7 @@
     "id": "why-two-nonempty-pairs-cannot-suffice",
     "title": "Why two nonempty pairs cannot suffice",
     "statement": "Every equality language on at most two nonempty pairs is context-free. A periodic row reduces the test to a regular constraint and length balance. With both rows nonperiodic, only finitely many live residuals occur, so the equality language is regular.",
-    "page": 6,
+    "page": 5,
     "source": "§5, pp. 5–6"
   },
   {
@@ -53,14 +53,14 @@
     "title": "Exact complexity of the prefix slices",
     "statement": "For the fixed table and fixed regular R, testing whether the equality language intersects uR is Σ⁰₁-complete in the prefix u. Finiteness, regularity and context-freeness of the intersection are each Σ⁰₂-complete.",
     "page": 6,
-    "source": "Proposition 4"
+    "source": "Proposition 6"
   },
   {
     "id": "an-optimal-fixed-extension-problem-without-a-witness-bound",
     "title": "An optimal fixed extension problem without a witness bound",
     "statement": "Deciding if a given prefix admits an extension in R reaching equality is undecidable. Any decrease in pair count, maximum entry length or total length makes this impossible under nonerasure. No computable function of prefix length bounds the shortest successful extension.",
     "page": 7,
-    "source": "Corollary 5"
+    "source": "Corollary 7"
   },
   {
     "id": "fixed-safety-and-b-chi-monitors-on-infinite-solutions",
@@ -73,14 +73,77 @@
     "id": "generating-the-effective-analytic-languages",
     "title": "Generating the effective analytic languages",
     "statement": "Deterministic Büchi finite-state transducers on the infinite equality set generate exactly the effective analytic languages of infinite words when infinitely many output letters are required.",
-    "page": 8,
+    "page": 7,
     "source": "§7, concluding characterization"
+  },
+  {
+    "id": "a-graph-trichotomy-for-nonempty-letter-powers",
+    "title": "A graph trichotomy for nonempty letter powers",
+    "statement": "Draw an arrow x → y for a pair of powers of distinct letters. Mark lower-longer loops by S and upper-longer loops by T. A positive-length arrow walk from S to T gives universal generation, even if its endpoints coincide. With only a zero-length walk the equality language is nonregular deterministic one-counter. With no walk it is the star of the neutral tiles.",
+    "page": 2,
+    "source": "Theorem 3 and §8"
+  },
+  {
+    "id": "which-nonerasing-tiles-occur-in-matches",
+    "title": "Which nonerasing tiles occur in matches",
+    "statement": "A tile is usable exactly when it is neutral or its upper letter is reachable from S and its lower letter can reach T. Each usable non-loop tile already occurs on a first return.",
+    "page": 8,
+    "source": "§8.1"
+  },
+  {
+    "id": "classifying-the-three-tile-power-generators",
+    "title": "Classifying the three-tile power generators",
+    "statement": "Up to renaming, a nonerasing three-tile generator in the letter-power class has an expanding loop at one glyph, a single arrow to a different glyph and a contracting loop there. A return cycle with coincident marked endpoints first becomes possible with four tiles.",
+    "page": 12,
+    "source": "§8.6"
+  },
+  {
+    "id": "complexity-when-the-power-table-varies",
+    "title": "Complexity when the power table varies",
+    "statement": "With the alphabet supplied as part of a nonerasing power table, existence of a nonempty match, nonregularity and non-context-freeness are each NL-complete. Finite generation of the equality monoid is equivalent to regularity in this class.",
+    "page": 12,
+    "source": "§8.6"
+  },
+  {
+    "id": "regular-filter-dichotomy",
+    "title": "A changing regular filter on a fixed power table",
+    "statement": "For a fixed nonerasing letter-power table, testing nonempty intersection with an input regular language is decidable in the regular and one-counter cases. In the universal case it is Σ⁰₁-complete even when the filter admits at most one matching input.",
+    "page": 12,
+    "source": "§8.6"
+  },
+  {
+    "id": "local-prohibitions-detect-exactly-the-universal-tables",
+    "title": "Local prohibitions detect exactly the universal tables",
+    "statement": "For each fixed letter-power table, allowing erasures, nonempty existence under a supplied finite list of forbidden tile factors is decidable in the regular and one-counter cases. It is Σ⁰₁-complete in the universal case, even if at most one match survives.",
+    "page": 2,
+    "source": "Theorem 4 and §§9–11"
+  },
+  {
+    "id": "bijective-local-output-on-factor-minimal-matches",
+    "title": "A bijective local output rule on factor-minimal matches",
+    "statement": "For every universal letter-power table and every computably enumerable language, a finite set of banned factors selects positive matches that a bounded-window rule maps bijectively onto the language. No selected word contains a proper nonempty equality factor. The construction extends to erasing tables.",
+    "page": 12,
+    "source": "§9 and §§10–11, pp. 12–25"
+  },
+  {
+    "id": "decision-levels-for-locally-constrained-matches",
+    "title": "Decision levels for locally constrained matches",
+    "statement": "For universal nonerasing power tables, encoding accepting computations with local rules makes finiteness, regularity and context-freeness of the filtered language Σ⁰₂-complete. The argument also covers walks returning to their initial glyph.",
+    "page": 16,
+    "source": "§9.5–9.6"
+  },
+  {
+    "id": "a-second-source-of-universality-with-erasures",
+    "title": "A second source of universality with erasures",
+    "statement": "Insertions mark S and deletions mark T. Besides a positive walk, universality occurs when S ∩ T contains at least two glyphs and admits both an insertion and a deletion. These two erasures may be at the same glyph. The construction retains bijective generation on first returns.",
+    "page": 19,
+    "source": "§10, Full test, and §11"
   },
   {
     "id": "formal-checks-of-the-two-track-encoding",
     "title": "Formal checks of the two-track encoding",
     "statement": "The Lean results Eight.sync, Eight.generator, Eight.forced and Eight.exclusive check the track equivalence and the existence, forcing and separation of finite block encodings, including the phase mask. The packet compiler, minimality and infinite transductions use the mathematical arguments in the paper.",
-    "page": 8,
-    "source": "Verification scope"
+    "page": 25,
+    "source": "Verification scope, p. 25"
   }
 ]

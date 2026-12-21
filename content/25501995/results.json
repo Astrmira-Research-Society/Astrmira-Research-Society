@@ -1,0 +1,44 @@
+[
+  {
+    "id": "the-least-tile-count-bounds-peak-delay",
+    "title": "The least tile count bounds peak delay",
+    "statement": "For two injective nonerasing rows on three tiles and fixed signed endpoint residuals, every successful word w satisfies 1+H(w) ≤ C^(1+k), where k is the smallest of the three occurrence counts. The computable constant depends on the rows and endpoints and is independent of the finite control.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "an-exact-exponential-maximum-at-a-four-bit-residual",
+    "title": "An exact exponential maximum at a four-bit residual",
+    "statement": "For each integer D ≥ 2 the binary example has a prefix code in one row and a suffix code in the other. With the same residual 0101 at both ends and at most K ≥ 1 occurrences of c, the largest height is exactly 4D^(K+1). A first return in {a,b}*{b,c}* attains it. The table has no legal first move from empty delay.",
+    "page": 2,
+    "source": "Proposition 3"
+  },
+  {
+    "id": "power-segments-on-high-excursions",
+    "title": "Power segments on high excursions",
+    "statement": "For any fixed finite list of source periods, a segment repeating one of them on a successful sufficiently high excursion either makes a single pass or restores the same physical residual after every copy.",
+    "page": 3,
+    "source": "Lemma 4"
+  },
+  {
+    "id": "transport-estimates-in-the-original-words",
+    "title": "Transport estimates in the original words",
+    "statement": "The proof follows whole runs across the two ordinary tiles. It treats distinct periodic orbits separately from rotations of a common physical period. In the rotation case the saved cell counts over successive stages control the product of the growth factors.",
+    "page": 5,
+    "source": "§§5–7, pp. 5–8"
+  },
+  {
+    "id": "an-automaton-for-all-successes-under-a-tile-budget",
+    "title": "An automaton for all successes under a tile budget",
+    "statement": "With finite control and a bound K on uses of any designated tile, the entire successful language is effectively regular. The height bound permits a finite search over signed residuals.",
+    "page": 2,
+    "source": "Theorem 2 and §8"
+  },
+  {
+    "id": "regular-inductive-certificates-for-negative-instances",
+    "title": "Regular inductive certificates for negative instances",
+    "statement": "When no budgeted path succeeds, regular sets indexed by control state and remaining budget contain the initial configuration, are closed under allowed transitions and exclude the terminal configurations. The construction combines reachable gates with forward and backward searches.",
+    "page": 10,
+    "source": "§8, conclusion of Theorem 2"
+  }
+]

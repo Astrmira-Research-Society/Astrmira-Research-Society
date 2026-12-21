@@ -1,0 +1,65 @@
+[
+  {
+    "id": "literal-and-contracted-avoidance-on-the-same-four-tiles",
+    "title": "Literal and contracted avoidance on the same four tiles",
+    "statement": "For one fixed pair of injective morphisms with binary output, deciding whether a nonempty match avoids a supplied finite list of factors is NL-complete. Testing the same bans after replacing each maximal constant run of tile names by one letter is Σ⁰₁-complete. The reduction leaves at most one physical match.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-bijection-with-quadrant-returns",
+    "title": "A bijection with quadrant returns",
+    "statement": "A step U sends (x,y) to (y+2,x), and V sends it to (y−1,x−1). Nonempty walks from the origin back to itself that stay in the quadrant correspond bijectively to positive matches. The encoding preserves all intermediate returns.",
+    "page": 2,
+    "source": "§2, Exact law"
+  },
+  {
+    "id": "exact-lengths-and-the-shortest-return",
+    "title": "Exact lengths and the shortest return",
+    "statement": "A return with k steps of each type has source length 9k/2 plus three times the sum of the pre-step half-heights (x+y)/2. Each binary row has nine times that source length. UUVV yields the shortest match, of length 21.",
+    "page": 3,
+    "source": "§2, Eq. (1)"
+  },
+  {
+    "id": "decoding-the-contracted-steps",
+    "title": "Six contracted step names with bounded lookahead",
+    "statement": "There are four possible contracted forms for U and two for V. Consecutive steps never merge at a boundary. Two symbols of lookahead resolve the sole prefix ambiguity between the V forms, so local patterns can still distinguish the moves.",
+    "page": 3,
+    "source": "§2, What remains after contracting every run"
+  },
+  {
+    "id": "local-tests-for-a-zero-counter",
+    "title": "Local tests for a zero counter",
+    "statement": "Contracted carrier runs distinguish a zero gap from a positive gap. Local restrictions on the resulting marker patterns enforce counter updates, zero tests and the endpoints of a computation without a separate input automaton.",
+    "page": 3,
+    "source": "§2, pp. 3–5"
+  },
+  {
+    "id": "a-finite-control-and-one-counter-for-literal-bans",
+    "title": "A finite control and one counter for literal bans",
+    "statement": "Long constant blocks reset the information relevant to a bounded forbidden window. The proof contracts the region with both coordinates large and keeps the smaller coordinate in finite control outside it. A matching lower bound encodes directed reachability. With p = 6T+12 positive-level controls for the strip threshold T, height p²+1 suffices in the reduced search.",
+    "page": 5,
+    "source": "§3, pp. 5–6"
+  },
+  {
+    "id": "the-effect-of-a-transient-in-a-single-gap-sensor",
+    "title": "The effect of a transient in a single gap sensor",
+    "statement": "Give a DFA the step sequence and a fixed finite-valued ultimately periodic report f(x) at each U step. Nonempty intersection is NL-complete when f is periodic from zero and Σ⁰₁-complete otherwise, even with at most one surviving physical word in the hard instances.",
+    "page": 7,
+    "source": "§4, One sensor on one kind of gap"
+  },
+  {
+    "id": "the-order-of-the-carrier-permutation",
+    "title": "The order of the carrier permutation",
+    "statement": "For a DFA on literal names whose carrier acts by a permutation, nonempty intersection is PSPACE-complete. Requiring that permutation’s order to divide a fixed integer gives NL-completeness.",
+    "page": 7,
+    "source": "§4, Carrier permutations"
+  },
+  {
+    "id": "three-tiles-and-a-dichotomy-for-unary-gap-reports",
+    "title": "Three tiles and a dichotomy for unary gap reports",
+    "statement": "In the separate three-tile construction a gap of length e is reported as f(e) carriers, with f(t+d)=f(t)+g eventually. Avoidance is NL-complete for positive growth or a report periodic from zero. A bounded report with a genuine transient gives Σ⁰₁-completeness with at most one surviving match, including contraction of the carrier runs alone.",
+    "page": 8,
+    "source": "§5, pp. 8–12"
+  }
+]

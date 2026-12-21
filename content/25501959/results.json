@@ -1,0 +1,74 @@
+[
+  {
+    "id": "deciding-regularity-with-fixed-endpoint-words",
+    "title": "Deciding regularity with fixed endpoint words",
+    "statement": "For three nonerasing pairs with at least one injective row, impose fixed left and right guards and a bound on the discrepancy of a nonnegative integral output weight at every input prefix. When a letter of positive weight occurs in the table, regularity of the guarded solution language is decidable.",
+    "page": 1,
+    "source": "Theorem 1, pp. 1–2",
+    "group": "The regularity boundary",
+    "groupZh": "正则性分界",
+    "groupHant": "正則性分界"
+  },
+  {
+    "id": "a-necessary-marker-profile-for-nonregularity",
+    "title": "A necessary marker profile for nonregularity",
+    "statement": "After renaming, the silent tile must have zero weight in both rows and equal image lengths. Both remaining tiles must have the same positive weight in each row, equal to the absolute weight offset of the left guards.",
+    "page": 2,
+    "source": "Eq. (2) and §§2–3"
+  },
+  {
+    "id": "exact-three-tile-realization",
+    "title": "An exact three-tile realization of the height language",
+    "statement": "Take rows (M, M000, 00) and (00M, 0M, 00), with the guard equation h(w)M = Mg(w). Both rows are codes. The solutions are exactly the height-tagged Dyck walks, and the marker discrepancy stays equal to one.",
+    "page": 2,
+    "source": "§1, An exact example"
+  },
+  {
+    "id": "a-bounded-search-detects-unbounded-excursions",
+    "title": "A bounded search detects unbounded excursions",
+    "statement": "In the critical gap graph of explicit input size N, an accepting visit to height at least 20N suffices to pump the height without changing the outside comparisons. This visit test and ordinary existence reduce to reachability up to height 20N+16N²+2N.",
+    "page": 9,
+    "source": "§4, A small test for the two possibilities"
+  },
+  {
+    "id": "one-rational-degree-for-all-nonregular-cases",
+    "title": "One rational degree for all nonregular cases",
+    "statement": "Every nonregular language in the class is rationally equivalent to Dyck walks printing their height after every step. A deterministic finite-state extraction on a selected part of the comparison recovers the tagged walks, and a reverse rational transduction generates the original language.",
+    "page": 10,
+    "source": "§4, pp. 10–11",
+    "group": "Height and physical delay",
+    "groupZh": "高度与实际延迟",
+    "groupHant": "高度與實際延遲"
+  },
+  {
+    "id": "a-nonsemilinear-length-set-rules-out-context-freeness",
+    "title": "A nonsemilinear length set rules out context-freeness",
+    "statement": "Restricting the height-tagged walks to one rise and one fall gives lengths j²+2j for j ≥ 0. This nonsemilinear length set and closure under rational transductions exclude context-freeness in every nonregular case.",
+    "page": 11,
+    "source": "§4, one rise and one fall"
+  },
+  {
+    "id": "an-explicit-square-root-coefficient-for-maximum-lag",
+    "title": "An explicit square-root coefficient for maximum lag",
+    "statement": "For solutions of length at most n in each nonregular case, maximum physical length discrepancy is ℓ√(2pqn/(p+q)) + O(1), with computable positive integers ℓ,p,q. A single rising and falling excursion attains the leading cost.",
+    "page": 11,
+    "source": "§4, Excursion cost and Eq. (1)"
+  },
+  {
+    "id": "pspace-complete-intersection-with-a-dfa",
+    "title": "PSPACE-complete intersection with a DFA",
+    "statement": "Fix any nonregular comparison in the class. Given a deterministic finite automaton, testing whether it accepts a solution is PSPACE-complete. The reduction encodes residue tests in the height tags and transfers them by deterministic extraction.",
+    "page": 11,
+    "source": "§5, pp. 11–12",
+    "group": "Finite filters",
+    "groupZh": "有限筛选",
+    "groupHant": "有限篩選"
+  },
+  {
+    "id": "local-avoidance-stays-in-nondeterministic-logarithmic-space",
+    "title": "Local avoidance stays in nondeterministic logarithmic space",
+    "statement": "For a fixed comparison, deciding whether some solution avoids a supplied finite list of forbidden factors is in NL. The distinction from general DFA filtering persists for each nonregular member of the class.",
+    "page": 11,
+    "source": "§5 and Theorem 1"
+  }
+]

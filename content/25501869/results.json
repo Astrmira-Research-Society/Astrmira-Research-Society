@@ -1,0 +1,71 @@
+[
+  {
+    "id": "swapping-two-gaps-doubles-the-shortest-match",
+    "title": "Swapping two gaps doubles the shortest match",
+    "statement": "For rows (001, 11, 11) and (0, 1, W), two 70-bit words W differ only by exchanging gaps of lengths 7 and 31. The shortest match lengths are 51 and 102. In both cases the count equations alone allow every positive multiple of 51.",
+    "page": 1,
+    "source": "§1, opening example",
+    "group": "First returns and tile counts",
+    "groupZh": "首返与用牌次数",
+    "groupHant": "首返與用牌次數"
+  },
+  {
+    "id": "a-unique-first-return-for-each-solvable-parameter-containing-zero",
+    "title": "A unique first return for each solvable parameter containing zero",
+    "statement": "Fix upper entries (0ʳ1ˢ, 1ᵐ, 1ʲ) and lower entries (0, 1, W), with r,m ≥ 2 and s,j ≥ 1. If W contains a zero, any nonempty match is a positive power of a unique first return. For W consisting of n ones, matches instead omit a and obey (m−1) times the b-count equals (n−j) times the c-count.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-exact-spectrum-of-minimum-reuse",
+    "title": "The exact spectrum of minimum reuse",
+    "statement": "Among solvable W containing a zero, the minimum number of occurrences of the variable tile ranges over all positive integers if m divides j. Otherwise the spectrum is {1,2} when r is odd and m−1 divides s, and {1} in every other case.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "aligning-gaps-and-reconstructing-a-return",
+    "title": "Aligning gaps and reconstructing a return",
+    "statement": "The small gaps force the possible indices of positive corrections onto a divisibility grid. Two packet rules then govern the remaining comparison. A sign argument on interior cuts resolves the possible backward ambiguity in the noncentral cases.",
+    "page": 3,
+    "source": "Lemma 4 and §§2–4"
+  },
+  {
+    "id": "a-polynomial-determines-the-candidate-reuse-count",
+    "title": "A polynomial determines the candidate reuse count",
+    "statement": "For the central packet case, a polynomial identity partitions cuts into translates even in the presence of negative block weights. A first return requires t=T/U*. The reverse check determines whether that candidate actually gives a return.",
+    "page": 8,
+    "source": "§5, Eq. (9)"
+  },
+  {
+    "id": "solvable-permutations-indexed-by-coprime-integers",
+    "title": "Solvable permutations indexed by coprime integers",
+    "statement": "When m divides j, each h ≥ 2 gives a choice of end runs and a multiset of internal gaps whose solvable orders correspond bijectively to the integers 1 ≤ t < (r−1)h coprime to h. Shortest match lengths are proportional to t.",
+    "page": 2,
+    "source": "Theorem 2 and §6",
+    "group": "Algorithms and parameter counts",
+    "groupZh": "算法与参数计数",
+    "groupHant": "演算法與參數計數"
+  },
+  {
+    "id": "linear-time-for-decision-and-shortest-counts",
+    "title": "Linear time for decision and shortest counts",
+    "statement": "For a fixed template, a compressed reverse check computes solvability and the three letter counts of a shortest match in O(|W|) time on a word RAM with logarithmic word length. Writing the match takes an additional O(|w|) time.",
+    "page": 11,
+    "source": "Theorem 1 and §7"
+  },
+  {
+    "id": "a-sharp-linear-bound-on-the-number-of-solvable-words",
+    "title": "A sharp linear bound on the number of solvable words",
+    "statement": "Each fixed template admits only O(n) solvable parameters of length n. The number is Θ(n) along n congruent to j modulo m−1.",
+    "page": 2,
+    "source": "Theorem 3 and §8"
+  },
+  {
+    "id": "counting-by-intervals-of-admissible-end-cuts",
+    "title": "Counting by intervals of admissible end cuts",
+    "statement": "For a fixed interior, the admissible choices of the initial cut form an explicit interval in the multiple-return case. Compressed tracing counts parameters without listing them. At length 655366 the opening template gives one all-ones word, 589826 one-use words and seven further parameters.",
+    "page": 13,
+    "source": "§8, Counting without listing"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a-prime-root-extension-produces-a-quadratic-rank-jump",
+    "title": "A prime root extension produces a quadratic rank jump",
+    "statement": "For every n ≥ 3 two embeddings Fₙ → F₂ with trivial equalizer admit a simultaneous prime-degree root extension preserving both ambient ranks. The new equalizer is malnormal and has rank ⌊(n−1)²/2⌋, while every finite oriented tree comparison retains its rank for every old choice of twists.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "reconstructing-the-actual-equalizer-after-adjoining-roots",
+    "title": "Reconstructing the actual equalizer after adjoining roots",
+    "statement": "A quotient of the coincidence subtree describes the extended equalizer by a graph of groups. The calculation restricts to the component of the base and tracks which old axial phases are joined by the new root edges.",
+    "page": 2,
+    "source": "§2, Eq. (1)"
+  },
+  {
+    "id": "which-factors-of-a-tree-comparison-acquire-roots",
+    "title": "Which factors of a tree comparison acquire roots",
+    "statement": "When the degree m is coprime to the two nonzero clock speeds, the legal tuple group for a finite oriented tree acquires m-th roots on a subcollection of distinct cyclic Kurosh free factors. In the untwisted directed path case with coprime speeds exactly the clock factor changes.",
+    "page": 3,
+    "source": "§3, tree theorem"
+  },
+  {
+    "id": "an-arithmetic-test-for-periodic-comparisons",
+    "title": "An arithmetic test for periodic comparisons",
+    "statement": "For a directed cycle of length q and speeds with unequal absolute values, the phase group has order |u^(q)−v^(q)|. Coprimality of m with this order prevents any group change. For prime m the order of v/u modulo m gives the earliest possible change, without forcing one.",
+    "page": 4,
+    "source": "§3, Ordinary and periodic closure"
+  },
+  {
+    "id": "the-full-noncyclic-intersection-profile-survives",
+    "title": "The full noncyclic intersection profile survives",
+    "statement": "The natural double-coset map gives a rank-preserving bijection on the noncyclic intersections of the two images. In particular the sum of reduced intersection ranks over all double cosets is unchanged.",
+    "page": 5,
+    "source": "§4, independent phase graph"
+  },
+  {
+    "id": "an-explicit-basis-from-the-full-reflection-core",
+    "title": "An explicit basis from the full reflection core",
+    "statement": "The axis calculation confines every reduced based equalizing loop to the clock and mirror support. Contracting the transport trees gives a spanning-tree basis indexed by the permitted mirror transitions.",
+    "page": 7,
+    "source": "§5, pp. 7–8, Eqs. (C2)–(C4)"
+  },
+  {
+    "id": "a-malnormality-criterion-for-the-mirror-construction",
+    "title": "A malnormality criterion for the mirror construction",
+    "statement": "In this family nonzero drift at every mirror excludes a cyclic lift at two different colours. A zero drift supplies two distinct lifts of the same mirror loop and destroys malnormality.",
+    "page": 8,
+    "source": "§5, nonzero drift"
+  },
+  {
+    "id": "exact-dependence-on-the-root-degree",
+    "title": "Exact dependence on the root degree",
+    "statement": "For the constructed family set ℓ=d/gcd(m,d). If the base phase misses the mirror interval modulo ℓ the rank is zero. Otherwise it is 2rμ−min(ℓ,2r+1)+1. With prime d the jump to 2rμ occurs exactly at permitted degrees divisible by d. The full-capture case has an explicit basis.",
+    "page": 9,
+    "source": "§6, pp. 9–10"
+  }
+]

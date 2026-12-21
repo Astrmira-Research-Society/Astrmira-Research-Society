@@ -4,158 +4,16 @@
 :is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
 @media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
-@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
-@keyframes drift{to{stroke-dashoffset:-60}}
-@keyframes turn{to{transform:rotate(360deg)}}
-@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
-@keyframes read{0%,12%{transform:translateX(0);opacity:0}20%{opacity:1}82%{opacity:1}88%,100%{transform:translateX(192px);opacity:0}}
-:is(#preview,#play):target~.plate .read{animation:read 5.4s ease-in-out infinite}
-:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+@keyframes m0{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-99.98}}
+:is(#preview,#play):target~.plate .m0{animation:m0 4.7s linear 0s infinite}
+@keyframes m1{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-99.98}}
+:is(#preview,#play):target~.plate .m1{animation:m1 4.7s linear 0s infinite}
+@keyframes m2{0%{transform:translate(0px,0px)}25%{transform:translate(32px,0px)}50%{transform:translate(64px,0px)}75%{transform:translate(96px,0px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m2{animation:m2 6s ease-in-out 0s infinite}
 }
 ]]></style>
-<title>Three writes and two reads in the same 144-tick round</title>
 <g id="cover"/><g id="preview"/><g id="play"/>
-<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
-<path d="M24 64 24 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M40 64 40 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M56 64 56 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M72 64 72 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M88 64 88 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M104 64 104 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M120 64 120 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M136 64 136 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M152 64 152 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M168 64 168 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M184 64 184 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M200 64 200 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M216 64 216 86" class="f" stroke-width="0.75" opacity="0.53" stroke-dasharray="1 3"/>
-<path d="M14 54 226 54" class="f" stroke-width="0.76" opacity="0.56"/>
-<path d="M24 54 q32.0 -64 64 0" class="i" stroke-width="1.36" opacity="0.95"/>
-<path d="M24 54 q32.0 -64 64 0" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1"/>
-<circle cx="28" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="32" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="36" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="40" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="44" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="48" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="52" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="56" cy="22" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="60" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="64" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="68" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="72" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="76" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="80" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="84" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="24" cy="54" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<path d="M88 54 q32.0 -64 64 0" class="i" stroke-width="1.36" opacity="0.95"/>
-<path d="M88 54 q32.0 -64 64 0" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.2s"/>
-<circle cx="92" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="96" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="100" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="104" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="108" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="112" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="116" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="120" cy="22" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="124" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="128" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="132" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="136" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="140" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="144" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="148" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="88" cy="54" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<path d="M152 54 q32.0 -64 64 0" class="i" stroke-width="1.36" opacity="0.95"/>
-<path d="M152 54 q32.0 -64 64 0" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.4s"/>
-<circle cx="156" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="160" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="164" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="168" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="172" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="176" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="180" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="184" cy="22" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="188" cy="22.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="192" cy="24" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="196" cy="26.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="200" cy="30" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="204" cy="34.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="208" cy="40" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="212" cy="46.5" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="152" cy="54" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="216" cy="54" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<path d="M14 96 226 96" class="f" stroke-width="0.76" opacity="0.56"/>
-<path d="M24 96 q48.0 64 96 0" class="i" stroke-width="1.36" opacity="0.95"/>
-<path d="M24 96 q48.0 64 96 0" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1"/>
-<circle cx="28" cy="101.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="32" cy="105.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="36" cy="110" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="40" cy="113.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="44" cy="117.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="48" cy="120" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="52" cy="122.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="56" cy="124.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="60" cy="126" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="64" cy="127.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="68" cy="127.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="72" cy="128" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="76" cy="127.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="80" cy="127.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="84" cy="126" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="88" cy="124.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="92" cy="122.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="96" cy="120" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="100" cy="117.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="104" cy="113.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="108" cy="110" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="112" cy="105.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="116" cy="101.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="24" cy="96" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<path d="M120 96 q48.0 64 96 0" class="i" stroke-width="1.36" opacity="0.95"/>
-<path d="M120 96 q48.0 64 96 0" class="g trace" stroke-width="2" pathLength="1" stroke-dasharray="1 1" style="--wait:0.2s"/>
-<circle cx="124" cy="101.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="128" cy="105.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="132" cy="110" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="136" cy="113.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="140" cy="117.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="144" cy="120" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="148" cy="122.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="152" cy="124.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="156" cy="126" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="160" cy="127.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="164" cy="127.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="168" cy="128" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="172" cy="127.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="176" cy="127.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="180" cy="126" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="184" cy="124.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="188" cy="122.44" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="192" cy="120" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="196" cy="117.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="200" cy="113.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="204" cy="110" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="208" cy="105.78" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="212" cy="101.11" r="0.95" class="f" opacity="0.62" fill="currentColor" stroke="none"/>
-<circle cx="120" cy="96" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="216" cy="96" r="2.65" class="i" fill="currentColor" stroke="none"/>
-<path d="M24 70 24 80" class="g" opacity="0.9"/>
-<path d="M40 73 40 77" class="g" opacity="0.9"/>
-<path d="M56 70 56 80" class="g" opacity="0.9"/>
-<path d="M72 73 72 77" class="g" opacity="0.9"/>
-<path d="M88 70 88 80" class="g" opacity="0.9"/>
-<path d="M104 73 104 77" class="g" opacity="0.9"/>
-<path d="M120 70 120 80" class="g" opacity="0.9"/>
-<path d="M136 73 136 77" class="g" opacity="0.9"/>
-<path d="M152 70 152 80" class="g" opacity="0.9"/>
-<path d="M168 73 168 77" class="g" opacity="0.9"/>
-<path d="M184 70 184 80" class="g" opacity="0.9"/>
-<path d="M200 73 200 77" class="g" opacity="0.9"/>
-<path d="M216 70 216 80" class="g" opacity="0.9"/>
-<path d="M24 75 216 75" class="g" stroke-width="1.24" opacity="0.9"/>
-<g class="read" opacity="0">
-<path d="M24 14 24 136" class="g" stroke-width="1.5"/>
-</g>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58,59 54.74,56.51 51.53,54.04 48.43,51.59 45.5,49.16 42.78,46.79 40.32,44.46 38.17,42.19 36.35,40 34.9,37.89 33.85,35.87 33.21,33.94 33,32.13 33.21,30.43 33.85,28.85 34.9,27.4 36.35,26.09 38.17,24.92 40.32,23.89 42.78,23.02 45.5,22.29 48.43,21.73 51.53,21.33 54.74,21.08 58,21 61.26,21.08 64.47,21.33 67.57,21.73 70.5,22.29 73.22,23.02 75.68,23.89 77.83,24.92 79.65,26.09 81.1,27.4 82.15,28.85 82.79,30.43 83,32.13 82.79,33.94 82.15,35.87 81.1,37.89 79.65,40 77.83,42.19 75.68,44.46 73.22,46.79 70.5,49.16 67.57,51.59 64.47,54.04 61.26,56.51 58,59" class="i" stroke-width="1.3"/><g class="m0" stroke-dasharray=".02 101"><path d="M58,59 54.74,56.51 51.53,54.04 48.43,51.59 45.5,49.16 42.78,46.79 40.32,44.46 38.17,42.19 36.35,40 34.9,37.89 33.85,35.87 33.21,33.94 33,32.13 33.21,30.43 33.85,28.85 34.9,27.4 36.35,26.09 38.17,24.92 40.32,23.89 42.78,23.02 45.5,22.29 48.43,21.73 51.53,21.33 54.74,21.08 58,21 61.26,21.08 64.47,21.33 67.57,21.73 70.5,22.29 73.22,23.02 75.68,23.89 77.83,24.92 79.65,26.09 81.1,27.4 82.15,28.85 82.79,30.43 83,32.13 82.79,33.94 82.15,35.87 81.1,37.89 79.65,40 77.83,42.19 75.68,44.46 73.22,46.79 70.5,49.16 67.57,51.59 64.47,54.04 61.26,56.51 58,59" class="g" stroke-width="5.4" pathLength="100"/></g><ellipse cx="58" cy="59" rx="6.3" ry="6.3" class="i" opacity="0.8"/><circle cx="58" cy="59" r="3.3" class="i" stroke="none" fill="currentColor"/><path d="M182,59 185.26,56.51 188.47,54.04 191.57,51.59 194.5,49.16 197.22,46.79 199.68,44.46 201.83,42.19 203.65,40 205.1,37.89 206.15,35.87 206.79,33.94 207,32.13 206.79,30.43 206.15,28.85 205.1,27.4 203.65,26.09 201.83,24.92 199.68,23.89 197.22,23.02 194.5,22.29 191.57,21.73 188.47,21.33 185.26,21.08 182,21 178.74,21.08 175.53,21.33 172.43,21.73 169.5,22.29 166.78,23.02 164.32,23.89 162.17,24.92 160.35,26.09 158.9,27.4 157.85,28.85 157.21,30.43 157,32.13 157.21,33.94 157.85,35.87 158.9,37.89 160.35,40 162.17,42.19 164.32,44.46 166.78,46.79 169.5,49.16 172.43,51.59 175.53,54.04 178.74,56.51 182,59" class="i" stroke-width="1.3"/><g class="m1" stroke-dasharray=".02 101"><path d="M182,59 185.26,56.51 188.47,54.04 191.57,51.59 194.5,49.16 197.22,46.79 199.68,44.46 201.83,42.19 203.65,40 205.1,37.89 206.15,35.87 206.79,33.94 207,32.13 206.79,30.43 206.15,28.85 205.1,27.4 203.65,26.09 201.83,24.92 199.68,23.89 197.22,23.02 194.5,22.29 191.57,21.73 188.47,21.33 185.26,21.08 182,21 178.74,21.08 175.53,21.33 172.43,21.73 169.5,22.29 166.78,23.02 164.32,23.89 162.17,24.92 160.35,26.09 158.9,27.4 157.85,28.85 157.21,30.43 157,32.13 157.21,33.94 157.85,35.87 158.9,37.89 160.35,40 162.17,42.19 164.32,44.46 166.78,46.79 169.5,49.16 172.43,51.59 175.53,54.04 178.74,56.51 182,59" class="g" stroke-width="5.4" pathLength="100"/></g><ellipse cx="182" cy="59" rx="6.3" ry="6.3" class="i" opacity="0.8"/><circle cx="182" cy="59" r="3.3" class="i" stroke="none" fill="currentColor"/><path d="M66,59 174,59" class="g" stroke-width="1.6"/><path d="M168.92,62.2 174,59 168.92,55.8" class="g" stroke-width="1.6"/><path d="M58,69 58,128" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M182,69 182,128" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M58,90 86,90" class="i" stroke-width="3"/><path d="M88,83 88,97" class="i" stroke-width="1.35"/><path d="M90,90 118,90" class="i" stroke-width="3"/><path d="M120,83 120,97" class="i" stroke-width="1.35"/><path d="M122,90 150,90" class="g" stroke-width="3"/><path d="M154,90 182,90" class="g" stroke-width="3"/><path d="M58,117 86,117" class="i" stroke-width="3"/><path d="M90,117 118,117" class="i" stroke-width="3"/><path d="M120,110 120,124" class="i" stroke-width="1.35"/><path d="M122,117 150,117" class="g" stroke-width="3"/><path d="M152,110 152,124" class="i" stroke-width="1.35"/><path d="M154,117 182,117" class="g" stroke-width="3"/><g class="m2" ><ellipse cx="72" cy="90" rx="5" ry="5" class="g" stroke-width="1.2"/><ellipse cx="72" cy="117" rx="5" ry="5" class="g" stroke-width="1.2"/></g>
 </g>
 </svg>
