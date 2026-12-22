@@ -1,7 +1,7 @@
 ---
-import { type Language, type Section, languages, locales, chinese, text, society, societyZh, url, contact } from '../data/site';
+import { type Language, type Section, languages, locales, text, society, societyName, url, contact } from '../data/site';
 import Locale from '../components/Locale.astro';
-import { canonicalPath, topicLanguages } from '../data/indexing';
+import { canonicalPath } from '../data/indexing';
 import LanguageMenu from '../components/LanguageMenu.astro';
 import Icon from '../components/Icon.astro';
 import Theme from '../components/Theme.astro';
@@ -22,21 +22,21 @@ const { lang, section, title, description = text(lang).text.intro, slug, schema,
 const { nav, controls } = text(lang);
 const missing = section === 'missing';
 const current = section === 'home' || missing ? '' : section + (slug ? '/' + slug : '');
-const docTitle = title || (missing ? '404' : section === 'home' ? societyZh : nav[section]);
-const fullTitle = (section === 'home' && !chinese(lang)) ? society : docTitle + ' · ' + society;
+const docTitle = title || (missing ? '404' : section === 'home' ? societyName(lang) : nav[section]);
+const fullTitle = docTitle === society ? society : docTitle + ' · ' + society;
 const to = (path = '') => url(lang, path);
 const absolute = (l: Language | null) => new URL(url(l, current), Astro.site).href;
 const path = localized ? url(lang, current) : Astro.url.pathname;
 const primary = canonicalPath(path);
 const canonical = new URL(primary, Astro.site).href;
 const topic = current.startsWith('research/topics/');
-const editions = !localized || path !== primary || schema?.['@type']==='ScholarlyArticle'
-  ? [] : topic ? topicLanguages : languages;
+const editions = !localized || topic || path !== primary || schema?.['@type']==='ScholarlyArticle'
+  ? [] : languages;
 const sections = ['home', 'research', 'members', 'about', 'join'] as const;
 const ld = schema || (section === 'home' ? {
   '@context': 'https://schema.org', '@type': 'Organization',
   '@id': new URL('/#society', Astro.site).href, name: society, email: contact,
-  alternateName: chinese(lang) ? societyZh : undefined,
+  alternateName: text(lang).society,
   url: Astro.site?.href, logo: new URL('/assets/astrmira-ink.png', Astro.site).href,
 } : null);
 ---
@@ -63,7 +63,7 @@ const ld = schema || (section === 'home' ? {
     {missing ? <meta name="robots" content="noindex" /> : <>
       <link rel="canonical" href={canonical} />
       {editions.map(code => <link rel="alternate" hreflang={locales[code].tag} href={absolute(code)} />)}
-      {editions.length > 0 && <link rel="alternate" hreflang="x-default" href={absolute(topic ? 'en' : null)} />}
+      {editions.length > 0 && <link rel="alternate" hreflang="x-default" href={absolute(null)} />}
       <link rel="alternate" type="text/markdown" href={Astro.url.pathname + 'index.md'} />
       <meta property="og:url" content={canonical} />
       <meta property="og:title" content={fullTitle} />

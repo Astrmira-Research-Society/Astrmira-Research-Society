@@ -37,7 +37,7 @@ The build produces a self-contained `dist/` directory for static hosting. The br
 | Public academic profiles | [members.ts](src/data/members.ts) |
 | Cover, page and illustration design | [Design notes](design/notes.md) |
 
-Member records keep the Chinese and English text in that order. For other languages, add an entry in `profiles` keyed by member slug. New records use the English copy until a translation is available. The membership page lets visitors open their email client or copy the contact address.
+Member records store one public name, affiliation and project description. The `independent` role uses the interface language. The membership page lets visitors open their email client or copy the contact address.
 
 ### Research
 
@@ -47,7 +47,7 @@ The reader and localized overviews render these notes after the abstract. The [r
 
 [Records](src/data/records.json) store stable slugs, ordered authors, publication dates, DOIs, licences, version links, archive materials and abstracts. A new release can change the DOI without changing the slug. The external source and its licence govern redistribution. For a record without a local copy, set `pages` to zero and `html` to false. The library then links directly to the repository.
 
-[Covers](src/data/covers.json) assign a topic and an illustration to each work. The cover shows the record’s optional `venue` (a short journal or conference name), defaulting to the localized preprint label. Optional translated titles live under `titles` in each language catalog, keyed by work ID. The original title is the fallback. Abstracts come directly from the records. [Research](src/data/research.ts) selects the homepage highlights and groups works by subject. The map reads the declared relationships.
+[Covers](src/data/covers.json) assign a topic and an illustration to each work. The cover shows the record’s optional `venue` (a short journal or conference name), defaulting to the localized preprint label. All language editions use the original paper title. The cover wraps it automatically. Each [topic](src/data/topics.ts) has a single title and introduction, and each result group has a single heading. Abstracts come directly from the records. [Research](src/data/research.ts) selects the homepage highlights and groups works by subject. The map reads the declared relationships.
 
 The optional editorial `form` describes how the work is organized, independently of subject and publication status. An article (the default) addresses a central question. A `study` links several results and uses the group headings in its results index for navigation inside the cover. A `monograph` has a book-length structure. The library accepts `?form=article`, `?form=study` or `?form=monograph` together with the usual subject filters.
 
@@ -77,7 +77,7 @@ Use a full Git checkout to reproduce the dates locally. Cloudflare Workers Build
 
 #### Discovery and language variants
 
-The [indexing policy](src/data/indexing.ts) is shared by canonical links and the main sitemap. Localized paper views display the same English abstract and link to the same primary academic record. A translated title alone does not create a separate edition. Topic introductions currently have English and Simplified Chinese editions. The language picker retains every view. Add a new edition to the indexing policy when its main text is translated, and include reciprocal language links.
+The [indexing policy](src/data/indexing.ts) is shared by canonical links and the main sitemap. Localized paper views display the same English abstract and link to the same primary academic record. Each topic has a single canonical English URL. Its other URLs retain the selected interface language and link to that same canonical page.
 
 The site welcomes indexing, AI input and model training via the wildcard group in `robots.txt` and the `Content-Signal` response header. Individual works retain their original licenses. There are no user-agent checks.
 

@@ -5,9 +5,7 @@
     "statement": "For rows (001, 11, 11) and (0, 1, W), two 70-bit words W differ only by exchanging gaps of lengths 7 and 31. The shortest match lengths are 51 and 102. In both cases the count equations alone allow every positive multiple of 51.",
     "page": 1,
     "source": "§1, opening example",
-    "group": "First returns and tile counts",
-    "groupZh": "首返与用牌次数",
-    "groupHant": "首返與用牌次數"
+    "group": "First returns and tile counts"
   },
   {
     "id": "a-unique-first-return-for-each-solvable-parameter-containing-zero",
@@ -43,9 +41,7 @@
     "statement": "When m divides j, each h ≥ 2 gives a choice of end runs and a multiset of internal gaps whose solvable orders correspond bijectively to the integers 1 ≤ t < (r−1)h coprime to h. Shortest match lengths are proportional to t.",
     "page": 2,
     "source": "Theorem 2 and §6",
-    "group": "Algorithms and parameter counts",
-    "groupZh": "算法与参数计数",
-    "groupHant": "演算法與參數計數"
+    "group": "Algorithms and parameter counts"
   },
   {
     "id": "linear-time-for-decision-and-shortest-counts",

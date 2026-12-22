@@ -1,16 +1,14 @@
-import type { Pair } from './site';
-
 // Only include details that a member has chosen to make public.
 export interface Member {
   slug: string;
-  name: Pair;
-  role?: 'independent' | Pair;
-  affiliation?: Pair;
+  name: string;
+  role?: string;
+  affiliation?: string;
   orcid?: string;
   website?: string;
   email?: string;
   featured?: string[];
-  projects?: { title: Pair; text: Pair; href?: string }[];
+  projects?: { title: string; text: string; href?: string }[];
   motif?: {
     points: 6 | 8 | 10 | 12 | 14;
     depth: number;
@@ -22,7 +20,7 @@ export interface Member {
 export const members: Member[] = [
   {
     slug: 'xu-cao',
-    name: ['Xu Cao', 'Xu Cao'],
+    name: 'Xu Cao',
     role: 'independent',
     orcid: '0009-0003-3054-2054',
     featured: ['25203424', '25162256', '25203293'],
@@ -30,7 +28,7 @@ export const members: Member[] = [
   },
   {
     slug: 'wenxuan-xiao',
-    name: ['Wenxuan Xiao', 'Wenxuan Xiao'],
+    name: 'Wenxuan Xiao',
     role: 'independent',
     orcid: '0009-0003-3363-0391',
     featured: ['2612-11517', '2611-22159', '2609-09854'],

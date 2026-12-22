@@ -5,7 +5,7 @@ import ReadPaper from '../../../components/ReadPaper.astro';
 import Binding from '../../../components/Binding.astro';
 import BookCover from '../../../components/BookCover.astro';
 import LibraryChoice from '../../../components/LibraryChoice.astro';
-import { languagePaths, text, chinese, locales, url, paperTitle, type Language } from '../../../data/site';
+import { languagePaths, text, locales, url, type Language } from '../../../data/site';
 import words from '../../../i18n/reader.json';
 import library from '../../../i18n/library.json';
 import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
@@ -38,7 +38,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
     </defs>
   </svg>
     <div class="library-title">
-      <h1>{title}</h1>{chinese(lang) && <span class="side-en" lang="en">Research Library</span>}
+      <h1>{title}</h1>
       <div class="switches">
         {(['shelf','list'] as const).map(v=><button type="button" data-view={v} aria-pressed={v==='shelf'} title={u[v]} aria-label={u[v]}><Icon name={v}/><span>{u[v]}</span></button>)}
         <a href={url(lang,'research/topics')} aria-label={u.map} title={u.map}><Icon name="map"/><span>{u.map}</span></a>
@@ -58,7 +58,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
         </LibraryChoice>
         <LibraryChoice name="topic" label={u.topics}>
           <option value="">{t.library.all}</option>
-          {subjects.map(id=><option value={id}>{topics[id][lang==='zh'?1:2]}</option>)}
+          {subjects.map(id=><option value={id} lang="en" dir="ltr">{topics[id].title}</option>)}
         </LibraryChoice>
         <LibraryChoice name="author" label={u.author}>
           <option value="">{t.library.all}</option>
@@ -82,7 +82,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
     <output id="index-status"></output>
     <div class="ab-shelf">{volumes.map(p=><Binding lang={lang} paper={p} />)}</div>
     <div class="catalogue">{volumes.map(p=>{
-      const paperName=paperTitle(lang,p);
+      const paperName=p.original;
       const href=url(lang,'research/'+p.id)
       return <article data-item={p.id}>
         <a class="thumb" href={href} aria-label={paperName}>
@@ -90,7 +90,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
         </a>
         <div class="cat-copy">
           <div class="cat-meta"><span>{t.fields[p.field]}</span><span>{library[lang][p.form]}</span><time dir="ltr">{p.date}</time></div>
-          <h2><a dir="auto" href={href}>{paperName}</a></h2>
+          <h2 lang="en" dir="ltr"><a href={href}>{paperName}</a></h2>
           <div class="cat-by" dir="ltr">{p.authors.map(a=>a.name).join(' · ')}</div>
           {p.abstract&&<details><summary>{u.abstract}</summary><p lang="en" dir="ltr">{p.abstract}</p></details>}
         </div>

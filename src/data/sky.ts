@@ -3,7 +3,7 @@ import { categories, fields, papers, paperByDoi, topics } from './research';
 export const regions = fields
   .map((field) => {
     const groups = categories
-      .filter((id) => topics[id][0] === field)
+      .filter((id) => topics[id].field === field)
       .map((id) => ({
         id,
         papers: papers.filter((paper) => paper.topic === id),

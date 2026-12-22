@@ -5,9 +5,7 @@
     "statement": "A concave log-lift uses the retained observation-volume information to dominate the edge reciprocal minoriser without another linear solve.",
     "page": 7,
     "source": "Theorem 2.3",
-    "group": "Curvature and fidelity",
-    "groupZh": "曲率与保真度",
-    "groupHant": "曲率與保真度"
+    "group": "Curvature and fidelity"
   },
   {
     "id": "exact-low-rank-updates-from-projected-statistics",
@@ -43,9 +41,7 @@
     "statement": "Two rational four-dimensional Gaussian models agree at the anchor in value, gradient, evidence Hessian and surrogate Hessian. Their evidence and surrogate rankings of two finite actions both reverse. No randomised choice based only on this information beats one-half success in the worse model.",
     "page": 12,
     "source": "Theorem 3.2",
-    "group": "Decision reversals",
-    "groupZh": "决策反转",
-    "groupHant": "決策反轉"
+    "group": "Decision reversals"
   },
   {
     "id": "exact-compression-and-the-rank-barrier",
@@ -74,9 +70,7 @@
     "statement": "An endpoint minoriser controls additive loss by a sum of squared relative cell widths weighted by cell mass. The bound remains finite along unbounded action rays under the stated partition conditions.",
     "page": 18,
     "source": "Theorem 4.3",
-    "group": "Readout and prediction",
-    "groupZh": "读出与预测",
-    "groupHant": "讀出與預測"
+    "group": "Readout and prediction"
   },
   {
     "id": "certified-gains-beyond-separated-optimisation",

@@ -1,11 +1,8 @@
 import {
   contact,
   languages,
-  paperTitle,
   profileText,
-  society,
-  societyZh,
-  chinese,
+  societyName,
   text,
   url,
   type Language,
@@ -14,9 +11,7 @@ import { members } from './members';
 import { categories, featuredBook, homeSelection, papers, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
-import { topicLanguage } from './indexing';
 import { resultMarkdown } from './results';
-import { introductions } from './introductions';
 import reader from '../i18n/reader.json';
 
 // Build from the same records as the HTML. In particular, an overview links
@@ -49,17 +44,15 @@ const resources = (p: Paper) => {
 
 function list(lang: Language, works: Paper[]) {
   return works
-    .map((p) => '- ' + link(paperTitle(lang, p), workPath(p)) + ' — ' + library[lang][p.form] + ' · ' + authorLine(p) + '\n  ' + resources(p))
+    .map((p) => '- ' + link(p.original, workPath(p)) + ' — ' + library[lang][p.form] + ' · ' + authorLine(p) + '\n  ' + resources(p))
     .join('\n');
 }
 
 function overview(p: Paper, lang: Language) {
-  const title = paperTitle(lang, p);
   const labels = reader[lang];
   const m = metadata(p);
   return doc(
-    '# ' + title,
-    title !== p.original ? p.original : undefined,
+    '# ' + p.original,
     authorLine(p),
     link(p.pages ? labels.full : labels.abstract, m.url) + ' · ' + resources(p),
     '## ' + labels.abstract,
@@ -95,7 +88,6 @@ export function markdownViews() {
     const u = reader[lang];
     const path = (page = '') => url(code, page);
     const address = (page: string) => url(lang, page);
-    const topicName = (id: Paper['topic']) => topics[id][topicLanguage(lang) === 'zh' ? 1 : 2];
     const people = () =>
       members
         .map((m) => {
@@ -107,7 +99,7 @@ export function markdownViews() {
         .join('\n');
     add(path(), () =>
       doc(
-        '# ' + (chinese(lang) ? societyZh + ' · ' : '') + society,
+        '# ' + societyName(lang),
         t.text.welcome,
         [
           link(t.nav.about, address('about')),
@@ -174,14 +166,14 @@ export function markdownViews() {
     add(path('research/topics'), () =>
       doc(
         '# ' + u.map,
-        categories.map((id) => '- ' + link(topicName(id), address('research/topics/' + id))).join('\n'),
+        categories.map((id) => '- ' + link(topics[id].title, address('research/topics/' + id))).join('\n'),
       ),
     );
     for (const id of categories) {
       add(path('research/topics/' + id), () =>
         doc(
-          '# ' + topicName(id),
-          introductions[id][topicLanguage(lang) === 'zh' ? 0 : 1],
+          '# ' + topics[id].title,
+          topics[id].introduction,
           list(
             lang,
             papers.filter((p) => p.topic === id),

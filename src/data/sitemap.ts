@@ -1,7 +1,7 @@
 import { execFileSync, spawn } from 'node:child_process';
 import { createInterface } from 'node:readline';
 import { isDeepStrictEqual } from 'node:util';
-import { workPath, topicLanguages } from './indexing';
+import { workPath, topicPath } from './indexing';
 import records from './records.json';
 import { languages, url } from './site';
 import { categories, featuredBook, homeSelection, papers, worksOf } from './research';
@@ -11,9 +11,9 @@ const catalogue = 'src/data/records.json';
 const covers = 'src/data/covers.json';
 const profiles = 'src/data/members.ts';
 const selections = 'src/data/research.ts';
-const introductions = 'src/data/introductions.ts';
+const subjectIndex = 'src/data/topics.ts';
 const sky = 'src/data/sky.ts';
-const sources = [catalogue, covers, profiles, selections, introductions, sky, 'content', 'public/papers',
+const sources = [catalogue, covers, profiles, selections, subjectIndex, sky, 'content', 'public/papers',
   ...languages.map(lang => 'src/i18n/' + lang + '.json')];
 
 function git(...args: string[]) {
@@ -100,11 +100,11 @@ async function history() {
     } else {
       const lang = path.split('/').pop()!.slice(0, -5);
       const t = data;
-      track(lang + '/', [t.text?.welcome, t.text?.membership, t.home], date);
+      track(lang + '/', [t.society, t.text?.welcome, t.text?.membership, t.home], date);
       track(lang + '/about', [t.text?.intro, t.chapters, t.about], date);
       track(lang + '/join', [t.join?.heading, t.letter], date);
-      track(lang + '/members', [t.members, t.profiles], date);
-      track(lang + '/research', [t.library?.description, t.titles], date);
+      track(lang + '/members', t.members, date);
+      track(lang + '/research', [t.library, t.fields], date);
     }
   }
   return dates;
@@ -135,14 +135,12 @@ export async function sitemapDates() {
       add(url(lang, 'members/' + m.slug), lang + '/members', profiles,
         ...worksOf(m.slug).map(p => 'entry/' + p.id));
     }
-    add(url(lang, 'research'), lang + '/research', 'list', 'topics');
-    add(url(lang, 'research/topics'), 'topics', 'list', sky, 'sky-links');
+    add(url(lang, 'research'), lang + '/research', 'list', 'topics', subjectIndex);
+    add(url(lang, 'research/topics'), 'topics', 'list', subjectIndex, sky, 'sky-links');
   }
-  for (const lang of topicLanguages) {
-    for (const topic of categories) {
-      const entries = papers.filter(p => p.topic === topic).map(p => 'entry/' + p.id);
-      add(url(lang, 'research/topics/' + topic), 'topic/' + topic, introductions, ...entries);
-    }
+  for (const topic of categories) {
+    const entries = papers.filter(p => p.topic === topic).map(p => 'entry/' + p.id);
+    add(topicPath(topic), 'topic/' + topic, subjectIndex, ...entries);
   }
   return pages;
 }

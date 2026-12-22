@@ -5,9 +5,7 @@
     "statement": "For every positive threshold the flip probability is bounded by the chance of a sufficiently small exact margin plus the chance of a sufficiently large opposing error. The decomposition allows dependence between the two terms.",
     "page": 5,
     "source": "Theorem 1",
-    "group": "Ranking and graph search",
-    "groupZh": "排序与图检索",
-    "groupHant": "排序與圖檢索"
+    "group": "Ranking and graph search"
   },
   {
     "id": "how-the-near-tie-exponent-sets-the-flip-rate",
@@ -57,9 +55,7 @@
     "statement": "For jointly Gaussian coordinates, the covariance of the sign score with a linear score is a weighted sum of covariance entries. The weight for each signed coordinate depends on its standard deviation and its mean in standard-deviation units.",
     "page": 11,
     "source": "Theorem 8",
-    "group": "Quantization errors",
-    "groupZh": "量化误差",
-    "groupHant": "量化誤差"
+    "group": "Quantization errors"
   },
   {
     "id": "a-strict-magnitude-bit-gain-for-matched-scoring",
@@ -123,9 +119,7 @@
     "statement": "At width 128 on Cohere, rotation reduced native recall from 95.69% to 88.70% and scored nodes from 3,920 to 3,189. Holding navigation at FP32, recall still fell from 98.69% on the original graph to 93.71% on the rotated graph.",
     "page": 25,
     "source": "§8.8",
-    "group": "Graph construction",
-    "groupZh": "图构建与回放",
-    "groupHant": "圖建構與回放"
+    "group": "Graph construction"
   },
   {
     "id": "equal-distance-correlation-with-different-flip-rates",
@@ -175,9 +169,7 @@
     "statement": "For independent identically distributed nodes, the idealized comparison variance splits into first-order variance times the sum of squared net node coefficients and degenerate variance times the sum of squared pair coefficients. The shared query’s first-order term cancels in ranking.",
     "page": 33,
     "source": "Appendix C.3, Eq. (52)",
-    "group": "Variance and calibration",
-    "groupZh": "方差与校准",
-    "groupHant": "變異數與校準"
+    "group": "Variance and calibration"
   },
   {
     "id": "a-sharp-factor-of-two-for-replacement-variance",

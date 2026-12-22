@@ -2,7 +2,7 @@
 import BookCover from './BookCover.astro';
 import Icon from './Icon.astro';
 import { type Paper } from '../data/research';
-import { chinese, paperTitle, url, text, type Language } from '../data/site';
+import { url, text, type Language } from '../data/site';
 import { volumeOf, editionPath } from '../data/monographs';
 import labels from '../i18n/library.json';
 import ui from '../i18n/reader.json';
@@ -11,14 +11,8 @@ interface Props {
   paper: Paper;
 }
 const { lang, paper } = Astro.props;
-const title = paperTitle(lang, paper),
+const title = paper.original,
   href = url(lang, 'research/' + paper.id);
-const split =
-  chinese(lang) &&
-  paper.cover?.join('') === paperTitle('zh', paper) &&
-  paper.cover.join('').length === title.length
-    ? paper.cover[0].length
-    : 0;
 const volume = volumeOf(paper)!,
   l = labels[lang],
   u = ui[lang];
@@ -28,7 +22,7 @@ const volume = volumeOf(paper)!,
     <a href={href} aria-label={title} class="art"><BookCover paper={paper}/></a>
     <div class="info">
       <div class="facts">{l.structure}<span>{paper.venue || text(lang).book.preprint}</span></div>
-      <h2><a class="ab-details" href={href} dir="auto">{split ? <><span>{title.slice(0,split)}</span><span>{title.slice(split)}</span></> : title}</a></h2>
+      <h2 lang="en" dir="ltr"><a class="ab-details" href={href}>{title}</a></h2>
       <p dir="ltr" lang="en">{paper.authors.map(a=>a.name).join(' · ')}</p>
       <div class="routes">
         <a href={href+'#contents'}><Icon name="list"/>{u.contents}</a>
@@ -80,13 +74,6 @@ const volume = volumeOf(paper)!,
     font: 460 clamp(25px, 4.15cqw, 44px)/1.15 var(--serif);
     letter-spacing: -0.025em;
     text-wrap: balance;
-  }
-  .info h2:lang(zh) {
-    line-height: 1.45;
-    letter-spacing: 0.03em;
-  }
-  .info h2 span:not(:only-child) {
-    display: block;
   }
   .info p {
     font: 400 clamp(16px, 2.1cqw, 21px)/1.55 var(--serif);

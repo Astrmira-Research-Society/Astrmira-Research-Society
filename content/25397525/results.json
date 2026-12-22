@@ -5,9 +5,7 @@
     "statement": "For fixed nonempty binary words U, V, X, Y, varying n in the pairs (U, 0), (V, 0), (U, XYⁿ) realizes any effectively closed binary class. The entire space of right-infinite index solutions and the entire space of common outputs are each computably homeomorphic to the given class.",
     "page": 1,
     "source": "Theorem 1, part 1",
-    "group": "One-sided solutions",
-    "groupZh": "单向无限解",
-    "groupHant": "單向無限解"
+    "group": "One-sided solutions"
   },
   {
     "id": "recovering-each-choice-from-two-adjacent-indices",
@@ -36,9 +34,7 @@
     "statement": "When the two outputs on the whole line may be relatively translated, existence is decidable in polynomial time for at most two explicit pairs. It is Σ⁰₂-complete for three distinct binary pairs, even of the form (U, 0), (V, 0), (U, W).",
     "page": 2,
     "source": "Theorem 2",
-    "group": "Two-sided solutions",
-    "groupZh": "双向无限解",
-    "groupHant": "雙向無限解"
+    "group": "Two-sided solutions"
   },
   {
     "id": "one-canonical-origin-in-every-solution-orbit",
@@ -74,9 +70,7 @@
     "statement": "At a separate fixed arity, all but one binary image stay fixed and the last image is XYᵗ. Successful parameters form a Σ⁰₂-complete set even with both rows prefix- and suffix-incomparable, unique alignment for each solution and no periodic index solution.",
     "page": 2,
     "source": "Theorem 3 and Part VII",
-    "group": "Cost of alignment",
-    "groupZh": "对齐代价",
-    "groupHant": "對齊代價"
+    "group": "Cost of alignment"
   },
   {
     "id": "exact-orbit-displacement-from-a-nonhalting-input",

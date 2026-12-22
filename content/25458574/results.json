@@ -5,9 +5,7 @@
     "statement": "Retain edges independently on a uniform simple (d + 1)-regular graph with 1 < dp < d. In the crossover Mqτ → λ in (0,∞), the number of early zeros tends to Poisson(λ). With high probability the next interval is empty and the following narrow packet contains a diverging number of zeros.",
     "page": 1,
     "source": "Theorem 1.1",
-    "group": "First arrival",
-    "groupZh": "首零的出现尺度",
-    "groupHant": "首零的出現尺度"
+    "group": "First arrival"
   },
   {
     "id": "which-population-supplies-rank-j",
@@ -29,9 +27,7 @@
     "statement": "Grouping nearby alerts removes repeated detections of a single rare region. Their local rate calibrates the additive sample-size window for the first physical zero.",
     "page": 18,
     "source": "Part II, §§7–13",
-    "group": "Poisson counts",
-    "groupZh": "从局部事件到泊松计数",
-    "groupHant": "從局部事件到泊松計數"
+    "group": "Poisson counts"
   },
   {
     "id": "counting-zeros-with-multiplicity",
@@ -53,9 +49,7 @@
     "statement": "At a fixed interior subedge scale, the per-site cumulative mass, its left limit and the grouped local rate are asymptotically equivalent. The first-height survival probability is exp(−M Nτ(θ)) + o(1) in the logarithmic window.",
     "page": 36,
     "source": "Part III, Eqs. (I1)–(I2)",
-    "group": "Thermodynamic intensity",
-    "groupZh": "热力学强度与交叉区",
-    "groupHant": "熱力學強度與交叉區"
+    "group": "Thermodynamic intensity"
   },
   {
     "id": "one-zero-per-regular-insertion",
@@ -84,9 +78,7 @@
     "statement": "With high probability the early zeros are simple and have inverse participation at least a fixed power of τ. The collective packet has inverse participation at most exponentially small in L, even where the two populations have the same limiting rescaled height.",
     "page": 2,
     "source": "Theorem 1.2 and Part V",
-    "group": "Site participation",
-    "groupZh": "零点的格点响应",
-    "groupHant": "零點的格點響應"
+    "group": "Site participation"
   },
   {
     "id": "a-simultaneous-bound-for-the-whole-packet",

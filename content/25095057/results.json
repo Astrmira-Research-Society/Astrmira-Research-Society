@@ -5,9 +5,7 @@
     "statement": "For the uncapped decay model, the minimax uncertainty with sequential choice of observation times equals that of an optimally fixed schedule at every finite budget.",
     "page": 7,
     "source": "Theorem 3.1",
-    "group": "Optimal schedules",
-    "groupZh": "最优观测设计",
-    "groupHant": "最優觀測設計"
+    "group": "Optimal schedules"
   },
   {
     "id": "when-the-entire-design-is-geometric",
@@ -36,9 +34,7 @@
     "statement": "If the exact endpoint arrives only after the interior readings, designing for the upper endpoint of a known mass interval is minimax among deterministic policies. This extends to ordinary nonnegative integrable production rates.",
     "page": 11,
     "source": "Corollary 3.4",
-    "group": "Observation errors",
-    "groupZh": "观测误差",
-    "groupHant": "觀測誤差"
+    "group": "Observation errors"
   },
   {
     "id": "joint-reading-errors-on-physical-time-intervals",
@@ -53,9 +49,7 @@
     "statement": "On the monotone pyramid example the optimal fixed diameter is two and the adaptive diameter is one without noise. Convexity and monotonicity alone therefore do not explain equality in the decay model.",
     "page": 15,
     "source": "Proposition 5.1",
-    "group": "Adaptive gains",
-    "groupZh": "自适应增益",
-    "groupHant": "自適應增益"
+    "group": "Adaptive gains"
   },
   {
     "id": "gluing-smooth-paths-at-a-crossing",

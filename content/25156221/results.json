@@ -5,9 +5,7 @@
     "statement": "Every positive weighting admits a definite determinantal power of the matching polynomial exactly when the graph excludes the five-vertex wheel and K₄ with two adjacent edges each subdivided once as minors.",
     "page": 2,
     "source": "Theorem 1.1",
-    "group": "Forbidden minors",
-    "groupZh": "禁用子式",
-    "groupHant": "禁用子式"
+    "group": "Forbidden minors"
   },
   {
     "id": "unlimited-exponents-do-not-remove-the-obstruction",
@@ -36,9 +34,7 @@
     "statement": "Weighted cycle identities on the prescribed vertex sets characterise whether the gains represent the matching polynomial power. Sufficiency needs one chosen base vertex per set.",
     "page": 4,
     "source": "Theorem 2.2",
-    "group": "Feasibility tests",
-    "groupZh": "可行性检验",
-    "groupHant": "可行性檢驗"
+    "group": "Feasibility tests"
   },
   {
     "id": "blockwise-feasibility",
@@ -74,9 +70,7 @@
     "statement": "For a weighted block in the reduction, the feasible dimensions coincide with those of the individual cycle condition on the reduced graph. The reduction works for unitary and real orthogonal gains.",
     "page": 13,
     "source": "Theorem 6.1",
-    "group": "Representations",
-    "groupZh": "表示与权重",
-    "groupHant": "表示與權重"
+    "group": "Representations"
   },
   {
     "id": "when-the-weights-cannot-affect-the-answer",

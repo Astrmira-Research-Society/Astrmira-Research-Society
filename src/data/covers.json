@@ -66,18 +66,10 @@
     "topic": "ising"
   },
   "25156159": {
-    "topic": "ising",
-    "cover": [
-      "李–杨零点的",
-      "磁化率极值与谱刚性"
-    ]
+    "topic": "ising"
   },
   "25156188": {
-    "topic": "ising",
-    "cover": [
-      "横场伊辛模型能隙的",
-      "极小化与稳定性"
-    ]
+    "topic": "ising"
   },
   "25156221": {
     "topic": "ising"
@@ -90,11 +82,7 @@
   },
   "25162256": {
     "topic": "geometry",
-    "figure": "graph",
-    "cover": [
-      "欧氏可导航图的",
-      "线性规划整数间隙"
-    ]
+    "figure": "graph"
   },
   "25162261": {
     "topic": "geometry"
@@ -110,38 +98,22 @@
   },
   "25203245": {
     "topic": "logic",
-    "figure": "ranks",
-    "cover": [
-      "不可约矩阵半群",
-      "中的最小秩"
-    ]
+    "figure": "ranks"
   },
   "25203293": {
     "topic": "logic",
-    "figure": "window",
-    "cover": [
-      "隐马尔可夫模型中",
-      "有限窗口决策的复杂性"
-    ]
+    "figure": "window"
   },
   "25203347": {
     "topic": "motion",
-    "figure": "time",
-    "cover": [
-      "时间反演时，有多少",
-      "变量必须变号？"
-    ]
+    "figure": "time"
   },
   "25203395": {
     "topic": "motion"
   },
   "25203424": {
     "topic": "motion",
-    "figure": "paths",
-    "cover": [
-      "从一条轨迹中",
-      "估计隐藏速度的数量"
-    ]
+    "figure": "paths"
   },
   "25235851": {
     "topic": "orders"
@@ -165,15 +137,10 @@
     "topic": "motion"
   },
   "25242533": {
-    "topic": "geometry",
-    "cover": ["不同尺度下的", "几何横截与可导航图"]
+    "topic": "geometry"
   },
   "25269660": {
-    "topic": "ising",
-    "cover": [
-      "李–杨零点运动的",
-      "普适线性约束"
-    ]
+    "topic": "ising"
   },
   "25269854": {
     "topic": "ising"
@@ -185,12 +152,7 @@
     "topic": "ising"
   },
   "25270058": {
-    "topic": "ising",
-    "cover": [
-      "随机提升图的",
-      "李–杨零点：从临界区",
-      "到 Airy 边缘的共同位移"
-    ]
+    "topic": "ising"
   },
   "25275109": {
     "topic": "motion"
@@ -211,18 +173,10 @@
     "topic": "motion"
   },
   "2612-11517": {
-    "topic": "systems",
-    "cover": [
-      "TriviumDB 智能体的",
-      "嵌入式多模存储"
-    ]
+    "topic": "systems"
   },
   "2611-22159": {
-    "topic": "systems",
-    "cover": [
-      "Pelorus 双曲向量",
-      "搜索的图索引"
-    ]
+    "topic": "systems"
   },
   "rs-11536138": {
     "topic": "quant"
@@ -234,478 +188,195 @@
     "topic": "quant"
   },
   "2609-09854": {
-    "topic": "quant",
-    "cover": [
-      "低比特量化何时",
-      "保留向量检索决策"
-    ]
+    "topic": "quant"
   },
   "25297734": {
-    "topic": "correspondence",
-    "cover": [
-      "三对词的波斯特",
-      "对应问题不可判定"
-    ]
+    "topic": "correspondence"
   },
   "25297877": {
-    "topic": "orders",
-    "cover": [
-      "四变量不变方程",
-      "平方根界的一致改进"
-    ]
+    "topic": "orders"
   },
   "25297919": {
-    "topic": "graphs",
-    "cover": [
-      "非回溯游走的",
-      "生日悖论"
-    ]
+    "topic": "graphs"
   },
   "25297946": {
-    "topic": "graphs",
-    "cover": [
-      "拉丁矩形的",
-      "Godsil–McKay 猜想",
-      "仅有两个例外"
-    ]
+    "topic": "graphs"
   },
   "25297997": {
-    "topic": "motion",
-    "cover": [
-      "形成谱峰需要多少",
-      "耗散和多少个状态"
-    ]
+    "topic": "motion"
   },
   "25298006": {
-    "topic": "graphs",
-    "cover": [
-      "正则二分图最少有",
-      "多少个完美匹配？"
-    ]
+    "topic": "graphs"
   },
   "25332597": {
-    "topic": "ising",
-    "cover": [
-      "吸引系统的",
-      "局部变分原理"
-    ]
+    "topic": "ising"
   },
   "25332637": {
-    "topic": "ising",
-    "cover": [
-      "强场量子伊辛模型的",
-      "基态纠缠"
-    ]
+    "topic": "ising"
   },
   "25332687": {
-    "topic": "motion",
-    "cover": [
-      "一条轨迹能证实",
-      "多少耗散？"
-    ]
+    "topic": "motion"
   },
   "25332713": {
-    "topic": "astro",
-    "cover": [
-      "恒星运动学能否区分",
-      "暗物质核与尖峰？"
-    ]
+    "topic": "astro"
   },
   "25332540": {
-    "topic": "graphs",
-    "cover": [
-      "随机网络中",
-      "最大流的对数凹性"
-    ]
+    "topic": "graphs"
   },
   "25327084": {
-    "topic": "geometry",
-    "cover": [
-      "高维空间中",
-      "环绕原点的点集"
-    ]
+    "topic": "geometry"
   },
   "25332777": {
-    "topic": "correspondence",
-    "cover": [
-      "唯一延拓条件下",
-      "波斯特对应问题",
-      "仍不可判定"
-    ]
+    "topic": "correspondence"
   },
   "25327310": {
-    "topic": "fourier",
-    "cover": [
-      "系数受限的马尔可夫",
-      "与伯恩斯坦不等式"
-    ]
+    "topic": "fourier"
   },
   "25327394": {
-    "topic": "orders",
-    "cover": [
-      "有限向量空间中",
-      "不含三项等差数列的",
-      "小型极大集"
-    ]
+    "topic": "orders"
   },
   "25327137": {
-    "topic": "logic",
-    "cover": [
-      "小型概率自动机的",
-      "不可判定接受问题"
-    ]
+    "topic": "logic"
   },
   "25327411": {
-    "topic": "astro",
-    "cover": [
-      "脉冲星计时阵列的",
-      "角分辨率"
-    ]
+    "topic": "astro"
   },
   "25332488": {
-    "topic": "correspondence",
-    "cover": [
-      "标记波斯特",
-      "对应问题的复杂性"
-    ]
+    "topic": "correspondence"
   },
   "25332340": {
-    "topic": "graphs",
-    "cover": [
-      "欧几里得算法与",
-      "正则二分图中的",
-      "四圈数极值"
-    ]
+    "topic": "graphs"
   },
   "25326955": {
-    "topic": "logic",
-    "cover": [
-      "有限马尔可夫链的",
-      "迹距离可以是超越数"
-    ]
+    "topic": "logic"
   },
   "25397511": {
-    "topic": "logic",
-    "cover": [
-      "三维整数矩阵的",
-      "不可判定性：轨道、",
-      "成员资格与自由性"
-    ]
+    "topic": "logic"
   },
   "25397525": {
-    "topic": "correspondence",
-    "cover": [
-      "三对词的无限",
-      "波斯特对应：",
-      "解空间与对齐代价"
-    ]
+    "topic": "correspondence"
   },
   "25397533": {
-    "topic": "correspondence",
-    "cover": [
-      "秩二自由群上",
-      "波斯特对应问题的",
-      "多项式时间算法"
-    ]
+    "topic": "correspondence"
   },
   "25397557": {
-    "topic": "correspondence",
-    "cover": [
-      "从两对词到三对词：",
-      "波斯特对应问题的",
-      "解与计数"
-    ]
+    "topic": "correspondence"
   },
   "25422682": {
-    "topic": "groups",
-    "cover": [
-      "自由群嵌入的",
-      "等化子秩可呈",
-      "二次增长"
-    ]
+    "topic": "groups"
   },
   "25422772": {
-    "topic": "groups",
-    "cover": [
-      "像与共轭类固定时",
-      "自由群等化子的",
-      "不可判定性"
-    ]
+    "topic": "groups"
   },
   "25422789": {
-    "topic": "correspondence",
-    "cover": [
-      "单射波斯特对应的",
-      "精确对数阈值与",
-      "逼近代价"
-    ]
+    "topic": "correspondence"
   },
   "25422810": {
-    "topic": "correspondence",
-    "cover": [
-      "波斯特对应中",
-      "未匹配输出的",
-      "增长间隙"
-    ]
+    "topic": "correspondence"
   },
   "25422819": {
-    "topic": "correspondence",
-    "cover": [
-      "波斯特对应中的",
-      "正则证明与",
-      "不可判定可达性"
-    ]
+    "topic": "correspondence"
   },
   "25422854": {
-    "topic": "groups",
-    "cover": [
-      "秩二自由群的",
-      "单稳定字母 HNN",
-      "扩张中的共轭度"
-    ]
+    "topic": "groups"
   },
   "25422867": {
-    "topic": "groups",
-    "cover": [
-      "SSP 群的幂零类",
-      "与有限例的最大阶"
-    ]
+    "topic": "groups"
   },
   "25422882": {
-    "topic": "correspondence",
-    "cover": [
-      "八比特生成器与",
-      "普适性的图判据"
-    ]
+    "topic": "correspondence"
   },
   "25456015": {
-    "topic": "correspondence",
-    "cover": [
-      "三种秩下",
-      "波斯特对应问题的",
-      "可判定性分界"
-    ]
+    "topic": "correspondence"
   },
   "25456175": {
-    "topic": "correspondence",
-    "cover": [
-      "宽度二初等态射的",
-      "波斯特对应问题",
-      "不可判定"
-    ]
+    "topic": "correspondence"
   },
   "25456187": {
-    "topic": "groups",
-    "cover": [
-      "交秩无界的",
-      "二生成 Howson 群"
-    ]
+    "topic": "groups"
   },
   "25456189": {
-    "topic": "correspondence",
-    "cover": [
-      "没有可计算",
-      "归纳不变量的",
-      "波斯特对应实例"
-    ]
+    "topic": "correspondence"
   },
   "25456226": {
-    "topic": "correspondence",
-    "cover": [
-      "等化语言何时是",
-      "上下文无关语言？"
-    ]
+    "topic": "correspondence"
   },
   "25456228": {
-    "topic": "groups",
-    "cover": [
-      "自由群对应中的",
-      "两个循环方向与",
-      "一个未对齐标记"
-    ]
+    "topic": "groups"
   },
   "25456232": {
-    "topic": "adic",
-    "cover": [
-      "2 进 Mahler 集的",
-      "临界投影"
-    ]
+    "topic": "adic"
   },
   "25458426": {
-    "topic": "rare",
-    "cover": [
-      "随机提升图中",
-      "谱边以下的",
-      "罕见李–杨零点"
-    ]
+    "topic": "rare"
   },
   "25458504": {
-    "topic": "fk",
-    "cover": [
-      "四维 FK–伊辛模型中",
-      "有线边界单臂概率的",
-      "对数增强"
-    ]
+    "topic": "fk"
   },
   "25458535": {
-    "topic": "fk",
-    "cover": [
-      "FK–伊辛模型中",
-      "三点连通概率的锐界"
-    ]
+    "topic": "fk"
   },
   "25458550": {
-    "topic": "rare",
-    "cover": [
-      "无能隙铁磁体中的",
-      "格里菲斯效应与",
-      "集体谱边"
-    ]
+    "topic": "rare"
   },
   "25458574": {
-    "topic": "rare",
-    "cover": [
-      "稀释伊辛铁磁体中",
-      "单个样本的",
-      "泊松先行零点"
-    ]
+    "topic": "rare"
   },
   "25458801": {
-    "topic": "groups",
-    "cover": [
-      "自由群嵌入稳定域的",
-      "成员问题不可判定"
-    ]
+    "topic": "groups"
   },
   "25458819": {
-    "topic": "groups",
-    "cover": [
-      "自由群无穷远处的",
-      "不动点与等化子"
-    ]
+    "topic": "groups"
   },
   "25458821": {
-    "topic": "groups",
-    "cover": [
-      "可判定的词轨道与",
-      "普适的共轭轨道"
-    ]
+    "topic": "groups"
   },
   "25458823": {
-    "topic": "groups",
-    "cover": [
-      "双扭曲共轭中的",
-      "五个状态与一个扭曲量"
-    ]
+    "topic": "groups"
   },
   "25458838": {
-    "topic": "correspondence",
-    "cover": [
-      "波斯特对应问题中",
-      "唯一无限解的动力学"
-    ]
+    "topic": "correspondence"
   },
   "25458842": {
-    "topic": "groups",
-    "cover": [
-      "自由群嵌入的",
-      "有限等化子与正则端"
-    ]
+    "topic": "groups"
   },
   "25458840": {
-    "topic": "groups",
-    "cover": [
-      "没有非平凡不动点的",
-      "高秩周期子群"
-    ]
+    "topic": "groups"
   },
   "25458861": {
-    "topic": "correspondence",
-    "cover": [
-      "波斯特对应问题中",
-      "解语言的计数投影"
-    ]
+    "topic": "correspondence"
   },
   "25458863": {
-    "topic": "adic",
-    "cover": [
-      "图引导相似系统的",
-      "Zariski 闭包"
-    ]
+    "topic": "adic"
   },
   "25459127": {
-    "topic": "rare",
-    "cover": [
-      "一个高次顶点，",
-      "一整列李–杨零点"
-    ]
+    "topic": "rare"
   },
   "25459231": {
-    "topic": "ising",
-    "cover": [
-      "从一条高温等温线",
-      "预测有序侧磁化率"
-    ]
+    "topic": "ising"
   },
   "25459233": {
-    "topic": "graphs",
-    "cover": [
-      "从多项式零点的",
-      "局部窗口恢复短环"
-    ]
+    "topic": "graphs"
   },
   "25459235": {
-    "topic": "ising",
-    "cover": [
-      "受挫伊辛模型的",
-      "首个李–杨零点"
-    ]
+    "topic": "ising"
   },
   "25459237": {
-    "topic": "ising",
-    "cover": [
-      "临界自由边界盒中",
-      "首个尺度上的",
-      "李–杨零点计数"
-    ]
+    "topic": "ising"
   },
   "25501803": {
-    "topic": "correspondence",
-    "cover": [
-      "收缩连续重复如何",
-      "改变禁串问题的",
-      "可判定性"
-    ]
+    "topic": "correspondence"
   },
   "25501859": {
-    "topic": "groups",
-    "cover": [
-      "所有有限树的秩不变，",
-      "等化子的秩仍可跃升"
-    ]
+    "topic": "groups"
   },
   "25501869": {
-    "topic": "correspondence",
-    "cover": [
-      "波斯特对应问题中",
-      "一张可变牌最少",
-      "要用多少次？"
-    ]
+    "topic": "correspondence"
   },
   "25501959": {
-    "topic": "correspondence",
-    "cover": [
-      "三牌对应的有界",
-      "标记差与带高度的",
-      "Dyck 语言"
-    ]
+    "topic": "correspondence"
   },
   "25501995": {
-    "topic": "correspondence",
-    "cover": [
-      "单射波斯特对应中",
-      "最少出现的牌",
-      "如何控制延迟"
-    ]
+    "topic": "correspondence"
   }
 }

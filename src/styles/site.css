@@ -442,13 +442,9 @@ button:hover {
   font-weight: 500;
   color: #142d40;
   margin-left: -0.04em;
+  text-wrap: balance;
 }
-.subtitle {
-  font: 380 clamp(26px, 2.28vw, 40px)/1.22 var(--serif);
-  letter-spacing: -0.024em;
-  color: #294559;
-  margin-top: 11px;
-}
+
 .welcome {
   font-size: clamp(16px, 1.16vw, 20px);
   font-weight: 400;
@@ -458,11 +454,9 @@ button:hover {
   max-width: 26.4em;
   margin: clamp(29px, 2.32vw, 48px) 0 0;
   line-break: strict;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
-.phrase {
-  white-space: nowrap;
-}
+
 .intro .go {
   margin-top: clamp(23px, 2.2vw, 44px);
   padding-bottom: 8px;
@@ -511,11 +505,7 @@ html:not(:lang(zh))
   letter-spacing: 0.06em;
   line-height: 1.38;
 }
-.side-en {
-  font: italic 400 clamp(18px, 1.46vw, 25px)/1.28 var(--serif);
-  color: var(--secondary);
-  margin-top: 7px;
-}
+
 .side :is(.go, .out) {
   margin-top: 26px;
   gap: 15px;
@@ -605,7 +595,7 @@ time {
   height: 22px;
   color: var(--blue);
 }
-html:not(:lang(zh)) h3 {
+h3:lang(en) {
   font-size: clamp(23px, 1.98vw, 34px);
   line-height: 1.24;
   letter-spacing: -0.018em;
@@ -626,13 +616,10 @@ html:not(:lang(zh)) :is(.side h2, .chapter h2, .page-title h1) {
   font: 420 clamp(22px, 1.88vw, 32px)/1.92 var(--serif);
   letter-spacing: 0.035em;
   max-width: 31em;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 .invitation .ways {
   margin-top: 28px;
-}
-html:lang(zh) .invitation p {
-  text-wrap: balance;
 }
 html:not(:lang(zh)) .invitation p {
   font-size: clamp(27px, 2.3vw, 36px);
@@ -654,13 +641,11 @@ html:not(:lang(zh)) .invitation p {
   letter-spacing: 0.055em;
   color: #152f41;
 }
-.page-title .side-en {
-  margin-top: 12px;
-}
+
 .page-title p,
 .chapter > p,
 .letter > p,
-.prose > p:not(.original, .authors) {
+.prose > p:not(.authors) {
   font-size: clamp(16px, 1.16vw, 20px);
   line-height: 2;
   letter-spacing: 0.025em;
@@ -673,7 +658,7 @@ html:not(:lang(zh)) .invitation p {
   max-width: 31em;
   text-wrap: balance;
 }
-html:not(:lang(zh)) :is(.page-title p, .chapter > p, .letter > p, .prose > p:not(.original, .authors)) {
+html:not(:lang(zh)) :is(.page-title p, .chapter > p, .letter > p, .prose > p:not(.authors)) {
   letter-spacing: 0;
   line-height: 1.75;
 }
@@ -714,23 +699,12 @@ html:not(:lang(zh)) .page-title p {
   max-width: 805px;
 }
 .prose h1 {
-  font-size: clamp(32px, 3vw, 50px);
-  letter-spacing: 0.025em;
-  line-height: 1.45;
-}
-html:not(:lang(zh)) .prose h1 {
   font-size: clamp(41px, 4vw, 66px);
   font-weight: 430;
   line-height: 1.16;
   letter-spacing: -0.025em;
 }
-.prose .original {
-  font: 390 clamp(22px, 1.85vw, 32px)/1.35 var(--serif);
-  letter-spacing: -0.012em;
-  color: #455b68;
-  margin-top: 15px;
-  text-wrap: pretty;
-}
+
 .authors,
 .author-link {
   font-size: 15px;
@@ -1033,7 +1007,7 @@ html:lang(zh) .about .chapter > p {
     display: block;
   }
   .side,
-  .page-title > div {
+  .page-title.split > h1 {
     position: relative;
     margin-bottom: 34px;
   }
@@ -1064,9 +1038,7 @@ html:lang(zh) .about .chapter > p {
   .intro h1 {
     font-size: 49px;
   }
-  .subtitle {
-    font-size: 24px;
-  }
+
   .welcome {
     margin-top: 23px;
   }
@@ -1082,23 +1054,18 @@ html:lang(zh) .about .chapter > p {
   .byline {
     line-height: 1.65;
   }
-  .side-en {
-    font-size: 17px;
-    margin-top: 5px;
-  }
+
   .page-title {
     padding-bottom: 35px;
   }
   .page-title h1 {
     font-size: 37px;
   }
-  .page-title .side-en {
-    margin-top: 6px;
-  }
+
   .page-title p {
     font-size: 18px;
   }
-  .page-title > div {
+  .page-title.split > h1 {
     margin-bottom: 25px;
   }
 
@@ -1127,9 +1094,7 @@ html:lang(zh) .about .chapter > p {
   .prose h1 {
     font-size: 30px;
   }
-  .prose .original {
-    font-size: 21px;
-  }
+
   .prose h2 {
     margin-top: 32px;
   }
@@ -1201,10 +1166,7 @@ html:lang(zh) .about .chapter > p {
     font-size: clamp(39px, 11.6vw, 57px);
     letter-spacing: 0.105em;
   }
-  .subtitle {
-    font-size: clamp(21px, 5.8vw, 28px);
-    margin-top: 10px;
-  }
+
   .welcome {
     font-size: 15px;
     letter-spacing: 0.02em;
@@ -1247,7 +1209,7 @@ html:lang(zh) .about .chapter > p {
   .invitation p {
     text-wrap: balance;
   }
-  html:not(:lang(zh)) h3 {
+  h3:lang(en) {
     font-size: 20px;
     margin: 6px 0;
   }
@@ -1311,15 +1273,11 @@ html:lang(zh) .about .chapter > p {
   html:not(:lang(zh)) .notation span {
     width: 100%;
   }
-  html:not(:lang(zh)) .prose h1 {
+  .prose h1:lang(en) {
     font-size: 35px;
   }
 }
 @media (max-width: 380px) {
-  html:lang(zh) .about .page-title .phrase {
-    font-size: clamp(14px, 7.5vw - 10px, 18px);
-    letter-spacing: 0;
-  }
   html:lang(zh) .welcome {
     font-size: clamp(13px, 4.25vw, 15px);
     letter-spacing: 0;
@@ -1378,11 +1336,11 @@ html:lang(zh) .about .chapter > p {
 [data-theme='dark'] :is(.brand, .intro h1, .page-title h1, .prose h1) {
   color: #f3f3f0;
 }
-[data-theme='dark'] :is(.head-inner nav a, .subtitle, .prose .original) {
+[data-theme='dark'] .head-inner nav a {
   color: #c6d2df;
 }
 [data-theme='dark']
-  :is(.welcome, .page-title p, .chapter > p, .letter > p, .prose > p:not(.original, .authors)) {
+  :is(.welcome, .page-title p, .chapter > p, .letter > p, .prose > p:not(.authors)) {
   color: #bcc8d6;
 }
 [data-theme='dark'] .head-inner nav a[aria-current] {

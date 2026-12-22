@@ -5,9 +5,7 @@
     "statement": "Expanding page intervals by the request charge turns the optimal single-batch tariff into a union length. For n logical actions generating m intervals, an endpoint sweep compiles the representation in O(m log m + n + Λ) time, where Λ counts unforced owner incidences.",
     "page": 6,
     "source": "Proposition 2.1 and Theorem 2.2, pp. 6–7",
-    "group": "Read certificates",
-    "groupZh": "读取证书",
-    "groupHant": "讀取憑證"
+    "group": "Read certificates"
   },
   {
     "id": "optimal-certificates-from-an-alternating-winner-cover",
@@ -50,9 +48,7 @@
     "statement": "Variable k gives NP-hard physical layouts with 4,096-byte blocks. Arbitrary ownership is already hard at k = 1 with three refinement levels. Nested ownership supports a tree dynamic programme.",
     "page": 16,
     "source": "Theorems 4.2–4.3",
-    "group": "Ownership and batches",
-    "groupZh": "归属与批处理",
-    "groupHant": "歸屬與批次處理"
+    "group": "Ownership and batches"
   },
   {
     "id": "recognising-a-one-cut-case",
@@ -102,9 +98,7 @@
     "statement": "On eight SciFact traces, combining reads of the same rows captured 94.97% of the modelled gap to the offline optimum. Requiring exact scores raised the modelled optimum by 27.46%.",
     "page": 25,
     "source": "Table 2",
-    "group": "Retrieval experiments",
-    "groupZh": "检索实验",
-    "groupHant": "檢索實驗"
+    "group": "Retrieval experiments"
   },
   {
     "id": "bytes-saved-and-wall-time-saved",

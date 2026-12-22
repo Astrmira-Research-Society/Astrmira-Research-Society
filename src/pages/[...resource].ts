@@ -141,11 +141,10 @@ export const GET: APIRoute = async ({ params }) => {
     }
     case 'research/topics.json':
       return json(
-        Object.entries(topics).map(([id, [field, zh, en]]) => ({
+        Object.entries(topics).map(([id, { field, title }]) => ({
           id,
           field,
-          zh,
-          en,
+          en: title,
           works: papers.filter((p) => p.topic === id).map((p) => p.id),
         })),
       );
@@ -189,7 +188,7 @@ export const GET: APIRoute = async ({ params }) => {
         '- [References and relations](' + origin + '/research/references.json)',
         '- [Updates](' + origin + '/atom.xml)',
       ];
-      for (const [id, [, , title]] of Object.entries(topics)) {
+      for (const [id, { title }] of Object.entries(topics)) {
         lines.push('', '## ' + title, '');
         for (const p of all.filter((p) => p.topic === id)) {
           const text = p.markdown

@@ -6,19 +6,18 @@ import StarChart from '../../../../components/StarChart.astro';
 import legends from '../../../../i18n/sky.json';
 import words from '../../../../i18n/reader.json';
 import library from '../../../../i18n/library.json';
-import {languagePaths,url,type Language,text,paperTitle,chinese,dateLabel} from '../../../../data/site';
+import {languagePaths,url,type Language,text,dateLabel} from '../../../../data/site';
 import {topics, paperPath, type Topic} from '../../../../data/research';
 import {regions,connections} from '../../../../data/sky';
 import '../../../../styles/sky.css';
 export const getStaticPaths = languagePaths;
 interface Props {lang:Language}
 const {lang} = Astro.props, u=words[lang], legend=legends[lang], t=text(lang);
-const topicTitle = (id: Topic) => topics[id][lang==='zh'?1:2];
 const topicUrl = (id: Topic) => url(lang,'research/topics/'+id);
 const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.read, loading:u.loading, error:u.error};
 ---
 <Site lang={lang} title={u.map} section="research" slug="topics">
-  <article class="wrap detail sky" data-labels={JSON.stringify(labels)} data-zh={chinese(lang) || undefined}>
+  <article class="wrap detail sky" data-labels={JSON.stringify(labels)}>
     <nav class="sky-head" aria-label={u.map}>
       <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
       <button class="sky-back" type="button" hidden><Icon name="back"/><bdi></bdi></button>
@@ -29,7 +28,6 @@ const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.re
         <div class="sky-heading">
           <div aria-live="polite" aria-atomic="true">
             <h1 tabindex="-1" dir="auto">{u.map}</h1>
-            <span class="sky-original" lang="en" dir="ltr" hidden></span>
             <div class="sky-count"></div>
           </div>
           <a class="sky-visit" hidden>{legend.viewTopic}<Icon name="arrow"/></a>
@@ -61,24 +59,24 @@ const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.re
     {/* This linked catalogue doubles as the data source for the interactive view. */}
     <div id="sky-catalogue">
       {regions.map(({field,groups})=>(
-        <section data-field={field} data-en={text('en').fields[field]}>
+        <section data-field={field}>
           <h2>{t.fields[field]}</h2>
           {groups.map(({id,papers})=>(
-            <section data-topic={id} data-en={topics[id][2]}>
-              <h3><a href={topicUrl(id)}>{topicTitle(id)}</a></h3>
+            <section data-topic={id} lang="en" dir="ltr">
+              <h3><a href={topicUrl(id)}>{topics[id].title}</a></h3>
               <ol>
                 {papers.map(p=>{
                   const links=connections.get(p.id)!;
                   return (
                     <li>
                       <a class="sky-work" data-work={p.id} href={url(lang,'research/'+p.id)}
-                        data-original={p.original} data-pages={p.pages} data-doi={p.doi}
+                        data-pages={p.pages} data-doi={p.doi}
                         data-read={p.pages?paperPath(p):p.sourceUrl} data-source={p.pages?undefined:p.source}
                         data-by={p.authors.map(a=>a.name).join(' · ')} data-date={dateLabel(lang,p.date)}
                         data-cites={[...links.cites].join(' ')||undefined}
                         data-cited-by={[...links.citedBy].join(' ')||undefined}
                         data-related={[...links.related].join(' ')||undefined}
-                        dir="auto">{paperTitle(lang,p)}</a>
+                        dir="auto">{p.original}</a>
                     </li>
                   )
                 })}

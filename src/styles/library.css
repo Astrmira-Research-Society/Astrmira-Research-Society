@@ -16,10 +16,6 @@
 html:not(:lang(zh)) .library-title h1 {
   letter-spacing: -0.025em;
 }
-.library-title .side-en {
-  font-size: clamp(18px, 1.55vw, 26px);
-  margin: 0;
-}
 .library .ab-top,
 .library .ab-imprint,
 .library .ab-imprint span {
@@ -119,7 +115,6 @@ html:not(.js) .library .ab-shelf {
 .study-bands::after {top:auto;bottom:11%}
 .study-route {position:relative;margin-block-end:2.3cqw}
 .study-route a {display:flex;align-items:baseline;gap:3cqw;border-top:1px solid var(--hair);font:460 clamp(12px,4.7cqw,16px)/1.2 var(--serif);padding-block:2.55cqw}
-.study-route a:lang(zh) {line-height:1.4;font-size:5.1cqw}
 .study-route a:hover {color:var(--blue);text-decoration:underline;text-underline-offset:.18em}
 .study-route i {font:italic 4.35cqw var(--serif);color:var(--fine)}
 .library .ab-book {
@@ -338,31 +333,37 @@ html:not(.js) .library .ab-shelf {
   );
 }
 .library .ab-top {
-  font: 440 clamp(11px, 4.15cqw, 14px)/1.35 var(--sans);
+  font: 440 clamp(11px, 4.15cqw, 15px)/1.35 var(--sans);
   color: var(--soft);
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   gap: 5px;
 }
 .library .ab-top time {
-  font: 440 clamp(10px, 4.1cqw, 13px)/1.4 var(--sans);
-  letter-spacing: 0.055em;
+  font: 440 clamp(10px, 3.95cqw, 14px)/1.4 var(--sans);
+  letter-spacing: 0.01em;
   font-variant-numeric: tabular-nums;
   color: var(--soft);
 }
 .library .ab-title {
-  display: block;
   margin: 8cqw 0 3.8cqw;
-  font: 450 8.2cqw/1.46 var(--serif);
-  letter-spacing: 0.022em;
+  font: 425 9.2cqw/1.1 var(--serif);
+  letter-spacing: -0.023em;
   color: var(--ink);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
 }
-.library .ab-title > span {
-  display: block;
-  white-space: nowrap;
+.library .ab-title.medium {
+  font-size: 8.1cqw;
+  margin-top: 6.9cqw;
 }
-.library .ab-title.wide {
-  font-size: 7.94cqw;
-  line-height: 1.51;
+.library .ab-title.long {
+  font-size: 6.85cqw;
+  line-height: 1.11;
+  letter-spacing: -0.025em;
+  margin-top: 6.3cqw;
+}
+.library .ab-title.dense {
+  font-size: 5.95cqw;
 }
 .library .ab-by {
   font: 410 clamp(12px, 5.1cqw, 16px)/1.4 var(--serif);
@@ -541,14 +542,6 @@ html:not(.js) .library .ab-shelf {
   margin-bottom: 6.2cqw;
   text-align: start;
 }
-.library .ab-half-title:lang(zh) {
-  font-size: 6.25cqw;
-  line-height: 1.52;
-  letter-spacing: .025em;
-}
-.library .ab-half-title:has(wbr) {
-  word-break: keep-all;
-}
 .library .ab-half-title.long {
   font-size: 5.86cqw;
 }
@@ -630,28 +623,6 @@ html:not(.js) .library .ab-shelf {
   }
 }
 
-html:not(:lang(zh)) .library .ab-top {
-  letter-spacing: 0;
-  font-size: clamp(11px, 4.15cqw, 15px);
-}
-html:not(:lang(zh)) .library .ab-top time {
-  letter-spacing: 0.01em;
-  font-size: clamp(10px, 3.95cqw, 14px);
-}
-html:not(:lang(zh)) .library .ab-title {
-  font: 425 9.2cqw/1.1 var(--serif);
-  text-wrap: balance;
-  letter-spacing: -0.023em;
-}
-html:lang(en) .library .ab-title.medium {
-  font-size: 8.1cqw;
-  margin-top: 6.9cqw;
-}
-html:not(:lang(zh)) .library .ab-title.long {
-  font-size: 7.25cqw;
-  line-height: 1.13;
-  margin-top: 6.3cqw;
-}
 @container shelf (max-width:480px) {
   .library .library-title {
     display: grid;
@@ -1120,33 +1091,8 @@ html:not(.js) .library :is(.facet, .switches) {
     display: none;
   }
 }
-.library .ab-title.dense:not(.wide),
-html:not(:lang(zh)) .library .ab-title.dense {
-  font-size: 6.15cqw;
-  line-height: 1.12;
-  overflow-wrap: anywhere;
-}
-.library .ab-front .ab-title {
-  overflow-wrap: anywhere;
-  text-wrap: balance;
-}
-.library .ab-front .ab-title:not(.wide):lang(zh) {
-  font-size: 7.7cqw;
-}
 .library .ab-by.long {
   font-size: 4.36cqw;
-}
-html .library .ab-volume .ab-front h2.ab-title[lang='en'].long {
-  font: 425 6.85cqw/1.11 var(--serif);
-  letter-spacing: -0.025em;
-  text-wrap: balance;
-}
-html .library .ab-volume .ab-front h2.ab-title[lang='en'].dense {
-  font-size: 5.95cqw;
-}
-html .library .ab-volume .ab-front h2.ab-title[lang='en'] {
-  direction: ltr;
-  line-height: 1.1;
 }
 .catalogue article {
   padding-block: 32px;

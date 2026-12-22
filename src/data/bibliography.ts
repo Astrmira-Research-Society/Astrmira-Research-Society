@@ -1,6 +1,6 @@
 import { paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
-import { workPath } from './indexing';
+import { workPath, topicPath } from './indexing';
 import { chaptersOf, volumeOf, editionPath } from './monographs';
 export { workPath };
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
@@ -95,8 +95,8 @@ export function metadata(p: Paper) {
     abstract: p.abstract || undefined,
     keywords: p.keywords,
     topic: p.topic,
-    subject: topics[p.topic][2],
-    topicUrl: origin + '/en/research/topics/' + p.topic + '/',
+    subject: topics[p.topic].title,
+    topicUrl: origin + topicPath(p.topic),
     license: p.license,
     versions: p.versions,
     alternateDois: p.also,

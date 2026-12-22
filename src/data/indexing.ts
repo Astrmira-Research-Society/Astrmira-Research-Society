@@ -5,18 +5,16 @@ export const workPath = (p: { id: string; pages: number }) =>
   p.pages ? '/papers/' + p.id + '/' : '/en/research/' + p.id + '/';
 
 const works = new Map(records.map((p) => [p.id, workPath(p)]));
-export const topicLanguages = ['zh', 'en'] as const;
-export const topicLanguage = (lang: string) => (lang === 'zh' ? 'zh' : 'en');
+export const topicPath = (id: string) => '/en/research/topics/' + id + '/';
 
-// A translated title or toolbar still presents the same English abstract.
-// Keep the localized views navigable, without publishing each as a new edition.
+// Localized controls share the same topic introduction and paper text.
 export function canonicalPath(path: string) {
   const edition = path.match(/^\/papers\/([^/]+)\/expanded\/$/);
   if (edition) return works.get(edition[1]) ?? path;
   const detail = path.match(/^\/([^/]+)\/research\/(topics\/)?([^/]+)\/$/);
   if (detail) {
-    const [, lang, topic, id] = detail;
-    if (topic) return '/' + topicLanguage(lang) + '/research/topics/' + id + '/';
+    const [, , topic, id] = detail;
+    if (topic) return topicPath(id);
     return works.get(id) ?? path;
   }
   return path;

@@ -5,9 +5,7 @@
     "statement": "For random regular graphs, matching roots and Lee–Yang zeros at any fixed finite list of temperatures share a functional limit driven by the same short-cycle counts. After unfolding, the displacement from the regular grid at scale 1/n converges to a smooth random phase with an explicit sign.",
     "page": 2,
     "source": "Theorem 1",
-    "group": "Joint spectra",
-    "groupZh": "两种谱的共同修正",
-    "groupHant": "兩種譜的共同修正"
+    "group": "Joint spectra"
   },
   {
     "id": "spacing-corrections-from-the-phase-derivative",
@@ -29,9 +27,7 @@
     "statement": "Consecutive positions in either spectrum with uniform error smaller in probability than 1/n, or unfolded spacings with error smaller than 1/n², recover every cycle count up to any fixed length with probability tending to one.",
     "page": 3,
     "source": "Theorem 2",
-    "group": "The inverse problem",
-    "groupZh": "短环反演",
-    "groupHant": "短環反演"
+    "group": "The inverse problem"
   },
   {
     "id": "identifiability-from-relative-phase",
@@ -53,9 +49,7 @@
     "statement": "The forward and inverse laws extend to spin zeros on uniform lifts of connected loopless regular bases and to matching roots for nonbipartite bases. The base nonbacktracking determinant supplies the correction, and conditioning on connectivity preserves the conclusions.",
     "page": 3,
     "source": "Theorem 3",
-    "group": "Random lifts",
-    "groupZh": "随机提升图",
-    "groupHant": "隨機提升圖"
+    "group": "Random lifts"
   },
   {
     "id": "an-exact-local-representation-for-general-lifts",

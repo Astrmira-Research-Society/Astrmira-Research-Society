@@ -5,9 +5,7 @@
     "statement": "For three explicit binary pairs the maximum delay after at most N indices is six times the least n with 1² + ⋯ + n² ≥ N. New record levels differ by six, and successive level durations are consecutive squares. Both rows are injective on finite and right-infinite words.",
     "page": 1,
     "source": "Theorem 1 and §1.2",
-    "group": "Record delays",
-    "groupZh": "延迟与纪录",
-    "groupHant": "延遲與紀錄"
+    "group": "Record delays"
   },
   {
     "id": "a-single-infinite-match-and-asymmetric-growth",
@@ -50,9 +48,7 @@
     "statement": "From any signed seed, a path with distinct signed remainders and maximum lag D has length O((D + 1)²), with an effective table-dependent constant. Quadratic time occurs. The sparse cases include nearly linear and linear refinements depending on the letter-count vectors.",
     "page": 6,
     "source": "Theorem 2 and §§2.4–2.6",
-    "group": "Growth gaps",
-    "groupZh": "增长间隙",
-    "groupHant": "成長間隙"
+    "group": "Growth gaps"
   },
   {
     "id": "a-sharp-square-root-gap-without-positive-balance",
@@ -67,9 +63,7 @@
     "statement": "At any fixed factor order, suppose the input paths in each balanced support component are factors of concatenations of at most two fixed words. Then finite correspondence is decidable without a lag promise. Simple paths in a band of width O(D) have length O((D + 1)³), and proposed covers can be checked by automata.",
     "page": 13,
     "source": "§4, two-token criterion",
-    "group": "Balance tests",
-    "groupZh": "平衡检验",
-    "groupHant": "平衡檢驗"
+    "group": "Balance tests"
   },
   {
     "id": "integer-certificates-for-the-balanced-support",
@@ -98,8 +92,6 @@
     "statement": "For any rational 0 < α = a/b < 1 in lowest terms, an effective binary table of O(b²) pairs with injective rows has live and all-prefix maxima both asymptotic to cN^(α) for the same computable c > 0. Fixed rise and fall words at each height describe the complete excursion language. Orders zero and one are also attained.",
     "page": 17,
     "source": "Theorem 5 and §5.5",
-    "group": "Rational powers",
-    "groupZh": "有理数幂",
-    "groupHant": "有理數冪"
+    "group": "Rational powers"
   }
 ]

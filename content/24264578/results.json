@@ -5,9 +5,7 @@
     "statement": "In the uncapped model, adaptive and precommitted observation times give the same minimax diameter at every finite budget. Optimising the inner schedule first reduces the remaining problem to convex minimisation in one scalar.",
     "page": 9,
     "source": "Theorem 3.1",
-    "group": "Sequential design",
-    "groupZh": "序贯设计",
-    "groupHant": "序貫設計"
+    "group": "Sequential design"
   },
   {
     "id": "two-boundary-cases-for-observation-precision",
@@ -43,9 +41,7 @@
     "statement": "An endpoint model gives a finite compatible-pair programme. With noiseless observations, connectivity after including terminal information determines uniform identification of cell masses.",
     "page": 18,
     "source": "Theorems 5.1 and 5.4, pp. 18–20",
-    "group": "Observation windows",
-    "groupZh": "观测窗口",
-    "groupHant": "觀測視窗"
+    "group": "Observation windows"
   },
   {
     "id": "pooling-across-blind-gaps",
@@ -123,9 +119,7 @@
     "statement": "With integrable production caps and loss bounds, almost-everywhere comparisons decide whether a nonnegative absolutely continuous path is feasible. Integrating the extreme loss fluxes gives the interval recovered in the limit of nested dense observations.",
     "page": 35,
     "source": "Proposition 9.2",
-    "group": "Set recovery",
-    "groupZh": "集合恢复",
-    "groupHant": "集合恢復"
+    "group": "Set recovery"
   },
   {
     "id": "stitching-cells-under-uncertain-loss",
@@ -182,9 +176,7 @@
     "statement": "With independent cumulative-loss intervals and a closed convex knot-observation set with bounded initial state, opposite interval endpoints give the exact lower and upper cell constraints. The feasible state-production set is compact and convex, so any nonempty total range is an attained interval.",
     "page": 48,
     "source": "Theorem 12.2",
-    "group": "Calibration",
-    "groupZh": "校准与可辨识性",
-    "groupHant": "校準與可辨識性"
+    "group": "Calibration"
   },
   {
     "id": "what-changes-when-a-calibration-interval-is-subdivided",

@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { paperPath, type Paper } from '../data/research';
-import { paperTitle, type Language } from '../data/site';
+import { type Language } from '../data/site';
 import ui from '../i18n/reader.json';
 
 interface Props { lang: Language; paper: Paper }
@@ -11,7 +11,7 @@ const local = paper.pages > 0;
 const href = local ? paperPath(paper) : paper.sourceUrl;
 const label = local ? ui[lang].read : paper.source;
 ---
-<a class="read-paper" href={href} aria-label={label+' · '+paperTitle(lang, paper)}
+<a class="read-paper" href={href} aria-label={label+' · '+paper.original}
   target={local ? undefined : '_blank'} rel={local ? undefined : 'noopener noreferrer'}>
   {label}<Icon name={local ? 'arrow' : 'diagonal'} />
 </a>

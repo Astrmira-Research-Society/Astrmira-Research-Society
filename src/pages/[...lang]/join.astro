@@ -2,7 +2,7 @@
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
 import Icon from '../../components/Icon.astro';
-import { languagePaths, contact, chinese, text, type Language } from '../../data/site';
+import { languagePaths, contact, text, type Language } from '../../data/site';
 import '../../styles/join.css';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
@@ -11,9 +11,9 @@ const {join,letter} = text(lang);
 ---
 <Site lang={lang} section="join" description={letter.invitation}>
   <div class="inside wrap join">
-    <Intro lang={lang} heading={join.heading} english="Join the Society">{letter.invitation}</Intro>
+    <Intro heading={join.heading}>{letter.invitation}</Intro>
     <div class="split correspondence">
-      <div class="side"><h2>{join.write}</h2>{chinese(lang)&&<div class="side-en" lang="en">Write to us</div>}</div>
+      <div class="side"><h2>{join.write}</h2></div>
       <div class="letter">
         <p>{letter.body}</p>
         <p>{letter.reply}</p>

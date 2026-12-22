@@ -5,9 +5,7 @@
     "statement": "For rose immersions the paper uses the earlier polynomial-time transport algorithm for U(x)c = dV(x), including the option x ≠ 1. It builds a description of the whole solution coset from this starting point.",
     "page": 2,
     "source": "Lemma 3 and §2",
-    "group": "Unrestricted transport",
-    "groupZh": "无约束的扭曲方程",
-    "groupHant": "無約束的扭曲方程"
+    "group": "Unrestricted transport"
   },
   {
     "id": "space-bound-for-rational-constraints",
@@ -22,9 +20,7 @@
     "statement": "Requiring a solution to send state one to state two in a five-state permutation automaton gives PSPACE-hardness even for xc = cσ(x), with σ a basis permutation and c a positive word with no repeated letter. The general constrained problem is PSPACE-complete.",
     "page": 1,
     "source": "Theorem 1",
-    "group": "Five states",
-    "groupZh": "五状态约束",
-    "groupHant": "五狀態約束"
+    "group": "Five states"
   },
   {
     "id": "an-infinite-cyclic-stabilizer-as-a-clock",
@@ -46,9 +42,7 @@
     "statement": "For fixed embeddings into F(A,b), one of finite index, and a fixed prime p, existence of a nonidentity solution with twist b raised to pᵉ is c.e.-complete as a problem in e.",
     "page": 1,
     "source": "Theorem 2",
-    "group": "One varying twist",
-    "groupZh": "单个可变扭曲量",
-    "groupHant": "單個可變扭曲量"
+    "group": "One varying twist"
   },
   {
     "id": "a-primitive-generator-is-the-only-possible-witness-needed",

@@ -1,4 +1,3 @@
-import type { Paper } from './research';
 import type { Member } from './members';
 import zh from '../i18n/zh.json';
 import hant from '../i18n/zh-hant.json';
@@ -37,12 +36,7 @@ export const locales = {
 } as const;
 export type Language = keyof typeof locales;
 export type Section = keyof typeof en.nav;
-export type Pair = readonly [zh: string, en: string];
-type Profile = { role?: string; name?: string; affiliation?: string };
-type Messages = Omit<typeof zh, 'titles'> & {
-  titles?: Record<string, string>;
-  profiles?: Record<string, Profile>;
-};
+type Messages = typeof en & { society?: string };
 
 const messages: Record<Language, Messages> = {
   zh, 'zh-hant': hant, en, ja, ko, fr, de, es, pt, it, ru, ar, hi, id, tr, vi,
@@ -50,9 +44,8 @@ const messages: Record<Language, Messages> = {
 
 export const languages = Object.keys(locales) as Language[];
 export const text = (lang: Language) => messages[lang];
-export const chinese = (lang: Language) => lang === 'zh' || lang === 'zh-hant';
 export const society = 'Astrmira Research Society';
-export const societyZh = '星芒研究社';
+export const societyName = (lang: Language) => text(lang).society ?? society;
 export const contact = 'contact@astrmira.com';
 
 // Unprefixed links stay valid as language-neutral entry points. Explicit URLs never auto-switch.
@@ -63,27 +56,15 @@ export const languagePaths = () => [
 export const url = (lang: Language | null, path = '') =>
   (lang ? '/' + lang + '/' : '/') + (path ? path + '/' : '');
 
-export const pick = (lang: Language, value: Pair) => value[lang === 'zh' ? 0 : 1];
-export const paperTitle = (lang: Language, paper: Paper) =>
-  text(lang).titles?.[paper.id] ?? paper.original;
-
 export function profileText(lang: Language, member: Member) {
-  const t = text(lang);
-  const profile = t.profiles?.[member.slug];
-  const role = member.role === 'independent' ? t.members.independent : member.role && pick(lang, member.role);
-  return {
-    name: profile?.name ?? pick(lang, member.name),
-    role: profile?.role ?? role,
-    affiliation: profile?.affiliation ?? (member.affiliation && pick(lang, member.affiliation)),
-  };
+  const { name, role, affiliation } = member;
+  return { name, role: role === 'independent' ? text(lang).members.independent : role, affiliation };
 }
 
 export const dateLabel = (lang: Language, date: string) =>
-  chinese(lang)
-    ? date.replaceAll('-', '.')
-    : new Date(date).toLocaleDateString(lang === 'en' ? 'en-GB' : locales[lang].tag, {
-        day: 'numeric',
-        month: 'short',
-        year: 'numeric',
-        timeZone: 'UTC',
-      });
+  new Date(date).toLocaleDateString(lang === 'en' ? 'en-GB' : locales[lang].tag, {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });

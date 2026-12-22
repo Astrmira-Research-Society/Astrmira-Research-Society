@@ -5,7 +5,6 @@ type Entry = { item: View; kind?: string };
 type View = {
   path: string;
   title: string;
-  original: string;
   depth: number;
   shape: string;
   titles: string[];
@@ -17,7 +16,6 @@ const sky = document.querySelector<HTMLElement>('.sky')!;
 const pick = <T extends HTMLElement = HTMLElement>(s: string) => sky.querySelector<T>(s)!;
 const catalog = pick('#sky-catalogue');
 const heading = pick('h1');
-const original = pick('.sky-original');
 const count = pick('.sky-count');
 const back = pick<HTMLButtonElement>('.sky-back');
 const crumbs = pick('.sky-path');
@@ -31,7 +29,6 @@ const related = pick('.sky-related');
 const drawing = pick('.sky-scene');
 const arrow = pick<HTMLTemplateElement>('#sky-arrow').content;
 const strings: Record<string, string> = JSON.parse(sky.dataset.labels!);
-const chinese = sky.hasAttribute('data-zh');
 const motion = matchMedia('(prefers-reduced-motion:no-preference)');
 const night = () => document.documentElement.dataset.theme === 'dark';
 const views = new Map<string, View>();
@@ -39,7 +36,6 @@ const papers = new Map<string, View>();
 const overview: View = {
   path: '',
   title: heading.textContent!,
-  original: chinese ? 'Research Atlas' : '',
   shape: 'all',
   depth: 0,
   titles: [],
@@ -51,14 +47,12 @@ function add(
   parent: View,
   path: string,
   title: string,
-  original: string,
   shape: string,
   link?: HTMLAnchorElement,
 ) {
   const view: View = {
     path,
     title,
-    original,
     shape,
     parent,
     link,
@@ -76,17 +70,16 @@ for (const section of catalog.querySelectorAll<HTMLElement>('[data-field]')) {
     overview,
     'field/' + code,
     section.querySelector('h2')!.textContent!,
-    chinese ? section.dataset.en! : '',
     code,
   );
   for (const group of section.querySelectorAll<HTMLElement>('[data-topic]')) {
     const id = group.dataset.topic!,
       a = group.querySelector<HTMLAnchorElement>('h3 a')!;
-    const topic = add(field, id, a.textContent!, group.dataset.en!, id === 'astro' ? 'lenses' : id, a);
+    const topic = add(field, id, a.textContent!, id === 'astro' ? 'lenses' : id, a);
     for (const link of group.querySelectorAll<HTMLAnchorElement>('[data-work]')) {
       const key = link.dataset.work!,
         title = link.textContent!;
-      const work = add(topic, id + '/' + key, title, link.dataset.original!, 'solo/' + id, link);
+      const work = add(topic, id + '/' + key, title, 'solo/' + id, link);
       papers.set(key, work);
       for (const node of [work, topic, field, overview]) node.titles.push(title);
     }
@@ -133,6 +126,7 @@ function mapLink(item: View, label: string) {
   const link = document.createElement('a');
   link.href = '#' + item.path;
   link.textContent = label;
+  if (item.depth >= 2) link.lang = 'en';
   link.addEventListener('click', (e) => {
     if (e.button || e.altKey || e.shiftKey || e.ctrlKey || e.metaKey) return;
     e.preventDefault();
@@ -157,7 +151,11 @@ function renderList() {
       row.append(sign);
     } else row.append(element('span', 'sky-ordinal', number(index + 1)));
     const label = element('span', 'sky-label');
-    if (kind) label.append(element('span', 'sky-kind', kind));
+    if (kind) {
+      const relation = element('span', 'sky-kind', kind);
+      relation.lang = document.documentElement.lang;
+      label.append(relation);
+    }
     label.append(element('bdi', '', item.title));
     row.append(label);
     const tail = element('span', 'sky-tail');
@@ -186,7 +184,9 @@ function renderHeading() {
   back.hidden = !parent;
   const linked = depth === 3 && views.get(history.state?.skyFrom)?.depth === 3;
   back.classList.toggle('linked', linked);
-  back.querySelector('bdi')!.textContent = linked
+  const backLabel = back.querySelector('bdi')!;
+  backLabel.lang = !linked && parent?.depth === 2 ? 'en' : document.documentElement.lang;
+  backLabel.textContent = linked
     ? strings.previous
     : parent === overview
       ? strings.overview
@@ -196,25 +196,15 @@ function renderHeading() {
   for (let a = parent; a; a = a.parent) ancestors.unshift(a);
   for (const ancestor of ancestors) crumbs.append(mapLink(ancestor, ancestor.title));
   heading.textContent = title;
-  original.hidden = !current.original || current.original === title;
-  original.textContent = current.original;
+  heading.lang = depth >= 2 ? 'en' : document.documentElement.lang;
   count.replaceChildren();
   topic.hidden = depth !== 2;
   actions.hidden = depth !== 3;
   if (depth === 2) topic.href = link!.href;
   if (depth !== 3) {
     const n = depth === 0 ? entries.reduce((sum, e) => sum + e.item.entries.length, 0) : entries.length;
-    const unit = document.documentElement.lang === 'zh-CN' ? ' 个专题' : ' 個專題';
-    const topicCount = chinese
-      ? n + unit
-      : document.documentElement.lang === 'en' && n === 1
-        ? '1 topic'
-        : strings.topics + ' ' + n;
-    if (depth < 2) count.append(element('span', '', topicCount), element('i'));
-    const total = current.titles.length;
-    count.append(
-      element('span', '', chinese ? total + ' 篇' + strings.points : strings.points + ' ' + total),
-    );
+    if (depth < 2) count.append(element('span', '', strings.topics + ' ' + n), element('i'));
+    count.append(element('span', '', strings.points + ' ' + current.titles.length));
   } else {
     const data = link!.dataset;
     const authors = element('div', 'sky-authors', data.by);

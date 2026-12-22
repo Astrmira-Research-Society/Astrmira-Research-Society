@@ -5,9 +5,7 @@
     "statement": "Changing only teacher responses for tokens unseen in 2,048 fitting queries leaves the source features, cross-validation and fitted coefficients fixed while changing retrieval quality.",
     "page": 2,
     "source": "Abstract",
-    "group": "Teacher information",
-    "groupZh": "教师信息",
-    "groupHant": "教師資訊"
+    "group": "Teacher information"
   },
   {
     "id": "source-reconstruction-and-target-relevance",
@@ -71,9 +69,7 @@
     "statement": "Unit normalisation cut the natural ArguAna ridge model’s teacher KL from 1.887867 to 1.134610. The ordered top ten, nDCG and recall stayed identical on every query.",
     "page": 32,
     "source": "Appendix C, Table S6",
-    "group": "Calibration and transfer",
-    "groupZh": "校准与迁移",
-    "groupHant": "校準與遷移"
+    "group": "Calibration and transfer"
   },
   {
     "id": "locating-transfer-losses-within-the-output-coordinates",
@@ -137,9 +133,7 @@
     "statement": "At matched cost, the source-CDF gate beat the six-static envelope by 0.01217 nDCG on ArguAna and trailed it by 0.00877 on NFCorpus. In a separate ArguAna run adding lexical alternatives, the gap against nine static actions was −0.00760 with an interval spanning zero.",
     "page": 57,
     "source": "Table S15 and Appendix F.10, pp. 57–59",
-    "group": "Allocation and access",
-    "groupZh": "分配与访问",
-    "groupHant": "分配與存取"
+    "group": "Allocation and access"
   },
   {
     "id": "online-allocation-on-a-larger-nfcorpus-population",

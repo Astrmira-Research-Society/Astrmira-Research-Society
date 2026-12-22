@@ -5,9 +5,7 @@
     "statement": "The projections of solution counts onto d specified tiles are exactly the computably enumerable additive submonoids of ℕᵈ. Binary output and injective rows suffice, with fixed arity for fixed d and a single varying word of the form uvᵉw.",
     "page": 1,
     "source": "Theorem 1",
-    "group": "Visible counts",
-    "groupZh": "可见的计数",
-    "groupHant": "可見的計數"
+    "group": "Visible counts"
   },
   {
     "id": "one-count-versus-two",
@@ -36,9 +34,7 @@
     "statement": "With n tiles, joint group rank r and full count dimension d, a nonsemilinear full count set is possible exactly when r ≥ 2 and 2 ≤ d ≤ min(n − 1, 2n − 2 − r).",
     "page": 1,
     "source": "Theorem 2",
-    "group": "Dimension and rank",
-    "groupZh": "维数与秩",
-    "groupHant": "維數與秩"
+    "group": "Dimension and rank"
   },
   {
     "id": "a-dimension-inequality-from-two-parsings",
@@ -60,9 +56,7 @@
     "statement": "Semilinearity is Σ⁰₂-complete for the full count set and Σ⁰₃-complete for the projection onto two specified counts.",
     "page": 5,
     "source": "Theorem 3",
-    "group": "Recognition",
-    "groupZh": "识别复杂度",
-    "groupHant": "識別複雜度"
+    "group": "Recognition"
   },
   {
     "id": "decidability-of-the-projected-set",

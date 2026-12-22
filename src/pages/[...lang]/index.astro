@@ -1,6 +1,6 @@
 ---
 import Site from '../../layouts/Site.astro';
-import { languagePaths, text, chinese, societyZh, url, type Language } from '../../data/site';
+import { languagePaths, text, societyName, url, type Language } from '../../data/site';
 import { homeSelection, featuredBook } from '../../data/research';
 import library from '../../i18n/library.json';
 import BookFeature from '../../components/BookFeature.astro';
@@ -10,16 +10,15 @@ export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
 const t = text(lang);
-const zh = chinese(lang);
+const name = societyName(lang);
 ---
 <Site lang={lang} section="home">
   <section class="front">
     <div class="mira" aria-hidden="true"><canvas width="1774" height="887"></canvas></div>
     <div class="wrap hero">
       <div class="intro">
-        <h1 dir="ltr">{zh ? societyZh : <>Astrmira<br/>Research Society</>}</h1>
-        {zh && <p class="subtitle" lang="en">Astrmira Research Society</p>}
-        <p class="welcome">{zh ? t.text.welcome.split(/(?<=。)|(?=在這裡|在这里)/).map((part,i) => part && <>{i>0 && <br/>}{part}</>) : t.text.welcome}</p>
+        <h1 dir="ltr">{name}</h1>
+        <p class="welcome">{t.text.welcome}</p>
         <Link href={url(lang,'about')}>{t.home.about}</Link>
       </div>
     </div>
@@ -27,7 +26,6 @@ const zh = chinese(lang);
   <section class="wrap split highlights">
     <div class="side">
       <h2>{t.home.selected}</h2>
-      {zh && <p class="side-en" lang="en">Selected research</p>}
       <Link href={url(lang,'research')}>{t.home.library}</Link>
     </div>
     <Works lang={lang} papers={homeSelection} />
@@ -35,7 +33,6 @@ const zh = chinese(lang);
   {featuredBook && <section class="wrap split highlights volume-selection">
     <div class="side">
       <h2>{library[lang].monograph}</h2>
-      {zh && <p class="side-en" lang="en">Research monographs</p>}
       <Link href={url(lang,'research')+'?form=monograph'}>{t.home.library}</Link>
     </div>
     <BookFeature lang={lang} paper={featuredBook}/>
@@ -43,10 +40,9 @@ const zh = chinese(lang);
   <section class="wrap split company">
     <div class="side">
       <h2>{t.home.members}</h2>
-      {zh && <p class="side-en" lang="en">Our members</p>}
     </div>
     <div class="invitation">
-      <p>{lang==='zh' ? t.text.membership.split(/(研究者加入。|任职于|能够)/).map((part,i) => i%2 ? <span class="phrase">{part}</span> : part) : t.text.membership}</p>
+      <p>{t.text.membership}</p>
       <div class="ways">
         <Link href={url(lang,'members')}>{t.home.directory}</Link>
         <Link href={url(lang,'join')}>{t.nav.join}</Link>

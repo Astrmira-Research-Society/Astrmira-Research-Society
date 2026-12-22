@@ -159,9 +159,6 @@
   .intro > * {
     animation: settle 0.58s var(--glide) backwards;
   }
-  .intro .subtitle {
-    animation-delay: 55ms;
-  }
   .intro .welcome {
     animation-delay: 95ms;
   }

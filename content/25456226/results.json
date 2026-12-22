@@ -5,9 +5,7 @@
     "statement": "For a regular restriction of the inputs, equality is regular exactly when the unmatched output has bounded length at cuts on accepted words. The restriction to such live cuts matters.",
     "page": 2,
     "source": "Opening comparison and §1",
-    "group": "Live remainders",
-    "groupZh": "可完成比较的余词",
-    "groupHant": "可完成比較的餘詞"
+    "group": "Live remainders"
   },
   {
     "id": "context-freeness-by-a-period-bound",
@@ -43,9 +41,7 @@
     "statement": "A period cover allows deterministic one-counter recognition. Finite control stores the template, the short cases and a residue of the absolute balance, while the counter stores its quotient.",
     "page": 4,
     "source": "§1, deterministic counter construction",
-    "group": "Counter recognition",
-    "groupZh": "计数器识别",
-    "groupHant": "計數器識別"
+    "group": "Counter recognition"
   },
   {
     "id": "an-effective-bound-for-sublanguages",
@@ -67,9 +63,7 @@
     "statement": "If one row is injective and simultaneous repetition of several fixed blocks always gives a match for every positive exponent, each repeated block has zero length balance.",
     "page": 6,
     "source": "Lemma 1",
-    "group": "Injective rows",
-    "groupZh": "单射行与多重文法",
-    "groupHant": "單射與多重文法"
+    "group": "Injective rows"
   },
   {
     "id": "multiple-context-free-grammars-collapse-to-a-lag-bound",
@@ -84,9 +78,7 @@
     "statement": "For an unrestricted regular equality language of maximum live lag B, every syntactic monoid element satisfies x^(2B+1) = x^(2B+2). In particular the language is star-free.",
     "page": 7,
     "source": "Theorem 3",
-    "group": "Syntactic monoids",
-    "groupZh": "句法幺半群的指数",
-    "groupHant": "句法幺半群的指數"
+    "group": "Syntactic monoids"
   },
   {
     "id": "three-indices-attain-every-exponent",

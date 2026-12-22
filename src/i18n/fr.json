@@ -84,13 +84,5 @@
     "invitation": "Astrmira accueille les chercheurs de toutes disciplines et de tous horizons.",
     "body": "Pour nous rejoindre, écrivez-nous quelques mots sur vos intérêts, vos travaux en cours ou une question que vous aimeriez soumettre à vos collègues. Vous pouvez joindre un lien vers votre page personnelle ou des travaux que vous souhaitez partager.",
     "reply": "Nous lisons chaque message avec attention et vous répondons par courriel."
-  },
-  "titles": {
-    "25156159": "Susceptibilité et bornes optimales sur les zéros de Lee–Yang",
-    "25162256": "Écarts d’intégralité des graphes navigables euclidiens",
-    "25203245": "Rang minimal dans les semi-groupes irréductibles de matrices",
-    "25203293": "Décision à fenêtre finie dans les modèles de Markov cachés",
-    "25203347": "Combien de variables changent de signe si le temps s’inverse ?",
-    "25203424": "Compter les vitesses cachées à partir d’une trajectoire"
   }
 }

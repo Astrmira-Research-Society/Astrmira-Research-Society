@@ -3,7 +3,7 @@ import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
 import Icon from '../../../components/Icon.astro';
 import Bookplate from '../../../components/Bookplate.astro';
-import { chinese, languagePaths, text, url, profileText, type Language } from '../../../data/site';
+import { languagePaths, text, url, profileText, type Language } from '../../../data/site';
 import { members } from '../../../data/members';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
@@ -13,10 +13,7 @@ const t = text(lang);
 <Site lang={lang} section="members" description={t.home.directory+' · '+t.members.note}>
   <div class="inside wrap members">
     <header class="page-title">
-      <div>
-        <h1>{t.nav.members}</h1>
-        {chinese(lang) && <div class="side-en" lang="en">Members</div>}
-      </div>
+      <h1>{t.nav.members}</h1>
       <Link href={url(lang,'join')}>{t.nav.join}</Link>
     </header>
     <ul aria-label={t.home.directory}>
@@ -44,7 +41,6 @@ const t = text(lang);
     gap: 1rem;
     padding-bottom: clamp(34px,4vw,68px);
   }
-  .page-title > div { margin: 0; }
   ul { border-bottom: 1px solid var(--hair); }
   li { border-top: 1px solid var(--hair); }
   .person-row {

@@ -5,9 +5,7 @@
     "statement": "In a three-state binary source with strictly positive rational label matrices, two rational priors have trace distance approximately 0.02941619. The first occurrence time of one retains the full distance. Its exact value is the sum of |aₙ|/10ⁿ divided by 75, where a₀ = 1, a₁ = −11 and aₙ₊₂ = −aₙ₊₁ − 2aₙ.",
     "page": 2,
     "source": "Theorem 1",
-    "group": "Minimal state counts",
-    "groupZh": "最少状态数",
-    "groupHant": "最少狀態數"
+    "group": "Minimal state counts"
   },
   {
     "id": "an-effective-reset-dichotomy-through-three-states",
@@ -29,9 +27,7 @@
     "statement": "One thirteen-state binary edge-labelled Markov chain has strictly positive rational matrices and priors whose trace laws average to an i.i.d. fair coin process but have Liouville total variation distance. An open event attains the distance and no ω-regular event does.",
     "page": 4,
     "source": "Theorem 4",
-    "group": "Liouville distances",
-    "groupZh": "刘维尔距离",
-    "groupHant": "劉維爾距離"
+    "group": "Liouville distances"
   },
   {
     "id": "separating-a-rational-resolvent-from-a-sparse-series",
@@ -53,9 +49,7 @@
     "statement": "With the binary chain and uniform reference fixed, distances and right derivatives at distinct real algebraic parameters in [1,101/100] are jointly algebraically independent over the algebraic numbers. At rational parameters every one of these values is Liouville.",
     "page": 7,
     "source": "Theorem 5",
-    "group": "Varying the prior",
-    "groupZh": "先验变化",
-    "groupHant": "先驗變化"
+    "group": "Varying the prior"
   },
   {
     "id": "strict-convexity-with-a-dense-set-of-corners",
@@ -70,9 +64,7 @@
     "statement": "Rationality, algebraicity, attainment at finite depth and attainment by an ω-regular test are each Σ⁰₂-complete. Hardness already holds for fixed strictly positive binary label matrices, a uniform reference and a variable positive rational prior.",
     "page": 9,
     "source": "Theorem 6",
-    "group": "Decision problems",
-    "groupZh": "判定问题",
-    "groupHant": "判定問題"
+    "group": "Decision problems"
   },
   {
     "id": "exact-equality-despite-a-rationality-promise",

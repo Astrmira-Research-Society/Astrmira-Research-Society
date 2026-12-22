@@ -5,9 +5,7 @@
     "statement": "For an injective free-group endomorphism one can compute the fixed subgroup and a finite list of regular fixed-end orbits. Together with the subgroup limit set they describe all fixed ends.",
     "page": 1,
     "source": "Theorem 1",
-    "group": "One injection",
-    "groupZh": "单个单射的不动端",
-    "groupHant": "單個單射的不動端"
+    "group": "One injection"
   },
   {
     "id": "attraction-and-repulsion",
@@ -36,9 +34,7 @@
     "statement": "For two injective endomorphisms of a fixed free group, nonemptiness of the boundary equalizer and existence of a regular point are Π⁰₁-complete, even with the empty basis supplied for the ordinary equalizer and at most one common end.",
     "page": 1,
     "source": "Theorem 2",
-    "group": "Two embeddings",
-    "groupZh": "两个嵌入的判定障碍",
-    "groupHant": "兩個嵌入的判定障礙"
+    "group": "Two embeddings"
   },
   {
     "id": "one-varying-positive-codeword",
@@ -53,9 +49,7 @@
     "statement": "The procedure recovers exceptional orbits of isolated ends lying in every iterated image boundary but outside the limit set of the stable subgroup.",
     "page": 10,
     "source": "§5, pp. 10–11",
-    "group": "Surviving ends",
-    "groupZh": "拉回中的孤立端",
-    "groupHant": "拉回中的孤立端"
+    "group": "Surviving ends"
   },
   {
     "id": "computing-the-boundary-equalizer-in-rank-two",
@@ -63,9 +57,7 @@
     "statement": "For a rank-two source one can compute a basis of the ordinary equalizer and representatives of the regular boundary orbits by following the pullbacks of ends.",
     "page": 2,
     "source": "Theorem 3 and §6",
-    "group": "Rank two",
-    "groupZh": "秩二的算法与锐界",
-    "groupHant": "秩二的演算法與銳界"
+    "group": "Rank two"
   },
   {
     "id": "four-regular-orbits-are-optimal",

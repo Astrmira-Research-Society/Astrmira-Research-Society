@@ -1,9 +1,8 @@
 ---
-import { chinese, type Language } from '../data/site';
-interface Props { lang: Language; heading: string; english: string }
-const { lang, heading, english } = Astro.props;
+interface Props { heading: string }
+const { heading } = Astro.props;
 ---
 <div class="page-title split">
-  <div><h1>{heading}</h1>{chinese(lang) && <div class="side-en" lang="en">{english}</div>}</div>
+  <h1>{heading}</h1>
   <p><slot /></p>
 </div>

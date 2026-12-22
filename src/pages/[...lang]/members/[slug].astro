@@ -4,7 +4,7 @@ import Bookplate from '../../../components/Bookplate.astro';
 import Works from '../../../components/Works.astro';
 import ResearchFilter from '../../../components/ResearchFilter.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, profileText, text, pick, url, paperTitle, dateLabel, type Language } from '../../../data/site';
+import { languagePaths, profileText, text, url, dateLabel, type Language } from '../../../data/site';
 import { members, type Member } from '../../../data/members';
 import { worksOf, fields, selectPapers } from '../../../data/research';
 export function getStaticPaths() {
@@ -57,17 +57,17 @@ const schema = {
     {papers.length>0 && <section class="split profile-research" id="works">
       <div class="side">
         <h2>{t.members.works}</h2>
-        <Link href={url(lang,'research')+'?view=list&author='+encodeURIComponent(m.name[1])}>{t.home.library}</Link>
+        <Link href={url(lang,'research')+'?view=list&author='+encodeURIComponent(m.name)}>{t.home.library}</Link>
       </div>
       <div class="library bibliography">
         <ResearchFilter lang={lang} categories={categories} label={t.library.search}/>
         {years.map(year=><section class="year">
           <h3>{year}</h3>
           <ul>{papers.filter(p=>p.date.startsWith(year)).map(p=>
-            <li data-field={p.field} data-source={p.original+' '+p.doi}>
+            <li data-field={p.field} data-source={p.doi}>
               <a class="work" href={url(lang,'research/'+p.id)}>
                 <div>
-                  <span class="work-title" dir="auto">{paperTitle(lang,p)}</span>
+                  <span class="work-title" lang="en" dir="ltr">{p.original}</span>
                   <span class="authors-list" dir="ltr">{p.authors.map(a=>a.name).join(', ')}</span>
                 </div>
                 <time datetime={p.date}>{dateLabel(lang,p.date)}</time>
@@ -80,8 +80,8 @@ const schema = {
     {m.projects?.length ? <section class="split profile-research">
       <div class="side"><h2>{t.members.projects}</h2></div>
       <div>{m.projects.map(project=><section class="project">
-        <h3>{project.href ? <Link type="out" href={project.href}>{pick(lang,project.title)}</Link> : pick(lang,project.title)}</h3>
-        <p>{pick(lang,project.text)}</p>
+        <h3>{project.href ? <Link type="out" href={project.href}>{project.title}</Link> : project.title}</h3>
+        <p>{project.text}</p>
       </section>)}</div>
     </section> : null}
   </article>

@@ -78,14 +78,6 @@
   letter-spacing: 0.065em;
   line-height: 1.32;
 }
-.sky-original {
-  display: block;
-  font: italic 400 clamp(20px, 2.2cqw, 30px)/1.26 var(--serif);
-  color: var(--secondary);
-  margin-top: 10px;
-  text-wrap: pretty;
-  letter-spacing: -0.012em;
-}
 .sky-count {
   color: var(--secondary);
   gap: 12px;
@@ -223,9 +215,6 @@
 }
 .sky:is([data-depth='2'], [data-depth='3']) .sky-tail {
   width: 18px;
-}
-.sky:is([data-depth='2'], [data-depth='3']) .sky-original {
-  font-size: clamp(17px, 1.72cqw, 23px);
 }
 .sky[data-depth='3'] .sky-heading h1 {
   font-size: clamp(23px, 2.47cqw, 34px);
@@ -422,7 +411,7 @@
 [dir='rtl'] :is(.sky-tail, .sky-pager, .sky-back, .sky-actions a, .sky-visit) .icon {
   scale: -1 1;
 }
-[dir='rtl'] :is(.sky-original, .sky-authors) {
+[dir='rtl'] .sky-authors {
   text-align: right;
 }
 @container sky (min-width:701px) {
@@ -484,22 +473,12 @@
     font-size: clamp(30px, 7.2cqw, 38px);
     display: inline;
   }
-  .sky-original {
-    display: inline;
-    margin-inline-start: 14px;
-    font-size: clamp(17px, 4.3cqw, 22px);
-  }
   .sky-count {
     margin-top: 10px;
     font-size: 12px;
   }
   .sky-back {
     font-size: 14px;
-  }
-  .sky:is([data-depth='2'], [data-depth='3']) .sky-original {
-    display: block;
-    margin: 6px 0 0;
-    font-size: 17px;
   }
   .sky:is([data-depth='2'], [data-depth='3']) .sky-heading h1 {
     display: block;

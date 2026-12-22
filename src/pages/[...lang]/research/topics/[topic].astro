@@ -4,15 +4,13 @@ import Works from '../../../../components/Works.astro';
 import PaperFigure from '../../../../components/PaperFigure.astro';
 import Link from '../../../../components/Link.astro';
 import words from '../../../../i18n/reader.json';
-import {introductions} from '../../../../data/introductions';
-import {topicLanguage} from '../../../../data/indexing';
 import {languagePaths,url, type Language,text} from '../../../../data/site';
 import {papers,topics,categories,type Topic} from '../../../../data/research';
 export function getStaticPaths(){
  return languagePaths().flatMap(({params,props})=>categories.map(topic=>({params:{...params,topic},props:{...props,topic}})));
 }
 interface Props {lang:Language;topic:Topic}
-const {lang,topic}=Astro.props,u=words[lang],edition=topicLanguage(lang),title=topics[topic][edition==='zh'?1:2];
+const {lang,topic}=Astro.props,u=words[lang],{title,introduction}=topics[topic];
 const group=papers.filter(p=>p.topic===topic);
 const bylines=Array.from(new Set(group.flatMap(p=>p.authors.map(a=>a.name))));
 ---
@@ -21,7 +19,7 @@ const bylines=Array.from(new Set(group.flatMap(p=>p.authors.map(a=>a.name))));
     <Link type="return" href={url(lang,'research/topics')+'#'+topic}>{u.map}</Link>
     <div class="split detail-body">
       <aside><div class="detail-plate"><PaperFigure figure={group[0].figure} /></div></aside>
-      <div class="prose" lang={edition}><h1 dir="auto">{title}</h1><p class="authors" dir="ltr">{bylines.join(' · ')}</p><p dir="auto">{introductions[topic][edition==='zh'?0:1]}</p></div>
+      <div class="prose" lang="en" dir="ltr"><h1 dir="auto">{title}</h1><p class="authors" dir="ltr">{bylines.join(' · ')}</p><p dir="auto">{introduction}</p></div>
     </div>
     <section class="split profile-research"><div class="side"><h2>{text(lang).members.works}</h2><Link href={url(lang,'research')+'?topic='+topic}>{u.shelf}</Link></div><Works lang={lang} papers={group}/></section>
   </article>

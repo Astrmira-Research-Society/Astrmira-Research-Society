@@ -5,9 +5,7 @@
     "statement": "One fixed binary Post table has no nonempty solution, a prefix-code top row, a suffix-code bottom row and a unique infinite comparison path without branching. A fixed regular inductive invariant proves safety, yet deciding whether a given word occurs as the bottom excess is c.e.-complete.",
     "page": 2,
     "source": "Theorem 1",
-    "group": "Safety and reachability",
-    "groupZh": "安全性与可达性",
-    "groupHant": "安全性與可達性"
+    "group": "Safety and reachability"
   },
   {
     "id": "a-delimiter-invariant-on-a-reversible-queue",
@@ -50,9 +48,7 @@
     "statement": "A chain of k regular interpolants exists exactly when some finite regular coloring prevents a path to equality using at most k jumps between states of the same color. Regular induction requires one coloring that works for every finite jump budget.",
     "page": 13,
     "source": "§5.1, coloring criterion",
-    "group": "Proof hierarchies",
-    "groupZh": "证明的层级",
-    "groupHant": "證明的層級"
+    "group": "Proof hierarchies"
   },
   {
     "id": "induction-and-fixed-depth-separation-have-different-degrees",
@@ -95,9 +91,7 @@
     "statement": "Given regular forward and backward enclosures containing equality whose intersection has linear cumulative growth, positive equality is decidable for nonerasing tables. Reachability and returnability inside this intersection are effectively regular, and every negative instance admits a regular inductive proof on the original residuals.",
     "page": 21,
     "source": "Theorem 5 and §§7.2–7.3",
-    "group": "Regular enclosures",
-    "groupZh": "正则包络",
-    "groupHant": "正則包絡"
+    "group": "Regular enclosures"
   },
   {
     "id": "criteria-using-independent-common-outputs",
@@ -119,9 +113,7 @@
     "statement": "For a family of unsolvable three-pair binary tables of written length N with no infinite path, the minimum NFA size b for the exact signed reachable set satisfies log₂ b = Θ((log₂ N)²). A polynomial-size DFA suffices for an inductive safety proof.",
     "page": 24,
     "source": "Theorem 6",
-    "group": "Finite comparison trees",
-    "groupZh": "有限比较树",
-    "groupHant": "有限比較樹"
+    "group": "Finite comparison trees"
   },
   {
     "id": "a-finite-queue-that-forces-large-exact-automata",

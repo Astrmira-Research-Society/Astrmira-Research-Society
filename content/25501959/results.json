@@ -5,9 +5,7 @@
     "statement": "For three nonerasing pairs with at least one injective row, impose fixed left and right guards and a bound on the discrepancy of a nonnegative integral output weight at every input prefix. When a letter of positive weight occurs in the table, regularity of the guarded solution language is decidable.",
     "page": 1,
     "source": "Theorem 1, pp. 1–2",
-    "group": "The regularity boundary",
-    "groupZh": "正则性分界",
-    "groupHant": "正則性分界"
+    "group": "The regularity boundary"
   },
   {
     "id": "a-necessary-marker-profile-for-nonregularity",
@@ -36,9 +34,7 @@
     "statement": "Every nonregular language in the class is rationally equivalent to Dyck walks printing their height after every step. A deterministic finite-state extraction on a selected part of the comparison recovers the tagged walks, and a reverse rational transduction generates the original language.",
     "page": 10,
     "source": "§4, pp. 10–11",
-    "group": "Height and physical delay",
-    "groupZh": "高度与实际延迟",
-    "groupHant": "高度與實際延遲"
+    "group": "Height and physical delay"
   },
   {
     "id": "a-nonsemilinear-length-set-rules-out-context-freeness",
@@ -60,9 +56,7 @@
     "statement": "Fix any nonregular comparison in the class. Given a deterministic finite automaton, testing whether it accepts a solution is PSPACE-complete. The reduction encodes residue tests in the height tags and transfers them by deterministic extraction.",
     "page": 11,
     "source": "§5, pp. 11–12",
-    "group": "Finite filters",
-    "groupZh": "有限筛选",
-    "groupHant": "有限篩選"
+    "group": "Finite filters"
   },
   {
     "id": "local-avoidance-stays-in-nondeterministic-logarithmic-space",

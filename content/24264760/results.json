@@ -5,9 +5,7 @@
     "statement": "Maximising the nominal score gives regret at most twice optimal for every admissible family. With forbidden cells the nominal solution can be found in cubic time and quadratic space.",
     "page": 8,
     "source": "Proposition 2.1",
-    "group": "Regret certificates",
-    "groupZh": "遗憾证书",
-    "groupHant": "遺憾憑證"
+    "group": "Regret certificates"
   },
   {
     "id": "an-output-optimal-regret-map",
@@ -50,9 +48,7 @@
     "statement": "With zero uncertainty the minimax regret value vanishes, yet returning an optimizing rectangle solves maximum-weight subarray on the same grid with only O(n²) extra work. This reduction distinguishes the optimizer from the scalar value.",
     "page": 16,
     "source": "Proposition 3.4",
-    "group": "Time and storage",
-    "groupZh": "时间与存储",
-    "groupHant": "時間與儲存"
+    "group": "Time and storage"
   },
   {
     "id": "one-uncertain-face-carries-a-value-reduction",
@@ -109,9 +105,7 @@
     "statement": "Conservation fixing cell divergences fixes all rectangle scores. The transient counterexample later in the chapter shows why that conclusion needs the balance hypothesis.",
     "page": 27,
     "source": "Theorem 6.2",
-    "group": "Coupled uncertainty",
-    "groupZh": "耦合不确定性",
-    "groupHant": "耦合不確定性"
+    "group": "Coupled uncertainty"
   },
   {
     "id": "the-quotient-of-score-equivalent-flux-fields",

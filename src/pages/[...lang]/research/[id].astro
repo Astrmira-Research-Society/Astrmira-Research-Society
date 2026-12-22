@@ -17,7 +17,7 @@ import Icon from '../../../components/Icon.astro';
 import '../../../styles/study.css';
 import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
-import { languagePaths, dateLabel, url, text, paperTitle, type Language } from '../../../data/site';
+import { languagePaths, dateLabel, url, text, type Language } from '../../../data/site';
 import { papers, type Paper, doiLink } from '../../../data/research';
 import { members } from '../../../data/members';
 export function getStaticPaths(){
@@ -35,9 +35,9 @@ interface Props { lang: Language; paper: Paper }
 const { lang, paper:p } = Astro.props;
 const t = text(lang);
 const next = papers[(papers.findIndex(item => item.id === p.id)+1)%papers.length];
-const title = paperTitle(lang,p);
+const title = p.original;
 const u=ui[lang];
-const base=paperPath(p),topic=topics[p.topic][lang==='zh'?1:2];
+const base=paperPath(p),topic=topics[p.topic].title;
 const ride=related(p);
 const cites=citations(p);
 const book=volumeOf(p), l=library[lang];
@@ -53,11 +53,10 @@ const book=volumeOf(p), l=library[lang];
         </div>}
         <div class="legend">{t.fields[p.field]} · <a href={url(lang,'research')+'?form='+p.form}>{l[p.form]}</a></div>
         <div class="date">{p.venue || t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
-        <a class="topic-ref" href={url(lang,'research/topics/'+p.topic)}>{topic}<Icon name="arrow"/></a>
+        <a class="topic-ref" lang="en" dir="ltr" href={url(lang,'research/topics/'+p.topic)}>{topic}<Icon name="arrow"/></a>
       </aside>
       <div class="prose">
-        <h1 dir="auto">{title}</h1>
-        {title!==p.original && <p lang="en" class="original" dir="ltr">{p.original}</p>}
+        <h1 lang="en" dir="ltr">{title}</h1>
         <p class="authors" dir="ltr">{p.authors.map((a,i)=>{
           const member = members.find(m => m.slug === a.member);
           return <>{i>0?', ':''}{member
@@ -70,7 +69,7 @@ const book=volumeOf(p), l=library[lang];
           {!book && p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
           {resultsOf(p).length > 0 && <a href="#contributions">{u.results}</a>}
           <a href="#cite">{u.cite}</a>
-          {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · {lang==='zh'?'时间反演演示':'Time reversal'}</a>}
+          {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · <span lang="en">Time reversal</span></a>}
           <a href={doiLink(p)} dir="ltr" class="doi">{p.doi}</a>
         </div>
         {book && <BookContents paper={p} lang={lang}/>}
@@ -104,9 +103,9 @@ const book=volumeOf(p), l=library[lang];
         </details>}
       </div>
     </div>
-    {ride.length>0&&<section class="split profile-research"><div class="side"><h2>{u.related}</h2><Link href={url(lang,'research/topics/'+p.topic)}>{topic}</Link></div><Works papers={ride.slice(0,4)} lang={lang}/></section>}
+    {ride.length>0&&<section class="split profile-research"><div class="side"><h2>{u.related}</h2><Link href={url(lang,'research/topics/'+p.topic)}><bdi lang="en">{topic}</bdi></Link></div><Works papers={ride.slice(0,4)} lang={lang}/></section>}
     {next.id!==p.id&&<div class="split next">
-      <p>{t.paper.next}</p><Link href={url(lang,'research/'+next.id)}><span>{paperTitle(lang,next)}</span></Link>
+      <p>{t.paper.next}</p><Link href={url(lang,'research/'+next.id)}><span lang="en" dir="ltr">{next.original}</span></Link>
     </div>}
   </article>
 </Site>
