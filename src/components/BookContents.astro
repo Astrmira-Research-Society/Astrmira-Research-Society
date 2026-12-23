@@ -1,5 +1,5 @@
 ---
-import { chaptersOf, chapterCitation, volumeOf, editionPath } from '../data/monographs';
+import { chaptersOf, chapterCitation, volumeOf, editionsOf, editionPath, structure } from '../data/monographs';
 import { resultsOf } from '../data/results';
 import type { Paper } from '../data/research';
 import type { Language } from '../data/site';
@@ -15,29 +15,31 @@ const { paper, lang } = Astro.props,
 const l = labels[lang],
   u = ui[lang];
 const parts = book.outline.filter((d) => d.key.startsWith('part-'));
-const editions = ['main', 'expanded'] as const;
+const editions = editionsOf(book);
+const front = book.outline.slice(0, book.outline.indexOf(parts[0])).filter(d => d.key !== 'cover');
+const back = book.outline.slice(book.outline.indexOf(parts.at(-1)!)+1)
+  .filter(d=>!/^(chapter-|appendix-|open-questions$)/.test(d.key));
 const main = chaptersOf(book, 'main');
 const href = (ed: (typeof editions)[number], key: string) =>
   editionPath(paper, ed) + '?lang=' + lang + '#' + key;
 ---
 <section id="contents" class="contents" data-work={paper.id} data-copied={u.copied}>
-  <header><h2>{u.contents}</h2><span>{l.structure}</span></header>
-  <div class="editions" role="group" aria-label={u.contents}>
-    {editions.map(ed=><button data-ed={ed} aria-pressed={ed==='main'}>{l[ed]} <bdi>{book[ed]} {l.pages}</bdi></button>)}
-  </div>
+  <header><h2>{u.contents}</h2><span>{structure(book,l.structure)}</span></header>
+  {editions.length>1 && <div class="editions" role="group" aria-label={u.contents}>
+    {editions.map(ed=><button data-ed={ed} aria-pressed={ed==='main'}>{l[ed]} <bdi>{book[ed]+' '+l.pages}</bdi></button>)}
+  </div>}
   {editions.map(ed=>{
     const chapters=chaptersOf(book,ed);
     return <div class="index" data-index={ed} hidden={ed!=='main'}>
       <div class="preface">
         <a class="resume" hidden>{u.resume} <span></span> <Icon name="arrow"/></a>
-        <a href={href(ed,'results')} lang="en">What Has Been Resolved?</a>
-        <a href={href(ed,'introduction')} lang="en">What is being selected?</a>
+        {front.map(d=><a href={href(ed,d.key)} lang="en">{d.title}</a>)}
         <a href={editionPath(paper,ed)+'paper.pdf'}>PDF <Icon name="diagonal"/></a>
       </div>
       {parts.map((part,i)=><details open={i===0} class="part" dir="ltr">
         <summary lang="en"><em>{part.key==='part-A'?'A–D':part.key.slice(5)}</em><span>{part.title}</span><Icon name="chevron"/></summary>
         {chapters.map((c,j)=>{
-          if(c.page<part[ed] || c.page>=(parts[i+1]?.[ed]??Infinity))return null;
+          if(c.page<part[ed]! || c.page>=(parts[i+1]?.[ed]??Infinity))return null;
           const notes=resultsOf(paper).filter(r=>r.page>=main[j].page && r.page<=main[j].last);
           return <div class="entry" data-chapter={c.key}>
             <a href={href(ed,c.key)} lang="en" class="chapter"><em>{c.number}</em><span>{c.title}</span><small>{c.page}–{c.last}</small></a>
@@ -53,7 +55,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
         <summary><em>✧</em><span>{l.questions}</span><Icon name="chevron"/></summary>
         {book.questions.map(q=><a class="question" dir="ltr" lang="en" href={href(ed,q.key)}><strong>{q.title}</strong>{q.question}<Icon name="arrow"/></a>)}
       </details>
-      <a class="references-link" href={href(ed,'references')}>{u.references}<Icon name="arrow"/></a>
+      {back.map(d=><a class="references-link" href={href(ed,d.key)}>{d.key==='references'?u.references:d.title}<Icon name="arrow"/></a>)}
     </div>
   })}
 </section>
@@ -245,7 +247,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
     }
     switches.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.ed === edition)));
   }
-  if (new URLSearchParams(location.search).get('edition') === 'expanded') choose('expanded');
+  if (switches.length && new URLSearchParams(location.search).get('edition') === 'expanded') choose('expanded');
   switches.forEach(
     (b) =>
       (b.onclick = () => {

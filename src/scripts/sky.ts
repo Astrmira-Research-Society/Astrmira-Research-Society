@@ -1,4 +1,5 @@
 import { createScene } from './sky/scene';
+import { linksPerPage } from './sky/relations';
 import { clamp, glyph, type Band } from './sky/forms';
 
 type Entry = { item: View; kind?: string; direction?: Band['direction'] };
@@ -99,12 +100,12 @@ for (const paper of papers.values()) {
     direction: kinds.includes('cites') === kinds.includes('citedBy') ? 0 : kinds.includes('cites') ? -1 : 1,
   }));
 }
-const rowsPerPage = [7, 7, 4, 3];
+const rowsPerPage = [7, 7, 4, linksPerPage];
 const number = (n: number) => String(n).padStart(2, '0');
 const scene = createScene(drawing, papers.size, open, (index) => {
   for (const link of list.querySelectorAll<HTMLElement>('[data-index]'))
     link.classList.toggle('hit', Number(link.dataset.index) === index);
-});
+}, () => page);
 let current: View;
 let page = 0;
 function element(tag: string, cls = '', text = '') {
@@ -330,6 +331,7 @@ for (const button of pager.querySelectorAll('button')) {
     history.replaceState({ ...history.state, skyPage: page }, '');
     scene.clear();
     renderList();
+    scene.refreshLinks();
     reveal(list, Number(button.dataset.turn) * 6);
   };
 }

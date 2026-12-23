@@ -35,6 +35,7 @@ export function createScene(
   total: number,
   open: (index: number) => void,
   mark: (index: number) => void,
+  page: () => number,
 ) {
   const space = stage.querySelector<HTMLElement>('.sky-space')!;
   const overlay = space.querySelector<HTMLCanvasElement>('.sky-annotation')!;
@@ -401,6 +402,7 @@ export function createScene(
         frame,
         mesh,
         points,
+        page(),
         phase,
         smooth(clamp((progress - 0.68) / 0.32)),
         focused,
@@ -630,6 +632,13 @@ export function createScene(
     change,
     highlight,
     clear,
+    refreshLinks() {
+      if (!plate) return;
+      trails = [];
+      focused = -1;
+      strength = 0;
+      request();
+    },
     theme(night: boolean) {
       frame.night = night;
       if (mesh && visible) paint();

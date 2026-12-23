@@ -1,15 +1,15 @@
 import type { Paper } from './research';
 
 export type Edition = 'main' | 'expanded';
-export interface Division {
+interface Pagination {
+  main: number;
+  expanded?: number;
+}
+export interface Division extends Pagination {
   key: string;
   title: string;
-  main: number;
-  expanded: number;
 }
-export interface Volume {
-  main: number;
-  expanded: number;
+export interface Volume extends Pagination {
   outline: Division[];
   questions: (Division & { question: string; at: number })[];
 }
@@ -28,12 +28,29 @@ export function volumeOf(p: Paper): Volume | undefined {
 export const editionPath = (p: Paper, edition: Edition) =>
   '/papers/' + p.id + '/' + (edition === 'expanded' ? 'expanded/' : '');
 
+export function editionsOf(book?: Volume): Edition[] {
+  return book?.expanded ? ['main', 'expanded'] : ['main'];
+}
+
+export function structure(book: Volume, pattern: string) {
+  const parts = book.outline.filter(d => d.key.startsWith('part-') && d.key !== 'part-A').length;
+  const chapters = book.outline.filter(d => d.key.startsWith('chapter-')).length;
+  const appendices = book.outline.filter(d => d.key.startsWith('appendix-')).length;
+  return pattern.split(' · ').filter(part => appendices || !part.includes('{appendices}')).join(' · ')
+    .replace('{parts}', String(parts))
+    .replace('{chapters}', String(chapters))
+    .replace('{appendices}', String(appendices));
+}
+
 export function chaptersOf(book: Volume, edition: Edition) {
   return book.outline.flatMap((part, i) => {
     if (!/^(chapter|appendix)-/.test(part.key)) return [];
-    const last = (book.outline[i + 1]?.[edition] ?? book[edition] + 1) - 1;
+    const page = part[edition];
+    const next = book.outline[i + 1];
+    const last = next ? next[edition] : book[edition];
+    if (!page || !last) throw new Error('Missing '+edition+' pagination for '+part.key);
     const number = part.key.split('-')[1];
-    return [{ ...part, number, page: part[edition], last }];
+    return [{ ...part, number, page, last: next ? last - 1 : last }];
   });
 }
 
@@ -54,8 +71,7 @@ export function chapterCitation(p: Paper, chapter: ReturnType<typeof chaptersOf>
     '.” In ' +
     p.original +
     ' (' +
-    edition +
-    ' edition' +
+    (volumeOf(p)?.expanded ? edition + ' edition' : p.venue || 'Book') +
     (version ? ', v' + version : '') +
     ', PDF pp. ' +
     chapter.page +

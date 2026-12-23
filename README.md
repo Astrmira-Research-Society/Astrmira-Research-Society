@@ -53,7 +53,9 @@ The reader and localized overviews render these notes after the abstract. The [r
 
 The optional editorial `form` describes how the work is organized, independently of subject and publication status. An article (the default) addresses a central question. A `study` links several results and uses the group headings in its results index for navigation inside the cover. A `monograph` has a book-length structure. The library accepts `?form=article`, `?form=study` or `?form=monograph` together with the usual subject filters.
 
-The [geometry volume](content/25242533/volume.json) has two editions of the same deposit. The primary PDF and URL stay in place. The expanded PDF lives at `expanded/paper.pdf` with a separate `expanded.json` transcript. Both tables of contents use the same ordered headings with physical PDF pages and fractional vertical offsets. Stable chapter links, citations, the chapter Markdown files and `chapters.json` use these coordinates. The editorial evidence links use the main edition. Reading progress and notes are local to each edition.
+Each monograph uses `volume.json` for the parts, chapters, front and back matter and open questions. The [Post correspondence volume](content/25578116/volume.json) has one PDF. Its stable chapter links, citations, chapter Markdown files and `chapters.json` use physical PDF page numbers. Section links use the keys and vertical offsets in `pages.json`. A repository record released as a book uses `type: "book"` for citation exports, independently of its editorial form.
+
+The [geometry volume](content/25242533/volume.json) has two editions of the same deposit. The expanded PDF lives at `expanded/paper.pdf` with a separate `expanded.json` transcript. Both tables of contents use the same ordered headings. The editorial evidence links use the main edition. Reading progress and notes are local to each edition.
 
 The static reader uses these files for each work with a local edition.
 

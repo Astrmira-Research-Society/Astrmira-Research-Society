@@ -71,7 +71,7 @@ const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.re
                     <li>
                       <a class="sky-work" data-work={p.id} href={url(lang,'research/'+p.id)}
                         data-pages={p.pages} data-doi={p.doi} data-figure={p.figure}
-                        data-read={p.pages?paperPath(p):p.sourceUrl} data-source={p.pages?undefined:p.source}
+                        data-read={p.pages?paperPath(p):p.sourceUrl} data-source={!p.pages?p.source:p.form==='monograph'?library[lang].readBook:undefined}
                         data-by={p.authors.map(a=>a.name).join(' · ')} data-date={dateLabel(lang,p.date)}
                         data-cites={[...links.cites].join(' ')||undefined}
                         data-cited-by={[...links.citedBy].join(' ')||undefined}

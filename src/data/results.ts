@@ -1,5 +1,6 @@
 import { origin, workPath } from './bibliography';
 import type { Paper } from './research';
+import { volumeOf } from './monographs';
 
 interface Result {
   id: string;
@@ -44,6 +45,8 @@ export function resultMarkdown(p: Paper) {
   const rows = resultIndex(p);
   if (!rows.length) return '';
   const lines = ['## Results & Contributions', '*Editorial index by Astrmira Research Society*'];
+  const notes = volumeOf(p)?.outline.find(d => d.key === 'proof-notes');
+  if (notes) lines.push('['+notes.title+']('+origin+workPath(p)+'#proof-notes)');
   let group: string | undefined;
   for (const r of rows) {
     if (r.group && r.group !== group) lines.push('### ' + r.group);

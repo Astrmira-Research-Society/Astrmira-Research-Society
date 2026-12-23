@@ -6,7 +6,7 @@ import CitationHead from '../../../components/CitationHead.astro';
 import Contributions from '../../../components/Contributions.astro';
 import BookContents from '../../../components/BookContents.astro';
 import BookCover from '../../../components/BookCover.astro';
-import { editionPath, volumeOf } from '../../../data/monographs';
+import { editionPath, editionsOf, volumeOf } from '../../../data/monographs';
 import library from '../../../i18n/library.json';
 import { resultsOf } from '../../../data/results';
 import ReadPaper from '../../../components/ReadPaper.astro';
@@ -64,7 +64,7 @@ const book=volumeOf(p), l=library[lang];
             : a.orcid ? <a href={'https://orcid.org/'+a.orcid}>{a.name}</a> : a.name}</>;
         })}</p>
         <div class="study-actions">
-          {book ? (['main','expanded'] as const).map(ed=><Link href={editionPath(p,ed)+'?lang='+lang}>{l[ed]} · {book[ed]} {l.pages}</Link>) : <ReadPaper lang={lang} paper={p} />}
+          {book ? editionsOf(book).map(ed=><Link href={editionPath(p,ed)+'?lang='+lang}>{(book.expanded ? l[ed] : l.readBook)+' · '+book[ed]+' '+l.pages}</Link>) : <ReadPaper lang={lang} paper={p} />}
           {book && <a href="#contents">{u.contents}</a>}
           {!book && p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
           {resultsOf(p).length > 0 && <a href="#contributions">{u.results}</a>}
@@ -85,7 +85,7 @@ const book=volumeOf(p), l=library[lang];
             <a href={base+'citation.json'} download>CSL-JSON</a>
             <a href={base+'metadata.json'}>JSON</a>
             {p.pages>0&&<a href={base+'paper.md'} download>Markdown</a>}
-            {book && <a href={base+'expanded/paper.md'} download>{l.expanded} · Markdown</a>}
+            {book?.expanded && <a href={base+'expanded/paper.md'} download>{l.expanded} · Markdown</a>}
           </div>
           <p dir="ltr">{cites.plain}</p>
         </section>

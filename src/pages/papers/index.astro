@@ -3,6 +3,7 @@ import Site from '../../layouts/Site.astro';
 import Link from '../../components/Link.astro';
 import { papers, doiLink, paperPath } from '../../data/research';
 import { origin, workPath } from '../../data/bibliography';
+import { volumeOf } from '../../data/monographs';
 
 const works = [...papers].sort((a, b) => b.date.localeCompare(a.date));
 const months = [...new Set(works.map(p => p.date.slice(0, 7)))];
@@ -19,7 +20,7 @@ const schema = {
 };
 ---
 <Site lang="en" localized={false} section="research" title="Bibliography" schema={schema}
-  description="Preprints by members and collaborators of Astrmira Research Society, listed by date with full texts, DOIs and citation downloads.">
+  description="Preprints and books by members and collaborators of Astrmira Research Society, listed by date with full texts, DOIs and citation downloads.">
   <article class="wrap inside detail bibliography">
     <Link type="return" href="/research/">Research Library</Link>
     <div class="split title">
@@ -48,7 +49,7 @@ const schema = {
                   <a href={paperPath(p)+'paper.md'}>Markdown</a>
                   {p.form==='monograph' && <>
                     <a href={'/en/research/'+p.id+'/#contents'}>Contents</a>
-                    <a href={paperPath(p)+'expanded/'}>Expanded edition</a>
+                    {volumeOf(p)?.expanded && <a href={paperPath(p)+'expanded/'}>Expanded edition</a>}
                   </>}
                 </> : <a href={p.sourceUrl}>{p.source}</a>}
                 <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>

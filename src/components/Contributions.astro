@@ -1,6 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { resultIndex } from '../data/results';
+import { volumeOf } from '../data/monographs';
 import type { Paper } from '../data/research';
 import type { Language } from '../data/site';
 import ui from '../i18n/reader.json';
@@ -8,6 +9,7 @@ import ui from '../i18n/reader.json';
 interface Props { paper: Paper; lang?: Language; reader?: boolean }
 const { paper, lang = 'en', reader = false } = Astro.props;
 const rows = resultIndex(paper);
+const proofNotes = volumeOf(paper)?.outline.find(d=>d.key==='proof-notes');
 const groups = rows.filter((r, i) => r.group && r.group !== rows[i - 1]?.group);
 const number = (i: number) => String(i).padStart(2, '0');
 // Preserve the plain-text notation in exports and typeset the powers in HTML.
@@ -22,7 +24,8 @@ const exponent = (s: string) => s.startsWith('^(') ? s.slice(2, -1) : s.slice(1)
       <Icon name="chevron"/>
     </summary>
     <div class="result-body" dir="ltr" lang="en">
-      <div class="credit">Editorial index by Astrmira Research Society</div>
+      <div class="credit">Editorial index by Astrmira Research Society{proofNotes &&
+        <> · <a href={'/papers/'+paper.id+'/#proof-notes'}>{proofNotes.title}</a></>}</div>
       {groups.length > 0 &&
         <nav aria-label="Result groups">
           {groups.map(r => <a href={'#result-' + r.id}>{r.group}</a>)}

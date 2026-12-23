@@ -5,11 +5,9 @@ import labels from '../i18n/library.json';
 type Point = { page: number; at: number; key: string };
 type VolumeData = {
   edition: Edition;
-  other: Edition;
   last: number;
-  otherLast: number;
-  href: string;
-  anchors: (Point & { other: number })[];
+  alternate?: { other: Edition; href: string; last: number };
+  anchors: (Point & { other?: number })[];
   questions: Point[];
   chapters: { key: string; page: number; last: number; citation: string }[];
 };
@@ -51,16 +49,16 @@ export function volumeReader(
         meter.style.setProperty('--read', percent + '%');
       }
     }
-    return words[data.edition] + ' · ' + p + ' / ' + data.last;
+    return (data.alternate ? words[data.edition] + ' · ' : '') + p + ' / ' + data.last;
   };
 
   // Each PDF has the same section headings but different pagination. Interpolate
   // only between the two adjacent headings, including front and back matter.
-  const pairs = [
+  const pairs = data.alternate ? [
     { from: 1, to: 1 },
-    ...data.anchors.map((a) => ({ from: a.page + a.at, to: a.other })),
-    { from: data.last + 1, to: data.otherLast + 1 },
-  ];
+    ...data.anchors.map((a) => ({ from: a.page + a.at, to: a.other! })),
+    { from: data.last + 1, to: data.alternate.last + 1 },
+  ] : [];
   function counterpart() {
     const { page, y } = point();
     const x = Math.max(1, Math.min(data.last + 0.9999, page + y));
@@ -68,15 +66,15 @@ export function volumeReader(
     const a = pairs[j - 1],
       b = pairs[j];
     const dest = a.to + ((b.to - a.to) * (x - a.from)) / (b.from - a.from);
-    const link = new URL(data.href, location.href);
+    const link = new URL(data.alternate!.href, location.href);
     link.searchParams.set('lang', lang);
     link.searchParams.set('at', (dest % 1).toFixed(5));
     link.hash = 'page-' + Math.floor(dest);
     return link.href;
   }
-  for (const a of links) {
-    a.querySelector('span')!.textContent = words[data.other];
-    a.title = words[data.edition] + ' → ' + words[data.other];
+  if (data.alternate) for (const a of links) {
+    a.querySelector('span')!.textContent = words[data.alternate.other];
+    a.title = words[data.edition] + ' → ' + words[data.alternate.other];
     const update = () => {
       a.href = counterpart();
     };

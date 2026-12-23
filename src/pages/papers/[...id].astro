@@ -14,10 +14,10 @@ import Icon from '../../components/Icon.astro';
 import CitationHead from '../../components/CitationHead.astro';
 import Contributions from '../../components/Contributions.astro';
 import { resultsOf } from '../../data/results';
-import { chaptersOf, chapterCitation, volumeOf, editionPath, type Edition } from '../../data/monographs';
+import { chaptersOf, chapterCitation, volumeOf, editionsOf, editionPath, type Edition } from '../../data/monographs';
 export function getStaticPaths(){
   return papers.filter(p=>p.pages).flatMap(p=>
-    (volumeOf(p) ? ['main','expanded'] as const : ['main'] as const).map(edition=>({
+    editionsOf(volumeOf(p)).map(edition=>({
       params:{id:p.id+(edition==='expanded'?'/expanded':'')},props:{p,edition}
     }))
   );
@@ -27,18 +27,21 @@ const {p,edition}=Astro.props;
 const book=volumeOf(p), expanded=edition==='expanded', other=expanded?'main':'expanded';
 const original=p.html ? undefined : pages(p,edition);
 const extracted = original?.text ?? [];
-const otherToc=book ? pages(p,other).toc : [];
+const otherToc=book?.expanded ? pages(p,other).toc : undefined;
 const outline=book?.outline.slice();
 const anchors=book && original?.toc.map((entry,i)=>{
-  const alt=otherToc[i];
+  const alt=otherToc?.[i];
   const division=entry.level<3 ? outline!.shift() : undefined;
-  const key=division?.key ?? 'section-'+entry.title.split(' ')[0];
-  if(alt?.title!==entry.title || (division && (division[edition]!==entry.page || division[other]!==alt.page)))
-    throw new Error('Unaligned editions at '+entry.title);
-  return {key, page:entry.page, at:entry.at??0, other:alt.page+(alt.at??0)};
+  const key=entry.key ?? division?.key ?? 'section-'+entry.title.split(' ')[0];
+  if ((otherToc && alt?.title!==entry.title) || (entry.level<3 &&
+    (!division || key!==division.key || division[edition]!==entry.page || (alt && division[other]!==alt.page))))
+    throw new Error('Unaligned volume outline at '+entry.title);
+  return {key,page:entry.page,at:entry.at??0,other:alt ? alt.page+(alt.at??0) : undefined};
 });
+if(outline?.length)throw new Error('Incomplete PDF contents for '+p.id);
 const volume=book && anchors && {
-  edition, other, href:editionPath(p,other), last:book[edition], otherLast:book[other],
+  edition, last:book[edition],
+  alternate:book.expanded ? {other,href:editionPath(p,other),last:book[other]} : undefined,
   anchors, questions:book.questions.map(q=>({key:q.key,page:q[edition],at:q.at})),
   chapters:chaptersOf(book,edition).map(c=>({key:c.key,page:c.page,last:c.last,citation:chapterCitation(p,c,edition)})),
 };
@@ -96,7 +99,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       </button>
     </div>
     <div class="utilities">
-      {book && <a class="switch-edition" href={editionPath(p,other)}><span>{expanded?'Main edition':'Expanded edition'}</span> ⇄</a>}
+      {book?.expanded && <a class="switch-edition" href={editionPath(p,other)}><span>{expanded?'Main edition':'Expanded edition'}</span> ⇄</a>}
       {expanded && <a class="main-results" href={paperPath(p)+'#contributions'} data-ui="results">Results</a>}
       {!expanded && resultsOf(p).length > 0 && <button id="show-results" data-title="contributions" aria-controls="contributions">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 6h8M4 12h5M4 18h10M16 4q0 7-6 8 6 1 6 8 0-7 6-8-6-1-6-8Z"/></svg>
@@ -119,7 +122,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <div id="reader-actions" popover="auto">
         <button class="mobile-chapter" data-panel="toc"><Icon name="list"/><span></span></button>
         {book && <>
-          <a class="switch-edition mobile-switch" href={editionPath(p,other)}>⇄ <span></span></a>
+          {book.expanded && <a class="switch-edition mobile-switch" href={editionPath(p,other)}>⇄ <span></span></a>}
           <a class="book-index" href={'/en/research/'+p.id+'/#contents'}><Icon name="list"/><span data-ui="contents"></span></a>
           <button id="cite-chapter" hidden><Icon name="copy"/><span></span></button>
         </>}
@@ -158,21 +161,21 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
       <section id="primary" aria-label="Paper">
         <article class="reading" id="transcript">
           <div class="opening" id="start">
-            <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>Preprint{book && <><i></i>{expanded?'Expanded edition':'Main edition'}</>}</div>
+            <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>{p.venue || 'Preprint'}{book?.expanded && <><i></i>{expanded?'Expanded edition':'Main edition'}</>}</div>
             <h1>{p.original}</h1>
             <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
             <div class="reading-access">
               <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
               <a href="paper.md">Markdown</a>
               <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>
-              {book && <a href={editionPath(p,other)}>{expanded?'Main edition':'Expanded edition'}</a>}
+              {book?.expanded && <a href={editionPath(p,other)}>{expanded?'Main edition':'Expanded edition'}</a>}
               <a href={p.sourceUrl}>{p.doi}</a>
             </div>
             <h2 id="abstract">Abstract</h2>
             <p id="summary">{p.abstract}</p>
           </div>
           {volume && <details class="print-contents" id="contents">
-            <summary>Contents · {expanded?'Expanded edition':'Main edition'}</summary>
+            <summary>Contents{book?.expanded && (expanded?' · Expanded edition':' · Main edition')}</summary>
             {book!.outline.map(c=><a href={'#'+c.key}>{c.key.startsWith('chapter-')?c.key.slice(8)+' · ':''}{c.title}<small>{c[edition]}</small></a>)}
             {book!.questions.map(q=><a href={'#'+q.key}>{q.question}<small>{q[edition]}</small></a>)}
           </details>}

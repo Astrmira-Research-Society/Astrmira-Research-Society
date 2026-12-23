@@ -32,7 +32,7 @@ const resources = (p: Paper) => {
     m.pdf && link('PDF', m.pdf),
     m.markdown && link('Markdown', m.markdown),
     m.contents && link('Contents',m.contents),
-    m.editions && link('Expanded edition',m.editions[1].url),
+    m.editions?.[1] && link('Expanded edition',m.editions[1].url),
     link('JSON', m.metadata),
     link('BibTeX', m.citation),
     link('RIS', m.ris),

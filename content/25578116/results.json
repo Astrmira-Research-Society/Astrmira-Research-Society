@@ -1,0 +1,378 @@
+[
+  {
+    "id": "live-cuts",
+    "group": "I · When do the rows meet?",
+    "title": "The states needed to recognize every match",
+    "statement": "The match language is regular exactly when unmatched suffixes at cuts of successful records have bounded length. In that case its minimal complete automaton has one state per live signed suffix, plus a dead state precisely when some prefix cannot be completed.",
+    "source": "Theorem 1.2",
+    "page": 11
+  },
+  {
+    "id": "two-tiles",
+    "title": "Printing a shortest match with two tiles",
+    "statement": "With two input letters, arbitrary output alphabet and four explicit boundary words, a shortest nonempty solution can be printed in polynomial time, or emptiness reported. A nonperiodic row gives a polynomial-size deterministic automaton. With two periodic rows the book gives a one-counter description and a regularity test.",
+    "source": "Theorem 2.1",
+    "page": 14
+  },
+  {
+    "id": "three-tiles",
+    "title": "Three binary pairs with repeated entries",
+    "statement": "For the pairs (U, 0), (V, 0), (U, W), with nonempty binary words, U ≠ V and W ≠ 0, existence of a nonempty finite match is Σ⁰₁-complete. The reduction is injective and gives an explicit bound on the evaluation fuel certified by any match of a given length.",
+    "source": "Theorem 3.1",
+    "page": 30
+  },
+  {
+    "id": "given-ray",
+    "title": "What a supplied infinite solution leaves undecided",
+    "statement": "On an effective three-pair family, the successive tiles of a right-infinite solution are uniformly computable. Whether that solution ever reaches a nonempty matching prefix is still computably enumerable complete. On this family it is equivalent to finite solvability.",
+    "source": "Proposition 3.2",
+    "page": 49
+  },
+  {
+    "id": "one-power",
+    "title": "One repetition count controls existence of a ray",
+    "statement": "There are fixed binary words t, u, X, Y for which the three distinct pairs (t, 0), (u, 0), (t, XYⁿ) have a Π⁰₁-complete set of solvable parameters for right-infinite matching. No finite match exists. Any infinite solution is unique, and neither its tile sequence nor its output is ultimately periodic.",
+    "source": "Theorem 4.1",
+    "page": 52
+  },
+  {
+    "id": "rejection-time",
+    "title": "How long it takes to rule out all negative parameters",
+    "statement": "For the one-power family, take the maximum first empty search level over negative inputs through N. This function has the Turing degree of the halting problem. So does every pointwise upper bound on it that is itself computable from the halting problem.",
+    "source": "Corollary 4.15",
+    "page": 66
+  },
+  {
+    "id": "two-sided",
+    "title": "A different threshold on the integer line",
+    "statement": "With an unrestricted shift between the two readings, bi-infinite correspondence takes deterministic polynomial time for at most two pairs. With three distinct binary pairs, even of the repeated-entry form (U, 0), (V, 0), (U, W), it is Σ⁰₂-complete.",
+    "source": "Theorem 5.1",
+    "page": 67
+  },
+  {
+    "id": "orbit-count",
+    "title": "Few orbits within each alignment budget",
+    "statement": "For a single bifix table, every orbit has a computable representative. The number of orbits within displacement budget D is finite and grows at most logarithmically in D + 2, yet the counting function has the degree of the halting problem.",
+    "source": "Corollary 5.2",
+    "page": 73
+  },
+  {
+    "id": "four-generators",
+    "group": "II · Reading a match",
+    "title": "First returns on each of four fixed tables",
+    "statement": "For each of the four dictionaries indexed by the bits xy, a deterministic sequential transducer can map an accepted subset of first returns bijectively onto any prescribed computably enumerable language. Conversely, sequential images of matches or first returns are computably enumerable.",
+    "source": "Theorem 6.1",
+    "page": 77
+  },
+  {
+    "id": "common-histories",
+    "title": "The histories shared by two different dictionaries",
+    "statement": "Any two distinct named tables among the four have exactly the powers of DAC as their common matching histories, including the empty power.",
+    "source": "Proposition 6.4",
+    "page": 81
+  },
+  {
+    "id": "printed-inverse",
+    "title": "Recovering the dictionary and the history from the printed word",
+    "statement": "A nonempty common output identifies both its table and its unique successful history. The first two bits determine x and the last two determine y. Two independent reading heads verify a record in linear time with logarithmic work space.",
+    "source": "Theorem 7.1",
+    "page": 83
+  },
+  {
+    "id": "passes",
+    "title": "The memory cost of repeated left-to-right passes",
+    "statement": "On table 01 a one-head recognizer making p complete passes on records of length at most N needs Ω(N/p) bits even with constant two-sided error below one half. For 1 ≤ p ≤ N a deterministic recognizer uses O(⌈N/p⌉ + log(N + 2)) bits.",
+    "source": "Theorem 7.3",
+    "page": 84
+  },
+  {
+    "id": "count-fibres",
+    "title": "A single witness at a prescribed pair of counts",
+    "statement": "For each computably enumerable set S there is a fixed binary-output table where histories with two designated counts (k, n) correspond in number to ordered k-tuples from S summing to n. Every fibre is finite. At (1, n) there is one history exactly when n belongs to S.",
+    "source": "Theorem 8.1",
+    "page": 86
+  },
+  {
+    "id": "visible-tiles",
+    "title": "Projection by deleting hidden tile names",
+    "statement": "Given a computably enumerable language over a finite nonempty alphabet, one can construct a nonerasing binary-output table on which deleting the hidden names gives a bijection from first returns onto the language.",
+    "source": "Lemma 8.2",
+    "page": 88
+  },
+  {
+    "id": "missing-count",
+    "title": "When only one count is missing",
+    "statement": "If the remaining tile changes the length balance, balance fixes its count. Otherwise, for balanced prescriptions, the possible counts lie in a computable finite interval or include every integer beyond its endpoint. Testing one step past that endpoint recovers the whole set.",
+    "source": "Proposition 8.3",
+    "page": 89
+  },
+  {
+    "id": "length-series",
+    "title": "Every length from eleven onwards, infinitely many poles",
+    "statement": "For nonerasing tables on at most two tiles, counting matches by any positive integer tile costs gives an algebraic series. On the three-tile X, Y, T table the only missing positive tile counts are 1, 2, 4, 5, 7 and 10, yet every such cost series is meromorphic in the open unit disk with infinitely many simple positive real poles. It is not D-finite.",
+    "source": "Theorem 8.4",
+    "page": 91
+  },
+  {
+    "id": "pole-count",
+    "title": "Which tile determines the leading pole count?",
+    "statement": "For costs a, b, c on X, Y, T, the number of poles between 0 and exp(−t) has leading term (πct)⁻¹ times the integral of arccos(exp(u)/2) from 0 to log 2, with error O(t^(−1/2)) as t decreases to zero. Only the cost of T enters the leading coefficient.",
+    "source": "Proposition 8.5",
+    "page": 93
+  },
+  {
+    "id": "peak-cutoff",
+    "title": "The sharp height bound for local exclusions",
+    "statement": "On the X, Y, T table, if a nonempty match avoids all forbidden factors of length at most m, one does so with peak height at most max(1, m − 1). For each m ≥ 1 there are exclusions for which this bound is attained.",
+    "source": "Proposition 8.6",
+    "page": 94
+  },
+  {
+    "id": "one-bit",
+    "title": "A persistent bit changes the attainable totals",
+    "statement": "On the cover table, two causal scorers using the same window can disagree at most once on any input. One realizes exactly the even totals. The other sets one bit at most once and realizes 0, 2, all odd totals, and precisely the further even totals 2n + 4 indexed by a prescribed computably enumerable set.",
+    "source": "Theorem 8.7",
+    "page": 95
+  },
+  {
+    "id": "sparse-returns",
+    "title": "Universal first returns below any unbounded computable growth allowance",
+    "statement": "On any of the four tables a regular filter retains first returns with every computably enumerable language as a partial sequential image. The retained records and their outputs both eventually obey any prescribed computable, nondecreasing, unbounded counting bound. Their intersections with bounded expressions are finite and effectively listable.",
+    "source": "Theorem 8.10",
+    "page": 100
+  },
+  {
+    "id": "closed-classes",
+    "group": "III · Infinite paths",
+    "title": "Realizing a closed binary class in both readings",
+    "statement": "From an enumeration of forbidden prefixes one can compute a single repetition count on a fixed three-tile family. The spaces of right-infinite tile sequences and of common outputs are each computably homeomorphic to the prescribed effectively closed class. There is no nonempty finite match.",
+    "source": "Theorem 9.1",
+    "page": 104
+  },
+  {
+    "id": "diagonal",
+    "title": "A zero-dimensional diagonal section",
+    "statement": "For the planar maps encoded by the binary words, meeting the diagonal is decidable with two maps and Π⁰₁-complete with three. Three maps can also realize every effectively closed binary class, up to computable homeomorphism, as a section of upper box dimension zero.",
+    "source": "Corollary 9.2",
+    "page": 111
+  },
+  {
+    "id": "one-bit-fork",
+    "title": "Identical length data, different solution spaces",
+    "statement": "Changing one bit while keeping the lead increment at seven transforms a convergent sequence of computable solutions and its limit into a space computably homeomorphic to Cantor space. The extendible prefix counts grow respectively as log N and N raised to log base 15 of 2.",
+    "source": "Theorem 9.3",
+    "page": 112
+  },
+  {
+    "id": "discovery",
+    "title": "The time to see all factors of a unique solution",
+    "statement": "A binary-output table with two bifix rows can have a unique infinite solution whose full factor discovery function has halting degree and eventually exceeds every total computable function. The orbit closure can have entropy log 2 even though the positive factor frequencies define a computable full-support ergodic measure of entropy zero. A zero-entropy variant retains the discovery and frequency conclusions.",
+    "source": "Theorem 10.2",
+    "page": 116
+  },
+  {
+    "id": "observer-bound",
+    "title": "Bounding the wait for a dictionary",
+    "statement": "For a finite nonerasing table and a finite-state observer whose waiting times are finite, the time by which every binary word of length n has occurred somewhere in the observed extendible prefixes has a computably enumerable degree. The number of extendible prefixes at each length suffices to compute it.",
+    "source": "Proposition 10.3",
+    "page": 122
+  },
+  {
+    "id": "waiting-spectrum",
+    "title": "Every computably enumerable waiting degree on one table",
+    "statement": "One three-tile table with no positive finite match has only computable right solutions, with countably many isolated paths converging to one limit. Varying the finite-state observer realizes every computably enumerable degree as a waiting time. Every pointwise bound computes the corresponding set, even with arbitrarily slow prescribed unbounded computable nondecreasing growth allowed for prefix counts.",
+    "source": "Theorem 10.4",
+    "page": 123
+  },
+  {
+    "id": "two-tile-waits",
+    "title": "Why two tiles cannot realize the waiting spectrum",
+    "statement": "On each fixed nonerasing table with at most two tiles, extendibility of a given prefix is decidable. Any finite-state observer with total waiting time therefore has a computable waiting function on that table.",
+    "source": "Proposition 10.5",
+    "page": 125
+  },
+  {
+    "id": "marked-rows",
+    "group": "IV · Algorithms and proofs",
+    "title": "Polynomial-time construction for marked rows",
+    "statement": "When first letters identify tiles in each row, finite correspondence is decidable in deterministic polynomial time. All minimal nonempty equalities can be produced in the same time as straight-line programs of polynomial total size.",
+    "source": "Theorem 11.1",
+    "page": 128
+  },
+  {
+    "id": "six-states",
+    "title": "A six-state test on a uniform substitution",
+    "statement": "Against the identity, let every substitution image have length 31 and begin and end with its own letter. For a fixed six-state monitor on five colors, existence of an infinite match with some accepted prefix is PSPACE-complete, even with the first letter prescribed.",
+    "source": "Theorem 11.2",
+    "page": 137
+  },
+  {
+    "id": "periodic-residuals",
+    "title": "A criterion for context-free equality languages",
+    "statement": "For nonerasing morphisms the equality language is context-free exactly when the live residuals have uniformly bounded word period. Equivalent descriptions include a regular slender language of signed live residuals and deterministic one-counter recognition of the matches.",
+    "source": "Section 12.1",
+    "page": 140
+  },
+  {
+    "id": "log-lag",
+    "title": "Two ways to bound the lag",
+    "statement": "For injective binary-output rows, a lower limit at most one for the ratio of maximal comparable-prefix lag to log₂ N guarantees terminating exploration and a finite automaton for all matches. A bound K + log₂(N + 1) on cuts of completed matches of length at most N also suffices when K is given.",
+    "source": "Theorem 12.3",
+    "page": 146
+  },
+  {
+    "id": "two-unrestricted",
+    "title": "Two unrestricted tile counts under finite control",
+    "statement": "For rows injective on finite words, keep two letters unrestricted and bound the total use of all others. With fixed initial and final signed residuals and any finite control, one can construct an automaton for every successful record. For an empty language one can construct a regular inductive certificate of nonreachability.",
+    "source": "Theorem 12.4",
+    "page": 149
+  },
+  {
+    "id": "escape",
+    "title": "A regular trap for periodic escape",
+    "statement": "With an injective reading row, an escaping path of fixed sign driven by ultimately periodic input eventually enters an effectively regular set of residuals above any prescribed length threshold. The set is closed under all valid steps, including exceptional letters.",
+    "source": "Lemma 12.5",
+    "page": 150
+  },
+  {
+    "id": "proof-budget",
+    "title": "Finite budgets require unbounded proof memory",
+    "statement": "One fixed four-tile injective binary table has no nonempty match and no regular separator between reachable nonempty residuals and those that can return. Limiting one tile to K uses gives an effective regular certificate, yet even separation before its first use needs more than K nondeterministic states for K ≥ 1.",
+    "source": "Theorem 12.7",
+    "page": 154
+  },
+  {
+    "id": "path-to-proof",
+    "title": "An infinite path and a proof of nonreturn",
+    "statement": "For one fixed negative table and a different fixed three-tile table, uniform procedures convert the membership function of any forward invariant on all signed residuals into a right-infinite solution, and any such solution into a membership function. The second procedure works for any supplied negative table.",
+    "source": "Theorem 12.9",
+    "page": 159
+  },
+  {
+    "id": "quadratic-spectrum",
+    "group": "V · From words to groups",
+    "title": "An interval of equalizer ranks with no positive match",
+    "statement": "For n ≥ 3, every integer from 0 through n(n − 1)/2 occurs as the equalizer rank of two embeddings Fₙ → F₂ with positive basis images and no nonempty positive match. This is a realization interval. The general upper-bound question is left open.",
+    "source": "Theorem 13.1",
+    "page": 163
+  },
+  {
+    "id": "double-ceiling",
+    "title": "The exact spectrum under a hypothesis on the double",
+    "statement": "For n ≥ 2, proper ordinary equalizers with a virtually residually free double have exactly the ranks 0 through 2n − 2. The same spectrum occurs with target F₂ and a double that is a limit group.",
+    "source": "Theorem 13.3",
+    "page": 167
+  },
+  {
+    "id": "iteration",
+    "title": "Fixed points, periodic returns and indefinite iteration",
+    "statement": "For the partial map h⁻¹g the fixed subgroup lies in the periodic subgroup, which lies in the stable domain. Examples separate these tests. For every odd k ≥ 3, embeddings F₃ → F₂ realize a periodic subgroup of rank binomial(k, (k − 1)/2) in which every nonidentity element has least period k.",
+    "source": "Section 13.7",
+    "page": 170
+  },
+  {
+    "id": "private-edge",
+    "title": "A cyclic free factor with undecidable existence",
+    "statement": "For a fixed source rank and binary target, nontriviality of the equalizer is Σ⁰₁-complete even when it is promised to be trivial or a cyclic free factor. Basis images can all be positive with only one varying word in each list. In the nontrivial case there is a positive generator.",
+    "source": "Theorem 14.1",
+    "page": 173
+  },
+  {
+    "id": "shear",
+    "title": "Changing only one generator",
+    "statement": "For fixed embeddings G and H, iterating the single basis change X ↦ XK⁻¹ before G gives a Σ⁰₁-complete set of exponents with nontrivial equalizer. The image of H has finite index, and each nontrivial equalizer in the family has a primitive generator.",
+    "source": "Theorem 14.3",
+    "page": 178
+  },
+  {
+    "id": "rank-and-lifting",
+    "title": "The rank threshold and matches that cannot lift",
+    "statement": "With n ≥ 3 distinct nonempty pairs and only n and joint rank j prescribed, finite positive existence is decidable for j = 1 or j ≥ 2n − 3, and computably enumerable complete for 2 ≤ j ≤ 2n − 4. This holds for group, dictionary and free-hull rank. At joint group rank 2n − 4 hardness persists even when no nonempty match lifts to higher rank.",
+    "source": "Section 14.6",
+    "page": 182
+  },
+  {
+    "id": "recovery",
+    "title": "Recovering a basis and the positive automaton",
+    "statement": "For positive embeddings with equalizer rank at most r, recovering its rank and basis, the rank of the subgroup generated by positive matches and a deterministic automaton for those matches costs exactly r changes of guess, r parallel halting queries or ⌈log₂(r + 1)⌉ adaptive queries, separately or together. The last two tasks only require the subgroup rank bound.",
+    "source": "Theorem 15.1",
+    "page": 185
+  },
+  {
+    "id": "least-periods",
+    "title": "One least period costs as much as both",
+    "statement": "For positive embeddings, bound either the equalizer rank or the rank generated by positive matches by r. Computing the least eventual period for attainable tile counts, for printed lengths or for both has the same optimal costs of r changes, r parallel halting queries or ⌈log₂(r + 1)⌉ adaptive queries.",
+    "source": "Theorem 16.1",
+    "page": 189
+  },
+  {
+    "id": "two-residues",
+    "title": "Prescribing the two length residues independently",
+    "statement": "For finitely many program inputs and modulus M ≥ 2, a binary-target pair of positive embeddings can be built with one positive basis word per halting input. Its tile length and common output length take independently prescribed residues modulo M. The basis also generates all positive matches as a monoid.",
+    "source": "Lemma 16.2",
+    "page": 190
+  },
+  {
+    "id": "divisibility",
+    "title": "The cost of a single divisibility test",
+    "statement": "Fix m ≥ 2 and choose either length spectrum. Under either rank bound r, deciding whether m divides the least period costs exactly min(r, 2) in each of the three models, including adaptive halting queries. This covers parity.",
+    "source": "Theorem 16.3",
+    "page": 192
+  },
+  {
+    "id": "finite-divisibility",
+    "title": "Finite observations of the two divisor lists",
+    "statement": "For a finite-valued function of the two period gcds with a fixed modulus, with a separate state for no positive match, let h count the largest possible number of answer changes along a divisibility chain. Limit the chain to r moves under either rank bound r. The exact costs are h changes, h parallel queries or ⌈log₂(h + 1)⌉ adaptive queries.",
+    "source": "Theorem 16.4",
+    "page": 193
+  },
+  {
+    "id": "retiming",
+    "title": "Arbitrary positive tile costs with one extra letter",
+    "statement": "Replacing each tile a by a followed by λ(a) − 1 copies of one new letter realizes any positive integer tile costs as ordinary record lengths. The new matches are exactly the encodings of the old ones. For free-group embeddings the equalizer is transported by the same encoding and both ranks are preserved.",
+    "source": "Lemma 16.6",
+    "page": 195
+  },
+  {
+    "id": "known-generator",
+    "title": "Fixing an initial pair of lengths",
+    "statement": "For s ≥ 2 one can force a known positive generator of lengths (s, 6s) and one further generator per halting program. The additional tile and output lengths have independent prescribed residues modulo s and 6s respectively. The two periods are the corresponding gcds with the known lengths.",
+    "source": "Lemma 16.8",
+    "page": 197
+  },
+  {
+    "id": "density-precision",
+    "title": "The exact price of estimating one or both densities",
+    "statement": "For rational ε > 0 and t = 1 or 2 requested densities, let j count nonnegative integers k with 2^(−k) > 2ε. Under either rank bound r put h = min(max(0, r − 1), tj). Without a rank promise on nonerasing tables put h = tj. Optimal costs are h changes, h parallel halting queries or ⌈log₂(h + 1)⌉ adaptive queries.",
+    "source": "Theorem 16.9",
+    "page": 198
+  },
+  {
+    "id": "first-cycle",
+    "title": "What the first short cycle determines",
+    "statement": "Insert positive matches into the actual coset graph in order of increasing source length. A shortest nonempty positive return is a simple directed cycle through the root. At that first insertion the two length sets consist exactly of the multiples of its respective lengths.",
+    "source": "Lemma 16.10",
+    "page": 199
+  },
+  {
+    "id": "bounded-periods",
+    "title": "A finite display of small periods",
+    "statement": "Display a period only up to a fixed cutoff, using the same symbol for larger periods and no positive length. For a finite-valued function of the two displays let H count the maximum possible answer changes along a descending divisibility path from the two blank displays. The optimal change and parallel query costs are min(max(0, r − 1), H) under either rank bound r, and H without a promise. For cost h the adaptive optimum is ⌈log₂(h + 1)⌉.",
+    "source": "Theorem 16.11",
+    "page": 199
+  },
+  {
+    "id": "rank-two-precision",
+    "title": "The first rank where approximation requires a halting query",
+    "statement": "At rank at most one both densities are uniformly computable to arbitrary positive accuracy. At rank at most two, approximating either density to any fixed rational error strictly between zero and one half requires exactly one halting query in the worst case, even with a positive match supplied.",
+    "source": "Corollary 16.12",
+    "page": 201
+  },
+  {
+    "id": "common-deadline",
+    "title": "A single deadline for all later measurements",
+    "statement": "To give a common threshold after which one or both empirical proportions always stay within ε of their limiting densities costs exactly as much as estimating the same densities to accuracy ε/2. The equality holds for changes of guess, parallel queries and adaptive queries, with the stated rank promises or without one.",
+    "source": "Theorem 16.13",
+    "page": 202
+  }
+]

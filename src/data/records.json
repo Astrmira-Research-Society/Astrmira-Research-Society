@@ -1,5 +1,241 @@
 [
   {
+    "id": "25578116",
+    "date": "2026-12-23",
+    "original": "The Post Correspondence Problem: From Three Tiles to Free Groups",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25578116",
+    "family": "10.5281/zenodo.25578115",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25578116",
+    "license": "cc-by-4.0",
+    "abstract": "How much more information does it take to describe all matches of a Post correspondence table than to decide whether one exists? Starting with three pairs of binary words, this monograph follows the same comparison through finite matches, infinite paths, and equalizers of free-group embeddings.\n\nThe first part develops the transition from two tiles to three for finite words, right-infinite words, and bi-infinite lines. The next parts examine what can be recovered from tile names, printed words, or counts. On one three-tile table every length from eleven onwards occurs, yet the generating function counting matches by length has infinitely many positive real poles. A second connection relates the choice of an infinite solution to the construction of an inductive proof that a different table has no finite solution. The final part studies the ranks of equalizers, the recovery of a basis, and the information needed to estimate the density of attainable lengths.\n\nThe book draws on 33 research manuscripts. A source register identifies the editions used, and the proof notes distinguish imported results from arguments developed here. The accompanying archive contains the LaTeX source, figure and build scripts, and finite checks.",
+    "keywords": [
+      "Computability theory",
+      "Post correspondence problem",
+      "Combinatorics on words",
+      "Formal languages",
+      "Undecidability",
+      "Equality languages",
+      "Free groups",
+      "Generating functions"
+    ],
+    "versions": [
+      {
+        "title": "The Post Correspondence Problem: From Three Tiles to Free Groups",
+        "doi": "10.5281/zenodo.25578116",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25578116"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "post-correspondence-source-and-checks.zip",
+        "url": "https://zenodo.org/records/25578116/files/post-correspondence-source-and-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397557"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25297734"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25202792"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397525"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570869"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570469"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458861"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501959"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570845"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501803"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25203182"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570472"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570641"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397413"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456175"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456226"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456098"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422810"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501995"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501869"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456104"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25456189"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570855"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570578"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570847"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458801"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458840"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458842"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397533"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25502066"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570475"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(92)90260-M"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3703595.3705886"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(02)00847-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(91)90374-B"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1051/ita/2023008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.ipl.2015.02.009"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1051/ita:2005035"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(99)00163-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0166-218X(03)00330-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501857"
+      }
+    ],
+    "pages": 213,
+    "html": false,
+    "form": "monograph",
+    "type": "book",
+    "venue": "Research draft"
+  },
+  {
     "id": "25570578",
     "date": "2026-12-23",
     "original": "Low complexity and decidability in Post correspondence",

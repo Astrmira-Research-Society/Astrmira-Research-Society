@@ -7,13 +7,14 @@ const { paper } = Astro.props;
 const angles = Array.from({ length: 21 }, (_, i) => (i - 10) * 4);
 const ticks = Array.from({ length: 96 }, (_, i) => i);
 ---
-<div class="binding" aria-hidden="true" dir="ltr" lang="en">
+<div class:list={['binding',{correspondence:paper.topic==='correspondence'}]} aria-hidden="true" dir="ltr" lang="en">
   <div class="boards">
     <div class="spine"><b>{paper.original.split(':')[0]}</b></div>
     <div class="edge"></div>
     <div class="face">
       <div class="frame">
         <div class="name">{paper.original.split(':')[0]}</div>
+        {paper.topic==='correspondence' ? <div class="cuts" style={'--plate:url(/figures/'+paper.figure+'.svg);--motion:url(/figures/'+paper.figure+'.svg#play)'}></div> :
         <svg viewBox="-112 -103 224 206" fill="none" stroke="currentColor">
           <g stroke-width=".65" opacity=".62">
             <circle r="87"/><circle r="78"/>
@@ -25,7 +26,7 @@ const ticks = Array.from({ length: 96 }, (_, i) => i);
             <path d="M-92 45 69 -58 94 8 -92 45Z" stroke-width="1.2"/>
             {[[-92,45],[69,-58],[94,8],[-22,0],[0,0]].map(([x,y])=><circle cx={x} cy={y} r="2.5" fill="currentColor"/>)}
           </g>
-        </svg>
+        </svg>}
         <div class="press"><i></i>Astrmira</div>
       </div>
     </div>
@@ -98,6 +99,26 @@ const ticks = Array.from({ length: 96 }, (_, i) => i);
     font-weight: 470;
     letter-spacing: 0.02em;
     padding-block: 1cqw;
+  }
+  .correspondence .boards { --depth: 21cqw; }
+  .correspondence .face {
+    background:linear-gradient(118deg,#514253,#372d40 63%,#272335);
+  }
+  .correspondence .spine {
+    background:linear-gradient(90deg,#231e2d,#493949 40%,#302639 75%,#221c2b);
+  }
+  .correspondence .boards:before { background:#2c2334; }
+  .correspondence .edge { border-color:#31283a; }
+  .correspondence .name { font-size:8.6cqw; }
+  .correspondence .spine b { font-size:4.2cqw; }
+  .cuts {
+    flex:1;
+    width:100%;
+    background:linear-gradient(135deg,#b39370,#f3dbad 53%,#d0a37b);
+    mask:var(--plate) center / 146% auto no-repeat;
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .binding:hover .cuts { mask-image: var(--motion); }
   }
   .spine:before {
     content: '';

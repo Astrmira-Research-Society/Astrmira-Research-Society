@@ -3,7 +3,7 @@ import BookCover from './BookCover.astro';
 import Icon from './Icon.astro';
 import { type Paper } from '../data/research';
 import { url, text, type Language } from '../data/site';
-import { volumeOf, editionPath } from '../data/monographs';
+import { volumeOf, editionsOf, editionPath, structure } from '../data/monographs';
 import labels from '../i18n/library.json';
 import ui from '../i18n/reader.json';
 interface Props {
@@ -21,12 +21,15 @@ const volume = volumeOf(paper)!,
   <div class="spread">
     <a href={href} aria-label={title} class="art"><BookCover paper={paper}/></a>
     <div class="info">
-      <div class="facts">{l.structure}<span>{paper.venue || text(lang).book.preprint}</span></div>
+      <div class="facts">{structure(volume,l.structure)}<span>{paper.venue || text(lang).book.preprint}</span></div>
       <h2 lang="en" dir="ltr"><a class="ab-details" href={href}>{title}</a></h2>
       <p dir="ltr" lang="en">{paper.authors.map(a=>a.name).join(' · ')}</p>
       <div class="routes">
         <a href={href+'#contents'}><Icon name="list"/>{u.contents}</a>
-        {(['main','expanded'] as const).map(ed=><a data-version={ed} data-label={l[ed]} href={editionPath(paper,ed)+'?lang='+lang}>{l[ed]} <bdi>{volume[ed]} {l.pages}</bdi><Icon name="arrow"/></a>)}
+        {editionsOf(volume).map(ed=>{
+          const action=volume.expanded ? l[ed] : l.readBook;
+          return <a data-version={ed} data-label={action} href={editionPath(paper,ed)+'?lang='+lang}>{action} <bdi>{volume[ed]+' '+l.pages}</bdi><Icon name="arrow"/></a>;
+        })}
       </div>
     </div>
   </div>

@@ -34,8 +34,9 @@ export function getStaticPaths() {
       'citation.ris',
       'citation.json',
       ...(p.pages ? ['paper.md', 'index.md', 'pages.json', 'references.json'] : []),
-      ...(volume ? ['expanded/paper.md','expanded/index.md','expanded/pages.json','chapters.json',
-        ...chaptersOf(volume,'main').flatMap(c=>['chapters/','expanded/chapters/'].map(path=>path+c.key+'.md'))] : []),
+      ...(volume ? ['chapters.json', ...chaptersOf(volume,'main').map(c=>'chapters/'+c.key+'.md')] : []),
+      ...(volume?.expanded ? ['expanded/paper.md','expanded/index.md','expanded/pages.json',
+        ...chaptersOf(volume,'expanded').map(c=>'expanded/chapters/'+c.key+'.md')] : []),
     ]) {
       files.push(paperPath(p).slice(1) + path);
     }
@@ -166,7 +167,7 @@ export const GET: APIRoute = async ({ params }) => {
               p.id,
               // A line per physical page lets the client link to a matching edition
               // without downloading a second copy of either transcript.
-              [...pages(p).text,...(volumeOf(p)?pages(p,'expanded').text:[])]
+              [...pages(p).text,...(volumeOf(p)?.expanded?pages(p,'expanded').text:[])]
                 .map(s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ')).join('\n'),
             ]),
         ),
@@ -175,7 +176,7 @@ export const GET: APIRoute = async ({ params }) => {
       const lines = [
         '# Astrmira Research Society',
         '',
-        '> Preprints by members and collaborators. Each paper lists its authors, date, source and DOI. PDF text extraction may lose mathematical notation. The original PDF preserves equations and tables.',
+        '> Preprints and books by members and collaborators. Each work lists its authors, date, source and DOI. PDF text extraction may lose mathematical notation. The original PDF preserves equations and tables.',
         '',
         '## Library',
         '',
@@ -254,7 +255,7 @@ export const GET: APIRoute = async ({ params }) => {
       return new Response(
         '<rss version="2.0"><channel><title>Astrmira Research Library</title><link>' +
           origin +
-          '/en/research/</link><description>Preprints by members and collaborators</description>' +
+          '/en/research/</link><description>Preprints and books by members and collaborators</description>' +
           all
             .map(
               (p) =>

@@ -5,7 +5,7 @@ import { resultMarkdown } from './results';
 import { chaptersOf, chapterCitation, volumeOf, type Edition } from './monographs';
 export interface Original {
   sizes: number[];
-  toc: { title: string; page: number; level: number; at?: number }[];
+  toc: { title: string; page: number; level: number; at?: number; key?: string }[];
   anchors: [string, number, number][];
   text: string[];
 }
@@ -52,10 +52,10 @@ export function markdown(p: Paper, withIndex = false, edition: Edition = 'main',
   const heading = [
     '# ' + p.original,
     p.authors.map((a) => a.name).join(', '),
-    p.date + ' · Preprint · [DOI ' + p.doi + '](https://doi.org/' + p.doi + ')',
+    p.date + ' · ' + (p.venue || 'Preprint') + ' · [DOI ' + p.doi + '](https://doi.org/' + p.doi + ')',
     ...(row.conceptDoi ? [`[All versions of this work](https://doi.org/${row.conceptDoi})`] : []),
     `[Full text](${current?.url ?? row.url}) · [PDF](${pdf}) · [Metadata](${row.metadata}) · [BibTeX](${row.citation})`,
-    ...(current ? [(edition==='expanded'?'Expanded':'Main')+' edition · '+current.pageCount+' PDF pages · [Contents]('+row.contents+')'] : []),
+    ...(current ? [(volume?.expanded ? (edition==='expanded'?'Expanded':'Main')+' edition · ' : '')+current.pageCount+' PDF pages · [Contents]('+row.contents+')'] : []),
     `[${p.source}](${p.sourceUrl})` +
       (p.license === 'cc-by-4.0' ? ' · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' : ''),
     ...(selected ? ['## '+selected.title,chapterCitation(p,selected,edition)] : ['## Abstract',p.abstract]),

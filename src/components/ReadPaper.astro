@@ -3,13 +3,14 @@ import Icon from './Icon.astro';
 import { paperPath, type Paper } from '../data/research';
 import { type Language } from '../data/site';
 import ui from '../i18n/reader.json';
+import library from '../i18n/library.json';
 
 interface Props { lang: Language; paper: Paper }
 const { lang, paper } = Astro.props;
 const local = paper.pages > 0;
 // The reader takes the interface language from the referring page.
 const href = local ? paperPath(paper) : paper.sourceUrl;
-const label = local ? ui[lang].read : paper.source;
+const label = !local ? paper.source : paper.form === 'monograph' ? library[lang].readBook : ui[lang].read;
 ---
 <a class="read-paper" href={href} aria-label={label+' · '+paper.original}
   target={local ? undefined : '_blank'} rel={local ? undefined : 'noopener noreferrer'}>

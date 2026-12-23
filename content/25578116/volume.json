@@ -1,0 +1,173 @@
+{
+  "main": 213,
+  "outline": [
+    {
+      "key": "cover",
+      "title": "The Post Correspondence Problem",
+      "main": 1
+    },
+    {
+      "key": "preface",
+      "title": "To the reader",
+      "main": 3
+    },
+    {
+      "key": "prologue",
+      "title": "First returns",
+      "main": 5
+    },
+    {
+      "key": "part-I",
+      "title": "When do the rows meet?",
+      "main": 9
+    },
+    {
+      "key": "chapter-1",
+      "title": "Cuts and the last new length",
+      "main": 10
+    },
+    {
+      "key": "chapter-2",
+      "title": "A shortest match with two tiles",
+      "main": 14
+    },
+    {
+      "key": "chapter-3",
+      "title": "The third tile",
+      "main": 30
+    },
+    {
+      "key": "chapter-4",
+      "title": "A ray from a common origin",
+      "main": 51
+    },
+    {
+      "key": "chapter-5",
+      "title": "Sliding two infinite lines",
+      "main": 67
+    },
+    {
+      "key": "part-II",
+      "title": "Reading a match",
+      "main": 75
+    },
+    {
+      "key": "chapter-6",
+      "title": "Four smallest generators",
+      "main": 76
+    },
+    {
+      "key": "chapter-7",
+      "title": "Who printed this word?",
+      "main": 83
+    },
+    {
+      "key": "chapter-8",
+      "title": "What counting remembers",
+      "main": 86
+    },
+    {
+      "key": "part-III",
+      "title": "Infinite paths",
+      "main": 103
+    },
+    {
+      "key": "chapter-9",
+      "title": "Choosing an infinite path",
+      "main": 104
+    },
+    {
+      "key": "chapter-10",
+      "title": "Discovery time",
+      "main": 114
+    },
+    {
+      "key": "part-IV",
+      "title": "Algorithms and proofs",
+      "main": 127
+    },
+    {
+      "key": "chapter-11",
+      "title": "When the first letter gives the tile",
+      "main": 128
+    },
+    {
+      "key": "chapter-12",
+      "title": "Describing, deciding and certifying",
+      "main": 140
+    },
+    {
+      "key": "part-V",
+      "title": "From words to groups",
+      "main": 161
+    },
+    {
+      "key": "chapter-13",
+      "title": "Eight, ten and eight again",
+      "main": 162
+    },
+    {
+      "key": "chapter-14",
+      "title": "A return with a private letter",
+      "main": 173
+    },
+    {
+      "key": "chapter-15",
+      "title": "The last edge of the graph",
+      "main": 185
+    },
+    {
+      "key": "chapter-16",
+      "title": "A period and a proportion",
+      "main": 189
+    },
+    {
+      "key": "open-questions",
+      "title": "Three questions to take away",
+      "main": 204
+    },
+    {
+      "key": "proof-notes",
+      "title": "Sources and proof status",
+      "main": 205
+    },
+    {
+      "key": "sources",
+      "title": "Editions used in the text",
+      "main": 206
+    },
+    {
+      "key": "result-index",
+      "title": "Finding a result",
+      "main": 209
+    },
+    {
+      "key": "references",
+      "title": "Bibliography",
+      "main": 211
+    }
+  ],
+  "questions": [
+    {
+      "key": "question-three",
+      "title": "Can three tiles still do it?",
+      "question": "Given two triples of positive binary words, each inducing an embedding of F₃ into F₂, is it decidable whether the same nonempty positive word on the three tile names gives equal readings?",
+      "main": 204,
+      "at": 0.2296
+    },
+    {
+      "key": "question-factor",
+      "title": "Can the reader be removed on table 10?",
+      "question": "For the fixed table (1, 10), (0, 1), (10, 0), can one decide whether there is a nonempty match avoiding a given finite list of forbidden factors on the tile names, with no other boundary or acceptance conditions?",
+      "main": 204,
+      "at": 0.4758
+    },
+    {
+      "key": "question-rank",
+      "title": "How large can an equalizer be at fixed rank?",
+      "question": "For fixed n ≥ 3, is the rank of the equalizer of two embeddings Fₙ → F₂ bounded by a function of n alone?",
+      "main": 204,
+      "at": 0.6625
+    }
+  ]
+}

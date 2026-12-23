@@ -3,10 +3,14 @@ import { project, type Frame } from './renderer';
 import type { Plate } from './plate';
 
 type Point = [number, number];
+export const linksPerPage = 3;
 
 // Keep the small destinations in the margin as the paper turns. A return
 // flight uses exactly the same two ports with their roles reversed.
 export function port(frame: Frame, n: number, i: number): Point {
+  const first = i - i % linksPerPage;
+  n = Math.min(linksPerPage, n - first);
+  i -= first;
   const a = n === 3 ? [-2.43, -0.68, 0.89][i] : -2.44 + (TAU * i) / n;
   const x = Math.cos(a),
     y = Math.sin(a);
@@ -21,17 +25,17 @@ export function between(a: Point, b: Point, t: number): Point {
   const lift = t * (1 - t) * 0.73;
   return [lerp(a[0], b[0], t) + (b[1] - a[1]) * lift, lerp(a[1], b[1], t) - (b[0] - a[0]) * lift];
 }
-type Trail = { tip: Point; number: Point; arc: Point[]; radius: number };
+type Trail = { index: number; tip: Point; number: Point; arc: Point[]; radius: number };
 export function hit(trails: Trail[], x: number, y: number) {
   let best = 1,
     selected = -1;
-  trails.forEach(({ tip, number, arc, radius }, i) => {
+  trails.forEach(({ index, tip, number, arc, radius }) => {
     const d = ([u, v]: Point) => Math.hypot(x - u, y - v);
     let score = Math.min(d(tip) / radius, d(number) / 18);
     for (const point of arc) score = Math.min(score, d(point) / 10);
     if (score < best) {
       best = score;
-      selected = i;
+      selected = index;
     }
   });
   return selected;
@@ -59,6 +63,7 @@ export function routes(
   frame: Frame,
   mesh: Mesh,
   points: number[],
+  page: number,
   phase: number,
   alpha: number,
   focus: number,
@@ -78,6 +83,7 @@ export function routes(
   pen.textAlign = 'center';
   pen.textBaseline = 'middle';
   mesh.bands.forEach((band, i) => {
+    if (Math.floor(i / linksPerPage) !== page) return;
     const sel = focus === i ? strength : 0;
     const [dx, dy] = port(frame, mesh.bands.length, i);
     const tip: Point = [cx + dx, cy + dy];
@@ -151,7 +157,7 @@ export function routes(
     }
     pen.fill();
     pen.restore();
-    result.push({ tip, number, arc, radius: Math.max(22, grow * size) });
+    result.push({ index: i, tip, number, arc, radius: Math.max(22, grow * size) });
   });
   pen.restore();
   return result;

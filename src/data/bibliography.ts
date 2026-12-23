@@ -1,7 +1,7 @@
 import { paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
 import { workPath, topicPath } from './indexing';
-import { chaptersOf, volumeOf, editionPath } from './monographs';
+import { chaptersOf, volumeOf, editionsOf, editionPath } from './monographs';
 export { workPath };
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
 export const references = (p: Paper) => refs[p.id] || [];
@@ -14,8 +14,11 @@ export function citations(p: Paper) {
     year = date[0];
   const authors = p.authors.map((a) => a.family + ', ' + a.given);
   const address = 'https://doi.org/' + p.doi;
+  const book = p.type === 'book';
+  const note = p.venue || 'Preprint';
+  const version = p.versions.find(v => v.doi === p.doi)?.version;
   const bibtex =
-    '@misc{' +
+    (book ? '@book{' : '@misc{') +
     p.authors[0].family.toLowerCase() +
     year +
     '_' +
@@ -28,13 +31,14 @@ export function citations(p: Paper) {
     year +
     '},\n  publisher = {' +
     p.source +
-    '},\n  note = {Preprint},\n  doi = {' +
+    '},\n  note = {' + note + (book && version ? ', v'+version : '') + '},\n  doi = {' +
     p.doi +
     '},\n  url = {' +
     address +
     '}\n}';
   const ris = [
-    'TY  - UNPB',
+    book ? 'TY  - BOOK' : 'TY  - UNPB',
+    ...(book ? ['N1  - '+note, 'SP  - 1', 'EP  - '+p.pages, ...(version ? ['ET  - '+version] : [])] : []),
     'TI  - ' + p.original,
     ...authors.map((a) => 'AU  - ' + a),
     'PY  - ' + year,
@@ -45,7 +49,8 @@ export function citations(p: Paper) {
     'ER  - ',
   ].join('\r\n');
   const csl = {
-    type: 'article',
+    type: book ? 'book' : 'article',
+    ...(book ? {version, 'number-of-pages': p.pages} : {}),
     id: p.doi,
     title: p.original,
     author: p.authors.map(({ family, given }) => ({ family, given })),
@@ -53,7 +58,7 @@ export function citations(p: Paper) {
     DOI: p.doi,
     URL: address,
     publisher: p.source,
-    genre: 'Preprint',
+    genre: note,
     abstract: p.abstract || undefined,
   };
   const plain =
@@ -62,7 +67,7 @@ export function citations(p: Paper) {
     year +
     '). ' +
     p.original.replace(/[.]$/, '') +
-    ' [Preprint]. ' +
+    ' [' + note + (book && version ? ', v'+version : '') + ']. ' +
     p.source +
     '. ' +
     address;
@@ -78,10 +83,11 @@ export function metadata(p: Paper) {
     updated: latestDate(p),
     authors: p.authors,
     language: 'en',
-    type: 'preprint',
+    type: p.type ?? 'preprint',
+    status: p.venue,
     form: p.form,
     contents: volume ? base + 'chapters.json' : undefined,
-    editions: volume && (['main','expanded'] as const).map(edition => {
+    editions: volume && editionsOf(volume).map(edition => {
       const url = origin + editionPath(p, edition);
       return { edition, url, pageCount: volume[edition], pagesUrl: url + 'pages.json',
         pdf: url + 'paper.pdf', markdown: url + 'paper.md' };
@@ -120,7 +126,8 @@ export function schema(p: Paper) {
   const volume = volumeOf(p);
   return {
     '@context': 'https://schema.org',
-    '@type': 'ScholarlyArticle',
+    '@type': p.type === 'book' ? 'Book' : 'ScholarlyArticle',
+    numberOfPages: p.type === 'book' ? p.pages : undefined,
     genre: volume ? 'Research monograph' : p.form==='study' ? 'Systematic study' : 'Research article',
     hasPart: volume && chaptersOf(volume, 'main').map(c => ({
       '@type': 'Chapter', name:c.title, url:row.url+'#'+c.key, pageStart:c.page, pageEnd:c.last,
@@ -141,7 +148,7 @@ export function schema(p: Paper) {
     dateModified: row.updated,
     version: p.versions.find((v) => v.doi === p.doi)?.version,
     inLanguage: 'en',
-    creativeWorkStatus: 'Preprint',
+    creativeWorkStatus: p.venue || 'Preprint',
     abstract: p.abstract || undefined,
     keywords: p.keywords,
     license: p.license === 'cc-by-4.0' ? 'https://creativecommons.org/licenses/by/4.0/' : undefined,
@@ -151,6 +158,7 @@ export function schema(p: Paper) {
       name: a.name,
       familyName: a.family,
       givenName: a.given,
+      affiliation: 'affiliation' in a && a.affiliation ? { '@type': 'Organization', name: a.affiliation } : undefined,
       '@id': a.orcid ? 'https://orcid.org/' + a.orcid : undefined,
       url: a.member
         ? origin + '/en/members/' + a.member + '/'
