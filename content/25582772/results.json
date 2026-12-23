@@ -1,0 +1,61 @@
+[
+  {
+    "id": "a-two-column-counterexample-at-degrees-four-and-three",
+    "title": "A two-column counterexample at degrees four and three",
+    "statement": "In the completed incidence graph the least positive matching root has square below 1/10, while the least row Gram eigenvalue exceeds the tree edge 5 − 2√6. A depth-17 recursion certifies the strict separation without enumerating the graph.",
+    "page": 4,
+    "source": "§§1–3, Figure 1",
+    "group": "Deterministic defects"
+  },
+  {
+    "id": "the-exceptional-role-of-degree-two",
+    "title": "The exceptional role of degree two",
+    "statement": "For unequal degrees with smaller degree two, a signed subdivision argument ensures that the squared positive matching roots stay above or at the inner tree edge. From smaller degree three onward, defects can violate the bound even at arbitrarily large prescribed girth.",
+    "page": 8,
+    "source": "§§4–5"
+  },
+  {
+    "id": "airy-displacement-at-the-inner-edge",
+    "title": "Airy displacement at the inner edge",
+    "statement": "For a uniform random m-lift of a fixed connected (d,r)-biregular base with d > r ≥ 2, the first squared positive matching roots approach t = (√(d−1) − √(r−1))² from above. Each fixed index has a leading displacement of order m^(−2/3) proportional to the corresponding Airy zero.",
+    "page": 11,
+    "source": "§6, items 4–5",
+    "group": "Random covers"
+  },
+  {
+    "id": "a-common-random-translation",
+    "title": "A common random translation",
+    "statement": "Relative to the exact roots of the mean matching polynomial, the first roots of a random lift share a Poisson translation on the smaller scale m^(−1). With probability tending to one no positive matching root has square at or below t.",
+    "page": 17,
+    "source": "§8, equation (15)"
+  },
+  {
+    "id": "strict-left-sidedness-at-every-large-admissible-order",
+    "title": "Strict left-sidedness at every large admissible order",
+    "statement": "For fixed unequal degrees d,r ≥ 2 and a prescribed finite girth bound, every sufficiently large N satisfying r divides dN admits a connected simple d-regular r-uniform hypergraph above that girth. All unforced Gram eigenvalues exceed the inner edge by a uniform positive margin.",
+    "page": 24,
+    "source": "§12",
+    "group": "Large orders and covers"
+  },
+  {
+    "id": "a-positive-density-of-violations",
+    "title": "A positive density of violations",
+    "statement": "If both degrees are at least three, the same construction can place at least cN positive matching roots a fixed squared distance inside the gap while keeping the strict Gram bound. Both margins may depend on the degrees and girth bound.",
+    "page": 28,
+    "source": "§13"
+  },
+  {
+    "id": "opposite-behavior-over-the-same-base",
+    "title": "Opposite behavior over the same base",
+    "statement": "Every fixed connected simple strictly left-sided base with d > r ≥ 3 has connected k-covers of every sufficiently large degree with high prescribed girth and a linear number of violations. Typical random covers of that very base have none.",
+    "page": 30,
+    "source": "§14, equation (39)"
+  },
+  {
+    "id": "a-connected-two-cover-improves-the-new-spectrum",
+    "title": "A connected two-cover improves the new spectrum",
+    "statement": "For a random m-lift with d > r ≥ 2, the best least signed Gram eigenvalue among connected two-covers exceeds the first squared matching root by a difference which, multiplied by m, tends to positive infinity in probability.",
+    "page": 32,
+    "source": "§15, equation (40)"
+  }
+]

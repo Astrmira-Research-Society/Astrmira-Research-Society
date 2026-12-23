@@ -1,0 +1,76 @@
+[
+  {
+    "id": "regular-cliques-maximize-the-count",
+    "title": "Regular cliques maximize the count",
+    "statement": "For every even d ≥ 0, a simple d-regular graph on n vertices has at most RT(d + 1)^(n/(d + 1)) Eulerian orientations, where RT counts labelled regular tournaments. Equality holds exactly for disjoint unions of cliques of order d + 1.",
+    "page": 1,
+    "source": "Theorem A, §§1–7",
+    "group": "Clique bounds"
+  },
+  {
+    "id": "a-product-bound-for-mixed-degrees-up-to-ten",
+    "title": "A product bound for mixed degrees up to ten",
+    "statement": "For simple graphs of even degrees at most ten, the product of RT(dᵥ + 1)^(1/(dᵥ + 1)) over vertices is an upper bound. Each induced three-vertex path contributes a factor (563/564)^(2/101) to the improved bound.",
+    "page": 4,
+    "source": "§1, equation (1)"
+  },
+  {
+    "id": "a-stability-estimate-outside-clique-components",
+    "title": "A stability estimate outside clique components",
+    "statement": "For simple regular graphs of even degree d ≥ 12, the logarithmic deficit from the clique bound is at least b/(500d²) + P/(50d³). Here b counts vertices outside clique components and P counts induced paths on three vertices.",
+    "page": 1,
+    "source": "Theorem A"
+  },
+  {
+    "id": "through-paths-have-a-bernoulli-representation",
+    "title": "Through paths have a Bernoulli representation",
+    "statement": "Under the circuit weighting induced by balanced orientations, half the number of paths between two even-degree terminals has the law of a sum of independent indicators. Charging insertion costs jointly to vertices with identical closed neighborhoods gives a deficit even across small cuts.",
+    "page": 10,
+    "source": "§§2–4"
+  },
+  {
+    "id": "explicit-bounds-for-regular-tournaments",
+    "title": "Explicit bounds for regular tournaments",
+    "statement": "Write W for the orientation count divided by Pauling’s estimate. On K_(d+1) for even d ≥ 2, log W differs from log d + ½ log(π/2) − ¾ + 5/(4d) by an amount strictly between −4/(5d²) and −1/(4d²).",
+    "page": 17,
+    "source": "§5, equation (18)"
+  },
+  {
+    "id": "a-fixed-degree-lower-bound-from-marked-circuits",
+    "title": "A fixed-degree lower bound from marked circuits",
+    "statement": "For fixed even d ≥ 4 and a = log_(d−1) n, the ratio of the Eulerian count to Pauling’s estimate is at least (1 − o(1)) exp(−γ/2) √(πdn/(4a)) uniformly over d-regular pseudographs. Here γ is Euler’s constant.",
+    "page": 23,
+    "source": "Theorem B, §§8–11",
+    "group": "Minimum error"
+  },
+  {
+    "id": "simple-cycles-control-the-logarithmic-correction",
+    "title": "Simple cycles control the logarithmic correction",
+    "statement": "For a d-regular pseudograph of even degree d ≥ 4, sum (d − 1)^(−length) over simple cycles, including loops and digons, to obtain L. Then (log 2)L ≤ log W ≤ K L log d / log(1 + d/μ), where μ is the largest adjacency entry. The upper constant is absolute for simple graphs.",
+    "page": 32,
+    "source": "Theorem C, §§12–15",
+    "group": "Cycle weights"
+  },
+  {
+    "id": "the-minimum-when-degree-and-order-vary-together",
+    "title": "The minimum when degree and order vary together",
+    "statement": "Over d-regular pseudographs on n vertices the smallest Pauling ratio has order √(dn/(1 + log_(d−1) n)), with absolute comparison constants for every n ≥ 1 and even d ≥ 4. The lower bound also applies to simple graphs.",
+    "page": 45,
+    "source": "§17, Theorem 1"
+  },
+  {
+    "id": "leading-constant-at-growing-degree",
+    "title": "The leading lower constant at growing degree",
+    "statement": "The fixed-degree asymptotic lower bound with factor exp(−γ/2) also holds when both d and log_(d−1) n tend to infinity. Its relative error tends to zero as the smaller of these two parameters grows.",
+    "page": 45,
+    "source": "§17, Theorem 2"
+  },
+  {
+    "id": "a-sharp-harmonic-mean-estimate",
+    "title": "A sharp harmonic-mean estimate",
+    "statement": "For simple graphs of positive even degrees with harmonic mean h, log W is bounded above by the sum of (log dᵥ + C)/dᵥ over vertices. The resulting per-vertex bound (log h + C)/h has optimal leading coefficient one, witnessed by complete graphs.",
+    "page": 49,
+    "source": "Theorem D, §18",
+    "group": "Unequal degrees"
+  }
+]

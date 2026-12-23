@@ -1,0 +1,77 @@
+[
+  {
+    "id": "equilibrium-messages-on-a-limiting-tree",
+    "title": "Equilibrium messages on a limiting tree",
+    "statement": "For the ferromagnetic Potts model with integer q ≥ 2 and common color fields, local convergence to a random rooted tree and uniform integrability of degrees give a limiting pressure. It is the attained maximum of Bethe free entropy over measurable cavity messages, even with dependent branches.",
+    "page": 4,
+    "source": "§§1–4",
+    "group": "Tree equilibrium"
+  },
+  {
+    "id": "extremal-iterations-can-miss-the-maximizing-state",
+    "title": "Extremal iterations can miss the maximizing state",
+    "statement": "A graph sequence with two regular regions joined by a single bridge can select a maximizing solution intermediate between the two extremal iterations of the tree recursion.",
+    "page": 12,
+    "source": "§5"
+  },
+  {
+    "id": "a-variational-principle-over-message-distributions",
+    "title": "A variational principle over message distributions",
+    "statement": "For attractive two-state interactions on unimodular Galton–Watson limits, a law of incoming messages replaces the full marked tree in the pressure optimization. Matching incoming messages and constructing boundary randomness justify using independent branches.",
+    "page": 13,
+    "source": "§§6–9",
+    "group": "Message laws"
+  },
+  {
+    "id": "an-early-transition-from-a-finite-third-moment",
+    "title": "An early transition from a finite third moment",
+    "statement": "The distributional method applies to random-cluster pressure for real q ≥ 2. For q > 2, finite third degree moment and mean offspring ν > 1, the zero-field transition occurs strictly before 1/ν in the paper’s parameter and persists in small positive fields.",
+    "page": 20,
+    "source": "§§10–11"
+  },
+  {
+    "id": "two-vertex-weights-give-two-first-order-transitions",
+    "title": "Two vertex weights give two first-order transitions",
+    "statement": "For three colors on a rank-one graph, weights 512 and 512² in proportions 512² to 1 give two distinct jumps for both annealed and quenched pressure. The second separates two strictly positive magnetizations. Both survive a sufficiently small field favoring one color.",
+    "page": 25,
+    "source": "§13, Figure 1",
+    "group": "Two temperature scales"
+  },
+  {
+    "id": "a-common-pareto-cutoff",
+    "title": "A common Pareto cutoff",
+    "statement": "For mixed Poisson degrees with Pareto weight tail proportional to u^(−1−α), α > 1 and ν > 1, the unique Mellin root α* in (1,2) separates continuous onset at 1/ν for α ≤ α* from a jump before it for α > α*. For integer q ≥ 3 the annealed and quenched cutoffs coincide.",
+    "page": 27,
+    "source": "§14 and §17",
+    "group": "Critical tails"
+  },
+  {
+    "id": "rare-pairs-change-the-critical-exponent",
+    "title": "Rare pairs change the critical exponent",
+    "statement": "At the cutoff the quenched objective has an additional stabilizing term of order m^(2α*) from two rare incoming branches. For integer q ≥ 5 this changes the magnetization exponent from the annealed value 1 to 1/(2α* − 2).",
+    "page": 30,
+    "source": "§§16–17"
+  },
+  {
+    "id": "infinitely-many-jumps-after-continuous-onset",
+    "title": "Infinitely many jumps after continuous onset",
+    "statement": "For each integer q ≥ 3, a single smooth decreasing weight density produces infinitely many first-order transitions in both models. Their temperatures accumulate at a continuous onset. A lower-order tail oscillation preserves the leading density and first two moments.",
+    "page": 34,
+    "source": "§18",
+    "group": "Accumulating jumps"
+  },
+  {
+    "id": "finite-laws-preserve-separated-transition-windows",
+    "title": "Finite laws preserve separated transition windows",
+    "statement": "For any prescribed finite number of disjoint jump windows one can retain a transition in each using bounded or finitely supported weights, also for sufficiently small positive fields in both models.",
+    "page": 36,
+    "source": "§19"
+  },
+  {
+    "id": "a-sharper-sufficient-moment-for-a-jump",
+    "title": "A sharper sufficient moment for a jump",
+    "statement": "On unimodular Galton–Watson limits with uniformly integrable degrees and 1 < ν < ∞, finiteness of the degree moment of order 1 + α*(q) suffices for an early first-order transition in zero-field quenched random-cluster pressure for q > 2. No mixed Poisson representation is needed.",
+    "page": 37,
+    "source": "§20, Theorem"
+  }
+]

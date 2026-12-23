@@ -92,6 +92,16 @@ export const topics = {
     title: 'Connectivity in FK–Ising models',
     introduction: 'How likely is a connection from the center of a box to its boundary? For three specified sites, how much do pairwise connection probabilities tell us about the chance that all three belong to one cluster?',
   },
+  potts: {
+    field: 'physics',
+    title: 'Potts models and phase transitions',
+    introduction: 'Can a magnet jump between two ordered states as it cools? In a Potts model on a random graph, even two different vertex weights can produce a second abrupt change in magnetization.',
+  },
+  probability: {
+    field: 'maths',
+    title: 'Probability and random processes',
+    introduction: 'How long can a Gaussian process stay above a barrier? How often does a quadratic form in random signs fall below its mean? Both questions ask what controls the probability of staying on one side of a threshold.',
+  },
 } as const satisfies Record<string, { field: Field; title: string; introduction: string }>;
 
 export type Topic = keyof typeof topics;

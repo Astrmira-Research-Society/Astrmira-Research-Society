@@ -1,0 +1,61 @@
+[
+  {
+    "id": "when-noise-makes-symmetric-confinement-costlier",
+    "title": "When noise makes symmetric confinement costlier",
+    "statement": "For centered stationary Gaussian processes on the integers or the line, independent noise strictly increases the exponential cost of staying in a centered band of any positive width exactly when its spectrum has a nonzero absolutely continuous part. The base spectrum is unrestricted at zero. In continuous time the paper assumes a logarithmic spectral moment.",
+    "page": 3,
+    "source": "§1",
+    "group": "Independent noise"
+  },
+  {
+    "id": "a-strict-criterion-for-one-sided-persistence",
+    "title": "A strict criterion for one-sided persistence",
+    "statement": "If the base spectrum has finite positive symmetric derivative at the origin and the added spectrum has derivative zero there, the persistence exponent above any fixed level increases strictly exactly when the addition has a nonzero absolutely continuous component.",
+    "page": 5,
+    "source": "§2"
+  },
+  {
+    "id": "translated-bands-and-infinite-origin-density",
+    "title": "Translated bands and infinite origin density",
+    "statement": "For finite positive origin density and an addition with zero derivative there, the translated-band rate exists and has the same strictness test as the centered rate. At infinite base density, translations cost nothing on the exponential scale. All fixed half-line rates then vanish even after adding noise.",
+    "page": 8,
+    "source": "§3"
+  },
+  {
+    "id": "one-minimum-variance-controls-all-positive-levels",
+    "title": "One minimum variance controls all positive levels",
+    "statement": "For purely singular spectra, let q(T) be the minimum variance of an average with nonnegative weights of total mass one on the observation interval. Whenever 1/(2Tq(T)) tends to H along a sequence, the costs at all positive levels ℓ tend to ℓ²H along that sequence. Negative levels cost zero.",
+    "page": 12,
+    "source": "§4",
+    "group": "The zero barrier"
+  },
+  {
+    "id": "any-zero-level-rate-with-decaying-correlations",
+    "title": "Any zero-level rate with decaying correlations",
+    "statement": "Mixing stationary Gaussian processes with singular continuous spectrum and zero spectral derivative at the origin realize every zero-level persistence exponent from zero to infinity, in discrete and continuous time. Every fixed negative level has rate zero and every fixed positive level has infinite rate.",
+    "page": 14,
+    "source": "§5"
+  },
+  {
+    "id": "prescribing-the-entire-set-of-subsequential-rates",
+    "title": "Prescribing the entire set of subsequential rates",
+    "statement": "Within the same mixing class, any compact interval in (0,∞) can occur as the complete cluster set of the normalized negative log probability of persistence above zero.",
+    "page": 14,
+    "source": "§5"
+  },
+  {
+    "id": "finite-covariance-anchors-for-dense-observation-grids",
+    "title": "Finite covariance anchors for dense observation grids",
+    "statement": "A second proof controls confinement by fixing finitely many observation coordinates whose covariance estimates survive refinement of the remaining grid. Joining intervals extends the comparison to long records.",
+    "page": 17,
+    "source": "§§6–7",
+    "group": "Alternative constructions"
+  },
+  {
+    "id": "atomic-spectra-can-reproduce-a-persistence-curve",
+    "title": "Atomic spectra can reproduce a persistence curve",
+    "statement": "Both on the lattice and under continuous observation, pure point spectra without a zero atom can prescribe the zero-level rate or its compact interval of limit points. On a shrinking threshold scale, the construction also reproduces the persistence curve of a smooth finite-range reference process.",
+    "page": 23,
+    "source": "§§8–9"
+  }
+]

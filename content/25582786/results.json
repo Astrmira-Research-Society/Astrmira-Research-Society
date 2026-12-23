@@ -1,0 +1,37 @@
+[
+  {
+    "id": "a-planar-counterexample-with-constant-noise",
+    "title": "A planar counterexample with constant noise",
+    "statement": "For a particle rotating around an increasingly tight unit ring, physical entropy production tends to one while the Gaussian reversal cost fitted to the exact covariance has lower limit at least two. Positive frequencies up to four alone contribute about 1.36535 in the limit.",
+    "page": 2,
+    "source": "§1, Figure 1"
+  },
+  {
+    "id": "unbounded-overestimation-in-four-coordinates",
+    "title": "Unbounded overestimation in four coordinates",
+    "statement": "Many separated harmonics drive two extra coordinates at low physical cost. The ratio of the Gaussian spectral estimate to true dissipation becomes arbitrarily large with only four fully observed, time-reversal-even coordinates and constant isotropic diffusion.",
+    "page": 4,
+    "source": "§2"
+  },
+  {
+    "id": "exact-gaussian-snapshots-imply-a-lower-bound",
+    "title": "Exact Gaussian snapshots imply a lower bound",
+    "statement": "For an all-even overdamped stationary Markov diffusion with constant positive-definite diffusion matrix and a Gaussian full-state invariant density, the covariance-matched Gaussian reversal rate G is at most the microscopic rate σ at any driving strength. Under the stated generator assumptions equality holds precisely for affine drift up to null sets.",
+    "page": 6,
+    "source": "§3"
+  },
+  {
+    "id": "a-correction-from-the-nonlinear-current",
+    "title": "A correction from the nonlinear current",
+    "statement": "The short-time antisymmetric covariance slope determines the linear current cost σ_lin. For an exact Gaussian invariant density this gives σ ≥ max(σ_lin, 2G − σ_lin). With equal reversible clocks G can capture at most three eighths of the cost beyond the linear current.",
+    "page": 6,
+    "source": "§3, equation (1)"
+  },
+  {
+    "id": "approximate-gaussianity-loses-relative-control",
+    "title": "Approximate Gaussianity loses relative control",
+    "statement": "With fixed unit sampling interval, unit noise, identity covariance and a common force Lipschitz bound, planar densities approach a Gaussian in both directions of relative entropy and Fisher information and in Wasserstein distance of every order 1 ≤ q < 5. True dissipation tends to zero while the sampled estimate divided by it diverges.",
+    "page": 8,
+    "source": "§4"
+  }
+]

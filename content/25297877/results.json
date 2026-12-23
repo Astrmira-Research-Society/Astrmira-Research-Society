@@ -1,58 +1,106 @@
 [
   {
     "id": "a-coefficient-independent-gain-above-one-half",
-    "title": "A coefficient-independent gain above one half",
-    "statement": "For fixed positive integer coefficients with a + b = c + d and distinct unordered pairs, every sufficiently large N admits a set of at least N^(1/2 + 8 × 10⁻¹²) integers in [1,N] on which ax + by = cz + dw has only constant solutions. The threshold for N may depend on the coefficients.",
-    "page": 1,
-    "source": "Theorem 1"
+    "title": "A coefficient-independent threshold",
+    "statement": "For positive integers a + b = c + d with distinct unordered pairs, every N ≥ 2^(3 × 10^47) admits a subset of [1,N] of size at least N^0.5001 on which ax + by = cz + dw forces all four variables equal. The coefficients may be chosen after N. The set can depend on them.",
+    "page": 4,
+    "source": "§1",
+    "group": "Uniform estimates"
   },
   {
-    "id": "a-limit-of-the-convex-digit-construction",
-    "title": "A limit of the convex digit construction",
-    "statement": "For 119x + y = 85z + 35w the optimised initial-interval singleton lift reaches only exponent 1/2. The five digits 0, 1, 2, 4 and 15 modulo 23 with role-dependent potentials exceed that rate.",
-    "page": 2,
-    "source": "Table 1"
-  },
-  {
-    "id": "reducing-coefficient-divisibility-to-finite-lists",
-    "title": "Reducing coefficient divisibility to finite lists",
-    "statement": "Spacing and arithmetic exclusions reduce the four-vertex divisibility graph to five finite lists. Three remaining obstructions to the convex construction have explicit five-digit witnesses.",
-    "page": 14,
-    "source": "Part II"
+    "id": "a-stronger-exponent-for-fixed-coefficients",
+    "title": "A stronger exponent for fixed coefficients",
+    "statement": "For each fixed admissible equation, let r(N) be the largest size of a set allowing only constant solutions. The infimum over equations of liminf log_N r(N) is at least 0.50010001, including coefficients with square product.",
+    "page": 4,
+    "source": "§1, §§12 and 16"
   },
   {
     "id": "recovering-a-digit-erased-modulo-a-prime",
     "title": "Recovering a digit erased modulo a prime",
-    "statement": "If a prime p ≥ 5 divides exactly one coefficient, recovering the erased digit at later positions gives an exponent strictly above one half for every positive valuation. For p = 3 the same result holds when the valuation is even.",
-    "page": 16,
-    "source": "Part III"
+    "statement": "If a prime p divides exactly one primitive coefficient, delayed recovery beats exponent one half for every positive valuation. At p = 3 the exponent exceeds 0.504, including odd valuations.",
+    "page": 7,
+    "source": "§3 and §7",
+    "group": "Modular constructions"
   },
   {
     "id": "two-unequal-recovery-delays",
     "title": "Two unequal recovery delays",
-    "statement": "When a prime divides exactly two coefficients to unequal positive orders of the same parity, the construction synchronises two delays and gives an exponent strictly above one half. The prime two requires a separate offset-window argument.",
-    "page": 20,
-    "source": "Part IV"
+    "statement": "If a prime divides two coefficients to orders 0 < e < f, the fixed-form exponent exceeds ½ + min(1/20000, 1/(502 log H)) for primitive height H. The argument covers all odd primes and requires matching parity of the orders at two.",
+    "page": 12,
+    "source": "§4, equation (1)"
+  },
+  {
+    "id": "bounding-the-nonsquare-cases",
+    "title": "A nonsquare test at five",
+    "statement": "Suppose five is absent or occurs at two positions to equal positive orders. If the unit part of abcd at five is a nonsquare modulo five, the exponent exceeds 0.503. This includes abcd equal to twice a square under the same order condition.",
+    "page": 16,
+    "source": "§5"
+  },
+  {
+    "id": "reducing-coefficient-divisibility-to-finite-lists",
+    "title": "An equal-order divisibility graph",
+    "statement": "When each prime occurs in two positions with equal valuation, prime powers label the edges of a tetrahedron. The reduction produces a modular construction with rate at least (501/500)√m for some 2 ≤ m ≤ max(H, 32257).",
+    "page": 18,
+    "source": "§6"
+  },
+  {
+    "id": "a-limit-of-the-convex-digit-construction",
+    "title": "Five digits for three exceptional forms",
+    "statement": "The three exceptional coefficient vectors (209,15,−114,−110), (1558,451,−1078,−931) and (119,1,−85,−35) admit five-digit witnesses modulo 23. Four role-dependent integer potentials test all 625 ordered tuples for each form.",
+    "page": 28,
+    "source": "§6, exceptional forms"
   },
   {
     "id": "uniform-compression-at-a-large-isolated-prime",
     "title": "Uniform compression at a large isolated prime",
-    "statement": "If a prime above two billion divides exactly one coefficient, the exponent exceeds 0.5008. The estimate is uniform in its valuation and the remaining residues and requires no square-product condition.",
-    "page": 25,
-    "source": "Part V"
+    "statement": "If a prime above two billion divides exactly one coefficient, the fixed-form exponent exceeds 0.5008 uniformly in the positive valuation and the other residues. The compression does not require a square product.",
+    "page": 39,
+    "source": "§10",
+    "group": "Delayed discrepancies"
   },
   {
-    "id": "bounding-the-nonsquare-cases",
-    "title": "Bounding the nonsquare cases",
-    "statement": "Small nonsquare witnesses and valuation tests leave at most 1,023 nontrivial squarefree kernels for the remaining arithmetic analysis.",
-    "page": 32,
-    "source": "Part VI"
+    "id": "quantitative-recovery-below-the-height-cutoff",
+    "title": "Quantitative recovery below the height cutoff",
+    "statement": "For primitive height H < 10^80 the fixed-form exponent exceeds 0.50010001. The finite interval estimate r(N) ≥ N^0.5001 holds as soon as N ≥ H^(10^45).",
+    "page": 50,
+    "source": "§12",
+    "group": "Height and quadrics"
+  },
+  {
+    "id": "a-subset-sum-test-for-square-products",
+    "title": "A subset-sum test for square products",
+    "statement": "For square product, a collision among the 64 subset sums of the six pair products implies an exponent above 101/200 at every height. The proof classifies integral quadratic relations of unit height, including singular quadrics.",
+    "page": 53,
+    "source": "§13, equation (1)"
+  },
+  {
+    "id": "a-bounded-outgoing-modulus",
+    "title": "A bounded outgoing modulus",
+    "statement": "For H ≥ 10^80, a modular seed of size q exists with 2 ≤ m ≤ H³, log_m q > 0.50010001 and integer potentials bounded by m^32. This gives the finite bound N^0.5001 for N ≥ H^(10^20) without a square-product assumption.",
+    "page": 65,
+    "source": "§§14–16",
+    "group": "Large-height secants"
   },
   {
     "id": "an-alphabet-on-the-eisenstein-conic",
-    "title": "An alphabet on the Eisenstein conic",
-    "statement": "The primitive family satisfying cd = a(a + b) is parametrised by coprime u,v. A modular seed and interval induction handle its exceptional alphabet construction.",
-    "page": 43,
-    "source": "Part IX"
+    "title": "A six-letter seed on the Eisenstein conic",
+    "statement": "In the large-height Eisenstein case a reduction to (1,3,−2,−2) allows a six-letter seed at modulus 29 to lift above the target exponent 0.50010001. The unit quadratic classification identifies the conic through the relation xy + xz + yz = 0.",
+    "page": 68,
+    "source": "§§13 and 16"
+  },
+  {
+    "id": "variable-length-words-in-characteristic-seven",
+    "title": "Variable-length words in characteristic seven",
+    "statement": "In F₇ⁿ there are sets of size Ω(λⁿ/(1+n)^(3/2)) on which x + y + z = 3w forces full equality. Here 22λ^(−3) + 30λ^(−4) = 1, with log₇ λ ≈ 0.5909767. The construction mixes letters of lengths three and four.",
+    "page": 73,
+    "source": "§18",
+    "group": "One common interval"
+  },
+  {
+    "id": "projection-when-coefficients-dwarf-the-interval",
+    "title": "Projection when coefficients dwarf the interval",
+    "statement": "For H ≥ 2^(10^26) and N ≥ 2^(10^6), projection to smaller relations gives r(N) ≥ N^0.59 regardless of the relative sizes of H and N. Combined with the two lower-height bounds, this removes the coefficient dependence of the threshold.",
+    "page": 75,
+    "source": "§19, equation (1)"
   }
 ]

@@ -1,5 +1,545 @@
 [
   {
+    "id": "25582715",
+    "date": "2026-12-24",
+    "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582715",
+    "family": "10.5281/zenodo.25582714",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582715",
+    "license": "cc-by-4.0",
+    "abstract": "A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h + O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.",
+    "keywords": [
+      "Eulerian orientations",
+      "Extremal graph theory",
+      "Regular tournaments",
+      "Pauling estimate",
+      "Cycle counts",
+      "Schrijver's conjecture"
+    ],
+    "versions": [
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25582715",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582715"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "eulerian-orientations-checks.zip",
+        "url": "https://zenodo.org/records/25582715/files/eulerian-orientations-checks.zip"
+      },
+      {
+        "name": "eulerian-orientations-source.zip",
+        "url": "https://zenodo.org/records/25582715/files/eulerian-orientations-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s10240-003-0016-0"
+      }
+    ],
+    "pages": 54,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582737",
+    "date": "2026-12-24",
+    "original": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582737",
+    "family": "10.5281/zenodo.25582736",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582737",
+    "license": "cc-by-4.0",
+    "abstract": "A ferromagnetic Potts model can undergo a first-order transition after it has already ordered. For three colours, two possible vertex weights suffice. We construct laws with any prescribed finite number of jumps and a single smooth decreasing density with infinitely many, accumulating at a continuous onset. These conclusions hold for both annealed and quenched pressure. Our route to the quenched problem starts with a Bethe variational principle on arbitrary locally tree-like sequences with uniformly integrable degrees. On Galton–Watson limits we derive a distributional formula and use it to locate the critical Pareto index. At that index the quenched magnetization exponent differs from its annealed counterpart for every integer q ≥ 5.",
+    "keywords": [
+      "Potts model",
+      "First-order phase transitions",
+      "Bethe variational principle",
+      "Locally tree-like graphs",
+      "Random-cluster model",
+      "Quenched pressure"
+    ],
+    "versions": [
+      {
+        "title": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
+        "doi": "10.5281/zenodo.25582737",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582737"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "potts-equilibrium-source.zip",
+        "url": "https://zenodo.org/records/25582737/files/potts-equilibrium-source.zip"
+      },
+      {
+        "name": "potts-equilibrium-checks.zip",
+        "url": "https://zenodo.org/records/25582737/files/potts-equilibrium-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25332597"
+      }
+    ],
+    "pages": 40,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25297877",
+    "date": "2026-12-24",
+    "original": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582740",
+    "family": "10.5281/zenodo.25297876",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582740",
+    "license": "cc-by-4.0",
+    "abstract": "Let a, b, c, d be positive integers with a + b = c + d and distinct unordered pairs on the two sides. For every N ≥ 2^(3 × 10^47) there is a subset of [1, N] of size at least N^0.5001 on which ax + by = cz + dw forces x = y = z = w. The same threshold works even if the coefficients are chosen after N. For fixed coefficients the lower limit of the exponent is at least 0.50010001. We recover missing digits by delayed decoding, encode residual divisibilities by a graph on four vertices and use a low-height projection when the coefficients dwarf the interval. Finite parts of the proof use exact computation.",
+    "keywords": [
+      "additive combinatorics",
+      "invariant equations",
+      "solution-free sets",
+      "combinatorial degenerations",
+      "lattice geometry",
+      "uniform estimates",
+      "square-root bound"
+    ],
+    "versions": [
+      {
+        "title": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
+        "doi": "10.5281/zenodo.25582740",
+        "date": "2026-12-24",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25582740"
+      },
+      {
+        "title": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
+        "doi": "10.5281/zenodo.25297877",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297877"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "invariant-four-square-root-v2-checks.zip",
+        "url": "https://zenodo.org/records/25582740/files/invariant-four-square-root-v2-checks.zip"
+      },
+      {
+        "name": "invariant-four-square-root-v2-source.zip",
+        "url": "https://zenodo.org/records/25582740/files/invariant-four-square-root-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4064/aa-65-3-259-282"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ITCS.2022.48"
+      }
+    ],
+    "pages": 84,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582772",
+    "date": "2026-12-24",
+    "original": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582772",
+    "family": "10.5281/zenodo.25582771",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582772",
+    "license": "cc-by-4.0",
+    "abstract": "Does the matching polynomial of a biregular incidence graph inherit the inner spectral gap of its universal cover? We give a negative answer even when the incidence matrix itself satisfies a strict left-sided Ramanujan bound. For any fixed unequal degrees at least three and any prescribed finite girth, every sufficiently large admissible order admits a connected simple example with a positive proportion of matching roots a fixed distance inside the gap. The smaller degree two is exceptional. For a uniform random lift of a fixed biregular base the first squared positive matching roots instead approach the edge from above, with an Airy displacement of order m^(−2/3). A two-column recursion gives a direct finite witness independent of the asymptotic argument.",
+    "keywords": [
+      "Ramanujan hypergraphs",
+      "Matching polynomials",
+      "Spectral graph theory",
+      "Biregular graphs",
+      "Random lifts",
+      "Airy asymptotics"
+    ],
+    "versions": [
+      {
+        "title": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
+        "doi": "10.5281/zenodo.25582772",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582772"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ramanujan-matching-gap-source.zip",
+        "url": "https://zenodo.org/records/25582772/files/ramanujan-matching-gap-source.zip"
+      },
+      {
+        "name": "ramanujan-matching-gap-checks.zip",
+        "url": "https://zenodo.org/records/25582772/files/ramanujan-matching-gap-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 34,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582781",
+    "date": "2026-12-24",
+    "original": "Which Spectral Perturbations Change Gaussian Persistence?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582781",
+    "family": "10.5281/zenodo.25582780",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582781",
+    "license": "cc-by-4.0",
+    "abstract": "Adding an independent stationary Gaussian field increases the cost of staying inside a symmetric band strictly if and only if the added spectrum has a nonzero absolutely continuous part. We prove the corresponding result for a half-line and for translated intervals at finite positive spectral density at zero, with zero density there for the increment. For a purely singular spectrum one sequence of minimum variances determines all subsequential rates above every positive level. At level zero even mixing permits any prescribed persistence exponent, or a prescribed compact interval of positive subsequential rates. The examples work for sequences and for continuous observation.",
+    "keywords": [
+      "Stationary Gaussian processes",
+      "Persistence exponents",
+      "Spectral measures",
+      "Small ball probabilities",
+      "Singular continuous spectra",
+      "Mixing"
+    ],
+    "versions": [
+      {
+        "title": "Which Spectral Perturbations Change Gaussian Persistence?",
+        "doi": "10.5281/zenodo.25582781",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582781"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "gaussian-persistence-spectrum-checks.zip",
+        "url": "https://zenodo.org/records/25582781/files/gaussian-persistence-spectrum-checks.zip"
+      },
+      {
+        "name": "gaussian-persistence-spectrum-source.zip",
+        "url": "https://zenodo.org/records/25582781/files/gaussian-persistence-spectrum-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/cpa.22255"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0022-1236(76)90004-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.spa.2017.09.008"
+      }
+    ],
+    "pages": 30,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582786",
+    "date": "2026-12-24",
+    "original": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582786",
+    "family": "10.5281/zenodo.25582785",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582786",
+    "license": "cc-by-4.0",
+    "abstract": "A Gaussian process fitted to the exact two-time covariance of a Langevin particle can dissipate arbitrarily more than the particle. Four fully observed Cartesian coordinates and constant isotropic noise suffice. In the other direction, an exactly Gaussian stationary density of the full state makes the spectral estimate a lower bound at every driving strength, even when the paths are non-Gaussian. Equality characterizes affine drift. We quantify the contribution of the nonlinear current and construct near-equilibrium particles for which two-sided relative entropy and Fisher information tend to zero while the relative error of the sampled estimate diverges.",
+    "keywords": [
+      "Stochastic thermodynamics",
+      "Entropy production",
+      "Langevin dynamics",
+      "Time reversal",
+      "Gaussian processes",
+      "Spectral estimation"
+    ],
+    "versions": [
+      {
+        "title": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
+        "doi": "10.5281/zenodo.25582786",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582786"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "spectral-dissipation-source.zip",
+        "url": "https://zenodo.org/records/25582786/files/spectral-dissipation-source.zip"
+      },
+      {
+        "name": "spectral-dissipation-checks.zip",
+        "url": "https://zenodo.org/records/25582786/files/spectral-dissipation-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1038/s41467-020-20281-2"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25582794",
+    "date": "2026-12-24",
+    "original": "When Do Substring Compositions Count Ribbon Schur Functions?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582794",
+    "family": "10.5281/zenodo.25582793",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582794",
+    "license": "cc-by-4.0",
+    "abstract": "Record the letter counts of every contiguous substring of a binary word of length B − 1, retaining multiplicities but forgetting positions. When is the number of possible records the number of distinct ribbon Schur functions of size B? We prove the list proposed by Labelle in response to Weiss. Equality holds precisely when B has at most two prime factors with multiplicity, is four times a prime, or is 16 or 18. The same lengths characterize generation by factor reversals over every finite alphabet. At four times an odd prime we classify all records with four readings, using the binary sequence lemmas of Fathi. At every strict length we exhibit an indecomposable obstruction.",
+    "keywords": [
+      "Substring compositions",
+      "Ribbon Schur functions",
+      "String reconstruction",
+      "Equicomposable strings",
+      "Tossprints",
+      "Combinatorics on words"
+    ],
+    "versions": [
+      {
+        "title": "When Do Substring Compositions Count Ribbon Schur Functions?",
+        "doi": "10.5281/zenodo.25582794",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582794"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ribbon-tossprints-checks.zip",
+        "url": "https://zenodo.org/records/25582794/files/ribbon-tossprints-checks.zip"
+      },
+      {
+        "name": "ribbon-tossprints-source.zip",
+        "url": "https://zenodo.org/records/25582794/files/ribbon-tossprints-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1137/140962486"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25112025"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.aim.2005.05.014"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25582799",
+    "date": "2026-12-24",
+    "original": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25582799",
+    "family": "10.5281/zenodo.25582798",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25582799",
+    "license": "cc-by-4.0",
+    "abstract": "For a centred quadratic form in independent fair signs, how small can the probability of a nonpositive value be? Eight signs force at least 3/16. Nine signs allow 47/256, already for a centred Gram matrix of rank four. The lower certificate at eight signs is an integer covering argument on the two parity classes of the antipodal cube. The upper example removes just one antipodal pair. Iterating this operation bounds the unrestricted constant by one minus the Kempner number. In the other direction each open sign of every nonconstant centred polynomial of degree at most two has probability greater than 3/40.",
+    "keywords": [
+      "Rademacher chaos",
+      "Quadratic forms",
+      "Anti-concentration",
+      "Tomaszewski conjecture",
+      "Kempner number",
+      "Moment inequalities"
+    ],
+    "versions": [
+      {
+        "title": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
+        "doi": "10.5281/zenodo.25582799",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582799"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "quadratic-sign-tails-source.zip",
+        "url": "https://zenodo.org/records/25582799/files/quadratic-sign-tails-source.zip"
+      },
+      {
+        "name": "quadratic-sign-tails-checks.zip",
+        "url": "https://zenodo.org/records/25582799/files/quadratic-sign-tails-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/rsa.70024"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
     "id": "25578116",
     "date": "2026-12-23",
     "original": "The Post Correspondence Problem: From Three Tiles to Free Groups",
@@ -5361,69 +5901,6 @@
       }
     ],
     "pages": 9,
-    "html": true
-  },
-  {
-    "id": "25297877",
-    "date": "2026-12-16",
-    "original": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25297877",
-    "family": "10.5281/zenodo.25297876",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25297877",
-    "license": "cc-by-4.0",
-    "abstract": "There is an absolute ε > 0 such that for all positive integers a,b,c,d with a+b=c+d and {a,b} ≠ {c,d}, every sufficiently large N admits a set of at least N^(1/2+ε) integers in [1,N] on which ax+by=cz+dw forces x=y=z=w. We obtain ε = 8 × 10⁻¹² by a computer-assisted proof. The exponent is uniform in the coefficients. The threshold for N may depend on them. At primes that erase one or two variables we recover the missing digits at later positions. The remaining divisibilities form a graph on four vertices. A spacing argument reduces the graph to five finite lists, where three obstructions to the convex construction admit explicit five-digit certificates.",
-    "keywords": [
-      "additive combinatorics",
-      "invariant equations",
-      "solution-free sets",
-      "combinatorial degenerations",
-      "lattice geometry"
-    ],
-    "versions": [
-      {
-        "title": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
-        "doi": "10.5281/zenodo.25297877",
-        "date": "2026-12-16",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25297877"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "invariant-four-square-root-source.zip",
-        "url": "https://zenodo.org/records/25297877/files/invariant-four-square-root-source.zip"
-      },
-      {
-        "name": "invariant-four-square-root-checks.zip",
-        "url": "https://zenodo.org/records/25297877/files/invariant-four-square-root-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ITCS.2022.48"
-      }
-    ],
-    "pages": 45,
     "html": true
   },
   {

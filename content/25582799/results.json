@@ -1,0 +1,44 @@
+[
+  {
+    "id": "nine-signs-are-the-first-to-beat-three-sixteenths",
+    "title": "Nine signs are the first to beat three sixteenths",
+    "statement": "For centered quadratic forms in independent fair signs, the minimum probability of a nonpositive value is 3/16 for five through eight signs and at least 3/16 for fewer. Nine signs admit an example with probability 47/256.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-four-dimensional-witness-with-no-ties",
+    "title": "A four-dimensional witness with no ties",
+    "statement": "An overlapping rank-one update leaves exactly 94 of 512 patterns negative, two fewer than the padded five-sign example. The form admits a Gram representation in four dimensions before centering, giving the same upper bound for the vector inequality.",
+    "page": 2,
+    "source": "§1"
+  },
+  {
+    "id": "an-integer-covering-certificate-at-eight-signs",
+    "title": "An integer covering certificate at eight signs",
+    "statement": "Positive measures annihilating all pair characters impose hitting constraints on the nonpositive set. Applying these constraints to the two parity classes of the antipodal cube forces at least 48 of 256 sign patterns to be nonpositive.",
+    "page": 3,
+    "source": "§2"
+  },
+  {
+    "id": "an-upper-bound-from-the-kempner-number",
+    "title": "An upper bound from the Kempner number",
+    "statement": "For 2^j + 1 signs, a tie-free Gram construction of rank j + 1 attains probability at most 1 − Σᵢ₌₀ʲ 2^(−2^i). The unrestricted infimum is at most one minus the Kempner number, approximately 0.18357849.",
+    "page": 4,
+    "source": "§3"
+  },
+  {
+    "id": "the-cost-of-preserving-every-positive-pattern",
+    "title": "The cost of preserving every positive pattern",
+    "statement": "If every old positive pattern must stay positive under every extension of an n-sign witness in the construction, no new pattern can be rescued before 2n − 1 signs. Exactly one additional antipodal pair is possible at 2n − 1 and two at 2n.",
+    "page": 4,
+    "source": "§3, local obstruction"
+  },
+  {
+    "id": "strict-open-tail-and-moment-inequalities",
+    "title": "Strict open-tail and moment inequalities",
+    "statement": "Every nonconstant centered real polynomial X of degree at most two in fair independent signs has both P(X > 0) and P(X < 0) strictly above 3/40, even with an atom at zero. Its L¹ norm exceeds 21/50 of its L² norm.",
+    "page": 7,
+    "source": "§4"
+  }
+]

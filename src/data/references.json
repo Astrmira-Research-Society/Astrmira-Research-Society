@@ -473,20 +473,24 @@
   ],
   "25297877": [
     {
-      "page": 45,
+      "page": 84,
       "text": "I. Z. Ruzsa. Solving a linear equation in a set of integers I. Acta Arith. 65 (1993), 259–282."
     },
     {
-      "page": 45,
+      "page": 84,
       "text": "P. Hametner and J. Solymosi. Large solution-free sets via combinatorial degenerations. arXiv:2609.13972."
     },
     {
-      "page": 45,
+      "page": 84,
       "text": "M. Christandl, O. Fawzi, H. Ta and J. Zuiddam. Larger corner-free sets from combinatorial degenerations. ITCS (2022), article 48. doi:10.4230/LIPIcs.ITCS.2022.48."
     },
     {
-      "page": 45,
+      "page": 84,
       "text": "P. Hametner and F. Tyrrell. Beating product constructions for linear equations over finite fields. arXiv:2606.12194."
+    },
+    {
+      "page": 84,
+      "text": "X. Cao and W. Xiao. A uniform gain over the square-root bound for invariant equations ax+by=cz+dw. Version 1. doi:10.5281/zenodo.25297877."
     }
   ],
   "25297734": [
@@ -6719,6 +6723,144 @@
     {
       "page": 213,
       "text": "N. Haug and T. Prellberg. Uniform asymptotics of area-weighted Dyck paths. arXiv:1412.5108."
+    }
+  ],
+  "25582715": [
+    {
+      "page": 54,
+      "text": "A. Schrijver. Bounds on the number of Eulerian orientations. Combinatorica 3 (1983), 375–380."
+    },
+    {
+      "page": 54,
+      "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Correlation between residual entropy and spanning tree entropy of ice-type models on graphs. arXiv:2409.04989."
+    },
+    {
+      "page": 54,
+      "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Cumulant expansion for counting Eulerian orientations. arXiv:2309.15473."
+    },
+    {
+      "page": 54,
+      "text": "S. Srimani, J. Verstraëte and J. Yang. Counting Eulerian orientations in regular graphs. arXiv:2611.29726."
+    }
+  ],
+  "25582737": [
+    {
+      "page": 40,
+      "text": "A. Dembo, A. Montanari and N. Sun. Factor models on locally tree-like graphs. arXiv:1110.4821."
+    },
+    {
+      "page": 40,
+      "text": "A. Basak, A. Dembo and A. Sly. Potts and random cluster measures on locally regular-tree-like graphs. arXiv:2312.16008."
+    },
+    {
+      "page": 40,
+      "text": "C. Giardinà, C. Giberti, R. van der Hofstad, G. Janssen and N. Maitra. Annealed Potts models on rank-1 inhomogeneous random graphs. arXiv:2502.10553."
+    },
+    {
+      "page": 40,
+      "text": "V. H. Can and R. van der Hofstad. Random cluster models on random graphs. arXiv:2503.17636."
+    },
+    {
+      "page": 40,
+      "text": "F. Bencs, M. Borbényi and P. Csikvári. Random cluster model on locally tree-like graphs for all non-negative q,w. arXiv:2612.19358."
+    },
+    {
+      "page": 40,
+      "text": "F. Bencs and M. Borbényi. Local weak limits of the random-cluster model. arXiv:2612.19376."
+    },
+    {
+      "page": 40,
+      "text": "X. Cao and W. Xiao. A local variational principle for attractive systems. doi:10.5281/zenodo.25332597."
+    }
+  ],
+  "25582772": [
+    {
+      "page": 34,
+      "text": "Y.-M. Song, Y.-Z. Fan and Z. Miao. Hypergraph coverings and Ramanujan hypergraphs. arXiv:2310.01771, v2."
+    },
+    {
+      "page": 34,
+      "text": "A. W. Marcus, D. A. Spielman and N. Srivastava. Interlacing families I. Bipartite Ramanujan graphs of all degrees. arXiv:1304.4132."
+    },
+    {
+      "page": 34,
+      "text": "C. Hall, D. Puder and W. F. Sawin. Ramanujan coverings of graphs. arXiv:1506.02335."
+    },
+    {
+      "page": 34,
+      "text": "A. W. Marcus, D. A. Spielman and N. Srivastava. Finite free convolutions of polynomials."
+    }
+  ],
+  "25582781": [
+    {
+      "page": 30,
+      "text": "N. Feldheim, O. Feldheim and S. Mukherjee. Persistence and ball exponents for Gaussian stationary processes. doi:10.1002/cpa.22255. We use the numbering of arXiv:2112.04820."
+    },
+    {
+      "page": 30,
+      "text": "A. Chakrabarty and G. Samorodnitsky. Asymptotic behaviour of high Gaussian minima. doi:10.1016/j.spa.2017.09.008."
+    },
+    {
+      "page": 30,
+      "text": "J. Li and T. Sahlsten. Trigonometric series and self-similar sets. arXiv:1902.00426."
+    },
+    {
+      "page": 30,
+      "text": "R. Latała and D. Matlak. Royen’s proof of the Gaussian correlation inequality. arXiv:1512.08776."
+    },
+    {
+      "page": 30,
+      "text": "M. Fathi, N. Gozlan and M. Prodhomme. A proof of the Caffarelli contraction theorem via entropic regularization. arXiv:1904.06053."
+    }
+  ],
+  "25582786": [
+    {
+      "page": 10,
+      "text": "D. S. Seara, B. B. Machta and M. P. Murrell. Irreversibility in dynamical phases and transitions. Nature Communications (2021). doi:10.1038/s41467-020-20281-2."
+    },
+    {
+      "page": 10,
+      "text": "Evidence Press. Fixed correlations and weak dissipation. Online research report."
+    },
+    {
+      "page": 10,
+      "text": "A. Dechant. Thermodynamic constraints on the power spectral density in and out of equilibrium. arXiv:2306.00417."
+    },
+    {
+      "page": 10,
+      "text": "I. Di Terlizzi, M. Baiesi and F. Ritort. Variance sum rule, proofs and solvable models. arXiv:2403.10442."
+    }
+  ],
+  "25582794": [
+    {
+      "page": 9,
+      "text": "P. Weiss, question, and A. Labelle, answer. Why do tossprints almost count ribbon Schur functions? MathOverflow."
+    },
+    {
+      "page": 9,
+      "text": "L. J. Billera, H. Thomas and S. van Willigenburg. Decomposable compositions, symmetric quasisymmetric functions and equality of ribbon Schur functions. doi:10.1016/j.aim.2005.05.014."
+    },
+    {
+      "page": 9,
+      "text": "J. Acharya, H. Das, O. Milenkovic, A. Orlitsky and S. Pan. String reconstruction from substring compositions. doi:10.1137/140962486."
+    },
+    {
+      "page": 10,
+      "text": "K. Fathi. How many strings share a substring record? The sharp power bound and independent reversals. Theorem 13.5, Lemmas 13.6–13.7 and Section 17. doi:10.5281/zenodo.25112025."
+    }
+  ],
+  "25582799": [
+    {
+      "page": 10,
+      "text": "L. Hollom and J. Portier. Tight anti-concentration of Rademacher sums. Random Structures & Algorithms. doi:10.1002/rsa.70024."
+    },
+    {
+      "page": 10,
+      "text": "Eriksson. Vector Tomaszewski inequalities, version 1, Section 7.2."
+    },
+    {
+      "page": 10,
+      "text": "P. Ivanisvili and T. Tkocz. Comparison of moments of Rademacher chaoses. arXiv:1807.04358."
     }
   ]
 }

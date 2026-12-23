@@ -1,0 +1,44 @@
+[
+  {
+    "id": "exactly-when-substring-records-count-ribbon-schur-functions",
+    "title": "Exactly when substring records count ribbon Schur functions",
+    "statement": "For binary words of length B − 1, the number of distinct multisets of substring compositions equals the number of distinct ribbon Schur functions of size B exactly when B has at most two prime factors counted with multiplicity, B is four times a prime, or B is 16 or 18.",
+    "page": 1,
+    "source": "Theorem on equality lengths"
+  },
+  {
+    "id": "indecomposable-witnesses-at-every-strict-length",
+    "title": "Indecomposable witnesses at every strict length",
+    "statement": "At each remaining B a collision already occurs among words indecomposable under interleaving. For odd B with at least three prime factors, divide out its smallest and largest prime factors to obtain M. Every record at M lifts to a primitive record at B with at least twice as many readings.",
+    "page": 2,
+    "source": "§1"
+  },
+  {
+    "id": "four-readings-at-four-times-an-odd-prime",
+    "title": "Four readings at four times an odd prime",
+    "statement": "For B = 4p with p an odd prime, every four-reading class comes from independent reversal of two nonpalindromic factors with length parameters 4 and p in a uniquely determined order. All other classes are reversal orbits. The proof uses Fathi’s binary sequence lemmas.",
+    "page": 4,
+    "source": "§2"
+  },
+  {
+    "id": "counting-the-four-reading-classes",
+    "title": "Counting the four-reading classes",
+    "statement": "For Q named letters write N_d = (Q^(d−1) − Q^⌊d/2⌋)/2. At B = 4p for odd prime p there are exactly 2N₄N_p four-reading classes and (Q^(4p−1) + Q^(2p))/2 − 2N₄N_p distinct records.",
+    "page": 4,
+    "source": "§2, counting formula"
+  },
+  {
+    "id": "the-same-length-classification-for-every-alphabet",
+    "title": "The same length classification for every alphabet",
+    "statement": "For every finite alphabet of at least two named letters, independent reversal of canonical interleaving factors generates every record exactly at the binary equality lengths. The ribbon Schur interpretation concerns the binary case.",
+    "page": 7,
+    "source": "§3"
+  },
+  {
+    "id": "removing-overlaps-between-two-formats",
+    "title": "Removing overlaps between two formats",
+    "statement": "At B = 18, the four-reading records have 3- or 6-format with both factors nonpalindromic. Accounting for records admitting both formats gives exactly 2N₃N₆ − QN₃² such records. Every other record is a reversal orbit.",
+    "page": 7,
+    "source": "§3, the case B = 18"
+  }
+]
