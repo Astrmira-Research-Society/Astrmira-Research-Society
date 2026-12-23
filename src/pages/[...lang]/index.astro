@@ -1,7 +1,7 @@
 ---
 import Site from '../../layouts/Site.astro';
 import { languagePaths, text, societyName, url, type Language } from '../../data/site';
-import { homeSelection, featuredBook } from '../../data/research';
+import { homeSelection, featuredBooks } from '../../data/research';
 import library from '../../i18n/library.json';
 import BookFeature from '../../components/BookFeature.astro';
 import Works from '../../components/Works.astro';
@@ -30,12 +30,14 @@ const name = societyName(lang);
     </div>
     <Works lang={lang} papers={homeSelection} />
   </section>
-  {featuredBook && <section class="wrap split highlights volume-selection">
+  {featuredBooks.length > 0 && <section class="wrap split highlights volume-selection">
     <div class="side">
       <h2>{library[lang].monograph}</h2>
       <Link href={url(lang,'research')+'?form=monograph'}>{t.home.library}</Link>
     </div>
-    <BookFeature lang={lang} paper={featuredBook}/>
+    <div class="home-books">
+      {featuredBooks.map(paper => <BookFeature lang={lang} paper={paper} home />)}
+    </div>
   </section>}
   <section class="wrap split company">
     <div class="side">
@@ -50,6 +52,35 @@ const name = societyName(lang);
     </div>
   </section>
 </Site>
+<style>
+  .home-books {
+    container-type: inline-size;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 7%;
+  }
+  @media (min-width:761px) and (max-width:1160px) {
+    .volume-selection {
+      display: block;
+    }
+    .volume-selection .side {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 38px;
+    }
+    .volume-selection .side :global(.go) {
+      margin-top: 0;
+    }
+  }
+  @media (max-width:760px) {
+    .home-books {
+      grid-template-columns: minmax(0, 1fr);
+      row-gap: 36px;
+    }
+  }
+</style>
 <script>
   import '../../scripts/illustrations/galaxy';
 </script>

@@ -9,27 +9,32 @@ import ui from '../i18n/reader.json';
 interface Props {
   lang: Language;
   paper: Paper;
+  home?: boolean;
 }
-const { lang, paper } = Astro.props;
+const { lang, paper, home } = Astro.props;
 const title = paper.original,
   href = url(lang, 'research/' + paper.id);
 const volume = volumeOf(paper)!,
   l = labels[lang],
   u = ui[lang];
 ---
-<div class="feature">
+<div class:list={['feature', { home }]}>
   <div class="spread">
     <a href={href} aria-label={title} class="art"><BookCover paper={paper}/></a>
     <div class="info">
       <div class="facts">{structure(volume,l.structure)}<span>{paper.venue || text(lang).book.preprint}</span></div>
       <h2 lang="en" dir="ltr"><a class="ab-details" href={href}>{title}</a></h2>
-      <p dir="ltr" lang="en">{paper.authors.map(a=>a.name).join(' · ')}</p>
+      <p dir="ltr" lang="en">{home
+        ? paper.authors.map((a,i)=><>{i>0 && ' '}<span>{a.name}</span></>)
+        : paper.authors.map(a=>a.name).join(' · ')}</p>
       <div class="routes">
         <a href={href+'#contents'}><Icon name="list"/>{u.contents}</a>
-        {editionsOf(volume).map(ed=>{
-          const action=volume.expanded ? l[ed] : l.readBook;
-          return <a data-version={ed} data-label={action} href={editionPath(paper,ed)+'?lang='+lang}>{action} <bdi>{volume[ed]+' '+l.pages}</bdi><Icon name="arrow"/></a>;
-        })}
+        <div class="versions">
+          {editionsOf(volume).map(ed=>{
+            const action=volume.expanded ? l[ed] : l.readBook;
+            return <a data-version={ed} data-label={action} href={editionPath(paper,ed)+'?lang='+lang}>{action} <bdi>{volume[ed]+' '+l.pages}</bdi><Icon name="arrow"/></a>;
+          })}
+        </div>
       </div>
     </div>
   </div>
@@ -93,6 +98,9 @@ const volume = volumeOf(paper)!,
     gap: 0.56em;
     min-height: 44px;
   }
+  .versions {
+    display: contents;
+  }
   .routes a:hover,
   .info h2 a:hover {
     color: var(--blue);
@@ -119,6 +127,103 @@ const volume = volumeOf(paper)!,
     .facts,
     .routes a {
       font-size: 13px;
+    }
+  }
+  .home {
+    container-type: normal;
+    display: grid;
+    grid-row: span 5;
+    grid-template-rows: subgrid;
+  }
+  .home .spread,
+  .home .info {
+    display: contents;
+  }
+  .home .art {
+    width: min(54%, 235px);
+    margin-bottom: clamp(22px, 2.8cqw, 30px);
+  }
+  .home .facts {
+    gap: 3px 1.6em;
+    align-self: end;
+    overflow: hidden;
+    text-wrap: balance;
+    font-size: 13px;
+  }
+  .home .facts span {
+    position: relative;
+    padding: 0;
+    border: 0;
+  }
+  .home .facts span::before {
+    content: '';
+    position: absolute;
+    inset-block: 0.22em;
+    inset-inline-start: -0.8em;
+    border-inline-start: 1px solid var(--hair);
+  }
+  .home .info h2 {
+    margin: 14px 0 12px;
+    font-size: clamp(22px, 2.9cqw, 30px);
+    line-height: 1.18;
+    text-wrap: pretty;
+  }
+  .home .info p {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 0.95em;
+    overflow: hidden;
+    font-size: clamp(16px, 1.85cqw, 19px);
+  }
+  .home .info p span {
+    position: relative;
+  }
+  .home .info p span + span::before {
+    content: '·';
+    position: absolute;
+    left: -0.95em;
+    width: 0.95em;
+    text-align: center;
+  }
+  .home .routes {
+    align-items: start;
+    column-gap: clamp(12px, 1.8cqw, 22px);
+    margin-top: 20px;
+    padding-top: 6px;
+  }
+  .home .versions {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    column-gap: inherit;
+  }
+  .home .routes a {
+    font-size: 13px;
+    gap: 0.4em;
+  }
+  @media (max-width:760px) {
+    .home {
+      grid-row: auto;
+      grid-template-rows: auto auto auto auto;
+      grid-template-columns: min(32%, 168px) minmax(0, 1fr);
+      column-gap: 6%;
+    }
+    .home .art {
+      grid-row: 1 / 4;
+      align-self: center;
+      width: 100%;
+      margin: 0;
+    }
+    .home .info h2 {
+      font-size: clamp(18px, 5.25cqw, 26px);
+      margin: 10px 0;
+    }
+    .home .info p {
+      font-size: 15px;
+    }
+    .home .routes {
+      grid-column: 1 / -1;
+      margin-top: 15px;
     }
   }
 </style>

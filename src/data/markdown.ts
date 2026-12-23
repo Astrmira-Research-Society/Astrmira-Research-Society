@@ -8,7 +8,7 @@ import {
   type Language,
 } from './site';
 import { members } from './members';
-import { categories, featuredBook, homeSelection, papers, topics, worksOf, type Paper } from './research';
+import { categories, featuredBooks, homeSelection, papers, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
 import { resultMarkdown } from './results';
@@ -108,8 +108,8 @@ export function markdownViews() {
         ].join(' · '),
         '## ' + t.home.selected,
         list(lang, homeSelection),
-        featuredBook && '## '+library[lang].monograph,
-        featuredBook && list(lang,[featuredBook]),
+        featuredBooks.length ? '## ' + library[lang].monograph : undefined,
+        list(lang, featuredBooks),
         [
           link(u.bibliography, '/papers/'),
           link('JSON', '/research/index.json'),

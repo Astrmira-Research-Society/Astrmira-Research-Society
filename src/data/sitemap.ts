@@ -4,7 +4,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { workPath, topicPath } from './indexing';
 import records from './records.json';
 import { languages, url } from './site';
-import { categories, featuredBook, homeSelection, papers, worksOf } from './research';
+import { categories, featuredBooks, homeSelection, papers, worksOf } from './research';
 import { members } from './members';
 
 const catalogue = 'src/data/records.json';
@@ -127,7 +127,7 @@ export async function sitemapDates() {
   add('/papers/', 'list');
   for (const lang of languages) {
     add(url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id),
-      ...(featuredBook ? ['entry/' + featuredBook.id, 'text/' + featuredBook.id] : []));
+      ...featuredBooks.flatMap(p => ['entry/' + p.id, 'text/' + p.id]));
     add(url(lang, 'about'), lang + '/about');
     add(url(lang, 'join'), lang + '/join');
     add(url(lang, 'members'), lang + '/members', profiles);
