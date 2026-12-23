@@ -1267,7 +1267,7 @@ html:lang(zh) .about .chapter > p {
     flex-wrap: wrap;
     gap: 2px 7px;
   }
-  html:not(:lang(zh)) .notation em {
+  html:not(:lang(zh)) .notation span + em {
     display: none;
   }
   html:not(:lang(zh)) .notation span {

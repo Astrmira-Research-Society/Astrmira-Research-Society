@@ -59,7 +59,7 @@ export function selectPapers(ids: string[], from = papers) {
     return paper;
   });
 }
-export const homeSelection = selectPapers(['25297734', '25297877', '25156159']);
+export const homeSelection = selectPapers(['25297734', '25332340', '25458504']);
 export const featuredBooks = papers.filter(p => p.form === 'monograph');
 export const worksOf = (slug: string) => papers.filter((p) => p.authors.some((a) => a.member === slug));
 export const doiLink = (paper: Paper) => 'https://doi.org/' + paper.doi;
