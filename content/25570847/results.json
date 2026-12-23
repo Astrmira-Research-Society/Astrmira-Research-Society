@@ -1,0 +1,44 @@
+[
+  {
+    "id": "the-exact-rank-spectrum-under-a-condition-on-the-double",
+    "title": "The exact rank spectrum under a condition on the double",
+    "statement": "Let E be the proper equalizer of two embeddings of a free group of rank n ≥ 2 into a free group. If the double along E is virtually residually free, the possible ranks of E are exactly 0 through 2n − 2. Every value already occurs with a rank-two target and a double that is a limit group.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "an-euler-characteristic-bound-for-several-copies",
+    "title": "An Euler characteristic bound for several copies",
+    "statement": "Glue k ≥ 2 copies of Fₙ along the same proper equalizer by identity maps. Virtual residual freeness forces the amalgam to be virtually a nonabelian limit group and gives (k − 1) rank E ≤ kn − 2.",
+    "page": 1,
+    "source": "Proposition 2"
+  },
+  {
+    "id": "controlling-all-conjugate-intersections-at-once",
+    "title": "Controlling all conjugate intersections at once",
+    "statement": "For every noncyclic finitely generated subgroup P of the source, sum the reduced ranks of P ∩ dEd⁻¹ over the double cosets P d E. Only finitely many terms are nonzero and their sum is at most (k · reduced rank(P) − 1)/(k − 1).",
+    "page": 1,
+    "source": "Proposition 2 and proof"
+  },
+  {
+    "id": "two-marked-heights-per-generator",
+    "title": "Two marked heights per generator",
+    "statement": "For distinct positive marks mᵢ, the extremal embeddings agree on each xᵢ and its conjugate by t raised to the marked power mᵢ. These 2n − 2 elements freely generate the whole equalizer. Homology in an abelian cover rules out further generators.",
+    "page": 2,
+    "source": "Lemma 3 and §3"
+  },
+  {
+    "id": "filling-the-spectrum-while-preserving-the-double",
+    "title": "Filling the spectrum while preserving the double",
+    "statement": "Extensions of maximal centralizers give limit groups at the even extremal ranks. A shared fresh letter supplies the odd ranks, while padding by disjoint target letters raises source rank without changing the equalizer.",
+    "page": 3,
+    "source": "Completion of Theorem 1"
+  },
+  {
+    "id": "nilpotent-separation-places-no-comparable-restriction-on-rank",
+    "title": "Nilpotent separation places no comparable restriction on rank",
+    "statement": "The equalizer double of arbitrary homomorphisms between free groups with finite-rank source is residually torsion-free nilpotent. For maximum image length M and double word length N, the separating class is bounded by 2N(1 + 8MN(2N − 1)).",
+    "page": 4,
+    "source": "Proposition 4"
+  }
+]

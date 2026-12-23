@@ -72,6 +72,11 @@ export const topics = {
     title: 'Group structure and decidability',
     introduction: 'The elements on which two free-group embeddings agree form a subgroup called the equalizer. How large can its rank be? Can we decide whether it contains a nonidentity element? This collection also covers conjugacy classes and self-similar groups.',
   },
+  symbolic: {
+    field: 'maths',
+    title: 'Symbolic dynamics and coding',
+    introduction: 'A bi-infinite sequence can have two readings that never agree on a word boundary. Which codes allow this? At the scale of a whole shift space, passing from a discrete shift to a continuous flow raises a related question. Which symmetries remember where one step ends and the next begins?',
+  },
   adic: {
     field: 'maths',
     title: 'p-adic analysis and fractal geometry',

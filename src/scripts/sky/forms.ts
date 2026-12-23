@@ -157,6 +157,12 @@ function form(
     }
     case 'groups':
       return torus(a, u, 3, 4, 0.225);
+    case 'symbolic': {
+      // Two interleaved readings of a closed orbit, offset by half a period.
+      const phase = 5 * a + (u < 0.5 ? 0 : PI);
+      const width = 2 * fract(2 * u) - 1;
+      return ring(0.65 + 0.15 * cos(phase) + 0.13 * width, a, 0.29 * sin(phase) + 0.1 * width);
+    }
     case 'adic': {
       let r = 0,
         v = u;
@@ -231,6 +237,7 @@ const orientations: Record<string, Vec> = {
   recovery: [0.41, -0.45, 0.18],
   graphs: [0.12, 0.54, -0.2],
   groups: [-0.6, 0.26, 0.54],
+  symbolic: [0.48, -0.24, 0.17],
   adic: [0.56, -0.45, 0.37],
   logic: [0.74, 0.21, -0.29],
   systems: [0.53, -0.39, -0.1],

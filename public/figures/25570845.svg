@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{opacity:0.23}33.33%{opacity:1}66.67%{opacity:1}100%{opacity:0.23}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{transform:translate(0px,0px)}50%{transform:translate(204px,0px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m1{animation:m1 7.2s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M84,16 84,134" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><circle cx="84" cy="73" r="3" class="g" stroke="none" fill="currentColor"/><path d="M144,16 144,134" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><circle cx="144" cy="73" r="3" class="i" stroke="none" fill="currentColor"/><path d="M192,16 192,134" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><circle cx="192" cy="73" r="3" class="i" stroke="none" fill="currentColor"/><path d="M18,40 222,40" class="f" opacity="0.65" stroke-width="0.9"/><path d="M18,40 30,40 30,23 42,23 42,23 54,23 54,40 66,40 66,40 78,40 78,40 90,40 90,40 102,40 102,23 114,23 114,23 126,23 126,40 138,40 138,40 150,40 150,40 162,40 162,23 174,23 174,23 186,23 186,40 198,40 198,40 210,40 210,40 222,40" class="i" stroke-width="1.6"/><path d="M18,125 222,125" class="f" opacity="0.65" stroke-width="0.9"/><path d="M18,125 30,125 30,108 42,108 42,108 54,108 54,125 66,125 66,125 78,125 78,108 90,108 90,125 102,125 102,108 114,108 114,108 126,108 126,125 138,125 138,125 150,125 150,125 162,125 162,108 174,108 174,108 186,108 186,125 198,125 198,125 210,125 210,125 222,125" class="i" stroke-width="1.6"/><path d="M18,86 78,86 78,73 222,73" class="g" stroke-width="1.7"/><g class="m0" opacity="0.95"><path d="M78,125 78,108 90,108 90,125" class="g" stroke-width="2.6"/></g><g class="m1" ><path d="M18,16 18,134" class="g" stroke-width="1.3"/><path d="M18,16h0M18,134h0" class="g" stroke-width="5.2"/></g>
+</g>
+</svg>

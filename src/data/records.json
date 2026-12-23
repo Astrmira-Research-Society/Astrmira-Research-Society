@@ -1,5 +1,801 @@
 [
   {
+    "id": "25570578",
+    "date": "2026-12-23",
+    "original": "Low complexity and decidability in Post correspondence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570578",
+    "family": "10.5281/zenodo.25570577",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570578",
+    "license": "cc-by-4.0",
+    "abstract": "A finite table of pairs of words defines two infinite words on each infinite comparison, the sequence of choices and the common output. Suppose both rows are circular codes. If on every path without a repeated residual either word has only linearly many factors along some unbounded sequence of lengths, we can construct a finite automaton for all finite matches. We need neither the good lengths nor a bound. Retiling permutes finitely many ergodic rays. A gap argument forces them all to expand. This gives checkable substitution descriptions with the original cuts intact. Quadratic complexity already permits complete semidecision problems, even for circular bifix rows. With bifix rows alone the same happens at linear complexity.",
+    "keywords": [
+      "Post correspondence problem",
+      "Circular codes",
+      "Factor complexity",
+      "Decidability",
+      "Symbolic dynamics",
+      "Morphic words"
+    ],
+    "versions": [
+      {
+        "title": "Low complexity and decidability in Post correspondence",
+        "doi": "10.5281/zenodo.25570578",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570578"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "01-circular-pcp-complexity-source.zip",
+        "url": "https://zenodo.org/records/25570578/files/01-circular-pcp-complexity-source.zip"
+      },
+      {
+        "name": "01-circular-pcp-complexity-checks.zip",
+        "url": "https://zenodo.org/records/25570578/files/01-circular-pcp-complexity-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501813"
+      }
+    ],
+    "pages": 21,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25570641",
+    "date": "2026-12-23",
+    "original": "Computable trajectories, uncomputable observation times",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570641",
+    "family": "10.5281/zenodo.25570640",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570641",
+    "license": "cc-by-4.0",
+    "abstract": "How long must one watch a countable family of computable trajectories to see all binary words of length n? In two finite Post correspondence systems differing in one image, the extendible prefix trees agree up to a computable isometry, the orbit closures have the same invariant probabilities, and each trajectory has zero entropy. The collective entropy is one bit. For one system the optimal waiting time has logarithm n/(1+d) + O(log n) at prefix growth N^(d+o(1)). For the other it eventually exceeds every computable function. Even fixing zero exponential growth at every exponential observation budget leaves precisely the computably enumerable Turing degrees for exact waiting.",
+    "keywords": [
+      "Post correspondence problem",
+      "Symbolic dynamics",
+      "Computability theory",
+      "Observation times",
+      "Topological entropy",
+      "Turing degrees"
+    ],
+    "versions": [
+      {
+        "title": "Computable trajectories, uncomputable observation times",
+        "doi": "10.5281/zenodo.25570641",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570641"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "02-observation-times-source.zip",
+        "url": "https://zenodo.org/records/25570641/files/02-observation-times-source.zip"
+      },
+      {
+        "name": "02-observation-times-checks.zip",
+        "url": "https://zenodo.org/records/25570641/files/02-observation-times-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458838"
+      },
+      {
+        "kind": "cites",
+        "id": "10.56415/csjm.v32.22"
+      },
+      {
+        "kind": "related",
+        "id": "10.5281/zenodo.25570871"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25422882",
+    "date": "2026-12-23",
+    "original": "The Four Smallest Universal Generators by Word Equality",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570469",
+    "family": "10.5281/zenodo.25422881",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570469",
+    "license": "cc-by-4.0",
+    "abstract": "Eight output symbols in total suffice for two nonerasing morphisms to generate every computably enumerable language from their equality set by deterministic finite-state transduction. We classify all minimizers, over arbitrary alphabets. There are four up to relabelling and row exchange. All other tables of total length eight have context-free equality sets. A common register construction gives one first return per output word on each of the four tables. Two of the tables lose this power under pure factor avoidance. For images that are powers of individual letters, a graph criterion decides universality at every size and extends to erasures.",
+    "keywords": [
+      "Post correspondence problem",
+      "Computably enumerable languages",
+      "Finite-state transducers",
+      "Equality languages",
+      "Letter powers",
+      "Forbidden factors",
+      "Universal generators"
+    ],
+    "versions": [
+      {
+        "title": "The Four Smallest Universal Generators by Word Equality",
+        "doi": "10.5281/zenodo.25570469",
+        "date": "2026-12-23",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25570469"
+      },
+      {
+        "title": "An Eight-Bit Generator and a Graph Criterion for Universality",
+        "doi": "10.5281/zenodo.25501857",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25501857"
+      },
+      {
+        "title": "An Eight-Bit Generator for the Computably Enumerable Languages",
+        "doi": "10.5281/zenodo.25422882",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422882"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "03-eight-bit-equality-v3-source.zip",
+        "url": "https://zenodo.org/records/25570469/files/03-eight-bit-equality-v3-source.zip"
+      },
+      {
+        "name": "03-eight-bit-equality-v3-checks.zip",
+        "url": "https://zenodo.org/records/25570469/files/03-eight-bit-equality-v3-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 28,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25570855",
+    "date": "2026-12-23",
+    "original": "Bounded residuals in circular PCP: two repetitions are decidable, three are not",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570855",
+    "family": "10.5281/zenodo.25570854",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570855",
+    "license": "cc-by-4.0",
+    "abstract": "We study how many independently variable powers are needed to describe the unmatched words of a Post correspondence computation with circular codes. Two powers suffice for an algorithm computing the entire reachable set as a regular language. Three powers permit c.e.-complete equality even with bifix rows and a regular cover closed under both forward and backward moves. If either row embeds the free group, regular bounded constraints with arbitrarily many powers admit an algorithm computing all constrained matches. The proof uses a group identity beyond the point where the corresponding positive-word calculation would cease to make sense.",
+    "keywords": [
+      "Post correspondence problem",
+      "Circular codes",
+      "Bounded languages",
+      "Decidability",
+      "Free groups",
+      "Reachability"
+    ],
+    "versions": [
+      {
+        "title": "Bounded residuals in circular PCP: two repetitions are decidable, three are not",
+        "doi": "10.5281/zenodo.25570855",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570855"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "04-bounded-circular-pcp-source.zip",
+        "url": "https://zenodo.org/records/25570855/files/04-bounded-circular-pcp-source.zip"
+      },
+      {
+        "name": "04-bounded-circular-pcp-checks.zip",
+        "url": "https://zenodo.org/records/25570855/files/04-bounded-circular-pcp-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570578"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501813"
+      }
+    ],
+    "pages": 18,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25570847",
+    "date": "2026-12-23",
+    "original": "Equalizer ranks and residually free doubles",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570847",
+    "family": "10.5281/zenodo.25570846",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570847",
+    "license": "cc-by-4.0",
+    "abstract": "Let E be the equalizer of two embeddings of a free group of rank n ≥ 2 into a free group. If the double along E is virtually residually free, the sharp upper bound on the rank of E is 2n−2. Every rank up to the bound occurs already with target of rank two and double a limit group. The upper bound is an Euler characteristic obstruction that also controls all conjugate intersections with a finitely generated subgroup. The examples are certified in the first homology of a single abelian cover. By contrast, every ordinary equalizer double admits torsion-free nilpotent separation, with a cubic bound on the required class.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Residually free groups",
+      "Limit groups",
+      "Euler characteristic",
+      "Amalgamated free products"
+    ],
+    "versions": [
+      {
+        "title": "Equalizer ranks and residually free doubles",
+        "doi": "10.5281/zenodo.25570847",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570847"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "05-equalizer-doubles-source.zip",
+        "url": "https://zenodo.org/records/25570847/files/05-equalizer-doubles-source.zip"
+      },
+      {
+        "name": "05-equalizer-doubles-checks.zip",
+        "url": "https://zenodo.org/records/25570847/files/05-equalizer-doubles-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25422682"
+      },
+      {
+        "kind": "related",
+        "id": "10.5281/zenodo.25570475"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25570845",
+    "date": "2026-12-23",
+    "original": "One persistent bit in a local count",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570845",
+    "family": "10.5281/zenodo.25570844",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570845",
+    "license": "cc-by-4.0",
+    "abstract": "A sum of nonnegative local scores on any submonoid has ultimately periodic range. On one fixed three-letter equality language, allowing the scorer to remember whether one event has ever occurred realizes every computably enumerable set on an even arithmetic progression. The modified score differs from the original by at most one on every word. Each positive even score has at most one witness. For a single fixed scorer, the optimal cost of hitting a column, bounding a column and computing a bound within a column realizes the first three Turing jumps.",
+    "keywords": [
+      "Post correspondence problem",
+      "Finite-state transducers",
+      "Computability theory",
+      "Equality languages",
+      "Turing jumps",
+      "Ultimate periodicity"
+    ],
+    "versions": [
+      {
+        "title": "One persistent bit in a local count",
+        "doi": "10.5281/zenodo.25570845",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570845"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "06-one-bit-counts-source.zip",
+        "url": "https://zenodo.org/records/25570845/files/06-one-bit-counts-source.zip"
+      },
+      {
+        "name": "06-one-bit-counts-checks.zip",
+        "url": "https://zenodo.org/records/25570845/files/06-one-bit-counts-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25501857"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458861"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25570869",
+    "date": "2026-12-23",
+    "original": "Three-word codes on the line: delay and disjoint factorizations",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570869",
+    "family": "10.5281/zenodo.25570868",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570869",
+    "license": "cc-by-4.0",
+    "abstract": "A three-word code may admit two factorizations of a nonperiodic bi-infinite word with no common cut. We show that this is impossible if the code has infinite right deciphering delay. In that case all disjoint factorizations lie on finitely many computable periodic orbits, with a joint bound on periods and multiplicities. The nonperiodic ambiguous words have exactly two factorizations and one final split. Four suffix-code words already allow both phenomena. Without the delay hypothesis we describe a palindromic family of rank two, classify its ambiguous words and obtain the shortest such example with positive entropy.",
+    "keywords": [
+      "Combinatorics on words",
+      "Deciphering delay",
+      "Bi-infinite words",
+      "Disjoint factorizations",
+      "Codes",
+      "Symbolic dynamics"
+    ],
+    "versions": [
+      {
+        "title": "Three-word codes on the line: delay and disjoint factorizations",
+        "doi": "10.5281/zenodo.25570869",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570869"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "07-three-word-ambiguity-source.zip",
+        "url": "https://zenodo.org/records/25570869/files/07-three-word-ambiguity-source.zip"
+      },
+      {
+        "name": "07-three-word-ambiguity-checks.zip",
+        "url": "https://zenodo.org/records/25570869/files/07-three-word-ambiguity-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00225-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(85)90155-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1017/CBO9780511546563.007"
+      },
+      {
+        "kind": "related",
+        "id": "10.5281/zenodo.25570867"
+      }
+    ],
+    "pages": 6,
+    "html": true
+  },
+  {
+    "id": "25458838",
+    "date": "2026-12-23",
+    "original": "Recurrence, Entropy and Discovery in a Unique Infinite Post Correspondence Solution",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570472",
+    "family": "10.5281/zenodo.25458837",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570472",
+    "license": "cc-by-4.0",
+    "abstract": "Every factor of a computable trajectory may have positive frequency even though the time needed to discover all its length-n factors eventually exceeds every computable function. We obtain this on the unique right-infinite solution of a binary-output correspondence table with bifix rows. The frequency measure is computable, ergodic, fully supported and of entropy zero. The orbit closure can have entropy log 2 even though every exponential time budget reveals only polynomially many length-n factors. In a separate construction we prescribe the entire entropy spectrum of unique solutions and realize two copies of a given subshift supporting all invariant probabilities apart from finitely many fixed points.",
+    "keywords": [
+      "Infinite Post correspondence problem",
+      "Symbolic dynamics",
+      "Topological entropy",
+      "Subshifts",
+      "Invariant measures",
+      "Computability theory",
+      "Recurrence",
+      "Discovery time"
+    ],
+    "versions": [
+      {
+        "title": "Recurrence, Entropy and Discovery in a Unique Infinite Post Correspondence Solution",
+        "doi": "10.5281/zenodo.25570472",
+        "date": "2026-12-23",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25570472"
+      },
+      {
+        "title": "The Dynamics of a Unique Infinite Post Correspondence Solution",
+        "doi": "10.5281/zenodo.25458838",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458838"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "08-singleton-shift-entropy-v2-source.zip",
+        "url": "https://zenodo.org/records/25570472/files/08-singleton-shift-entropy-v2-source.zip"
+      },
+      {
+        "name": "08-singleton-shift-entropy-v2-checks.zip",
+        "url": "https://zenodo.org/records/25570472/files/08-singleton-shift-entropy-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(02)00847-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(96)00081-3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.56415/csjm.v32.22"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25397476"
+      },
+      {
+        "kind": "related",
+        "id": "10.5281/zenodo.25570871"
+      }
+    ],
+    "pages": 12,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25422772",
+    "date": "2026-12-23",
+    "original": "Undecidable Equalizers and the Exact Cost of Recovery",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570475",
+    "family": "10.5281/zenodo.25422771",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570475",
+    "license": "cc-by-4.0",
+    "abstract": "How much information is needed to recover the equalizer of two free-group embeddings? For positive embeddings with equalizer rank at most r, computing a basis, constructing the automaton of positive matches and computing both ranks together cost exactly r parallel or ⌈log₂(r+1)⌉ adaptive halting queries. Just the rank costs as much. The lower bound uses cyclic free factors with positive generators. We also obtain undecidability under a different restriction. Fix two embeddings and a basis letter y. Conjugate the first image of y by a power of another basis image, leaving all other images fixed. We construct a family in which every nontrivial equalizer is conjugate to ⟨y⟩, yet deciding nontriviality is computably enumerable complete. The image subgroups generate the rank-two target and one has finite index. The induced maps on abelianizations do not change. A second construction uses a single Nielsen transvection, and a third allows only positive basis images.",
+    "keywords": [
+      "Free groups",
+      "Equalizers",
+      "Post correspondence problem",
+      "Nielsen transformations",
+      "Undecidability",
+      "Partial conjugation",
+      "Bounded queries",
+      "Computability theory"
+    ],
+    "versions": [
+      {
+        "title": "Undecidable Equalizers and the Exact Cost of Recovery",
+        "doi": "10.5281/zenodo.25570475",
+        "date": "2026-12-23",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25570475"
+      },
+      {
+        "title": "Undecidable Equalizers with Fixed Images and a Prescribed Conjugacy Class",
+        "doi": "10.5281/zenodo.25501813",
+        "date": "2026-12-21",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25501813"
+      },
+      {
+        "title": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
+        "doi": "10.5281/zenodo.25422772",
+        "date": "2026-12-19",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25422772"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "09-two-embedding-pcp-v3-source.zip",
+        "url": "https://zenodo.org/records/25570475/files/09-two-embedding-pcp-v3-source.zip"
+      },
+      {
+        "name": "09-two-embedding-pcp-v3-checks.zip",
+        "url": "https://zenodo.org/records/25570475/files/09-two-embedding-pcp-v3-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2020.120"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25458821"
+      }
+    ],
+    "pages": 16,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25570867",
+    "date": "2026-12-23",
+    "original": "Mapping classes of low-complexity subshifts and the symmetries of discrete time",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570867",
+    "family": "10.5281/zenodo.25570866",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570867",
+    "license": "cc-by-4.0",
+    "abstract": "For an aperiodic minimal subshift with lim inf p(n)/n < ∞, the orientation-preserving mapping class group of the suspension is infinite exactly for systems conjugate to primitive substitutions. Otherwise it is finite. We prove a quantitative gap for a class fixing a leaf, using repeated words in a band of displacements. This avoids any hypothesis on infinitesimals. Every finite group and every semidirect product of a finite group by the integers occurs. Within one flow equivalence class we realize all possible images and lifting characters of the discrete automorphism group, on binary linearly recurrent systems.",
+    "keywords": [
+      "Symbolic dynamics",
+      "Mapping class groups",
+      "Minimal subshifts",
+      "Word complexity",
+      "Flow equivalence",
+      "Substitutions"
+    ],
+    "versions": [
+      {
+        "title": "Mapping classes of low-complexity subshifts and the symmetries of discrete time",
+        "doi": "10.5281/zenodo.25570867",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570867"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "10-linear-complexity-suspensions-source.zip",
+        "url": "https://zenodo.org/records/25570867/files/10-linear-complexity-suspensions-source.zip"
+      },
+      {
+        "name": "10-linear-complexity-suspensions-checks.zip",
+        "url": "https://zenodo.org/records/25570867/files/10-linear-complexity-suspensions-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25570578"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4064/cm7933-2-2020"
+      }
+    ],
+    "pages": 15,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25570871",
+    "date": "2026-12-23",
+    "original": "Undecidable returns in a fixed automatic walk",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25570871",
+    "family": "10.5281/zenodo.25570870",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25570871",
+    "license": "cc-by-4.0",
+    "abstract": "There is a single linearly recurrent binary 2-automatic sequence giving a walk with steps +2 and −3 for which both level membership and the existence of a later return from a specified position are c.e.-complete. In the return reduction there is at most one later visit. For every ε > 0 the sequence can be chosen so that displacement on every interval of length n is O(n^ε). A two-rate substitution verifies entire computation histories through a prefix sum. A residue obstruction allows the substitution to be primitive without adding visits to the queried levels.",
+    "keywords": [
+      "Automatic sequences",
+      "Prefix sums",
+      "Undecidability",
+      "Linear recurrence",
+      "Primitive substitutions",
+      "Discrepancy"
+    ],
+    "versions": [
+      {
+        "title": "Undecidable returns in a fixed automatic walk",
+        "doi": "10.5281/zenodo.25570871",
+        "date": "2026-12-23",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25570871"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "11-automatic-returns-source.zip",
+        "url": "https://zenodo.org/records/25570871/files/11-automatic-returns-source.zip"
+      },
+      {
+        "name": "11-automatic-returns-checks.zip",
+        "url": "https://zenodo.org/records/25570871/files/11-automatic-returns-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
     "id": "25501803",
     "date": "2026-12-21",
     "original": "When Contracting Runs Makes Pattern Avoidance Undecidable",
@@ -63,81 +859,6 @@
     "html": true
   },
   {
-    "id": "25422772",
-    "date": "2026-12-21",
-    "original": "Undecidable Equalizers with Fixed Images and a Prescribed Conjugacy Class",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25501813",
-    "family": "10.5281/zenodo.25422771",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25501813",
-    "license": "cc-by-4.0",
-    "abstract": "Fix two embeddings of a free group and a basis letter y. Conjugate the first image of y by a power of another basis image, leaving all other images fixed. We construct a family in which every nontrivial equalizer is conjugate to ⟨y⟩, yet deciding nontriviality is computably enumerable complete. The image subgroups generate the rank-two target and one has finite index. The induced maps on abelianizations do not change. A second construction uses a single Nielsen transvection, and a third allows only positive basis images.",
-    "keywords": [
-      "Free groups",
-      "Equalizers",
-      "Post correspondence problem",
-      "Nielsen transformations",
-      "Undecidability",
-      "Partial conjugation"
-    ],
-    "versions": [
-      {
-        "title": "Undecidable Equalizers with Fixed Images and a Prescribed Conjugacy Class",
-        "doi": "10.5281/zenodo.25501813",
-        "date": "2026-12-21",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25501813"
-      },
-      {
-        "title": "Undecidable Equalizers of Free-Group Embeddings with Fixed Images",
-        "doi": "10.5281/zenodo.25422772",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422772"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "02-two-embedding-pcp-v2-source.zip",
-        "url": "https://zenodo.org/records/25501813/files/02-two-embedding-pcp-v2-source.zip"
-      },
-      {
-        "name": "02-two-embedding-pcp-v2-checks.zip",
-        "url": "https://zenodo.org/records/25501813/files/02-two-embedding-pcp-v2-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ICALP.2020.120"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25458821"
-      }
-    ],
-    "pages": 13,
-    "html": true
-  },
-  {
     "id": "25501859",
     "date": "2026-12-21",
     "original": "Equalizer Rank Can Jump While All Finite Tree Ranks Stay Fixed",
@@ -198,72 +919,6 @@
       }
     ],
     "pages": 10,
-    "html": true
-  },
-  {
-    "id": "25422882",
-    "date": "2026-12-21",
-    "original": "An Eight-Bit Generator and a Graph Criterion for Universality",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25501857",
-    "family": "10.5281/zenodo.25422881",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25501857",
-    "license": "cc-by-4.0",
-    "abstract": "The pairs (0,00), (0,1), (11,1) generate every computably enumerable language by deterministic finite-state transduction of their matches. They minimize the number of pairs, the longest entry and the total length among nonerasing generators. We characterize all generators whose entries are powers of individual letters, allowing empty images. A graph test separates the regular, nonregular deterministic one-counter and universal cases. In exactly the universal case, asking for a nonempty match avoiding a supplied finite list of factors is undecidable, even when at most one match survives.",
-    "keywords": [
-      "Post correspondence problem",
-      "Computably enumerable languages",
-      "Finite-state transducers",
-      "Equality languages",
-      "Letter powers",
-      "Forbidden factors"
-    ],
-    "versions": [
-      {
-        "title": "An Eight-Bit Generator and a Graph Criterion for Universality",
-        "doi": "10.5281/zenodo.25501857",
-        "date": "2026-12-21",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25501857"
-      },
-      {
-        "title": "An Eight-Bit Generator for the Computably Enumerable Languages",
-        "doi": "10.5281/zenodo.25422882",
-        "date": "2026-12-19",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25422882"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "04-eight-bit-equality-v2-source.zip",
-        "url": "https://zenodo.org/records/25501857/files/04-eight-bit-equality-v2-source.zip"
-      },
-      {
-        "name": "04-eight-bit-equality-v2-checks.zip",
-        "url": "https://zenodo.org/records/25501857/files/04-eight-bit-equality-v2-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 25,
     "html": true
   },
   {
@@ -1550,78 +2205,6 @@
     "pages": 9,
     "html": true,
     "form": "study"
-  },
-  {
-    "id": "25458838",
-    "date": "2026-12-21",
-    "original": "The Dynamics of a Unique Infinite Post Correspondence Solution",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25458838",
-    "family": "10.5281/zenodo.25458837",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25458838",
-    "license": "cc-by-4.0",
-    "abstract": "A unique infinite solution of a nonerasing Post correspondence table is computable. Its windows need not have simple statistics. Given a nonempty one-sided subshift with Π⁰₂ language, we construct a table whose unique solution has an orbit closure containing two disjoint copies of the subshift. These copies and finitely many fixed points carry all invariant probabilities. The entropy is exactly that of the prescribed system. Consequently the entropies of such orbit closures are precisely the finite nonnegative reals right-c.e. relative to the halting set. Two symbols of lookahead from either end distinguish each row.",
-    "keywords": [
-      "Infinite Post correspondence problem",
-      "Symbolic dynamics",
-      "Topological entropy",
-      "Subshifts",
-      "Invariant measures",
-      "Computability theory"
-    ],
-    "versions": [
-      {
-        "title": "The Dynamics of a Unique Infinite Post Correspondence Solution",
-        "doi": "10.5281/zenodo.25458838",
-        "date": "2026-12-21",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25458838"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "singleton-shift-entropy-source.zip",
-        "url": "https://zenodo.org/records/25458838/files/singleton-shift-entropy-source.zip"
-      },
-      {
-        "name": "singleton-shift-entropy-checks.zip",
-        "url": "https://zenodo.org/records/25458838/files/singleton-shift-entropy-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1016/S0304-3975(96)00081-3"
-      },
-      {
-        "kind": "cites",
-        "id": "10.56415/csjm.v32.22"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25397476"
-      }
-    ],
-    "pages": 9,
-    "html": true
   },
   {
     "id": "25458842",

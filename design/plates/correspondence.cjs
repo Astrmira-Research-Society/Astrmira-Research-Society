@@ -26,7 +26,6 @@ const {
 const pulse = (body, delay = 0) => fade(body, [0.21, 1, 1, 0.21], 5.4, delay, 0.9);
 const rails = (ys) => each(ys, (y) => axis(15, y, 210));
 const step = (x, y) => line([x, y - 7], [x, y + 7], ink, 1.35);
-const circle = (p, r) => sample((t) => polar(p, r, t * tau), 80);
 
 module.exports = {
   // The shortest walk UUVV. Equal adjacent letters share a single lower cut.
@@ -57,31 +56,6 @@ module.exports = {
       })
     );
   },
-  // A path p, the loop y, and the same path traversed in reverse.
-  25422772() {
-    const stem = [
-      [18, 88],
-      [47, 88],
-      [75, 60],
-      [104, 60],
-      [132, 88],
-      [157, 88],
-    ];
-    const loop = sample((t) => polar([187, 88], 30, Math.PI + t * tau));
-    return (
-      many(4, (i) => ring([187, 88], 18 + 4 * i, fine, 0.7, 0.6)) +
-      many(stem.length - 1, (i) => {
-        const [x, y] = stem[i],
-          k = i % 2 ? 1 : -1;
-        return line([x, y], [x, y + k * 23], fine, 0.9, 0.7) + dot([x, y + k * 23], 1.8, fine);
-      }) +
-      poly(stem, ink, 1.4) +
-      poly(loop, gold, 1.6) +
-      dots(stem, 3) +
-      trace([...stem, ...loop, ...stem.slice().reverse()], 8, 3.8, true) +
-      target(stem[0], gold, 2.9)
-    );
-  },
   // The rank-five example in the paper, at degree seven.
   25501859() {
     const centre = [174, 75];
@@ -100,40 +74,6 @@ module.exports = {
         return poly(pts, ink, 1.1) + draw(pts, gold, 1.7, 5.8, 0.17 * i);
       }) +
       dot(centre, 3.8, gold)
-    );
-  },
-  // D, A and C. The two readings of DAC both spell 0011.
-  25422882() {
-    const loop = (x, s) => {
-      const pts = sample((t) => [x + s * 25 * Math.sin(t * tau), 59 - 38 * Math.sin(t * Math.PI)]);
-      return poly(pts, ink, 1.3) + trace(pts, 4.7, 2.7, true) + target([x, 59], ink, 3.3);
-    };
-    return (
-      loop(58, -1) +
-      loop(182, 1) +
-      arrow([66, 59], [174, 59], gold, 1.6, 6) +
-      guide([58, 69], [58, 128]) +
-      guide([182, 69], [182, 128]) +
-      each([90, 117], (y, r) =>
-        many(4, (i) => {
-          const x = 58 + 32 * i;
-          return (
-            line([x, y], [x + 28, y], i < 2 ? ink : gold, 3) +
-            ((r ? [1, 2] : [0, 1]).includes(i) ? step(x + 30, y) : '')
-          );
-        }),
-      ) +
-      move(
-        ring([72, 90], 5, gold, 1.2) + ring([72, 117], 5, gold, 1.2),
-        [
-          [0, 0],
-          [32, 0],
-          [64, 0],
-          [96, 0],
-          [0, 0],
-        ],
-        6,
-      )
     );
   },
   // Tick positions are the actual eighteen zeros of the two 70-bit words.

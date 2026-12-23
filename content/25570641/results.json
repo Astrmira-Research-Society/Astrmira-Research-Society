@@ -1,0 +1,51 @@
+[
+  {
+    "id": "the-same-prefix-tree-with-different-observation-times",
+    "title": "The same prefix tree with different observation times",
+    "statement": "For each rational d ≥ 0, two binary-output correspondence tables differing in one image have computably isometric trees of extendible prefixes. Each solution space consists of computable isolated paths converging to a computable limit. Neither table has a nonempty finite match.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "the-time-to-collect-a-binary-dictionary",
+    "title": "The time to collect a binary dictionary",
+    "statement": "W(n) bounds the starting positions needed to see all binary length-n words across the paths, allowing a different witness for each word. At prefix growth N^(d+o(1)), the fast table has log₂(W(n)+1) = n/(1+d) + O(log(n+2)). The slow waiting time has halting degree and eventually exceeds every computable function.",
+    "page": 1,
+    "source": "Theorem 1 and §3"
+  },
+  {
+    "id": "the-exact-prefix-count-already-has-halting-degree",
+    "title": "The exact prefix count already has halting degree",
+    "statement": "The two tables share the same function P(N) counting extendible prefixes. Knowing that count permits a search to stop as soon as all dead prefixes have been pruned. This recovers the slow waiting time, while the halting set suffices to compute P.",
+    "page": 3,
+    "source": "§3, pruning extendible prefixes"
+  },
+  {
+    "id": "a-sharp-profile-at-exponential-time-budgets",
+    "title": "A sharp profile at exponential time budgets",
+    "statement": "At budget 2^(an), the limiting number of bits of visible factor growth per letter is min(1,(1+d)a) for the fast system and zero for the slow one. On the slow side the rate vanishes for every total computable budget.",
+    "page": 3,
+    "source": "Figure 1 and §3"
+  },
+  {
+    "id": "keeping-the-exit-schedule-in-real-tile-time",
+    "title": "Keeping the exit schedule in real tile time",
+    "statement": "Two suffix codes, one also bifix, implement the schedule. Choices and displays for exit s occur between 2^s and 2^s times a polynomial in s. Even during unbounded verification, length-m pieces of a frame outside the display have only O(1+√m) exceptional positions.",
+    "page": 3,
+    "source": "Lemma 2 and §4"
+  },
+  {
+    "id": "collective-entropy-without-individual-entropy",
+    "title": "Collective entropy without individual entropy",
+    "statement": "Each trajectory has zero entropy while the union of the factor languages has entropy one bit. The two orbit closures share their recurrent points and hence their invariant probabilities.",
+    "page": 5,
+    "source": "§5 and Theorem 1"
+  },
+  {
+    "id": "every-c-e-degree-occurs-at-zero-visible-rate",
+    "title": "Every c.e. degree occurs at zero visible rate",
+    "statement": "For nonerasing tables witnessing all binary words, the possible Turing degrees of exact waiting are precisely the computably enumerable degrees. Each occurs at the prescribed prefix growth with collective entropy one and zero visible rate at every positive exponential budget.",
+    "page": 6,
+    "source": "Theorem 3"
+  }
+]

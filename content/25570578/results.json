@@ -1,0 +1,103 @@
+[
+  {
+    "id": "one-low-complexity-word-controls-both-readings",
+    "title": "One low-complexity word controls both readings",
+    "statement": "On a simple infinite comparison of nonerasing circular codes, suppose the number of distinct length-n factors divided by n has finite liminf for either the tile sequence or the common output. Both words are then morphic with linear complexity at every length. In the other case both ratios tend to infinity.",
+    "page": 3,
+    "source": "Theorem A",
+    "group": "Expansion and substitution"
+  },
+  {
+    "id": "shallow-cuts-constrain-the-lag",
+    "title": "Shallow cuts constrain the lag",
+    "statement": "On an isolated simple ray that is not eventually periodic, two sufficiently late cuts of height at most a cannot begin the same block of a suitable length proportional to a. The resulting factor count rules out sublinear lag under the finite-liminf hypothesis.",
+    "page": 3,
+    "source": "Opening argument and §I.1"
+  },
+  {
+    "id": "a-gap-test-for-expansion",
+    "title": "A gap test for expansion",
+    "statement": "Retiling permutes finitely many ergodic rays. If an expanding region coexisted with one of mean growth at most one, pulling marker gaps back through the tilings would force superlinear complexity at all sufficiently large scales.",
+    "page": 4,
+    "source": "§§I.2–I.4"
+  },
+  {
+    "id": "a-substitution-for-the-actual-comparison",
+    "title": "A substitution for the actual comparison",
+    "statement": "Positive integer weights on finite output windows witness uniform expansion on long late blocks in the direction of the eventual lead. The resulting substitution retains the cuts needed to recover the original sequence of tile choices.",
+    "page": 6,
+    "source": "§I.5 and Theorem A"
+  },
+  {
+    "id": "computing-the-whole-finite-equalizer",
+    "title": "Computing the whole finite equalizer",
+    "statement": "Under the low-complexity promise on every simple ray, a uniform search constructs the graph of reachable signed residuals that can return to equality. It yields an automaton for all finite matches without a complexity constant, a list of good lengths or a substitution as input.",
+    "page": 7,
+    "source": "Theorem B, part 1",
+    "group": "What finite control can decide"
+  },
+  {
+    "id": "checking-a-proposed-infinite-tail",
+    "title": "Checking a proposed infinite tail",
+    "statement": "At a cut inside a generation the residual combines the old suffix with the image of the processed prefix. Finite profiles verify the proposed descriptions and evaluate regular tests at intermediate cuts as well as generation boundaries.",
+    "page": 8,
+    "source": "§§II.1–II.3 and Figure 1"
+  },
+  {
+    "id": "regular-certificates-for-negative-observations",
+    "title": "Regular certificates for negative observations",
+    "statement": "Given finite control on the history and regular tests on the signed residual, the algorithm decides reachability. A negative answer yields a regular inductive proof. For a positive answer it decides whether there are finitely many successful histories and lists them all if finite.",
+    "page": 10,
+    "source": "§II.4 and Theorem B, part 2"
+  },
+  {
+    "id": "buchi-acceptance-along-infinite-comparisons",
+    "title": "Büchi acceptance along infinite comparisons",
+    "statement": "The finite relations describing runs across successive generations are ultimately periodic. This decides whether a legal infinite history passes a Büchi test on tile names and regular observations of the unmatched word.",
+    "page": 10,
+    "source": "§II.5 and Theorem B, part 3"
+  },
+  {
+    "id": "quadratic-complexity-permits-complete-hardness",
+    "title": "Quadratic complexity permits complete hardness",
+    "statement": "Finite equality is c.e.-complete for fixed-arity binary tables with circular bifix rows and two varying entries. From either end there is a single infinite trajectory. On negative instances both tile sequences and both outputs have quadratic complexity and lag Θ(√t) after t tiles. The gap between linear and quadratic complexity remains open.",
+    "page": 11,
+    "source": "Theorem C, pp. 11–12 and §§III.1–III.4",
+    "group": "Limits of the criterion"
+  },
+  {
+    "id": "logspace-invariants-beyond-regular-proofs",
+    "title": "Logspace invariants beyond regular proofs",
+    "statement": "The quadratic construction can give every negative instance an inductive invariant decidable in logarithmic space while excluding every regular inductive proof of nonreturn.",
+    "page": 15,
+    "source": "§III.5 and Theorem C"
+  },
+  {
+    "id": "bifix-embeddings-at-nearly-minimal-output-complexity",
+    "title": "Bifix embeddings at nearly minimal output complexity",
+    "statement": "With bifix free-group embeddings in place of circular decoding, finite equality remains c.e.-complete even with effective linear complexity bounds for both readings in both directions. For any prescribed rational ε > 0 the two output complexities on negative instances are at most (1 + ε)n + O(1).",
+    "page": 16,
+    "source": "Theorem D and §§IV.1–IV.4"
+  },
+  {
+    "id": "individual-regularity-without-a-uniform-algorithm",
+    "title": "Individual regularity without a uniform algorithm",
+    "statement": "In the bifix family every finite equalizer is regular and only boundedly many residuals occur at each bit length. Even with those bounds supplied, a uniform decision algorithm would decide the encoded halting problem.",
+    "page": 16,
+    "source": "Theorem D"
+  },
+  {
+    "id": "synchronizing-the-two-halves-with-one-integer",
+    "title": "Synchronizing the two halves with one integer",
+    "statement": "The clock and register contents occupy coprime factors of one exponent. Its clock factor makes the exponent grow along chronological passes without disturbing register tests. Padding converts the computation to positive binary words with a two-repetition enclosure.",
+    "page": 19,
+    "source": "§§V.2–V.3"
+  },
+  {
+    "id": "two-independent-repetitions-without-circularity",
+    "title": "A two-star enclosure without circularity",
+    "statement": "The padded simulation has a regular envelope closed in both directions. Its internal buffers have two independently variable unary runs separated by delimiters. The construction preserves bifixness and free-group injectivity, isolating the role of circular decoding in the two-power algorithm.",
+    "page": 20,
+    "source": "§V.3"
+  }
+]

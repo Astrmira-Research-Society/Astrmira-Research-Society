@@ -1,0 +1,72 @@
+[
+  {
+    "id": "one-changed-output-position-encodes-an-arbitrary-c-e-set",
+    "title": "One changed output position encodes an arbitrary c.e. set",
+    "statement": "On the fixed equality language of (0,00), (0,1), (11,1), a causal window scorer takes exactly the even values. Giving it a bit set at most once changes at most one output position on any input. The new range consists of 0, 2, all positive odd values and 2n + 4 for n in a prescribed c.e. set.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "positive-even-readings-have-unique-witnesses",
+    "title": "Positive even readings have unique witnesses",
+    "statement": "The modified scorer flips one output at the first forbidden factor. It leaves the score even precisely on valid accepting records and the empty word. Each positive even reading then has at most one witness, with no proper nonempty factor that is itself a match.",
+    "page": 3,
+    "source": "Proof of Theorem 1"
+  },
+  {
+    "id": "eventual-periodicity-without-a-computability-assumption",
+    "title": "Eventual periodicity without a computability assumption",
+    "statement": "On every submonoid of a free monoid an additive local score with nonnegative integer totals has ultimately periodic range. The proof allows two-sided windows, end padding and corrections determined by fixed end windows.",
+    "page": 2,
+    "source": "Lemma 2"
+  },
+  {
+    "id": "reversible-finite-memory-still-gives-periodicity",
+    "title": "Reversible finite memory still gives periodicity",
+    "statement": "A total weighted automaton retains the periodicity conclusion if every state reached by a monoid word can return to the initial state by another monoid word. This includes permutation transitions.",
+    "page": 2,
+    "source": "After Lemma 2"
+  },
+  {
+    "id": "a-nonsemilinear-pair-with-periodic-projections",
+    "title": "A nonsemilinear pair with periodic projections",
+    "statement": "Let V count violation positions and Y count pulses. The pair (0,n + 2) occurs exactly for n in the chosen c.e. set. A nonrecursive choice gives a nonsemilinear joint range although every nonnegative integer linear projection is ultimately periodic.",
+    "page": 3,
+    "source": "Proof of Theorem 1"
+  },
+  {
+    "id": "minimum-table-size-for-a-nonrecursive-range",
+    "title": "Minimum table size for a nonrecursive range",
+    "statement": "Three columns, maximum image length two and total image length eight are simultaneously minimal under nonerasure. Below any of those bounds a total finite-state count on the equality language has ultimately periodic range.",
+    "page": 3,
+    "source": "After the pulse construction"
+  },
+  {
+    "id": "two-dictionary-bits-change-the-complexity-at-fixed-counts",
+    "title": "Two dictionary bits change the complexity at fixed counts",
+    "statement": "Two tables agree in entry lengths and the entire projection onto tile counts. One has equality language (DAC)* and ultimately periodic range for every total finite-state binary scorer. On the other, the same scorer can have range of halting degree. A single bit edit cannot preserve the count vector (1,1,1).",
+    "page": 3,
+    "source": "§4"
+  },
+  {
+    "id": "exact-length-and-height-of-a-valid-record",
+    "title": "Exact length and height of a valid record",
+    "statement": "With configuration width M and t updates, a valid record takes 87M(t + 4) tiles, using each tile exactly 29M(t + 4) times. Its maximum unmatched length is 116M + 29.",
+    "page": 4,
+    "source": "§5, witness sizes"
+  },
+  {
+    "id": "three-levels-of-difficulty-for-one-fixed-scorer",
+    "title": "Three levels of difficulty for one fixed scorer",
+    "statement": "In a universal coding of the positive even values, hitting a specified column, admitting a uniform height bound for the column and admitting a computable bound in the row index are respectively Σ⁰₁-, Σ⁰₂- and Σ⁰₃-complete.",
+    "page": 4,
+    "source": "§5, column problems"
+  },
+  {
+    "id": "the-costs-of-positive-answers-realize-successive-jumps",
+    "title": "The costs of positive answers realize successive jumps",
+    "statement": "Maximize the minimum cost over positive instances of bounded bit length. For one hit, a uniform bound and a program for a computable bound, the three functions have degrees 0′, 0″ and 0‴ respectively. Each eventually dominates every total function computable with the preceding oracle.",
+    "page": 4,
+    "source": "Proposition 3"
+  }
+]

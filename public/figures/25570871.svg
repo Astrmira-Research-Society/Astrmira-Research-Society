@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-99.98}100%{stroke-dashoffset:0}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M13,107 227,107" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M13,67 227,67" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M13,27 227,27" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M20,75 40,87 60,79 80,91 100,103 120,115 140,127 160,119 180,111 200,103 220,115" class="f" opacity="0.86" stroke-width="1.15"/><path d="M20,75 40,87 60,79 80,71 100,63 120,75 140,87 160,79 180,71 200,63 220,75" class="f" opacity="0.86" stroke-width="1.15"/><path d="M20,75 40,87 60,79 80,71 100,63 120,55 140,47 160,39 180,31 200,23 220,35" class="f" opacity="0.86" stroke-width="1.15"/><path d="M40,16 40,134" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M140,16 140,134" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M20,75 40,67 60,59 80,51 100,63 120,75 140,87 160,79 180,71 200,63 220,75" class="i" stroke-width="1.7"/><path d="M20,75h0M40,67h0M60,59h0M80,51h0M100,63h0M120,75h0M140,87h0M160,79h0M180,71h0M200,63h0M220,75h0" class="i" stroke-width="4.6"/><ellipse cx="40" cy="67" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="40" cy="67" r="3" class="g" stroke="none" fill="currentColor"/><g class="m0" stroke-dasharray=".02 101"><path d="M20,75 40,67 60,59 80,51 100,63 120,75 140,87 160,79 180,71 200,63 220,75" class="g" stroke-width="6.6" pathLength="100"/></g>
+</g>
+</svg>

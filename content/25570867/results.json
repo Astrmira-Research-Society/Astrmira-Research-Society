@@ -1,0 +1,75 @@
+[
+  {
+    "id": "an-infinite-mapping-class-group-detects-substitution-structure",
+    "title": "An infinite mapping class group detects substitution structure",
+    "statement": "Let X be an aperiodic minimal subshift with C = lim inf p(n)/n finite. Its orientation-preserving suspension mapping class group is infinite exactly when X is conjugate to a primitive substitution subshift. In that case it is a semidirect product of a finite group K by the integers.",
+    "page": 2,
+    "source": "Theorem A, pp. 1–2",
+    "group": "Rigidity of the suspension"
+  },
+  {
+    "id": "asymptotic-leaves-bound-torsion-and-expansion",
+    "title": "Asymptotic leaves bound torsion and expansion",
+    "statement": "The number N of right-asymptotic leaves lies between 2 and 2⌊C⌋. Every torsion subgroup acts freely on them and has finite order dividing N. In the infinite case the smallest scale λ₀ above one satisfies λ₀^(N/|K|) ≥ 1 + 1/(100C).",
+    "page": 2,
+    "source": "Theorem A and §I.5, pp. 6–7"
+  },
+  {
+    "id": "more-than-one-invariant-probability-forces-finiteness",
+    "title": "More than one invariant probability forces finiteness",
+    "statement": "An aperiodic minimal subshift in the stated complexity range with distinct invariant probabilities has finite suspension mapping class group. This consequence requires no assumption on infinitesimals.",
+    "page": 2,
+    "source": "Discussion after Theorem A"
+  },
+  {
+    "id": "a-quantitative-scale-gap-at-the-identity",
+    "title": "A quantitative scale gap at the identity",
+    "statement": "A class fixing a leaf is trivial if the supremum of the absolute change in total mass over invariant probabilities is less than 1/(100C). The displacement argument uses repeated words in a band of positions and requires no bound on powers in the language.",
+    "page": 4,
+    "source": "§I.2, Eq. (5)"
+  },
+  {
+    "id": "expansion-must-occur-on-every-ergodic-ray",
+    "title": "Expansion must occur on every ergodic ray",
+    "statement": "When a map fixes each ergodic ray, growth on one forces growth on all. After taking a power, a bounded adjustment of cuts gives a uniformly expanding finite-window rule and a conjugacy to a primitive substitution.",
+    "page": 5,
+    "source": "§§I.3–I.4"
+  },
+  {
+    "id": "realizing-any-finite-group-and-action",
+    "title": "Realizing any finite group and action",
+    "statement": "For every finite K and every automorphism α of K there are aperiodic minimal linearly recurrent examples with mapping class groups K and K ⋊α ℤ. The infinite case admits a primitive substitution of constant prime length inducing the specified generator of the cyclic quotient.",
+    "page": 7,
+    "source": "Theorem B",
+    "group": "Realization and complexity"
+  },
+  {
+    "id": "when-the-directive-admits-an-infinite-group",
+    "title": "When the directive admits an infinite group",
+    "statement": "In the constructed family, the mapping class group is infinite exactly for eventually periodic directives. Controlling roots of the expansion scale rules out extra symmetries that would enlarge the prescribed group.",
+    "page": 9,
+    "source": "§§II.3–II.4"
+  },
+  {
+    "id": "the-complexity-of-recognizing-infinitude",
+    "title": "The complexity of recognizing infinitude",
+    "statement": "Given a program deciding the factor language, under the promise of aperiodicity, minimality and finite linear liminf, infinitude of the mapping class group is Σ⁰₂-complete.",
+    "page": 10,
+    "source": "§II.5"
+  },
+  {
+    "id": "classifying-the-map-from-discrete-automorphisms",
+    "title": "Classifying the map from discrete automorphisms",
+    "statement": "The image H of the discrete automorphism group may be any subgroup of the finite part K. A character χ from H to ℚ/ℤ specifies the lifts as pairs (h,t) with t rational and t mod 1 = χ(h). The shift corresponds to (1,1) and the map to suspension classes retains h.",
+    "page": 12,
+    "source": "Theorem C, pp. 11–12",
+    "group": "Discrete symmetries in one flow"
+  },
+  {
+    "id": "binary-realizations-within-a-single-flow-equivalence-class",
+    "title": "Binary realizations within a single flow equivalence class",
+    "statement": "For fixed K, action and choice of finite or infinite mapping class group, every allowed H and χ occurs within one flow equivalence class on binary linearly recurrent systems. In particular the discrete automorphisms may consist only of shift powers even with any prescribed finite suspension group.",
+    "page": 12,
+    "source": "§§III.2–III.4"
+  }
+]

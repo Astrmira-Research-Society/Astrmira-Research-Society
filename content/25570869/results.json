@@ -1,0 +1,51 @@
+[
+  {
+    "id": "infinite-right-delay-forces-periodicity-of-disjoint-readings",
+    "title": "Infinite right delay forces periodicity of disjoint readings",
+    "statement": "For a three-word code with infinite right deciphering delay, bi-infinite texts admitting two factorizations with no common cut form a finite, effectively listable union of periodic orbits. Summing each least period times the number of unordered pairs of readings gives at most (L − 2)(L − 3)/2, where L is total codeword length.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "a-single-final-split-accounts-for-nonperiodic-ambiguity",
+    "title": "A single final split accounts for nonperiodic ambiguity",
+    "statement": "There is a unique infinite right word admitting different starting codewords, and it is ultimately periodic. Every nonperiodic ambiguous text is a left concatenation followed by this tail, up to shift. Its two readings agree until the split and never meet again.",
+    "page": 1,
+    "source": "Theorem 1, second part"
+  },
+  {
+    "id": "two-pasts-determine-at-most-one-future",
+    "title": "Two pasts determine at most one future",
+    "statement": "In the normalized code the longest common prefix of two distinct infinite concatenations is itself a concatenation. With two different past factorizations and their unread remainders fixed, there is at most one compatible infinite future.",
+    "page": 2,
+    "source": "Lemmas 2–3"
+  },
+  {
+    "id": "finite-windows-give-an-effective-list-of-exceptional-tails",
+    "title": "Finite windows give an effective list of exceptional tails",
+    "statement": "In the normalized code let S consist of the empty word and distinct nonempty proper suffixes and put Q = |S|(|S| − 1)/2. With a full backward delay of agreement before a disputed cut and at least Q letters after it, the right observation must begin one of at most |S| − 1 listed rays. Each has preperiod plus period at most Q.",
+    "page": 3,
+    "source": "Proposition 4"
+  },
+  {
+    "id": "four-suffix-code-words-break-the-exclusion",
+    "title": "Four suffix-code words break the exclusion",
+    "statement": "The code (0, 011, 101, 111) has infinite right delay. Two independently concatenable loops keep the readers’ cuts in different residue classes modulo three and allow nonperiodic disjoint readings.",
+    "page": 4,
+    "source": "§5"
+  },
+  {
+    "id": "a-palindromic-family-with-two-readings-and-positive-entropy",
+    "title": "A palindromic family with two readings and positive entropy",
+    "statement": "For m ≥ 2 the triple (0, 010, 101 0ᵐ 101) has finite delay in both directions. The ambiguous texts are exactly the shifts of concatenations of 101 0ᵐ and 101 0ᵐ 10. Each has two readings and their language has entropy log λ, with λ^(−m−3) + λ^(−m−5) = 1.",
+    "page": 4,
+    "source": "§6 and Proposition 5"
+  },
+  {
+    "id": "twelve-letters-are-optimal-in-rank-two",
+    "title": "Twelve letters are optimal in rank two",
+    "statement": "Among three-word codes generating a group of rank two, the shortest total length admitting positive-entropy disjoint ambiguity is twelve. Folding reduces the search to binary triples. Only (0, 010, 10100101) remains up to renaming and reordering.",
+    "page": 5,
+    "source": "§6, Minimality among rank-two triples"
+  }
+]

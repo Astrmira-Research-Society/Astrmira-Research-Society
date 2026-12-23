@@ -1,0 +1,82 @@
+[
+  {
+    "id": "exact-reachability-with-two-repetitions",
+    "title": "Exact reachability with two repetitions",
+    "statement": "For nonerasing circular rows, a finite union of patterns with at most two independently repeated blocks suffices to compute the entire regular set of reached signed residuals and a DFA of all finite matches. Separate covers for each infinite simple ray suffice, and the algorithm need not be given them.",
+    "page": 2,
+    "source": "Threshold theorem",
+    "group": "Two and three powers"
+  },
+  {
+    "id": "translation-of-the-surviving-exponent",
+    "title": "Translation of the surviving exponent",
+    "statement": "When a visible defect separates periodic regions, only one exponent can remain large. Tracking a defect over a complete reading turns the surviving exponent update into a translation. The resulting simple rays have quadratic factor complexity in both the tile word and the output.",
+    "page": 3,
+    "source": "§§I.1–I.4"
+  },
+  {
+    "id": "a-small-intersection-suffices",
+    "title": "A small intersection suffices",
+    "statement": "A forward-closed regular envelope and a backward-closed one need only have quadratic cumulative growth in their intersection. Computing reachability there decides ordinary equality. On a negative instance the proof extends to a regular inductive certificate on the full graph.",
+    "page": 5,
+    "source": "§I.4, Restricting to a regular set of states"
+  },
+  {
+    "id": "three-powers-support-c-e-complete-equality",
+    "title": "Three powers support c.e.-complete equality",
+    "statement": "With three repeated blocks, finite equality is c.e.-complete even for circular bifix rows of fixed arity with two variable entries. The reduction supplies a common regular cover closed under moves in both directions, including partial and failing passes.",
+    "page": 5,
+    "source": "§I.5 and the threshold theorem"
+  },
+  {
+    "id": "recognizing-when-two-repetitions-suffice",
+    "title": "Recognizing when two repetitions suffice",
+    "statement": "Among circular tables, deciding whether all reached states admit a two-repetition cover is itself c.e.-complete. The lower bound holds within the exhibited bifix family having a three-repetition cover.",
+    "page": 2,
+    "source": "Threshold theorem, final clause"
+  },
+  {
+    "id": "all-matches-inside-a-regular-bounded-corridor",
+    "title": "All matches inside a regular bounded corridor",
+    "statement": "If one circular row embeds the free group, any given regular bounded set of signed residuals containing the empty state admits a DFA for all matches staying inside it. The number of repeated blocks can be arbitrarily large. Excursions are read in the direction that puts the embedding on the consuming side.",
+    "page": 7,
+    "source": "Finite equality theorem and §II.7",
+    "group": "One embedded row"
+  },
+  {
+    "id": "an-affine-description-of-a-bounded-ray",
+    "title": "An affine description of a bounded ray",
+    "statement": "It suffices that the assignment from one row’s images to the other’s extends to a group homomorphism in either direction. On a simple ray with bounded residual language the eventual laps have exponents aᵢ + tbᵢ. The lag grows as Θ(√n) and both factor complexities as Θ(n²).",
+    "page": 7,
+    "source": "Ray theorem and §§II.1–II.5"
+  },
+  {
+    "id": "effective-recovery-of-correlated-exponents",
+    "title": "Effective recovery of correlated exponents",
+    "statement": "Under the homomorphism condition and boundedness on every simple ray, a search recovers a finite core and tail descriptions without the covers. The reached words have effective bounded expressions with semilinear exponent sets.",
+    "page": 12,
+    "source": "§II.6 and the ray theorem"
+  },
+  {
+    "id": "certificates-despite-correlated-growth",
+    "title": "Certificates despite correlated growth",
+    "statement": "Allowing the exponents of successive periodic blocks to range independently over suitable progressions yields a regular inductive enclosure. Under the ray theorem’s hypotheses this supplies regular proofs for valid regular safety tests even when exact reachability is nonregular.",
+    "page": 13,
+    "source": "§II.6, A regular inductive enclosure"
+  },
+  {
+    "id": "why-a-regular-enclosure-may-be-strict",
+    "title": "Why a regular enclosure may be strict",
+    "statement": "Even with both rows embedding, exact reachability can fail to be regular. Intersecting the reached set with a regular test isolates repeated blocks whose exponents must all equal the same positive even integer.",
+    "page": 14,
+    "source": "§II.8"
+  },
+  {
+    "id": "a-circular-tape-with-ordinary-endpoints",
+    "title": "A circular tape with ordinary endpoints",
+    "statement": "The appendix builds a reversible tape simulation, verifies the code properties and converts halting to an ordinary return from the empty residual. The three-power cover also accounts for intermediate cuts while the tape is being rewritten.",
+    "page": 15,
+    "source": "Appendix A and §I.5",
+    "group": "Reversible simulation"
+  }
+]

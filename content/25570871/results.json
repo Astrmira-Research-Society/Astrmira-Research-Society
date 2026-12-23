@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a-fixed-automatic-walk-with-undecidable-level-membership",
+    "title": "A fixed automatic walk with undecidable level membership",
+    "statement": "For every ε > 0 there is one linearly recurrent binary 2-automatic word whose walk with increments +2 and −3 has a c.e.-complete set of nonnegative visited levels. The queried level is the only input.",
+    "page": 1,
+    "source": "Main theorem, Eq. (1)"
+  },
+  {
+    "id": "undecidable-return-with-at-most-one-later-visit",
+    "title": "Undecidable return with at most one later visit",
+    "statement": "For the same walk, deciding whether a later position has the height of a given start is many-one complete for the c.e. sets. The reduction only asks about positions with at most one possible later return.",
+    "page": 1,
+    "source": "Main theorem, second set in Eq. (1)"
+  },
+  {
+    "id": "small-displacement-on-every-interval",
+    "title": "Small displacement on every interval",
+    "statement": "Every length-n factor v satisfies ",
+    "page": 1,
+    "source": "Main theorem and §4"
+  },
+  {
+    "id": "a-fixed-pair-of-unary-morphisms",
+    "title": "A fixed pair of unary morphisms",
+    "statement": "The return question asks whether a nonempty prefix of the shifted automatic word gives equal unary outputs with lengths (3,1) on a one and (1,4) on a zero. Both morphisms are fixed. Only the starting position changes.",
+    "page": 1,
+    "source": "Unary correspondence following Eq. (2)"
+  },
+  {
+    "id": "verifying-computation-histories-by-prefix-sums",
+    "title": "Verifying computation histories by prefix sums",
+    "statement": "Two growth rates encode the adjacent configurations in an address. A residue test at the last entry into the control region excludes spurious visits caused by the transitions needed for primitivity.",
+    "page": 3,
+    "source": "§§1–2"
+  },
+  {
+    "id": "a-ten-bit-coding-isolates-accepting-visits",
+    "title": "A ten-bit coding isolates accepting visits",
+    "statement": "Four blocks convert the auxiliary weights to two increments. The sum can be 2 modulo 10 only at the first step of an accepting block. Offset six, the other candidate modulo five, always gives 7 modulo 10.",
+    "page": 4,
+    "source": "§3 and Figure 1"
+  },
+  {
+    "id": "a-sparse-set-of-levels-and-a-known-first-visit",
+    "title": "A sparse set of levels and a known first visit",
+    "statement": "One tag selects levels visited exactly on halting. A second tag gives a computable seed address shorter than every candidate computation address. Its visit strictly precedes the unique possible later one.",
+    "page": 5,
+    "source": "§3, Eq. (8)"
+  },
+  {
+    "id": "counting-intervals-in-one-automatic-predicate",
+    "title": "Counting intervals in one automatic predicate",
+    "statement": "Order, addition and a single fixed binary automatic predicate suffice for an undecidable family asking whether twice the ones equal three times the zeros from a specified start to some later endpoint. With both endpoints free, zero-displacement intervals of arbitrarily large lengths exist.",
+    "page": 5,
+    "source": "§5, pp. 5–6"
+  }
+]

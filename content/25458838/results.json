@@ -1,58 +1,103 @@
 [
   {
+    "id": "positive-frequency-on-a-unique-infinite-solution",
+    "title": "Positive frequency on a unique infinite solution",
+    "statement": "A nonerasing binary-output table with two bifix rows has a unique right-infinite solution z and no nonempty finite match. Every factor of z occurs with positive natural frequency. These frequencies give a computable, fully supported ergodic probability of entropy zero.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "Two discovery times"
+  },
+  {
+    "id": "a-prescribed-dictionary-can-take-arbitrarily-long",
+    "title": "A prescribed dictionary can take arbitrarily long",
+    "statement": "Given any total computable f, the table can be chosen so that collecting all 2ⁿ designated binary words requires a last starting position beyond f(n) for every n ≥ 1. This waiting time is still computable by exhaustive search because the target list is known.",
+    "page": 1,
+    "source": "Theorem 1, part 2"
+  },
+  {
+    "id": "discovering-all-actual-factors-has-halting-degree",
+    "title": "Discovering all actual factors has halting degree",
+    "statement": "The least budget covering every length-n factor that actually occurs has the Turing degree of the halting set and eventually exceeds every total computable function. This conclusion and the frequency properties also hold in a zero-topological-entropy variant.",
+    "page": 1,
+    "source": "Theorem 1, part 3"
+  },
+  {
+    "id": "computable-frequencies-through-periodic-approximations",
+    "title": "Computable frequencies through periodic approximations",
+    "statement": "Rare high-level frames can be replaced by a dummy symbol to obtain a periodic template. For length-l words the error in counts per block at cutoff r is O((r + l + 1)2⁻ʳ), including windows that cross a seam.",
+    "page": 3,
+    "source": "§1, The frequency law"
+  },
+  {
+    "id": "separating-late-binary-displays-from-halting-signals",
+    "title": "Separating late binary displays from halting signals",
+    "statement": "The construction schedules complete binary dictionaries beyond the specified computable budgets. A separate alphabet records newly detected halts by signals whose lengths encode program indices, so the two observation tasks read different information from one trajectory.",
+    "page": 3,
+    "source": "§1, Two kinds of display"
+  },
+  {
+    "id": "polynomial-visibility-at-every-exponential-budget",
+    "title": "Polynomial visibility at every exponential budget",
+    "statement": "The orbit closure has topological entropy log 2. Yet for every fixed a > 0, the length-n factors beginning before 2^(an) form a set of only polynomial size. The full language and every such finite observation have different exponential growth rates.",
+    "page": 4,
+    "source": "§1, Entropy at all origins"
+  },
+  {
     "id": "prescribed-dynamics-in-a-single-infinite-solution",
     "title": "Prescribed dynamics in a single infinite solution",
     "statement": "For every nonempty one-sided subshift X with Π⁰₂ language, a nonerasing Post correspondence table has a unique infinite solution whose orbit closure contains two disjoint conjugate copies of X. Two symbols of lookahead from either end distinguish each row.",
-    "page": 1,
-    "source": "Theorem 1"
+    "page": 4,
+    "source": "Theorem 2",
+    "group": "Realizing a prescribed subshift"
   },
   {
     "id": "scheduling-the-visible-windows",
     "title": "Scheduling the visible windows",
     "statement": "A computable schedule displays the allowed windows with arbitrarily large margins. A bounded number of interfaces separates the displays from the rest of the computation.",
-    "page": 2,
-    "source": "§§1–2"
+    "page": 5,
+    "source": "§§3–4"
   },
   {
     "id": "no-excess-entropy-in-the-trace",
     "title": "No excess entropy in the trace",
     "statement": "Counting the windows of the entire observable trace, including those crossing interfaces, gives the matching upper bound. The orbit closure has exactly the entropy of X.",
-    "page": 5,
-    "source": "§3"
+    "page": 8,
+    "source": "§5"
   },
   {
     "id": "all-invariant-probabilities",
     "title": "All invariant probabilities",
     "statement": "Every invariant probability is a mixture of measures on the two copies and point masses at finitely many background fixed points. Every such mixture occurs.",
-    "page": 5,
-    "source": "§4 and Theorem 1"
+    "page": 8,
+    "source": "§6 and Theorem 2"
   },
   {
     "id": "two-ergodic-measures-of-maximal-entropy",
-    "title": "Two ergodic measures of maximal entropy",
-    "statement": "When X has positive entropy and a unique measure of maximal entropy, the orbit closure has exactly two ergodic measures of maximal entropy.",
-    "page": 7,
-    "source": "Corollary 3"
+    "title": "Maximal entropy splits between two copies",
+    "statement": "When the prescribed subshift X has positive entropy, the maximal entropy measures of the realization are exactly mixtures of maximal entropy measures on the two copies. If X has a unique such measure, exactly two ergodic measures of maximal entropy result.",
+    "page": 10,
+    "source": "Corollary 4"
   },
   {
     "id": "the-spectrum-of-attainable-entropies",
     "title": "The spectrum of attainable entropies",
     "statement": "The possible entropies are precisely the finite nonnegative reals right-c.e. relative to the halting set. For any integer b ≥ 2, fixed finite alphabets suffice throughout the range from zero to log b.",
-    "page": 2,
-    "source": "Theorem 2"
+    "page": 4,
+    "source": "Theorem 3",
+    "group": "The entropy spectrum"
   },
   {
     "id": "complexity-of-the-entropy-comparison",
     "title": "Complexity of the entropy comparison",
     "statement": "For every fixed nonnegative computable threshold, deciding whether entropy exceeds it is Σ⁰₃-complete under the promise of a unique infinite solution.",
-    "page": 6,
-    "source": "§5 and Theorem 2"
+    "page": 10,
+    "source": "Theorem 3 and §7, decision hierarchy"
   },
   {
     "id": "forward-simulation-with-two-separators",
     "title": "Forward simulation with two separators",
     "statement": "The appendix gives the forward correspondence table explicitly, including the two separator tiles that carry the simulation between successive displays.",
-    "page": 7,
-    "source": "Appendix A"
+    "page": 11,
+    "source": "Appendix A, The table and The unique reading"
   }
 ]

@@ -1,8 +1,16 @@
 [
   {
+    "id": "four-tables-exhaust-total-length-eight",
+    "title": "Four tables exhaust total length eight",
+    "statement": "For independent binary choices x and y, the three pairs are (x,x0), (0,1) and (1y,y). Up to column permutation, letter renaming and row exchange these four tables are the only nonerasing universal generators at total length eight, even over arbitrary finite alphabets. All other equality languages at this length are context-free.",
+    "page": 1,
+    "source": "Theorem 3",
+    "group": "Four minimal tables"
+  },
+  {
     "id": "three-fixed-pairs-generate-every-computably-enumerable-language",
-    "title": "Three fixed pairs generate every computably enumerable language",
-    "statement": "For the pairs (0, 00), (0, 1) and (11, 1), every computably enumerable language is the image of a regular selection of matches under an effectively constructed deterministic sequential transducer. Each output has exactly one accepted preimage, a first return to equality. The reader depends on the language.",
+    "title": "Bijective generation on each of the four tables",
+    "statement": "For each minimizer and each computably enumerable language, an effective deterministic sequential transducer selects matches and maps them bijectively onto that language. Every accepted match is a first return to equality. Conversely all such images are computably enumerable.",
     "page": 1,
     "source": "Theorem 1"
   },
@@ -11,139 +19,162 @@
     "title": "Simultaneous minima of three pairs, two symbols and eight bits",
     "statement": "Among nonerasing universal generators the minimum number of pairs is three, the shortest possible maximum entry length is two and the minimum total length is eight. One binary table attains all three even against arbitrary finite output alphabets. The eight bits count only the six word entries.",
     "page": 1,
-    "source": "Theorem 2 and §5"
+    "source": "Theorem 2 and §6"
+  },
+  {
+    "id": "register-operations-common-to-all-four-minimizers",
+    "title": "Register operations common to all four minimizers",
+    "statement": "Finite sweep certificates implement the same register operations with different spellings on each table. Replaying 31 first returns per table checks the finite identities used for expansion and reclamation.",
+    "page": 3,
+    "source": "§1.1 and Verification scope"
+  },
+  {
+    "id": "reading-an-unannounced-tape-width",
+    "title": "Reading an unannounced tape width",
+    "statement": "The reader finds the row end from the terminal bit forced by the pending word. A computation must visit its last allocated cell. Too little space prevents a transition and too much fails the last-cell test, so the accepting computation determines a unique width.",
+    "page": 4,
+    "source": "§§1.2–1.3"
+  },
+  {
+    "id": "factor-avoidance-separates-the-minimizers",
+    "title": "Factor avoidance separates the minimizers",
+    "statement": "For 00 and 11 every nonempty match contains the match DAC. Testing this one word decides existence under any factor-closed restriction. Finite forbidden factors give an undecidable problem for 01. The corresponding question for 10 remains open.",
+    "page": 5,
+    "source": "§1.4, pp. 4–5"
   },
   {
     "id": "a-two-clock-characterization-of-equality",
     "title": "A two-clock characterization of equality",
-    "statement": "An index string determines two bit tracks, marking occurrences of A or C on one and C on the other. Equality holds exactly when the tracks encode a single movement word under their respective codes. The characterization includes infinite rows. In finite matches, zero lead marks the equality cuts.",
-    "page": 2,
-    "source": "§1, Eq. (2), pp. 2–3"
+    "statement": "For D = (0,00), A = (0,1), C = (11,1), two bit tracks mark A or C on one track and C on the other. Equality holds exactly when both tracks encode the same movement word under their respective codes. This works for infinite rows too. In finite matches zero lead marks the equality cuts.",
+    "page": 5,
+    "source": "§2, Eq. (2)",
+    "group": "Two clocks for table 01"
   },
   {
     "id": "independent-data-inside-first-returns",
     "title": "Independent data inside first returns",
     "statement": "For every N ≥ 1 there are at least 2ᴺ first returns of length 96N. Two data blocks lasting 48 positions on the fast track and 72 on the slow one share a 24-phase compatibility mask. A finite-state reader recovers the bits from the fast track alone.",
-    "page": 4,
-    "source": "Lemma 5 and §2, pp. 3–4"
+    "page": 6,
+    "source": "Lemma 6 and §3"
   },
   {
     "id": "a-growing-queue-with-a-deterministic-finite-state-check",
     "title": "A growing queue with a deterministic finite-state check",
     "statement": "For b-bit packet names one round uses 144b indices, writing three packets and reading two. The gap between the readings grows by one packet per round. Equality enforces their global consistency while the reader checks local transitions and an unambiguous final drain.",
-    "page": 4,
-    "source": "§§3–4 and Figure 1"
+    "page": 6,
+    "source": "§§4–5 and Figure 1"
   },
   {
     "id": "why-two-nonempty-pairs-cannot-suffice",
     "title": "Why two nonempty pairs cannot suffice",
-    "statement": "Every equality language on at most two nonempty pairs is context-free. A periodic row reduces the test to a regular constraint and length balance. With both rows nonperiodic, only finitely many live residuals occur, so the equality language is regular.",
-    "page": 5,
-    "source": "§5, pp. 5–6"
+    "statement": "Every equality language on at most two nonerasing pairs is context-free. A periodic row reduces the test to a regular constraint and length balance. With both rows nonperiodic, only finitely many live residuals occur, so the equality language is regular.",
+    "page": 8,
+    "source": "§6"
   },
   {
     "id": "a-fixed-regular-suffix-and-one-varying-prefix",
     "title": "A fixed regular suffix and one varying prefix",
     "statement": "One regular language R works for all indices e. A computable prefix uₑ gives a slice of the equality language in computable bijection with the enumerated language Wₑ. Every match in that slice is a first return and one fixed suffix transducer recovers the output.",
-    "page": 6,
-    "source": "§6, prefix construction"
+    "page": 9,
+    "source": "§7, prefix construction"
   },
   {
     "id": "exact-complexity-of-the-prefix-slices",
     "title": "Exact complexity of the prefix slices",
-    "statement": "For the fixed table and fixed regular R, testing whether the equality language intersects uR is Σ⁰₁-complete in the prefix u. Finiteness, regularity and context-freeness of the intersection are each Σ⁰₂-complete.",
-    "page": 6,
-    "source": "Proposition 6"
+    "statement": "For table 01 and a fixed regular suffix language R, testing whether the equality language intersects uR is Σ⁰₁-complete in the prefix u. Finiteness, regularity and context-freeness of the intersection are each Σ⁰₂-complete.",
+    "page": 9,
+    "source": "Proposition 7"
   },
   {
     "id": "an-optimal-fixed-extension-problem-without-a-witness-bound",
     "title": "An optimal fixed extension problem without a witness bound",
-    "statement": "Deciding if a given prefix admits an extension in R reaching equality is undecidable. Any decrease in pair count, maximum entry length or total length makes this impossible under nonerasure. No computable function of prefix length bounds the shortest successful extension.",
-    "page": 7,
-    "source": "Corollary 7"
+    "statement": "Deciding if a given prefix admits an extension in a fixed regular language R reaching equality on table 01 is undecidable. Any decrease in pair count, maximum entry length or total length makes this impossible under nonerasure. No computable function of prefix length bounds the shortest successful extension.",
+    "page": 9,
+    "source": "Corollary 8"
   },
   {
     "id": "fixed-safety-and-b-chi-monitors-on-infinite-solutions",
     "title": "Fixed safety and Büchi monitors on infinite solutions",
-    "statement": "With just the supplied prefix varying, existence of an infinite equality satisfying a fixed safety monitor on the suffix is Π⁰₁-complete. A fixed deterministic Büchi monitor instead gives Σ¹₁-completeness.",
-    "page": 7,
-    "source": "§7, Infinite words"
+    "statement": "For table 01 with only the prefix varying, existence of an infinite equality satisfying a fixed safety monitor on the suffix is Π⁰₁-complete. A fixed deterministic Büchi monitor instead gives Σ¹₁-completeness.",
+    "page": 9,
+    "source": "§8, Infinite words"
   },
   {
     "id": "generating-the-effective-analytic-languages",
     "title": "Generating the effective analytic languages",
     "statement": "Deterministic Büchi finite-state transducers on the infinite equality set generate exactly the effective analytic languages of infinite words when infinitely many output letters are required.",
-    "page": 7,
-    "source": "§7, concluding characterization"
+    "page": 10,
+    "source": "§8, concluding characterization"
   },
   {
     "id": "a-graph-trichotomy-for-nonempty-letter-powers",
     "title": "A graph trichotomy for nonempty letter powers",
     "statement": "Draw an arrow x → y for a pair of powers of distinct letters. Mark lower-longer loops by S and upper-longer loops by T. A positive-length arrow walk from S to T gives universal generation, even if its endpoints coincide. With only a zero-length walk the equality language is nonregular deterministic one-counter. With no walk it is the star of the neutral tiles.",
     "page": 2,
-    "source": "Theorem 3 and §8"
+    "source": "Theorem 4 and §9",
+    "group": "Power tables and erasures"
   },
   {
     "id": "which-nonerasing-tiles-occur-in-matches",
     "title": "Which nonerasing tiles occur in matches",
     "statement": "A tile is usable exactly when it is neutral or its upper letter is reachable from S and its lower letter can reach T. Each usable non-loop tile already occurs on a first return.",
-    "page": 8,
-    "source": "§8.1"
+    "page": 10,
+    "source": "§9.1"
   },
   {
     "id": "classifying-the-three-tile-power-generators",
     "title": "Classifying the three-tile power generators",
     "statement": "Up to renaming, a nonerasing three-tile generator in the letter-power class has an expanding loop at one glyph, a single arrow to a different glyph and a contracting loop there. A return cycle with coincident marked endpoints first becomes possible with four tiles.",
-    "page": 12,
-    "source": "§8.6"
+    "page": 14,
+    "source": "§9.6"
   },
   {
     "id": "complexity-when-the-power-table-varies",
     "title": "Complexity when the power table varies",
     "statement": "With the alphabet supplied as part of a nonerasing power table, existence of a nonempty match, nonregularity and non-context-freeness are each NL-complete. Finite generation of the equality monoid is equivalent to regularity in this class.",
-    "page": 12,
-    "source": "§8.6"
+    "page": 14,
+    "source": "§9.6"
   },
   {
     "id": "regular-filter-dichotomy",
     "title": "A changing regular filter on a fixed power table",
     "statement": "For a fixed nonerasing letter-power table, testing nonempty intersection with an input regular language is decidable in the regular and one-counter cases. In the universal case it is Σ⁰₁-complete even when the filter admits at most one matching input.",
-    "page": 12,
-    "source": "§8.6"
+    "page": 14,
+    "source": "§9.6"
   },
   {
     "id": "local-prohibitions-detect-exactly-the-universal-tables",
     "title": "Local prohibitions detect exactly the universal tables",
     "statement": "For each fixed letter-power table, allowing erasures, nonempty existence under a supplied finite list of forbidden tile factors is decidable in the regular and one-counter cases. It is Σ⁰₁-complete in the universal case, even if at most one match survives.",
     "page": 2,
-    "source": "Theorem 4 and §§9–11"
+    "source": "Theorem 5 and §§10–12"
   },
   {
     "id": "bijective-local-output-on-factor-minimal-matches",
     "title": "A bijective local output rule on factor-minimal matches",
     "statement": "For every universal letter-power table and every computably enumerable language, a finite set of banned factors selects positive matches that a bounded-window rule maps bijectively onto the language. No selected word contains a proper nonempty equality factor. The construction extends to erasing tables.",
-    "page": 12,
-    "source": "§9 and §§10–11, pp. 12–25"
+    "page": 14,
+    "source": "§§10–12"
   },
   {
     "id": "decision-levels-for-locally-constrained-matches",
     "title": "Decision levels for locally constrained matches",
     "statement": "For universal nonerasing power tables, encoding accepting computations with local rules makes finiteness, regularity and context-freeness of the filtered language Σ⁰₂-complete. The argument also covers walks returning to their initial glyph.",
-    "page": 16,
-    "source": "§9.5–9.6"
+    "page": 19,
+    "source": "§§10.5–10.6"
   },
   {
     "id": "a-second-source-of-universality-with-erasures",
     "title": "A second source of universality with erasures",
     "statement": "Insertions mark S and deletions mark T. Besides a positive walk, universality occurs when S ∩ T contains at least two glyphs and admits both an insertion and a deletion. These two erasures may be at the same glyph. The construction retains bijective generation on first returns.",
-    "page": 19,
-    "source": "§10, Full test, and §11"
+    "page": 21,
+    "source": "§§11–12"
   },
   {
     "id": "formal-checks-of-the-two-track-encoding",
     "title": "Formal checks of the two-track encoding",
     "statement": "The Lean results Eight.sync, Eight.generator, Eight.forced and Eight.exclusive check the track equivalence and the existence, forcing and separation of finite block encodings, including the phase mask. The packet compiler, minimality and infinite transductions use the mathematical arguments in the paper.",
-    "page": 25,
-    "source": "Verification scope, p. 25"
+    "page": 27,
+    "source": "Verification scope"
   }
 ]
