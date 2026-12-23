@@ -37,4 +37,9 @@ export const members: Member[] = [
       constellation: [[-18, 75], [-9, 90], [0, 79], [9, 90], [18, 75]],
     },
   },
+  {
+    slug: 'wenrui-zhao',
+    name: 'Wenrui Zhao',
+    role: 'independent',
+  },
 ];
