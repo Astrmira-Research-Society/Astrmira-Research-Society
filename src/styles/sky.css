@@ -296,6 +296,9 @@
   touch-action: pan-y pinch-zoom;
   cursor: grab;
 }
+.sky-space.pointing {
+  cursor: pointer;
+}
 .sky-space.moving {
   cursor: grabbing;
 }

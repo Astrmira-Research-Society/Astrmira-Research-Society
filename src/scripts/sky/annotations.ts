@@ -7,7 +7,6 @@ export function annotate(
   mesh: Mesh,
   phase: number,
   change: number,
-  highlight: number,
   row: number,
   label: string,
   short: string,
@@ -50,30 +49,6 @@ export function annotate(
       pen.globalAlpha = clamp(0.49 + 0.67 * p[2]) * clamp((change - 0.82) / 0.18) * (1 - amount);
       glint(p[0], p[1], 4.55 + 0.9 * sin(at * 32));
     }
-    pen.restore();
-  }
-  if (change > 0.8 && mesh.code === 'paper') {
-    const p = project(frame, 0);
-    pen.save();
-    pen.globalAlpha = clamp((change - 0.8) * 5);
-    glint(p[0], p[1], 10);
-    mesh.ranges.forEach(({ first, last }, i) => {
-      const v = project(frame, Math.floor((first + last) / 2) * S + S / 2);
-      const side = v[0] < p[0] ? -1 : 1;
-      const x = clamp(v[0] + side * 16, 14, frameW - 14);
-      const y = clamp(v[1] + (v[1] < p[1] ? -12 : 12), 19, frameH - 13);
-      pen.save();
-      pen.fillStyle = highlight === i ? (night ? '#ffdda2' : '#9a6027') : night ? '#d4e7fb' : '#274564';
-      pen.beginPath();
-      pen.arc(v[0], v[1], highlight === i ? 3.2 : 2.4, 0, TAU);
-      pen.fill();
-      pen.font = 'italic 14px Georgia,serif';
-      pen.textAlign = 'center';
-      pen.shadowColor = night ? '#07121c' : '#fffefa';
-      pen.shadowBlur = 5;
-      pen.fillText(String(i + 1).padStart(2, '0'), x, y + 3);
-      pen.restore();
-    });
     pen.restore();
   }
   if (row < 0 || amount <= 0) return;

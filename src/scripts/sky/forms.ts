@@ -1,7 +1,7 @@
 // Every view uses the same ordering of strands and angular samples so an
 // interrupted morph can continue from the exact positions on screen.
 export type Vec = [number, number, number];
-export type Band = { label: string; titles: string[] };
+export type Band = { label: string; titles: string[]; figure?: string; direction?: -1 | 0 | 1 };
 export const samples = 288;
 export const TAU = Math.PI * 2;
 export const clamp = (v: number, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
@@ -31,9 +31,6 @@ function form(
   code: string,
   a: number,
   u: number,
-  part: number,
-  k: number,
-  share: number,
   harmonic: number,
 ): Vec {
   const b = TAU * u,
@@ -204,20 +201,6 @@ function form(
         b * 0.27 + 0.42,
         b * 0.38 - 1.32,
       );
-    case 'paper': {
-      const q = (part * TAU) / share + 0.63;
-      const r = 0.042 + 0.81 * (1 - c) * 0.5,
-        t = TAU * k;
-      return rotate([r, 0.27 * s * cos(t), 0.27 * s * sin(t)], 0.16, 0.19 * sin(2 * q), q);
-    }
-    case 'solo': {
-      const n = harmonic;
-      return ring(
-        0.56 + 0.204 * cos(b) + 0.085 * cos(n * a + b),
-        a,
-        0.25 * sin(b) + 0.3 * sin(n * a + 0.51 * x),
-      );
-    }
   }
   return rose(a, u, harmonic);
 }
@@ -245,17 +228,13 @@ const orientations: Record<string, Vec> = {
   quant: [0.43, -0.5, 0.34],
   correspondence: [0.33, -0.35, 0.22],
   lenses: [0.5, -0.52, -0.2],
-  paper: [0.34, -0.23, 0.51],
-  solo: [0.54, -0.16, 0.42],
 };
 
-function surface(key: string) {
-  const code = key.startsWith('solo/') ? 'solo' : key;
-  const seed = Array.from(key).reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0);
+function surface(code: string) {
+  const seed = Array.from(code).reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0);
   const turn = orientations[code] ?? [0.46, 0.24, (seed % 41) / 30];
   const harmonic = 2 + (seed % 4);
-  return (angle: number, u: number, part: number, offset: number, parts: number) =>
-    rotate(form(code, angle, u, part, offset, parts, harmonic), ...turn);
+  return (angle: number, u: number) => rotate(form(code, angle, u, harmonic), ...turn);
 }
 
 export function sculpt(code: string, bands: Band[], count: number) {
@@ -277,7 +256,7 @@ export function sculpt(code: string, bands: Band[], count: number) {
         offset = (row - first + 0.5) / (last - first);
       rows.push({ group, title: band.titles[Math.floor(offset * band.titles.length)] });
       for (let i = 0; i < samples; i++) {
-        const v = point((TAU * i) / (samples - 1), u, group, offset, bands.length);
+        const v = point((TAU * i) / (samples - 1), u);
         for (let k = 0; k < 3; k++) {
           xyz[3 * (row * samples + i) + k] = v[k];
           lo[k] = min(lo[k], v[k]);
@@ -307,7 +286,7 @@ export function glyph(canvas: HTMLCanvasElement, code: string, night: boolean) {
     const u = (i + 0.49) / 11;
     ctx.beginPath();
     for (let k = 0; k <= 90; k++) {
-      const p = point((TAU * k) / 90, u, i, u, 11);
+      const p = point((TAU * k) / 90, u);
       ctx.lineTo(p[0] * 50, -p[1] * 50);
     }
     ctx.strokeStyle = i === 5 ? (night ? '#f8d197' : '#9e672d') : night ? '#b7d9f8' : '#214866';

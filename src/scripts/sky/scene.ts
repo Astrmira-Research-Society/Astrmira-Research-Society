@@ -1,11 +1,34 @@
 import { annotate } from './annotations';
 import { clamp, lerp, rotate, samples as S, sculpt, TAU, type Band, type Mesh, type Vec } from './forms';
 import { project, renderer, type Frame } from './renderer';
+import { loadPlate, type Plate } from './plate';
+import { anchors, between, hit, port, routes } from './relations';
 
 const { sin, min, max, abs, PI } = Math;
 const smooth = (t: number) => t * t * (3 - 2 * t);
 const reduced = matchMedia('(prefers-reduced-motion:reduce)');
 type Drag = { pointer: number; x: number; y: number; time: number; moved: boolean };
+
+// Route the grains through the selected thread before they fan out into
+// the figure. Nearby parts of the figure leave the thread together.
+function gather(frame: Frame, row: number) {
+  const start = frame.from.slice(),
+    path = new Float32Array(start.length);
+  const { from, to } = frame;
+  for (let i = 0; i < to.length; i += 3) {
+    const t = clamp(0.5 + 0.53 * to[i] - 0.12 * to[i + 1]);
+    const k = (row * S + Math.round(t * (S - 1))) * 3;
+    path[i] = start[k];
+    path[i + 1] = start[k + 1] + 0.065 * to[i + 1];
+    path[i + 2] = start[k + 2] + 0.09 * to[i + 2];
+  }
+  path.set(start.subarray(row * S * 3, (row + 1) * S * 3), row * S * 3);
+  return (amount: number) => {
+    const r = smooth(clamp(amount / 0.23));
+    for (let i = 0; i < from.length; i++) from[i] = lerp(start[i], path[i], r);
+    return r === 1;
+  };
+}
 
 export function createScene(
   stage: HTMLElement,
@@ -33,9 +56,23 @@ export function createScene(
     from: new Float32Array(count * S * 3),
     to: new Float32Array(0),
     lift: new Float32Array(count * S),
+    oldInk: new Float32Array(count * S),
+    ink: new Float32Array(count * S),
+    offset: [0, 0],
+    dust: 0,
+    scatter: 0,
+    opacity: 1,
     selection: [0, 0, -1, 0],
   };
   let mesh: Mesh;
+  let plate: Plate | undefined, preview: Plate | undefined;
+  let loading: AbortController | undefined, previewing: AbortController | undefined;
+  let points: number[] = [],
+    trails: ReturnType<typeof routes> = [];
+  let initialDust = 0,
+    arrival = 0;
+  let flight: { from: number; to: number; oldCount: number } | undefined;
+  let converge: ReturnType<typeof gather> | undefined;
   let visible = true,
     paused = reduced.matches,
     raf = 0,
@@ -60,29 +97,57 @@ export function createScene(
   let active = -1,
     focused = -1,
     strength = 0;
+  let waiting = -1;
   let returning = -1;
   let guide:
-    { first: number; last: number; row: number; initial: number; title: string; label: string } | undefined;
+    | { first: number; last: number; row: number; initial: number; title: string; label: string }
+    | undefined;
 
+  function peek(figure?: string) {
+    previewing?.abort();
+    preview = undefined;
+    if (!figure) return;
+    const { signal } = (previewing = new AbortController());
+    loadPlate(figure, 1900, signal)
+      .then((p) => {
+        p.dispose();
+        if (!signal.aborted) {
+          preview = p;
+          request();
+        }
+      })
+      .catch((e) => {
+        if (!signal.aborted) console.warn(e);
+      });
+  }
   function highlight(index: number, row?: number) {
-    if (!mesh || drag || progress < 0.85 || !mesh.ranges[index]) return;
+    if (loading || progress < 0.85) {
+      if (row === undefined) waiting = index;
+      return;
+    }
+    if (!mesh || drag || !mesh.bands[index]) return;
+    waiting = -1;
     returning = -1;
-    const { first, last } = mesh.ranges[index];
-    const line = row ?? Math.floor((first + last) / 2);
+    const range = mesh.ranges[index];
+    const line = range ? (row ?? Math.floor((range.first + range.last) / 2)) : index;
     if (index !== active) {
       strength = reduced.matches ? 1 : 0.12;
       mark(index);
+      if (plate) peek(mesh.bands[index].figure);
     }
     active = index;
     focused = line;
     const text = row === undefined ? '' : mesh.bands[index].label;
+    space.classList.toggle('pointing', row !== undefined);
     if (caption.textContent !== text) caption.textContent = text;
     request();
   }
   function clear() {
+    waiting = -1;
     cursor = null;
     if (active < 0) return;
     active = -1;
+    space.classList.remove('pointing');
     mark(-1);
     caption.textContent = '';
     if (reduced.matches) strength = 0;
@@ -97,6 +162,7 @@ export function createScene(
     frame.width = w;
     frame.height = h;
     frame.dpi = dpi;
+    if (plate) points = anchors(frame, plate.xyz, mesh.bands.length);
     for (const canvas of space.querySelectorAll('canvas')) {
       canvas.width = Math.round(w * dpi);
       canvas.height = Math.round(h * dpi);
@@ -111,11 +177,44 @@ export function createScene(
   }
   // Snapshot both the in-between surface and camera, including the small
   // depth lift in the vertex shader. A second click never finishes the first.
-  function change(code: string, bands: Band[], step: number, index: number, layout: () => void) {
+  async function change(
+    code: string,
+    bands: Band[],
+    step: number,
+    index: number,
+    reverse: number,
+    layout: () => void,
+  ) {
     const before = space.getBoundingClientRect();
     const previous = mesh;
+    const paper = code.startsWith('paper/');
+    loading?.abort();
+    loading = paper ? new AbortController() : undefined;
+    waiting = -1;
+    layout();
+    let target: Plate | undefined;
+    if (loading) {
+      const { signal } = loading;
+      try {
+        target = await loadPlate(code.slice(6), count * S, signal);
+        if (signal.aborted) {
+          target.dispose();
+          return;
+        }
+      } catch (error) {
+        if (signal.aborted) return;
+        console.warn('Research map: figure unavailable', error);
+      }
+      loading = undefined;
+    }
+    stage.hidden = paper && !target;
+    peek();
+    flight =
+      plate && target && index >= 0 && reverse >= 0 && !reduced.matches && progress === 1
+        ? { from: index, to: reverse, oldCount: previous.bands.length }
+        : undefined;
     const range = step >= 0 ? previous?.ranges[index] : undefined;
-    returning = step < 0 && !reduced.matches ? index : -1;
+    returning = step < 0 && !reduced.matches && !paper ? index : -1;
     guide = undefined;
     if (range) {
       const lit = index === active && focused >= 0;
@@ -130,6 +229,8 @@ export function createScene(
     }
     const r = frame.amount;
     const { from, to, lift } = frame;
+    initialDust = previous ? frame.dust : target ? 1 : 0;
+    for (let i = 0; i < frame.ink.length; i++) frame.oldInk[i] = lerp(frame.oldInk[i], frame.ink[i], r);
     if (previous) {
       if (r === 1) from.set(to);
       else
@@ -140,7 +241,10 @@ export function createScene(
           from[k + 2] = lerp(from[k + 2], to[k + 2], r) + lift[i] * r * (1 - r);
         }
     }
+    const hovered = waiting;
     clear();
+    waiting = hovered;
+    trails = [];
     mark(-1);
     focused = -1;
     strength = 0;
@@ -152,32 +256,54 @@ export function createScene(
     centering = false;
     scale = 1;
     zoom(1);
-    mesh = sculpt(code, bands, count);
+    plate?.dispose();
+    plate = target;
+    arrival = phase;
+    if (paper) {
+      // Even if the figure request fails, the list and the paper links work.
+      mesh = { code, bands, rows: [], ranges: [], xyz: plate?.xyz ?? new Float32Array(count * S * 3) };
+      points = anchors(frame, mesh.xyz, bands.length);
+    } else mesh = sculpt(code, bands, count);
+    frame.ink = plate?.ink ?? new Float32Array(count * S);
     frame.to = mesh.xyz;
-    if (!previous) frame.from.set(mesh.xyz);
+    converge = plate && guide && !reduced.matches ? gather(frame, guide.row) : undefined;
+    if (!previous) {
+      frame.from.set(mesh.xyz);
+      frame.oldInk.set(frame.ink);
+    }
     engine.set();
-    progress = previous ? 0 : 1;
+    progress = (previous || plate) && !reduced.matches ? 0 : 1;
     prev = 0;
-    travel = reduced.matches ? 0 : (previous?.code === code ? 0.36 : 1) * (step < 0 ? -1 : 1);
+    travel = reduced.matches || !previous ? 0 : (plate || initialDust ? 0.42 : 1) * (step < 0 ? -1 : 1);
     move?.cancel();
-    layout();
     const after = space.getBoundingClientRect();
     if (previous && !reduced.matches) {
       const dx = before.left + before.width * 0.5 - after.left - after.width * 0.5;
       const dy = before.top + before.height * 0.489 - after.top - after.height * 0.489;
-      if (Math.hypot(dx, dy) > 0.5)
-        move = space.animate(
-          [{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }],
-          { duration: 1100, easing: 'cubic-bezier(.35,0,.16,1)' },
-        );
+      if (before.width && after.width && Math.hypot(dx, dy) > 0.5)
+        move = space.animate([{ transform: 'translate(' + dx + 'px,' + dy + 'px)' }, { transform: 'none' }], {
+          duration: 1100,
+          easing: 'cubic-bezier(.35,0,.16,1)',
+        });
     }
     if (frame.width !== space.clientWidth || frame.height !== space.clientHeight) resize();
     else paint();
     request();
   }
   function paint() {
+    if (!frame.width || !mesh) return;
     const lead = guide && !reduced.matches ? 0.055 : 0;
     const r = (frame.amount = smooth(clamp((progress - lead) / (1 - lead))));
+    frame.dust = lerp(initialDust, plate ? 1 : 0, r);
+    frame.scatter = reduced.matches
+      ? 0
+      : !travel && plate
+        ? 1.8 * (1 - r)
+        : sin(PI * r) * (flight ? 0.38 : plate || initialDust ? 0.22 : 0);
+    const animated = plate?.tick(paused && phase === arrival ? -1 : phase - arrival) ?? false;
+    const gathering = !!converge;
+    if (converge?.(r)) converge = undefined;
+    if (gathering || animated) engine.refresh(gathering, animated && !!plate?.moves, animated);
     const arc = sin(PI * r) * travel,
       a = 1 - r;
     pose = [
@@ -209,7 +335,8 @@ export function createScene(
         smooth(clamp((r - 0.92) / 0.08)),
       );
     }
-    frame.unit = lerp(startScale, unit * scale, smooth(clamp(progress / 0.38)));
+    if (plate && mesh.bands.length) unit *= 0.86;
+    frame.unit = startScale ? lerp(startScale, unit * scale, smooth(clamp(progress / 0.38))) : unit * scale;
     const handoff = progress < 0.83 ? guide : undefined;
     const amount = handoff
       ? lerp(handoff.initial, 1, smooth(clamp(progress / 0.16))) *
@@ -222,22 +349,69 @@ export function createScene(
       range && amount
         ? [range.first / count, range.last / count, (row + 0.5) / count, amount]
         : [0, 0, -1, 0];
-    engine.draw();
+    if (flight && r < 1) {
+      const { from, to, oldCount } = flight;
+      const source = port(frame, oldCount, from),
+        destination = port(frame, mesh.bands.length, to);
+      const size = frame.unit;
+      // Leave a miniature at the return port as the chosen destination
+      // comes into focus. Both passes use the original 3D particle clouds.
+      frame.amount = 0;
+      frame.offset = between(destination, [0, 0], 1 - r);
+      frame.unit = startScale * (1 - 0.88 * r);
+      frame.opacity = (1 - r) ** 2;
+      frame.scatter *= 0.52;
+      engine.draw();
+      frame.amount = 1;
+      frame.offset = between(source, [0, 0], r);
+      frame.unit = size * (0.12 + 0.88 * r);
+      frame.opacity = 0.09 + 0.91 * r;
+      engine.draw(true);
+      frame.amount = r;
+      frame.unit = size;
+      frame.offset = [0, 0];
+      frame.opacity = 1;
+    } else {
+      if (plate || initialDust) frame.opacity = 1 + 1.8 * sin(PI * r);
+      engine.draw();
+      frame.opacity = 1;
+    }
+    // During collection the annotation remains one continuous curve, even
+    // after the vertex order changes from strands to separate SVG marks.
+    const thread = handoff && plate;
+    if (thread) {
+      frame.amount = 0;
+      frame.selection[3] *= 1 - smooth(clamp(r / 0.23));
+    }
     annotate(
       pen,
       frame,
       mesh,
       phase,
       progress,
-      active,
       row,
       handoff?.title ?? mesh.rows[row]?.title ?? '',
       handoff?.label ?? mesh.bands[group]?.label ?? '',
-      handoff ? handoff.initial * (1 - smooth(clamp(progress / 0.14))) : mesh.code === 'paper' ? 0 : 1,
+      handoff ? handoff.initial * (1 - smooth(clamp(progress / 0.14))) : 1,
     );
+    frame.amount = r;
+    if (plate && progress > 0.68) {
+      trails = routes(
+        pen,
+        frame,
+        mesh,
+        points,
+        phase,
+        smooth(clamp((progress - 0.68) / 0.32)),
+        focused,
+        strength,
+        preview,
+      );
+    }
   }
   function find(x: number, y: number) {
-    if (progress < 0.85 || !frame.matrix.length || mesh.code.startsWith('solo/')) return -1;
+    if (loading || progress < 0.85 || !frame.matrix.length) return -1;
+    if (mesh.code.startsWith('paper/')) return hit(trails, x, y);
     let best = Infinity,
       which = -1;
     for (let n = 0; n < count * S; n += 6) {
@@ -282,7 +456,7 @@ export function createScene(
       const row = find(...cursor);
       cursor = null;
       if (row < 0) clear();
-      else highlight(mesh.rows[row].group, row);
+      else highlight(plate ? row : mesh.rows[row].group, row);
     }
     strength = clamp(strength + (active >= 0 ? dt / 190 : -dt / 210));
     if (!strength && active < 0) focused = -1;
@@ -309,7 +483,8 @@ export function createScene(
     }
     scale = lerp(scale, targetScale, reduced.matches ? 1 : 1 - Math.exp(-dt / 90));
     if (abs(scale - targetScale) < 0.001) scale = targetScale;
-    progress = min(1, progress + dt / (reduced.matches ? 320 : 1540));
+    progress = reduced.matches ? 1 : min(1, progress + dt / (flight ? 1160 : 1540));
+    if (waiting >= 0 && progress >= 0.85 && !loading) highlight(waiting);
     // On the way back, let the old selection emerge in the larger surface.
     if (returning >= 0 && progress > 0.55) {
       const { first, last } = mesh.ranges[returning];
@@ -321,7 +496,10 @@ export function createScene(
         mark(-1);
       }
     }
-    if (progress === 1) guide = undefined;
+    if (progress === 1) {
+      guide = undefined;
+      flight = undefined;
+    }
     paint();
     if (
       (!paused && !drag) ||
@@ -390,7 +568,7 @@ export function createScene(
     request();
     if (d.moved || e.type !== 'pointerup') return;
     const row = find(...pointer(e));
-    if (row >= 0) open(mesh.rows[row].group);
+    if (row >= 0) open(plate ? row : mesh.rows[row].group);
   }
   space.addEventListener('pointerleave', () => {
     if (!drag) clear();

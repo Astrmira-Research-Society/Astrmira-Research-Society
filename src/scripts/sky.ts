@@ -1,7 +1,7 @@
 import { createScene } from './sky/scene';
-import { clamp, glyph } from './sky/forms';
+import { clamp, glyph, type Band } from './sky/forms';
 
-type Entry = { item: View; kind?: string };
+type Entry = { item: View; kind?: string; direction?: Band['direction'] };
 type View = {
   path: string;
   title: string;
@@ -79,7 +79,7 @@ for (const section of catalog.querySelectorAll<HTMLElement>('[data-field]')) {
     for (const link of group.querySelectorAll<HTMLAnchorElement>('[data-work]')) {
       const key = link.dataset.work!,
         title = link.textContent!;
-      const work = add(topic, id + '/' + key, title, 'solo/' + id, link);
+      const work = add(topic, id + '/' + key, title, 'paper/' + link.dataset.figure, link);
       papers.set(key, work);
       for (const node of [work, topic, field, overview]) node.titles.push(title);
     }
@@ -90,12 +90,14 @@ for (const paper of papers.values()) {
   for (const kind of ['cites', 'citedBy', 'related']) {
     for (const id of paper.link!.dataset[kind]?.split(' ') ?? []) {
       const item = papers.get(id);
-      if (item)
-        links.set(item, [...(links.get(item) ?? []), kind === 'related' ? strings.links : strings[kind]]);
+      if (item) links.set(item, [...(links.get(item) ?? []), kind]);
     }
   }
-  paper.entries = Array.from(links, ([item, kinds]) => ({ item, kind: kinds.join(' · ') }));
-  if (links.size) paper.shape = 'paper';
+  paper.entries = Array.from(links, ([item, kinds]) => ({
+    item,
+    kind: kinds.map((k) => k === 'related' ? strings.links : strings[k]).join(' · '),
+    direction: kinds.includes('cites') === kinds.includes('citedBy') ? 0 : kinds.includes('cites') ? -1 : 1,
+  }));
 }
 const rowsPerPage = [7, 7, 4, 3];
 const number = (n: number) => String(n).padStart(2, '0');
@@ -259,15 +261,17 @@ function display(next: View) {
   let source = old;
   while (source?.parent && source.depth > next.depth + 1) source = source.parent;
   const priorIndex = next.entries.findIndex((entry) => entry.item === source);
-  const bands = (next.entries.length ? next.entries : [{ item: next }]).map(({ item }) => ({
+  const bands = next.entries.map(({ item, direction }) => ({
     label: item.title,
     titles: item.titles,
+    figure: item.link?.dataset.figure,
+    direction,
   }));
   current = next;
   page = history.state?.skyPage ?? Math.max(0, Math.floor(priorIndex / rowsPerPage[next.depth]));
   drawing.hidden = false;
   const step = next.depth - (old?.depth ?? 0);
-  scene.change(next.shape, bands, step, step < 0 ? priorIndex : index, () => {
+  scene.change(next.shape, bands, step, step < 0 ? priorIndex : index, priorIndex, () => {
     renderHeading();
     renderList();
     catalog.hidden = true;

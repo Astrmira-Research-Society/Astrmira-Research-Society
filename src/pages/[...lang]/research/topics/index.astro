@@ -70,7 +70,7 @@ const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.re
                   return (
                     <li>
                       <a class="sky-work" data-work={p.id} href={url(lang,'research/'+p.id)}
-                        data-pages={p.pages} data-doi={p.doi}
+                        data-pages={p.pages} data-doi={p.doi} data-figure={p.figure}
                         data-read={p.pages?paperPath(p):p.sourceUrl} data-source={p.pages?undefined:p.source}
                         data-by={p.authors.map(a=>a.name).join(' · ')} data-date={dateLabel(lang,p.date)}
                         data-cites={[...links.cites].join(' ')||undefined}
