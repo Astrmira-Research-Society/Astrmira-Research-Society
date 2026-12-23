@@ -4,7 +4,9 @@ The society’s multilingual website is built with Astro and TypeScript. Every p
 
 ## Languages
 
-Unprefixed links such as `/` and `/research/` use the visitor’s last manual selection for 30 days, then try the browser’s language list in order. English is the fallback. Explicit links such as `/zh/`, `/zh-hant/`, `/en/` and `/ja/` always open in that language. Opening a link does not save a preference. The language menu can restore automatic selection.
+Unprefixed links such as `/` and `/research/` serve English HTML and Markdown. Link previews and clients without JavaScript see the same English content. In a browser, the site uses the visitor’s last manual selection for 30 days, then tries the browser’s language list in order and falls back to English. Explicit links such as `/en/`, `/ja/`, `/zh/` and `/zh-hant/` keep their language. Opening a link does not save a preference. The language menu can restore automatic selection.
+
+Paper readers keep a single URL and the original text. The controls use the `lang` query parameter or the referring site page’s language, then the same saved and browser preferences as the rest of the site.
 
 Each language has a [catalog](src/i18n). Register its path, language tag and native name in [site.ts](src/data/site.ts). Translations are rendered at build time. The browser does not contact a translation service.
 

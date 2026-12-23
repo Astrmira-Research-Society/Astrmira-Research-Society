@@ -1,9 +1,10 @@
 ---
-import { languages } from '../data/site';
+import { defaultLanguage, languages } from '../data/site';
+interface Props { mode?: 'site' | 'missing' | 'reader' }
 const prefix = Astro.params.lang || '';
-const { missing = false } = Astro.props;
+const { mode = 'site' } = Astro.props;
 ---
-<script is:inline define:vars={{ languages, prefix, missing }}>
+<script is:inline define:vars={{ languages, defaultLanguage, prefix, mode }}>
   (() => {
     const key = 'astrmira-language';
     const url = new URL(location.href);
@@ -28,14 +29,22 @@ const { missing = false } = Astro.props;
         const code = tag && match(tag);
         if (code) return code;
       }
-      return 'en';
+      return defaultLanguage;
+    }
+
+    const requested = match(url.searchParams.get('lang') || '');
+    // Paper URLs are stable across languages. Only localize the reader controls.
+    if (mode === 'reader') {
+      const from = document.referrer && new URL(document.referrer);
+      const source = from && from.origin === url.origin ? from.pathname.split('/')[1] : '';
+      document.documentElement.dataset.readerLanguage = requested || (languages.includes(source) ? source : preferred());
+      return;
     }
 
     // Old bookmarks may contain a language query and a single-page section hash.
-    const requested = match(url.searchParams.get('lang') || '');
     const path = url.pathname.slice(prefix ? prefix.length + 2 : 1);
     const legacy = !path && url.hash.match(/^#(home|members|research|join|about)(?:\/([a-z0-9-]+))?$/);
-    if (missing) {
+    if (mode === 'missing') {
       const first = url.pathname.split('/')[1];
       document.documentElement.dataset.errorLanguage = languages.includes(first) ? first : preferred();
     } else if (!prefix || requested || legacy) {

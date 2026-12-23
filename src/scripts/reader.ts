@@ -40,11 +40,8 @@ function load<T>(key: string, defaultValue: T): T {
     return defaultValue;
   }
 }
-const validLang = (s: string): s is keyof typeof ui => Object.hasOwn(ui, s);
-const requested = params.get('lang') || document.referrer.split('/')[3] || '';
-const browser = navigator.language.toLowerCase().split('-')[0];
-const lang = validLang(requested) ? requested : validLang(browser) ? browser : 'en',
-  u = ui[lang];
+const lang = (root.dataset.readerLanguage || 'en') as keyof typeof ui;
+const u = ui[lang];
 const libraryPath = '/' + lang + '/research/';
 const overview = el<HTMLAnchorElement>('#overview');
 overview.href = el<HTMLAnchorElement>('.running').href = libraryPath + study + '/';

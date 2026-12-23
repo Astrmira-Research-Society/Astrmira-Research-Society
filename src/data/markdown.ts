@@ -1,6 +1,6 @@
 import {
   contact,
-  languages,
+  languagePaths,
   profileText,
   societyName,
   text,
@@ -82,11 +82,10 @@ export function markdownViews() {
       list('en', papers),
     ),
   );
-  for (const code of [null, ...languages]) {
-    const lang = code ?? 'en';
+  for (const { params, props: { lang } } of languagePaths()) {
     const t = text(lang);
     const u = reader[lang];
-    const path = (page = '') => url(code, page);
+    const path = (page = '') => url(params.lang ?? null, page);
     const address = (page: string) => url(lang, page);
     const people = () =>
       members

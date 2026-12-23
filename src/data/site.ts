@@ -1,7 +1,7 @@
 import type { Member } from './members';
+import en from '../i18n/en.json';
 import zh from '../i18n/zh.json';
 import hant from '../i18n/zh-hant.json';
-import en from '../i18n/en.json';
 import ja from '../i18n/ja.json';
 import ko from '../i18n/ko.json';
 import fr from '../i18n/fr.json';
@@ -17,9 +17,9 @@ import tr from '../i18n/tr.json';
 import vi from '../i18n/vi.json';
 
 export const locales = {
+  'en': { name: 'English', tag: 'en', short: 'EN' },
   'zh': { name: '简体中文', tag: 'zh-CN', short: '简中' },
   'zh-hant': { name: '繁體中文', tag: 'zh-Hant', short: '繁中' },
-  'en': { name: 'English', tag: 'en', short: 'EN' },
   'ja': { name: '日本語', tag: 'ja', short: 'JA' },
   'ko': { name: '한국어', tag: 'ko', short: 'KO' },
   'fr': { name: 'Français', tag: 'fr', short: 'FR' },
@@ -39,18 +39,19 @@ export type Section = keyof typeof en.nav;
 type Messages = typeof en & { society?: string };
 
 const messages: Record<Language, Messages> = {
-  zh, 'zh-hant': hant, en, ja, ko, fr, de, es, pt, it, ru, ar, hi, id, tr, vi,
+  en, zh, 'zh-hant': hant, ja, ko, fr, de, es, pt, it, ru, ar, hi, id, tr, vi,
 };
 
+export const defaultLanguage: Language = 'en';
 export const languages = Object.keys(locales) as Language[];
 export const text = (lang: Language) => messages[lang];
 export const society = 'Astrmira Research Society';
 export const societyName = (lang: Language) => text(lang).society ?? society;
 export const contact = 'contact@astrmira.com';
 
-// Unprefixed links stay valid as language-neutral entry points. Explicit URLs never auto-switch.
+// The static response must be readable before browser preferences are applied.
 export const languagePaths = () => [
-  { params: { lang: undefined }, props: { lang: 'zh' as Language } },
+  { params: { lang: undefined }, props: { lang: defaultLanguage } },
   ...languages.map((lang) => ({ params: { lang }, props: { lang } })),
 ];
 export const url = (lang: Language | null, path = '') =>

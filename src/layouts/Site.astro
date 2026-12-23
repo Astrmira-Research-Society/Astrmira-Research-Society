@@ -52,7 +52,7 @@ const ld = schema || (section === 'home' ? {
         @view-transition { navigation: auto; }
       }
     </style>
-    {localized && <Locale missing={missing} />}
+    {localized && <Locale mode={missing ? 'missing' : 'site'} />}
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="alternate" type="application/rss+xml" title="Astrmira Research Library" href="/feed.xml" />

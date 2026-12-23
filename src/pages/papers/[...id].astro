@@ -8,6 +8,7 @@ import '../../styles/trajectory.css';
 import { papers, paperPath, type Paper } from '../../data/research';
 import { manuscript, pages } from '../../data/manuscript';
 import { origin,schema,citations } from '../../data/bibliography';
+import Locale from '../../components/Locale.astro';
 import Theme from '../../components/Theme.astro';
 import Icon from '../../components/Icon.astro';
 import CitationHead from '../../components/CitationHead.astro';
@@ -73,6 +74,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
   <link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin/>
   <CitationHead paper={p}/>
   <script type="application/ld+json" set:html={JSON.stringify(schema(p)).replaceAll('<','\\u003c')}/>
+  <Locale mode="reader"/>
   <Theme/>
   <script is:inline>
     try {
