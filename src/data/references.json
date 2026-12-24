@@ -5561,16 +5561,32 @@
   ],
   "25458535": [
     {
-      "page": 11,
+      "page": 13,
+      "text": "X. Cao and W. Xiao. How large can three-point connectivity be in FK-Ising? Version 1 (2026). doi:10.5281/zenodo.25458535."
+    },
+    {
+      "page": 13,
       "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
     },
     {
-      "page": 11,
+      "page": 14,
+      "text": "N. Gladkov and A. Zimin. Bond percolation does not simulate site percolation. arXiv:2404.08873."
+    },
+    {
+      "page": 14,
       "text": "N. Gladkov. Percolation inequalities and decision trees. arXiv:2408.08457."
     },
     {
-      "page": 11,
+      "page": 14,
       "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. J. Math. Phys. 11 (1970), 790–795. doi:10.1063/1.1665211."
+    },
+    {
+      "page": 14,
+      "text": "T. E. Harris. A lower bound for the critical probability in a certain percolation process. Proc. Cambridge Philos. Soc. 56 (1960), 13–20."
+    },
+    {
+      "page": 14,
+      "text": "C. M. Fortuin, P. W. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Comm. Math. Phys. 22 (1971), 89–103."
     }
   ],
   "25458550": [
@@ -6727,20 +6743,24 @@
   ],
   "25582715": [
     {
-      "page": 54,
+      "page": 67,
       "text": "A. Schrijver. Bounds on the number of Eulerian orientations. Combinatorica 3 (1983), 375–380."
     },
     {
-      "page": 54,
+      "page": 67,
       "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Correlation between residual entropy and spanning tree entropy of ice-type models on graphs. arXiv:2409.04989."
     },
     {
-      "page": 54,
+      "page": 67,
       "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Cumulant expansion for counting Eulerian orientations. arXiv:2309.15473."
     },
     {
-      "page": 54,
+      "page": 67,
       "text": "S. Srimani, J. Verstraëte and J. Yang. Counting Eulerian orientations in regular graphs. arXiv:2611.29726."
+    },
+    {
+      "page": 67,
+      "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate. Version 1 (2026). doi:10.5281/zenodo.25582715."
     }
   ],
   "25582737": [
@@ -6955,6 +6975,224 @@
     {
       "page": 15,
       "text": "Rapidata. Text-to-video human preferences, combined 823K release. Hugging Face Datasets, revision 0bead99bda12."
+    }
+  ],
+  "25609413": [
+    {
+      "page": 5,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 5,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 5,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 5,
+      "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
+    },
+    {
+      "page": 5,
+      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    },
+    {
+      "page": 5,
+      "text": "R. B. Griffiths. Correlations in Ising ferromagnets. I. J. Math. Phys. 8 (1967), 478–483."
+    }
+  ],
+  "25609487": [
+    {
+      "page": 7,
+      "text": "I. K. Baldry et al. Galaxy And Mass Assembly (GAMA): AutoZ spectral redshift measurements, confidence and errors. arXiv:1404.2626."
+    },
+    {
+      "page": 7,
+      "text": "B. W. Holwerda et al. GAMA blended spectra catalog. arXiv:1503.04813."
+    },
+    {
+      "page": 7,
+      "text": "S. P. Driver et al. Galaxy And Mass Assembly, Data Release 4. arXiv:2203.08539. GAMA DR4."
+    },
+    {
+      "page": 7,
+      "text": "DESI Collaboration. Data Release 1 of the Dark Energy Spectroscopic Instrument. arXiv:2503.14745. Release documentation."
+    },
+    {
+      "page": 7,
+      "text": "Hsu et al. Pairwise spectroscopic search from DESI DR1, Table 4. ApJS 282, 41 (2026)."
+    },
+    {
+      "page": 7,
+      "text": "Vujeva et al. The lenscat compilation. Catalogue snapshot."
+    }
+  ],
+  "25609515": [
+    {
+      "page": 12,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
+    },
+    {
+      "page": 12,
+      "text": "B. D. McKay. On the spectral characterisation of trees. Ars Combinatoria 3 (1977), 219–232. Figure 1."
+    },
+    {
+      "page": 12,
+      "text": "J. Bochnak, M. Coste and M.-F. Roy. Real Algebraic Geometry. Springer, 1998."
+    }
+  ],
+  "25609517": [
+    {
+      "page": 7,
+      "text": "S. S. Wilks. Determination of sample sizes for setting tolerance limits. Ann. Math. Statist. 12 (1941), 91–96."
+    },
+    {
+      "page": 7,
+      "text": "P. J. Huber. Robust estimation of a location parameter. Ann. Math. Statist. 35 (1964), 73–101."
+    },
+    {
+      "page": 7,
+      "text": "M. Bashari, M. Sesia and Y. Romano. Robust conformal outlier detection under contaminated reference data. ICML 2025. PMLR 267."
+    },
+    {
+      "page": 7,
+      "text": "F. P. Ramsey. On a problem of formal logic. Proc. London Math. Soc. 30 (1930), 264–286."
+    }
+  ],
+  "25609696": [
+    {
+      "page": 61,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 61,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 61,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 61,
+      "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
+    },
+    {
+      "page": 61,
+      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    },
+    {
+      "page": 62,
+      "text": "R. B. Griffiths. Correlations in Ising ferromagnets. I. J. Math. Phys. 8 (1967), 478–483."
+    },
+    {
+      "page": 62,
+      "text": "Y. Gao. Critical one-arm probabilities for metric-graph loop soups in dimensions d\\ge3. arXiv:2611.06298."
+    },
+    {
+      "page": 62,
+      "text": "S. Chatterjee, J. Hanson and P. Sosoe. Subcritical connectivity and some exact tail exponents in high dimensional percolation. arXiv:2107.14347."
+    },
+    {
+      "page": 62,
+      "text": "L. H. Y. Chen and A. Xia. Stein’s method, Palm theory and Poisson process approximation. arXiv:math/0410169."
+    },
+    {
+      "page": 62,
+      "text": "G. F. Lawler and V. Limic. Random Walk: A Modern Introduction. Cambridge University Press, 2010."
+    },
+    {
+      "page": 62,
+      "text": "X. Cao and W. Xiao. The one-arm probability for five-dimensional FK–Ising. Companion manuscript, 2026."
+    },
+    {
+      "page": 62,
+      "text": "M. Aizenman. Geometric analysis of \\varphi^4 fields and Ising models. Comm. Math. Phys. 86 (1982), 1–48."
+    }
+  ],
+  "25609698": [
+    {
+      "page": 32,
+      "text": "L. Lindblom. Determining the nuclear equation of state from neutron-star masses and radii. Astrophys. J. 398 (1992), 569–573."
+    },
+    {
+      "page": 32,
+      "text": "D. Goel. Gravitational-Wave Tides Self-Calibrate Cosmic Expansion and Decode Neutron-Star Cores. Preprint 2612.02024v1, 2026."
+    },
+    {
+      "page": 32,
+      "text": "C. A. Raithel and E. R. Most. Degeneracy in the inference of phase transitions in the neutron star equation of state from gravitational wave data. arXiv:2208.04294."
+    },
+    {
+      "page": 32,
+      "text": "T. Hinderer. Tidal Love numbers of neutron stars. arXiv:0711.2420, corrected version."
+    },
+    {
+      "page": 32,
+      "text": "J. Takátsy and P. Kovács. Comment on tidal Love numbers and a first-order phase transition. arXiv:2007.01139."
+    },
+    {
+      "page": 32,
+      "text": "R. Li et al. Towards constraining QCD phase transitions in neutron star interiors. arXiv:2501.15810."
+    },
+    {
+      "page": 32,
+      "text": "L. Lindblom. Phase transitions and the mass-radius curves of relativistic stars. arXiv:gr-qc/9802072."
+    },
+    {
+      "page": 32,
+      "text": "M. G. Alford, S. Han and M. Prakash. Generic conditions for stable hybrid stars. arXiv:1302.4732."
+    },
+    {
+      "page": 32,
+      "text": "V. P. Gonçalves and L. Lazzari. Impact of slow conversions on hybrid stars with sequential QCD phase transitions. arXiv:2201.03304."
+    },
+    {
+      "page": 32,
+      "text": "L. Lindblom, S. M. Lewis and F. Weber. Representing equations of state with strong first-order phase transitions. arXiv:2506.06201."
+    },
+    {
+      "page": 32,
+      "text": "J. H. Schwarz. The generalized Stieltjes transform and its inverse. arXiv:math-ph/0405050."
+    },
+    {
+      "page": 32,
+      "text": "M. V. de Hoop and J. Ilmavirta. Abel transforms with low regularity with applications to X-ray tomography on spherically symmetric manifolds. arXiv:1702.07625."
+    }
+  ],
+  "25609702": [
+    {
+      "page": 11,
+      "text": "Biswas, S., Jiang, I.-G., Yeh, L.-C., et al. 2026, AJ, 171, 246. doi:10.3847/1538-3881/ae4c86"
+    },
+    {
+      "page": 11,
+      "text": "Izzo, D. 2015, Celest. Mech. Dyn. Astron., 121, 1. doi:10.1007/s10569-014-9587-y"
+    },
+    {
+      "page": 11,
+      "text": "Maciejewski, G., Niedzielski, A., Villaver, E., Konacki, M., & Pawłaszek, R. K. 2020, ApJ, 889, 54. doi:10.3847/1538-4357/ab5e87"
+    },
+    {
+      "page": 11,
+      "text": "Patra, K. C., Winn, J. N., Holman, M. J., et al. 2017, AJ, 154, 4. doi:10.3847/1538-3881/aa6d75"
+    },
+    {
+      "page": 11,
+      "text": "Prša, A., Harmanec, P., Torres, G., et al. 2016, AJ, 152, 41. doi:10.3847/0004-6256/152/2/41"
+    },
+    {
+      "page": 11,
+      "text": "Turner, J. D., Ridden-Harper, A., & Jayawardhana, R. 2021, AJ, 161, 72. doi:10.3847/1538-3881/abd178"
+    },
+    {
+      "page": 11,
+      "text": "Winn, J. N., & Stefánsson, G. 2025, Planet. Sci. J., 6, 300. doi:10.3847/PSJ/ae21db"
+    },
+    {
+      "page": 11,
+      "text": "Yee, S. W., Winn, J. N., Knutson, H. A., et al. 2020, ApJL, 888, L5. doi:10.3847/2041-8213/ab5c16"
     }
   ]
 }

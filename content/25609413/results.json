@@ -1,0 +1,37 @@
+[
+  {
+    "id": "the-five-dimensional-one-arm-probability",
+    "title": "The five-dimensional one-arm probability",
+    "statement": "At criticality for the free nearest-neighbor FK–Ising model on ℤ⁵, the probability that the origin reaches the boundary of a box of radius n has order n^(−3/2). The upper bound matches the earlier lower bound of van Engelenburg, Garban, Panis and Severo.",
+    "page": 1,
+    "source": "Theorem 1 and §4"
+  },
+  {
+    "id": "the-root-cluster-volume-tail",
+    "title": "The root cluster volume tail",
+    "statement": "The probability that the critical cluster contains at least m vertices has order m^(−3/7). Conditional on reaching a distant annulus at scale n, the cluster has a probability bounded away from zero of placing order n^(7/2) vertices there.",
+    "page": 5,
+    "source": "Theorem 1 and §5"
+  },
+  {
+    "id": "an-information-bound-for-one-observed-cluster",
+    "title": "An information bound for one observed cluster",
+    "statement": "When couplings vary locally, the Fisher information of the observed root cluster can be bounded using pair and triple connections. The expected loss of a pair correlation when the root cluster is deleted equals the probability that the root and the two sites connect, with both laws evaluated at the same parameters.",
+    "page": 2,
+    "source": "§2, Lemma 2 and equation (5)"
+  },
+  {
+    "id": "a-local-moment-estimate-across-dimensions",
+    "title": "A local moment estimate across dimensions",
+    "statement": "For a finite set Q, the second moment of the cluster mass in Q is at most its mean times the square root of three times the sum of pair correlations in Q. Summing local bounds over dyadic scales gives information bounds of order at most n^(5/2) in dimension five, n² log n in six and n² above six, uniformly in the exterior volume.",
+    "page": 3,
+    "source": "§3, equations (6)–(7)"
+  },
+  {
+    "id": "varying-the-temperature-only-inside-the-box",
+    "title": "Varying the temperature only inside the box",
+    "statement": "Lowering the internal coupling by A/n² while keeping the exterior critical costs at most a constant times n^(−3/4) in the upper comparison of square-root arm probabilities. An edge-weighted Simon–Lieb bound controls the lower-temperature endpoint.",
+    "page": 4,
+    "source": "§4, equations (8)–(9)"
+  }
+]

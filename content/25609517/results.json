@@ -1,0 +1,51 @@
+[
+  {
+    "id": "optimal-recall-under-a-marginal-reporting-budget",
+    "title": "Optimal recall under a marginal reporting budget",
+    "statement": "With N − 1 clean references, a continuous unknown population and a target in its upper p fraction, the best worst-case recall at reporting rate at most bp is E[min(K,bNp)]/(Np) for K binomial with parameters N and p. The upper bound allows randomized procedures using the full scores.",
+    "page": 2,
+    "source": "§2, Theorem 1"
+  },
+  {
+    "id": "the-reference-sample-transition",
+    "title": "The reference-sample transition",
+    "statement": "As p tends to zero with Np tending to a positive finite λ, optimal recall converges to E[min(K,bλ)]/λ with K Poisson of mean λ. At fixed b the recall vanishes like bNp when Np tends to zero and approaches min(1,b) when Np diverges.",
+    "page": 3,
+    "source": "§2.1"
+  },
+  {
+    "id": "a-ceiling-even-with-the-mixture-known-exactly",
+    "title": "A ceiling even with the mixture known exactly",
+    "statement": "For a clean candidate and a reference mixture with contamination ε, write γ = 1 − ε and d = ε + γp. When d ≤ γ the exact oracle value is min(1,bγp/d). At equal budget with ε = p, the limiting recall ceiling is one half as p tends to zero.",
+    "page": 4,
+    "source": "§3, Theorem 2"
+  },
+  {
+    "id": "the-finite-contaminated-problem-reduces-to-ranks",
+    "title": "The finite contaminated problem reduces to ranks",
+    "statement": "The minimax problem over arbitrary randomized score rules reduces to optimizing one reporting probability for each possible number of references exceeding the candidate. Upper and lower integrals of the resulting binomial response express the budget and worst-case recall.",
+    "page": 4,
+    "source": "§3, Theorem 3"
+  },
+  {
+    "id": "a-poisson-game-for-rare-contaminated-tails",
+    "title": "A Poisson game for rare contaminated tails",
+    "statement": "When the expected number of tail hits and the contamination-to-tail ratio approach finite scales, a Poisson mixture of rank actions determines the limiting response. Its worst-case recall depends on where the clean tail can lie within the contaminated reference quantiles.",
+    "page": 5,
+    "source": "§3.2"
+  },
+  {
+    "id": "an-optimal-rule-favors-the-second-rank",
+    "title": "An optimal rule favors the second rank",
+    "statement": "At equal budget with mp → 1 for m references and ε/p → 1, the limiting minimax rule reports a first-ranked candidate with probability 0.32251342 and a second-ranked one with probability 0.67748658. It never reports lower ranks. Recall is about 0.29608, compared with 0.23254 for reporting only the maximum.",
+    "page": 6,
+    "source": "§3.3"
+  },
+  {
+    "id": "inverting-the-clean-bound-and-screening-contamination",
+    "title": "Inverting the clean bound and screening contamination",
+    "statement": "At equal budget, one binomial point mass gives the exact clean shortfall from full recall. For a one-in-a-thousand event, 90% worst-case recall requires 15,856 clean references. In the contaminated setting even the oracle requires ε ≤ 1/9001 at that target.",
+    "page": 6,
+    "source": "§4, Table 1"
+  }
+]

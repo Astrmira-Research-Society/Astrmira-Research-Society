@@ -1,0 +1,51 @@
+[
+  {
+    "id": "three-late-velocities-break-a-circular-fit",
+    "title": "Three late velocities break a circular fit",
+    "statement": "A 25-year circular light-travel-time model fitted to three timing contrasts and the first 20 selected Keck/HIRES velocities gives a scaled residual norm of 6.92. Restoring the last three velocities raises the optimum for that circle to 32.28, even after refitting.",
+    "page": 2,
+    "source": "§2, Figure 1"
+  },
+  {
+    "id": "a-period-independent-companion-mass-bound",
+    "title": "A period-independent companion mass bound",
+    "statement": "Lambert’s time-of-flight inequality controls a timing contrast that eliminates an affine ephemeris. The resulting mass floor applies to the sum of companion masses in the additive Kepler model without selecting an orbital period or eccentricity.",
+    "page": 3,
+    "source": "§3, equations (1)–(4)"
+  },
+  {
+    "id": "six-timing-selections-require-more-than-fourteen-jupiter-masses",
+    "title": "Six timing selections require more than fourteen Jupiter masses",
+    "statement": "With the paper’s timing model, a total mass floor of 1.2 solar masses and errors of at most 45 seconds in each of the three group means, all six selections require a combined companion mass exceeding 14 Jupiter masses.",
+    "page": 4,
+    "source": "§3, Figure 2 and Table 2"
+  },
+  {
+    "id": "a-missed-periastron-cannot-remove-the-long-period-residual",
+    "title": "A missed periastron cannot remove the long-period residual",
+    "statement": "For 249 transit times summarized by three contrasts and 23 selected velocities, the computer-assisted bound gives a scaled residual norm above 9.2 for every single bound outer orbit of period at least three Julian years under the stated measurement model. Projected amplitude is unrestricted and eccentricity may approach one.",
+    "page": 5,
+    "source": "§4.2, equation (6) and Appendix A"
+  },
+  {
+    "id": "an-all-period-test-under-a-companion-mass-cap",
+    "title": "An all-period test under a companion mass cap",
+    "statement": "For companions of at most 80 Jupiter masses and total mass at least 1.2 solar masses, the residual floor extends to every period. Below three years a bound on the projected light-time range controls the first contrast alone.",
+    "page": 5,
+    "source": "§4.2"
+  },
+  {
+    "id": "sensitivity-to-calibration-shifts",
+    "title": "Sensitivity to calibration shifts",
+    "statement": "In the long-period test, offsets up to 10 seconds in any three TESS sectors and 3 m/s in any three velocities leave the scaled norm above 8.00. These are deterministic distances in the stated coordinates, with no statistical significance assigned.",
+    "page": 6,
+    "source": "§5, equation (7)"
+  },
+  {
+    "id": "covering-the-high-eccentricity-limit",
+    "title": "Covering the high-eccentricity limit",
+    "statement": "Two overlapping parameter domains cover the eccentric limit in the single-orbit search. The appendices specify the per-box matrix certificate, enclosure arithmetic and numerical checks used for the uniform bound.",
+    "page": 8,
+    "source": "Appendices A–C"
+  }
+]

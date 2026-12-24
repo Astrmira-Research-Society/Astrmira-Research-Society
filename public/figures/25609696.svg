@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m0{animation:m0 7s ease-in-out 0s infinite}
+@keyframes m1{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m1{animation:m1 7s ease-in-out -1.75s infinite}
+@keyframes m2{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m2{animation:m2 7s ease-in-out -3.5s infinite}
+@keyframes m3{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m3{animation:m3 7s ease-in-out -5.25s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20,39 68,15" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,39 20,147" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,66 68,42" class="f" opacity="0.55" stroke-width="0.75"/><path d="M32,33 32,141" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,93 68,69" class="f" opacity="0.55" stroke-width="0.75"/><path d="M44,27 44,135" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,120 68,96" class="f" opacity="0.55" stroke-width="0.75"/><path d="M56,21 56,129" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,147 68,123" class="f" opacity="0.55" stroke-width="0.75"/><path d="M68,15 68,123" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,39 222,15" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,39 174,147" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,66 222,42" class="f" opacity="0.55" stroke-width="0.75"/><path d="M186,33 186,141" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,93 222,69" class="f" opacity="0.55" stroke-width="0.75"/><path d="M198,27 198,135" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,120 222,96" class="f" opacity="0.55" stroke-width="0.75"/><path d="M210,21 210,129" class="f" opacity="0.55" stroke-width="0.75"/><path d="M174,147 222,123" class="f" opacity="0.55" stroke-width="0.75"/><path d="M222,15 222,123" class="f" opacity="0.55" stroke-width="0.75"/><path d="M20,39 174,39" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M68,15 222,15" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M20,147 174,147" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M68,123 222,123" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M56,39 98,39 98,30 126,30 114,36 156,36 156,45 198,45" class="i" stroke-width="1.35"/><g class="m0" stroke-dasharray="100 101"><path d="M56,39 98,39 98,30 126,30 114,36 156,36 156,45 198,45" class="g" stroke-width="1.9" pathLength="100"/></g><path d="M56,39h0M198,45h0" class="i" stroke-width="6.2"/><path d="M38,66 66,66 54,72 96,72 96,81 124,81 142,72 198,72" class="i" stroke-width="1.35"/><g class="m1" stroke-dasharray="100 101"><path d="M38,66 66,66 54,72 96,72 96,81 124,81 142,72 198,72" class="g" stroke-width="1.9" pathLength="100"/></g><path d="M38,66h0M198,72h0" class="g" stroke-width="6.2"/><path d="M56,93 98,93 98,84 140,84 128,90 156,90 156,99 198,99" class="i" stroke-width="1.35"/><g class="m2" stroke-dasharray="100 101"><path d="M56,93 98,93 98,84 140,84 128,90 156,90 156,99 198,99" class="g" stroke-width="1.9" pathLength="100"/></g><path d="M56,93h0M198,99h0" class="i" stroke-width="6.2"/><path d="M32,123 88,123 88,132 116,132 134,123 176,123 176,114 204,114" class="i" stroke-width="1.35"/><g class="m3" stroke-dasharray="100 101"><path d="M32,123 88,123 88,132 116,132 134,123 176,123 176,114 204,114" class="g" stroke-width="1.9" pathLength="100"/></g><path d="M32,123h0M204,114h0" class="i" stroke-width="6.2"/>
+</g>
+</svg>

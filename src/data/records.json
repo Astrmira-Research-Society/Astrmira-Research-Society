@@ -1,5 +1,610 @@
 [
   {
+    "id": "25609413",
+    "date": "2026-12-25",
+    "original": "The One-Arm Probability for Five-Dimensional FK–Ising",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609413",
+    "family": "10.5281/zenodo.25609412",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609413",
+    "license": "cc-by-4.0",
+    "abstract": "At criticality on ℤ⁵ the free FK–Ising cluster of the origin reaches distance n with probability comparable to n^(−3/2). Its volume exceeds m with probability comparable to m^(−3/7). We bound the Fisher information of a single observed cluster as the temperature varies inside a box. At each parameter the loss of a two-point function after deletion of that cluster is exactly a three-site connectivity probability in expectation. A local third moment then supplies the gain in the upper bound.",
+    "keywords": [
+      "FK-Ising model",
+      "critical phenomena",
+      "one-arm probability",
+      "Fisher information",
+      "random clusters"
+    ],
+    "versions": [
+      {
+        "title": "The One-Arm Probability for Five-Dimensional FK–Ising",
+        "doi": "10.5281/zenodo.25609413",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609413"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-five-arm-checks.zip",
+        "url": "https://zenodo.org/records/25609413/files/fk-five-arm-checks.zip"
+      },
+      {
+        "name": "fk-five-arm-source.zip",
+        "url": "https://zenodo.org/records/25609413/files/fk-five-arm-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25609487",
+    "date": "2026-12-25",
+    "original": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609487",
+    "family": "10.5281/zenodo.25609486",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609487",
+    "license": "cc-by-4.0",
+    "abstract": "Two spectra of the same DESI target select redshifts 0.141 and 0.623 a year apart. Both spectra contain lines at both redshifts. Starting from 134,318 unique quality matches between GAMA and DESI Main, we examine the spectra of all 406 targets differing by at least 1000 km s⁻¹ in logarithmic redshift. Twenty-five show evidence for two emission systems in both instruments, and thirteen retain two exclusive line families per system in each spectrum. In a separate repeat-observation test five targets switch between supported redshifts across disjoint DESI exposures. Just two occur among the 25, and neither survives the strictest cut. The selection of a single redshift can therefore change while the evidence for two systems persists.",
+    "keywords": [
+      "galaxy redshifts",
+      "DESI",
+      "GAMA",
+      "galaxy spectroscopy",
+      "blended spectra"
+    ],
+    "versions": [
+      {
+        "title": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
+        "doi": "10.5281/zenodo.25609487",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609487"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "two-redshifts-checks.zip",
+        "url": "https://zenodo.org/records/25609487/files/two-redshifts-checks.zip"
+      },
+      {
+        "name": "two-redshifts-source.zip",
+        "url": "https://zenodo.org/records/25609487/files/two-redshifts-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4365/ae27ce"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1098/rsta.2024.0168"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25609515",
+    "date": "2026-12-25",
+    "original": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609515",
+    "family": "10.5281/zenodo.25609514",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609515",
+    "license": "cc-by-4.0",
+    "abstract": "Two attachment sites of a sixteen-vertex tree produce ferromagnets with identical zero-field covariance spectra at every positive temperature. All bonds have the same strength and degrees are at most three. The limiting Lee–Yang edges differ, with linearly many zeros between them. Repeated grouping preserves any prescribed finite number of magnetization moments as well. For an active experiment we recover the entire magnetization law of an n-spin ferromagnet from ⌊n/2⌋ first zeros under uniform pair feedback. This count is optimal. Every choice of distinct settings works through nine spins, and the first counterexample occurs at ten.",
+    "keywords": [
+      "Lee-Yang zeros",
+      "Ising model",
+      "inverse problems",
+      "susceptibility",
+      "spectral graph theory"
+    ],
+    "versions": [
+      {
+        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+        "doi": "10.5281/zenodo.25609515",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609515"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-response-spectrum-source.zip",
+        "url": "https://zenodo.org/records/25609515/files/ising-response-spectrum-source.zip"
+      },
+      {
+        "name": "ising-response-spectrum-checks.zip",
+        "url": "https://zenodo.org/records/25609515/files/ising-response-spectrum-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      }
+    ],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25609517",
+    "date": "2026-12-25",
+    "original": "How Many True Extremes Can a Calibrated Detector Find?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609517",
+    "family": "10.5281/zenodo.25609516",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609517",
+    "license": "cc-by-4.0",
+    "abstract": "We study a detector with a fixed reporting budget and a target defined by the upper p-fraction of an unknown continuous population. With N-1 clean references and a marginal reporting rate at most bp, the optimal worst-case recall is E min(K,bNp)/(Np) for K ~ Bin(N,p). The bound covers every randomized rule using raw scores. When the reference law is contaminated we derive a finite rank game and its rare-event limit. With contamination equal to the target rate, even exact knowledge of the reference law leaves a limiting recall ceiling of one half at equal budget. At one expected reference hit, the optimal policy reports a second-ranked candidate more than twice as often as a first-ranked one.",
+    "keywords": [
+      "extreme events",
+      "distribution-free inference",
+      "recall",
+      "robust statistics",
+      "contamination"
+    ],
+    "versions": [
+      {
+        "title": "How Many True Extremes Can a Calibrated Detector Find?",
+        "doi": "10.5281/zenodo.25609517",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609517"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tail-recall-checks.zip",
+        "url": "https://zenodo.org/records/25609517/files/tail-recall-checks.zip"
+      },
+      {
+        "name": "tail-recall-source.zip",
+        "url": "https://zenodo.org/records/25609517/files/tail-recall-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25609696",
+    "date": "2026-12-25",
+    "original": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609696",
+    "family": "10.5281/zenodo.25609695",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609696",
+    "license": "cc-by-4.0",
+    "abstract": "For the critical nearest-neighbour FK–Ising model on ℤ⁶, the probability of an arm from the origin to distance n has order n⁻²√(log n). The mean random walk capacity of the part of the root cluster in the box has order n²/√(log n). We derive a three-point estimate uniform in the shape of the triangle and count distinct clusters joining opposite faces under free boundary conditions. Their number is of order log n with high probability. In full space, crossings of separated windows admit Poisson approximation at bounded mean and concentrate at diverging mean. The common input is the cost of removing a random cluster from a two-point function.",
+    "keywords": [
+      "FK-Ising model",
+      "critical dimension",
+      "random walk capacity",
+      "logarithmic corrections",
+      "crossing probabilities"
+    ],
+    "versions": [
+      {
+        "title": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
+        "doi": "10.5281/zenodo.25609696",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609696"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-six-crossings-source.zip",
+        "url": "https://zenodo.org/records/25609696/files/fk-six-crossings-source.zip"
+      },
+      {
+        "name": "fk-six-crossings-checks.zip",
+        "url": "https://zenodo.org/records/25609696/files/fk-six-crossings-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25609413"
+      }
+    ],
+    "pages": 62,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25609698",
+    "date": "2026-12-25",
+    "original": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609698",
+    "family": "10.5281/zenodo.25609697",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609698",
+    "license": "cc-by-4.0",
+    "abstract": "Two distinct smooth causal equations of state can agree exactly on both the radius and the dimensionless tidal deformability as functions of gravitational mass throughout an open interval of a stable stellar sequence. They share a known low-pressure segment and differ below the lightest observed star. The interval can be short. We construct the pair by prescribing a missing segment of the radius curve. Under a separate support condition on the density perturbation itself we construct a nontrivial kernel for the linearized residual tide. At an analytic background the compact-density inverse is injective. For a strictly separated gap we obtain the sharp logarithmic modulus by propagating analytic test integrals.",
+    "keywords": [
+      "neutron stars",
+      "equation of state",
+      "tidal deformability",
+      "inverse stellar structure",
+      "inverse problems"
+    ],
+    "versions": [
+      {
+        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+        "doi": "10.5281/zenodo.25609698",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609698"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stellar-gap-inverse-checks.zip",
+        "url": "https://zenodo.org/records/25609698/files/stellar-gap-inverse-checks.zip"
+      },
+      {
+        "name": "stellar-gap-inverse-source.zip",
+        "url": "https://zenodo.org/records/25609698/files/stellar-gap-inverse-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4171/rmi/1107"
+      }
+    ],
+    "pages": 32,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458535",
+    "date": "2026-12-25",
+    "original": "Three-Point Connectivity and Rare Partitions in Percolation and FK–Ising",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609714",
+    "family": "10.5281/zenodo.25458534",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609714",
+    "license": "cc-by-4.0",
+    "abstract": "In independent bond percolation, if a specified two-versus-one partition of three vertices is rare, how close to independence are the two connections to the remaining vertex? We give a uniform quantitative answer to the asymmetric questions of Gladkov and Zimin and of Gladkov. In FK–Ising the optimal modulus is logarithmic, with leading constant 0.10023698…. Both conclusions come from the geometry of three-point connectivity. Fix the three pair connection probabilities a,b,c of three vertices in a finite FK-Ising network. We determine the exact supremum of the probability T that all three belong to the same cluster. The upper surface has a representation in terms of a single Gaussian variable. In the interior of the feasible region every finite network lies strictly below it, yet finite networks can approach it while keeping all three pair probabilities fixed exactly. We also prove the sharp inequality T² ≤ (8/π)abc. The constant remains optimal on simple cubic graphs with a common bond parameter allowed to vary between graphs.",
+    "keywords": [
+      "percolation",
+      "FK-Ising model",
+      "three-point connectivity",
+      "correlation inequalities"
+    ],
+    "versions": [
+      {
+        "title": "Three-Point Connectivity and Rare Partitions in Percolation and FK–Ising",
+        "doi": "10.5281/zenodo.25609714",
+        "date": "2026-12-25",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25609714"
+      },
+      {
+        "title": "How large can three-point connectivity be in FK-Ising?",
+        "doi": "10.5281/zenodo.25458535",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458535"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-three-point-v2-source.zip",
+        "url": "https://zenodo.org/records/25609714/files/fk-three-point-v2-source.zip"
+      },
+      {
+        "name": "fk-three-point-v2-checks.zip",
+        "url": "https://zenodo.org/records/25609714/files/fk-three-point-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1063/1.1665211"
+      }
+    ],
+    "pages": 14,
+    "html": true
+  },
+  {
+    "id": "25582715",
+    "date": "2026-12-25",
+    "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609715",
+    "family": "10.5281/zenodo.25582714",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609715",
+    "license": "cc-by-4.0",
+    "abstract": "A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. For unequal even degrees we prove the exact degree-sequence bound whenever the minimum positive degree is sufficiently large, without bounding the ratio of largest to smallest degrees. We identify the closest connected noncliques in this range and give a correction supported on finitely many degrees for general graphs. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h+O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.",
+    "keywords": [
+      "Eulerian orientations",
+      "Schrijver conjecture",
+      "extremal graph theory",
+      "spanning trees",
+      "residual entropy"
+    ],
+    "versions": [
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25609715",
+        "date": "2026-12-25",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25609715"
+      },
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25582715",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582715"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "eulerian-orientations-v2-checks.zip",
+        "url": "https://zenodo.org/records/25609715/files/eulerian-orientations-v2-checks.zip"
+      },
+      {
+        "name": "eulerian-orientations-v2-source.zip",
+        "url": "https://zenodo.org/records/25609715/files/eulerian-orientations-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s10240-003-0016-0"
+      }
+    ],
+    "pages": 67,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25609702",
+    "date": "2026-12-25",
+    "original": "Can a missed periastron mimic orbital decay in WASP-12 b?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25609702",
+    "family": "10.5281/zenodo.25609701",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25609702",
+    "license": "cc-by-4.0",
+    "abstract": "An eccentric companion can change a star's radial velocity rapidly between observing nights. Can this hide the reflex motion needed to explain the advancing transits of WASP-12 b by light travel time alone? We test this possibility using three contrasts of 249 transit times and 23 individual Keck/HIRES velocities. A 25-year circular orbit gives a scaled residual norm of 6.92 if we omit the last three selected velocities. Restoring those measurements raises the best norm for that circle to 32.28. For the full selection a computer-assisted bound places the norm above 9.2 for every single bound Kepler orbit of period at least three years, with unrestricted projected amplitude and eccentricity arbitrarily close to unity. For companions up to 80 Jupiter masses the bound extends to all periods if the total mass is at least 1.2 solar masses. Independently, Lambert's time-of-flight inequality gives a period-free lower bound on the sum of the masses in an additive Kepler model. With errors of at most 45 s in each of three group means, all six timing selections require more than 14 Jupiter masses at the same mass floor. Allowing offsets up to 10 s in any three TESS sectors and 3 m/s in any three velocities still leaves the joint norm above 8.00 in the long-period test. Their observational interpretation depends on the timing calibration and the model of the stellar velocity.",
+    "keywords": [
+      "WASP-12 b",
+      "exoplanets",
+      "orbital decay",
+      "transit timing",
+      "radial velocities"
+    ],
+    "versions": [
+      {
+        "title": "Can a missed periastron mimic orbital decay in WASP-12 b?",
+        "doi": "10.5281/zenodo.25609702",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609702"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "wasp12-light-time-source.zip",
+        "url": "https://zenodo.org/records/25609702/files/wasp12-light-time-source.zip"
+      },
+      {
+        "name": "wasp12-light-time-checks.zip",
+        "url": "https://zenodo.org/records/25609702/files/wasp12-light-time-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/ae4c86"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10569-014-9587-y"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ab5e87"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/aa6d75"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/0004-6256/152/2/41"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/abd178"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/PSJ/ae21db"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/ab5c16"
+      }
+    ],
+    "pages": 11,
+    "html": true
+  },
+  {
     "id": "25606755",
     "date": "2026-12-24",
     "original": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
@@ -61,71 +666,6 @@
     ],
     "pages": 15,
     "html": true
-  },
-  {
-    "id": "25582715",
-    "date": "2026-12-24",
-    "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582715",
-    "family": "10.5281/zenodo.25582714",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582715",
-    "license": "cc-by-4.0",
-    "abstract": "A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h + O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.",
-    "keywords": [
-      "Eulerian orientations",
-      "Extremal graph theory",
-      "Regular tournaments",
-      "Pauling estimate",
-      "Cycle counts",
-      "Schrijver's conjecture"
-    ],
-    "versions": [
-      {
-        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
-        "doi": "10.5281/zenodo.25582715",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582715"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "eulerian-orientations-checks.zip",
-        "url": "https://zenodo.org/records/25582715/files/eulerian-orientations-checks.zip"
-      },
-      {
-        "name": "eulerian-orientations-source.zip",
-        "url": "https://zenodo.org/records/25582715/files/eulerian-orientations-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1007/s10240-003-0016-0"
-      }
-    ],
-    "pages": 54,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25582737",
@@ -2571,66 +3111,6 @@
       }
     ],
     "pages": 24,
-    "html": true
-  },
-  {
-    "id": "25458535",
-    "date": "2026-12-21",
-    "original": "How large can three-point connectivity be in FK-Ising?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25458535",
-    "family": "10.5281/zenodo.25458534",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25458535",
-    "license": "cc-by-4.0",
-    "abstract": "Fix the three pair connection probabilities a, b, c of three vertices in a finite FK-Ising network. We determine the exact supremum of the probability T that all three belong to the same cluster. The upper surface has a representation in terms of a single Gaussian variable. In the interior of the feasible region every finite network lies strictly below it, yet finite networks can approach it while keeping all three pair probabilities fixed exactly. We also prove the sharp inequality T² ≤ (8/π)abc. The constant remains optimal on simple cubic graphs with a common bond parameter allowed to vary between graphs.",
-    "keywords": [
-      "FK-Ising model",
-      "random-cluster model",
-      "three-point connectivity",
-      "correlation inequalities",
-      "extremal probabilities",
-      "cubic graphs"
-    ],
-    "versions": [
-      {
-        "title": "How large can three-point connectivity be in FK-Ising?",
-        "doi": "10.5281/zenodo.25458535",
-        "date": "2026-12-21",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25458535"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "sharp-three-point-connectivity-source.zip",
-        "url": "https://zenodo.org/records/25458535/files/sharp-three-point-connectivity-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1063/1.1665211"
-      }
-    ],
-    "pages": 11,
     "html": true
   },
   {

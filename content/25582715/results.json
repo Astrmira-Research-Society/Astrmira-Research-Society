@@ -11,7 +11,7 @@
     "id": "a-product-bound-for-mixed-degrees-up-to-ten",
     "title": "A product bound for mixed degrees up to ten",
     "statement": "For simple graphs of even degrees at most ten, the product of RT(dᵥ + 1)^(1/(dᵥ + 1)) over vertices is an upper bound. Each induced three-vertex path contributes a factor (563/564)^(2/101) to the improved bound.",
-    "page": 4,
+    "page": 5,
     "source": "§1, equation (1)"
   },
   {
@@ -25,21 +25,21 @@
     "id": "through-paths-have-a-bernoulli-representation",
     "title": "Through paths have a Bernoulli representation",
     "statement": "Under the circuit weighting induced by balanced orientations, half the number of paths between two even-degree terminals has the law of a sum of independent indicators. Charging insertion costs jointly to vertices with identical closed neighborhoods gives a deficit even across small cuts.",
-    "page": 10,
+    "page": 11,
     "source": "§§2–4"
   },
   {
     "id": "explicit-bounds-for-regular-tournaments",
     "title": "Explicit bounds for regular tournaments",
     "statement": "Write W for the orientation count divided by Pauling’s estimate. On K_(d+1) for even d ≥ 2, log W differs from log d + ½ log(π/2) − ¾ + 5/(4d) by an amount strictly between −4/(5d²) and −1/(4d²).",
-    "page": 17,
+    "page": 18,
     "source": "§5, equation (18)"
   },
   {
     "id": "a-fixed-degree-lower-bound-from-marked-circuits",
     "title": "A fixed-degree lower bound from marked circuits",
     "statement": "For fixed even d ≥ 4 and a = log_(d−1) n, the ratio of the Eulerian count to Pauling’s estimate is at least (1 − o(1)) exp(−γ/2) √(πdn/(4a)) uniformly over d-regular pseudographs. Here γ is Euler’s constant.",
-    "page": 23,
+    "page": 24,
     "source": "Theorem B, §§8–11",
     "group": "Minimum error"
   },
@@ -47,7 +47,7 @@
     "id": "simple-cycles-control-the-logarithmic-correction",
     "title": "Simple cycles control the logarithmic correction",
     "statement": "For a d-regular pseudograph of even degree d ≥ 4, sum (d − 1)^(−length) over simple cycles, including loops and digons, to obtain L. Then (log 2)L ≤ log W ≤ K L log d / log(1 + d/μ), where μ is the largest adjacency entry. The upper constant is absolute for simple graphs.",
-    "page": 32,
+    "page": 33,
     "source": "Theorem C, §§12–15",
     "group": "Cycle weights"
   },
@@ -55,22 +55,65 @@
     "id": "the-minimum-when-degree-and-order-vary-together",
     "title": "The minimum when degree and order vary together",
     "statement": "Over d-regular pseudographs on n vertices the smallest Pauling ratio has order √(dn/(1 + log_(d−1) n)), with absolute comparison constants for every n ≥ 1 and even d ≥ 4. The lower bound also applies to simple graphs.",
-    "page": 45,
+    "page": 46,
     "source": "§17, Theorem 1"
   },
   {
     "id": "leading-constant-at-growing-degree",
     "title": "The leading lower constant at growing degree",
     "statement": "The fixed-degree asymptotic lower bound with factor exp(−γ/2) also holds when both d and log_(d−1) n tend to infinity. Its relative error tends to zero as the smaller of these two parameters grows.",
-    "page": 45,
+    "page": 46,
     "source": "§17, Theorem 2"
+  },
+  {
+    "id": "high-multiplicity-minimum",
+    "title": "The minimum at high multiplicity",
+    "statement": "When d/n tends to infinity, the minimum Pauling ratio over d-regular pseudographs on n vertices is asymptotic to √(πdn/2) times (1 − 1/n)^((n−1)/2), taking the second factor as one for n = 1. As n also grows the expression simplifies to √(πdn/(2e)).",
+    "page": 46,
+    "source": "§17, Theorem 3"
   },
   {
     "id": "a-sharp-harmonic-mean-estimate",
     "title": "A sharp harmonic-mean estimate",
     "statement": "For simple graphs of positive even degrees with harmonic mean h, log W is bounded above by the sum of (log dᵥ + C)/dᵥ over vertices. The resulting per-vertex bound (log h + C)/h has optimal leading coefficient one, witnessed by complete graphs.",
-    "page": 49,
+    "page": 50,
     "source": "Theorem D, §18",
     "group": "Unequal degrees"
+  },
+  {
+    "id": "the-exact-product-bound-at-high-minimum-degree",
+    "title": "The exact product bound at high minimum degree",
+    "statement": "Every simple graph with positive even degrees above an absolute threshold satisfies the product of the local regular-tournament bounds. Equality holds precisely for disjoint unions of cliques. The threshold is independent of the degree ratio, graph order and expansion.",
+    "page": 57,
+    "source": "§20, Theorem E",
+    "group": "Unequal-degree clique bounds"
+  },
+  {
+    "id": "a-criterion-for-multiplicative-near-equality",
+    "title": "A criterion for multiplicative near-equality",
+    "statement": "For connected graphs of order N with minimum even degree tending to infinity, the ratio of the Eulerian count to the clique product tends to one exactly when the sum of (log dᵥ)/dᵥ minus N log(N − 1)/(N − 1) tends to zero.",
+    "page": 57,
+    "source": "§20, equation (2)"
+  },
+  {
+    "id": "the-closest-connected-noncliques",
+    "title": "The closest connected noncliques",
+    "statement": "For sufficiently large N among connected noncomplete graphs satisfying the degree threshold, the unique maximizer of the normalized ratio up to isomorphism is K_N with a triangle removed for odd N, or a perfect matching removed for even N.",
+    "page": 64,
+    "source": "§20, equation (18)"
+  },
+  {
+    "id": "deleting-a-cyclic-triangle",
+    "title": "Deleting a cyclic triangle",
+    "statement": "For odd N the number of Eulerian orientations after removing the edges of one specified triangle from K_N is RT(N)(N + 1)/(8(N − 2)). Here RT(N) is the number of regular tournaments on N labelled vertices.",
+    "page": 65,
+    "source": "§20, odd-order count"
+  },
+  {
+    "id": "a-correction-supported-on-finitely-many-degrees",
+    "title": "A correction supported on finitely many degrees",
+    "statement": "For every simple graph of positive even degrees, excess log count over the clique product is bounded by a universal constant times the number of vertices below a fixed degree threshold. The unrestricted exact product inequality for mixed degrees remains open.",
+    "page": 66,
+    "source": "§21, Corollary"
   }
 ]

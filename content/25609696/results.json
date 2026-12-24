@@ -1,0 +1,98 @@
+[
+  {
+    "id": "the-logarithmic-enhancement-of-the-one-arm-probability",
+    "title": "The logarithmic enhancement of the one-arm probability",
+    "statement": "In critical free nearest-neighbor FK–Ising on ℤ⁶ the probability of reaching distance n has order n^(−2)√(log n). The lower bound remains valid with free boundary conditions on the box of radius exactly n.",
+    "page": 2,
+    "source": "Theorem 1, equation (1)",
+    "group": "Radius and capacity"
+  },
+  {
+    "id": "mean-capacity-of-the-root-cluster",
+    "title": "Mean capacity of the root cluster",
+    "statement": "The expected simple random walk capacity of the part of the origin cluster inside the box of radius n has order n²/√(log n). The argument deletes clusters touched by a walk and tracks the resulting two-point function.",
+    "page": 2,
+    "source": "Theorem 1, equation (2)"
+  },
+  {
+    "id": "three-point-connectivity-for-every-triangle-shape",
+    "title": "Three-point connectivity for every triangle shape",
+    "statement": "For three distinct lattice sites with minimum separation r and diameter R in the max norm, the probability of sharing a cluster has order R^(−4) r^(−2)/√(1 + log r). The comparison is uniform even when the two distances are on different scales.",
+    "page": 16,
+    "source": "§6 and Theorem 1"
+  },
+  {
+    "id": "a-logarithmic-correction-to-the-volume-tail",
+    "title": "A logarithmic correction to the volume tail",
+    "statement": "The probability that the critical root cluster contains at least m vertices has order m^(−1/2)(log m)^(1/4) for m ≥ 2.",
+    "page": 2,
+    "source": "Theorem 1 and §6"
+  },
+  {
+    "id": "counting-all-face-to-face-clusters",
+    "title": "Counting all face-to-face clusters",
+    "statement": "In a free six-dimensional cube the expected number of distinct clusters joining opposite faces has order log n. With probability at least 1 − C/log n the count lies between two positive multiples of log n. This includes clusters with few contacts.",
+    "page": 39,
+    "source": "§14 and Theorem 1",
+    "group": "Spanning the free cube"
+  },
+  {
+    "id": "abundant-contacts-on-both-faces",
+    "title": "Abundant contacts on both faces",
+    "statement": "With the same high-probability order, logarithmically many crossing clusters each have at least c n²/√(log n) contact vertices on each of the two faces. The probability of no crossing is at most n^(−c) for some c > 0.",
+    "page": 39,
+    "source": "§14"
+  },
+  {
+    "id": "expected-counts-for-two-boxes-and-an-annulus",
+    "title": "Expected counts for two boxes and an annulus",
+    "statement": "Write L(t) = √(1 + log(1 + t)). For full-space boxes of radii r ≤ s at separation R ≥ 10s, the mean count is comparable to r²s²L(r)L(s)/R⁴. For crossings from radius r to R with r ≤ R/2, the scale is (r/R)²L(r)L(R).",
+    "page": 46,
+    "source": "§16, scale comparison",
+    "group": "Crossing counts"
+  },
+  {
+    "id": "poisson-approximation-and-relative-concentration",
+    "title": "Poisson approximation and relative concentration",
+    "statement": "In the infinite-volume free state, a bounded mean gives total variation convergence to a Poisson law with the actual, possibly varying mean. When the mean diverges the ratio of crossing count to mean tends to one in L².",
+    "page": 46,
+    "source": "Theorem 2, §16"
+  },
+  {
+    "id": "first-contacts-on-the-mean-count-clock",
+    "title": "First contacts on the mean-count clock",
+    "statement": "For an expanding inner box or two expanding distant windows, record when each cluster first qualifies. Changing time by the unconditional expected count gives a unit-rate Poisson point process in the limit.",
+    "page": 51,
+    "source": "§17, equation (95)"
+  },
+  {
+    "id": "four-dimensional-traces-at-both-ends",
+    "title": "Four-dimensional traces at both ends",
+    "statement": "For separated boxes with the mean crossing count bounded away from zero, the intensity-weighted laws of the rescaled traces are tight. In every subsequential limit both traces have Hausdorff and box dimensions four, finite four-dimensional Hausdorff measure and full support for their respective mass measures.",
+    "page": 53,
+    "source": "§18, equation (100)",
+    "group": "Traces and networks"
+  },
+  {
+    "id": "a-poisson-law-for-marked-crossings",
+    "title": "A Poisson law for marked crossings",
+    "statement": "Along subsequences with a convergent trace law and a limiting mean strictly between zero and infinity, the population of crossings converges to a Poisson random measure. Conditional on the limiting count, different clusters have independent marks. Each mark retains both ends together.",
+    "page": 53,
+    "source": "§18, marked population"
+  },
+  {
+    "id": "simultaneous-approximation-for-a-growing-network",
+    "title": "Simultaneous approximation for a growing network",
+    "statement": "For equal, sufficiently separated windows a total variation estimate compares the entire vector of pair counts to independent Poisson variables. The error depends on the geometry and aggregate intensities, with constants independent of the number of windows. Passing to occupied edges preserves the bound.",
+    "page": 57,
+    "source": "§19, equation (104)"
+  },
+  {
+    "id": "information-after-revealing-a-cluster",
+    "title": "Information after revealing a cluster",
+    "statement": "A finite-graph calculation relates the information in a single cluster under local coupling changes to the loss of pair correlations on deletion. The comparison uses the same parameter for the exposed cluster and the remaining graph.",
+    "page": 59,
+    "source": "Appendix A",
+    "group": "Exploration and deletion"
+  }
+]

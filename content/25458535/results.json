@@ -10,28 +10,28 @@
     "id": "the-exact-upper-surface",
     "title": "The exact upper surface",
     "statement": "For each feasible triple of pair probabilities, the supremum of the probability of a common cluster is an explicit function of those probabilities with a representation using a single Gaussian variable.",
-    "page": 2,
+    "page": 3,
     "source": "Theorem 2.1"
   },
   {
     "id": "strictness-and-exact-pair-matching",
     "title": "Strictness and exact pair matching",
     "statement": "In the interior every finite FK-Ising network lies strictly below the surface. Finite networks with three tunable vertices approach it while preserving each prescribed pair probability exactly.",
-    "page": 2,
+    "page": 3,
     "source": "Theorem 2.1 and §5"
   },
   {
     "id": "the-sharp-curve-at-a-fixed-ratio",
     "title": "The sharp curve at a fixed ratio",
-    "statement": "For c > 0 and q = ab/c, the supremum of T/c is the integral g(q) in Theorem 3.1. Equality holds at the endpoints and the bound is strict on finite networks for 0 < q < 1.",
-    "page": 4,
+    "statement": "For c > 0 and q = ab/c, the curve g(q) bounds T/c in both independent bond percolation and FK–Ising. In FK–Ising it gives the exact supremum for each q. The endpoints give equality and the inequality is strict on finite networks for 0 < q < 1.",
+    "page": 5,
     "source": "Theorem 3.1"
   },
   {
     "id": "optimal-constant-on-simple-cubic-graphs",
     "title": "Optimal constant on simple cubic graphs",
     "statement": "The triple probability satisfies T² ≤ (8/π)abc. The constant remains sharp for simple cubic graphs with one common bond parameter per graph, allowed to vary along the sequence.",
-    "page": 4,
+    "page": 5,
     "source": "Theorem 3.1 and §4"
   },
   {
@@ -40,5 +40,26 @@
     "statement": "Averaging the distinguished-vertex bound and applying Cauchy–Schwarz gives a lower bound on the probability of reaching a weighted target. Under the stated power-law two-point assumption it gives the half-exponent lower bound for reaching an annulus.",
     "page": 7,
     "source": "Eq. (R7)"
+  },
+  {
+    "id": "a-rare-partition-forces-near-independence",
+    "title": "A rare partition forces near independence",
+    "statement": "Write a, b and c for the xy, xz and yz connection probabilities, T for common connectivity and D = a − T for the chance that only x and y connect. In independent bond percolation and FK–Ising, 0 ≤ T − bc ≤ h⁻¹(D) − D, where h(t) = 1 − g(1 − t) uses the sharp curve of Theorem 3.1.",
+    "page": 12,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "two-asymmetric-percolation-questions",
+    "title": "Two asymmetric percolation questions",
+    "statement": "Writing s for the all-separate probability, D < h(ε) controls both the covariance T − bc and the absolute partition imbalance Ts − (b − T)(c − T) by ε. This gives quantitative forms of the questions of Gladkov and Zimin and of Gladkov for independent bonds.",
+    "page": 12,
+    "source": "Theorem 6.1 and endpoint asymptotics"
+  },
+  {
+    "id": "the-optimal-logarithmic-constant-in-fk-ising",
+    "title": "The optimal logarithmic constant in FK–Ising",
+    "statement": "Over finite FK–Ising networks with D ≤ d, the supremum of T − bc multiplied by log(1/d) tends to 0.10023698867… as d decreases to zero. The same limit holds for the absolute partition imbalance. The optimizing parameter solves 2t tanh t = 1.",
+    "page": 12,
+    "source": "§6, equation (C1)"
   }
 ]

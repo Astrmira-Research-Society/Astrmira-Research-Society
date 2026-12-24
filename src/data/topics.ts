@@ -60,7 +60,7 @@ export const topics = {
   astro: {
     field: 'astro',
     title: 'Observational limits in astrophysics',
-    introduction: 'How different can two central dark matter profiles be while producing nearly indistinguishable stellar motions? Which patterns in a gravitational-wave sky can escape a pulsar timing array? These papers examine how sample size and observing geometry limit what we can infer.',
+    introduction: 'Which signals can escape a pulsar timing array? Can two distinct stellar interiors produce the same observable curves? These studies explore what astronomers can infer from spectra, orbital timing and the motions of stars.',
   },
   correspondence: {
     field: 'cs',
@@ -89,8 +89,8 @@ export const topics = {
   },
   fk: {
     field: 'physics',
-    title: 'Connectivity in FK–Ising models',
-    introduction: 'How likely is a connection from the center of a box to its boundary? For three specified sites, how much do pairwise connection probabilities tell us about the chance that all three belong to one cluster?',
+    title: 'Percolation and FK–Ising connectivity',
+    introduction: 'How likely is a connection from the center of a box to its boundary? How many clusters span the box? For three specified sites, the pairwise connection probabilities constrain the chance that all three belong to one cluster.',
   },
   potts: {
     field: 'physics',
@@ -100,7 +100,7 @@ export const topics = {
   probability: {
     field: 'maths',
     title: 'Probability and random processes',
-    introduction: 'How long can a Gaussian process stay above a barrier? How often does a quadratic form in random signs fall below its mean? Both questions ask what controls the probability of staying on one side of a threshold.',
+    introduction: 'How long can a Gaussian process stay above a barrier? How often does a quadratic form in random signs fall below its mean? When the threshold itself comes from a sample, how many extreme events can a detector find?',
   },
   video: {
     field: 'cs',

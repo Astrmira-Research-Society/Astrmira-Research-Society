@@ -1,0 +1,51 @@
+[
+  {
+    "id": "following-every-large-redshift-discrepancy",
+    "title": "Following every large redshift discrepancy",
+    "statement": "Among 134,318 unique quality matches between GAMA and DESI Main, 406 targets differ by at least 1,000 km/s in logarithmic redshift. The study examines spectra for every one of these targets and finds evidence of two emission systems in both instruments for 25.",
+    "page": 2,
+    "source": "§2, Table 1"
+  },
+  {
+    "id": "testing-independent-emission-line-families",
+    "title": "Testing independent emission-line families",
+    "statement": "The screen tests both redshift hypotheses in both spectra after removing the strongest line family. A stricter test excludes families that could overlap the competing system. Thirteen of the 25 candidates retain at least two exclusive families for each redshift in each spectrum.",
+    "page": 4,
+    "source": "§3, Figure 2 and Appendix A"
+  },
+  {
+    "id": "transporting-the-line-pattern-to-matched-controls",
+    "title": "Transporting the line pattern to matched controls",
+    "statement": "Transplanting the redshift ratio of each candidate to two matched, concordant targets yields no dual-emission selections in 50 controls. The test probes accidental line coincidences in concordant spectra. It does not estimate the contamination fraction among discrepant targets.",
+    "page": 4,
+    "source": "§4.1"
+  },
+  {
+    "id": "five-changes-of-solution-in-disjoint-desi-exposures",
+    "title": "Five changes of solution in disjoint DESI exposures",
+    "statement": "Among 30 comparisons of 29 targets with disjoint observations, five show support for both redshifts at both epochs even after removing Hα and [N II]. In each case the alternate observation selected the lower redshift and Main selected the higher one.",
+    "page": 5,
+    "source": "§4.2, Table 2"
+  },
+  {
+    "id": "a-stricter-cross-survey-cut-loses-repeated-switches",
+    "title": "A stricter cross-survey cut loses repeated switches",
+    "statement": "Only GAMA 49042 and 106995 appear in both the 25 dual-emission candidates and the five repeated switches. Neither passes the strictest exclusive-family cut. The repeat and cross-instrument tests pick out different features of the spectra.",
+    "page": 5,
+    "source": "§4.2"
+  },
+  {
+    "id": "relative-line-weights-change-at-gama-49042",
+    "title": "Relative line weights change at GAMA 49042",
+    "statement": "The recorded high-redshift [O III] to low-redshift [S II] flux ratio rises from 2.937 to 4.864 between SV3 and Main. At fixed profiles the log change is 0.504 with conditional standard error 0.170. The physical origin of the change remains unresolved.",
+    "page": 6,
+    "source": "§5"
+  },
+  {
+    "id": "joint-template-fits-depend-on-the-withheld-wavelengths",
+    "title": "Joint template fits depend on the withheld wavelengths",
+    "statement": "At GAMA 106995 the joint fit improves held-out χ² at both epochs using either 40 or 80 Å blocks. At 49042 the narrower split is ill-conditioned, while the wider split improves prediction.",
+    "page": 6,
+    "source": "§5, held-out wavelength blocks"
+  }
+]

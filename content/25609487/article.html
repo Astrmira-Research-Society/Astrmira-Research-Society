@@ -1,0 +1,507 @@
+<h2 data-at="0.3246" data-num="1" data-page="1" id="sec-1">Two answers for a single fibre target</h2>
+<p id="para-1">On 5 May 2021 the Dark Energy Spectroscopic Instrument (DESI) observed a galaxy target near <span class="math inline">(219.25919^\circ,-0.65554^\circ)</span>. The reported redshift was 0.140716. On 24 April 2022 the same instrument observed the same target and returned 0.623398. Neither reduction raised a redshift warning. Only 354 days separate the two observations. Which one should be kept?</p>
+<figure data-at="0.4397" data-page="1" id="figure-1"><img alt="Two DESI spectra of GAMA 49042 show lines from both redshift systems." height="920" loading="lazy" src="/papers/25609487/figure-1.png" width="1790"/><figcaption><strong>Figure 1. </strong>GAMA 49042, DESI target 39627770287882497. Each row is one released Z-camera spectrum, displayed without smoothing or continuum subtraction. Dashed lines mark vacuum wavelengths at the two catalogue solutions. Flux density is in <span class="math inline">10^{-17}</span> erg s<span class="math inline">^{-1}</span> cm<span class="math inline">^{-2}</span> Å<span class="math inline">^{-1}</span>. The selected solution switches with epoch, although both line systems remain in the data.</figcaption></figure>
+<p id="para-2">Figure <a href="#figure-1">1</a> gives a reason to keep both. The [S II] pair at the lower redshift and the [O III] pair at the higher redshift are accessible in one camera. The independent Anglo-Australian Telescope (AAT) spectrum in the Galaxy And Mass Assembly survey (GAMA) assigns <span class="math inline">z=0.140830</span> and supplies evidence for the higher system as well. We will use this source to distinguish two operations that are often combined in an evaluation table. Detecting the presence of spectral features at a given redshift is one operation. Assigning a single redshift to the target is another.</p>
+<p id="para-3">A two-redshift spectrum has a long observational history. In GAMA, secondary cross-correlation peaks and blended spectra have been used to select occulting pairs and lens candidates [<a href="#cite.autoz">1</a>, <a href="#cite.holwerda">2</a>]. Pair searches in DESI can also identify systems at different redshifts [<a href="#cite.hsu">5</a>]. We ask a complementary question about catalogue disagreements. If we start with two high-quality redshifts already assigned to the same position, how often does evidence for both survive in each instrument? In particular, does a change of selected redshift occur within DESI, with independent exposures and the instrument held fixed?</p>
+<p id="para-4">We answer with two observational designs. The first follows every severe discrepancy in a four-field cross-match down to line families in the two original spectra. The second looks for distinct DESI observations of the same target. The two designs allow different sources to come to the fore. GAMA 49042, for example, passes the repeated-observation test while missing a deliberately severe line-isolation cut.</p>
+<h2 data-at="0.3159" data-num="2" data-page="2" id="sec-2">The parent sample</h2>
+<p id="para-5">We join the public DESI DR1 <code>zpix</code> and photometry tables by TARGETID, using catalogue imaging coordinates [<a href="#cite.desi">4</a>]. Across 28 right-ascension strips of width no greater than <span class="math inline">2.5^\circ</span> we select Main primary bright or dark galaxy records with <code>ZWARN</code>=0, <span class="math inline">\Delta\chi^2&gt;40</span>, clean fibre status, positive exposure and redshift error, and <span class="math inline">0&lt;z&lt;2</span>. The comparison sample uses GAMA DR4 native AAOmega spectra with quality <span class="math inline">\mathrm{NQ}\ge3</span>, a positive redshift and a spectrum identifier [<a href="#cite.gama">3</a>]. For each GAMA position we require exactly one DESI neighbour within <span class="math inline">1''</span> and remove repeated DESI target identifiers. The G23 field supplied no Main overlap under these cuts.</p>
+<p id="para-6">Let <span class="math inline">z_G</span> and <span class="math inline">z_D</span> denote the GAMA and Main redshifts. We use the signed coordinate <span class="math display">v_{DG}=c\log\frac{1+z_D}{1+z_G}.</span> It orders discrepancies and transports wavelength ratios. At large separation it has no interpretation here as a peculiar velocity. We fixed the parent list at <span class="math inline">|v_{DG}|\ge1000</span> km s<span class="math inline">^{-1}</span> before the spectral screen. Of 406 selected cases, 363 exceed or reach <span class="math inline">10\,000</span> km s<span class="math inline">^{-1}</span>. All 406 pairs of original spectra entered the screen. This yields a denominator for the specified catalogue conflict, conditional on matching, fibre assignment and quality.</p>
+<figure data-at="0.6463" data-page="2" id="table-1"><figcaption><strong>Table 1. </strong>From unique matches to evidence in both spectra. Thresholds in the two middle columns are in km s<span class="math inline">^{-1}</span>. Each count refers to targets.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: right;">Matches</th>
+<th style="text-align: right;"><span class="math inline">\ge1000</span></th>
+<th style="text-align: right;"><span class="math inline">\ge10\,000</span></th>
+<th style="text-align: right;">Dual emission</th>
+<th style="text-align: right;">Exclusive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">G02</td>
+<td style="text-align: right;">12 031</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">40 694</td>
+<td style="text-align: right;">140</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">41 528</td>
+<td style="text-align: right;">139</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">40 065</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">134 318</td>
+<td style="text-align: right;">406</td>
+<td style="text-align: right;">363</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">13</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<h2 data-at="0.0709" data-num="3" data-page="3" id="sec-3">Testing two line systems</h2>
+<h3 data-at="0.1027" data-num="3.1" data-page="3" id="sec-3.1">A screen that has to survive losing its best line</h3>
+<p id="para-7">For each candidate redshift we consider [O II], H<span class="math inline">\beta</span>, [O III], H<span class="math inline">\alpha</span> and [S II]. We place the AAT wavelengths on a heliocentric vacuum scale and use the native DESI wavelength, mask, inverse variance and resolution operator. After projecting off a local continuum in the weighted pixel space, let <span class="math inline">y</span> and <span class="math inline">m</span> denote the projected data and trial line profile. A single nonnegative amplitude improves the weighted sum of squares by <span class="math display">g=\frac{[\max(0,y^{\mathsf T}m)]^2}{m^{\mathsf T}m}.</span> Zero profiles contribute zero. The family score sums available contributions. From their sum we subtract the strongest family at each velocity and width. Thus one very strong emission line alone contributes nothing to the retained score.</p>
+<p id="para-8">The trial velocity grid runs from <span class="math inline">-120</span> to <span class="math inline">120</span> in steps of 40 km s<span class="math inline">^{-1}</span>. The width grids for DESI and AAT are respectively <span class="math inline">(15,40,80,140,220)</span> and <span class="math inline">(50,80,120,180,260)</span> in the same units. Write <span class="math inline">u_I(v)</span> for the largest retained score across widths in instrument <span class="math inline">I</span>. The common score is <span class="math display">S(z)=\max_{|v_D-v_G|\le80}\min\{u_D(v_D),u_G(v_G)\}.</span> The weaker spectrum limits the result. The screen triggers at <span class="math inline">S\ge12</span> for both redshifts, or at <span class="math inline">S\ge20</span> for one with at least three supporting stellar absorption families at the other. The absorption route uses the largest signed DESI template score of at least 2.8 per family or agreement above 2 in both AAT variants. These are selection thresholds. They have no nominal Gaussian tail interpretation after scanning.</p>
+<p id="para-9">The rule selected 55 targets. All received the same deeper analysis. One further exploratory record (346862) is retained separately in the data release and excluded from the counts.</p>
+<h3 data-at="0.5364" data-num="3.2" data-page="3" id="sec-3.2">Kinematics, competing identifications and coverage</h3>
+<p id="para-10">We fit a common velocity and Gaussian velocity width across the narrow emission families separately for each redshift and spectrum. The local continuum is quadratic. We project the line models through the camera response and fit nonnegative amplitudes. The integrated branching ratios for [O III] and [N II] are 2.98 and 2.96. The density-sensitive [O II] and [S II] ratios range over <span class="math inline">[0.35,1.5]</span> and <span class="math inline">[0.44,1.45]</span>, respectively. We refit after dropping H<span class="math inline">\alpha</span> and [N II] together. For a pass we require both full and reduced fits to have <span class="math inline">|v|\le199.5</span> and <span class="math inline">8.1&lt;\sigma&lt;349.9</span> km s<span class="math inline">^{-1}</span> and the reduced fit to gain at least 12 in each of the four instrument-by-redshift cells.</p>
+<p id="para-11">A competing wavelength pattern can receive appreciable weight simply because it puts more lines on the detectors. For each redshift we recompute the common score on a grid of 201 offsets spanning <span class="math inline">\pm12\,000</span> km s<span class="math inline">^{-1}</span>, dropping nonpositive trial redshifts and offsets closer than 600 km s<span class="math inline">^{-1}</span> to either hypothesis. We compare only trials with the same covered families in both spectra. Each hypothesis must beat every retained trial and have at least one comparison. Together with <span class="math inline">S\ge12</span> for each redshift and the four fit tests, this selects 25 targets (Table <a href="#table-1">1</a>). Neighbouring grid points are correlated, so ranks serve as an alias check.</p>
+<h3 data-at="0.8119" data-num="3.3" data-page="3" id="sec-3.3">An exclusive-family audit</h3>
+<p id="para-12">A stricter question is how many independent wavelength intervals carry the evidence. We discard a whole family if a line of the other system, including fifteen weaker optical transitions, enters its wavelength span expanded by 1400 km s<span class="math inline">^{-1}</span>. We require usable pixels within 150 km s<span class="math inline">^{-1}</span> of each fitted core, mask the detector ends and sky regions, and fit signed fluxes with a quadratic continuum. For each family we retain the largest single-camera signed signal-to-noise ratio. A cell passes with two families at or above three. A source passes only if all four cells do.</p>
+<figure data-at="0.1285" data-page="4" id="figure-2"><img alt="Exclusive line families by spectrum and redshift for 25 dual-emission candidates." height="1046" loading="lazy" src="/papers/25609487/figure-2.png" width="1664"/><figcaption><strong>Figure 2. </strong>The 25 dual-emission candidates. Rows identify the spectrum followed by the tested redshift (G for GAMA, D for DESI Main). Entries count exclusive families. The first 13 columns pass in every row. Asterisks denote a match in the three catalogues checked.</figcaption></figure>
+<p id="para-13">The minimum of the four counts makes the cost of strictness visible. For 13 sources all four rows pass. Ten further targets have minimum one, and two have minimum zero. As a sensitivity analysis, varying the signed threshold over <span class="math inline">2.5,3,3.5,4,5</span> retains <span class="math inline">19,13,7,7,3</span> sources respectively at fixed profile fits. This variation concerns the evidential cut within the selected sample. Neither a second reduction of the same pixels nor a larger threshold supplies a second independent observation.</p>
+<h2 data-at="0.6613" data-num="4" data-page="4" id="sec-4">Two ways to challenge a second redshift</h2>
+<h3 data-at="0.7009" data-num="4.1" data-page="4" id="sec-4.1">Transporting the wavelength ratio to matched spectra</h3>
+<p id="para-14">For each of the 25 cases take two control targets matched on field, bright or dark programme, GAMA redshift, broad AutoZ class and Redrock quality. Their catalogue velocities agree to within 100 km s<span class="math inline">^{-1}</span>. Given the control’s actual <span class="math inline">z_0</span>, insert a second hypothesis <span class="math display">1+z_1=(1+z_0)\frac{1+z_D}{1+z_G}.</span> An alias between two rest wavelengths is preserved exactly under this operation. Their absolute locations relative to a sky line may change. This gives a more targeted challenge than independently drawing a random redshift.</p>
+<p id="para-15">All 50 controls had eligible transported redshifts. At the true GAMA redshift 43 reached the score threshold and the median was 34.399. At the transplanted redshift the median was 1.174 and the maximum 7.153. None triggered the two-redshift gas selection. These controls test line coincidences in ordinarily concordant spectra. Because cases were selected for discordance, the control failure rate cannot be used as a contamination estimate among them.</p>
+<h3 data-at="0.1763" data-num="4.2" data-page="5" id="sec-4.2">Independent exposures of the same target</h3>
+<p id="para-16">We searched all 406 targets for alternate DESI survey or programme records. Of 93 with an alternate row, 83 had an additional quality galaxy redshift. Thirty distinct targets had an alternate agreeing with GAMA to within 150 km s<span class="math inline">^{-1}</span>. For these targets we checked the 30 Main and 32 concordant alternate coadds at exposure level. All 32 comparisons had disjoint exposure identifiers. Requiring explicit nonempty disjoint status-zero exposure support retained 30 comparisons of 29 targets. A further stable comparison for GAMA 508082 serves as a control and is excluded from this denominator.</p>
+<p id="para-17">Five of the 29 have support for both systems in both DESI epochs after removal of H<span class="math inline">\alpha</span> and [N II], with the same width and velocity boundary checks. Each alternate observation selected the lower redshift and Main selected the higher one. Table <a href="#table-2">2</a> gives the four fit improvements. This repeat design does not require a second family to be isolated in the AAT spectrum.</p>
+<figure data-at="0.3869" data-page="5" id="table-2"><figcaption><strong>Table 2. </strong>Disjoint DESI observations selecting different redshifts. Gains refer to the fits excluding H<span class="math inline">\alpha</span> and [N II]. Redshifts are the two catalogue hypotheses.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">GAMA ID</th>
+<th style="text-align: right;"><span class="math inline">z_G</span></th>
+<th style="text-align: right;"><span class="math inline">z_D</span></th>
+<th style="text-align: right;">Alternate low</th>
+<th style="text-align: right;">Alternate high</th>
+<th style="text-align: right;">Main low</th>
+<th style="text-align: right;">Main high</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">31139</td>
+<td style="text-align: right;">.126820</td>
+<td style="text-align: right;">.556422</td>
+<td style="text-align: right;">48.0</td>
+<td style="text-align: right;">19.2</td>
+<td style="text-align: right;">42.3</td>
+<td style="text-align: right;">2491.8</td>
+</tr>
+<tr>
+<td style="text-align: left;">49042</td>
+<td style="text-align: right;">.140830</td>
+<td style="text-align: right;">.623398</td>
+<td style="text-align: right;">762.1</td>
+<td style="text-align: right;">922.6</td>
+<td style="text-align: right;">625.2</td>
+<td style="text-align: right;">1887.4</td>
+</tr>
+<tr>
+<td style="text-align: left;">106995</td>
+<td style="text-align: right;">.077810</td>
+<td style="text-align: right;">.477271</td>
+<td style="text-align: right;">98.7</td>
+<td style="text-align: right;">120.1</td>
+<td style="text-align: right;">16.7</td>
+<td style="text-align: right;">105.7</td>
+</tr>
+<tr>
+<td style="text-align: left;">460386</td>
+<td style="text-align: right;">.113050</td>
+<td style="text-align: right;">.516164</td>
+<td style="text-align: right;">292.0</td>
+<td style="text-align: right;">51.0</td>
+<td style="text-align: right;">96.4</td>
+<td style="text-align: right;">38.7</td>
+</tr>
+<tr>
+<td style="text-align: left;">806457</td>
+<td style="text-align: right;">.255330</td>
+<td style="text-align: right;">.645434</td>
+<td style="text-align: right;">317.6</td>
+<td style="text-align: right;">1212.2</td>
+<td style="text-align: right;">167.1</td>
+<td style="text-align: right;">1305.8</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-18"><strong>The intersection is informative.</strong> Joining by GAMA identifier, just two of the five repeated switches (49042 and 106995) occur among the 25 cross-instrument candidates. Neither passes the exclusive cut. At 49042 the counts for the GAMA hypothesis are five in each spectrum, but for the Main hypothesis they are one in AAT and two in DESI Main. Requiring two everywhere loses a target for which the changing selected solution can be seen directly. The two designs ask different questions of partly overlapping observations. Most of the parent sample lacks the alternate exposures needed to test for switching.</p>
+<h2 data-at="0.7188" data-num="5" data-page="5" id="sec-5">A change in relative line weights at GAMA 49042</h2>
+<p id="para-19">The relevant exposures are 87373 in SV3 and 131708 and 131709 in Main, all for TARGETID 39627770287882497. To compare spectral contributions within a single camera we fit the low-redshift [S II] and high-redshift [O III] complexes on the Z arm. We fix velocity and width at their two-coadd medians, respectively <span class="math inline">(-23.77,31.87)</span> and <span class="math inline">(3.60,55.27)</span> km s<span class="math inline">^{-1}</span>. The low-redshift [S II] ratio is 1.412. Each coadd retains its own instrumental resolution and continuum.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Epoch</th>
+<th style="text-align: right;">Low [S II]</th>
+<th style="text-align: right;">High [O III]</th>
+<th style="text-align: right;">High / low</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">SV3</td>
+<td style="text-align: right;"><span class="math inline">6.477\pm0.659</span></td>
+<td style="text-align: right;"><span class="math inline">19.026\pm0.658</span></td>
+<td style="text-align: right;">2.937</td>
+</tr>
+<tr>
+<td style="text-align: left;">Main</td>
+<td style="text-align: right;"><span class="math inline">5.698\pm0.739</span></td>
+<td style="text-align: right;"><span class="math inline">27.717\pm0.659</span></td>
+<td style="text-align: right;">4.864</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-20">Integrated fluxes are in <span class="math inline">10^{-17}</span> erg s<span class="math inline">^{-1}</span> cm<span class="math inline">^{-2}</span>. The ratio rose by a factor of 1.656. The log change is 0.504 with conditional propagated standard error 0.170 at the fixed profiles. A common multiplicative flux change within a coadd cancels in this comparison. Differential aperture losses, wavelength-dependent calibration and the profile fit can still matter. The experiment locates a change in the recorded light. Determining which physical component produced it requires spatially resolved evidence.</p>
+<p id="para-21"><strong>Why not rely on an extra template?</strong> We also compared single-redshift linear fits to a joint two-redshift fit with twenty unconstrained coefficients, holding out alternating observed-wavelength blocks and interchanging the two halves. At 106995 the joint fit improved held-out total <span class="math inline">\chi^2</span> in both epochs for both 40 and 80 Å blocks. At 49042 the 40 Å split was ill-conditioned and extrapolated poorly, although the wider split improved. The line and repeat tests remain interpretable in a case where the success of a higher-dimensional linear fit depends on which wavelengths are withheld.</p>
+<h2 data-at="0.3796" data-num="6" data-page="6" id="sec-6">Implications for redshift catalogues</h2>
+<p id="para-22">A catalogue can usefully distinguish the redshift assigned to an imaging object, additional line systems in the aperture and the solution selected on a particular exposure. For a suggested second system we would retain a candidate redshift, the independent supporting families, the camera and aperture, and the competing fit. For the two primary rows of Figure <a href="#figure-1">1</a>, this representation keeps track of what changed between observations without turning either entire observation into a failed measurement.</p>
+<p id="para-23">Eight of the 25 candidates match the GAMA Doublez list by CATAID and also match the lenscat compilation within <span class="math inline">10''</span> [<a href="#cite.lenscat">6</a>]. The Hsu et al. search [<a href="#cite.hsu">5</a>] used here is checked by either DESI identifier or proximity within <span class="math inline">10''</span> in Table 4. It contributes no additional match. Nine of the 13 exclusive candidates have no match in these three checks. Their most direct follow-up would be spatial spectroscopy resolving the two emission regions. The sample can include chance projections and extended sources as well as lensed objects. A line detection establishes no lens geometry on its own.</p>
+<p id="para-24">For the defined matched population, <span class="math inline">25/406</span> discordant pairs pass the dual-emission test and <span class="math inline">13/406</span> pass the exclusive test. The repeated-spectra comparison gives another handle on reliability. The same catalogue field can change value when both candidate systems remain visible. A measure of redshift performance that assigns exactly one truth per aperture obscures this distinction.</p>
+<h2 data-at="0.7106" data-page="6" id="data-and-reproducibility">Data and reproducibility</h2>
+<p id="para-25">The public inputs are GAMA DR4 and DESI DR1 Iron [<a href="#cite.gama">3</a>, <a href="#cite.desi">4</a>]. The electronic supplement includes the 406 identifiers, intermediate fit summaries, matched controls, repeat-exposure checks and a table of the 25 candidates. The scripts extract the displayed Z-arm pixels from the two official FITS files with byte-range checksums, recompute the selection from the fit summaries and reproduce both figures. The audit operates on measurements retained from the spectral fits. Appendix <a href="#catalog">A</a> gives the identifiers needed to revisit individual cases.</p>
+<h2 data-at="0.0709" data-num="A" data-page="7" id="catalog">The dual-emission candidates</h2>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: right;">CATAID</th>
+<th style="text-align: left;">Field</th>
+<th style="text-align: right;"><span class="math inline">z_G</span></th>
+<th style="text-align: right;"><span class="math inline">z_D</span></th>
+<th style="text-align: right;">GG</th>
+<th style="text-align: right;">GD</th>
+<th style="text-align: right;">DG</th>
+<th style="text-align: right;">DD</th>
+<th style="text-align: center;">Match</th>
+<th style="text-align: center;">Switch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1426152</td>
+<td style="text-align: left;">G02</td>
+<td style="text-align: right;">0.299460</td>
+<td style="text-align: right;">0.344155</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">1320592</td>
+<td style="text-align: left;">G02</td>
+<td style="text-align: right;">0.070100</td>
+<td style="text-align: right;">0.161863</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">2308869</td>
+<td style="text-align: left;">G02</td>
+<td style="text-align: right;">0.237780</td>
+<td style="text-align: right;">0.264449</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">1792254</td>
+<td style="text-align: left;">G02</td>
+<td style="text-align: right;">0.200090</td>
+<td style="text-align: right;">0.309759</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">3866435</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.166110</td>
+<td style="text-align: right;">0.325182</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">508082</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.189840</td>
+<td style="text-align: right;">0.393852</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">641911</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.096040</td>
+<td style="text-align: right;">0.220145</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">949139</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.174080</td>
+<td style="text-align: right;">0.378335</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">32392</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.268840</td>
+<td style="text-align: right;">0.250849</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">3601146</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.052290</td>
+<td style="text-align: right;">0.205845</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">40642</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.277570</td>
+<td style="text-align: right;">0.183605</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">47910</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.098130</td>
+<td style="text-align: right;">0.365832</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">49042</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.140830</td>
+<td style="text-align: right;">0.623398</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">Y</td>
+</tr>
+<tr>
+<td style="text-align: right;">559653</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.124110</td>
+<td style="text-align: right;">0.258566</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">574857</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.105380</td>
+<td style="text-align: right;">0.299479</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">205068</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.192810</td>
+<td style="text-align: right;">0.142037</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">56280</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.079750</td>
+<td style="text-align: right;">0.383317</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">65016</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.239030</td>
+<td style="text-align: right;">0.286244</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">Y</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">609194</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.262850</td>
+<td style="text-align: right;">0.300248</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">106995</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.077810</td>
+<td style="text-align: right;">0.477271</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">Y</td>
+</tr>
+<tr>
+<td style="text-align: right;">372879</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.163010</td>
+<td style="text-align: right;">0.371436</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">220567</td>
+<td style="text-align: left;">G12</td>
+<td style="text-align: right;">0.275870</td>
+<td style="text-align: right;">0.187336</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">381302</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.036010</td>
+<td style="text-align: right;">0.464704</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">250898</td>
+<td style="text-align: left;">G15</td>
+<td style="text-align: right;">0.220240</td>
+<td style="text-align: right;">0.004537</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+<tr>
+<td style="text-align: right;">418104</td>
+<td style="text-align: left;">G09</td>
+<td style="text-align: right;">0.091230</td>
+<td style="text-align: right;">0.381818</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">–</td>
+<td style="text-align: center;">–</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-26">The first letter indexes the spectrum (G for AAOmega, D for DESI Main), the second the trial redshift. Entries count exclusive line families with signed signal-to-noise at least three. Match indicates a catalogue association under the stated rules. Switch marks the intersection with Table <a href="#table-2">2</a>. A dash includes targets without a qualifying repeat.</p>
+<p id="para-27"><strong>Research disclosure.</strong> The authors used generative AI tools for data analysis, verification code, figure preparation and writing. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.6863" data-page="7" id="references">References</h2>
+<p class="bib" data-at="0.6863" data-page="7" id="cite.autoz"><strong>[1] </strong>I. K. Baldry et al. Galaxy And Mass Assembly (GAMA): AutoZ spectral redshift measurements, confidence and errors. <a href="https://arxiv.org/abs/1404.2626" rel="noopener" target="_blank">arXiv:1404.2626</a>.</p>
+<p class="bib" data-at="0.7277" data-page="7" id="cite.holwerda"><strong>[2] </strong>B. W. Holwerda et al. GAMA blended spectra catalog. <a href="https://arxiv.org/abs/1503.04813" rel="noopener" target="_blank">arXiv:1503.04813</a>.</p>
+<p class="bib" data-at="0.7567" data-page="7" id="cite.gama"><strong>[3] </strong>S. P. Driver et al. Galaxy And Mass Assembly, Data Release 4. <a href="https://arxiv.org/abs/2203.08539" rel="noopener" target="_blank">arXiv:2203.08539</a>. <a href="https://www.gama-survey.org/dr4/" rel="noopener" target="_blank">GAMA DR4</a>.</p>
+<p class="bib" data-at="0.7831" data-page="7" id="cite.desi"><strong>[4] </strong>DESI Collaboration. Data Release 1 of the Dark Energy Spectroscopic Instrument. <a href="https://arxiv.org/abs/2503.14745" rel="noopener" target="_blank">arXiv:2503.14745</a>. <a href="https://data.desi.lbl.gov/doc/releases/dr1/" rel="noopener" target="_blank">Release documentation</a>.</p>
+<p class="bib" data-at="0.822" data-page="7" id="cite.hsu"><strong>[5] </strong>Hsu et al. Pairwise spectroscopic search from DESI DR1, Table 4. <a href="https://doi.org/10.3847/1538-4365/ae27ce" rel="noopener" target="_blank">ApJS 282, 41 (2026)</a>.</p>
+<p class="bib" data-at="0.851" data-page="7" id="cite.lenscat"><strong>[6] </strong>Vujeva et al. <a href="https://doi.org/10.1098/rsta.2024.0168" rel="noopener" target="_blank">The lenscat compilation</a>. <a href="https://github.com/lenscat/lenscat/blob/053719a4521c15f15dadd54a3ae0e1c425f08dcb/lenscat/data/catalog.csv" rel="noopener" target="_blank">Catalogue snapshot</a>.</p>

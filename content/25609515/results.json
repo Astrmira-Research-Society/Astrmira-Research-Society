@@ -1,0 +1,44 @@
+[
+  {
+    "id": "identical-response-spectra-with-different-lee-yang-edges",
+    "title": "Identical response spectra with different Lee–Yang edges",
+    "statement": "Two sequences of trees of maximum degree three with a common positive bond strength have identical zero-field covariance spectra and uniform susceptibilities at every positive temperature. Their limiting first zeros differ. A positive fraction of one sequence’s zeros lie below the other edge.",
+    "page": 1,
+    "source": "Theorem 1, §§2–4"
+  },
+  {
+    "id": "changing-only-the-attachment-site",
+    "title": "Changing only the attachment site",
+    "statement": "Attaching the same sixteen-vertex tree to a path through either of two marked vertices changes the nonlinear field transmitted to the host. The cubic difference has a definite sign that persists up to the first singularity.",
+    "page": 2,
+    "source": "§2, Figure 1"
+  },
+  {
+    "id": "matching-anonymous-probes-across-a-temperature-sweep",
+    "title": "Matching anonymous probes across a temperature sweep",
+    "statement": "At grouping level j let k = 2^j. The joint law of the restricted resolvent agrees on fewer than k uniformly sampled distinct sites. Covariance restrictions and the corresponding spin marginals agree on fewer than 2k sites, keeping the probes matched across temperatures.",
+    "page": 5,
+    "source": "§3.1"
+  },
+  {
+    "id": "finitely-many-magnetization-moments-still-leave-a-gap",
+    "title": "Finitely many magnetization moments still leave a gap",
+    "statement": "Repeated grouping can match any prescribed finite number of magnetization moments. The path construction retains a strict interval between limiting edges with linearly many zeros of one sequence in that interval.",
+    "page": 7,
+    "source": "§§3.3–4"
+  },
+  {
+    "id": "the-optimal-number-of-first-zero-measurements",
+    "title": "The optimal number of first-zero measurements",
+    "statement": "For a zero-field n-spin ferromagnet with finite couplings, suitable positive uniform pair-feedback settings recover the full magnetization law from ⌊n/2⌋ exact first angular zeros. Even a deterministic adaptive design cannot generally use fewer readings.",
+    "page": 9,
+    "source": "Theorem 2 and §5"
+  },
+  {
+    "id": "ten-spins-are-the-first-obstruction-to-arbitrary-settings",
+    "title": "Ten spins are the first obstruction to arbitrary settings",
+    "statement": "For two through nine spins every set of ⌊n/2⌋ distinct positive feedback settings works for every system. Starting at ten spins, open sets of failing designs occur arbitrarily close to zero feedback.",
+    "page": 10,
+    "source": "§6"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "different-equations-of-state-with-identical-observable-curves",
+    "title": "Different equations of state with identical observable curves",
+    "statement": "Two smooth causal equations of state sharing a known low-pressure segment can differ below the lightest observed star yet have exactly identical radius and dimensionless tidal deformability at each mass in an open interval on a stable increasing branch. The constructed interval can be short.",
+    "page": 3,
+    "source": "Theorem G, §2",
+    "group": "Gaps in the sequence"
+  },
+  {
+    "id": "a-joint-null-direction-in-radius-coordinates",
+    "title": "A joint null direction in radius coordinates",
+    "statement": "A nonzero signed variation of the radius curve supported in the missing segment can leave both fixed-mass responses zero on the observed interval. Its induced density perturbation may continue above the gap.",
+    "page": 3,
+    "source": "Theorem G, first construction"
+  },
+  {
+    "id": "a-density-perturbation-invisible-to-the-residual-tide",
+    "title": "A density perturbation invisible to the residual tide",
+    "statement": "At a smooth background a nonzero density perturbation supported strictly inside the pressure gap can cancel the linearized residual A_Λ − κ A_R throughout the observed interval. The radius response can still detect this perturbation.",
+    "page": 10,
+    "source": "§3"
+  },
+  {
+    "id": "uniqueness-from-one-exterior-response",
+    "title": "Uniqueness from one exterior response",
+    "statement": "At a fixed known analytic background on a regular increasing branch, a compact density perturbation is determined at linear order by any one of the radius, tidal or residual responses under the paper’s kernel hypotheses. The proof propagates integrals against analytic test functions.",
+    "page": 14,
+    "source": "§4, analytic kernel theorem",
+    "group": "Analytic recovery"
+  },
+  {
+    "id": "the-sharp-cost-of-noise-and-sparse-measurements",
+    "title": "The sharp cost of noise and sparse measurements",
+    "statement": "For compactly supported inputs in a unit C^s ball, the optimal sup error for derivative order j < s is of order (log(1/δ))^(−(s−j)) with deterministic error δ. With n measurements the logarithm is replaced by min(n, log(1/δ)). The lower bound allows deterministic adaptive sampling.",
+    "page": 15,
+    "source": "§4, equations (3)–(4)"
+  },
+  {
+    "id": "gaussian-errors-and-separated-intervals",
+    "title": "Gaussian errors and separated intervals",
+    "statement": "For independent Gaussian noise of fixed positive variance the optimal expected sup error has order (log n)^(−(s−j)). Across a strictly positive gap the fractional integral operator has two-sided exponential singular-value bounds. The spectral claim requires separation.",
+    "page": 15,
+    "source": "§4, statistical and spectral bounds"
+  },
+  {
+    "id": "the-sign-of-the-tidal-normal",
+    "title": "The sign of the tidal normal",
+    "statement": "For the regular stars covered by the theorem, the projected radial tangent W_R is strictly negative and the tidal tangent is a finite positive multiple of it. The determinant statement continues through mass turning points where dividing by the mass derivative fails.",
+    "page": 22,
+    "source": "Appendix A, Theorem A",
+    "group": "Stellar derivatives"
+  },
+  {
+    "id": "recovering-an-ordered-sequence-through-a-jump",
+    "title": "Recovering an ordered sequence through a jump",
+    "statement": "Given the low-pressure law and a continuous oriented arc covering every intermediate central pressure, either the mass–radius or mass–tide arc suffices under the phase hypotheses. The result includes the critical jump. A catalogue missing an unstable interval lacks the required arc.",
+    "page": 26,
+    "source": "Appendix B, Theorem 1 and ordered-arc corollary",
+    "group": "Phase boundaries"
+  },
+  {
+    "id": "a-sharp-local-inverse-exponent-of-four-sevenths",
+    "title": "A sharp local inverse exponent of four sevenths",
+    "statement": "With the initial right density fixed and a bounded C² prior on a short next phase, a directed arc discrepancy at most δ bounds the density error by C δ^(4/7). Smooth localized changes near the end of the prefix attain the exponent.",
+    "page": 30,
+    "source": "Appendix B, Theorem 2, equation (7)"
+  }
+]
