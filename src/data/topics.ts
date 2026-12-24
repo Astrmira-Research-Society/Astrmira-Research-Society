@@ -102,6 +102,11 @@ export const topics = {
     title: 'Probability and random processes',
     introduction: 'How long can a Gaussian process stay above a barrier? How often does a quadratic form in random signs fall below its mean? Both questions ask what controls the probability of staying on one side of a threshold.',
   },
+  video: {
+    field: 'cs',
+    title: 'Video generation and evaluation',
+    introduction: 'Two files can show the same picture at every instant and still lead a model to choose different videos. Which moments does the evaluator sample, and how do those choices affect the ranking of generators?',
+  },
 } as const satisfies Record<string, { field: Field; title: string; introduction: string }>;
 
 export type Topic = keyof typeof topics;

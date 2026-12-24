@@ -6862,5 +6862,99 @@
       "page": 10,
       "text": "P. Ivanisvili and T. Tkocz. Comparison of moments of Rademacher chaoses. arXiv:1807.04358."
     }
+  ],
+  "25606755": [
+    {
+      "page": 14,
+      "text": "J. Liu, G. Liu, J. Liang, Z. Yuan, X. Liu, M. Zheng, et al. Improving video generation with human feedback. Advances in Neural Information Processing Systems, 2025."
+    },
+    {
+      "page": 14,
+      "text": "Kling AI Research. VideoAlign. Source revision 219ab9db64c0. See vision_process.py and inference.py."
+    },
+    {
+      "page": 15,
+      "text": "Rapidata. Text-to-video human preferences, Veo 2 release. Hugging Face Datasets, revision 90ac725c02ca."
+    },
+    {
+      "page": 15,
+      "text": "Rapidata. Text-to-video human preferences, Wan 2.1 release. Hugging Face Datasets, revision 57cd22641e8a."
+    },
+    {
+      "page": 15,
+      "text": "P. C. Madhusudana, X. Yu, N. Birkbeck, Y. Wang, B. Adsumilli and A. C. Bovik. Subjective and objective quality assessment of high frame rate videos. IEEE Access, 9, 2021."
+    },
+    {
+      "page": 15,
+      "text": "P. C. Madhusudana, N. Birkbeck, Y. Wang, B. Adsumilli and A. C. Bovik. Making video quality assessment models sensitive to frame rate distortions. arXiv:2205.10501, 2022."
+    },
+    {
+      "page": 15,
+      "text": "Z. Huang, Y. He, J. Yu, F. Zhang, C. Si, Y. Jiang, et al. VBench: Comprehensive benchmark suite for video generative models. In CVPR, 2024."
+    },
+    {
+      "page": 15,
+      "text": "H. Wu, E. Zhang, L. Liao, C. Chen, J. Hou, A. Wang, W. Sun, Q. Yan and W. Lin. Exploring video quality assessment on user generated contents from aesthetic and technical perspectives. In ICCV, 2023."
+    },
+    {
+      "page": 15,
+      "text": "S. S. Li, J. He, J. Chen, S. Dutta Roy, Y. Tsvetkov, L. Zettlemoyer, M. Ghazvininejad and X. Han. IsoVRBench: Video reward modeling without human feedback. arXiv:2610.17234, 2026."
+    },
+    {
+      "page": 15,
+      "text": "S. Liu. Learning when to trust and reobserve sparse-frame VideoQA from temporal sampling perturbations. arXiv:2610.23969, 2026."
+    },
+    {
+      "page": 15,
+      "text": "X. Zhou. Benchmarking video reward models against human preference. arXiv:2612.24019, 2026."
+    },
+    {
+      "page": 15,
+      "text": "M. T. Ribeiro, T. Wu, C. Guestrin and S. Singh. Beyond accuracy: Behavioral testing of NLP models with CheckList. In ACL, 2020."
+    },
+    {
+      "page": 15,
+      "text": "C. T. Marx, F. du Pin Calmon and B. Ustun. Predictive multiplicity in classification. In ICML, PMLR 119, 2020."
+    },
+    {
+      "page": 15,
+      "text": "G. Adam, B. Haibe-Kains and A. Goldenberg. Maintaining stability and plasticity for predictive churn reduction. arXiv:2305.04135, 2023."
+    },
+    {
+      "page": 15,
+      "text": "Kling Team. VideoGen-RewardBench. Hugging Face Datasets, revision 89761f427d55."
+    },
+    {
+      "page": 15,
+      "text": "VQAssessment. DOVER and DOVER-Mobile. Source revision f1ddc96215bc, Mobile weights, release v0.5.0."
+    },
+    {
+      "page": 15,
+      "text": "X. Liu, X. Xiang, Z. Li, Y. Wang, Z. Li, Z. Liu, W. Zhang, W. Ye and J. Zhang. A survey of AI-generated video evaluation. arXiv:2410.19884, 2024."
+    },
+    {
+      "page": 15,
+      "text": "X. Xiang, X. Liu, Z. Li, Z. Liu and J. Zhang. AIGVE-Tool: AI-generated video evaluation toolkit with multifaceted benchmark. arXiv:2503.14064, 2025."
+    },
+    {
+      "page": 15,
+      "text": "X. Liu and J. Zhang. AIGVE-MACS: Unified multi-aspect commenting and scoring model for AI-generated video evaluation. arXiv:2507.01255, 2025."
+    },
+    {
+      "page": 15,
+      "text": "X. Liu and collaborators. AIGVE-Bench. Hugging Face Datasets, revision 9013efaae947."
+    },
+    {
+      "page": 15,
+      "text": "P. Wang, S. Bai, S. Tan, S. Wang, Z. Fan, J. Bai, et al. Qwen2-VL: Enhancing vision-language model’s perception of the world at any resolution. arXiv:2409.12191, 2024."
+    },
+    {
+      "page": 15,
+      "text": "Kling Team. VideoReward. Checkpoint 11352, revision 4f2660013068."
+    },
+    {
+      "page": 15,
+      "text": "Rapidata. Text-to-video human preferences, combined 823K release. Hugging Face Datasets, revision 0bead99bda12."
+    }
   ]
 }

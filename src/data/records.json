@@ -1,5 +1,68 @@
 [
   {
+    "id": "25606755",
+    "date": "2026-12-24",
+    "original": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25606755",
+    "family": "10.5281/zenodo.25606754",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25606755",
+    "license": "cc-by-4.0",
+    "abstract": "A video frame held for 100 milliseconds can be stored as two identical frames held for 50 milliseconds each. Can that choice change which video a reward model prefers? We split holds in the first or last half of each candidate. The exports agree in duration, record count, model budget and decoded picture at every instant. On 76 prompt-matched pairs, VideoReward reverses eight motion-quality decisions. Four gains and four losses leave agreement with one human panel unchanged. Even entire contingency tables can coincide while different videos win. For sparse uniform sampling by record index, we prove that any downstream rule invariant to every single split on arbitrary inputs can use only the endpoint pictures. Reading timestamps before selection recovers the original samples under explicit grid conditions. Two further experiments show why benchmarks must also specify which physical times to observe. Two playback-invariant rules can yield different generator rankings.",
+    "keywords": [
+      "video reward models",
+      "quality assessment",
+      "temporal sampling",
+      "reproducibility",
+      "preference reversals"
+    ],
+    "versions": [
+      {
+        "title": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
+        "doi": "10.5281/zenodo.25606755",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25606755"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "same-playback-source.zip",
+        "url": "https://zenodo.org/records/25606755/files/same-playback-source.zip"
+      },
+      {
+        "name": "same-playback-checks.zip",
+        "url": "https://zenodo.org/records/25606755/files/same-playback-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1109/ACCESS.2021.3100462"
+      }
+    ],
+    "pages": 15,
+    "html": true
+  },
+  {
     "id": "25582715",
     "date": "2026-12-24",
     "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",

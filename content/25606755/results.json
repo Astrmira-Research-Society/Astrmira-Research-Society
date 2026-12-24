@@ -1,0 +1,142 @@
+[
+  {
+    "id": "playback-equivalent-exports",
+    "title": "A controlled test of playback equivalence",
+    "statement": "An early export splits each hold in the first half into two identical records of half the duration. A late export does the same in the last half. Both preserve the decoded display at every instant and match in record count, duration and sampling budget. On the 152 Rapidata clips, all 152 VideoReward input tensors change between exports.",
+    "page": 3,
+    "source": "§§2.1–2.3, Table 1"
+  },
+  {
+    "id": "motion-quality-reversals",
+    "title": "Eight motion choices reverse at a fixed picture budget",
+    "statement": "With ten pictures per clip and VideoReward checkpoint 11352 in FP32, the preferred clip changes on 8 of 76 prompt-matched pairs for motion quality. Five switches favor Wan 2.1 and three favor Veo 2. At least one of the four outputs switches on 21 prompts. The paired prompt bootstrap interval for the motion switch rate is 3.95% to 18.42%.",
+    "page": 4,
+    "source": "§3, Table 2 and Figure 2"
+  },
+  {
+    "id": "agreement-cancellation",
+    "title": "Four gains and four losses leave agreement unchanged",
+    "statement": "Against the second panel’s coherence majorities, four switches gain a match and four lose one. Motion agreement stays at 35.5 out of 76 with a half point for a human tie. Against the first panel the same decisions reduce agreement from 38 to 36 points.",
+    "page": 4,
+    "source": "§3.1"
+  },
+  {
+    "id": "vote-weighted-changes",
+    "title": "Vote margins change the cost of a reversal",
+    "statement": "Drawing one vote per prompt from panel 2 gives a mean absolute change in expected agreement of 2.45 percentage points and a signed change of −1.06 points. With a majority of three votes drawn without replacement these become 3.66 and −1.49 points.",
+    "page": 5,
+    "source": "§3.1, Figure 2"
+  },
+  {
+    "id": "matching-contingency-tables",
+    "title": "Identical contingency tables conceal different winners",
+    "statement": "Native and early exports give identical motion-quality winner counts in every panel 2 majority stratum, including ties, while six individual choices change. Native and late exports likewise conceal eight text-alignment reversals against panel 1.",
+    "page": 6,
+    "source": "§3.2, Table 3"
+  },
+  {
+    "id": "native-margin-filter",
+    "title": "Native score gaps miss unstable choices",
+    "statement": "Across the three measured layouts, 66 of 76 prompts keep the same motion-quality winner. Retaining the 66 largest absolute native margins still admits five unstable prompts. The same filter for the overall score retains five unstable prompts among 65.",
+    "page": 6,
+    "source": "§3.3"
+  },
+  {
+    "id": "single-split-recovery",
+    "title": "Exactly what survives one extra record",
+    "statement": "For a uniform nearest-index sampler with even budget 4 ≤ m ≤ n on n equal holds, a target can be recovered on every input after any one split exactly when it depends only on source pictures common to all observations and the native sample. For n ≥ 2(m − 1), only the endpoints remain, even if the correction has the entire timing table.",
+    "page": 6,
+    "source": "Theorem 1, Figure 3"
+  },
+  {
+    "id": "sharp-approximation",
+    "title": "The sharp cost of approximate recovery",
+    "statement": "For a bounded scalar target the best worst-case error is half the largest target range among inputs indistinguishable after the same split. In the sparse regime, error at most ε limits variation at fixed endpoints to 4ε. A two-bit construction attains the factor four.",
+    "page": 7,
+    "source": "§4.1, equation (2)"
+  },
+  {
+    "id": "timing-before-reads",
+    "title": "A sharp read budget for restoring native samples",
+    "statement": "Given a reference grid, querying the midpoints of the chosen cells restores the native tuple in m record reads. If positions must be fixed before timing is known, each native interior index i requires all positions i through i + k for k extra records, along with the two file endpoints. For one split in the sparse regime this costs 2m − 2 reads, or 18 instead of 10 in the ten-picture example.",
+    "page": 8,
+    "source": "§4.2, equations (3)–(4)"
+  },
+  {
+    "id": "primitive-grid",
+    "title": "Recovering a reference grid from genuine picture changes",
+    "statement": "In integer ticks, compatible uniform grid sizes are multiples of the duration divided by the greatest common divisor of that duration and the genuine change times. Choosing the smallest compatible grid of at least m cells restores every native sample on all 152 primary sources. A nine-cell example shows why a display with several possible histories need not determine the old tuple.",
+    "page": 8,
+    "source": "§4.3"
+  },
+  {
+    "id": "physical-time-rule",
+    "title": "A playback-invariant sampler without grid inference",
+    "statement": "Equally spaced physical queries with opposite one-sided conventions in the two halves commute with time reversal and ignore redundant subdivisions. This rule preserves all primary tuples, yet changes 14 of 32 VideoGen-RewardBench inputs and reverses 3 motion, 4 text and 2 visual comparisons out of 112 each. All 112 overall directions persist.",
+    "page": 8,
+    "source": "§§4.4 and 5.1"
+  },
+  {
+    "id": "rankings-at-48-hz",
+    "title": "Two invariant clocks give different generator rankings",
+    "statement": "On four prompts with eight generators each, native-compatible and common 48 Hz rendering reverse 12 of 112 within-prompt DOVER technical comparisons and 4 of 28 generator mean comparisons at seed 240. The top mean generator stays fixed for each of the seven outputs tested. VideoReward has no mean-order switches on this panel.",
+    "page": 9,
+    "source": "§5.1, Table 4"
+  },
+  {
+    "id": "mean-reversal",
+    "title": "A mean reverses with every prompt winner fixed",
+    "statement": "CogVideoX beats OpenSora 1.2 on the same two prompts under both clocks and loses the other two under both. Their mean DOVER technical margin changes from +0.004101 to −0.001063. The reversal persists in three of four leave-one-prompt-out comparisons.",
+    "page": 10,
+    "source": "§5.1, Figure 4"
+  },
+  {
+    "id": "second-video-panel",
+    "title": "A separate 20-clip test on AIGVE-Bench",
+    "statement": "Across four prompts and five generators, common 240 Hz rendering reverses 9 of 40 technical comparisons and one generator mean order relative to native. Two fused comparisons reverse while all fused prompt winners and mean orders stay fixed. Primitive-grid sampling reproduces all 20 native scores.",
+    "page": 10,
+    "source": "§5.2, Table 5"
+  },
+  {
+    "id": "event-coverage",
+    "title": "Seeing more distinct pictures can mean missing more short events",
+    "statement": "For the DOVER technical schedules on 32 clips, the mean fraction of distinct native holds sampled rises from 57.78% to 78.75% at 48 Hz. The calculated probability of sampling a 125 ms event with uniformly placed start falls from 99.74% to 83.34%. This measures the opportunity to observe the event.",
+    "page": 11,
+    "source": "§5.3"
+  },
+  {
+    "id": "speed-control",
+    "title": "Separating access to motion evidence from a correct answer",
+    "statement": "Swapping hold durations reverses the speed ratio of two colored squares while keeping the picture sequence fixed. Four equally spaced record indices produce identical inputs and four ties. Four timed probes expose displacements of 96 and 48 pixels, yet the text-alignment head answers only two of four queries correctly in each tested precision.",
+    "page": 11,
+    "source": "§6, Table 6"
+  },
+  {
+    "id": "uniform-repetition",
+    "title": "Why uniform duplication can miss the effect entirely",
+    "statement": "An exact residue test identifies all schedules obtained by uniformly repeating each source record an integer number of times. For ten samples from either 120 or 81 native records, every such repetition leaves the selected pictures unchanged under exact index arithmetic.",
+    "page": 12,
+    "source": "Appendix A, equation (5)"
+  },
+  {
+    "id": "decision-matrices",
+    "title": "Counting 2,700 decision matrices behind one report",
+    "statement": "Allowing one of the three measured layouts per prompt, shared across both candidates and all outputs, gives 2,700 distinct decision matrices with the native joint counts for both human panels. One changes 24 of 304 decisions on 19 prompts. Requiring every changed margin to exceed 0.05 in absolute value at both ends leaves six matrices.",
+    "page": 13,
+    "source": "Appendix B, Table 7"
+  },
+  {
+    "id": "minimal-prompt-audit",
+    "title": "Eight prompt checks are necessary and sufficient",
+    "statement": "Given the native report and the measured menu of alternatives, checking all four outputs for prompts 0, 3, 4, 6, 9, 21, 31 and 38 certifies the entire native matrix if all match. Eight disjoint sets of changes prove that fewer checks cannot certify it, even adaptively.",
+    "page": 13,
+    "source": "Appendix B"
+  },
+  {
+    "id": "decoder-controls",
+    "title": "Physical exports and numerical controls",
+    "statement": "The authors checked 24 lossless files against virtual subdivisions. On 18 control forwards using a complete attention mask, all 36 pair directions across layouts and outputs were preserved. Excluding the source pair with a random-seek discrepancy leaves 8 motion reversals among 75 prompts.",
+    "page": 14,
+    "source": "Appendix C"
+  }
+]
