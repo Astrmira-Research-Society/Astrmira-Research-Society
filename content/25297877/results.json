@@ -85,14 +85,14 @@
     "id": "an-alphabet-on-the-eisenstein-conic",
     "title": "A six-letter seed on the Eisenstein conic",
     "statement": "In the large-height Eisenstein case a reduction to (1,3,−2,−2) allows a six-letter seed at modulus 29 to lift above the target exponent 0.50010001. The unit quadratic classification identifies the conic through the relation xy + xz + yz = 0.",
-    "page": 68,
+    "page": 69,
     "source": "§§13 and 16"
   },
   {
     "id": "variable-length-words-in-characteristic-seven",
     "title": "Variable-length words in characteristic seven",
     "statement": "In F₇ⁿ there are sets of size Ω(λⁿ/(1+n)^(3/2)) on which x + y + z = 3w forces full equality. Here 22λ^(−3) + 30λ^(−4) = 1, with log₇ λ ≈ 0.5909767. The construction mixes letters of lengths three and four.",
-    "page": 73,
+    "page": 74,
     "source": "§18",
     "group": "One common interval"
   },
@@ -100,7 +100,7 @@
     "id": "projection-when-coefficients-dwarf-the-interval",
     "title": "Projection when coefficients dwarf the interval",
     "statement": "For H ≥ 2^(10^26) and N ≥ 2^(10^6), projection to smaller relations gives r(N) ≥ N^0.59 regardless of the relative sizes of H and N. Combined with the two lower-height bounds, this removes the coefficient dependence of the threshold.",
-    "page": 75,
+    "page": 76,
     "source": "§19, equation (1)"
   }
 ]

@@ -59,7 +59,8 @@
     "physics": "İstatistiksel fizik",
     "maths": "Matematik",
     "cs": "Bilgisayar bilimi",
-    "astro": "Astrofizik"
+    "astro": "Astrofizik",
+    "particle": "Parçacık fiziği"
   },
   "book": {
     "open": "Aç",

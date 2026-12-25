@@ -59,7 +59,8 @@
     "physics": "Fisika statistik",
     "maths": "Matematika",
     "cs": "Ilmu komputer",
-    "astro": "Astrofisika"
+    "astro": "Astrofisika",
+    "particle": "Fisika partikel"
   },
   "book": {
     "open": "Buka",

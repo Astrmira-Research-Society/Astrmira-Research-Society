@@ -491,6 +491,10 @@
     {
       "page": 84,
       "text": "X. Cao and W. Xiao. A uniform gain over the square-root bound for invariant equations ax+by=cz+dw. Version 1. doi:10.5281/zenodo.25297877."
+    },
+    {
+      "page": 84,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for A Coefficient-Uniform Power Gain for Four-Term Invariant Equations. Finite coefficient ranges, prime-order constructions and projection estimates. The numbered notes follow the dependency index of the archive. Zenodo, 10.5281/zenodo.25582740."
     }
   ],
   "25297734": [
@@ -2861,20 +2865,20 @@
   ],
   "25095290": [
     {
-      "page": 23,
-      "text": "Mahmoud Abo Khamis, Ryan R. Curtin, Benjamin Moseley, Hung Q. Ngo, XuanLong Nguyen, Dan Olteanu, and Maximilian Schleich. On functional aggregate queries with additive in- equalities. In Proceedings of the ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS 2019), pages 414–431, 2019. Lemma 3.1 separable additive inequality aggregation; author PDF."
+      "page": 22,
+      "text": "Mahmoud Abo Khamis, Ryan R. Curtin, Benjamin Moseley, Hung Q. Ngo, XuanLong Nguyen, Dan Olteanu, and Maximilian Schleich. On functional aggregate queries with additive inequalities. In Proceedings of the ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems (PODS 2019), pages 414–431, 2019. Lemma 3.1 separable additive inequality aggregation; author PDF."
+    },
+    {
+      "page": 22,
+      "text": "Hassene Aissi, Cristina Bazgan, and Daniel Vanderpooten. Min-max and min-max regret versions of combinatorial optimization problems: A survey. European Journal of Operational Research, 197 (2): 427–438, 2009. doi:10.1016/j.ejor.2008.09.012."
     },
     {
       "page": 23,
-      "text": "Hassene Aissi, Cristina Bazgan, and Daniel Vanderpooten. Min-max and min-max regret versions of combinatorial optimization problems: A survey. European Journal of Operational Research, 197(2):427–438, 2009. doi:10.1016/j.ejor.2008.09.012."
+      "text": "Andreas Björklund, Thore Husfeldt, and Mikko Koivisto. Set partitioning via inclusion–exclusion. SIAM Journal on Computing, 39 (2): 546–563, 2009. doi:10.1137/070683933."
     },
     {
       "page": 23,
-      "text": "Andreas Björklund, Thore Husfeldt, and Mikko Koivisto. Set partitioning via inclusion–exclusion. SIAM Journal on Computing, 39(2):546–563, 2009. doi:10.1137/070683933."
-    },
-    {
-      "page": 23,
-      "text": "Craig Boutilier, Relu Patrascu, Pascal Poupart, and Dale Schuurmans. Constraint-based optimization and utility elicitation using the minimax decision criterion. Artificial Intelligence, 170(8–9):686–713, 2006. doi:10.1016/j.artint.2006.02.003."
+      "text": "Craig Boutilier, Relu Patrascu, Pascal Poupart, and Dale Schuurmans. Constraint-based optimization and utility elicitation using the minimax decision criterion. Artificial Intelligence, 170 (8–9): 686–713, 2006. doi:10.1016/j.artint.2006.02.003."
     },
     {
       "page": 23,
@@ -2882,59 +2886,59 @@
     },
     {
       "page": 23,
-      "text": "Apisada Chulakadabba et al. Methane point source quantification using MethaneAIR: a new airborne imaging spectrometer. Atmospheric Measurement Techniques, 16:5771–5785, 2023. AMT 16 (2023)."
+      "text": "Apisada Chulakadabba et al. Methane point source quantification using MethaneAIR: a new airborne imaging spectrometer. Atmospheric Measurement Techniques, 16: 5771–5785, 2023. AMT 16 (2023)."
     },
     {
-      "page": 24,
+      "page": 23,
       "text": "Clawpack Developers. clawpack/amrclaw: Two-dimensional flag regions and adaptive mesh refinement, 2026. Pinned commit bef0eab4, GitHub repository."
     },
     {
-      "page": 24,
-      "text": "Jan Dhaene, Michel Denuit, Marc J. Goovaerts, Rob Kaas, and David Vyncke. The concept of comonotonicity in actuarial science and finance: Theory. Insurance: Mathematics and Economics, 31(1):3–33, 2002. doi:10.1016/S0167-6687(02)00134-8."
+      "page": 23,
+      "text": "Jan Dhaene, Michel Denuit, Marc J. Goovaerts, Rob Kaas, and David Vyncke. The concept of comonotonicity in actuarial science and finance: Theory. Insurance: Mathematics and Economics, 31 (1): 3–33, 2002. doi:10.1016/S0167-6687(02)00134-8."
     },
     {
-      "page": 24,
+      "page": 23,
       "text": "Bruno Escoffier, Jérôme Monnot, and Olivier Spanjaard. Some tractable instances of interval data minmax regret problems: bounded distance from triviality. Technical Report Cahiers du LAMSADE 265, LAMSADE, Université Paris-Dauphine, 2007."
     },
     {
-      "page": 24,
-      "text": "Michael R. Garey, David S. Johnson, and Larry Stockmeyer. Some simplified NP-complete graph problems. Theoretical Computer Science, 1(3):237–267, 1976. doi:10.1016/0304- 3975(76)90059-1."
+      "page": 23,
+      "text": "Michael R. Garey, David S. Johnson, and Larry Stockmeyer. Some simplified NP-complete graph problems. Theoretical Computer Science, 1 (3): 237–267, 1976. doi:10.1016/0304-3975(76)90059-1."
     },
     {
-      "page": 24,
-      "text": "Hugo Gilbert and Olivier Spanjaard. A double oracle approach to minmax regret optimization problems with interval data. European Journal of Operational Research, 262(3):929–943, 2017. doi:10.1016/j.ejor.2017.04.058."
+      "page": 23,
+      "text": "Hugo Gilbert and Olivier Spanjaard. A double oracle approach to minmax regret optimization problems with interval data. European Journal of Operational Research, 262 (3): 929–943, 2017. doi:10.1016/j.ejor.2017.04.058."
     },
     {
-      "page": 24,
-      "text": "Luis Guanter et al. Detection and quantification of methane plumes with the MethaneAIR airborne spectrometer. Atmospheric Measurement Techniques, 18:3857–3872, 2025. AMT 18 (2025)."
+      "page": 23,
+      "text": "Luis Guanter et al. Detection and quantification of methane plumes with the MethaneAIR airborne spectrometer. Atmospheric Measurement Techniques, 18: 3857–3872, 2025. AMT 18 (2025)."
     },
     {
-      "page": 24,
-      "text": "Erik F. M. Koene, Dominik Brunner, and Gerrit Kuhlmann. On the theory of the divergence method for quantifying source emissions from satellite observations. Journal of Geophysical Research: Atmospheres, 129:e2023JD039904, 2024. doi:10.1029/2023JD039904."
+      "page": 23,
+      "text": "Erik F. M. Koene, Dominik Brunner, and Gerrit Kuhlmann. On the theory of the divergence method for quantifying source emissions from satellite observations. Journal of Geophysical Research: Atmospheres, 129: e2023JD039904, 2024. doi:10.1029/2023JD039904."
     },
     {
-      "page": 24,
+      "page": 23,
       "text": "Clayton Roberts et al. Avoiding methane emission rate underestimates when using the divergence method, 2023. arXiv:2304.10303v3."
     },
     {
-      "page": 24,
-      "text": "Tadao Takaoka. Efficient algorithms for the maximum subarray problem by distance matrix multiplication. Electronic Notes in Theoretical Computer Science, 61:191–200, 2002. doi:10.1016/S1571-0661(04)00313-5."
+      "page": 23,
+      "text": "Tadao Takaoka. Efficient algorithms for the maximum subarray problem by distance matrix multiplication. Electronic Notes in Theoretical Computer Science, 61: 191–200, 2002. doi:10.1016/S1571-0661(04)00313-5."
     },
     {
-      "page": 24,
-      "text": "Hisao Tamaki and Takeshi Tokuyama. Algorithms for the maximum subarray problem based on matrix multiplication. Interdisciplinary Information Sciences, 6(2):99–104, 2000. doi:10.4036/iis.2000.99. Preliminary version in Proc. SODA 1998."
+      "page": 23,
+      "text": "Hisao Tamaki and Takeshi Tokuyama. Algorithms for the maximum subarray problem based on matrix multiplication. Interdisciplinary Information Sciences, 6 (2): 99–104, 2000. doi:10.4036/iis.2000.99. Preliminary version in Proc. SODA 1998."
     },
     {
-      "page": 24,
+      "page": 23,
       "text": "Jonas Wagner. jwagner/smartcrop.js: Content-aware image cropping (smartcrop@2.0.5), 2024. Pinned commit 0e207ed9, GitHub repository."
     },
     {
-      "page": 24,
-      "text": "Robert Warren et al. Sectoral contributions of high-emitting methane point sources from major US onshore oil and gas producing basins using airborne measurements from MethaneAIR. Atmospheric Chemistry and Physics, 25:10661–10675, 2025. ACP 25 (2025)."
+      "page": 23,
+      "text": "Robert Warren et al. Sectoral contributions of high-emitting methane point sources from major US onshore oil and gas producing basins using airborne measurements from MethaneAIR. Atmospheric Chemistry and Physics, 25: 10661–10675, 2025. ACP 25 (2025)."
     },
     {
-      "page": 24,
-      "text": "David Zuckerman. Linear degree extractors and the inapproximability of max clique and chromatic number. Theory of Computing, 3:103–128, 2007. doi:10.4086/toc.2007.v003a006."
+      "page": 23,
+      "text": "David Zuckerman. Linear degree extractors and the inapproximability of max clique and chromatic number. Theory of Computing, 3: 103–128, 2007. doi:10.4086/toc.2007.v003a006."
     }
   ],
   "25095540": [
@@ -5561,31 +5565,43 @@
   ],
   "25458535": [
     {
-      "page": 13,
+      "page": 17,
+      "text": "X. Cao and W. Xiao. Three-point connectivity and rare partitions in percolation and FK–Ising, version 2 (2026). doi:10.5281/zenodo.25609714."
+    },
+    {
+      "page": 17,
+      "text": "X. Li, W. Mei and A. Xia. Scaling relations for the three-dimensional Ising model. arXiv:2612.27027v2."
+    },
+    {
+      "page": 18,
+      "text": "I. D’Ambrosio. The sharp separator constant in Simon’s inequality for the Potts and random-cluster models is q^{k-1}/k for every real q>2. Hexagon 2612.05140v1 (2026)."
+    },
+    {
+      "page": 18,
       "text": "X. Cao and W. Xiao. How large can three-point connectivity be in FK-Ising? Version 1 (2026). doi:10.5281/zenodo.25458535."
     },
     {
-      "page": 13,
+      "page": 18,
       "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "N. Gladkov and A. Zimin. Bond percolation does not simulate site percolation. arXiv:2404.08873."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "N. Gladkov. Percolation inequalities and decision trees. arXiv:2408.08457."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. J. Math. Phys. 11 (1970), 790–795. doi:10.1063/1.1665211."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "T. E. Harris. A lower bound for the critical probability in a certain percolation process. Proc. Cambridge Philos. Soc. 56 (1960), 13–20."
     },
     {
-      "page": 14,
+      "page": 18,
       "text": "C. M. Fortuin, P. W. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Comm. Math. Phys. 22 (1971), 89–103."
     }
   ],
@@ -6761,6 +6777,10 @@
     {
       "page": 67,
       "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate. Version 1 (2026). doi:10.5281/zenodo.25582715."
+    },
+    {
+      "page": 67,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for Extremal Eulerian Orientations and the Error in Pauling’s Estimate. Tournament enumeration, the cycle comparison, spanning-tree entropy and the degree-gap estimate. The numbered notes are in the archive for Parts I–IV. Zenodo, 10.5281/zenodo.25609715."
     }
   ],
   "25582737": [
@@ -6791,6 +6811,10 @@
     {
       "page": 40,
       "text": "X. Cao and W. Xiao. A local variational principle for attractive systems. doi:10.5281/zenodo.25332597."
+    },
+    {
+      "page": 40,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models. Colouring and the response of the giant cluster. Zenodo, 10.5281/zenodo.25582737."
     }
   ],
   "25582772": [
@@ -6809,6 +6833,10 @@
     {
       "page": 34,
       "text": "A. W. Marcus, D. A. Spielman and N. Srivastava. Finite free convolutions of polynomials."
+    },
+    {
+      "page": 34,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs. Finite counterexamples, moment estimates, Airy asymptotics and ordered roots. Zenodo, 10.5281/zenodo.25582772."
     }
   ],
   "25582781": [
@@ -6831,6 +6859,10 @@
     {
       "page": 30,
       "text": "M. Fathi, N. Gozlan and M. Prodhomme. A proof of the Caffarelli contraction theorem via entropic regularization. arXiv:1904.06053."
+    },
+    {
+      "page": 30,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for Which Spectral Perturbations Change Gaussian Persistence?. Barrier energy, asymmetric confinement, variance flow and slowly varying levels. Zenodo, 10.5281/zenodo.25582781."
     }
   ],
   "25582786": [
@@ -6849,6 +6881,10 @@
     {
       "page": 10,
       "text": "I. Di Terlizzi, M. Baiesi and F. Ritort. Variance sum rule, proofs and solvable models. arXiv:2403.10442."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for When Does a Gaussian Spectral Estimate Bound Dissipation?. Readout, discrete sampling, weak driving and radial moment bounds. Zenodo, 10.5281/zenodo.25582786."
     }
   ],
   "25582794": [
@@ -6867,6 +6903,10 @@
     {
       "page": 10,
       "text": "K. Fathi. How many strings share a substring record? The sharp power bound and independent reversals. Theorem 13.5, Lemmas 13.6–13.7 and Section 17. doi:10.5281/zenodo.25112025."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for When Do Substring Compositions Count Ribbon Schur Functions?. Primitive constructions, canonical parsing, alphabet transfer and the power-of-four classification. Zenodo, 10.5281/zenodo.25582794."
     }
   ],
   "25582799": [
@@ -6881,6 +6921,10 @@
     {
       "page": 10,
       "text": "P. Ivanisvili and T. Tkocz. Comparison of moments of Rademacher chaoses. arXiv:1807.04358."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Supplementary arguments for Nine Signs and the Lower Tail of Quadratic Rademacher Forms. The seven-sign reduction, the entropy estimate and the spectral phase bound. Zenodo, 10.5281/zenodo.25582799."
     }
   ],
   "25606755": [
@@ -7036,6 +7080,10 @@
     },
     {
       "page": 12,
+      "text": "A. Deger, F. Brange and C. Flindt. Lee–Yang theory, high cumulants, and large-deviation statistics of the magnetization in the Ising model. arXiv:2006.15125."
+    },
+    {
+      "page": 12,
       "text": "B. D. McKay. On the spectral characterisation of trees. Ars Combinatoria 3 (1977), 219–232. Figure 1."
     },
     {
@@ -7055,6 +7103,10 @@
     {
       "page": 7,
       "text": "M. Bashari, M. Sesia and Y. Romano. Robust conformal outlier detection under contaminated reference data. ICML 2025. PMLR 267."
+    },
+    {
+      "page": 7,
+      "text": "S. Bates, E. Candès, L. Lei, Y. Romano and M. Sesia. Testing for outliers with conformal p-values. arXiv:2104.08279."
     },
     {
       "page": 7,
@@ -7083,7 +7135,7 @@
       "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
     },
     {
-      "page": 62,
+      "page": 61,
       "text": "R. B. Griffiths. Correlations in Ising ferromagnets. I. J. Math. Phys. 8 (1967), 478–483."
     },
     {
@@ -7193,6 +7245,164 @@
     {
       "page": 11,
       "text": "Yee, S. W., Winn, J. N., Knutson, H. A., et al. 2020, ApJL, 888, L5. doi:10.3847/2041-8213/ab5c16"
+    }
+  ],
+  "25628962": [
+    {
+      "page": 21,
+      "text": "A. Schrijver. Bounds on the number of Eulerian orientations. Combinatorica 3 (1983), 375–380."
+    },
+    {
+      "page": 21,
+      "text": "S. Srimani, J. Verstraëte and J. Yang. Counting Eulerian orientations in regular graphs. arXiv:2611.29726."
+    },
+    {
+      "page": 21,
+      "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Cumulant expansion for counting Eulerian orientations. arXiv:2309.15473."
+    },
+    {
+      "page": 21,
+      "text": "M. Hasheminezhad, M. Isaev, B. D. McKay and R.-R. Zhang. On Pauling’s residual entropy estimate for regular graphs with growing degree. arXiv:2509.20671."
+    },
+    {
+      "page": 21,
+      "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate, version 2. doi:10.5281/zenodo.25609715."
+    }
+  ],
+  "25629005": [
+    {
+      "page": 7,
+      "text": "M. Calef. Riesz s-equilibrium measures on d-dimensional fractal sets as s approaches d. J. Math. Anal. Appl. 371 (2010). arXiv:0905.2197."
+    },
+    {
+      "page": 7,
+      "text": "M. T. Calef and D. P. Hardin. Riesz s-equilibrium measures on d-rectifiable sets as s approaches d. Potential Anal. 30 (2009), 385–401."
+    },
+    {
+      "page": 7,
+      "text": "Q. Fan and R. S. Laugesen. Hausdorff measure and decay rate of Riesz capacity. J. Math. Anal. Appl. 550 (2025), 129625. arXiv:2409.03070."
+    },
+    {
+      "page": 7,
+      "text": "J. E. Hutchinson. Fractals and self-similarity. Indiana Univ. Math. J. 30 (1981), 713–747."
+    },
+    {
+      "page": 7,
+      "text": "M. Zähle. The average density of self-conformal measures. J. London Math. Soc. (2) 63 (2001), 721–734."
+    }
+  ],
+  "25629011": [
+    {
+      "page": 4,
+      "text": "M. Aizenman and R. Fernández. On the critical behavior of the magnetization in high-dimensional Ising models. J. Stat. Phys. 44 (1986), 393–454."
+    },
+    {
+      "page": 4,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423, v2."
+    },
+    {
+      "page": 4,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 4,
+      "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
+    },
+    {
+      "page": 4,
+      "text": "R. B. Griffiths, C. A. Hurst and S. Sherman. Concavity of magnetization of an Ising ferromagnet in a positive external field. J. Math. Phys. 11 (1970), 790–795."
+    },
+    {
+      "page": 4,
+      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    }
+  ],
+  "25629015": [
+    {
+      "page": 5,
+      "text": "DESI Collaboration. Data Release 1 of the Dark Energy Spectroscopic Instrument. arXiv:2503.14745."
+    },
+    {
+      "page": 5,
+      "text": "J. Guy et al. The spectroscopic data processing pipeline for the Dark Energy Spectroscopic Instrument. arXiv:2209.14482."
+    },
+    {
+      "page": 5,
+      "text": "T.-W. Lan et al. (2023). The DESI survey validation, visual inspection of bright galaxies, luminous red galaxies and emission-line galaxies."
+    },
+    {
+      "page": 5,
+      "text": "DESI Collaboration. Specter, release 0.10.1."
+    },
+    {
+      "page": 5,
+      "text": "DESI Collaboration. Redrock spectral templates."
+    },
+    {
+      "page": 5,
+      "text": "Gaia Collaboration. Gaia Data Release 3, source catalogue."
+    },
+    {
+      "page": 5,
+      "text": "Legacy Surveys. DR9 data products, Tractor and photometric redshift catalogues."
+    }
+  ],
+  "25629014": [
+    {
+      "page": 17,
+      "text": "T. Łuczak, Ł. Witkowski and M. Witkowski. Hamilton cycles in random lifts of graphs. Eur. J. Combin. 49 (2015), 105–116. arXiv:1306.2057."
+    },
+    {
+      "page": 17,
+      "text": "C. Greenhill, S. Janson and A. Ruciński. On the number of perfect matchings in random lifts. arXiv:0907.0958."
+    },
+    {
+      "page": 17,
+      "text": "I. D’Ambrosio. Random lifts of regular graphs are Hamiltonian. Hexagon 2612.04665v1 (2026)."
+    },
+    {
+      "page": 17,
+      "text": "I. D’Ambrosio. Hamiltonicity of random lifts has no zero–one law. Hexagon 2612.04868v1 (2026)."
+    }
+  ],
+  "25629010": [
+    {
+      "page": 6,
+      "text": "J. Wang et al. LOVE: Benchmarking and evaluating text-to-video generation and video-to-text interpretation. ICML, PMLR 306 (2026)."
+    },
+    {
+      "page": 6,
+      "text": "adamcnoonan. LOVE reproduction on AIGVE-60K, numerical release. Implementation and split documentation."
+    },
+    {
+      "page": 6,
+      "text": "J. Z. Wu et al. Towards a better metric for text-to-video generation. arXiv:2401.07781."
+    },
+    {
+      "page": 6,
+      "text": "linzhiqiu et al. T2V Metrics, archived TVGE evaluation tables."
+    },
+    {
+      "page": 6,
+      "text": "X. Cao and W. Xiao. Same playback, different choices. doi:10.5281/zenodo.25606755 (2026)."
+    }
+  ],
+  "25629007": [
+    {
+      "page": 16,
+      "text": "C. M. Marshall, K. S. McFarland and C. Wilkinson. Neutrino-electron elastic scattering for flux determination at the DUNE oscillation experiment. arXiv:1910.10996."
+    },
+    {
+      "page": 16,
+      "text": "DUNE Collaboration. Experiment simulation configurations approximating DUNE TDR. arXiv:2103.04797v2, including the ancillary data."
+    },
+    {
+      "page": 16,
+      "text": "DUNE Collaboration. MaCh3 DUNE, TDR covariance inputs, revision 1185dab8."
+    },
+    {
+      "page": 16,
+      "text": "R. Wang and Z. Zhang. Simultaneous optimal transport. arXiv:2201.03483."
     }
   ]
 }

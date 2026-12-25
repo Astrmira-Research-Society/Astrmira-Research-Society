@@ -1,5 +1,1814 @@
 [
   {
+    "id": "25628962",
+    "date": "2026-12-25",
+    "original": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628962",
+    "family": "10.5281/zenodo.25628961",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628962",
+    "license": "cc-by-4.0",
+    "abstract": "Which connected Eulerian graphs come closest to the clique bound once equality is excluded? We give a computer-assisted proof of the degree-product bound proposed by Schrijver, together with a componentwise strengthening. Charge each vertex of a noncomplete component log(d+1)/d³ at its actual degree d. The two smallest ratios of logarithmic deficit to charge among connected noncomplete graphs are 0.302048… and 0.373391…. They occur only on two five-vertex graphs. Every other such graph has ratio at least 0.374. The argument combines a random ordering of the vertices with exact comparisons across small cuts. We present the reduction and the global summation here. The accompanying proof supplement contains the local inequalities, finite certificates and analytic estimates for unbounded degrees.",
+    "keywords": [
+      "Eulerian orientations",
+      "Schrijver conjecture",
+      "extremal graph theory",
+      "stability"
+    ],
+    "versions": [
+      {
+        "title": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
+        "doi": "10.5281/zenodo.25628962",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25628962"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "mixed-eulerian-checks.zip",
+        "url": "https://zenodo.org/records/25628962/files/mixed-eulerian-checks.zip"
+      },
+      {
+        "name": "mixed-eulerian-source.zip",
+        "url": "https://zenodo.org/records/25628962/files/mixed-eulerian-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25609715"
+      }
+    ],
+    "pages": 21,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25629005",
+    "date": "2026-12-25",
+    "original": "The finite part of Riesz energy on self-similar sets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25629005",
+    "family": "10.5281/zenodo.25629004",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629005",
+    "license": "cc-by-4.0",
+    "abstract": "As the exponent tends to the dimension of a strictly separated self-similar set, the natural measure and the equilibrium measure have the same leading energy. We prove the predicted capacity slope of Fan and Laugesen by comparing the masses of the first generation. We then compute the first term that distinguishes the two measures. The energy saved by optimization is an asymptotic variance on the coding space, divided by the mean cross energy. The renormalized minimum and the equilibrium functional on Lipschitz tests extend analytically through the critical exponent. On the middle-thirds Cantor set the saving is strictly positive. The equilibrium measures there approach normalized Hausdorff measure at linear Wasserstein speed while remaining singular to it.",
+    "keywords": [
+      "Riesz energy",
+      "self-similar sets",
+      "equilibrium measures",
+      "potential theory"
+    ],
+    "versions": [
+      {
+        "title": "The finite part of Riesz energy on self-similar sets",
+        "doi": "10.5281/zenodo.25629005",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629005"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "riesz-finite-part-source.zip",
+        "url": "https://zenodo.org/records/25629005/files/riesz-finite-part-source.zip"
+      },
+      {
+        "name": "riesz-finite-part-checks.zip",
+        "url": "https://zenodo.org/records/25629005/files/riesz-finite-part-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25629011",
+    "date": "2026-12-25",
+    "original": "The boundary mixing exponent of critical FK–Ising in dimensions four and higher",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25629011",
+    "family": "10.5281/zenodo.25629008",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629011",
+    "license": "cc-by-4.0",
+    "abstract": "Changing the boundary condition of a critical FK–Ising box from free to wired changes the open probability of every edge in its central half by order n⁻² in dimensions above four. In dimension four we obtain the lower bound c n⁻²(log n)⁻². In combination with the upper bound of van Engelenburg, Garban, Panis and Severo this determines the mixing exponent in every dimension d ≥ 4. We use a uniform magnetic field to increase the energy of a single bond and then remove the field throughout the box. A third cumulant inequality makes the cost small compared with the gain.",
+    "keywords": [
+      "FK–Ising model",
+      "boundary mixing",
+      "critical exponents",
+      "random-cluster model"
+    ],
+    "versions": [
+      {
+        "title": "The boundary mixing exponent of critical FK–Ising in dimensions four and higher",
+        "doi": "10.5281/zenodo.25629011",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629011"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-boundary-mixing-source.zip",
+        "url": "https://zenodo.org/records/25629011/files/fk-boundary-mixing-source.zip"
+      },
+      {
+        "name": "fk-boundary-mixing-checks.zip",
+        "url": "https://zenodo.org/records/25629011/files/fk-boundary-mixing-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 4,
+    "html": true
+  },
+  {
+    "id": "25629015",
+    "date": "2026-12-25",
+    "original": "When a detector track decides a galaxy redshift",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25629015",
+    "family": "10.5281/zenodo.25629013",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629015",
+    "license": "cc-by-4.0",
+    "abstract": "A high-confidence DESI DR1 galaxy at z = 0.705346 coincides with a Gaia point source moving at −8.18 ± 0.31 mas yr⁻¹ in right ascension. The apparent Hβ line falls on the continuation of a masked detector track. Using the archived point-spread function and a common spectral resolution, we find that removing weight from a narrow strip reduces its fitted flux from 31.60 to 4.53. Independently excluding the corresponding wavelength interval changes the preferred template family from galaxy to star. A second galaxy solution moves from 0.59684 to 0.13734, inside the central 68 per cent interval of an earlier photometric estimate. We report all seven catalogue coincidences found by the detector search, including a line that strengthens. The two tests probe how a local detector perturbation propagates to a global spectral decision.",
+    "keywords": [
+      "DESI",
+      "galaxy redshifts",
+      "spectroscopy",
+      "detector artifacts"
+    ],
+    "versions": [
+      {
+        "title": "When a detector track decides a galaxy redshift",
+        "doi": "10.5281/zenodo.25629015",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629015"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "detector-redshifts-source.zip",
+        "url": "https://zenodo.org/records/25629015/files/detector-redshifts-source.zip"
+      },
+      {
+        "name": "detector-redshifts-checks.zip",
+        "url": "https://zenodo.org/records/25629015/files/detector-redshifts-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/aca5fa"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25629014",
+    "date": "2026-12-25",
+    "original": "When are random lifts of a Hamiltonian graph Hamiltonian?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25629014",
+    "family": "10.5281/zenodo.25629012",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629014",
+    "license": "cc-by-4.0",
+    "abstract": "The coordinates of a fractional two-factor split the edges of a graph into those always used, those never used and those on which a choice remains. For a fixed Hamiltonian base we obtain a one-law precisely when three or more choice edges meet at a vertex. In particular minimum degree three suffices. When the choice edges form disjoint cycles, we distinguish decay to zero from probability bounded away from both zero and one, even without a Hamilton cycle in the base. A single cycle of choices can exhibit either behaviour. The distinction is whether its two alternating matchings can be oriented consistently with the forced paths.",
+    "keywords": [
+      "random lifts",
+      "Hamilton cycles",
+      "random graphs",
+      "fractional two-factors"
+    ],
+    "versions": [
+      {
+        "title": "When are random lifts of a Hamiltonian graph Hamiltonian?",
+        "doi": "10.5281/zenodo.25629014",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629014"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "hamiltonian-lifts-source.zip",
+        "url": "https://zenodo.org/records/25629014/files/hamiltonian-lifts-source.zip"
+      },
+      {
+        "name": "hamiltonian-lifts-checks.zip",
+        "url": "https://zenodo.org/records/25629014/files/hamiltonian-lifts-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 17,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25629010",
+    "date": "2026-12-25",
+    "original": "Which Video Would You Keep? Evaluating Scores at Selection Time",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25629010",
+    "family": "10.5281/zenodo.25629009",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629010",
+    "license": "cc-by-4.0",
+    "abstract": "Which score should choose one video from thirty? In a public reproduction of LOVE, combining a visual score with generator history improves both rank correlation and pairwise agreement over history alone. Yet history alone selects better videos from the full perceptual-quality panel. We derive an exact expected loss curve over uniformly sampled candidate sets and give a rank criterion for a single change of winner. The visual contribution helps at two through twelve candidates and hurts at thirteen through thirty. The reversal between small and large pools survives every single-generator deletion and refit. For text correspondence the same contribution helps at every size. A second benchmark shows how resolving score ties changes the preferred evaluator.",
+    "keywords": [
+      "video evaluation",
+      "reward models",
+      "candidate selection",
+      "rank correlation"
+    ],
+    "versions": [
+      {
+        "title": "Which Video Would You Keep? Evaluating Scores at Selection Time",
+        "doi": "10.5281/zenodo.25629010",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629010"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "video-selection-checks.zip",
+        "url": "https://zenodo.org/records/25629010/files/video-selection-checks.zip"
+      },
+      {
+        "name": "video-selection-source.zip",
+        "url": "https://zenodo.org/records/25629010/files/video-selection-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25606755"
+      }
+    ],
+    "pages": 6,
+    "html": true
+  },
+  {
+    "id": "25629007",
+    "date": "2026-12-25",
+    "original": "How Much Exposure Is One Bit of Recoil Angle Worth?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25629007",
+    "family": "10.5281/zenodo.25629006",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25629007",
+    "license": "cc-by-4.0",
+    "abstract": "An electron recoil can constrain a far-detector prediction even when only one angular comparison is retained. In a DUNE-based Poisson experiment we compare the worst-case root mean square error in predicting the flux shift of a fixed mass-ordering statistic. With eight recoil bands, beam mode and one threshold bit at nominal near exposure the error is at most 0.218 far counting standard deviations. With three times the near exposure and every recoil energy observed exactly, every estimator has error above 0.220 on some allowed hypothesis. The comparison uses leading-order kinematics and a deterministic joint flux ellipsoid. We also distinguish random blur from a systematic angular distortion. Four stable cuts across recoil energies can protect a prediction that sharing a response curve across beam modes alone leaves vulnerable.",
+    "keywords": [
+      "neutrino oscillations",
+      "electron recoil",
+      "DUNE",
+      "minimax estimation"
+    ],
+    "versions": [
+      {
+        "title": "How Much Exposure Is One Bit of Recoil Angle Worth?",
+        "doi": "10.5281/zenodo.25629007",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25629007"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "recoil-angle-source.zip",
+        "url": "https://zenodo.org/records/25629007/files/recoil-angle-source.zip"
+      },
+      {
+        "name": "recoil-angle-checks.zip",
+        "url": "https://zenodo.org/records/25629007/files/recoil-angle-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 16,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25458535",
+    "date": "2026-12-25",
+    "original": "Three-Point Connectivity in FK–Ising: From Vertices to Sets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628461",
+    "family": "10.5281/zenodo.25458534",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628461",
+    "license": "cc-by-4.0",
+    "abstract": "In free FK–Ising the probability that one cluster contains three marked vertices is at most √(8/π) times the square root of the product of the three pair probabilities. We show that the sharp constant survives when one vertex becomes an arbitrary set, whereas the sharp one-variable curve fails even for a separating set. Two near-critical Curie–Weiss slabs give separators with connection probability approaching π/2 times the product of the two hitting probabilities. For three arbitrary sets a stopped exploration gives an odds inequality and the squared constant 1 + 8/π, improving to 8/π in the rare limit. We also determine the full three-vertex surface at fixed pair data and derive quantitative rare-partition bounds in independent percolation and FK–Ising.",
+    "keywords": [
+      "percolation",
+      "FK-Ising model",
+      "three-point connectivity",
+      "correlation inequalities"
+    ],
+    "versions": [
+      {
+        "title": "Three-Point Connectivity in FK–Ising: From Vertices to Sets",
+        "doi": "10.5281/zenodo.25628461",
+        "date": "2026-12-25",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25628461"
+      },
+      {
+        "title": "Three-Point Connectivity and Rare Partitions in Percolation and FK–Ising",
+        "doi": "10.5281/zenodo.25609714",
+        "date": "2026-12-25",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25609714"
+      },
+      {
+        "title": "How large can three-point connectivity be in FK-Ising?",
+        "doi": "10.5281/zenodo.25458535",
+        "date": "2026-12-21",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25458535"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-three-point-v3-source.zip",
+        "url": "https://zenodo.org/records/25628461/files/fk-three-point-v3-source.zip"
+      },
+      {
+        "name": "fk-three-point-v3-checks.zip",
+        "url": "https://zenodo.org/records/25628461/files/fk-three-point-v3-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1063/1.1665211"
+      }
+    ],
+    "pages": 18,
+    "html": true
+  },
+  {
+    "id": "25582715",
+    "date": "2026-12-25",
+    "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628520",
+    "family": "10.5281/zenodo.25582714",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628520",
+    "license": "cc-by-4.0",
+    "abstract": "A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. For unequal even degrees we prove the exact degree-sequence bound whenever the minimum positive degree is sufficiently large, without bounding the ratio of largest to smallest degrees. We identify the closest connected noncliques in this range and give a correction supported on finitely many degrees for general graphs. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h+O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.",
+    "keywords": [
+      "Eulerian orientations",
+      "Schrijver conjecture",
+      "extremal graph theory",
+      "spanning trees",
+      "residual entropy"
+    ],
+    "versions": [
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25628520",
+        "date": "2026-12-25",
+        "version": "2.1",
+        "url": "https://zenodo.org/records/25628520"
+      },
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25609715",
+        "date": "2026-12-25",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25609715"
+      },
+      {
+        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
+        "doi": "10.5281/zenodo.25582715",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582715"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "eulerian-orientations-v2.1-checks.zip",
+        "url": "https://zenodo.org/records/25628520/files/eulerian-orientations-v2.1-checks.zip"
+      },
+      {
+        "name": "eulerian-orientations-v2.1-source.zip",
+        "url": "https://zenodo.org/records/25628520/files/eulerian-orientations-v2.1-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s10240-003-0016-0"
+      }
+    ],
+    "pages": 67,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25297877",
+    "date": "2026-12-25",
+    "original": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628519",
+    "family": "10.5281/zenodo.25297876",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628519",
+    "license": "cc-by-4.0",
+    "abstract": "Let a, b, c, d be positive integers with a + b = c + d and distinct unordered pairs on the two sides. For every N ≥ 2^(3 × 10^47) there is a subset of [1, N] of size at least N^0.5001 on which ax + by = cz + dw forces x = y = z = w. The same threshold works even if the coefficients are chosen after N. For fixed coefficients the lower limit of the exponent is at least 0.50010001. We recover missing digits by delayed decoding, encode residual divisibilities by a graph on four vertices and use a low-height projection when the coefficients dwarf the interval. Finite parts of the proof use exact computation.",
+    "keywords": [
+      "additive combinatorics",
+      "invariant equations",
+      "solution-free sets",
+      "combinatorial degenerations",
+      "lattice geometry",
+      "uniform estimates",
+      "square-root bound"
+    ],
+    "versions": [
+      {
+        "title": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
+        "doi": "10.5281/zenodo.25628519",
+        "date": "2026-12-25",
+        "version": "2.1",
+        "url": "https://zenodo.org/records/25628519"
+      },
+      {
+        "title": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
+        "doi": "10.5281/zenodo.25582740",
+        "date": "2026-12-24",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25582740"
+      },
+      {
+        "title": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
+        "doi": "10.5281/zenodo.25297877",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297877"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "invariant-four-square-root-v2.1-checks.zip",
+        "url": "https://zenodo.org/records/25628519/files/invariant-four-square-root-v2.1-checks.zip"
+      },
+      {
+        "name": "invariant-four-square-root-v2.1-source.zip",
+        "url": "https://zenodo.org/records/25628519/files/invariant-four-square-root-v2.1-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4064/aa-65-3-259-282"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ITCS.2022.48"
+      }
+    ],
+    "pages": 84,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582794",
+    "date": "2026-12-25",
+    "original": "When Do Substring Compositions Count Ribbon Schur Functions?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628553",
+    "family": "10.5281/zenodo.25582793",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628553",
+    "license": "cc-by-4.0",
+    "abstract": "Record the letter counts of every contiguous substring of a binary word of length B − 1, retaining multiplicities but forgetting positions. When is the number of possible records the number of distinct ribbon Schur functions of size B? We prove the list proposed by Labelle in response to Weiss. Equality holds precisely when B has at most two prime factors with multiplicity, is four times a prime, or is 16 or 18. The same lengths characterize generation by factor reversals over every finite alphabet. At four times an odd prime we classify all records with four readings, using the binary sequence lemmas of Fathi. At every strict length we exhibit an indecomposable obstruction.",
+    "keywords": [
+      "Substring compositions",
+      "Ribbon Schur functions",
+      "String reconstruction",
+      "Equicomposable strings",
+      "Tossprints",
+      "Combinatorics on words"
+    ],
+    "versions": [
+      {
+        "title": "When Do Substring Compositions Count Ribbon Schur Functions?",
+        "doi": "10.5281/zenodo.25628553",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628553"
+      },
+      {
+        "title": "When Do Substring Compositions Count Ribbon Schur Functions?",
+        "doi": "10.5281/zenodo.25582794",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582794"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ribbon-tossprints-source.zip",
+        "url": "https://zenodo.org/records/25628553/files/ribbon-tossprints-source.zip"
+      },
+      {
+        "name": "ribbon-tossprints-checks.zip",
+        "url": "https://zenodo.org/records/25628553/files/ribbon-tossprints-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1137/140962486"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25112025"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.aim.2005.05.014"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25582786",
+    "date": "2026-12-25",
+    "original": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628551",
+    "family": "10.5281/zenodo.25582785",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628551",
+    "license": "cc-by-4.0",
+    "abstract": "A Gaussian process fitted to the exact two-time covariance of a Langevin particle can dissipate arbitrarily more than the particle. Four fully observed Cartesian coordinates and constant isotropic noise suffice. In the other direction, an exactly Gaussian stationary density of the full state makes the spectral estimate a lower bound at every driving strength, even when the paths are non-Gaussian. Equality characterizes affine drift. We quantify the contribution of the nonlinear current and construct near-equilibrium particles for which two-sided relative entropy and Fisher information tend to zero while the relative error of the sampled estimate diverges.",
+    "keywords": [
+      "Stochastic thermodynamics",
+      "Entropy production",
+      "Langevin dynamics",
+      "Time reversal",
+      "Gaussian processes",
+      "Spectral estimation"
+    ],
+    "versions": [
+      {
+        "title": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
+        "doi": "10.5281/zenodo.25628551",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628551"
+      },
+      {
+        "title": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
+        "doi": "10.5281/zenodo.25582786",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582786"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "spectral-dissipation-source.zip",
+        "url": "https://zenodo.org/records/25628551/files/spectral-dissipation-source.zip"
+      },
+      {
+        "name": "spectral-dissipation-checks.zip",
+        "url": "https://zenodo.org/records/25628551/files/spectral-dissipation-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1038/s41467-020-20281-2"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25582781",
+    "date": "2026-12-25",
+    "original": "Which Spectral Perturbations Change Gaussian Persistence?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628552",
+    "family": "10.5281/zenodo.25582780",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628552",
+    "license": "cc-by-4.0",
+    "abstract": "Adding an independent stationary Gaussian field increases the cost of staying inside a symmetric band strictly if and only if the added spectrum has a nonzero absolutely continuous part. We prove the corresponding result for a half-line and for translated intervals at finite positive spectral density at zero, with zero density there for the increment. For a purely singular spectrum one sequence of minimum variances determines all subsequential rates above every positive level. At level zero even mixing permits any prescribed persistence exponent, or a prescribed compact interval of positive subsequential rates. The examples work for sequences and for continuous observation.",
+    "keywords": [
+      "Stationary Gaussian processes",
+      "Persistence exponents",
+      "Spectral measures",
+      "Small ball probabilities",
+      "Singular continuous spectra",
+      "Mixing"
+    ],
+    "versions": [
+      {
+        "title": "Which Spectral Perturbations Change Gaussian Persistence?",
+        "doi": "10.5281/zenodo.25628552",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628552"
+      },
+      {
+        "title": "Which Spectral Perturbations Change Gaussian Persistence?",
+        "doi": "10.5281/zenodo.25582781",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582781"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "gaussian-persistence-spectrum-source.zip",
+        "url": "https://zenodo.org/records/25628552/files/gaussian-persistence-spectrum-source.zip"
+      },
+      {
+        "name": "gaussian-persistence-spectrum-checks.zip",
+        "url": "https://zenodo.org/records/25628552/files/gaussian-persistence-spectrum-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/cpa.22255"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0022-1236(76)90004-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.spa.2017.09.008"
+      }
+    ],
+    "pages": 30,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582737",
+    "date": "2026-12-25",
+    "original": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628548",
+    "family": "10.5281/zenodo.25582736",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628548",
+    "license": "cc-by-4.0",
+    "abstract": "A ferromagnetic Potts model can undergo a first-order transition after it has already ordered. For three colours, two possible vertex weights suffice. We construct laws with any prescribed finite number of jumps and a single smooth decreasing density with infinitely many, accumulating at a continuous onset. These conclusions hold for both annealed and quenched pressure. Our route to the quenched problem starts with a Bethe variational principle on arbitrary locally tree-like sequences with uniformly integrable degrees. On Galton–Watson limits we derive a distributional formula and use it to locate the critical Pareto index. At that index the quenched magnetization exponent differs from its annealed counterpart for every integer q ≥ 5.",
+    "keywords": [
+      "Potts model",
+      "First-order phase transitions",
+      "Bethe variational principle",
+      "Locally tree-like graphs",
+      "Random-cluster model",
+      "Quenched pressure"
+    ],
+    "versions": [
+      {
+        "title": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
+        "doi": "10.5281/zenodo.25628548",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628548"
+      },
+      {
+        "title": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
+        "doi": "10.5281/zenodo.25582737",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582737"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "potts-equilibrium-checks.zip",
+        "url": "https://zenodo.org/records/25628548/files/potts-equilibrium-checks.zip"
+      },
+      {
+        "name": "potts-equilibrium-source.zip",
+        "url": "https://zenodo.org/records/25628548/files/potts-equilibrium-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25332597"
+      }
+    ],
+    "pages": 40,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25582799",
+    "date": "2026-12-25",
+    "original": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628549",
+    "family": "10.5281/zenodo.25582798",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628549",
+    "license": "cc-by-4.0",
+    "abstract": "For a centred quadratic form in independent fair signs, how small can the probability of a nonpositive value be? Eight signs force at least 3/16. Nine signs allow 47/256, already for a centred Gram matrix of rank four. The lower certificate at eight signs is an integer covering argument on the two parity classes of the antipodal cube. The upper example removes just one antipodal pair. Iterating this operation bounds the unrestricted constant by one minus the Kempner number. In the other direction each open sign of every nonconstant centred polynomial of degree at most two has probability greater than 3/40.",
+    "keywords": [
+      "Rademacher chaos",
+      "Quadratic forms",
+      "Anti-concentration",
+      "Tomaszewski conjecture",
+      "Kempner number",
+      "Moment inequalities"
+    ],
+    "versions": [
+      {
+        "title": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
+        "doi": "10.5281/zenodo.25628549",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628549"
+      },
+      {
+        "title": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
+        "doi": "10.5281/zenodo.25582799",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582799"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "quadratic-sign-tails-checks.zip",
+        "url": "https://zenodo.org/records/25628549/files/quadratic-sign-tails-checks.zip"
+      },
+      {
+        "name": "quadratic-sign-tails-source.zip",
+        "url": "https://zenodo.org/records/25628549/files/quadratic-sign-tails-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1002/rsa.70024"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25582772",
+    "date": "2026-12-25",
+    "original": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628550",
+    "family": "10.5281/zenodo.25582771",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628550",
+    "license": "cc-by-4.0",
+    "abstract": "Does the matching polynomial of a biregular incidence graph inherit the inner spectral gap of its universal cover? We give a negative answer even when the incidence matrix itself satisfies a strict left-sided Ramanujan bound. For any fixed unequal degrees at least three and any prescribed finite girth, every sufficiently large admissible order admits a connected simple example with a positive proportion of matching roots a fixed distance inside the gap. The smaller degree two is exceptional. For a uniform random lift of a fixed biregular base the first squared positive matching roots instead approach the edge from above, with an Airy displacement of order m^(−2/3). A two-column recursion gives a direct finite witness independent of the asymptotic argument.",
+    "keywords": [
+      "Ramanujan hypergraphs",
+      "Matching polynomials",
+      "Spectral graph theory",
+      "Biregular graphs",
+      "Random lifts",
+      "Airy asymptotics"
+    ],
+    "versions": [
+      {
+        "title": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
+        "doi": "10.5281/zenodo.25628550",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628550"
+      },
+      {
+        "title": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
+        "doi": "10.5281/zenodo.25582772",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25582772"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ramanujan-matching-gap-checks.zip",
+        "url": "https://zenodo.org/records/25628550/files/ramanujan-matching-gap-checks.zip"
+      },
+      {
+        "name": "ramanujan-matching-gap-source.zip",
+        "url": "https://zenodo.org/records/25628550/files/ramanujan-matching-gap-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 34,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25095290",
+    "date": "2026-12-25",
+    "original": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25628592",
+    "family": "10.5281/zenodo.25095289",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628592",
+    "license": "cc-by-4.0",
+    "abstract": "A rectangle on a grid collects the net outward flux across its boundary. If the same physical parameter affects many faces, how should one choose a rectangle before the parameter is known? Discrete divergence reduces the problem to cell balances. Fixed balances give zero minimax regret, as do nonnegative balances when the whole grid is admissible. A transient diffusion example on four cells already has positive regret. For k shared affine modes on a masked n × n grid we give exact algorithms taking O(n³ log(n+1)) time for one mode, O(n³ log²(n+1)) for two, and 2^{O(k²)} n³ log^{k+1}(n+1) for fixed k. We characterize when signed mode aggregation preserves every pairwise payoff. Finding a partition into three such blocks is strongly NP-complete. For approximate aggregation we give a one-sided additive bound and an algorithm to optimize its weights.",
+    "keywords": [
+      "minimax regret",
+      "conservation laws",
+      "coupled flux",
+      "robust optimization"
+    ],
+    "versions": [
+      {
+        "title": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
+        "doi": "10.5281/zenodo.25628592",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628592"
+      },
+      {
+        "title": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
+        "doi": "10.5281/zenodo.25095290",
+        "date": "2026-12-11",
+        "version": "1",
+        "url": "https://zenodo.org/records/25095290"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "shared-s3-arxiv-source.zip",
+        "url": "https://zenodo.org/records/25628592/files/shared-s3-arxiv-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "isderivedfrom",
+        "id": "10.5281/zenodo.24264760"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.ejor.2008.09.012"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/070683933"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.artint.2006.02.003"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0167-6687(02)00134-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(76)90059-1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.ejor.2017.04.058"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1029/2023JD039904"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S1571-0661(04)00313-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4036/iis.2000.99"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4086/toc.2007.v003a006"
+      }
+    ],
+    "pages": 23,
+    "html": true
+  },
+  {
+    "id": "25297734",
+    "date": "2026-12-25",
+    "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25628591",
+    "family": "10.5281/zenodo.25297733",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628591",
+    "license": "cc-by-4.0",
+    "abstract": "We prove that the Post correspondence problem is undecidable for three distinct pairs of nonempty binary words. Together with decidability for two pairs this determines the exact threshold. Undecidability already holds for the triples (U,0), (V,0), (U,W). To close a finite match we give a segment of the output two readings of equal extent. A simulated halt enables the second reading, which changes the phase of subsequent writes and allows the remaining length difference to be exhausted. We give an injective primitive-recursive reduction, formalized in Lean. The length of any match for a compiled instance bounds the fuel needed to evaluate the original program.",
+    "keywords": [
+      "Post correspondence problem",
+      "computability theory",
+      "undecidability",
+      "Lean theorem prover",
+      "formal verification"
+    ],
+    "versions": [
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25628591",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628591"
+      },
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25297734",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297734"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "finite-pcp-three-pairs-checks.zip",
+        "url": "https://zenodo.org/records/25628591/files/finite-pcp-three-pairs-checks.zip"
+      },
+      {
+        "name": "finite-pcp-three-pairs-source.zip",
+        "url": "https://zenodo.org/records/25628591/files/finite-pcp-three-pairs-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(89)90080-7"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25202792"
+      }
+    ],
+    "pages": 17,
+    "html": true
+  },
+  {
+    "id": "25609698",
+    "date": "2026-12-25",
+    "original": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628595",
+    "family": "10.5281/zenodo.25609697",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628595",
+    "license": "cc-by-4.0",
+    "abstract": "Two distinct smooth causal equations of state can agree exactly on both the radius and the dimensionless tidal deformability as functions of gravitational mass throughout an open interval of a stable stellar sequence. They share a known low-pressure segment and differ below the lightest observed star. The interval can be short. We construct the pair by prescribing a missing segment of the radius curve. Under a separate support condition on the density perturbation itself we construct a nontrivial kernel for the linearized residual tide. At an analytic background the compact-density inverse is injective. For a strictly separated gap we obtain the sharp logarithmic modulus by propagating analytic test integrals.",
+    "keywords": [
+      "neutron stars",
+      "equation of state",
+      "tidal deformability",
+      "inverse stellar structure",
+      "inverse problems"
+    ],
+    "versions": [
+      {
+        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+        "doi": "10.5281/zenodo.25628595",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628595"
+      },
+      {
+        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+        "doi": "10.5281/zenodo.25609698",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609698"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stellar-gap-inverse-checks.zip",
+        "url": "https://zenodo.org/records/25628595/files/stellar-gap-inverse-checks.zip"
+      },
+      {
+        "name": "stellar-gap-inverse-source.zip",
+        "url": "https://zenodo.org/records/25628595/files/stellar-gap-inverse-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4171/rmi/1107"
+      }
+    ],
+    "pages": 32,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25609487",
+    "date": "2026-12-25",
+    "original": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628593",
+    "family": "10.5281/zenodo.25609486",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628593",
+    "license": "cc-by-4.0",
+    "abstract": "Two spectra of the same DESI target select redshifts 0.141 and 0.623 a year apart. Both spectra contain lines at both redshifts. Starting from 134,318 unique quality matches between GAMA and DESI Main, we examine the spectra of all 406 targets differing by at least 1000 km s⁻¹ in logarithmic redshift. Twenty-five show evidence for two emission systems in both instruments, and thirteen retain two exclusive line families per system in each spectrum. In a separate repeat-observation test five targets switch between supported redshifts across disjoint DESI exposures. Just two occur among the 25, and neither survives the strictest cut. The selection of a single redshift can therefore change while the evidence for two systems persists.",
+    "keywords": [
+      "galaxy redshifts",
+      "DESI",
+      "GAMA",
+      "galaxy spectroscopy",
+      "blended spectra"
+    ],
+    "versions": [
+      {
+        "title": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
+        "doi": "10.5281/zenodo.25628593",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628593"
+      },
+      {
+        "title": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
+        "doi": "10.5281/zenodo.25609487",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609487"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "two-redshifts-source.zip",
+        "url": "https://zenodo.org/records/25628593/files/two-redshifts-source.zip"
+      },
+      {
+        "name": "two-redshifts-checks.zip",
+        "url": "https://zenodo.org/records/25628593/files/two-redshifts-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4365/ae27ce"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1098/rsta.2024.0168"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25609702",
+    "date": "2026-12-25",
+    "original": "Can a missed periastron mimic orbital decay in WASP-12 b?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628594",
+    "family": "10.5281/zenodo.25609701",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628594",
+    "license": "cc-by-4.0",
+    "abstract": "Can an eccentric companion hide between observing nights and explain the advancing transits of WASP-12 b by light travel time alone? We combine three contrasts of 249 transit times with 23 Keck/HIRES velocities. For a 25-year circular orbit, restoring the last three selected velocities raises the best scaled residual norm from 6.92 to 32.28. Over all single bound Kepler orbits with periods of at least three years the norm exceeds 9.2, even for eccentricity approaching unity and unrestricted projected amplitude. At total mass at least 1.2 solar masses this exclusion extends to all periods for companions up to 80 Jupiter masses. Independently, Lambert’s inequality requires more than 14 Jupiter masses in additive companions under the same mass floor and timing errors of at most 45 s per group mean. Allowing offsets of 10 s in any three TESS sectors and 3 m/s in any three velocities still leaves the long-period norm above 8.00.",
+    "keywords": [
+      "WASP-12 b",
+      "exoplanets",
+      "orbital decay",
+      "transit timing",
+      "radial velocities"
+    ],
+    "versions": [
+      {
+        "title": "Can a missed periastron mimic orbital decay in WASP-12 b?",
+        "doi": "10.5281/zenodo.25628594",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628594"
+      },
+      {
+        "title": "Can a missed periastron mimic orbital decay in WASP-12 b?",
+        "doi": "10.5281/zenodo.25609702",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609702"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "wasp12-light-time-source.zip",
+        "url": "https://zenodo.org/records/25628594/files/wasp12-light-time-source.zip"
+      },
+      {
+        "name": "wasp12-light-time-checks.zip",
+        "url": "https://zenodo.org/records/25628594/files/wasp12-light-time-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/ae4c86"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10569-014-9587-y"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ab5e87"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/aa6d75"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/0004-6256/152/2/41"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-3881/abd178"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/PSJ/ae21db"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/ab5c16"
+      }
+    ],
+    "pages": 11,
+    "html": true
+  },
+  {
+    "id": "25609696",
+    "date": "2026-12-25",
+    "original": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628828",
+    "family": "10.5281/zenodo.25609695",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628828",
+    "license": "cc-by-4.0",
+    "abstract": "For the critical nearest-neighbour FK–Ising model on ℤ⁶, the probability of an arm from the origin to distance n has order n⁻²√(log n). The mean random walk capacity of the part of the root cluster in the box has order n²/√(log n). We derive a three-point estimate uniform in the shape of the triangle and count distinct clusters joining opposite faces under free boundary conditions. Their number is of order log n with high probability. In full space, crossings of separated windows admit Poisson approximation at bounded mean and concentrate at diverging mean. The common input is the cost of removing a random cluster from a two-point function.",
+    "keywords": [
+      "FK-Ising model",
+      "critical dimension",
+      "random walk capacity",
+      "logarithmic corrections",
+      "crossing probabilities"
+    ],
+    "versions": [
+      {
+        "title": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
+        "doi": "10.5281/zenodo.25628828",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628828"
+      },
+      {
+        "title": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
+        "doi": "10.5281/zenodo.25609696",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609696"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-six-crossings-checks.zip",
+        "url": "https://zenodo.org/records/25628828/files/fk-six-crossings-checks.zip"
+      },
+      {
+        "name": "fk-six-crossings-source.zip",
+        "url": "https://zenodo.org/records/25628828/files/fk-six-crossings-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25609413"
+      }
+    ],
+    "pages": 62,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25606755",
+    "date": "2026-12-25",
+    "original": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25628826",
+    "family": "10.5281/zenodo.25606754",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628826",
+    "license": "cc-by-4.0",
+    "abstract": "A video frame held for 100 milliseconds can be stored as two identical frames held for 50 milliseconds each. Can that choice change which video a reward model prefers? We split holds in the first or last half of each candidate. The exports agree in duration, record count, model budget and decoded picture at every instant. On 76 prompt-matched pairs, VideoReward reverses eight motion-quality decisions. Four gains and four losses leave agreement with one human panel unchanged. Even entire contingency tables can coincide while different videos win. For sparse uniform sampling by record index, we prove that any downstream rule invariant to every single split on arbitrary inputs can use only the endpoint pictures. Reading timestamps before selection recovers the original samples under explicit grid conditions. Two further experiments show why benchmarks must also specify which physical times to observe. Two playback-invariant rules can yield different generator rankings.",
+    "keywords": [
+      "video reward models",
+      "quality assessment",
+      "temporal sampling",
+      "reproducibility",
+      "preference reversals"
+    ],
+    "versions": [
+      {
+        "title": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
+        "doi": "10.5281/zenodo.25628826",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628826"
+      },
+      {
+        "title": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
+        "doi": "10.5281/zenodo.25606755",
+        "date": "2026-12-24",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25606755"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "same-playback-checks.zip",
+        "url": "https://zenodo.org/records/25628826/files/same-playback-checks.zip"
+      },
+      {
+        "name": "same-playback-source.zip",
+        "url": "https://zenodo.org/records/25628826/files/same-playback-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1109/ACCESS.2021.3100462"
+      }
+    ],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25609515",
+    "date": "2026-12-25",
+    "original": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628829",
+    "family": "10.5281/zenodo.25609514",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628829",
+    "license": "cc-by-4.0",
+    "abstract": "Two attachment sites of a sixteen-vertex tree produce ferromagnets with identical zero-field covariance spectra at every positive temperature. All bonds have the same strength and degrees are at most three. The limiting Lee–Yang edges differ, with linearly many zeros between them. Repeated grouping preserves any prescribed finite number of magnetization moments as well. For an active experiment we recover the entire magnetization law of an n-spin ferromagnet from ⌊n/2⌋ first zeros under uniform pair feedback. This count is optimal. Every choice of distinct settings works through nine spins, and the first counterexample occurs at ten.",
+    "keywords": [
+      "Lee-Yang zeros",
+      "Ising model",
+      "inverse problems",
+      "susceptibility",
+      "spectral graph theory"
+    ],
+    "versions": [
+      {
+        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+        "doi": "10.5281/zenodo.25628829",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628829"
+      },
+      {
+        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+        "doi": "10.5281/zenodo.25609515",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609515"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-response-spectrum-source.zip",
+        "url": "https://zenodo.org/records/25628829/files/ising-response-spectrum-source.zip"
+      },
+      {
+        "name": "ising-response-spectrum-checks.zip",
+        "url": "https://zenodo.org/records/25628829/files/ising-response-spectrum-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      }
+    ],
+    "pages": 12,
+    "html": true
+  },
+  {
+    "id": "25609517",
+    "date": "2026-12-25",
+    "original": "How Many True Extremes Can a Calibrated Detector Find?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25628827",
+    "family": "10.5281/zenodo.25609516",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25628827",
+    "license": "cc-by-4.0",
+    "abstract": "We study a detector with a fixed reporting budget and a target defined by the upper p-fraction of an unknown continuous population. With N-1 clean references and a marginal reporting rate at most bp, the optimal worst-case recall is E min(K,bNp)/(Np) for K ~ Bin(N,p). The bound covers every randomized rule using raw scores. When the reference law is contaminated we derive a finite rank game and its rare-event limit. With contamination equal to the target rate, even exact knowledge of the reference law leaves a limiting recall ceiling of one half at equal budget. At one expected reference hit, the optimal policy reports a second-ranked candidate more than twice as often as a first-ranked one.",
+    "keywords": [
+      "extreme events",
+      "distribution-free inference",
+      "recall",
+      "robust statistics",
+      "contamination"
+    ],
+    "versions": [
+      {
+        "title": "How Many True Extremes Can a Calibrated Detector Find?",
+        "doi": "10.5281/zenodo.25628827",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628827"
+      },
+      {
+        "title": "How Many True Extremes Can a Calibrated Detector Find?",
+        "doi": "10.5281/zenodo.25609517",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609517"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tail-recall-source.zip",
+        "url": "https://zenodo.org/records/25628827/files/tail-recall-source.zip"
+      },
+      {
+        "name": "tail-recall-checks.zip",
+        "url": "https://zenodo.org/records/25628827/files/tail-recall-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
     "id": "25609413",
     "date": "2026-12-25",
     "original": "The One-Arm Probability for Five-Dimensional FK–Ising",
@@ -55,1091 +1864,6 @@
     ],
     "relations": [],
     "pages": 5,
-    "html": true
-  },
-  {
-    "id": "25609487",
-    "date": "2026-12-25",
-    "original": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609487",
-    "family": "10.5281/zenodo.25609486",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609487",
-    "license": "cc-by-4.0",
-    "abstract": "Two spectra of the same DESI target select redshifts 0.141 and 0.623 a year apart. Both spectra contain lines at both redshifts. Starting from 134,318 unique quality matches between GAMA and DESI Main, we examine the spectra of all 406 targets differing by at least 1000 km s⁻¹ in logarithmic redshift. Twenty-five show evidence for two emission systems in both instruments, and thirteen retain two exclusive line families per system in each spectrum. In a separate repeat-observation test five targets switch between supported redshifts across disjoint DESI exposures. Just two occur among the 25, and neither survives the strictest cut. The selection of a single redshift can therefore change while the evidence for two systems persists.",
-    "keywords": [
-      "galaxy redshifts",
-      "DESI",
-      "GAMA",
-      "galaxy spectroscopy",
-      "blended spectra"
-    ],
-    "versions": [
-      {
-        "title": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
-        "doi": "10.5281/zenodo.25609487",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609487"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "two-redshifts-checks.zip",
-        "url": "https://zenodo.org/records/25609487/files/two-redshifts-checks.zip"
-      },
-      {
-        "name": "two-redshifts-source.zip",
-        "url": "https://zenodo.org/records/25609487/files/two-redshifts-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-4365/ae27ce"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1098/rsta.2024.0168"
-      }
-    ],
-    "pages": 7,
-    "html": true
-  },
-  {
-    "id": "25609515",
-    "date": "2026-12-25",
-    "original": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609515",
-    "family": "10.5281/zenodo.25609514",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609515",
-    "license": "cc-by-4.0",
-    "abstract": "Two attachment sites of a sixteen-vertex tree produce ferromagnets with identical zero-field covariance spectra at every positive temperature. All bonds have the same strength and degrees are at most three. The limiting Lee–Yang edges differ, with linearly many zeros between them. Repeated grouping preserves any prescribed finite number of magnetization moments as well. For an active experiment we recover the entire magnetization law of an n-spin ferromagnet from ⌊n/2⌋ first zeros under uniform pair feedback. This count is optimal. Every choice of distinct settings works through nine spins, and the first counterexample occurs at ten.",
-    "keywords": [
-      "Lee-Yang zeros",
-      "Ising model",
-      "inverse problems",
-      "susceptibility",
-      "spectral graph theory"
-    ],
-    "versions": [
-      {
-        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
-        "doi": "10.5281/zenodo.25609515",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609515"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ising-response-spectrum-source.zip",
-        "url": "https://zenodo.org/records/25609515/files/ising-response-spectrum-source.zip"
-      },
-      {
-        "name": "ising-response-spectrum-checks.zip",
-        "url": "https://zenodo.org/records/25609515/files/ising-response-spectrum-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1103/PhysRev.87.410"
-      }
-    ],
-    "pages": 12,
-    "html": true
-  },
-  {
-    "id": "25609517",
-    "date": "2026-12-25",
-    "original": "How Many True Extremes Can a Calibrated Detector Find?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609517",
-    "family": "10.5281/zenodo.25609516",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609517",
-    "license": "cc-by-4.0",
-    "abstract": "We study a detector with a fixed reporting budget and a target defined by the upper p-fraction of an unknown continuous population. With N-1 clean references and a marginal reporting rate at most bp, the optimal worst-case recall is E min(K,bNp)/(Np) for K ~ Bin(N,p). The bound covers every randomized rule using raw scores. When the reference law is contaminated we derive a finite rank game and its rare-event limit. With contamination equal to the target rate, even exact knowledge of the reference law leaves a limiting recall ceiling of one half at equal budget. At one expected reference hit, the optimal policy reports a second-ranked candidate more than twice as often as a first-ranked one.",
-    "keywords": [
-      "extreme events",
-      "distribution-free inference",
-      "recall",
-      "robust statistics",
-      "contamination"
-    ],
-    "versions": [
-      {
-        "title": "How Many True Extremes Can a Calibrated Detector Find?",
-        "doi": "10.5281/zenodo.25609517",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609517"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "tail-recall-checks.zip",
-        "url": "https://zenodo.org/records/25609517/files/tail-recall-checks.zip"
-      },
-      {
-        "name": "tail-recall-source.zip",
-        "url": "https://zenodo.org/records/25609517/files/tail-recall-source.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 7,
-    "html": true
-  },
-  {
-    "id": "25609696",
-    "date": "2026-12-25",
-    "original": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609696",
-    "family": "10.5281/zenodo.25609695",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609696",
-    "license": "cc-by-4.0",
-    "abstract": "For the critical nearest-neighbour FK–Ising model on ℤ⁶, the probability of an arm from the origin to distance n has order n⁻²√(log n). The mean random walk capacity of the part of the root cluster in the box has order n²/√(log n). We derive a three-point estimate uniform in the shape of the triangle and count distinct clusters joining opposite faces under free boundary conditions. Their number is of order log n with high probability. In full space, crossings of separated windows admit Poisson approximation at bounded mean and concentrate at diverging mean. The common input is the cost of removing a random cluster from a two-point function.",
-    "keywords": [
-      "FK-Ising model",
-      "critical dimension",
-      "random walk capacity",
-      "logarithmic corrections",
-      "crossing probabilities"
-    ],
-    "versions": [
-      {
-        "title": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
-        "doi": "10.5281/zenodo.25609696",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609696"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-six-crossings-source.zip",
-        "url": "https://zenodo.org/records/25609696/files/fk-six-crossings-source.zip"
-      },
-      {
-        "name": "fk-six-crossings-checks.zip",
-        "url": "https://zenodo.org/records/25609696/files/fk-six-crossings-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25609413"
-      }
-    ],
-    "pages": 62,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25609698",
-    "date": "2026-12-25",
-    "original": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609698",
-    "family": "10.5281/zenodo.25609697",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609698",
-    "license": "cc-by-4.0",
-    "abstract": "Two distinct smooth causal equations of state can agree exactly on both the radius and the dimensionless tidal deformability as functions of gravitational mass throughout an open interval of a stable stellar sequence. They share a known low-pressure segment and differ below the lightest observed star. The interval can be short. We construct the pair by prescribing a missing segment of the radius curve. Under a separate support condition on the density perturbation itself we construct a nontrivial kernel for the linearized residual tide. At an analytic background the compact-density inverse is injective. For a strictly separated gap we obtain the sharp logarithmic modulus by propagating analytic test integrals.",
-    "keywords": [
-      "neutron stars",
-      "equation of state",
-      "tidal deformability",
-      "inverse stellar structure",
-      "inverse problems"
-    ],
-    "versions": [
-      {
-        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
-        "doi": "10.5281/zenodo.25609698",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609698"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "stellar-gap-inverse-checks.zip",
-        "url": "https://zenodo.org/records/25609698/files/stellar-gap-inverse-checks.zip"
-      },
-      {
-        "name": "stellar-gap-inverse-source.zip",
-        "url": "https://zenodo.org/records/25609698/files/stellar-gap-inverse-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4171/rmi/1107"
-      }
-    ],
-    "pages": 32,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25458535",
-    "date": "2026-12-25",
-    "original": "Three-Point Connectivity and Rare Partitions in Percolation and FK–Ising",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609714",
-    "family": "10.5281/zenodo.25458534",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609714",
-    "license": "cc-by-4.0",
-    "abstract": "In independent bond percolation, if a specified two-versus-one partition of three vertices is rare, how close to independence are the two connections to the remaining vertex? We give a uniform quantitative answer to the asymmetric questions of Gladkov and Zimin and of Gladkov. In FK–Ising the optimal modulus is logarithmic, with leading constant 0.10023698…. Both conclusions come from the geometry of three-point connectivity. Fix the three pair connection probabilities a,b,c of three vertices in a finite FK-Ising network. We determine the exact supremum of the probability T that all three belong to the same cluster. The upper surface has a representation in terms of a single Gaussian variable. In the interior of the feasible region every finite network lies strictly below it, yet finite networks can approach it while keeping all three pair probabilities fixed exactly. We also prove the sharp inequality T² ≤ (8/π)abc. The constant remains optimal on simple cubic graphs with a common bond parameter allowed to vary between graphs.",
-    "keywords": [
-      "percolation",
-      "FK-Ising model",
-      "three-point connectivity",
-      "correlation inequalities"
-    ],
-    "versions": [
-      {
-        "title": "Three-Point Connectivity and Rare Partitions in Percolation and FK–Ising",
-        "doi": "10.5281/zenodo.25609714",
-        "date": "2026-12-25",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25609714"
-      },
-      {
-        "title": "How large can three-point connectivity be in FK-Ising?",
-        "doi": "10.5281/zenodo.25458535",
-        "date": "2026-12-21",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25458535"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-three-point-v2-source.zip",
-        "url": "https://zenodo.org/records/25609714/files/fk-three-point-v2-source.zip"
-      },
-      {
-        "name": "fk-three-point-v2-checks.zip",
-        "url": "https://zenodo.org/records/25609714/files/fk-three-point-v2-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1063/1.1665211"
-      }
-    ],
-    "pages": 14,
-    "html": true
-  },
-  {
-    "id": "25582715",
-    "date": "2026-12-25",
-    "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609715",
-    "family": "10.5281/zenodo.25582714",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609715",
-    "license": "cc-by-4.0",
-    "abstract": "A uniformly oriented edge is seen at both its ends. How large an error does one make by treating the balance conditions at the vertices as independent? For simple regular graphs of every even degree we prove Schrijver's clique bound, with equality precisely for unions of cliques and a quantitative deficit away from them. For unequal even degrees we prove the exact degree-sequence bound whenever the minimum positive degree is sufficiently large, without bounding the ratio of largest to smallest degrees. We identify the closest connected noncliques in this range and give a correction supported on finitely many degrees for general graphs. We also bound the unavoidable error from below at fixed degree and give a two-sided comparison of the logarithmic error with a weighted count of simple cycles. The upper comparison is absolute for simple graphs. For unequal positive even degrees the error per vertex is at most (log h+O(1))/h, where h is their harmonic mean. The coefficient of log h is sharp. The finite-degree part of the clique bound uses integer certificates.",
-    "keywords": [
-      "Eulerian orientations",
-      "Schrijver conjecture",
-      "extremal graph theory",
-      "spanning trees",
-      "residual entropy"
-    ],
-    "versions": [
-      {
-        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
-        "doi": "10.5281/zenodo.25609715",
-        "date": "2026-12-25",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25609715"
-      },
-      {
-        "title": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
-        "doi": "10.5281/zenodo.25582715",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582715"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "eulerian-orientations-v2-checks.zip",
-        "url": "https://zenodo.org/records/25609715/files/eulerian-orientations-v2-checks.zip"
-      },
-      {
-        "name": "eulerian-orientations-v2-source.zip",
-        "url": "https://zenodo.org/records/25609715/files/eulerian-orientations-v2-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1007/s10240-003-0016-0"
-      }
-    ],
-    "pages": 67,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25609702",
-    "date": "2026-12-25",
-    "original": "Can a missed periastron mimic orbital decay in WASP-12 b?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609702",
-    "family": "10.5281/zenodo.25609701",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609702",
-    "license": "cc-by-4.0",
-    "abstract": "An eccentric companion can change a star's radial velocity rapidly between observing nights. Can this hide the reflex motion needed to explain the advancing transits of WASP-12 b by light travel time alone? We test this possibility using three contrasts of 249 transit times and 23 individual Keck/HIRES velocities. A 25-year circular orbit gives a scaled residual norm of 6.92 if we omit the last three selected velocities. Restoring those measurements raises the best norm for that circle to 32.28. For the full selection a computer-assisted bound places the norm above 9.2 for every single bound Kepler orbit of period at least three years, with unrestricted projected amplitude and eccentricity arbitrarily close to unity. For companions up to 80 Jupiter masses the bound extends to all periods if the total mass is at least 1.2 solar masses. Independently, Lambert's time-of-flight inequality gives a period-free lower bound on the sum of the masses in an additive Kepler model. With errors of at most 45 s in each of three group means, all six timing selections require more than 14 Jupiter masses at the same mass floor. Allowing offsets up to 10 s in any three TESS sectors and 3 m/s in any three velocities still leaves the joint norm above 8.00 in the long-period test. Their observational interpretation depends on the timing calibration and the model of the stellar velocity.",
-    "keywords": [
-      "WASP-12 b",
-      "exoplanets",
-      "orbital decay",
-      "transit timing",
-      "radial velocities"
-    ],
-    "versions": [
-      {
-        "title": "Can a missed periastron mimic orbital decay in WASP-12 b?",
-        "doi": "10.5281/zenodo.25609702",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609702"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "wasp12-light-time-source.zip",
-        "url": "https://zenodo.org/records/25609702/files/wasp12-light-time-source.zip"
-      },
-      {
-        "name": "wasp12-light-time-checks.zip",
-        "url": "https://zenodo.org/records/25609702/files/wasp12-light-time-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-3881/ae4c86"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1007/s10569-014-9587-y"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-4357/ab5e87"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-3881/aa6d75"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/0004-6256/152/2/41"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-3881/abd178"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/PSJ/ae21db"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/2041-8213/ab5c16"
-      }
-    ],
-    "pages": 11,
-    "html": true
-  },
-  {
-    "id": "25606755",
-    "date": "2026-12-24",
-    "original": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25606755",
-    "family": "10.5281/zenodo.25606754",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25606755",
-    "license": "cc-by-4.0",
-    "abstract": "A video frame held for 100 milliseconds can be stored as two identical frames held for 50 milliseconds each. Can that choice change which video a reward model prefers? We split holds in the first or last half of each candidate. The exports agree in duration, record count, model budget and decoded picture at every instant. On 76 prompt-matched pairs, VideoReward reverses eight motion-quality decisions. Four gains and four losses leave agreement with one human panel unchanged. Even entire contingency tables can coincide while different videos win. For sparse uniform sampling by record index, we prove that any downstream rule invariant to every single split on arbitrary inputs can use only the endpoint pictures. Reading timestamps before selection recovers the original samples under explicit grid conditions. Two further experiments show why benchmarks must also specify which physical times to observe. Two playback-invariant rules can yield different generator rankings.",
-    "keywords": [
-      "video reward models",
-      "quality assessment",
-      "temporal sampling",
-      "reproducibility",
-      "preference reversals"
-    ],
-    "versions": [
-      {
-        "title": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
-        "doi": "10.5281/zenodo.25606755",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25606755"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "same-playback-source.zip",
-        "url": "https://zenodo.org/records/25606755/files/same-playback-source.zip"
-      },
-      {
-        "name": "same-playback-checks.zip",
-        "url": "https://zenodo.org/records/25606755/files/same-playback-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1109/ACCESS.2021.3100462"
-      }
-    ],
-    "pages": 15,
-    "html": true
-  },
-  {
-    "id": "25582737",
-    "date": "2026-12-24",
-    "original": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582737",
-    "family": "10.5281/zenodo.25582736",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582737",
-    "license": "cc-by-4.0",
-    "abstract": "A ferromagnetic Potts model can undergo a first-order transition after it has already ordered. For three colours, two possible vertex weights suffice. We construct laws with any prescribed finite number of jumps and a single smooth decreasing density with infinitely many, accumulating at a continuous onset. These conclusions hold for both annealed and quenched pressure. Our route to the quenched problem starts with a Bethe variational principle on arbitrary locally tree-like sequences with uniformly integrable degrees. On Galton–Watson limits we derive a distributional formula and use it to locate the critical Pareto index. At that index the quenched magnetization exponent differs from its annealed counterpart for every integer q ≥ 5.",
-    "keywords": [
-      "Potts model",
-      "First-order phase transitions",
-      "Bethe variational principle",
-      "Locally tree-like graphs",
-      "Random-cluster model",
-      "Quenched pressure"
-    ],
-    "versions": [
-      {
-        "title": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
-        "doi": "10.5281/zenodo.25582737",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582737"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "potts-equilibrium-source.zip",
-        "url": "https://zenodo.org/records/25582737/files/potts-equilibrium-source.zip"
-      },
-      {
-        "name": "potts-equilibrium-checks.zip",
-        "url": "https://zenodo.org/records/25582737/files/potts-equilibrium-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25332597"
-      }
-    ],
-    "pages": 40,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25297877",
-    "date": "2026-12-24",
-    "original": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582740",
-    "family": "10.5281/zenodo.25297876",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582740",
-    "license": "cc-by-4.0",
-    "abstract": "Let a, b, c, d be positive integers with a + b = c + d and distinct unordered pairs on the two sides. For every N ≥ 2^(3 × 10^47) there is a subset of [1, N] of size at least N^0.5001 on which ax + by = cz + dw forces x = y = z = w. The same threshold works even if the coefficients are chosen after N. For fixed coefficients the lower limit of the exponent is at least 0.50010001. We recover missing digits by delayed decoding, encode residual divisibilities by a graph on four vertices and use a low-height projection when the coefficients dwarf the interval. Finite parts of the proof use exact computation.",
-    "keywords": [
-      "additive combinatorics",
-      "invariant equations",
-      "solution-free sets",
-      "combinatorial degenerations",
-      "lattice geometry",
-      "uniform estimates",
-      "square-root bound"
-    ],
-    "versions": [
-      {
-        "title": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
-        "doi": "10.5281/zenodo.25582740",
-        "date": "2026-12-24",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25582740"
-      },
-      {
-        "title": "A Uniform Gain over the Square-Root Bound for Invariant Equations ax+by=cz+dw",
-        "doi": "10.5281/zenodo.25297877",
-        "date": "2026-12-16",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25297877"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "invariant-four-square-root-v2-checks.zip",
-        "url": "https://zenodo.org/records/25582740/files/invariant-four-square-root-v2-checks.zip"
-      },
-      {
-        "name": "invariant-four-square-root-v2-source.zip",
-        "url": "https://zenodo.org/records/25582740/files/invariant-four-square-root-v2-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4064/aa-65-3-259-282"
-      },
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ITCS.2022.48"
-      }
-    ],
-    "pages": 84,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25582772",
-    "date": "2026-12-24",
-    "original": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582772",
-    "family": "10.5281/zenodo.25582771",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582772",
-    "license": "cc-by-4.0",
-    "abstract": "Does the matching polynomial of a biregular incidence graph inherit the inner spectral gap of its universal cover? We give a negative answer even when the incidence matrix itself satisfies a strict left-sided Ramanujan bound. For any fixed unequal degrees at least three and any prescribed finite girth, every sufficiently large admissible order admits a connected simple example with a positive proportion of matching roots a fixed distance inside the gap. The smaller degree two is exceptional. For a uniform random lift of a fixed biregular base the first squared positive matching roots instead approach the edge from above, with an Airy displacement of order m^(−2/3). A two-column recursion gives a direct finite witness independent of the asymptotic argument.",
-    "keywords": [
-      "Ramanujan hypergraphs",
-      "Matching polynomials",
-      "Spectral graph theory",
-      "Biregular graphs",
-      "Random lifts",
-      "Airy asymptotics"
-    ],
-    "versions": [
-      {
-        "title": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
-        "doi": "10.5281/zenodo.25582772",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582772"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ramanujan-matching-gap-source.zip",
-        "url": "https://zenodo.org/records/25582772/files/ramanujan-matching-gap-source.zip"
-      },
-      {
-        "name": "ramanujan-matching-gap-checks.zip",
-        "url": "https://zenodo.org/records/25582772/files/ramanujan-matching-gap-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 34,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25582781",
-    "date": "2026-12-24",
-    "original": "Which Spectral Perturbations Change Gaussian Persistence?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582781",
-    "family": "10.5281/zenodo.25582780",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582781",
-    "license": "cc-by-4.0",
-    "abstract": "Adding an independent stationary Gaussian field increases the cost of staying inside a symmetric band strictly if and only if the added spectrum has a nonzero absolutely continuous part. We prove the corresponding result for a half-line and for translated intervals at finite positive spectral density at zero, with zero density there for the increment. For a purely singular spectrum one sequence of minimum variances determines all subsequential rates above every positive level. At level zero even mixing permits any prescribed persistence exponent, or a prescribed compact interval of positive subsequential rates. The examples work for sequences and for continuous observation.",
-    "keywords": [
-      "Stationary Gaussian processes",
-      "Persistence exponents",
-      "Spectral measures",
-      "Small ball probabilities",
-      "Singular continuous spectra",
-      "Mixing"
-    ],
-    "versions": [
-      {
-        "title": "Which Spectral Perturbations Change Gaussian Persistence?",
-        "doi": "10.5281/zenodo.25582781",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582781"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "gaussian-persistence-spectrum-checks.zip",
-        "url": "https://zenodo.org/records/25582781/files/gaussian-persistence-spectrum-checks.zip"
-      },
-      {
-        "name": "gaussian-persistence-spectrum-source.zip",
-        "url": "https://zenodo.org/records/25582781/files/gaussian-persistence-spectrum-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1002/cpa.22255"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/0022-1236(76)90004-5"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/j.spa.2017.09.008"
-      }
-    ],
-    "pages": 30,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25582786",
-    "date": "2026-12-24",
-    "original": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582786",
-    "family": "10.5281/zenodo.25582785",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582786",
-    "license": "cc-by-4.0",
-    "abstract": "A Gaussian process fitted to the exact two-time covariance of a Langevin particle can dissipate arbitrarily more than the particle. Four fully observed Cartesian coordinates and constant isotropic noise suffice. In the other direction, an exactly Gaussian stationary density of the full state makes the spectral estimate a lower bound at every driving strength, even when the paths are non-Gaussian. Equality characterizes affine drift. We quantify the contribution of the nonlinear current and construct near-equilibrium particles for which two-sided relative entropy and Fisher information tend to zero while the relative error of the sampled estimate diverges.",
-    "keywords": [
-      "Stochastic thermodynamics",
-      "Entropy production",
-      "Langevin dynamics",
-      "Time reversal",
-      "Gaussian processes",
-      "Spectral estimation"
-    ],
-    "versions": [
-      {
-        "title": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
-        "doi": "10.5281/zenodo.25582786",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582786"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "spectral-dissipation-source.zip",
-        "url": "https://zenodo.org/records/25582786/files/spectral-dissipation-source.zip"
-      },
-      {
-        "name": "spectral-dissipation-checks.zip",
-        "url": "https://zenodo.org/records/25582786/files/spectral-dissipation-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1038/s41467-020-20281-2"
-      }
-    ],
-    "pages": 10,
-    "html": true
-  },
-  {
-    "id": "25582794",
-    "date": "2026-12-24",
-    "original": "When Do Substring Compositions Count Ribbon Schur Functions?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582794",
-    "family": "10.5281/zenodo.25582793",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582794",
-    "license": "cc-by-4.0",
-    "abstract": "Record the letter counts of every contiguous substring of a binary word of length B − 1, retaining multiplicities but forgetting positions. When is the number of possible records the number of distinct ribbon Schur functions of size B? We prove the list proposed by Labelle in response to Weiss. Equality holds precisely when B has at most two prime factors with multiplicity, is four times a prime, or is 16 or 18. The same lengths characterize generation by factor reversals over every finite alphabet. At four times an odd prime we classify all records with four readings, using the binary sequence lemmas of Fathi. At every strict length we exhibit an indecomposable obstruction.",
-    "keywords": [
-      "Substring compositions",
-      "Ribbon Schur functions",
-      "String reconstruction",
-      "Equicomposable strings",
-      "Tossprints",
-      "Combinatorics on words"
-    ],
-    "versions": [
-      {
-        "title": "When Do Substring Compositions Count Ribbon Schur Functions?",
-        "doi": "10.5281/zenodo.25582794",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582794"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ribbon-tossprints-checks.zip",
-        "url": "https://zenodo.org/records/25582794/files/ribbon-tossprints-checks.zip"
-      },
-      {
-        "name": "ribbon-tossprints-source.zip",
-        "url": "https://zenodo.org/records/25582794/files/ribbon-tossprints-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1137/140962486"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25112025"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/j.aim.2005.05.014"
-      }
-    ],
-    "pages": 10,
-    "html": true
-  },
-  {
-    "id": "25582799",
-    "date": "2026-12-24",
-    "original": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25582799",
-    "family": "10.5281/zenodo.25582798",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25582799",
-    "license": "cc-by-4.0",
-    "abstract": "For a centred quadratic form in independent fair signs, how small can the probability of a nonpositive value be? Eight signs force at least 3/16. Nine signs allow 47/256, already for a centred Gram matrix of rank four. The lower certificate at eight signs is an integer covering argument on the two parity classes of the antipodal cube. The upper example removes just one antipodal pair. Iterating this operation bounds the unrestricted constant by one minus the Kempner number. In the other direction each open sign of every nonconstant centred polynomial of degree at most two has probability greater than 3/40.",
-    "keywords": [
-      "Rademacher chaos",
-      "Quadratic forms",
-      "Anti-concentration",
-      "Tomaszewski conjecture",
-      "Kempner number",
-      "Moment inequalities"
-    ],
-    "versions": [
-      {
-        "title": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
-        "doi": "10.5281/zenodo.25582799",
-        "date": "2026-12-24",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25582799"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "quadratic-sign-tails-source.zip",
-        "url": "https://zenodo.org/records/25582799/files/quadratic-sign-tails-source.zip"
-      },
-      {
-        "name": "quadratic-sign-tails-checks.zip",
-        "url": "https://zenodo.org/records/25582799/files/quadratic-sign-tails-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1002/rsa.70024"
-      }
-    ],
-    "pages": 10,
     "html": true
   },
   {
@@ -6447,77 +7171,6 @@
     "html": true
   },
   {
-    "id": "25297734",
-    "date": "2026-12-16",
-    "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25297734",
-    "family": "10.5281/zenodo.25297733",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25297734",
-    "license": "cc-by-4.0",
-    "abstract": "We prove that the Post correspondence problem is undecidable for three distinct pairs of nonempty binary words. Together with decidability for two pairs this determines the exact threshold. Undecidability already holds for the triples (U,0), (V,0), (U,W). To close a finite match we give a segment of the output two readings of equal extent. A simulated halt enables the second reading, which changes the phase of subsequent writes and allows the remaining length difference to be exhausted. We give an injective primitive-recursive reduction, formalized in Lean. The length of any match for a compiled instance bounds the fuel needed to evaluate the original program.",
-    "keywords": [
-      "Post correspondence problem",
-      "computability theory",
-      "undecidability",
-      "Lean theorem prover",
-      "formal verification"
-    ],
-    "versions": [
-      {
-        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
-        "doi": "10.5281/zenodo.25297734",
-        "date": "2026-12-16",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25297734"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "finite-pcp-three-pairs-source.zip",
-        "url": "https://zenodo.org/records/25297734/files/finite-pcp-three-pairs-source.zip"
-      },
-      {
-        "name": "finite-pcp-three-pairs-checks.zip",
-        "url": "https://zenodo.org/records/25297734/files/finite-pcp-three-pairs-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1016/0304-3975(89)90080-7"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/S0304-3975(01)00157-8"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25202792"
-      }
-    ],
-    "pages": 17,
-    "html": true
-  },
-  {
     "id": "25275281",
     "date": "2026-12-16",
     "original": "Entropy of Random Permutation Orders Below and Across the Shannon Point",
@@ -8658,59 +9311,6 @@
       }
     ],
     "pages": 33,
-    "html": false
-  },
-  {
-    "id": "25095290",
-    "date": "2026-12-11",
-    "original": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25095290",
-    "family": "10.5281/zenodo.25095289",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25095290",
-    "license": "cc-by-4.0",
-    "abstract": "When axis-parallel rectangles on an n x n grid are scored by discrete outward boundary flux under uncertain face-flux realizations, minimax-regret selection behaves fundamentally differently once uncertainty is coupled through physical conservation laws or shared low-rank flux modes rather than independent face intervals. We establish three structural and algorithmic results for this coupled regime. First, under exact discrete steady conservation, or under globally nonnegative cell balances whenever the full grid is admissible (no forbidden cells blocking Omega, or an admissible rectangle dominates all candidates), every admissible rectangle reduces to its interior source balance and minimax regret collapses identically to zero (G = 0), whereas constitutive transient finite-volume diffusion escapes collapse on a 2 x 2 witness (Reg = 4 < 5) as a fixed unit diffusion operator (kappa = 1) acts on uncertain initial concentrations to produce signed cell storage-loss balances across scenarios. Second, for k coupled affine flux modes Z_k = {f + sum_{r=1}^k theta_r g_r : theta in [-1,1]^k} with arbitrary forbidden-cell masks, we design exact algorithms running in O(n^3 log(n+1)) time for k = 1, O(n^3 log^2(n+1)) time for k = 2, and 2^{O(k^2)} n^3 log^{k+1}(n+1) time for fixed k via cylindrical spatial decomposition and multidimensional orthogonal range structures, together with sharp structural lower barriers showing that scalarization heuristics fail to beat factor 2, all 2^k vertex scenarios can be essential for the value, and even k = 1 reduces from minimum-absolute-weight colored four-cycle (for polynomially bounded integer inputs). Third, we introduce exact and approximate mode quotients: merging a block of modes into a signed sum preserves the full pairwise payoff map H if and only if their rectangle score vectors form a finite comonotone chain after sign flips (testable in output-sensitive time), yet minimizing the number of exact payoff-preserving quotient blocks is strongly NP-complete already for three blocks (which does not prove hardness of preserving only the scalar optimum G); for arbitrary partitions and sign assignments, a weighted residual norm yields certified one-sided additive regret brackets (0 <= Reg - Reg' <= E(a)) with O(k n^2 log(k n^2)) optimal weight selection, complemented by O(n^6) residual envelopes for non-affine finite-volume remainders and interface observability audits of MethaneAIR, Clawpack amrclaw, and smartcrop.js.",
-    "keywords": [
-      "minimax regret",
-      "conservation laws",
-      "coupled flux",
-      "robust optimization"
-    ],
-    "versions": [
-      {
-        "title": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
-        "doi": "10.5281/zenodo.25095290",
-        "date": "2026-12-11",
-        "version": "1",
-        "url": "https://zenodo.org/records/25095290"
-      }
-    ],
-    "also": [],
-    "resources": [],
-    "relations": [
-      {
-        "kind": "isderivedfrom",
-        "id": "10.5281/zenodo.24264760"
-      }
-    ],
-    "pages": 24,
     "html": false
   },
   {

@@ -60,7 +60,8 @@
     "physics": "统计物理",
     "maths": "数学",
     "cs": "计算机科学",
-    "astro": "天体物理"
+    "astro": "天体物理",
+    "particle": "粒子物理"
   },
   "book": {
     "open": "翻阅",

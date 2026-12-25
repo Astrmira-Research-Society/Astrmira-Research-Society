@@ -1,0 +1,163 @@
+<h2 data-at="0.3318" data-num="1" data-page="1" id="sec-1">A galaxy with proper motion</h2>
+<p id="para-1">The spectrum of DESI target 2781886887755791 has a persuasive formal solution. The pipeline reports a galaxy, a redshift error of <span class="math inline">1.53\times10^{-5}</span>, no warning bit and <span class="math inline">\Delta\chi^2=152.73</span>. The emission-line catalogue lists H<span class="math inline">\beta</span> at signal-to-noise 11.18. Yet its imaging counterpart has significant proper motion. The discrepancy can be investigated upstream of the extracted spectrum. Where on the detector did the evidence for the galaxy originate?</p>
+<p id="para-2">DESI provides calibrated spectra, masks, traces and exposure-level detector data [<a href="#cite.desi">1</a>, <a href="#cite.pipe">2</a>]. Inspection of spectroscopic failures has established that artefacts can defeat a redshift fit [<a href="#cite.vi">3</a>]. Our starting point is the shape of the pixels already identified as cosmic-ray hits. A faint continuation beyond the mask can cross a fibre trace. That crossing predicts a wavelength without fitting a source redshift. This makes two different checks possible. In detector space one can re-solve for the flux after a local change to pixel weights. In wavelength space one can ask whether the source classification survives loss of the predicted interval. A line can lose most of its apparent flux while other lines still identify the same galaxy. We therefore record line sensitivity and classification sensitivity separately.</p>
+<figure data-at="0.0569" data-page="2" id="figure-1"><img alt="Two single-exposure sources" height="1374" loading="lazy" src="/papers/25629015/figure-1.png" width="2445"/><figcaption><strong>Figure 1. </strong>Two single-exposure sources. Left, the measured spectrum and the paired extraction at the archived resolution. Dotted lines mark the geometric predictions. Right, the full and masked galaxy scans, separately offset for clarity. The height above each baseline is proportional to <span class="math inline">(1+\Delta\chi^2/160)^{-1}</span> relative to the lowest objective found on the same mask. We include the refined minima in the plotted grid. Dots indicate the best fits. The upper masked scan is restricted to galaxies and misses the stronger stellar explanation.</figcaption></figure>
+<h2 data-at="0.6027" data-num="2" data-page="1" id="sec-2">From a mask to a list of wavelengths</h2>
+<p id="para-3"><strong>Three exposures.</strong> We examine the Iron reductions of exposures 134592 (2022 May 13, z6), 126285 (2022 March 15, z4) and 111743 (2021 December 1, z9). Two were located through large cross-survey discrepancies. The first of these motivated the geometry thresholds. The third was obtained by taking the first single-exposure target in ascending random identifier from a previously fixed sample of 48 spectra. Its selection did not depend on agreement between redshifts. The sampling unit in the initial search is a track–trace crossing. Multiple crossings can belong to the same target. The first two exposures enrich the sample for failures, so the meaningful comparisons here are paired changes on specific targets.</p>
+<p id="para-4"><strong>A geometrical prediction.</strong> On the preprocessed detector we label eight-connected components of mask bit 4 (value 16). Require at least 12 marked pixels, principal span at least ten pixels and singular-value ratio at least three for the centered coordinates. Continue both ends of the principal axis out to twelve pixels. Keep trace crossings within 0.8 pixel of the continuation, at least half a pixel beyond the end, with nearest detector pixel free of the cosmic bit. Evaluate the archived trace polynomials and apply the exposure’s wavelength correction. The source redshift has not entered this step.</p>
+<p id="para-5"><strong>A spectral screen.</strong> In a window within 15 Å of each prediction we require at least twelve usable samples. Project a quadratic continuum out of both data and templates in the inverse-variance inner product. At the predicted center use Gaussian widths 0.7, 1, 1.4 and 2 Å. The score is the largest signed inner product with a normalized residual template. We use a threshold of eight for screening. On the third detector, 1,238 distinct crossings yield 1,114 valid scores. Among 995 crossings with complete shifted controls there are six exceedances against one in 7,960 shifted evaluations on the same fibres. The shifted evaluations share fibres with the nominal crossings.</p>
+<p id="para-6"><strong>Catalogue association.</strong> Across the three detectors there are 87 distinct exceedances. One crossing has a negative target identifier and is retained only in the detector count. The other 86 refer to 75 distinct positive identifiers. We match the DR1 redshift table and the Stellar Mass and Emission Line value-added catalogue on target, survey, programme and redshift. There are 29 matched catalogue rows and 33 crossings with an eligible record. We transform the fitted rest centers of twenty optical lines to observed wavelengths. Seven crossings have a fitted center within 3 Å. Five have finite positive errors and formal signal-to-noise above five. Both other rows have infinite reported errors. We keep them in the extraction test and omit them from the significance count.</p>
+<h2 data-at="0.0655" data-num="3" data-page="3" id="sec-3">A paired experiment on the same photons</h2>
+<h3 data-at="0.0972" data-num="3.1" data-page="3" id="sec-3.1">Changing the inverse problem</h3>
+<p id="para-7">For each of the seven associations we use the archived Gauss–Hermite point-spread function (PSF) and the pixel-integrated projection in Specter 0.10.1 [<a href="#cite.specter">4</a>]. We fit up to seven neighbouring fibres over approximately 88 Å. Each wavelength on each fibre has a free intensity. Let <span class="math inline">A</span> map these intensities to the CCD region, <span class="math inline">y</span> denote pixel values, <span class="math inline">W</span> the diagonal matrix of usable inverse variances, and <span class="math inline">R</span> the target fibre’s archived resolution operator with the fibre selection understood. Our extraction operator is <span class="math display">B(W)=R(A^\top W A+J_W)^{-1} A^\top W .</span> For <span class="math inline">s=A^\top W\mathbf1</span>, the stabilizer has diagonal <span class="math inline">(10^{-4}\max s-s_i)_+^2+\max(10^{-14},10^{-10}\max_j(A^\top WA)_{jj})</span>. We set <span class="math inline">W</span> to zero on originally usable pixels in a strip of perpendicular half-width <span class="math inline">r</span> and longitudinal extent <span class="math inline">[-3,12]</span> pixels relative to the endpoint. Write <span class="math inline">W_r</span> for the result. The main comparison uses <span class="math inline">r=1.2</span> pixels. We retain 0.8, 1.8 and 2.4 as sensitivity checks.</p>
+<p id="para-8">Let <span class="math inline">K</span> convert extracted electrons to flux density using the actual fibre flat, bin width and flux calibration. For the measured calibrated spectrum <span class="math inline">f</span> define <span class="math display">f_r=f+K[B(W_r)-B(W)]y .</span> A fixed sky subtraction cancels. Retaining <span class="math inline">R</span> keeps a change in the smoothing of sky lines out of the comparison. As a separate check we reconstruct an absolute spectrum from the original pixel weights and archived sky. Its rms discrepancy from the calibrated data ranges from 0.024 to 0.103 formal pixel standard deviations across the seven cases. The corresponding line amplitudes agree within 0.44 native units. This tests a local implementation of the extraction model independently of the anchoring at <span class="math inline">f</span>.</p>
+<h3 data-at="0.5108" data-num="3.2" data-page="3" id="sec-3.2">Flux and conditional uncertainty</h3>
+<p id="para-9">Hold the line center and width at their catalogue values. Fit a quadratic continuum and the neighbouring catalogue lines within 29 Å jointly, using the original spectral weights throughout. If the linear functional for the line is <span class="math inline">L</span>, the change is <span class="math inline">a^\top y</span> with <span class="math inline">a^\top=LK[B(W_r)-B(W)]</span>. Its conditional variance is <span class="math inline">\sum_{j:W_{jj}&gt;0} a_j^2/W_{jj}</span>. Differencing the coefficients first retains the covariance between reductions. The errors in Table <a href="#table-1">1</a> condition on the PSF, calibration and masks. They omit selection, sky and source-model uncertainty. We shift the strip by <span class="math inline">-20,-12,12,20</span> detector rows as controls.</p>
+<figure data-at="0.6509" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Complete line sample. Fluxes in native integrated units. The last column is the largest absolute flux change under the four displaced 1.2-pixel strips. SE is for the paired change at 1.2.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;">DESI target</th>
+<th style="text-align: left;">Line</th>
+<th style="text-align: right;">Original</th>
+<th style="text-align: right;"><span class="math inline">r=0.8</span></th>
+<th style="text-align: right;"><span class="math inline">1.2</span></th>
+<th style="text-align: right;"><span class="math inline">1.8</span></th>
+<th style="text-align: right;"><span class="math inline">2.4</span></th>
+<th style="text-align: right;">SE</th>
+<th style="text-align: right;">Control</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">39633114108005949</td>
+<td style="text-align: left;">H<span class="math inline">\alpha</span></td>
+<td style="text-align: right;">63.80</td>
+<td style="text-align: right;">27.22</td>
+<td style="text-align: right;">2.06</td>
+<td style="text-align: right;">11.13</td>
+<td style="text-align: right;"><span class="math inline">-16.54</span></td>
+<td style="text-align: right;">2.65</td>
+<td style="text-align: right;">.254</td>
+</tr>
+<tr>
+<td style="text-align: right;">2781886887755791</td>
+<td style="text-align: left;">H<span class="math inline">\beta</span></td>
+<td style="text-align: right;">31.60</td>
+<td style="text-align: right;">13.24</td>
+<td style="text-align: right;">4.53</td>
+<td style="text-align: right;"><span class="math inline">-0.31</span></td>
+<td style="text-align: right;">20.27</td>
+<td style="text-align: right;">1.16</td>
+<td style="text-align: right;">.089</td>
+</tr>
+<tr>
+<td style="text-align: right;">39633448297564962</td>
+<td style="text-align: left;">H<span class="math inline">\alpha</span></td>
+<td style="text-align: right;">64.94</td>
+<td style="text-align: right;">35.01</td>
+<td style="text-align: right;">16.58</td>
+<td style="text-align: right;">23.51</td>
+<td style="text-align: right;">74.20</td>
+<td style="text-align: right;">2.46</td>
+<td style="text-align: right;">.127</td>
+</tr>
+<tr>
+<td style="text-align: right;">39633445780980445</td>
+<td style="text-align: left;">[O III] 5007</td>
+<td style="text-align: right;">23.89</td>
+<td style="text-align: right;">9.00</td>
+<td style="text-align: right;"><span class="math inline">-0.34</span></td>
+<td style="text-align: right;"><span class="math inline">-1.31</span></td>
+<td style="text-align: right;">1.08</td>
+<td style="text-align: right;">1.97</td>
+<td style="text-align: right;">.155</td>
+</tr>
+<tr>
+<td style="text-align: right;">39633443222457054</td>
+<td style="text-align: left;">[O III] 5007</td>
+<td style="text-align: right;">29.34</td>
+<td style="text-align: right;">31.45</td>
+<td style="text-align: right;">8.89</td>
+<td style="text-align: right;">19.51</td>
+<td style="text-align: right;">88.99</td>
+<td style="text-align: right;">2.37</td>
+<td style="text-align: right;">.184</td>
+</tr>
+<tr>
+<td style="text-align: right;">39633450818342399</td>
+<td style="text-align: left;">[S II] 6716</td>
+<td style="text-align: right;">20.50</td>
+<td style="text-align: right;">19.17</td>
+<td style="text-align: right;">18.93</td>
+<td style="text-align: right;">21.07</td>
+<td style="text-align: right;">24.30</td>
+<td style="text-align: right;">1.01</td>
+<td style="text-align: right;">.598</td>
+</tr>
+<tr>
+<td style="text-align: right;">39627769000235012</td>
+<td style="text-align: left;">[Ne III] 3869</td>
+<td style="text-align: right;">14.09</td>
+<td style="text-align: right;">19.96</td>
+<td style="text-align: right;">26.40</td>
+<td style="text-align: right;">37.30</td>
+<td style="text-align: right;">38.03</td>
+<td style="text-align: right;">.62</td>
+<td style="text-align: right;">.090</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-10">Five amplitudes fall by more than half at the primary width. The first and fifth are the earlier cross-survey cases. The third has two exposures and our intervention concerns only one. The sulphur line changes little and the neon line on the third detector actually strengthens. Wider masks can discard almost the full PSF. For example, the fifth amplitude reaches 88.99 with a change SE of 36.86 at <span class="math inline">r=2.4</span>. Such behaviour argues for flagging sensitive measurements and retaining the paired spectra rather than replacing catalogue fluxes automatically.</p>
+<h2 data-at="0.1382" data-num="4" data-page="4" id="sec-4">Does the redshift depend on the affected interval?</h2>
+<p id="para-11">We follow the two additional single-exposure, finite-error, strongly attenuated lines in rows two and four. Both sources have zero warning flags. For each, invert the detector trace at six rows on either side of the crossing and mask the resulting interval in the original spectrum. This second experiment uses neither a flux from the local reconstruction nor a choice of interval optimized against an alternative redshift.</p>
+<p id="para-12">Fit the public ten-dimensional Iron galaxy basis [<a href="#cite.redrock">5</a>] to all three arms, applying the native resolution matrices and retaining the good-pixel weights. At each of 1,601 grid points from 0 to 1.6 solve for the linear coefficients and refine twenty candidate interior minima. Retain the sampled endpoints and any lower grid values in the final comparison. The unmasked optima recover the catalogue redshifts to within <span class="math inline">2\times10^{-6}</span>. On each mask we compare the competing templates on identical retained pixels, using the weighted residual alone. This isolates the contribution of the data interval from the pipeline’s classification priors and archetype selection.</p>
+<figure data-at="0.3595" data-page="4" id="table-2"><figcaption><strong>Table 2. </strong>Galaxy-only scan. The margin is the difference in <span class="math inline">\chi^2</span> from the next distinct local minimum on the same wavelength set.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Line</th>
+<th style="text-align: right;">Excluded interval (Å)</th>
+<th style="text-align: right;">Full <span class="math inline">z</span></th>
+<th style="text-align: right;">Margin</th>
+<th style="text-align: right;">Masked <span class="math inline">z</span></th>
+<th style="text-align: right;">Margin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">H<span class="math inline">\beta</span></td>
+<td style="text-align: right;">8290.31–8297.80</td>
+<td style="text-align: right;">.705347</td>
+<td style="text-align: right;">80.67</td>
+<td style="text-align: right;">0 (edge)</td>
+<td style="text-align: right;">190.91</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span>[O III]</span></td>
+<td style="text-align: right;">7994.10–8001.73</td>
+<td style="text-align: right;">.596844</td>
+<td style="text-align: right;">153.81</td>
+<td style="text-align: right;">.137336</td>
+<td style="text-align: right;">145.57</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<h3 data-at="0.5111" data-num="4.1" data-page="4" id="sec-4.1">The moving point source</h3>
+<p id="para-13">The masked galaxy scan bottoms out at <span class="math inline">z=0</span>, where <span class="math inline">\chi^2=7641.55</span>. The best interior solution at <span class="math inline">z=0.06446</span> has <span class="math inline">\chi^2=7832.46</span>. The boundary minimum motivates comparing a different source family. The object was targeted as MWS_FAINT_BLUE. A unique Legacy DR9 point source within five arcseconds identifies Gaia DR3 1390900694676839680, separated by <span class="math inline">0.0042</span> arcsec from the target coordinates. Gaia [<a href="#cite.gaia">6</a>] gives <span class="math inline">(\mu_{\alpha *},\mu_\delta)=(-8.177\pm0.307,-3.281\pm0.390)</span> mas yr<span class="math inline">^{-1}</span>, with RUWE 1.034. The parallax <span class="math inline">0.095\pm0.309</span> mas is uninformative.</p>
+<p id="para-14">We compare A, F, G, K, M and white-dwarf stellar templates on a <span class="math inline">25</span> km s<span class="math inline">^{-1}</span> grid over <span class="math inline">\pm1000</span> km s<span class="math inline">^{-1}</span> with local refinement. The G template wins among stars on both masks, with velocities <span class="math inline">-111.47</span> and <span class="math inline">-112.94</span> km s<span class="math inline">^{-1}</span>. The difference <span class="math inline">\chi^2_{\rm galaxy}-\chi^2_{\rm star}</span> changes from <span class="math inline">-150.55</span> to <span class="math inline">+80.31</span>. Thus the stellar fit moves by less than <span class="math inline">1.5</span> km s<span class="math inline">^{-1}</span> while the preferred template family changes. The galaxy solution at the grid edge prompted the comparison. The evidence for a star comes from the stellar fit and the independent proper motion.</p>
+<h3 data-at="0.7552" data-num="4.2" data-page="4" id="sec-4.2">The extended source</h3>
+<p id="para-15">The second target has catalogue <span class="math inline">z=0.59684194</span>, <span class="math inline">\Delta\chi^2=163.00</span>. Legacy DR9 source 9907740663349981 has an extended REX profile. A fainter neighbour 2.79 arcsec away has its own photometric solution. The matched target’s photometric record [<a href="#cite.legacy">7</a>] has training flag false and no spectroscopic label. Its median is 0.135413 and central 68 per cent interval <span class="math inline">[0.125031,0.167948]</span>. The masked solution lies inside this interval, with the original catalogue value well outside even the 95 per cent interval <span class="math inline">[0.106833,0.200569]</span>. The agreement favours the lower solution. A separate spectroscopic exposure would test it directly.</p>
+<h2 data-at="0.0655" data-num="5" data-page="5" id="sec-5">A use for the detector mask</h2>
+<p id="para-16">The two examples call for different follow-up. For the moving point source the discriminating measurement already exists in Gaia. For the extended source the decisive observation would be another spectrum, preferably on a different detector trace. In both cases the original mask predicts the interval to challenge before any competing redshift is chosen.</p>
+<p id="para-17">A catalogue could retain two quantities alongside the track coordinates. The first is the change in fitted line flux after downweighting a strip at common spectral resolution. The second is the winning template family and its margin over the runner-up after excluding the predicted wavelength interval. The first locates an unstable line. The second tells an observer when that line decided the identity or distance of the source.</p>
+<p id="para-18"><strong>Data and computation.</strong> We use public DESI DR1, Gaia DR3 and Legacy Surveys DR9 products. The supplement provides the seven calibrated local arrays and linear weights, mask variants, scan profiles and source identifiers. Its replay recomputes Table <a href="#table-1">1</a> and Figure <a href="#figure-1">1</a> from these intermediates. A new extraction from detector images requires the survey files and calibration products listed in the supplement.</p>
+<p id="para-19"><strong>Research disclosure.</strong> The authors used generative AI tools for data analysis, verification code, figure preparation and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.4235" data-page="5" id="references">References</h2>
+<p class="bib" data-at="0.4235" data-page="5" id="cite.desi"><strong>[1] </strong>DESI Collaboration. Data Release 1 of the Dark Energy Spectroscopic Instrument. <a href="https://arxiv.org/abs/2503.14745" rel="noopener" target="_blank">arXiv:2503.14745</a>.</p>
+<p class="bib" data-at="0.4524" data-page="5" id="cite.pipe"><strong>[2] </strong>J. Guy et al. The spectroscopic data processing pipeline for the Dark Energy Spectroscopic Instrument. <a href="https://arxiv.org/abs/2209.14482" rel="noopener" target="_blank">arXiv:2209.14482</a>.</p>
+<p class="bib" data-at="0.4914" data-page="5" id="cite.vi"><strong>[3] </strong>T.-W. Lan et al. (2023). The DESI survey validation, <a href="https://doi.org/10.3847/1538-4357/aca5fa" rel="noopener" target="_blank">visual inspection of bright galaxies, luminous red galaxies and emission-line galaxies</a>.</p>
+<p class="bib" data-at="0.5354" data-page="5" id="cite.specter"><strong>[4] </strong>DESI Collaboration. <a href="https://github.com/desihub/specter/tree/0.10.1" rel="noopener" target="_blank">Specter, release 0.10.1</a>.</p>
+<p class="bib" data-at="0.5618" data-page="5" id="cite.redrock"><strong>[5] </strong>DESI Collaboration. <a href="https://github.com/desihub/redrock-templates" rel="noopener" target="_blank">Redrock spectral templates</a>.</p>
+<p class="bib" data-at="0.5882" data-page="5" id="cite.gaia"><strong>[6] </strong>Gaia Collaboration. <a href="https://www.cosmos.esa.int/web/gaia/dr3" rel="noopener" target="_blank">Gaia Data Release 3</a>, source catalogue.</p>
+<p class="bib" data-at="0.6146" data-page="5" id="cite.legacy"><strong>[7] </strong>Legacy Surveys. <a href="https://www.legacysurvey.org/dr9/files/" rel="noopener" target="_blank">DR9 data products</a>, Tractor and photometric redshift catalogues.</p>

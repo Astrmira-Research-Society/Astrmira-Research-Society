@@ -10,7 +10,7 @@
     "id": "two-routes-to-zero-regret",
     "title": "Two routes to zero regret",
     "statement": "Fixed divergence preserves every comparison. Alternatively, if all balances are nonnegative and the whole grid is feasible, that rectangle is simultaneously optimal in all scenarios.",
-    "page": 5,
+    "page": 4,
     "source": "Theorems 2.2–2.3"
   },
   {
@@ -31,21 +31,21 @@
     "id": "two-modes-as-two-orthogonal-range-queries",
     "title": "Two modes as two orthogonal range queries",
     "statement": "Splitting each cut-corner wedge between the (x,y) and (x,x+y) planes gives an exact masked solver in O(n³ log²(n+1)) operations with quadratic live storage. The witnesses retain the original lexicographic tie rule.",
-    "page": 10,
-    "source": "Theorem 3.4 (cont.)"
+    "page": 9,
+    "source": "Theorem 3.4"
   },
   {
     "id": "fixed-dimensional-mode-dependence",
     "title": "Fixed-dimensional mode dependence",
     "statement": "Using a k-dimensional polyhedron of winning mode differences gives a bound of 2^O(k²) n³ log^(k+1)(n + 1), avoiding the earlier logarithmic exponent 2k − 1.",
-    "page": 11,
+    "page": 10,
     "source": "Theorem 3.6"
   },
   {
     "id": "a-scalarisation-barrier-already-at-rank-one",
     "title": "A scalarisation barrier already at rank one",
     "statement": "Some unmasked instances have a unique minimax rectangle while every nontrivial endpoint scalarisation selects only rectangles with regret approaching twice optimum.",
-    "page": 12,
+    "page": 11,
     "source": "Proposition 3.7"
   },
   {
@@ -59,7 +59,7 @@
     "id": "a-four-cycle-reduction-at-rank-one",
     "title": "A four-cycle reduction at rank one",
     "statement": "Four t × t integer weight matrices give an unmasked rank-one grid with side 2t + 3 in quadratic time. Minimising rectangles correspond bijectively to coloured four-cycles of minimum absolute weight.",
-    "page": 13,
+    "page": 12,
     "source": "Proposition 3.9"
   },
   {
@@ -73,28 +73,42 @@
     "id": "hardness-of-choosing-the-quotient",
     "title": "Hardness of choosing the quotient",
     "statement": "On a masked-grid quotient problem, deciding whether three exact blocks suffice is strongly NP-complete even on unmasked instances. The construction makes the minimum block count equal to the chromatic number of a supplied graph.",
-    "page": 14,
+    "page": 13,
     "source": "Theorem 3.12"
   },
   {
     "id": "testing-a-single-mode-block",
     "title": "Testing a single mode block",
     "statement": "For polynomially bounded integer fields on a masked grid the recognition procedure returns signs putting all k modes in a single exact block or at most k pairs of rectangles certifying impossibility.",
-    "page": 14,
+    "page": 13,
     "source": "Proposition 3.11"
   },
   {
     "id": "an-additive-certificate-for-approximate-quotients",
     "title": "An additive certificate for approximate quotients",
     "statement": "The additive residual controls every pairwise penalty, each regret and the minimax value. A compressed minimiser stays within this budget in the original problem. For fixed blocks and signs, optimal certificate weights take O(kn² log(kn²+1)) exact rational operations.",
-    "page": 15,
+    "page": 14,
     "source": "Proposition 3.14"
   },
   {
     "id": "residual-aware-regret-bounds",
     "title": "Residual-aware regret bounds",
     "statement": "Six masked interval classes compute upper and lower envelopes in O(n⁶) time from a two-mode approximation and cellwise residual bounds.",
-    "page": 16,
+    "page": 15,
     "source": "Theorem 3.15"
+  },
+  {
+    "id": "shared-face-shift",
+    "title": "Mean removal changes shared-face cancellation",
+    "statement": "In the MethaneAIR interface example, a common face contributes 3/4 of its value on one box and 5/6 on the other after local mean removal. Uncertainty in [−r,r] gives regret r/12 for each choice where uncorrected cancellation would give zero.",
+    "page": 17,
+    "source": "Witness 3.16"
+  },
+  {
+    "id": "prebuffer-separation",
+    "title": "A pre-buffer obstruction to one rectangle",
+    "statement": "In the Clawpack refinement example, two forced cells have a forbidden corner in their bounding rectangle. No single axis-aligned rectangle can cover both and avoid the pre-buffer forbidden cells. The obstruction concerns that interface before buffering and multi-patch clustering.",
+    "page": 17,
+    "source": "Witness 3.17"
   }
 ]

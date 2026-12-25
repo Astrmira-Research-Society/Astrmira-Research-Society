@@ -100,6 +100,10 @@ html:not(.js) .library .ab-shelf {
   --dye: light-dark(#e5e5ee, #1c2235);
   --top: light-dark(#f0f0f5, #252e43);
 }
+.library [data-field='particle'] {
+  --dye: light-dark(#dee8e7, #16292d);
+  --top: light-dark(#ebf1f1, #203339);
+}
 .library .ab-volume[data-form='monograph'] {grid-column:1/-1}
 .library .page-match {display:inline-block;color:var(--blue);font:500 14px/1.6 var(--sans);border-bottom:1px solid var(--hair);margin-top:10px}
 .library[data-form='monograph'] .ab-shelf {max-width:none;padding-inline:0}

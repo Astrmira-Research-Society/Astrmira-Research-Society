@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { type Paper } from './research';
+import { sharedByline, type Paper } from './research';
 import { metadata } from './bibliography';
 import { resultMarkdown } from './results';
 import { chaptersOf, chapterCitation, volumeOf, type Edition } from './monographs';
@@ -52,6 +52,7 @@ export function markdown(p: Paper, withIndex = false, edition: Edition = 'main',
   const heading = [
     '# ' + p.original,
     p.authors.map((a) => a.name).join(', '),
+    sharedByline(p),
     p.date + ' · ' + (p.venue || 'Preprint') + ' · [DOI ' + p.doi + '](https://doi.org/' + p.doi + ')',
     ...(row.conceptDoi ? [`[All versions of this work](https://doi.org/${row.conceptDoi})`] : []),
     `[Full text](${current?.url ?? row.url}) · [PDF](${pdf}) · [Metadata](${row.metadata}) · [BibTeX](${row.citation})`,

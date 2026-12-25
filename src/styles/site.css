@@ -712,6 +712,11 @@ html:not(:lang(zh)) .page-title p {
   margin-top: 25px;
   line-height: 1.8;
 }
+.paper-affiliation {
+  margin-top: 0.45rem;
+  font: 400 0.9rem/1.6 var(--sans);
+  color: var(--secondary);
+}
 .authors a {
   color: var(--blue);
   text-decoration: underline;

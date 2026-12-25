@@ -59,7 +59,8 @@
     "physics": "Statistische Physik",
     "maths": "Mathematik",
     "cs": "Informatik",
-    "astro": "Astrophysik"
+    "astro": "Astrophysik",
+    "particle": "Teilchenphysik"
   },
   "book": {
     "open": "Öffnen",

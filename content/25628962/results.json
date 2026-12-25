@@ -1,0 +1,54 @@
+[
+  {
+    "id": "mixed-degree-product",
+    "title": "Schrijver’s degree product for mixed degrees",
+    "statement": "For every finite simple graph of even degrees, the number of Eulerian orientations is at most the product, over vertices of degree d, of the (d+1)st root of the count for the complete graph on d+1 vertices. The computer-assisted proof gives equality exactly for unions of odd cliques, including isolated vertices.",
+    "page": 2,
+    "source": "Corollary 1.2",
+    "group": "Clique bound"
+  },
+  {
+    "id": "bowtie",
+    "title": "The first deficit occurs on the bowtie",
+    "statement": "Charge each vertex of a noncomplete component log(d+1)/d³. Among connected noncomplete graphs the least log deficit from the clique bound per unit charge is c_B, approximately 0.302048. Only two triangles sharing one vertex attain it, with four Eulerian orientations.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "second-deficit",
+    "title": "A second isolated value and a gap above it",
+    "statement": "After excluding the bowtie, the minimum ratio c_Q = 0.373391… occurs only on the graph formed by one edge and three internally disjoint two-edge paths between its endpoints. It has six orientations. Every other connected noncomplete graph has ratio at least 0.374.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "least-failure",
+    "title": "Restrictions on a least counterexample",
+    "statement": "Block decomposition and the finite comparisons reduce a least failure of the strengthened bound to a two-connected graph with at least twelve vertices and maximum degree at least six.",
+    "page": 3,
+    "source": "Lemma 2.1",
+    "group": "Local comparisons"
+  },
+  {
+    "id": "cut-comparisons",
+    "title": "Two ways to bound a cut",
+    "statement": "After normalizing the two sides of an even cut, a mean over labelled boundary matchings and a quadratic optimization on each side give simultaneous upper bounds on the number of ways to join orientations.",
+    "page": 6,
+    "source": "Lemma 3.1"
+  },
+  {
+    "id": "exterior-law",
+    "title": "A Poisson-binomial law for exterior pairings",
+    "statement": "Under the circuit-weighted exterior law, the number of pairs internal to the exposed ends at a vertex has the law of a sum of independent Bernoulli variables. Its mean then controls the exponential term in the vertex comparison.",
+    "page": 10,
+    "source": "Lemma 4.1"
+  },
+  {
+    "id": "stability-slope",
+    "title": "Sharp control of the charge outside bowties",
+    "statement": "If the total charge is positive and the deficit per charge is at most c_B + ε, the fraction of charge off bowtie components is at most ε/(c_Q − c_B). Disjoint mixtures of the two extremizers attain the slope and fill a dense set of intermediate ratios.",
+    "page": 20,
+    "source": "§6",
+    "group": "Component mixtures"
+  }
+]

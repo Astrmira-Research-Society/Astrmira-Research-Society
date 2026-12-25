@@ -1,0 +1,30 @@
+[
+  {
+    "id": "above-four",
+    "title": "A uniform boundary effect above dimension four",
+    "statement": "In the critical FK–Ising model on a box of radius 2n in dimension d > 4, wiring the boundary instead of leaving it free increases the open probability of every edge in the central box of radius n by order n⁻², uniformly in the edge.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "four-dimensions",
+    "title": "The mixing exponent in four dimensions",
+    "statement": "The new lower bound c n⁻²(log n)⁻² combines with the existing upper bound C n⁻²(log n)⁵ to give exponent two at the upper critical dimension.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "field-erasure",
+    "title": "Retaining a bulk gain after removing a field",
+    "statement": "A comparison of the homogeneous bond increment with the loss from erasing the field inside the box transfers a bulk magnetization estimate to a boundary estimate. The GHS inequality controls the truncated three-spin contribution to the loss.",
+    "page": 2,
+    "source": "§§2–3"
+  },
+  {
+    "id": "bond-increment",
+    "title": "Field exponent for the bulk bond",
+    "statement": "At criticality the homogeneous bond increment has field exponent 2/3. Its upper bound is the squared magnetization, and the lower bound matches up to a constant above dimension four and a logarithmic factor in dimension four.",
+    "page": 4,
+    "source": "Corollary 4.1"
+  }
+]

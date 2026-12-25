@@ -1,0 +1,44 @@
+[
+  {
+    "id": "capacity-slope",
+    "title": "The capacity slope at the dimension",
+    "statement": "For a strictly separated self-similar set of dimension d, the pth power of its Riesz capacity divided by d−p tends to Λ/D as p increases to d. Comparing the first-generation masses gives the slope predicted by Fan and Laugesen.",
+    "page": 2,
+    "source": "Proposition 2.1"
+  },
+  {
+    "id": "finite-part",
+    "title": "The energy saved by reweighting",
+    "statement": "Normalized Hausdorff measure and the equilibrium measure have the same leading pole in their energy. The limiting difference between their finite parts is σ²_F/D, the asymptotic variance of the centered coding potential divided by the mean cross-energy.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "analytic-response",
+    "title": "Analytic dependence through the critical exponent",
+    "statement": "Writing δ = d−p, both the minimum energy multiplied by δ and the equilibrium measure viewed as a functional on Lipschitz functions extend real analytically across δ = 0. The Wasserstein distance W₁ to the natural measure is O(δ).",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "singular-measures",
+    "title": "Linear transport distance and singular measures",
+    "statement": "Positive asymptotic variance gives matching upper and lower bounds of order δ for W₁. For every sufficiently small positive δ the two measures are mutually singular.",
+    "page": 2,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "cantor-variance",
+    "title": "Strict energy saving on the Cantor set",
+    "statement": "Comparing the cross potential along fixed and alternating periodic addresses proves positive variance for the middle-thirds Cantor set and separates the two finite parts without numerical approximation.",
+    "page": 6,
+    "source": "§8"
+  },
+  {
+    "id": "cantor-variation",
+    "title": "Where the Cantor mass moves",
+    "statement": "The two first-generation intervals retain equal mass. At the next generation the first variation transfers mass from the two inner intervals to the two outer ones, giving an explicit transport lower bound.",
+    "page": 7,
+    "source": "§9 and Figure 1"
+  }
+]

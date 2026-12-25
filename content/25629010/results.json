@@ -1,0 +1,51 @@
+[
+  {
+    "id": "selection-curve",
+    "title": "Exact loss for every candidate pool size",
+    "statement": "For a uniformly sampled m-subset of n videos, the expected gap to the best human score is a weighted sum over ranks j ≥ m. The weight is C(j−1,m−1)/C(n,m), applied to the jth ordered human score minus the mean human score in the model’s tie block at rank j.",
+    "page": 2,
+    "source": "Proposition 2.1"
+  },
+  {
+    "id": "single-crossing",
+    "title": "A rank criterion for a single change of winner",
+    "statement": "If the nonzero upper sums of differences between two rankings’ tie-block means change sign once from negative to positive, a positive loss difference cannot turn negative at a larger pool size. Strictly negative upper sums give the challenger a win at every size from two onward.",
+    "page": 2,
+    "source": "Proposition 2.2"
+  },
+  {
+    "id": "ranking-versus-selection",
+    "title": "Better agreement and worse top-one choices",
+    "statement": "On 100 complete LOVE perceptual-quality panels, adding a visual score to generator history raises pooled rank correlation from 0.7703 to 0.8494 and pair accuracy from 0.8199 to 0.8412. For all 30 candidates, mean top-one loss rises from 2.023 to 2.389.",
+    "page": 3,
+    "source": "Table 1"
+  },
+  {
+    "id": "pool-crossover",
+    "title": "The crossover depends on the human target",
+    "statement": "For perceptual quality, adding the visual score reduces loss at pool sizes 2–12 and raises it at 13–30. For text correspondence the combination improves selection at every size from two onward on the 150 complete panels.",
+    "page": 4,
+    "source": "§4"
+  },
+  {
+    "id": "leave-one-generator-out",
+    "title": "How much the crossover moves",
+    "statement": "Removing each generator in turn and refitting preserves the perceptual-quality advantage of the combined score at size five and its disadvantage at size 29 in all 30 runs. The exact crossing varies with the omitted generator.",
+    "page": 4,
+    "source": "§4"
+  },
+  {
+    "id": "tuned-shortlists",
+    "title": "Tuning for a shortlist of three",
+    "statement": "Direct tuning of the shortlist rule lowers perceptual-quality regret from 0.793 to 0.652 on held-out groups. Applying the same procedure to correspondence raises regret from 1.893 to 1.990.",
+    "page": 6,
+    "source": "§6"
+  },
+  {
+    "id": "ties-and-shortlists",
+    "title": "Ties explain a second reversal on TVGE",
+    "statement": "Across 495 complete five-way groups, T2VScore-A ties 1,792 of 4,695 strict human comparisons. Resolving those ties with CLIP raises pair agreement to 0.6443. A CLIP shortlist of two followed by T2VScore-A with CLIP tie-breaking yields 0.5885 regret and the same 165 maximum hits as CLIP alone.",
+    "page": 6,
+    "source": "§7"
+  }
+]

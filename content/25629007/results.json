@@ -1,0 +1,75 @@
+[
+  {
+    "id": "one-angle-bit",
+    "title": "One angular comparison versus three times the exposure",
+    "statement": "In a DUNE-based Poisson model with a unit flux ellipsoid, the near detector counts events by beam mode and eight recoil bands, splitting the first seven by one angle bit. At nominal exposure these 30 counts give worst-case RMS error at most 0.218 far counting standard deviations for the flux shift of a fixed ordering score. With mode and exact recoil energies at triple near exposure, every estimator has risk above 0.220.",
+    "page": 3,
+    "source": "Theorem 2.1",
+    "group": "Exposure"
+  },
+  {
+    "id": "three-counts",
+    "title": "Three counts versus twice the exposure",
+    "statement": "Three angular counts give risk at most 0.232 at nominal near exposure, while exact energy data without angles at double exposure give risk above 0.233. With alternative flux binning, the one-bit and triple-exposure bounds remain separated at 0.218436 and 0.220607.",
+    "page": 3,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "uniform-prediction",
+    "title": "Uniform predictors and lower bounds for continuous data",
+    "statement": "A single matrix of linear weights minimizes a quadratic error bound simultaneously in every flux direction. It works throughout the stated oscillation and matter-profile ranges. Exposure-specific flux pairs give lower bounds for arbitrary estimators of the score shift from continuous recoil energies.",
+    "page": 4,
+    "source": "Proposition 3.1 and §4"
+  },
+  {
+    "id": "blur-and-distortion",
+    "title": "Random blur and systematic distortion have different costs",
+    "statement": "Unknown run-specific angular blur up to 6 mrad RMS allows risk at most 0.269. An unknown recoil-dependent monotone distortion of at most 0.35 mrad can force risk at least 0.271 even with the full list of reported angles and energies.",
+    "page": 7,
+    "source": "§5",
+    "group": "Calibration"
+  },
+  {
+    "id": "conditional-erasure",
+    "title": "The exact displacement needed to erase angular information",
+    "statement": "For a response allowed to vary with horn and recoil, half the largest conditional quantile gap suffices to match the angular outputs of two fluxes and is necessary. For the specified pair the threshold lies above 0.3278 and at most 0.35 mrad.",
+    "page": 9,
+    "source": "§5"
+  },
+  {
+    "id": "stable-cuts",
+    "title": "Four stable cuts across recoil energies",
+    "statement": "A recoil-dependent response shared by the beam modes still allows risk above 0.2638. With stable cuts at 12, 17, 22 and 27 mrad, 128 counts suffice for risk at most 0.260, or 0.262 with the specified 0.001 mrad drift.",
+    "page": 10,
+    "source": "§6"
+  },
+  {
+    "id": "quantile-cuts",
+    "title": "Minimum displacement for matching several modes",
+    "statement": "For atomless inputs on a bounded interval, each hypothesis may use one monotone response shared across modes. The least uniform displacement that makes the output laws agree mode by mode is half the larger of the maximal pooled quantile gap and the widest forced pooling interval in input space.",
+    "page": 11,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "erasure-instability",
+    "title": "Exact erasure can be unstable under small perturbations",
+    "statement": "For two uniform modes on an interval of length L, an arbitrarily small linear tilt of one mode can leave only the endpoint cuts in common. The required displacement with a shared response stays at L/2 even as the laws converge in total variation.",
+    "page": 11,
+    "source": "§6.1"
+  },
+  {
+    "id": "common-response-threshold",
+    "title": "The cost of requiring one response for two horns",
+    "statement": "For the nominal-exposure flux pair, matching the conditional angular laws with one response per recoil shared by both beam modes requires a displacement greater than 21.13859 and at most 21.13860 mrad. Separate mode responses can match them within 0.35 mrad.",
+    "page": 11,
+    "source": "§6.1.1"
+  },
+  {
+    "id": "seven-count-rule",
+    "title": "A single decision rule at two flux radii",
+    "statement": "A fixed rule combining four far and three near counts has error below 0.0099 at radius one and 0.0488 at radius three for each mass ordering. At radius three, every rule observing only the original far scalar has worst-case error above 0.0579.",
+    "page": 15,
+    "source": "Proposition 7.1",
+    "group": "Ordering decision"
+  }
+]

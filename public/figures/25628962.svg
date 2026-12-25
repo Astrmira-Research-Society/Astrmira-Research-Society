@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-99.98}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s linear 0s infinite}
+@keyframes m1{0%{stroke-dashoffset:0}100%{stroke-dashoffset:-99.98}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s linear 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M19,42 19,108 60,75 101,42 101,108 60,75 19,42" class="i" stroke-width="1.45"/><path d="M19,42h0M19,108h0M60,75h0M101,42h0M101,108h0" class="i" stroke-width="6.3"/><ellipse cx="60" cy="75" rx="6.5" ry="6.5" class="g" stroke-width="1.1"/><g class="m0" stroke-dasharray=".02 101"><path d="M19,42 19,108 60,75 101,42 101,108 60,75 19,42" class="g" stroke-width="6.7" pathLength="100"/></g><path d="M133,75 177,24 221,75 177,53 133,75 221,75 177,126 133,75" class="i" stroke-width="1.45"/><path d="M133,75h0M177,24h0M177,53h0M221,75h0M177,126h0" class="i" stroke-width="6.3"/><ellipse cx="133" cy="75" rx="6.5" ry="6.5" class="g" stroke-width="1.1"/><ellipse cx="221" cy="75" rx="6.5" ry="6.5" class="g" stroke-width="1.1"/><g class="m1" stroke-dasharray=".02 101"><path d="M133,75 177,24 221,75 177,53 133,75 221,75 177,126 133,75" class="g" stroke-width="6.7" pathLength="100"/></g>
+</g>
+</svg>

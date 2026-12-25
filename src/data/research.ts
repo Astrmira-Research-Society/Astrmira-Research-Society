@@ -17,6 +17,17 @@ export type Paper = Omit<PaperRecord, 'authors' | 'form'> & {
   venue?: string;
 };
 
+export function institutions(author: Author): string[] {
+  const names = 'affiliation' in author && author.affiliation;
+  return names ? [names].flat() : [];
+}
+
+// Only display a shared byline when every author lists the same institutions.
+export function sharedByline(paper: Paper) {
+  const lines = paper.authors.map(author => institutions(author).join(' · '));
+  return lines.every(line => line === lines[0]) ? lines[0] : '';
+}
+
 const membersByOrcid = new Map(members.filter(m => m.orcid).map(m => [m.orcid, m.slug]));
 
 export const papers: Paper[] = records.map(record => {

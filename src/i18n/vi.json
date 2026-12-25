@@ -59,7 +59,8 @@
     "physics": "Vật lý thống kê",
     "maths": "Toán học",
     "cs": "Khoa học máy tính",
-    "astro": "Vật lý thiên văn"
+    "astro": "Vật lý thiên văn",
+    "particle": "Vật lý hạt"
   },
   "book": {
     "open": "Mở",

@@ -9,7 +9,7 @@
   {
     "id": "the-exact-upper-surface",
     "title": "The exact upper surface",
-    "statement": "For each feasible triple of pair probabilities, the supremum of the probability of a common cluster is an explicit function of those probabilities with a representation using a single Gaussian variable.",
+    "statement": "For three marked vertices in free FK–Ising and each feasible triple of pair probabilities, the supremum of the probability of a common cluster is an explicit function of those probabilities with a representation using a single Gaussian variable.",
     "page": 3,
     "source": "Theorem 2.1"
   },
@@ -23,14 +23,14 @@
   {
     "id": "the-sharp-curve-at-a-fixed-ratio",
     "title": "The sharp curve at a fixed ratio",
-    "statement": "For c > 0 and q = ab/c, the curve g(q) bounds T/c in both independent bond percolation and FK–Ising. In FK–Ising it gives the exact supremum for each q. The endpoints give equality and the inequality is strict on finite networks for 0 < q < 1.",
+    "statement": "For three vertices with pair probabilities a, b, c where c > 0, set q = ab/c and let T be the triple probability. The curve g(q) bounds T/c in both independent bond percolation and FK–Ising. In FK–Ising it gives the exact supremum for each q. The endpoints give equality and the inequality is strict on finite networks for 0 < q < 1.",
     "page": 5,
     "source": "Theorem 3.1"
   },
   {
     "id": "optimal-constant-on-simple-cubic-graphs",
     "title": "Optimal constant on simple cubic graphs",
-    "statement": "The triple probability satisfies T² ≤ (8/π)abc. The constant remains sharp for simple cubic graphs with one common bond parameter per graph, allowed to vary along the sequence.",
+    "statement": "For three vertices in free FK–Ising, the triple probability satisfies T² ≤ (8/π)abc. The constant remains sharp for simple cubic graphs with one common bond parameter per graph, allowed to vary along the sequence.",
     "page": 5,
     "source": "Theorem 3.1 and §4"
   },
@@ -42,24 +42,59 @@
     "source": "Eq. (R7)"
   },
   {
+    "id": "one-set",
+    "title": "The sharp constant survives one arbitrary set",
+    "statement": "For two vertices and a set in finite free FK–Ising, let a and b be the two set-hit probabilities, c the vertex connection probability and T the probability that one cluster meets all three. Then T² ≤ (8/π)abc with optimal constant, including a bound for predictably selected sources.",
+    "page": 12,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "separating-layer",
+    "title": "Separators break the vertex curve",
+    "statement": "If the set separates the vertices, the best constant in c ≤ K ab lies between π/2 and 8/π. Two slabs joined through a layer of hubs approach c/(ab) = π/2 and show that the sharp fixed-ratio vertex curve fails for sets.",
+    "page": 13,
+    "source": "§6.1 and Theorem 6.1"
+  },
+  {
+    "id": "three-sets",
+    "title": "An odds bound for three arbitrary sets",
+    "statement": "For three sets with pair connection probabilities a, b, c in (0,1), the squared odds of one cluster hitting all three are at most 8/π times the product of the three pair odds. The bound T² ≤ (1 + 8/π)abc holds also at the endpoints.",
+    "page": 14,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "sparse-sets",
+    "title": "The sharp small-probability limit",
+    "statement": "For three arbitrary sets, the supremum of T²/(abc) over positive pair probabilities bounded by ε tends to 8/π as ε decreases to zero.",
+    "page": 14,
+    "source": "Theorem 7.1"
+  },
+  {
+    "id": "separator-size",
+    "title": "Separator size matters above cluster weight two",
+    "statement": "For real cluster weight q > 2 and a separating set of k vertices, the optimal factor in c ≤ K ab is q^(k−1). Gluing two free sides bounds the factor and a pair of terminal gadgets approaches it.",
+    "page": 15,
+    "source": "§7, comparison for q > 2"
+  },
+  {
     "id": "a-rare-partition-forces-near-independence",
     "title": "A rare partition forces near independence",
     "statement": "Write a, b and c for the xy, xz and yz connection probabilities, T for common connectivity and D = a − T for the chance that only x and y connect. In independent bond percolation and FK–Ising, 0 ≤ T − bc ≤ h⁻¹(D) − D, where h(t) = 1 − g(1 − t) uses the sharp curve of Theorem 3.1.",
-    "page": 12,
-    "source": "Theorem 6.1"
+    "page": 16,
+    "source": "Theorem 8.1"
   },
   {
     "id": "two-asymmetric-percolation-questions",
     "title": "Two asymmetric percolation questions",
     "statement": "Writing s for the all-separate probability, D < h(ε) controls both the covariance T − bc and the absolute partition imbalance Ts − (b − T)(c − T) by ε. This gives quantitative forms of the questions of Gladkov and Zimin and of Gladkov for independent bonds.",
-    "page": 12,
-    "source": "Theorem 6.1 and endpoint asymptotics"
+    "page": 16,
+    "source": "Theorem 8.1 and endpoint asymptotics"
   },
   {
     "id": "the-optimal-logarithmic-constant-in-fk-ising",
     "title": "The optimal logarithmic constant in FK–Ising",
     "statement": "Over finite FK–Ising networks with D ≤ d, the supremum of T − bc multiplied by log(1/d) tends to 0.10023698867… as d decreases to zero. The same limit holds for the absolute partition imbalance. The optimizing parameter solves 2t tanh t = 1.",
-    "page": 12,
-    "source": "§6, equation (C1)"
+    "page": 16,
+    "source": "§8, equation (C1)"
   }
 ]

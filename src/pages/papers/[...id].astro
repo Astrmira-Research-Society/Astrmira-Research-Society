@@ -5,7 +5,7 @@ import '../../styles/site.css';
 import '../../styles/motion.css';
 import '../../styles/reader.css';
 import '../../styles/trajectory.css';
-import { papers, paperPath, type Paper } from '../../data/research';
+import { papers, paperPath, sharedByline, type Paper } from '../../data/research';
 import { manuscript, pages } from '../../data/manuscript';
 import { origin,schema,citations } from '../../data/bibliography';
 import Locale from '../../components/Locale.astro';
@@ -164,6 +164,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             <div class="folio-meta"><span>{p.source}</span><i></i><time>{p.date}</time><i></i>{p.venue || 'Preprint'}{book?.expanded && <><i></i>{expanded?'Expanded edition':'Main edition'}</>}</div>
             <h1>{p.original}</h1>
             <p class="contributors">{p.authors.map((a,i)=><>{i?', ':''}{a.orcid?<a href={'https://orcid.org/'+a.orcid}>{a.name}</a>:a.name}</>)}</p>
+            {sharedByline(p) && <div class="paper-affiliation">{sharedByline(p)}</div>}
             <div class="reading-access">
               <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
               <a href="paper.md">Markdown</a>

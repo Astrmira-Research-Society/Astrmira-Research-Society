@@ -1,0 +1,54 @@
+[
+  {
+    "id": "branching-criterion",
+    "title": "A criterion for Hamiltonicity with high probability",
+    "statement": "For a fixed Hamiltonian base, a random M-lift is Hamiltonian with probability tending to one exactly when three or more edges that vary across fractional two-factors meet at some vertex. In particular, minimum degree at least three suffices for such a base.",
+    "page": 2,
+    "source": "Theorem 1.1",
+    "group": "Branching choices"
+  },
+  {
+    "id": "parity-subsequence",
+    "title": "A parity condition without a Hamiltonian base",
+    "statement": "Assume a fractional two-factor exists, the usable support is connected and forced edges are acyclic. If every choice component branches, Hamiltonicity holds with high probability along lift sizes M for which M times the residual demand sum is even in every component.",
+    "page": 2,
+    "source": "Lemma 2.1"
+  },
+  {
+    "id": "forced-cycle",
+    "title": "An exact probability for a forced cycle",
+    "statement": "A proper cycle of forced edges rules out a Hamilton cycle in the lift. When the forced cycle spans the base, the lift is Hamiltonian with probability exactly 1/M because the permutation around that cycle must itself be a single cycle.",
+    "page": 2,
+    "source": "§1",
+    "group": "Cyclic choices"
+  },
+  {
+    "id": "zero-law",
+    "title": "Two cyclic regimes with vanishing probability",
+    "statement": "With connected usable support, acyclic forced edges and only cycles of choice edges, any odd choice cycle forces the Hamiltonicity probability to tend to zero. So does a single even cycle if the graph obtained by replacing each forced path with one edge is bipartite.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "intermediate-law",
+    "title": "Probabilities bounded away from both extremes",
+    "statement": "Under the same support and acyclicity hypotheses, suppose all choice cycles are even. The probability stays bounded away from zero and one when the contracted system is nonorientable, or when it is orientable with at least two choice cycles. The base need not be Hamiltonian.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "eight-cycle",
+    "title": "A non-Hamiltonian base with Hamiltonian lifts",
+    "statement": "An eight-cycle with four additional paths has no Hamilton cycle because either alternating choice closes a proper circuit. Its nonorientable choice system nevertheless gives a positive lower limit for Hamiltonicity in random lifts.",
+    "page": 1,
+    "source": "§1 and Theorem 1.2"
+  },
+  {
+    "id": "shared-completion",
+    "title": "Closing two circuits with one random matching",
+    "statement": "For two fixed perfect matchings differing on d pairs, condition a uniform cross-matching to close the first into one circuit. The conditional probability of also closing the second is O((d+1)⁻¹) when both fixed matchings cross throughout and O(1/√(d+1)) in general.",
+    "page": 13,
+    "source": "Lemma 5.1",
+    "group": "Matching estimates"
+  }
+]

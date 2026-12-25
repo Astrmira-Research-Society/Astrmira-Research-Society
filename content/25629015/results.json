@@ -1,0 +1,37 @@
+[
+  {
+    "id": "track-associations",
+    "title": "From detector crossings to seven spectral lines",
+    "statement": "The DESI DR1 search finds 87 distinct detector exceedances. Of 33 crossings with an eligible catalogue record, seven lie within 3 Å of a fitted line center. Five of those lines have finite positive errors and formal signal-to-noise above five.",
+    "page": 2,
+    "source": "§2"
+  },
+  {
+    "id": "paired-extraction",
+    "title": "The sensitivity of the apparent Hβ line",
+    "statement": "For DESI target 2781886887755791, setting the weights to zero in a strip of half-width 1.2 pixels along the predicted track reduces the fitted Hβ flux from 31.60 to 4.53 in the table’s units. Both extractions use the archived spectral resolution.",
+    "page": 3,
+    "source": "Table 1"
+  },
+  {
+    "id": "stellar-fit",
+    "title": "A narrow mask reverses the preferred template",
+    "statement": "Masking 8290.31–8297.80 Å in the archived spectrum changes the galaxy-minus-star χ² difference from −150.55 to +80.31. The fitted stellar velocity shifts by less than 1.5 km/s. Gaia independently measures significant proper motion for this source catalogued at z = 0.705346.",
+    "page": 4,
+    "source": "§4.1 and Table 2"
+  },
+  {
+    "id": "extended-target",
+    "title": "A second redshift consistent with photometry",
+    "statement": "For extended source 39633445780980445, masking 7994.10–8001.73 Å around the predicted track crossing at the apparent [O III] line moves the galaxy fit from z = 0.596844 to 0.137336. The latter lies in the central 68% photometric interval. A second spectroscopic exposure could distinguish the alternatives.",
+    "page": 4,
+    "source": "§4.2 and Table 2"
+  },
+  {
+    "id": "scope-of-flags",
+    "title": "What the track test flags",
+    "statement": "The comparison tests whether a specific measurement depends on pixels along a predicted detector track. Its selected sample supports inspection of sensitive spectra and does not estimate a catalogue-wide redshift error rate.",
+    "page": 5,
+    "source": "§5"
+  }
+]

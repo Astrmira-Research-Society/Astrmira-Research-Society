@@ -77,6 +77,12 @@ function form(
       );
       return [v[0] + q * 0.41, v[1] + 0.033 * q, v[2] + 0.07 * sin(f * 6)];
     }
+    case 'particle': {
+      const radius = 0.52 + 0.32 * x;
+      return rotate([radius * c, radius * s, 0.14 * x], 0.75, 0.5 * x, b);
+    }
+    case 'neutrinos':
+      return [0.9 * c, 0.47 * s * cos(b), 0.47 * s * sin(b) + 0.16 * cos(2 * a)];
     case 'motion':
       return [0.86 * c, 0.33 * sin(a * 2 + 1.5 * x) + 0.32 * s * x, 0.5 * s + 0.4 * sin(b + 0.7 * c)];
     case 'ising': {
@@ -210,6 +216,8 @@ const orientations: Record<string, Vec> = {
   maths: [0.31, -0.12, -0.31],
   cs: [-0.45, 0.57, 0.15],
   astro: [0.11, 0.22, 0.29],
+  particle: [0.2, -0.18, 0.21],
+  neutrinos: [0.46, 0.52, -0.27],
   motion: [0.15, -0.08, -0.15],
   ising: [0.19, -0.41, 0.67],
   rare: [0.61, -0.44, -0.1],

@@ -59,7 +59,8 @@
     "physics": "Física estatística",
     "maths": "Matemática",
     "cs": "Computação",
-    "astro": "Astrofísica"
+    "astro": "Astrofísica",
+    "particle": "Física de partículas"
   },
   "book": {
     "open": "Abrir",

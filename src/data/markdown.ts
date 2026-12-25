@@ -8,7 +8,7 @@ import {
   type Language,
 } from './site';
 import { members } from './members';
-import { categories, featuredBooks, homeSelection, papers, topics, worksOf, type Paper } from './research';
+import { categories, featuredBooks, homeSelection, papers, sharedByline, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
 import { resultMarkdown } from './results';
@@ -54,6 +54,7 @@ function overview(p: Paper, lang: Language) {
   return doc(
     '# ' + p.original,
     authorLine(p),
+    sharedByline(p),
     link(p.pages ? labels.full : labels.abstract, m.url) + ' · ' + resources(p),
     '## ' + labels.abstract,
     p.abstract,

@@ -112,7 +112,7 @@
   {
     "id": "a-correction-supported-on-finitely-many-degrees",
     "title": "A correction supported on finitely many degrees",
-    "statement": "For every simple graph of positive even degrees, excess log count over the clique product is bounded by a universal constant times the number of vertices below a fixed degree threshold. The unrestricted exact product inequality for mixed degrees remains open.",
+    "statement": "For every simple graph of positive even degrees, excess log count over the clique product is bounded by a universal constant times the number of vertices below a fixed degree threshold.",
     "page": 66,
     "source": "§21, Corollary"
   }

@@ -1,5 +1,5 @@
 ---
-import {paperPath,topics,related} from '../../../data/research';
+import {paperPath,topics,related,sharedByline} from '../../../data/research';
 import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
@@ -63,6 +63,7 @@ const book=volumeOf(p), l=library[lang];
             ? <a class="member-author" href={url(lang,'members/'+member.slug)}><Bookplate member={member} size="byline"/>{a.name}</a>
             : a.orcid ? <a href={'https://orcid.org/'+a.orcid}>{a.name}</a> : a.name}</>;
         })}</p>
+        {sharedByline(p) && <div class="paper-affiliation" lang="en" dir="ltr">{sharedByline(p)}</div>}
         <div class="study-actions">
           {book ? editionsOf(book).map(ed=><Link href={editionPath(p,ed)+'?lang='+lang}>{(book.expanded ? l[ed] : l.readBook)+' · '+book[ed]+' '+l.pages}</Link>) : <ReadPaper lang={lang} paper={p} />}
           {book && <a href="#contents">{u.contents}</a>}

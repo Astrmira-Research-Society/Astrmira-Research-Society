@@ -60,7 +60,8 @@
     "physics": "統計物理",
     "maths": "數學",
     "cs": "電腦科學",
-    "astro": "天體物理"
+    "astro": "天體物理",
+    "particle": "粒子物理"
   },
   "book": {
     "open": "翻閱",

@@ -1,4 +1,4 @@
-import { paperPath, type Paper, paperByDoi, topics } from './research';
+import { institutions, paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
 import { workPath, topicPath } from './indexing';
 import { chaptersOf, volumeOf, editionsOf, editionPath } from './monographs';
@@ -158,7 +158,7 @@ export function schema(p: Paper) {
       name: a.name,
       familyName: a.family,
       givenName: a.given,
-      affiliation: 'affiliation' in a && a.affiliation ? { '@type': 'Organization', name: a.affiliation } : undefined,
+      affiliation: institutions(a).map(name => ({ '@type': 'Organization', name })),
       '@id': a.orcid ? 'https://orcid.org/' + a.orcid : undefined,
       url: a.member
         ? origin + '/en/members/' + a.member + '/'

@@ -1,0 +1,172 @@
+<h2 data-at="0.3796" data-num="1" data-page="1" id="sec-1">The choice behind a correlation</h2>
+<p id="para-1">Suppose an editor has one clip from each of thirty generators for the same prompt. One evaluator sees each video. A second looks up how well its generator performed on other prompts. A third combines both signals. Which should choose the clip? On a complete panel of deposited perceptual scores the combined predictor gives the highest correlation <em>and</em> the best pair accuracy. The lookup gives a better final choice. If the editor receives only five randomly chosen generators, the combined rule wins again.</p>
+<p id="para-2">This dependence on the number of options can be measured without resampling videos or calling a model. We first derive the exact selection curve for a finite pool. We apply it to a public reproduction of LOVE [<a href="#cite.love">1</a>, <a href="#cite.repro">2</a>] and to the TVGE tables of T2VScore [<a href="#cite.tvge">3</a>, <a href="#cite.repo">4</a>]. The experiments use archived predictions and aggregate human mean opinion scores (MOS). In a separate study [<a href="#cite.play">5</a>] the input presentation of a video varied. Here every input and every prediction stays fixed.</p>
+<figure data-at="0.6012" data-page="1" id="figure-1"><img alt="Expected loss against the best available candidate as the pool grows" height="794" loading="lazy" src="/papers/25629010/figure-1.png" width="2571"/><figcaption><strong>Figure 1. </strong>Expected loss against the best available candidate as the pool grows. Each point averages over all subsets of that size within each group. One candidate per generator. The left and middle panels use 0–100 MOS, the right uses 1–5. Axes differ. The combined rule in the left panel loses its lead over generator history at size thirteen.</figcaption></figure>
+<h2 data-at="0.0818" data-num="2" data-page="2" id="sec-2">An exact curve for a fixed score bank</h2>
+<p id="para-3">For a prompt group let <span class="math inline">s_i</span> denote a score and <span class="math inline">y_i</span> the target rating, both higher-is-better. For a uniform subset <span class="math inline">B</span> of size <span class="math inline">m</span> drawn without replacement from <span class="math inline">n</span> candidates, choose <span class="math inline">J</span> uniformly among score maximizers in <span class="math inline">B</span>. Define <span class="math display">R_m(s,y)=\mathbb E_B\left[\max_{i\in B} y_i-y_J\right],</span> including tie randomness in the expectation. The comparator is the best <em>available</em> video. A second question is whether a shortlist of size <span class="math inline">k</span> from the full set contains any MOS maximizer. Its regret is the difference between the group maximum and the best MOS retained. This measures what a perfect final reviewer could recover.</p>
+<div class="statement" data-at="0.2773" data-page="2" id="theorem-2.1"><p id="para-4"><strong>Proposition 2.1</strong>. Let <span class="math inline">y_{(j)}</span> denote the <span class="math inline">j</span>th smallest target and <span class="math inline">\bar y_{[j]}</span> the average target in the score-tie block occupying rank <span class="math inline">j</span> in ascending score order. Then <span class="math display">R_m=\sum_{j=m}^n\frac{\binom{j-1}{m-1}}{\binom nm}
+          (y_{(j)}-\bar y_{[j]}).</span></p></div>
+
+<p id="para-5"><em>Proof.</em> Break all ties with a uniform permutation before sampling. The largest sampled rank is <span class="math inline">j</span> precisely when the remaining <span class="math inline">m-1</span> ranks come from its <span class="math inline">j-1</span> predecessors. Conditional on that rank the tie permutation gives the block mean. Apply the same counting identity in the human order and subtract. <span class="math inline">\square</span></p>
+<p id="para-6">At <span class="math inline">m=2</span> each reversed pair costs its human score gap divided by <span class="math inline">\binom n2</span>, with half the cost for a tie. At <span class="math inline">m=n</span> only the highest score block matters. To see how one regime turns into the other, compare a baseline <span class="math inline">A</span> to a challenger <span class="math inline">B</span>. Write <span class="math display">b_j=\mathbb{E}_{\rm group}(\bar y_{[j]}^A-\bar y_{[j]}^B),\qquad
+ S_l=\sum_{j=l}^n b_j,\qquad \Delta_m=R_m(B)-R_m(A),</span> where <span class="math inline">R_m</span> in the last expression is averaged over groups. Thus a positive <span class="math inline">S_l</span> means that the upper <span class="math inline">n-l+1</span> positions of the baseline carry more total human quality. Both orders list the same candidates, so <span class="math inline">S_1=0</span>.</p>
+<div class="statement" data-at="0.5959" data-page="2" id="theorem-2.2"><p id="para-7"><strong>Proposition 2.2</strong> (A single change of winner). For <span class="math inline">2\le m\le n</span>, <span class="math display">\Delta_m=\sum_{l=m}^n
+ \frac{\binom{l-2}{m-2}}{\binom nm} S_l .</span> If the nonzero upper sums <span class="math inline">S_2,\ldots,S_n</span> run from negative to positive with just one sign change, a positive <span class="math inline">\Delta_m</span> cannot be followed by a negative one. If all upper sums are negative, the challenger wins at every budget of at least two.</p></div>
+
+<p id="para-8"><em>Proof.</em> The term for the best available candidate cancels. Substitute <span class="math inline">b_j=S_j-S_{j+1}</span>, with <span class="math inline">S_{n+1}=0</span>, and apply Pascal’s identity. On the support of the weights at <span class="math inline">m</span>, their ratios for <span class="math inline">m+1</span> versus <span class="math inline">m</span> are <span class="math display">\frac{m+1}{n-m}\frac{l-m}{m-1}.</span> These ratios increase with <span class="math inline">l</span>. Reclassifying the zero weights below <span class="math inline">m</span> has no effect. Multiply the positive terms by at least the ratio at the sign boundary and the negative terms by at most that ratio. This preserves nonnegativity. The last assertion follows directly from the sum. <span class="math inline">\square</span></p>
+<p id="para-9">This test uses the sum of the human ratings at the top of each ranking. A shortlist handed to a reviewer instead depends on the <em>best</em> retained rating. If a boundary tie contributes <span class="math inline">b</span> of <span class="math inline">t</span> entries, <span class="math inline">r</span> of them human-best, and no best appears above the block, then the probability of missing every best entry is <span class="math inline">\binom{t-r}b/\binom tb</span>. Applying the same formula at each distinct human threshold gives the full distribution of the best retained rating.</p>
+<h2 data-at="0.1717" data-num="3" data-page="3" id="sec-3">One clip per generator</h2>
+<p id="para-10"><strong>Data.</strong> We use the archived 9B predictions of the independent LOVE reproduction [<a href="#cite.repro">2</a>], using the two published MOS panels. They give 100 indexed groups for perceptual quality and 150 for text correspondence, each crossed with all thirty generators. The former 3,000 cells are a subset of the latter 4,500. We follow the released grouping convention and multiply the deposited normalized scores by 100. We retain their numerical ties. The correspondence rank correlation of the reproduction is .6491 compared with .7466 reported for the original result. We use the reproduction consistently for all comparisons.</p>
+<p id="para-11"><strong>Permitted information.</strong> In five folds by group index modulo five, fit the generator mean <span class="math inline">A_g</span> of MOS and <span class="math inline">\bar s_g</span> of the score on the other four folds. The combined predictor adds <span class="math inline">\hat\beta(s-\bar s_g)</span> to <span class="math inline">A_g</span>, with a common least-squares slope estimated after centering within generator. Every held-out prediction is frozen before any subset average. Generator identity is available and all generators recur across prompts. For a new generator the identity rule has no estimate. Global Spearman uses midranks, pair agreement skips equal human labels and gives half credit to equal model scores. All regret averages weight groups equally.</p>
+<figure data-at="0.4489" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Out-of-fold selection on complete groups. Hits are expected numbers of groups retaining at least one human maximum, including fractional tie credit. The columns at <span class="math inline">k=3</span> allow an oracle to choose among the three retained videos.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Criterion</th>
+<th style="text-align: left;">Rule</th>
+<th style="text-align: right;">Pooled <span class="math inline">\rho</span></th>
+<th style="text-align: right;">Pair acc.</th>
+<th style="text-align: right;">Hits@1</th>
+<th style="text-align: right;">Hits@3</th>
+<th style="text-align: right;">Loss@1</th>
+<th style="text-align: right;">Loss@3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Perceptual quality, 100 groups, 43,009 decisive pairs</td>
+<td style="text-align: left;">Raw score</td>
+<td style="text-align: right;">.7934</td>
+<td style="text-align: right;">.8078</td>
+<td style="text-align: right;">21.50</td>
+<td style="text-align: right;">47.92</td>
+<td style="text-align: right;">4.545</td>
+<td style="text-align: right;">1.638</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perceptual quality, 100 groups, 43,009 decisive pairs</td>
+<td style="text-align: left;">Generator</td>
+<td style="text-align: right;">.7703</td>
+<td style="text-align: right;">.8199</td>
+<td style="text-align: right;">47</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">2.023</td>
+<td style="text-align: right;">.770</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perceptual quality, 100 groups, 43,009 decisive pairs</td>
+<td style="text-align: left;">Both</td>
+<td style="text-align: right;">.8494</td>
+<td style="text-align: right;">.8412</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">2.389</td>
+<td style="text-align: right;">.793</td>
+</tr>
+<tr>
+<td style="text-align: left;">Perceptual quality, 100 groups, 43,009 decisive pairs</td>
+<td style="text-align: left;">Uniform choice</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">.5000</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">11.84</td>
+<td style="text-align: right;">17.308</td>
+<td style="text-align: right;">7.268</td>
+</tr>
+<tr>
+<td style="text-align: left;">Correspondence, 150 groups, 64,436 decisive pairs</td>
+<td style="text-align: left;">Raw score</td>
+<td style="text-align: right;">.6491</td>
+<td style="text-align: right;">.7376</td>
+<td style="text-align: right;">25.17</td>
+<td style="text-align: right;">64.02</td>
+<td style="text-align: right;">7.241</td>
+<td style="text-align: right;">1.963</td>
+</tr>
+<tr>
+<td style="text-align: left;">Correspondence, 150 groups, 64,436 decisive pairs</td>
+<td style="text-align: left;">Generator</td>
+<td style="text-align: right;">.5446</td>
+<td style="text-align: right;">.7169</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">7.332</td>
+<td style="text-align: right;">2.436</td>
+</tr>
+<tr>
+<td style="text-align: left;">Correspondence, 150 groups, 64,436 decisive pairs</td>
+<td style="text-align: left;">Both</td>
+<td style="text-align: right;">.7190</td>
+<td style="text-align: right;">.7592</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">5.111</td>
+<td style="text-align: right;">1.893</td>
+</tr>
+<tr>
+<td style="text-align: left;">Correspondence, 150 groups, 64,436 decisive pairs</td>
+<td style="text-align: left;">Uniform choice</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">.5000</td>
+<td style="text-align: right;">5.90</td>
+<td style="text-align: right;">17.49</td>
+<td style="text-align: right;">15.995</td>
+<td style="text-align: right;">7.177</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-12"><strong>The reversal within the same data.</strong> At pool sizes 2, 5 and 10, adding visual evidence reduces perceptual regret from 1.095, 2.288 and 2.676 to .857, 1.980 and 2.549. At sizes 20 and 30 it raises it from 2.369 and 2.023 to 2.637 and 2.389. The raw visual score alone retrieves the human maximum in an expected 21.5 of 100 perceptual groups, against 47 for generator history. Correspondence follows a different pattern. The combined rule reduces loss from 7.332 to 5.111 at thirty, although its shortlist retains fewer exact maxima than the raw checkpoint. Deployment preferences between preserving a winner and reducing the cost of a miss matter even with the candidates held fixed.</p>
+<p id="para-13"><strong>Variation across groups.</strong> At thirty the raw score beats, ties and loses to the identity rule on 18, 22 and 60 perceptual groups, respectively. For the raw minus identity loss difference of 2.521, a paired group bootstrap gives a central 95% range of <span class="math inline">[1.65,3.40]</span>. The correspondence difference is <span class="math inline">-0.091</span> with range <span class="math inline">[-1.51,1.36]</span>. We use 10,000 draws, keeping all fitted predictions fixed. The intervals describe variation in the test panel conditional on those fits. Section <a href="#stability">4</a> varies the training groups as well.</p>
+<h2 data-at="0.1888" data-num="4" data-page="4" id="stability">Why the winner changes</h2>
+<p id="para-14">Take generator history as <span class="math inline">A</span> and the combination as <span class="math inline">B</span>. For perceptual quality their upper sums, computed from the out-of-fold scores with rational arithmetic, are <span class="math display">S_{30}=187/512,\qquad S_{29}=15/16,\qquad
+ \max_{2\le l\le28} S_l=S_{28}=-133/512 .</span> The top one and top two positions favour generator history. Every longer proper prefix read from the top favours the combination. Proposition <a href="#theorem-2.2">2.2</a> leaves room for just one switch. Evaluating the two adjacent budgets gives <span class="math inline">\Delta_{12}=-0.03230</span> and <span class="math inline">\Delta_{13}=+0.01353</span>. For text correspondence all 29 upper sums are negative. The same score correction then helps throughout the curve.</p>
+<p id="para-15">The top rank alone receives weight <span class="math inline">m/30</span> in the original rank formula. At five candidates this position costs the combination <span class="math inline">0.061</span> MOS points and the remaining positions save <span class="math inline">0.369</span>. At twenty the top position costs <span class="math inline">0.243</span> and the remaining positions cost another <span class="math inline">0.025</span>. As choices accumulate the advantage of ordering moderately good options recedes.</p>
+<figure data-at="0.4604" data-page="4" id="figure-2"><img alt="Combined minus generator-only regret" height="769" loading="lazy" src="/papers/25629010/figure-2.png" width="2042"/><figcaption><strong>Figure 2. </strong>Combined minus generator-only regret. Each thin curve drops one generator from training and evaluation and refits the predictors. Below zero the visual residual helps. The full-panel endpoint at thirty is available only to the heavy curve.</figcaption></figure>
+<p id="para-16"><strong>Does a single generator cause the switch?</strong> Remove one generator across all prompts, refit the means and the common slope on the remaining training folds, then evaluate the remaining 29 choices. All thirty deletions give <span class="math inline">\Delta_5&lt;0</span> and <span class="math inline">\Delta_{29}&gt;0</span> for perceptual quality. The precise crossing moves. At twelve candidates generator history wins in five of the thirty panels, and at thirteen it wins in twenty-six. For correspondence the combination wins at both sizes in all thirty panels.</p>
+<p id="para-17"><strong>What changes when the prompts change?</strong> Resample whole prompt groups with replacement within each of the five folds, preserving the fold sizes. All copies of a prompt stay in the same fold. Refit the predictors and recompute both budgets in each of 2,000 resamples. The last column below is formed within each resample, before taking percentiles.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Central 95% of refits</th>
+<th style="text-align: right;"><span class="math inline">\Delta_5</span></th>
+<th style="text-align: right;"><span class="math inline">\Delta_{30}</span></th>
+<th style="text-align: right;"><span class="math inline">\Delta_{30}-\Delta_5</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Perceptual quality</td>
+<td style="text-align: right;"><span class="math inline">[-.534,-.181]</span></td>
+<td style="text-align: right;"><span class="math inline">[-.191,1.158]</span></td>
+<td style="text-align: right;"><span class="math inline">[.154,1.493]</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Correspondence</td>
+<td style="text-align: right;"><span class="math inline">[-1.551,-.965]</span></td>
+<td style="text-align: right;"><span class="math inline">[-4.281,-.561]</span></td>
+<td style="text-align: right;"><span class="math inline">[-2.880,.661]</span></td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-18">The perceptual comparison changes from negative at five to positive at thirty in 1,735 refits. For correspondence this occurs in seven. The clearest perceptual effect is the deterioration of the combination relative to history as the pool grows. Which rule wins at thirty is more sensitive to the prompts. These refits vary the prompts and fitted weights while keeping the published human means fixed.</p>
+<h2 data-at="0.3256" data-num="5" data-page="5" id="sec-5">What the aggregate score rewards</h2>
+<p id="para-19"><strong>Generator differences and hard pairs.</strong> Subtracting the grand mean in a balanced panel yields orthogonal generator, prompt and interaction components. On the perceptual panel these account respectively for 74.34, 9.25 and 16.41 per cent of the raw score–target covariance. The rank correlation after removing both main effects is .5127.</p>
+<p id="para-20">Restricting to the fifteen generators with highest historical MOS drops perceptual agreement from .8078 to .6473. Smaller human gaps could account for this. Within each group and each exact positive numerical MOS gap, compare pairs internal to the fifteen against all other pairs at the same gap. Keep strata containing both kinds and weight each side by the number of internal pairs. The remaining deficit is 7.52 percentage points for quality and 4.00 for correspondence. The comparison holds the prompt and observed score gap fixed across the two types of pair.</p>
+<p id="para-21"><strong>Two objectives.</strong> On the common 100 groups call a candidate dominated if another is at least as good in both coordinates and strictly better in one. In 44 groups the nondominated sets for the two automatic scores and the two human targets are disjoint. Any function of the two scores alone, strictly increasing in each, must select on the automatic frontier, hence must miss the human frontier in those groups. In 18 groups one candidate strictly beats all others on both human coordinates. Twelve of these winners are automatically dominated. Among pairs separated by at least ten human points in both coordinates, 242 of 13,714 suffer reverse weak dominance.</p>
+<h2 data-at="0.7014" data-num="6" data-page="5" id="sec-6">Can direct optimization repair selection?</h2>
+<p id="para-22">For each outer fold form four inner held-out folds from the remaining groups. Fit the means and slope on the other three each time. Write <span class="math inline">B=\hat\beta(s-\bar s_g)</span> and consider <span class="math inline">(1-w)A_g+wB</span>, <span class="math inline">0\le w\le1</span>. The combined predictor corresponds in rank to <span class="math inline">w=1/2</span>. Any pair exchanges order only at a rational crossing of its two affine scores. Evaluate the midpoint of each open interval between pooled crossings and the reference values <span class="math inline">0,1/2,1</span>. On exact objective ties choose the value closest to <span class="math inline">1/2</span>, then the smaller. Refit on all four outer training folds for evaluation. The supplement also tests isolated crossing values.</p>
+<p id="para-23">For perceptual quality, tuning specifically for three-item regret reduces it from .793 to .652. Correspondence regret at three rises from 1.893 to 1.990 under the same procedure. Even exact inner optimization over this finite class can choose a less useful ranking on new groups.</p>
+<h2 data-at="0.1545" data-num="7" data-page="6" id="sec-7">A second mechanism on five-candidate groups</h2>
+<p id="para-24">The TVGE release [<a href="#cite.tvge">3</a>, <a href="#cite.repo">4</a>] contains 2,543 cells over 512 indices. We use the 495 complete groups, comprising 491 distinct prompt strings by exact digest. The other seventeen contain four candidates each. On the same 2,475 cells the rank correlation with alignment is .4770 for T2VScore-A (archived GPT-4V) and .3423 for CLIP. Within groups their respective pair accuracies are .6100 and .6428. Top-one loss is .6730 versus .6061 on the 1–5 scale. Resampling exact prompt clusters gives a paired 95% range <span class="math inline">[.002,.134]</span> for the difference.</p>
+<p id="para-25">Of 4,695 strict human comparisons, T2VScore-A ties 1,792. On the remaining 2,903 pairs it attains .6779 against CLIP’s .6755. On the tied subset CLIP attains .5898. Breaking just those ties by CLIP raises agreement to .6443. This explains why an evaluator can win on the pairs on which it expresses a strict preference and lose overall.</p>
+<p id="para-26">Using CLIP to shortlist two and T2VScore-A to choose between them, with CLIP resolving ties, gives .5885 regret and 165 maximum hits. CLIP alone also obtains 165 hits. The two-stage rule uses two stored T2VScore-A values per group. Its gain comes entirely from making less costly mistakes.</p>
+<h2 data-at="0.4275" data-num="8" data-page="6" id="sec-8">Reporting a selection result</h2>
+<p id="para-27">A useful evaluation specifies where the alternatives come from, how many compete and who breaks ties. The experiments here compare generators on a common prompt. Sampling repeatedly from one generator removes the very signal used by the history baseline. For a shortlist, report both the chance of retaining a winner and the human cost of missing it. The TVGE example shows why both matter.</p>
+<p id="para-28">The accompanying evaluator computes these quantities from grouped scores and human means. A curve can be reported from the same data as a single top-one number. In the perceptual panel the answer at five candidates and the answer at thirty lead an editor to choose different scoring rules.</p>
+<p id="para-29"><strong>Research disclosure.</strong> The authors used generative AI tools for mathematical derivations, data analysis, verification code, figure preparation and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.6856" data-page="6" id="references">References</h2>
+<p class="bib" data-at="0.6856" data-page="6" id="cite.love"><strong>[1] </strong>J. Wang et al. LOVE: Benchmarking and evaluating text-to-video generation and video-to-text interpretation. <a href="https://proceedings.mlr.press/v306/wang26aw.html" rel="noopener" target="_blank">ICML, PMLR 306 (2026)</a>.</p>
+<p class="bib" data-at="0.7292" data-page="6" id="cite.repro"><strong>[2] </strong><code>adamcnoonan</code>. <a href="https://huggingface.co/datasets/adamcnoonan/love-repro-aigve60k/tree/9c536eb515247a7f84c70b7261aa8b10f0333531" rel="noopener" target="_blank">LOVE reproduction on AIGVE-60K, numerical release</a>. <a href="https://github.com/ACNoonan/love-repro-aigve60k" rel="noopener" target="_blank">Implementation and split documentation</a>.</p>
+<p class="bib" data-at="0.7561" data-page="6" id="cite.tvge"><strong>[3] </strong>J. Z. Wu et al. Towards a better metric for text-to-video generation. <a href="https://arxiv.org/abs/2401.07781" rel="noopener" target="_blank">arXiv:2401.07781</a>.</p>
+<p class="bib" data-at="0.7825" data-page="6" id="cite.repo"><strong>[4] </strong><code>linzhiqiu</code> et al. <a href="https://github.com/linzhiqiu/t2v_metrics/tree/6ecb74f92028f42c7e64546d3a71e98c8c73068f" rel="noopener" target="_blank">T2V Metrics, archived TVGE evaluation tables</a>.</p>
+<p class="bib" data-at="0.809" data-page="6" id="cite.play"><strong>[5] </strong>X. Cao and W. Xiao. Same playback, different choices. <a href="https://doi.org/10.5281/zenodo.25606755" rel="noopener" target="_blank">doi:10.5281/zenodo.25606755</a> (2026).</p>
