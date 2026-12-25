@@ -9,50 +9,78 @@
   {
     "id": "undecidability-with-repeated-tile-sides",
     "title": "Undecidability with repeated tile sides",
-    "statement": "The restricted triples (U,0), (V,0), (U,W) suffice, with U ≠ V and W ≠ 0. The shape stays fixed while the words can all vary with the input.",
+    "statement": "The triples (U,0), (V,0), (U,Z) with U, V, Z nonempty binary words, U ≠ V and Z ≠ 0 already suffice. Only the third tile can write more than one bit on the bottom.",
     "page": 1,
     "source": "Theorem 1"
   },
   {
-    "id": "ruling-out-all-short-solutions",
-    "title": "Ruling out all short solutions",
-    "statement": "If bounded evaluation fails at the fuel budget B(L) in the witness theorem, the compiled triple has no match of length at most L. Success of that evaluation does not give a deadline for a match.",
-    "page": 2,
-    "source": "Theorem 2"
+    "id": "walk-bijection",
+    "title": "A bijection between matches and walks",
+    "statement": "For the constructed family, matches correspond exactly to short and long move words starting with a short move. The written tape must have length dK(v), and every landing must read b on the completed tape. The move word determines the entire tile sequence.",
+    "page": 3,
+    "source": "Lemma 2"
   },
   {
-    "id": "why-sharing-a-unary-tile-creates-a-false-match",
-    "title": "Why sharing a unary tile creates a false match",
-    "statement": "In the proposed merger of sampled and ignored letters, every guarded word of length 1+qk with the specified marker at offset k yields a match of exactly q(k+1) tiles. The construction pinpoints why this particular reduction cannot enforce its intended schedule.",
-    "page": 2,
-    "source": "Why a direct merger fails"
+    "id": "two-obstructions",
+    "title": "Two obstructions to finishing a match",
+    "statement": "A positive lead rules out stopping, and a run of h consecutive forbidden sites rules out every completion. At equality the short and long move counts must be tu and (td−1)u for one positive integer u.",
+    "page": 4,
+    "source": "§2.1, equations (3)–(4)"
+  },
+  {
+    "id": "queue-cost",
+    "title": "Charging every step before the target",
+    "statement": "The construction takes a translating queue to a solvable instance exactly when the queue reads its target. If n other reads precede it, the common scale u of the move counts is at least 386 + 16,793,600 n in every match.",
+    "page": 5,
+    "source": "Lemma 4 and §6"
   },
   {
     "id": "converting-a-halt-into-a-finite-match",
-    "title": "Converting a halt into a finite match",
-    "statement": "A second reading of a header consumes the same span while changing the phase of future writes. A simulated halt enables this reading, allowing the remaining lead to be exhausted.",
+    "title": "Two crossings of the same header",
+    "statement": "After detection of the target, two readings traverse the same header and enter the same tail at different writing phases. A change of phase makes the new output readable while the walk exhausts the remaining lead and ends in exact equality.",
     "page": 13,
-    "source": "Part II"
+    "source": "§7 and Figure 3"
   },
   {
     "id": "an-injective-primitive-recursive-compilation",
     "title": "An injective primitive-recursive compilation",
-    "statement": "The construction produces literal binary tiles by bounded arithmetic and word operations without deciding whether the simulated program terminates. The encoding preserves distinct inputs.",
-    "page": 15,
-    "source": "Part III"
+    "statement": "The compiler maps program–argument pairs to literal triples by primitive recursion. A match exists exactly when the program terminates. The length of the first upper word recovers the seed parameter and hence distinguishes the inputs.",
+    "page": 14,
+    "source": "Theorem 9 and §9"
   },
   {
     "id": "every-match-gives-a-computation-budget",
     "title": "Every match gives a computation budget",
-    "statement": "From the length of any match for a compiled instance the proof bounds the fuel required for a successful evaluation. This yields a second undecidability argument by diagonalisation.",
-    "page": 16,
-    "source": "Part III"
+    "statement": "For any match of length L in the image of the compiler, bounded evaluation succeeds at fuel B(L) = max(0, ⌊max(0,L−386)/50,380,800⌋−1). The bound applies to every witness, including ones that are not shortest.",
+    "page": 14,
+    "source": "Theorem 9, equation (14)"
+  },
+  {
+    "id": "ruling-out-all-short-solutions",
+    "title": "Ruling out all short solutions",
+    "statement": "If bounded evaluation fails at B(L), the compiled instance has no match of length at most L. The implication uses monotonicity of the fuel bound and does not require enumerating tile sequences.",
+    "page": 17,
+    "source": "§9, proof of Theorem 9"
+  },
+  {
+    "id": "fixed-count-ratios",
+    "title": "One tile count determines the full match length",
+    "statement": "For every compiled triple the three counts are fixed positive integer coefficients times one common scale u. Any one count determines u and the length. Even the smallest count bounds a successful evaluation budget.",
+    "page": 17,
+    "source": "§9.1"
+  },
+  {
+    "id": "least-frequent-tile",
+    "title": "No computable bound on the least-used tile",
+    "statement": "For every total computable function f there is a solvable triple of total bit length m for which every match uses each of the three tiles more than f(m) times. This follows from the count identities and the bound on the successful trial.",
+    "page": 17,
+    "source": "Corollary 11"
   },
   {
     "id": "the-literal-lean-interface",
     "title": "The literal Lean interface",
-    "statement": "The archived reduction and undecidability statements concern lists of pairs of bit lists with a nonempty witness of valid tile indices. The formalisation includes translation from the internal constructors to those indices.",
-    "page": 17,
-    "source": "Formal verification"
+    "statement": "The Lean development states the reduction for a triple of binary word pairs and a nonempty list of indices in Fin 3. It covers the injective reduction, the fuel bound for each match and the diagonal undecidability argument. The least-used-tile corollary is derived separately in the paper.",
+    "page": 18,
+    "source": "§10"
   }
 ]

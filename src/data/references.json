@@ -367,32 +367,40 @@
   ],
   "25326955": [
     {
-      "page": 16,
-      "text": "M. Shirmohammadi and J. Worrell. Positivity of second-order nearly linearly recurrent sequences. arXiv:2508.00944v4, Theorem 3."
+      "page": 23,
+      "text": "Xu Cao and Wenxuan Xiao. Small probabilistic automata with undecidable acceptance problems. Preprint, 2026. doi:10.5281/zenodo.25327137."
     },
     {
-      "page": 16,
-      "text": "X. Cao and W. Xiao. Transcendental distances between finite Markov chains. First version. doi:10.5281/zenodo.25326955."
+      "page": 23,
+      "text": "Xu Cao and Wenxuan Xiao. Transcendental distances between finite Markov chains. Preprint, version 2.0, 2026. doi:10.5281/zenodo.25397466."
     },
     {
-      "page": 16,
-      "text": "T. Chen and S. Kiefer. On the total variation distance of labelled Markov chains. LICS, 2014. arXiv:1405.2852."
+      "page": 23,
+      "text": "Taolue Chen and Stefan Kiefer. On the total variation distance of labelled Markov chains. In Joint Meeting of the 23rd EACSL Annual Conference on Computer Science Logic and the 29th Annual ACM/IEEE Symposium on Logic in Computer Science (CSL-LICS 2014). ACM, 2014. arXiv:1405.2852, doi:10.1145/2603088.2603099."
     },
     {
-      "page": 16,
-      "text": "S. Kiefer. On computing the total variation distance of hidden Markov models. ICALP, 2018. doi:10.4230/LIPIcs.ICALP.2018.130."
+      "page": 24,
+      "text": "Dmitry Chistikov, Andrzej S. Murawski, and David Purser. Asymmetric distances for approximate differential privacy. In 30th International Conference on Concurrency Theory (CONCUR 2019), volume 140 of LIPIcs, pages 10:1–10:17. Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2019. doi:10.4230/LIPIcs.CONCUR.2019.10."
     },
     {
-      "page": 16,
-      "text": "N. Piterman. From nondeterministic Büchi and Streett automata to deterministic parity automata. Logical Methods in Computer Science 3(3), 2007. doi:10.2168/LMCS-3(3:5)2007."
+      "page": 24,
+      "text": "George Kenison, Joris Nieuwveld, Joël Ouaknine, and James Worrell. Positivity problems for reversible linear recurrence sequences. In 50th International Colloquium on Automata, Languages, and Programming (ICALP 2023), volume 261 of LIPIcs, pages 130:1–130:17. Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2023. doi:10.4230/LIPIcs.ICALP.2023.130."
     },
     {
-      "page": 16,
-      "text": "R. I. Soare. Recursively Enumerable Sets and Degrees. Springer, 1987."
+      "page": 24,
+      "text": "Stefan Kiefer. On computing the total variation distance of hidden Markov models. In 45th International Colloquium on Automata, Languages, and Programming (ICALP 2018), volume 107 of LIPIcs, pages 130:1–130:13. Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2018. doi:10.4230/LIPIcs.ICALP.2018.130."
     },
     {
-      "page": 16,
-      "text": "X. Cao and W. Xiao. Small probabilistic automata with undecidable acceptance problems. Preprint. doi:10.5281/zenodo.25327137."
+      "page": 24,
+      "text": "Joël Ouaknine and James Worrell. Ultimate positivity is decidable for simple linear recurrence sequences. In Automata, Languages, and Programming (ICALP 2014, Part II), volume 8573 of LNCS, pages 330–341. Springer, 2014. doi:10.1007/978-3-662-43951-7_28."
+    },
+    {
+      "page": 24,
+      "text": "Nir Piterman. From nondeterministic Büchi and Streett automata to deterministic parity automata. Logical Methods in Computer Science, 3(3:5), 2007. doi:10.2168/LMCS-3(3:5)2007."
+    },
+    {
+      "page": 24,
+      "text": "Mahsa Shirmohammadi and James Worrell. Positivity of second-order nearly linearly recurrent sequences, 2026. arXiv:2508.00944v4."
     }
   ],
   "25298006": [
@@ -499,28 +507,44 @@
   ],
   "25297734": [
     {
-      "page": 17,
-      "text": "E. L. Post. A variant of a recursively unsolvable problem. Bull. Amer. Math. Soc. 52 (1946), 264–268."
+      "page": 18,
+      "text": "Xu Cao and Wenxuan Xiao. The Post correspondence problem is undecidable with three pairs. Preprint, version 1.1, 2026. doi:10.5281/zenodo.25628591."
     },
     {
-      "page": 17,
-      "text": "A. Ehrenfeucht, J. Karhumäki and G. Rozenberg. The (generalized) Post correspondence problem with lists consisting of two words is decidable. Theoret. Comput. Sci. 21 (1982), 119–144. doi:10.1016/0304-3975(89)90080-7."
+      "page": 18,
+      "text": "Mario Carneiro and the mathlib community. Gödel numbering for partial recursive functions. Lean mathematical library, version 4.35.0, Mathlib.Computability.PartrecCode."
     },
     {
-      "page": 17,
-      "text": "V. Halava, T. Harju and M. Hirvensalo. Binary (generalized) Post correspondence problem. Theoret. Comput. Sci. (2002). doi:10.1016/S0304-3975(01)00157-8."
+      "page": 18,
+      "text": "Andrzej Ehrenfeucht, Juhani Karhumäki, and Grzegorz Rozenberg. The (generalized) Post correspondence problem with lists consisting of two words is decidable. Theoretical Computer Science, 21(2):119–144, 1982. doi:10.1016/0304-3975(89)90080-7."
     },
     {
-      "page": 17,
-      "text": "V. Halava and V. Salo. The Post correspondence problem with four pairs. arXiv:2612.09469."
+      "page": 18,
+      "text": "Yannick Forster, Edith Heiter, and Gert Smolka. Verification of PCP-related computational reductions in Coq. In Interactive Theorem Proving (ITP 2018), volume 10895 of Lecture Notes in Computer Science, pages 253–269. Springer, 2018. doi:10.1007/978-3-319-94821-8_15."
     },
     {
-      "page": 17,
-      "text": "D. Larchey-Wendling and Y. Forster. Hilbert’s tenth problem in Coq. arXiv:2003.04604, §6."
+      "page": 19,
+      "text": "Vesa Halava. A detailed verification of Neary’s PCP(5) construction, 2026. arXiv:2611.29559v2."
     },
     {
-      "page": 17,
-      "text": "X. Cao and W. Xiao. The exact decidability threshold for the infinite Post correspondence problem. doi:10.5281/zenodo.25202792."
+      "page": 19,
+      "text": "Vesa Halava, Tero Harju, and Mika Hirvensalo. Binary (generalized) Post correspondence problem. Theoretical Computer Science, 276(1–2):183–204, 2002. doi:10.1016/S0304-3975(01)00157-8."
+    },
+    {
+      "page": 19,
+      "text": "Vesa Halava and Ville Salo. The Post correspondence problem with four pairs, 2026. arXiv:2612.09469v2."
+    },
+    {
+      "page": 19,
+      "text": "Yuri Matiyasevich and Géraud Sénizergues. Decision problems for semi-Thue systems with a few rules. In Proceedings of the 11th Annual IEEE Symposium on Logic in Computer Science (LICS 1996), pages 523–531. IEEE Computer Society Press, 1996. URL: https://lics.siglog.org/1996/Snizergues-DecisionProblemsfor.html."
+    },
+    {
+      "page": 19,
+      "text": "Turlough Neary. Undecidability in binary tag systems and the Post correspondence problem for five pairs of words. In 32nd International Symposium on Theoretical Aspects of Computer Science (STACS 2015), volume 30 of LIPIcs, pages 649–661. Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2015. doi:10.4230/LIPIcs.STACS.2015.649."
+    },
+    {
+      "page": 19,
+      "text": "Emil L. Post. A variant of a recursively unsolvable problem. Bulletin of the American Mathematical Society, 52:264–268, 1946. doi:10.1090/S0002-9904-1946-08555-9."
     }
   ],
   "25275281": [

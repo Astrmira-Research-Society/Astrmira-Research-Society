@@ -1,5 +1,205 @@
 [
   {
+    "id": "25326955",
+    "date": "2026-12-25",
+    "original": "Transcendence and Thresholds for the Total Variation Distance of Labelled Markov Chains",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25637268",
+    "family": "10.5281/zenodo.25326954",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25637268",
+    "license": "cc-by-4.0",
+    "abstract": "We resolve two questions about the total variation distance between the trace laws of rational labelled Markov chains. Three states suffice for a transcendental distance. In our example the time of the first one retains the entire distance. Deciding whether the distance is at least a given rational threshold is co-r.e.-complete for both finite and infinite words, even when the distance is promised rational. The reduction turns each valid computation into a deficit in a rational sum of absolute values.\nOn one fixed strictly positive binary chain, varying just two entries of a prior makes rationality, algebraicity, bounded-prefix attainment and regular attainment each Σ⁰₂-complete. An optimal observer can stop after four bits on average. For some priors the distance is rational and every finite automaton falls short. For infinite traces the four classifications also hold on seven states with three labels or thirteen with two. In a separate thirteen-state example the distances and their right derivatives at algebraic parameters are jointly algebraically independent.",
+    "keywords": [
+      "Labelled Markov chains",
+      "total variation distance",
+      "Liouville numbers",
+      "algebraic independence",
+      "computability theory",
+      "Transcendental numbers",
+      "threshold comparison",
+      "linear recurrences"
+    ],
+    "versions": [
+      {
+        "title": "Transcendence and Thresholds for the Total Variation Distance of Labelled Markov Chains",
+        "doi": "10.5281/zenodo.25637268",
+        "date": "2026-12-25",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25637268"
+      },
+      {
+        "title": "Transcendental Distances between Finite Markov Chains",
+        "doi": "10.5281/zenodo.25397466",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397466"
+      },
+      {
+        "title": "Transcendental Distances between Finite Markov Chains",
+        "doi": "10.5281/zenodo.25326955",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25326955"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "trace-distance-v3-checks.zip",
+        "url": "https://zenodo.org/records/25637268/files/trace-distance-v3-checks.zip"
+      },
+      {
+        "name": "trace-distance-v3-source.zip",
+        "url": "https://zenodo.org/records/25637268/files/trace-distance-v3-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25327137"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/2603088.2603099"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.CONCUR.2019.10"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2023.130"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2018.130"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-662-43951-7_28"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2168/LMCS-3(3:5)2007"
+      }
+    ],
+    "pages": 24,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25297734",
+    "date": "2026-12-25",
+    "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25637273",
+    "family": "10.5281/zenodo.25297733",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25637273",
+    "license": "cc-by-4.0",
+    "abstract": "We prove that the Post correspondence problem is undecidable for three distinct pairs of nonempty binary words. Two pairs are decidable, so the threshold is exact. The three pairs have the form (U, 0), (V, 0), (U, Z). Only the last pair can write more than one bit on the bottom.\nWe parse a match as a walk that writes the tape on which it moves. A simulated halt allows two crossings of the same stretch of tape. The crossings reach the same site but write different amounts. Switching between them changes the positions inspected on subsequent steps and lets the two strings catch up exactly. We give an injective primitive-recursive reduction, formalized in Lean. Every match bounds the fuel needed to evaluate the original program. Even the number of occurrences of its least used tile supplies such a bound.",
+    "keywords": [
+      "Post correspondence problem",
+      "computability theory",
+      "undecidability",
+      "Lean theorem prover",
+      "formal verification",
+      "tag systems",
+      "word morphisms"
+    ],
+    "versions": [
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25637273",
+        "date": "2026-12-25",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25637273"
+      },
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25628591",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628591"
+      },
+      {
+        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
+        "doi": "10.5281/zenodo.25297734",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297734"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "finite-pcp-three-pairs-v2-checks.zip",
+        "url": "https://zenodo.org/records/25637273/files/finite-pcp-three-pairs-v2-checks.zip"
+      },
+      {
+        "name": "finite-pcp-three-pairs-v2-source.zip",
+        "url": "https://zenodo.org/records/25637273/files/finite-pcp-three-pairs-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(89)90080-7"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-319-94821-8_15"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0304-3975(01)00157-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.STACS.2015.649"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1090/S0002-9904-1946-08555-9"
+      }
+    ],
+    "pages": 19,
+    "html": true
+  },
+  {
     "id": "25628962",
     "date": "2026-12-25",
     "original": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
@@ -1203,84 +1403,6 @@
       }
     ],
     "pages": 23,
-    "html": true
-  },
-  {
-    "id": "25297734",
-    "date": "2026-12-25",
-    "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25628591",
-    "family": "10.5281/zenodo.25297733",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25628591",
-    "license": "cc-by-4.0",
-    "abstract": "We prove that the Post correspondence problem is undecidable for three distinct pairs of nonempty binary words. Together with decidability for two pairs this determines the exact threshold. Undecidability already holds for the triples (U,0), (V,0), (U,W). To close a finite match we give a segment of the output two readings of equal extent. A simulated halt enables the second reading, which changes the phase of subsequent writes and allows the remaining length difference to be exhausted. We give an injective primitive-recursive reduction, formalized in Lean. The length of any match for a compiled instance bounds the fuel needed to evaluate the original program.",
-    "keywords": [
-      "Post correspondence problem",
-      "computability theory",
-      "undecidability",
-      "Lean theorem prover",
-      "formal verification"
-    ],
-    "versions": [
-      {
-        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
-        "doi": "10.5281/zenodo.25628591",
-        "date": "2026-12-25",
-        "version": "1.1",
-        "url": "https://zenodo.org/records/25628591"
-      },
-      {
-        "title": "The Post Correspondence Problem Is Undecidable with Three Pairs",
-        "doi": "10.5281/zenodo.25297734",
-        "date": "2026-12-16",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25297734"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "finite-pcp-three-pairs-checks.zip",
-        "url": "https://zenodo.org/records/25628591/files/finite-pcp-three-pairs-checks.zip"
-      },
-      {
-        "name": "finite-pcp-three-pairs-source.zip",
-        "url": "https://zenodo.org/records/25628591/files/finite-pcp-three-pairs-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1016/0304-3975(89)90080-7"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1016/S0304-3975(01)00157-8"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25202792"
-      }
-    ],
-    "pages": 17,
     "html": true
   },
   {
@@ -6093,86 +6215,6 @@
     ],
     "pages": 19,
     "html": true
-  },
-  {
-    "id": "25326955",
-    "date": "2026-12-18",
-    "original": "Transcendental Distances between Finite Markov Chains",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25397466",
-    "family": "10.5281/zenodo.25326954",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25397466",
-    "license": "cc-by-4.0",
-    "abstract": "Three states suffice for a strictly positive rational binary Markov source to have transcendental total variation distance between two trace laws. The time of the first one retains the entire distance. Within this reset class we prove minimality and an effective rationality versus transcendence dichotomy through dimension three. Without a reset two states already suffice to exclude every regular optimal test. A separate thirteen-state construction gives a Liouville distance and joint algebraic independence along a line of priors. For variable inputs we prove Σ⁰₂-completeness of rationality, algebraicity, finite-depth attainment and attainment by an ω-regular test.",
-    "keywords": [
-      "Labelled Markov chains",
-      "total variation distance",
-      "Liouville numbers",
-      "algebraic independence",
-      "computability theory",
-      "Transcendental numbers"
-    ],
-    "versions": [
-      {
-        "title": "Transcendental Distances between Finite Markov Chains",
-        "doi": "10.5281/zenodo.25397466",
-        "date": "2026-12-18",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25397466"
-      },
-      {
-        "title": "Transcendental Distances between Finite Markov Chains",
-        "doi": "10.5281/zenodo.25326955",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25326955"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "trace-distance-v2-source.zip",
-        "url": "https://zenodo.org/records/25397466/files/trace-distance-v2-source.zip"
-      },
-      {
-        "name": "trace-distance-v2-checks.zip",
-        "url": "https://zenodo.org/records/25397466/files/trace-distance-v2-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.ICALP.2018.130"
-      },
-      {
-        "kind": "cites",
-        "id": "10.2168/LMCS-3(3:5)2007"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25327137"
-      }
-    ],
-    "pages": 16,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25332777",
