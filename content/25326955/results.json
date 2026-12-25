@@ -15,6 +15,13 @@
     "source": "Lemma 2"
   },
   {
+    "id": "unary-finite-words",
+    "title": "Transcendental distance on a one-letter alphabet",
+    "statement": "Emit one letter on each transition labelled 0 and stop at the first 1. The two resulting laws on finite unary words have exactly the same transcendental distance as the infinite binary traces. Word length alone carries all the distinguishing information.",
+    "page": 3,
+    "source": "§2.1"
+  },
+  {
     "id": "exact-equality-despite-a-rationality-promise",
     "title": "Strict comparison, non-strict comparison and equality",
     "statement": "For rational input threshold τ, deciding D > τ is r.e.-complete. Both D ≥ τ and D = τ are co-r.e.-complete. The lower bounds hold even with a promise of rational distance, for infinite traces and for finite words stopped independently by a fair coin before each step.",

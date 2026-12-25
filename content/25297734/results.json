@@ -9,7 +9,7 @@
   {
     "id": "undecidability-with-repeated-tile-sides",
     "title": "Undecidability with repeated tile sides",
-    "statement": "The triples (U,0), (V,0), (U,Z) with U, V, Z nonempty binary words, U ≠ V and Z ≠ 0 already suffice. Only the third tile can write more than one bit on the bottom.",
+    "statement": "The triples (U,0), (V,0), (U,Z) with U, V, Z nonempty binary words, U ≠ V and Z ≠ 0 already suffice. Only the third tile can write more than one bit on the bottom. Equivalently, each morphism takes just two values on three generators, and the two morphisms identify different pairs of generators.",
     "page": 1,
     "source": "Theorem 1"
   },
