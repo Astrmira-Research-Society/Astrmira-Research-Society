@@ -1,5 +1,451 @@
 [
   {
+    "id": "25665323",
+    "date": "2026-12-26",
+    "original": "From cap sets to large sets avoiding 3x + y = 2z + 2w",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665323",
+    "family": "10.5281/zenodo.25665322",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665323",
+    "license": "cc-by-4.0",
+    "abstract": "A cap of size M in dimension n over the field of three elements gives subsets of [N] of size N^(2 log M / (2 log M + n log 3) − o(1)) on which every solution of 3x + y = 2z + 2w is constant. Nine points in dimension three already give exponent 4/7. Lu’s cap bound gives an exponent above 0.59355852. The construction uses two labels. One identifies x with y, the other identifies y, z, w. Recording just the sum of their indices allows both identifications to be completed. We prove a general form of this principle and determine the cost of the binary label on a fixed host. A weighted sunflower construction in the appendix raises the lower bound to 0.593558892.",
+    "keywords": [
+      "additive combinatorics",
+      "cap sets",
+      "solution-free sets",
+      "invariant linear equations",
+      "sunflowers"
+    ],
+    "versions": [
+      {
+        "title": "From cap sets to large sets avoiding 3x + y = 2z + 2w",
+        "doi": "10.5281/zenodo.25665323",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665323"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "shared-sum-caps-source.zip",
+        "url": "https://zenodo.org/records/25665323/files/shared-sum-caps-source.zip"
+      },
+      {
+        "name": "shared-sum-caps-checks.zip",
+        "url": "https://zenodo.org/records/25665323/files/shared-sum-caps-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628519"
+      }
+    ],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25665340",
+    "date": "2026-12-26",
+    "original": "Ehrhart positivity and sharp coefficient comparisons for generalized snake posets",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665340",
+    "family": "10.5281/zenodo.25665339",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665340",
+    "license": "cc-by-4.0",
+    "abstract": "Exchanging left and right in a suffix of a snake word changes every positive-degree Ehrhart coefficient in the same direction. The coefficients decrease if the letters at the cut agree and increase if they differ. We also prove positivity for every word, resolving Conjecture 5.2 of Lee, Vindas-Meléndez and Wang. The two assertions meet in a factorization indexed by the innermost arc across a cut. Its factors have positive order polynomials because a fractional-linear transform of the Ehrhart numerator is a convex combination of normalized Gegenbauer polynomials of parameter 3/2.",
+    "keywords": [
+      "Ehrhart positivity",
+      "order polytopes",
+      "generalized snake posets",
+      "Gegenbauer polynomials",
+      "enumerative combinatorics"
+    ],
+    "versions": [
+      {
+        "title": "Ehrhart positivity and sharp coefficient comparisons for generalized snake posets",
+        "doi": "10.5281/zenodo.25665340",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665340"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "snake-ehrhart-checks.zip",
+        "url": "https://zenodo.org/records/25665340/files/snake-ehrhart-checks.zip"
+      },
+      {
+        "name": "snake-ehrhart-source.zip",
+        "url": "https://zenodo.org/records/25665340/files/snake-ehrhart-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
+    "id": "25665360",
+    "date": "2026-12-26",
+    "original": "Which time delays identify the Hubble constant?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665360",
+    "family": "10.5281/zenodo.25665359",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665360",
+    "license": "cc-by-4.0",
+    "abstract": "Six independent delays from two source redshifts need not determine the distance scale, even with exact angular lens maps. We give a pair of two-plane lenses with eight images, identical delays, identical resolved foreground spectra and Hubble constants of 69.615 and 70.385 km s⁻¹ Mpc⁻¹. Both deflectors have finite mass and decreasing spherical density. The rear one is dark. The construction exploits potential differences between disjoint ray bundles. Given the bending field on each traced patch, we characterize the delay contrasts that eliminate all unknown potential constants. With one adjustable deflector a contrast corresponds to a cycle, and its leverage follows from the measured covariance. We derive a sharp shear cost for changing the potentials between annuli. Finally we exhibit a different ambiguity in one luminous galaxy. Full Newtonian line profiles out to escape coexist with a two per cent change of distance scale for a triply imaged point source.",
+    "keywords": [
+      "strong gravitational lensing",
+      "time-delay cosmography",
+      "Hubble constant",
+      "stellar kinematics",
+      "gravitational lens degeneracies"
+    ],
+    "versions": [
+      {
+        "title": "Which time delays identify the Hubble constant?",
+        "doi": "10.5281/zenodo.25665360",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665360"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "lens-delay-cycles-source.zip",
+        "url": "https://zenodo.org/records/25665360/files/lens-delay-cycles-source.zip"
+      },
+      {
+        "name": "lens-delay-cycles-checks.zip",
+        "url": "https://zenodo.org/records/25665360/files/lens-delay-cycles-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1086/301010"
+      }
+    ],
+    "pages": 25,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25665366",
+    "date": "2026-12-26",
+    "original": "How well can light-lepton data predict tau-neutrino rates?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665366",
+    "family": "10.5281/zenodo.25665365",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665366",
+    "license": "cc-by-4.0",
+    "abstract": "A complete muon scan can leave the tau-neutrino cross section uncertain even when every electron rate is tightly constrained. For positive inclusive charged-current responses we determine the sharp amplification of the electron tolerance and exhibit two responses with identical diagonal entries attaining it. A change of at most 0.355% for electrons can double a matched differential tau rate. In a finite argon quasielastic experiment with 1.065 million ideal tagged electron events, the resolution threshold at ten per cent detection power lies between 52.56 and 52.62 events on a reference of 209.31 at five per cent size. A tighter bound on the divergence response lowers this scale to 5.14 events. We give a complementary reconstruction with muon polarimetry at two beam energies, characterize the loss from unknown spin retention, and optimize which decays to observe.",
+    "keywords": [
+      "tau neutrinos",
+      "neutrino-nucleus scattering",
+      "charged-current interactions",
+      "muon polarimetry",
+      "DUNE"
+    ],
+    "versions": [
+      {
+        "title": "How well can light-lepton data predict tau-neutrino rates?",
+        "doi": "10.5281/zenodo.25665366",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665366"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tau-extrapolation-checks.zip",
+        "url": "https://zenodo.org/records/25665366/files/tau-extrapolation-checks.zip"
+      },
+      {
+        "name": "tau-extrapolation-source.zip",
+        "url": "https://zenodo.org/records/25665366/files/tau-extrapolation-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 27,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25665446",
+    "date": "2026-12-26",
+    "original": "Magnetic pressure at solar wind switchback boundaries: How much of a dip comes from averaging the field?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665446",
+    "family": "10.5281/zenodo.25665445",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665446",
+    "license": "cc-by-4.0",
+    "abstract": "Near the sharpest rotations in Parker Solar Probe switchbacks, averaging the magnetic field before squaring can change even the sign of the inferred magnetic pressure contrast. We separate the contrast into three additive contributions on 208 boundaries in the first two encounters. In one-second windows, directional cancellation accounts for 71 and 80 per cent of the respective mean apparent dips. At one eighth of a second the resolved magnetic pressure dominates in both encounters. A phase average preserves the change of order. In a separate comparison at the cadence of the archived four-samples-per-cycle product, the mean of five squared field magnitudes is closer than the squared mean field to the matched full-rate pressure contrast at 207 of 208 boundaries. The remaining full-rate dips are substantial, especially at short windows. Reporting both averaging orders separates their scale dependence from the effect of unresolved rotation.",
+    "keywords": [
+      "Parker Solar Probe",
+      "solar wind",
+      "magnetic switchbacks",
+      "magnetic pressure",
+      "FIELDS"
+    ],
+    "versions": [
+      {
+        "title": "Magnetic pressure at solar wind switchback boundaries: How much of a dip comes from averaging the field?",
+        "doi": "10.5281/zenodo.25665446",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665446"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "switchback-pressure-source.zip",
+        "url": "https://zenodo.org/records/25665446/files/switchback-pressure-source.zip"
+      },
+      {
+        "name": "switchback-pressure-checks.zip",
+        "url": "https://zenodo.org/records/25665446/files/switchback-pressure-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ad06b4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/abebe5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.4579821"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s11214-016-0244-5"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25665452",
+    "date": "2026-12-26",
+    "original": "Asymptotically optimal signings of Paley matrices",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665452",
+    "family": "10.5281/zenodo.25665451",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665452",
+    "license": "cc-by-4.0",
+    "abstract": "For every odd prime power q, let H_q be the Paley Hadamard matrix of order N = q + 1 or 2(q + 1) according to the residue of q modulo four. By signing its rows and columns one can make the total sum (1 − o(1))N^(3/2), uniformly as q grows. The same switching makes both sets of normalized line sums converge to one in mean square. For the symmetric quadratic character matrix we also construct partitions of prescribed proportions attaining the spectral discrepancy simultaneously on all parts. This determines the first correction to the random-density term for maximum cuts and minimum bisections. The main step is to rotate a function taking fourth roots of unity to one taking diagonal phases by the quadratic character transform.",
+    "keywords": [
+      "Hadamard matrices",
+      "Paley graphs",
+      "matrix excess",
+      "quadratic characters",
+      "spectral graph theory"
+    ],
+    "versions": [
+      {
+        "title": "Asymptotically optimal signings of Paley matrices",
+        "doi": "10.5281/zenodo.25665452",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665452"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "paley-excess-checks.zip",
+        "url": "https://zenodo.org/records/25665452/files/paley-excess-checks.zip"
+      },
+      {
+        "name": "paley-excess-source.zip",
+        "url": "https://zenodo.org/records/25665452/files/paley-excess-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5802/alco.33"
+      }
+    ],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25665478",
+    "date": "2026-12-26",
+    "original": "The range of critical FK–Ising clusters in six dimensions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25665478",
+    "family": "10.5281/zenodo.25665477",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25665478",
+    "license": "cc-by-4.0",
+    "abstract": "Condition the cluster of the origin in critical nearest-neighbor FK–Ising on the six-dimensional integer lattice to leave a Euclidean ball of radius n. We obtain limiting probability 1/9 of hitting an externally tangent ball of the same radius, and 1/4 of crossing a prescribed tangent plane. More generally the rescaled vertex set and counting measure converge jointly, on the scale of large excursions, to the support and occupation measure of quadratic super-Brownian motion. The square of a Green sum seen from a typical cluster vertex grows logarithmically and fixes the lattice normalization. The proof uses a positive magnetic field with the root spin fixed to be negative, turning removal of the cluster into a bounded Laplace test. A separate covariance estimate gives a law of large numbers for the shapes of large clusters counted once at their centroids.",
+    "keywords": [
+      "FK–Ising model",
+      "random-cluster model",
+      "scaling limits",
+      "super-Brownian motion",
+      "random currents"
+    ],
+    "versions": [
+      {
+        "title": "The range of critical FK–Ising clusters in six dimensions",
+        "doi": "10.5281/zenodo.25665478",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665478"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-six-range-checks.zip",
+        "url": "https://zenodo.org/records/25665478/files/fk-six-range-checks.zip"
+      },
+      {
+        "name": "fk-six-range-source.zip",
+        "url": "https://zenodo.org/records/25665478/files/fk-six-range-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628828"
+      }
+    ],
+    "pages": 31,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25326955",
     "date": "2026-12-25",
     "original": "Transcendence and Thresholds for the Total Variation Distance of Labelled Markov Chains",

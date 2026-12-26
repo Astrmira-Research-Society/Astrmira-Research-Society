@@ -7428,5 +7428,179 @@
       "page": 16,
       "text": "R. Wang and Z. Zhang. Simultaneous optimal transport. arXiv:2201.03483."
     }
+  ],
+  "25665323": [
+    {
+      "page": 8,
+      "text": "B. Green. 100 open problems, Problem 16."
+    },
+    {
+      "page": 8,
+      "text": "I. Z. Ruzsa. Solving a linear equation in a set of integers I. Acta Arith. 65 (1993), 259–282."
+    },
+    {
+      "page": 8,
+      "text": "P. Hametner and J. Solymosi. Large solution-free sets via combinatorial degenerations. arXiv:2609.13972."
+    },
+    {
+      "page": 8,
+      "text": "Z. Lu. A constructive lower bound for the growth constant of ternary cap sets. arXiv:2611.30110v2."
+    },
+    {
+      "page": 8,
+      "text": "X. Cao and W. Xiao. A coefficient-uniform power gain for four-term invariant equations. doi:10.5281/zenodo.25628519."
+    }
+  ],
+  "25665340": [
+    {
+      "page": 6,
+      "text": "E. Lee, A. R. Vindas-Meléndez and Z. Wang. Generalized snake posets, order polytopes, and lattice-point enumeration. Discrete Math. 349 (2026), 115072. arXiv:2411.18695v2."
+    },
+    {
+      "page": 6,
+      "text": "B. Braun and A. Jal. Order polytopes of generalized snake posets are h^*-real-rooted. arXiv:2607.00922."
+    },
+    {
+      "page": 6,
+      "text": "P. Alexandersson and A. Jal. Rook matroids and log-concavity of P-Eulerian polynomials. arXiv:2410.00127."
+    },
+    {
+      "page": 6,
+      "text": "R. P. Stanley. Two poset polytopes. Discrete Comput. Geom. 1 (1986), 9–23."
+    },
+    {
+      "page": 6,
+      "text": "NIST Digital Library of Mathematical Functions. Equation 18.18.22, ultraspherical linearization."
+    }
+  ],
+  "25665360": [
+    {
+      "page": 25,
+      "text": "C. S. Kochanek. What do gravitational lens time delays measure? arXiv:astro-ph/0205319."
+    },
+    {
+      "page": 25,
+      "text": "J. Liesenborgs and S. De Rijcke. Lensing degeneracies and mass substructure. arXiv:1207.4692."
+    },
+    {
+      "page": 25,
+      "text": "J. Wagner. Generalised model-independent characterisation of strong gravitational lenses IV. Formalism-intrinsic degeneracies. arXiv:1809.03505."
+    },
+    {
+      "page": 25,
+      "text": "P. Schneider. Generalized multi-plane gravitational lensing. Time delays, recursive lens equation, and the mass-sheet transformation. arXiv:1409.0015."
+    },
+    {
+      "page": 25,
+      "text": "A. J. Shajib et al. TDCOSMO XII. Improved Hubble constant measurement from lensing time delays using spatially resolved stellar kinematics of the lens galaxy. arXiv:2301.02656."
+    },
+    {
+      "page": 25,
+      "text": "J. S. C. Poon et al. Galaxy lens reconstruction based on strongly lensed gravitational waves. Similarity transformation degeneracy and mass-sheet degeneracy. arXiv:2406.06463."
+    }
+  ],
+  "25665366": [
+    {
+      "page": 27,
+      "text": "T. Kozynets, T. Stuttard and D. J. Koskinen. Deep inelastic scattering cross section uncertainties in tau neutrino appearance measurements. arXiv:2409.01258."
+    },
+    {
+      "page": 27,
+      "text": "C. Bourrely, J. Soffer and O. V. Teryaev. Positivity constraints for lepton polarization in neutrino deep inelastic scattering. arXiv:hep-ph/0403176."
+    },
+    {
+      "page": 27,
+      "text": "DUNE Collaboration. Experiment simulation configurations approximating DUNE TDR. arXiv:2103.04797v2."
+    },
+    {
+      "page": 27,
+      "text": "GENIE Collaboration. Tabulated hadron tensors, release 3.06.02. Model implementation by S. Dolan et al., arXiv:2110.14601."
+    },
+    {
+      "page": 27,
+      "text": "O. Tomalak et al. QED radiative corrections for accelerator neutrinos. arXiv:2105.07939."
+    }
+  ],
+  "25665446": [
+    {
+      "page": 7,
+      "text": "A. P. Rasca et al. Switchbacks and associated magnetic holes observed near the Alfvén critical surface. ApJ 959, 10 (2023). doi:10.3847/1538-4357/ad06b4."
+    },
+    {
+      "page": 7,
+      "text": "M. M. Martinović et al. Multiscale solar wind turbulence properties inside and near switchbacks measured by the Parker Solar Probe. ApJ 912, 28 (2021). doi:10.3847/1538-4357/abebe5."
+    },
+    {
+      "page": 7,
+      "text": "M. M. Martinović et al. Switchback database. doi:10.5281/zenodo.4579821."
+    },
+    {
+      "page": 7,
+      "text": "S. D. Bale et al. The FIELDS instrument suite for Solar Probe Plus. Space Sci. Rev. (2016). doi:10.1007/s11214-016-0244-5."
+    },
+    {
+      "page": 7,
+      "text": "NASA SPDF. PSP FIELDS MAG level 2, full cadence and four samples per cycle."
+    },
+    {
+      "page": 7,
+      "text": "FIELDS team. Release notes for PSP FIELDS data release 8, MAG timing and triangle filter compensation."
+    }
+  ],
+  "25665452": [
+    {
+      "page": 7,
+      "text": "R. E. A. C. Paley. On orthogonal matrices. J. Math. Phys. 12 (1933), 311–320."
+    },
+    {
+      "page": 7,
+      "text": "M. Hirasaka, K. Momihara and S. Suda. A new approach to the excess problem of Hadamard matrices. Algebr. Comb. 1 (2018), 697–722. doi:10.5802/alco.33."
+    },
+    {
+      "page": 7,
+      "text": "K. Momihara and S. Suda. Conference matrices with maximum excess and two-intersection sets. Integers 17 (2017), A30."
+    },
+    {
+      "page": 7,
+      "text": "R. Lidl and H. Niederreiter. Finite Fields, 2nd ed., Cambridge University Press, 1997, Ch. 5."
+    },
+    {
+      "page": 7,
+      "text": "A. Weil. On some exponential sums. Proc. Natl. Acad. Sci. USA 34 (1948), 204–207."
+    }
+  ],
+  "25665478": [
+    {
+      "page": 31,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. Ann. of Math. 194 (2021), 163–235. arXiv:1912.07973."
+    },
+    {
+      "page": 31,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 31,
+      "text": "X. Cao and W. Xiao. Critical FK–Ising in six dimensions. Arms, capacity and spanning clusters. Version 1.1. doi:10.5281/zenodo.25628828."
+    },
+    {
+      "page": 31,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\phi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 31,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 31,
+      "text": "J.-F. Le Gall. Spatial Branching Processes, Random Snakes and Partial Differential Equations. Birkhäuser, 1999."
+    },
+    {
+      "page": 31,
+      "text": "R. Panis. The incipient infinite cluster of the FK–Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
+    },
+    {
+      "page": 31,
+      "text": "A. Zahid. Random currents and logarithmic critical behaviour of the four-dimensional Ising model. Hexagon 2612.02821v1."
+    }
   ]
 }

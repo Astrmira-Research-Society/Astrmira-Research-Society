@@ -1,0 +1,82 @@
+[
+  {
+    "id": "scale-criterion",
+    "title": "Which delays determine the distance scale",
+    "statement": "With bending fields fixed on all traced patches, the time-scale parameter is identified if the reference delay vector lies outside the column space of the potential-offset matrix. A contrast annihilating that matrix recovers the scale. In the column space, physical slack for small offsets gives a local degeneracy.",
+    "page": 2,
+    "source": "§2.1, equation (T2)",
+    "group": "Delay contrasts"
+  },
+  {
+    "id": "cycle-criterion",
+    "title": "When an additional clock helps",
+    "statement": "For one adjustable plane the offsets form an incidence problem on regions of known relative potential. A cycle identifies the scale exactly when its oriented reference delays have nonzero sum. Adding a delay that merely extends a tree supplies no such contrast.",
+    "page": 2,
+    "source": "§2.1"
+  },
+  {
+    "id": "timing-information",
+    "title": "The leverage of a noisy cycle",
+    "statement": "Whiten the reference delays and the offset matrix by the measured covariance. The squared norm of the reference vector orthogonal to the offset space is the inverse variance of the best linear unbiased estimate of the reciprocal scale. A nearly cancelling cycle can carry little information.",
+    "page": 3,
+    "source": "Equation (T3)"
+  },
+  {
+    "id": "step-capacity",
+    "title": "Sharp limits on potential steps between annuli",
+    "statement": "For circular rear lens profiles with nonincreasing projected density and fixed joins, the step problem reduces to the expectation of a concave function at fixed mean. Its chord and its value at the mean give the endpoints, approached by smooth profiles preserving the joins.",
+    "page": 5,
+    "source": "§3.3",
+    "group": "Physical lens models"
+  },
+  {
+    "id": "fractional-risk",
+    "title": "A lower bound on distance-scale accuracy",
+    "statement": "Indistinguishable alternatives at H₋ and H₊ impose worst-case expected absolute fractional error at least (H₊−H₋)/(H₊+H₋), even with common noise. The bound is 0.55% for the spatially monotone pair and approaches 5.28% in the restricted projected class.",
+    "page": 7,
+    "source": "§3.6"
+  },
+  {
+    "id": "six-delays",
+    "title": "Six independent delays at two redshifts can leave H₀ ambiguous",
+    "statement": "A constructed two-plane system has eight images with six independent delay differences forming a tree on seven potential regions. Two finite-mass models with decreasing spherical densities and a dark rear deflector reproduce the angular maps, delays and resolved foreground spectra at H₀ = 69.615 and 70.385 km/s/Mpc.",
+    "page": 8,
+    "source": "§4 and Figure 3"
+  },
+  {
+    "id": "shear-cost",
+    "title": "The minimum shear needed across a gap",
+    "statement": "With the boundary deflections fixed, the RMS shear change on an annulus is at least the absolute normalized potential step divided by √E, where E depends only on the radius ratio. A radial profile attains the bound in the annulus, and smooth compactly supported changes approach it.",
+    "page": 10,
+    "source": "§5, equations (T4)–(T5)"
+  },
+  {
+    "id": "rear-nucleus",
+    "title": "A luminous nucleus in the one-source construction",
+    "statement": "Adjusting the central mass distribution inside the smallest ray radius can match the absolute potential in a rear nucleus while preserving exterior deflections. The two-redshift construction uses a dark rear lens.",
+    "page": 13,
+    "source": "§6.3"
+  },
+  {
+    "id": "single-galaxy",
+    "title": "A two per cent ambiguity inside one luminous galaxy",
+    "statement": "Two isolated equilibria agree in the full Newtonian line-of-sight velocity distribution at every sky position, including the escape edges. For a triply imaged point source they give the same positions, relative magnifications, delays and standard-candle fluxes at H₀ = 70 and 71.4 km/s/Mpc.",
+    "page": 15,
+    "source": "§7",
+    "group": "Stellar observations"
+  },
+  {
+    "id": "extended-arcs",
+    "title": "A separate bound for extended images",
+    "statement": "For the specified scaled source profiles supported within 0.03 angular core units and Lipschitz constant 100 at unit peak, the two surface-brightness maps differ everywhere by less than 7.6 × 10⁻⁷ of peak. The exact match applies at the three point images.",
+    "page": 18,
+    "source": "§7.2.1"
+  },
+  {
+    "id": "orbit-completion",
+    "title": "Completing the mass model with near-circular orbits",
+    "statement": "Under the appendix’s hypotheses on a spherical potential, any smooth strictly positive spherical tracer density admits a smooth nonnegative equilibrium distribution function supported arbitrarily close to circular orbits, with nonpositive energy derivative at fixed angular momentum.",
+    "page": 22,
+    "source": "Appendix A"
+  }
+]

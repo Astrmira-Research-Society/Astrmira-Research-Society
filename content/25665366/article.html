@@ -1,0 +1,704 @@
+<h2 data-at="0.4839" data-num="1" data-page="1" id="sec-1">A calibration experiment</h2>
+<p id="para-1">Suppose a near detector could tabulate the inclusive muon-neutrino cross section at every incident energy and outgoing angle. A far detector sees oscillated tau neutrinos. Which entries of the first table should it use? Simply changing the charged-lepton mass at a common beam energy changes both the momentum transfer and the contraction of the weak current. Matching the transfer removes the first change. It leaves a remarkably ill-conditioned extrapolation in the second.</p>
+<p id="para-2">Uncertainty in tau appearance from deep inelastic scattering has been studied using cross-section models [<a href="#cite.koz">1</a>]. We consider a complementary question. Holding fixed the light-lepton observations, allow the nuclear tensor to range over every positive completion at each transfer. The small mass of the electron makes the two light channels almost parallel probes of some components. The tau can respond strongly to those very components. Hadronic positivity, familiar from constraints on final lepton polarization [<a href="#cite.bour">2</a>], both limits the effect and makes its sharpness testable.</p>
+<p id="para-3">There are three different experiments in this paper.</p>
+<ol>
+<li id="item-1"><p id="para-4"><em>Exact rates.</em> A response gives three coefficients of the full unpolarized muon scan. Two other coefficients can still move. We track the resulting interval first at a point and then through the flux integral.</p></li>
+<li id="item-2"><p id="para-5"><em>Testing a change.</em> In the same response class we ask whether the electron sample can distinguish an upward shift in the tau yield. One adverse alternative gives a lower bound. A single test valid over a convex family gives the converse.</p></li>
+<li id="item-3"><p id="para-6"><em>Measuring the missing components.</em> We resolve the outgoing muon spin. The beam remains a neutrino beam throughout. Two incident energies suffice at a resolved transfer with calibrated spin analysis. With unknown energy-dependent scalar retention, three energies recover the unpolarized response for all masses. A separate variance calculation gives the cost of finite decay readout.</p></li>
+</ol>
+<p id="para-7">The numerical example uses DUNE design fluxes [<a href="#cite.tdr">3</a>] and a simulated argon response. Perfect tags allow a test to exploit even the incident energy and charge of each event. We use this information-rich limit to separate the roles of exposure and nuclear input. The comparison throughout is at Born level. Radiative and charge-dependent corrections change the matching problem [<a href="#cite.rad">5</a>].</p>
+<h2 data-at="0.2868" data-num="2" data-page="2" id="kin">One transfer, two lepton masses</h2>
+<h3 data-at="0.3251" data-num="2.1" data-page="2" id="sec-2.1">Pairing the points</h3>
+<p id="para-8">Take a null beam <span class="math inline">n=(1,0,0,1)</span>, incident momentum <span class="math inline">k=En</span>, metric <span class="math inline">+---</span>, outgoing momentum <span class="math inline">p</span>, mass <span class="math inline">m</span>, and momentum transfer <span class="math inline">q=k-p</span>. Write <span class="math inline">z=p^0</span> (total energy), <span class="math inline">d=n\cdot p=z-p_z&gt;0</span>. At fixed transverse vector <span class="math inline">p_T</span>,</p>
+<p id="para-9"><span class="math display">p_m=p_0+\frac{m^2}{2d}n,\qquad
+ p_0^0=\frac{d^2+|p_T|^2}{2d},\quad (p_0)_z=p_0^0-d.</span></p>
+<p id="para-10">Set <span class="math inline">\epsilon=E-m^2/(2d)</span>. Holding <span class="math inline">(\epsilon,d,p_T)</span> fixed holds <strong>all four components</strong> of <span class="math inline">q</span> fixed. For a change from <span class="math inline">m</span> to <span class="math inline">m'</span>, subtract <span class="math inline">\Delta=(m^2-m'^2)/(2d)</span> from each of <span class="math inline">E,z,p_z</span>. Take only points common to the two physical domains. For spacelike transfer <span class="math inline">Q^2=-q^2&gt;0</span>, <span class="math inline">\epsilon=Q^2/(2d)&gt;0</span>.</p>
+<p id="para-11">Use a density <span class="math inline">D_m=d^2\sigma_m/(dz\,dd)</span> integrated over azimuth, or keep the azimuth in both densities. Indeed <span class="math inline">d^3p/(2z)=dz\,dd\,d\varphi/2</span> in absolute Jacobian, since <span class="math inline">p_z=\sqrt{z^2-m^2}\cos\theta</span>. One must <strong>divide</strong> a density in <span class="math inline">(z,\cos\theta)</span> by <span class="math inline">|\mathbf p|</span> before using the relation.</p>
+<p id="para-12">Assume a massless incident neutrino, a common left-handed charged current, one exchanged weak boson and the same differential hadronic response at <span class="math inline">q</span>. The response can include final-state nuclear interactions and matched cuts on the hadrons. It can depend on the target orientation. Radiative photons, lepton-dependent Coulomb distortion and experimental selections that differ after mapping require their own treatment. The field-theory ingredient is standard lepton polarimetry, see <a href="https://arxiv.org/abs/hep-ph/0312107" rel="noopener" target="_blank">Kuzmin, Lyubushkin and Naumov</a>, <a href="https://arxiv.org/abs/2008.03527" rel="noopener" target="_blank">Tomalak</a> and <a href="https://arxiv.org/abs/2612.35273" rel="noopener" target="_blank">Kakorin and Naumov</a>. The application here pairs two masses at different incident energies.</p>
+<h3 data-at="0.7046" data-num="2.2" data-page="2" id="sec-2.2">Spin transport identity</h3>
+<p id="para-13">Put <span class="math inline">s=+1</span> for neutrino and <span class="math inline">-1</span> for antineutrino. In the lab use the spin four-vector</p>
+<p id="para-14"><span class="math display">S=\frac{m n}{d}-\frac{p_m}{m}.</span></p>
+<p id="para-15">It has square <span class="math inline">-1</span> and is perpendicular to <span class="math inline">p_m</span>. In the rest frame of <span class="math inline">p_m</span> it is <span class="math inline">(0,\widehat{\mathbf k}^{\,*})</span>. Denote by <span class="math inline">D_m^A</span> the spin rate along <span class="math inline">sS</span> and by <span class="math inline">D_m^B</span> the opposite spin rate. Then</p>
+<p id="para-16"><span class="math display" data-eq="K1" id="eq-K1">\boxed{\quad D_{m'}(E-\Delta,z-\Delta,d)
+     =D_m^A(E,z,d)+\frac{m'^2}{m^2}D_m^B(E,z,d).\quad}</span></p>
+<p id="para-17"><strong>Proof.</strong> The spin-summed lepton tensor <span class="math inline">L_s(k,p)</span> is bilinear in <span class="math inline">k,p</span>. With the usual particle or antiparticle spin projector, a specified physical spin <span class="math inline">S'</span> replaces it by <span class="math inline">L_s(k,p-s m S')/2</span>. This follows by moving the two chiral projectors through the trace. The <span class="math inline">p</span>-independent lepton mass term drops out in the unpolarized trace, and the polarized term has the opposite sign for the outgoing antiparticle. For <span class="math inline">S'=\pm sS</span>, the two second arguments after division by two are <span class="math inline">p_0</span> and <span class="math inline">m^2n/(2d)</span>. The incident flux divisor is proportional to <span class="math inline">E</span>, so <span class="math inline">L_s(k,\cdot)/E=L_s(n,\cdot)</span>. The hadronic tensor, hadronic phase space, propagator and lepton Jacobian are common. The second contribution therefore scales as <span class="math inline">m^2</span> while the first is independent of <span class="math inline">m</span>. This also holds as a pushforward of differential measures if a hadronic final state has a sharp mass shell. <span class="math inline">\square</span></p>
+<p id="para-18">Equivalently, along a matched ray the unpolarized density is an affine function <span class="math inline">U+m^2 V</span> with <strong>both coefficients nonnegative</strong>, by positivity of spin probabilities. For the electron and muon, <span class="math inline">\rho=m_e^2/m_\mu^2</span>,</p>
+<p id="para-19"><span class="math display">\rho D_\mu\le D_e\le D_\mu,\qquad
+ \frac{D_e}{D_\mu}=\frac{1+\rho}{2}+\frac{1-\rho}{2}\,sP_S</span></p>
+<p id="para-20">where <span class="math inline">P_S</span> is the physical spin asymmetry of the muon along <span class="math inline">S</span>. These are shifted points. The same-energy cross sections have no such ordering. For densities in <span class="math inline">(\omega,Q^2)</span> multiply the right side of (K1) by <span class="math inline">E/(E-\Delta)</span> because <span class="math inline">Q^2=2Ed-m^2</span> and <span class="math inline">\omega=E-z</span>.</p>
+<h3 data-at="0.4156" data-num="2.3" data-page="3" id="sec-2.3">Inclusive responses</h3>
+<p id="para-21">Now specialize to a rotationally invariant unpolarized target and inclusive final hadrons. Write the upper-index hadronic tensor with spatial <span class="math inline">z</span> along the transfer, not along the beam, as</p>
+<p id="para-22"><span class="math display">W=\begin{pmatrix} t&amp;0&amp;0&amp;v+i g\\
+ 0&amp;X&amp;iY&amp;0\\0&amp;-iY&amp;X&amp;0\\v-i g&amp;0&amp;0&amp;l\end{pmatrix}.</span></p>
+<p id="para-23">Use the GENIE sign convention for <span class="math inline">Y</span>, set <span class="math inline">s=+1</span> for neutrino and <span class="math inline">-1</span> for antineutrino and <span class="math inline">J=-sY</span>. The two charges may have <strong>different</strong> tensors. Positivity of the inclusive spectral sum gives <span class="math inline">t,l\ge0</span>, <span class="math inline">tl\ge v^2+g^2</span> and <span class="math inline">X\ge |Y|</span>. See <a href="https://arxiv.org/abs/hep-ph/0403176" rel="noopener" target="_blank">Bourrely, Soffer and Teryaev</a> for the use of hadronic positivity in neutrino scattering.</p>
+<p id="para-24">Here <span class="math inline">k</span> denotes the <strong>magnitude of the spatial transfer</strong>, <span class="math inline">\omega\ge0</span> the energy transfer, <span class="math inline">y=k^2-\omega^2&gt;0</span>, <span class="math inline">z=E-\omega</span>, <span class="math inline">d=(y+m^2)/(2E)</span> and <span class="math inline">b=(\omega+d)/k</span> the cosine of the angle between the beam and transfer. At fixed <span class="math inline">(\omega,k)</span>, allowed energies are <span class="math inline">E\ge (y+m^2)/(2(k-\omega))</span>, corresponding to <span class="math inline">\omega/k&lt;b\le1</span>. Use <span class="math inline">c=1-b^2</span> and <span class="math inline">h=k-\omega b</span>.</p>
+<p id="para-25">With <span class="math inline">g=0</span> and <span class="math inline">C_0=G_F^2|V_{ud}|^2/(2\pi)</span> the normalization used in <a href="https://github.com/GENIE-MC/Generator/blob/R-3_06_02/src/Physics/HadronTensors/TabulatedLabFrameHadronTensor.cxx#L449-L502" rel="noopener" target="_blank">the GENIE Rosenbluth expression</a> is</p>
+<p id="para-26"><span class="math display">\frac{d^2\sigma}{dz\,dd}= C_0 \frac{A+m^2 B}{d},
+ \quad
+ A=c(k^2t-2k\omega v+\omega^2l)+(h^2+d^2)X+2hdJ,
+ \quad B=t-2bv+b^2l+cX.</span></p>
+<p id="para-27">Fix <span class="math inline">(\omega,k)</span>, <span class="math inline">y=k^2-\omega^2&gt;0</span> and the incident sign. Work with real longitudinal entries. An unobserved imaginary entry can always be set to zero to enlarge positivity, so the range for unpolarized rates is unchanged. The longitudinal block in a basis boosted along the transfer has entries</p>
+<p id="para-28"><span class="math display">L=(k^2t-2k\omega v+\omega^2 l)/y,\quad
+ C=[k\omega(t+l)-(k^2+\omega^2)v]/y,\quad
+ D=(\omega^2t-2k\omega v+k^2l)/y .</span></p>
+<p id="para-29">Positivity requires precisely <span class="math inline">L,D\ge0, C^2\le LD,\ |J|\le X</span>, with <span class="math inline">J=-sY</span>. In particular <span class="math inline">D</span> measures the divergence response, the contraction with the two transfers divided by <span class="math inline">y</span>.</p>
+<p id="para-30">For a mass <span class="math inline">m&gt;0</span> introduce</p>
+<p id="para-31"><span class="math display">\beta_m=\frac{m^2}{y+m^2},\quad r_m=1-\beta_m,\quad
+ u=\frac{2r_m E-\omega}{k}=\frac{h}{d}\ge1.</span></p>
+<p id="para-32">Changing the mass at fixed <span class="math inline">u</span> is exactly the matching above since <span class="math inline">2r_mE=y/d</span>. Define a reduced cross section by</p>
+<p id="para-33"><span class="math display">F_m(u)=\frac{r_m(A+m^2B)}{d^2},\qquad
+ \frac{d^2\sigma_m}{d\omega\,dk}=C_0\frac{k(y+m^2)^2}{2E^2 y} F_m(u).</span></p>
+<p id="para-34">Substitution and <span class="math inline">h^2-d^2=y(1-b^2)</span> with <span class="math inline">b</span> the angle cosine defined above yield</p>
+<p id="para-35"><span class="math display">\begin{aligned}
+ F_m &amp;= r_m F_0 +\beta_m F_\infty,\\
+ F_0 &amp;= (u^2-1)L+(u^2+1)X+2uJ,\\
+ F_\infty &amp;= u^2L+2uC+D+(u^2-1)X.
+\end{aligned}</span></p>
+<p id="para-36">The second expression paired with <span class="math inline">F_0</span> is a response, not a heavy lepton scattering limit at fixed incident energy.</p>
+<p id="para-37">Write <span class="math inline">F_\mu=a u^2+2b_\mu u+c_\mu</span> and abbreviate <span class="math inline">\beta=\beta_\mu</span>, <span class="math inline">r=1-\beta</span>, <span class="math inline">g=3r-1</span>, <span class="math inline">v_*=c_\mu+ra</span>. The three coefficients give exactly</p>
+<p id="para-38"><span class="math display">L=a-X,\qquad \beta C=b_\mu-rJ,\qquad \beta D=v_*-gX.</span></p>
+<p id="para-39">This rank-three structure for a single mass is familiar from the <a href="https://arxiv.org/abs/2412.16303" rel="noopener" target="_blank">structure-function approach</a>. The resulting <strong>whole set of positive completions</strong> is</p>
+<p id="para-40"><span class="math display">\boxed{0\le X\le a,\quad v_*\ge gX,\quad |J|\le X,\quad
+ (b_\mu-rJ)^2\le R(X):=\beta(a-X)(v_*-gX).}</span></p>
+<p id="para-41">Every point gives a positive semidefinite tensor by the inverse boost, and all responses with this muon scan arise in this way. A strictly positive tensor gives a two-dimensional open neighbourhood. This statement uses positivity of response tensors, without requiring realization by a particular many-body nuclear Hamiltonian or imposing current sum rules.</p>
+<h2 data-at="0.6583" data-num="3" data-page="4" id="amp">A sharp amplification and two ways to attain it</h2>
+<p id="para-42">Two positive nuclear responses can give <strong>exactly the same full muon scan</strong>, differ by at most 0.355% in <em>every</em> electron rate, and differ by a factor two in a tau rate. The example works for both beam signs. It needs only a modest divergence response. Keep <span class="math inline">y=Q^2&gt;0</span>, <span class="math inline">\omega</span>, <span class="math inline">k=\sqrt{y+\omega^2}</span> and <span class="math inline">u=(2r_m E_m-\omega)/k\ge1</span> fixed, <span class="math inline">r_m=y/(y+m^2)</span>. Thus the incident energies change between flavours. At fixed <span class="math inline">u</span> the differential rate in <span class="math inline">(\omega,k)</span> has a common prefactor times <span class="math inline">F_m</span>. Equivalently use <span class="math inline">H_m=F_m/r_m</span>, which has identical within-flavour relative changes. It has the form <span class="math inline">H_m=U+m^2 V</span> with <span class="math inline">U,V\ge0</span>. Write <span class="math inline">\Delta</span> for the second world minus the first, and use the first as the relative reference.</p>
+<p id="para-43"><strong>Bound.</strong> If <span class="math inline">\Delta H_\mu=0</span> and <span class="math inline">|\Delta H_e|\le\epsilon H_e</span>, then</p>
+<p id="para-44"><span class="math display">|\Delta H_\tau|\le H_\tau
+ \min\left\{\frac{m_\tau^2-m_\mu^2}{m_\mu^2-m_e^2}\epsilon,
+             \frac{m_\tau^2}{m_\mu^2}-1\right\}.</span></p>
+<p id="para-45">Indeed <span class="math inline">\Delta H_\tau=-\lambda\Delta H_e</span> for the first coefficient <span class="math inline">\lambda</span>, and <span class="math inline">H_e\le H_\tau</span>. Both tau rates lie between the same <span class="math inline">H_\mu</span> and <span class="math inline">(m_\tau^2/m_\mu^2)H_\mu</span>. These inequalities also cover zeros without division and extend to common nonnegative integration of the tau spectra over the matched domain.</p>
+<p id="para-46"><strong>Attainment under whole scans.</strong> For <span class="math inline">y\ge m_\mu^2/2</span> take the boosted coordinates <span class="math inline">(L,C,D,X,J)</span></p>
+<p id="para-47"><span class="math display">G_0=(0,0,0,1,0),\qquad
+ G_s=(s,0,s(2y/m_\mu^2-1),1-s,0),\quad 0\le s\le1.</span></p>
+<p id="para-48">All diagonal entries are nonnegative. Direct substitution gives</p>
+<p id="para-49"><span class="math display">F_m^{(0)}=u^2-1+2r_m,\qquad
+ F_m^{(s)}-F_m^{(0)}=2r_m s(m^2/m_\mu^2-1).</span></p>
+<p id="para-50">The muon polynomials agree identically. The largest fractional changes are at <span class="math inline">u=1</span> for both other leptons. Choosing <span class="math inline">s=\min\{1,\epsilon/(1-m_e^2/m_\mu^2)\}</span> attains the bound. The same supremum holds for <span class="math inline">u&gt;1</span> by approaching the endpoint. A common nonnegative smooth envelope in transfer can localize the construction away from <span class="math inline">y=m_\mu^2/2</span>. Exact endpoint doubling is a differential statement. Finite acceptance averages the enhancement.</p>
+<p id="para-51">With lepton masses <span class="math inline">(.00051099895,.1056583755,1.77686)</span> GeV, <span class="math inline">\lambda=281.81907</span>. Taking <span class="math inline">s=m_\mu^2/(m_\tau^2-m_\mu^2)</span> gives a maximum electron change of <span class="math inline">1/\lambda=0.00354838</span> and doubles the endpoint tau rate. At <span class="math inline">y=0.1</span> GeV<span class="math inline">^2</span>, <span class="math inline">\omega=0.08</span> GeV this uses <span class="math inline">D/(L+X)=0.060023</span> and matched incident energies 0.20310, 0.22577 and 6.61528 GeV. These are positive tensors. Realizing them with a chosen nuclear Hamiltonian or after Coulomb and radiative effects is a separate question.</p>
+<figure data-at="0.073" data-page="5" id="figure-1"><img alt="Matched muon responses with distinct electron and tau predictions." height="716" loading="lazy" src="/papers/25665366/figure-1.png" width="1991"/><figcaption><strong>Figure 1. </strong>Identical unpolarized muon scans. In the first family at <span class="math inline">Q^2=0.1</span> GeV<span class="math inline">^2</span>, the same response change has opposite signs for electrons and taus. Each ordinate uses its own reference rate. The scales differ by nearly three orders of magnitude.</figcaption></figure>
+<h3 data-at="0.7993" data-num="3.1" data-page="5" id="sec-3.1">Even fixing every diagonal entry</h3>
+<p id="para-52">For one charge channel, take <span class="math inline">g=y/m_\mu^2</span>, <span class="math inline">h\ge gs/2</span> and</p>
+<p id="para-53"><span class="math display">G_0=(h,-h,h,1,0),\qquad G_s=(h,-h+gs,h,1,-s).</span></p>
+<p id="para-54">Both are positive for <span class="math inline">0\le s\le1</span>. Only the two interference terms move. In particular the <strong>divergence intensity <span class="math inline">D</span> is known exactly</strong>. This time</p>
+<p id="para-55"><span class="math display">F_m^{(0)}=(1+r_m h)(u^2-1)+2r_m+h\beta_m(u-1)^2,\qquad
+ \Delta F_m=2 r_m s (m^2/m_\mu^2-1)u.</span></p>
+<p id="para-56">Indeed <span class="math inline">\beta_m g=r_m m^2/m_\mu^2</span>. Since <span class="math inline">F_m^{(0)}/u</span> increases for <span class="math inline">u\ge1</span>, the sharp bound above is again attained under all the angular constraints, with the same <span class="math inline">s</span>. At <span class="math inline">y=.1</span> and endpoint doubling one may take <span class="math inline">h=gs</span>, so <span class="math inline">D/(L+X)</span> is only about 0.031. Adding the same small positive identity response to both worlds gives strict positivity and approaches the bound.</p>
+<p id="para-57">There is a simple amplitude interpretation. In the longitudinal sector keep the divergence amplitude fixed at length <span class="math inline">\sqrt h</span> and rotate a second vector of that length from antiparallel to inner product <span class="math inline">-h+gs</span>. In the transverse sector split the intensity equally between vector and axial terms. Interference of magnitudes at most one can be obtained by changing their relative overlap with opposite signs in the two circular channels. Thus a fixed purely transverse vector part is compatible with the example. Knowledge of a squared divergence alone does not specify its interference with the other axial amplitude.</p>
+<p id="para-58">Here <span class="math inline">J</span> includes the sign of the beam. The construction applies separately to either charged-current response. Imposing identical underlying responses for the two signs while observing both muon scans would determine <span class="math inline">J</span> by subtraction, hence also <span class="math inline">C</span>. The first construction with <span class="math inline">J=0</span> works even with that constraint.</p>
+<h2 data-at="0.4387" data-num="4" data-page="6" id="band">How much survives integration over an argon beam?</h2>
+<p id="para-59">Around the tabulated argon CRPA response a <strong>complete</strong> muon scan and a pointwise 0.355% electron band allow a 46.2% increase in one beam-integrated tau rate. If the divergence intensity can change by at most its <em>own</em> size, the same upper endpoint drops to 2.57%. This is a property of the response assumptions. The electron band is imposed on true rates, with no statistical error model.</p>
+<h3 data-at="0.5835" data-num="4.1" data-page="6" id="sec-4.1">An exact two-variable problem at each transfer</h3>
+<p id="para-60">Use the boosted coordinates and matched mass comparison. Fix a sign, <span class="math inline">y=Q^2&gt;m_\mu^2/2</span>, and <span class="math inline">a=L+X&gt;0</span>. Divide all five entries by <span class="math inline">a</span> for the next calculation, so <span class="math inline">L+X=1</span>. Every tensor with the same muon scan is</p>
+<p id="para-61"><span class="math display">(L-p,\ C-q/v,\ D-dp,\ X+p,\ J+q),
+ \qquad v=m_\mu^2/y,\quad d=2/v-1.</span></p>
+<p id="para-62">At mass <span class="math inline">m</span> the change in the reduced angular polynomial is <span class="math inline">2(1-\beta_m/\beta_\mu)(p+u q)</span>. Thus an entire angular electron band reduces to two elementary upper bounds on <span class="math inline">q</span> and <span class="math inline">-q</span>.</p>
+<p id="para-63">Write <span class="math inline">F_e=u^2+2bu+c</span> for the reference and <span class="math inline">e=\epsilon/[2(1-\beta_e/\beta_\mu)]</span>. For <span class="math inline">s=\pm1</span> define</p>
+<p id="para-64"><span class="math display">U_s(p)=\min\left\{X+p-sJ,\,
+      v\left[\sqrt{(L-p)(D-dp)}+sC\right],\
+      2eb+\begin{cases}
+          e+t,&amp; t\le e,\\
+          2\sqrt{et},&amp;t&gt;e
+      \end{cases}\right\},\qquad t=ec-sp.</span></p>
+<p id="para-65">Here <span class="math inline">-X\le p\le\min(L,D/d)</span>. A bound on <span class="math inline">|\Delta D|</span> just truncates this interval. Positivity gives the first two terms. The third takes the infimum of <span class="math inline">(eF_e-sp)/u</span> for <span class="math inline">u\ge1</span>. Consequently the exact condition is <span class="math inline">-U_-(p)\le q\le U_+(p)</span>. For <span class="math inline">\epsilon=0</span> only <span class="math inline">(p,q)=(0,0)</span> is possible.</p>
+<p id="para-66">Take the tau moments <span class="math inline">f_i</span> of the beam times the differential prefactor in Section <a href="#kin">2</a>, using powers <span class="math inline">u^i</span>. If <span class="math inline">f_1&gt;0</span>, put <span class="math inline">\alpha=f_0/f_1</span>. Restoring <span class="math inline">a</span>, the integrated change at this transfer is</p>
+<p id="para-67"><span class="math display">-2a(\beta_\tau/\beta_\mu-1) f_1(\alpha p+q).</span></p>
+<p id="para-68">Both endpoints follow by maximizing <span class="math inline">s\alpha p+U_s(p)</span> where <span class="math inline">U_+(p)+U_-(p)\ge0</span>. The feasible projection is an interval containing zero, and the objective is concave. At an infeasible midpoint keep the side containing zero. Otherwise the slope of any active branch gives a supergradient and specifies a side containing a maximizer. To bound the residual gap on a bracket, maximize the linear term and each branch separately there, then take the minimum of the latter maxima. All three branches are monotone in <span class="math inline">p</span>. A fixed tie rule and limits of the nested brackets give measurable choices. Freeing the responses independently in transfer and charge therefore makes the integrated bounds sharp, for each flux separately. With <span class="math inline">D</span> fixed, <span class="math inline">p=0</span> and the two extremizers work for <strong>every</strong> nonnegative tau flux at once.</p>
+<h3 data-at="0.3291" data-num="4.2" data-page="7" id="sec-4.2">Numerical example</h3>
+<p id="para-69">Use public GENIE QE tables for <span class="math inline">^{40}</span>Ar and the <a href="https://arxiv.org/abs/2103.04797" rel="noopener" target="_blank">DUNE TDR fluxes</a> as in Section <a href="#power">5</a>. We use the Hartree–Fock (HF) and continuum random phase approximation (CRPA) quasielastic tables from GENIE release 3.06.02 [<a href="#cite.argon">4</a>]. The baseline is 1284.9 km, the density is <span class="math inline">2.848</span> g cm<span class="math inline">^{-3}</span> and the electron fraction is 0.5. We use angles <span class="math inline">(.5903,.150,.866)</span> in radians for <span class="math inline">(12,13,23)</span>, <span class="math inline">\Delta m^2_{21}=7.39\,10^{-5}</span> and <span class="math inline">\Delta m^2_{32}=2.451\,10^{-3}</span> in eV<span class="math inline">^2</span>. Use normal ordering and zero CP phase. Include both incident flavours and signs, without oscillation losses to sterile states. Compute <span class="math inline">P_{\mu\tau}=1-P_{\mu e}-P_{\mu\mu}</span> and <span class="math inline">P_{e\tau}=1-P_{ee}-P_{\mu e}(-\delta)</span> using constant-density reciprocity. FHC and RHC are the two horn polarities. Integrate only on the supplied table rectangles, <span class="math inline">Q^2\ge .01</span> GeV<span class="math inline">^2</span>, <span class="math inline">0.5\le E\le8</span> GeV. All changes below are percentages of the corresponding <strong>tau QE</strong> rate before detector effects. Set <span class="math inline">\epsilon=1/\lambda=0.00354838\ldots</span>, the electron tolerance for endpoint doubling. Budgets are in the original units.</p>
+<div class="data-table" id="table-1"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Bound on <span class="math inline">\lvert\Delta D\rvert</span></th>
+<th style="text-align: right;">CRPA FHC</th>
+<th style="text-align: right;">CRPA RHC</th>
+<th style="text-align: right;">HF FHC</th>
+<th style="text-align: right;">HF RHC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">None</td>
+<td style="text-align: right;">-13.61 to +46.18</td>
+<td style="text-align: right;">-9.26 to +16.79</td>
+<td style="text-align: right;">-13.44 to +45.57</td>
+<td style="text-align: right;">-8.92 to +16.10</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">a</span></td>
+<td style="text-align: right;">-13.61 to +46.14</td>
+<td style="text-align: right;">-9.26 to +16.78</td>
+<td style="text-align: right;">-13.44 to +45.54</td>
+<td style="text-align: right;">-8.92 to +16.09</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">0.1a</span></td>
+<td style="text-align: right;">-12.78 to +23.48</td>
+<td style="text-align: right;">-8.45 to +10.56</td>
+<td style="text-align: right;">-12.67 to +23.76</td>
+<td style="text-align: right;">-8.17 to +10.30</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">D</span></td>
+<td style="text-align: right;">-4.68 to +2.57</td>
+<td style="text-align: right;">-3.62 to +2.24</td>
+<td style="text-align: right;">-4.70 to +2.66</td>
+<td style="text-align: right;">-3.51 to +2.20</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">0.1D</span></td>
+<td style="text-align: right;">-3.89 to +1.53</td>
+<td style="text-align: right;">-3.12 to +1.45</td>
+<td style="text-align: right;">-3.90 to +1.62</td>
+<td style="text-align: right;">-3.02 to +1.44</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zero</td>
+<td style="text-align: right;">-3.78 to +1.40</td>
+<td style="text-align: right;">-3.05 to +1.33</td>
+<td style="text-align: right;">-3.79 to +1.48</td>
+<td style="text-align: right;">-2.95 to +1.32</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-70">Extending the beam to 20 GeV gives -12.54 to +39.64% (FHC) and -8.50 to +14.27% (RHC) without a budget around CRPA. The benchmark does not extrapolate the nuclear tables outside their support. It allows arbitrary positive inclusive responses, with no imposed relation between charge channels. Where muon information outside the tau region is needed, use the reference there. A designation such as CRPA specifies the central tensor, not a parameter variation within the CRPA model.</p>
+<h2 data-at="0.0816" data-num="5" data-page="8" id="power">A million electron events</h2>
+<p id="para-71">The allowed interval in Section <a href="#band">4</a> treats every fractional change within the electron tolerance alike. A small change spread across many bins may still be visible in a large exposure. Keep the exact muon scan and add a background-free electron sample with 1.065 million expected events, known fluxes and exact energy, charge, site and transfer tags. How much of the interval survives?</p>
+<p id="para-72">In a specified argon experiment the answer for an increase is <strong>52.56 to 52.62 expected events</strong> on a reference of 209.31. The two ends of this bracket come from distinct sides of a minimax test at 5% size.</p>
+<ul>
+<li id="item-4"><p id="para-73">One allowed response increases the tau yield by 52.564 events. Even the best test tailored to this particular response has power below .09997.</p></li>
+<li id="item-5"><p id="para-74">A single test attains at least .10 against <strong>all</strong> allowed responses increasing the yield by 52.614 events or more.</p></li>
+</ul>
+<p id="para-75">Tightening just the constraint on the divergence of the nuclear current reduces the bracket to a neighborhood of 5.14 events. Table entries below use the same finite argon grid throughout.</p>
+<h3 data-at="0.409" data-num="5.1" data-page="8" id="sec-5.1">The comparison</h3>
+<p id="para-76">Use the beam calculation of Section <a href="#band">4</a> with CRPA as the central response. Use its full muon equalities and the electron band <span class="math inline">|g|\le\eta=0.0035483759470\ldots</span> at <strong>every</strong> physical angle, with <span class="math inline">g</span> the fractional electron intensity change. The exact <span class="math inline">\eta</span> is <span class="math inline">(m_\mu^2-m_e^2)/(m_\tau^2-m_\mu^2)</span>. Use one tensor per transfer and charge, shared across the two horns, both sites and all lepton masses. The primary change budget is <span class="math inline">|\Delta D|\le a=L+X</span>. <span class="math inline">D</span> is the boosted divergence intensity. <span class="math inline">a</span> is fixed by the muon scan. When <span class="math inline">D</span> is small this budget permits large relative changes in <span class="math inline">D</span>.</p>
+<p id="para-77">The target is the <strong>sum</strong> of the two predicted far tau QE counts from 0.5 to 8 GeV. Only the two lighter charged-lepton species are observed. The electron observations are independent Poisson processes. We give the observer the full tagged kinematics on the quadrature, including incident energy. The null fixes the central response. The alternative is the whole convex class with a target increase above a specified threshold. Resolution is the infimum over size-5% tests of the supremum of the increases they detect with power below 10%. This deliberately low power threshold asks how much can be hidden. Requiring high power would only increase the unresolved interval. The target is bounded even with no data, so we also report the endpoint without a power constraint.</p>
+<p id="para-78">Use the <a href="https://arxiv.org/pdf/2103.04797#page=9" rel="noopener" target="_blank">public TDR fluxes</a> at both sites. Take <span class="math inline">7.15\,10^{21}</span> protons on target per horn, 30 t near and 40 kt far, for a nominal on-axis exposure. At the near site retain intrinsic electron fluxes without oscillation. At the far site include electron appearance and survival. Use the full 0.125–125.125 GeV tabulated range for these electrons. The factor converting <span class="math inline">1/{\rm m}^2</span> to <span class="math inline">1/{\rm cm}^2</span> is <span class="math inline">10^{-4}</span>. Per nucleus multiply the reduced cross section by <span class="math inline">G_F^2 |V_{ud}|^2/(2\pi)</span> and <span class="math inline">0.389379\,10^{-27}</span> for conversion to cm<span class="math inline">^2</span>. Use 40 grams per mole. All channels use the tabulated QE component on <span class="math inline">Q^2\ge.01</span> GeV<span class="math inline">^2</span> only, before efficiencies or smearing.</p>
+<p id="para-79">There are 757082 expected neutrino and 308298 antineutrino electron events. Outside transfers reached by the target the example takes the nominal response and the common test ignores the observations. The reference tau counts are 138.606 in FHC and 70.704 in RHC. The <strong>same</strong> alternative raises them by 46.192 and 6.373, respectively, or 33.33% and 9.01%.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Budget</th>
+<th style="text-align: right;">Sign</th>
+<th style="text-align: right;">Price</th>
+<th style="text-align: right;">Hidden change</th>
+<th style="text-align: right;">Endpoint</th>
+<th style="text-align: right;">Power</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="math inline">a</span></td>
+<td style="text-align: right;">increase</td>
+<td style="text-align: right;">141</td>
+<td style="text-align: right;">52.564–52.614</td>
+<td style="text-align: right;">75.827</td>
+<td style="text-align: right;">.304</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">a</span></td>
+<td style="text-align: right;">decrease</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">19.936–19.964</td>
+<td style="text-align: right;">25.357</td>
+<td style="text-align: right;">.272</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">0.1a</span></td>
+<td style="text-align: right;">increase</td>
+<td style="text-align: right;">60.1</td>
+<td style="text-align: right;">31.952–31.964</td>
+<td style="text-align: right;">40.015</td>
+<td style="text-align: right;">.230</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">D</span></td>
+<td style="text-align: right;">increase</td>
+<td style="text-align: right;">.08</td>
+<td style="text-align: right;">5.1409–5.1412</td>
+<td style="text-align: right;">5.1413</td>
+<td style="text-align: right;">.103</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">D</span></td>
+<td style="text-align: right;">decrease</td>
+<td style="text-align: right;">3.9</td>
+<td style="text-align: right;">8.803–8.806</td>
+<td style="text-align: right;">9.042</td>
+<td style="text-align: right;">.137</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zero</td>
+<td style="text-align: right;">increase</td>
+<td style="text-align: right;">.03</td>
+<td style="text-align: right;">2.8760–2.8761</td>
+<td style="text-align: right;">2.8761</td>
+<td style="text-align: right;">.084</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-80">Decreases are absolute magnitudes and use their own rule. Endpoint power refers to the exhibited linear optimizer, with a test allowed to know that optimizer. When <span class="math inline">D</span> is fixed, not even the largest feasible increase is detected at 10% power. In that row the physical endpoint itself is the tight upper bound. The other rows use the common statistical test.</p>
+<h3 data-at="0.3109" data-num="5.2" data-page="9" id="sec-5.2">How to find the hard and the informative directions together</h3>
+<p id="para-81">Use the two coordinates <span class="math inline">p,q</span> normalized by <span class="math inline">a</span> at each transfer. The reference electron cross section has polynomial <span class="math inline">F_e</span> also divided by <span class="math inline">a</span>. Then</p>
+<p id="para-82"><span class="math display">g(u)=2(1-\beta_e/\beta_\mu)(p+u q)/F_e(u).</span></p>
+<p id="para-83">Write <span class="math inline">\mu</span> for the electron intensity. The information <span class="math inline">I=\int g^2\,d\mu</span> is a two-by-two quadratic form at each transfer, summed with the transfer volumes. Its matrix is the Gram matrix of the two coefficients of this displayed function. The target change <span class="math inline">T</span> is linear in <span class="math inline">p,q</span> by the tau moment formula. Use the sign of the desired change.</p>
+<p id="para-84">At a price <span class="math inline">P&gt;0</span> maximize <span class="math inline">T-PI</span>. This separates over transfers and charges, even though all incident energies and horns are coupled. With local terms <span class="math inline">xp+yq-Ap^2-2Bpq-Cq^2</span>, the optimal <span class="math inline">q</span> for a fixed feasible <span class="math inline">p</span> is the projection of <span class="math inline">(y/2-Bp)/C</span> onto the angular interval. The remaining function is concave. In the interior of that interval use the partial derivative in <span class="math inline">p</span>. At a clipped endpoint add the derivative in <span class="math inline">q</span> times a supporting slope of the endpoint. This gives a supergradient: linearize the concave quadratic and bound its remaining signed <span class="math inline">q</span> term by the upper or lower supporting line as appropriate. Bisect as for the linear calculation. The linearization at the best witness, maximized over the final bracket and its enclosed <span class="math inline">q</span> interval, supplies an upper gap. The independent endpoint calculation drops <span class="math inline">PI</span> entirely.</p>
+<p id="para-85">This produces a candidate direction <span class="math inline">h</span> in electron intensity space. Appendix <a href="#pois">A</a> proves the upper bound for a test that knows <span class="math inline">h</span>, and constructs <strong>one</strong> weighted counting test that covers all sufficiently large target changes. In the first row, <span class="math inline">I=.13200642</span> and <span class="math inline">\int h^3\,d\mu=-.00025620</span>. Its common test uses marks <span class="math inline">h-1.7636344h^2</span> and adds independent normal noise of SD .00714116 to the reference-centered sum. The threshold is .59924844 in those units. Use the computed values rather than these rounded numbers. The two proofs use opposite directions of inference: the hard pair lower-bounds the resolution, the common test upper-bounds it.</p>
+<h3 data-at="0.7812" data-num="5.3" data-page="9" id="sec-5.3">Computation and scope</h3>
+<p id="para-86">The experiment uses two midpoint subdivisions per axis of each transfer table grid, eight per 250 MeV interval for the target and for the first 80 electron flux intervals, then one per remaining electron interval. Flux interpolation is linear. The two-dimensional normalization and angular algebra are as in Section <a href="#kin">2</a>. The calculation with one transfer subdivision and four beam subdivisions gives 25.13–25.18% unresolved in the first row. With two and eight this becomes 25.11–25.14%, and with three and twelve it is 25.11–25.14%. Extending the target to 20 GeV gives 20.36–20.39% (price 144.4). Replacing CRPA by HF at 8 GeV gives 23.67–23.75% (price 155). All use the same nominal mixing. These are numerical grid comparisons, with floating-point optimization and separately assessed quadrature sensitivity. The displayed minimax width is conditional on that experiment.</p>
+<p id="para-87">The lower bound carries over if the electron observations are coarsened by a common detector kernel. The test attaining the upper bound needs the ideal tags. Adding information from hadron distributions, nuclear calculations or actual tau events changes the experiment.</p>
+<h2 data-at="0.2576" data-num="6" data-page="10" id="synth">Reconstructing a yield with polarized muons</h2>
+<p id="para-88">The null directions of an unpolarized rate can be probed with a second measurement on the same outgoing lepton. The first identity below concerns the expectation of that measurement. We consider the number of events it requires in Section <a href="#cost">8</a>.</p>
+<p id="para-89">A flux-integrated tau cross section can be recovered from <strong>two fixed muon energies</strong>. In each run one tailored spin component, in addition to the spin sum, suffices. No prior cross-section scan is needed. For a target with genuine energy spread one calibration energy generally fails, even with complete polarimetry.</p>
+<p id="para-90">Exact recovery can be expensive. In the argon calculation adding two lower energies reduces the event requirement by a factor of 25 with projective spin and 11 with ideal decay electrons.</p>
+<h3 data-at="0.4891" data-num="6.1" data-page="10" id="sec-6.1">Synthesis at one transfer</h3>
+<p id="para-91">Use the Breit representation with the hadronic azimuth integrated out. For incident lepton mass zero and outgoing mass <span class="math inline">m</span> put <span class="math inline">t=(m^2-Q^2)/(m^2+Q^2)</span>, <span class="math inline">h=\sqrt{1-t^2}</span>, <span class="math inline">v=\sqrt{u^2-1}</span>, <span class="math inline">X=(u,v,0,1)^T</span>, <span class="math inline">P=(u,v,0,t)^T</span>. Use one charge at a time. In the scattering plane, axial symmetry gives the column <span class="math inline">MX</span> in coordinates <span class="math inline">0,1,3</span> as</p>
+<p id="para-92"><span class="math display">(Au+B,\ C v,\ D u+H)^T .</span></p>
+<p id="para-93">In boosted entries <span class="math inline">(L,C_0,D_0,X_0,J)</span>,</p>
+<p id="para-94"><span class="math display">A=(L+D_0)/2+X_0,\ B=C_0+J,\ C=(L-D_0)/2,\quad
+ D=C_0-J,\ H=(L+D_0)/2-X_0 .</span></p>
+<p id="para-95">The five coefficients vary independently on an interior response set. Here <span class="math inline">X</span> denotes the incident vector, with the transverse response renamed <span class="math inline">X_0</span>. These rows follow by collecting coefficients in <span class="math inline">F_t</span> and applying the bilinear spin replacement in Section <a href="#kin">2</a> in the boosted frame. The omitted coordinate is normal to the plane and does not enter the target. The reduced unpolarized rate is <span class="math inline">F_t(u)=u(Au+B)+Cv^2+t(Du+H)</span>.</p>
+<p id="para-96">Let <span class="math inline">t'</span> refer to the target mass. Absorb its known kinematic prefactor and fluence into a positive measure in <span class="math inline">u</span> with moments <span class="math inline">f_0,f_1,f_2</span> and <span class="math inline">f_0&gt;0</span>. The target is</p>
+<p id="para-97"><span class="math display">T=A f_2+B f_1+C(f_2-f_0)+t'(D f_1+H f_0).</span></p>
+<p id="para-98">With incident settings <span class="math inline">1&lt;u_1&lt;u_2</span>, choose vectors <span class="math inline">R_i=(a_i,b_i,0,c_i)</span> satisfying</p>
+<p id="para-99"><span class="math display" data-eq="S1" id="eq-S1">\sum_i a_i=f_1,\quad\sum_i a_i u_i=f_2,\quad
+ \sum_i c_i=t'f_0,\quad\sum_i c_i u_i=t'f_1,\quad
+ \sum_i b_i v_i=f_2-f_0.</span></p>
+<p id="para-100">The two two-by-two systems are nonsingular, and one transverse degree of freedom remains. Then <span class="math inline">T=\sum_i R_i^T M X_i</span>. This identity applies pointwise in transfer. The two <em>lab energies</em> can stay fixed throughout, provided both reach the entire target region at nonzero transverse momentum. The axes and weights can vary with transfer, known from the fixed energy and measured lepton. Threshold points require their own check in (S1).</p>
+<p id="para-101">For a single setting the first four equations require <span class="math inline">u=f_2/f_1=f_1/f_0</span> when <span class="math inline">t'\ne0</span>. Equality of the two moment ratios forces a point mass. This is necessary even for nonlinear recovery by testing the desired linear functional on the kernel of all observations near an interior response. At the exceptional target mass <span class="math inline">t'=0</span> only <span class="math inline">u=f_2/f_1</span> is needed.</p>
+<h4 data-at="0.297" data-num="6.1.1" data-page="11" id="sec-6.1.1">One axis per beam</h4>
+<p id="para-102">Suppress the beam index. In the outgoing rest space the incident axis and its in-plane perpendicular are represented by</p>
+<p id="para-103"><span class="math display">S_1=((1+t)X-P)/h,\qquad S_2=(v,u,0,0)^T.</span></p>
+<p id="para-104">Set <span class="math inline">w=au-bv</span>. Then <span class="math inline">R=qP+h(xS_1+yS_2)</span> with</p>
+<p id="para-105"><span class="math display">q=(w-tc)/h^2,\qquad x=(c-tw)/h^2,\qquad y=(ub-va)/h .</span></p>
+<p id="para-106">For <span class="math inline">r=\sqrt{x^2+y^2}&gt;0</span> measure the spin along <span class="math inline">(xS_1+yS_2)/r</span>. Weight outcome <span class="math inline">\sigma=\pm1</span> by <span class="math inline">q-s\sigma r</span> for charge convention <span class="math inline">s</span> in Section <a href="#kin">2</a>. The projector identity gives exactly <span class="math inline">R^T M X</span> after removal of the known fluence and differential prefactor. If <span class="math inline">r=0</span> just use the spin sum.</p>
+<p id="para-107"><strong>When can all these weights be nonnegative?</strong> Precisely when <span class="math inline">a_i\ge |c_i|</span> and</p>
+<p id="para-108"><span class="math display">f_2-f_0\le\sum_i v_i\sqrt{a_i^2-c_i^2}.</span></p>
+<p id="para-109">Indeed <span class="math inline">q_i\ge r_i</span> is equivalent to <span class="math inline">R_i</span> being future causal or zero. The criterion follows by taking the allowed intervals of <span class="math inline">b_i</span> in the last equation of (S1). In particular the unknown target cannot in general be produced by merely discarding or duplicating events. At 1.5 and 4 GeV only 0.216% of the CRPA target weight on the default grid is at transfers passing this criterion. For most of the yield, even the simpler necessary condition <span class="math inline">u_1\le f_2/f_1\le u_2</span> fails.</p>
+<p id="para-110">If the incident settings can instead be picked separately at each transfer, a choice with nonnegative weights always exists. For <span class="math inline">f_1&gt;f_0</span> match the three moments with atoms at 1 and <span class="math inline">(f_2-f_1)/(f_1-f_0)</span>. Nonnegative variance gives nonnegative weights, and the upper atom is the mean of <span class="math inline">u</span> under the weight <span class="math inline">u-1</span>. For <span class="math inline">f_1=f_0</span> one atom at 1 suffices. Use the target four-vector <span class="math inline">(u,v,0,t')</span> times the atom weight in each contraction. This agrees with beam-axis mass transport, including when the target lepton is heavier.</p>
+<h3 data-at="0.7936" data-num="6.2" data-page="11" id="sec-6.2">If a complete unpolarized scan is available</h3>
+<p id="para-111">The remaining ambiguity can be written as <span class="math inline">(t'-t)(b_0u+d)</span> by subtracting the two expressions for <span class="math inline">T</span>. The two scaled spin components act on it as <span class="math inline">h S_1^T\Delta M X=h^2(d+u b_0)</span> and <span class="math inline">h S_2^T\Delta M X=-htv b_0</span>. Consequently at any chosen <span class="math inline">u&gt;1</span> and <span class="math inline">t\ne0</span> <strong>one</strong> axis proportional to</p>
+<p id="para-112"><span class="math display">S_1+\frac{h(u-\bar u)}{tv}S_2,\qquad \bar u=f_1/f_0,</span></p>
+<p id="para-113">supplies the missing combination. At <span class="math inline">t=0</span> the second spin component loses its sensitivity and a single setting must match <span class="math inline">\bar u</span>. The same holds at <span class="math inline">u=1</span>. For general target weights the extra angle can thus replace a change in beam energy. The price is amplification near either singularity.</p>
+<h2 data-at="0.2089" data-num="7" data-page="12" id="retain">When a spin measurement must calibrate itself</h2>
+<p id="para-114">A muon can lose polarization on its way to decay. Even if the fraction retained changes <strong>arbitrarily with incident energy</strong>, three fixed energies suffice at a resolved transfer. Two fixed energies can fail even if we also know the entire unpolarized muon scan. With known retention two energies suffice.</p>
+<p id="para-115">Statistically the loss can be much larger than one extra setting. At a fixed spacelike transfer and bounded energies, the worst root mean squared error in predicting another lepton yield is of order</p>
+<p id="para-116"><span class="math display">\begin{cases}
+ n^{-1/4} &amp; Q^2\ge m^2,\\
+ n^{-1/5} &amp; 0&lt;Q^2&lt;m^2 ,
+ \end{cases}</span></p>
+<p id="para-117">where <span class="math inline">m</span> is the outgoing calibration mass and <span class="math inline">n</span> is exposure. The transition comes from a cancellation permitted by positivity on just one side of <span class="math inline">Q^2=m^2</span>. With arbitrarily high energies and a cost per unit fluence independent of energy, both rates become <span class="math inline">n^{-1/3}</span>. The full energy and cost tradeoff is below. All orders are for <strong>absolute</strong> error on a bounded tensor class. They describe estimation at one transfer, with no detector resolution or untagged mixture. A cost proportional to fluence is different from a budget in accepted events.</p>
+<h3 data-at="0.5547" data-num="7.1" data-page="12" id="sec-7.1">What the measurement supplies</h3>
+<p id="para-118">We use the axes of Section <a href="#synth">6</a>. Here <span class="math inline">b</span> is the entire linear coefficient, and <span class="math inline">D</span> denotes the coefficient <span class="math inline">C_0-J</span> of the spin response. One charge suffices. The reduced energy <span class="math inline">u\ge1</span> is affine in the incident energy at fixed transfer, <span class="math inline">v=\sqrt{u^2-1}</span>, <span class="math inline">t=(m^2-Q^2)/(m^2+Q^2)</span>, <span class="math inline">\beta=(1+t)/2</span> and <span class="math inline">h=\sqrt{1-t^2}</span>. Use tensor coordinates <span class="math inline">(L,C_0,D_0,X,J)</span> with <span class="math inline">L,D_0\ge0</span>, <span class="math inline">LD_0\ge C_0^2</span>, <span class="math inline">X\ge|J|</span>. The three reduced intensities are</p>
+<p id="para-119"><span class="math display">F=au^2+bu+c,\quad
+ V=tF+h^2(Du+H),\quad W=h v(au+B),</span></p>
+<p id="para-120">where</p>
+<p id="para-121"><span class="math display">a=L+X,\quad B=C_0+J=b-tD,\quad D=C_0-J,\quad
+ H=(L+D_0)/2-X,\quad (1+t)H=c+L-X .</span></p>
+<p id="para-122">In particular <span class="math inline">(1+t)D=b-2J</span>. These are five independent coordinates before imposing positivity. The target is</p>
+<p id="para-123"><span class="math display" data-eq="R1" id="eq-R1">A=a f_2+b f_1+c f_0+(t'-t)(D f_1+H f_0) .</span></p>
+<p id="para-124">Here <span class="math inline">t'\ne t</span> and the <span class="math inline">f_i</span> are fixed finite moments of the other lepton’s spectrum with <span class="math inline">f_0&gt;0</span>.</p>
+<p id="para-125">We measure <span class="math inline">F</span> and the two spin intensities <span class="math inline">R(u)(V,W)</span>, with a common unknown <strong>scalar</strong> <span class="math inline">R(u)</span> in <span class="math inline">[\rho,1]</span>, <span class="math inline">0&lt;\rho&lt;1</span>. The axes are known. Spin-independent selection and efficiency are included in the exposure. The ideal Michel experiment has intensity proportional to <span class="math inline">F+R(u)(V r_1+W r_2)</span> relative to an unpolarized decay, with known bounded analyzing vector <span class="math inline">r</span> and nonsingular second moments. The same in-plane first moments hold if there is a normal component. For lower bounds take it to be zero. An unknown rotation or independent losses in the two axes are different problems. For context, see <a href="https://arxiv.org/abs/nucl-th/0606042" rel="noopener" target="_blank">a nuclear calculation of production polarization</a> and <a href="https://arxiv.org/abs/2403.08619" rel="noopener" target="_blank">measurements of residual polarization in water</a>.</p>
+<h3 data-at="0.2371" data-num="7.2" data-page="13" id="sec-7.2">Three directions, one quadratic</h3>
+<p id="para-126">Three distinct settings with <span class="math inline">u&gt;1</span> give <span class="math inline">a,b,c</span>. Consider another response with the same polynomial and changes <span class="math inline">(d,e)</span> in <span class="math inline">(D,H)</span>. The determinant of the two spin vectors divided by <span class="math inline">h v</span>, using the sign <span class="math inline">W\Delta V-V\Delta W</span>, is exactly</p>
+<p id="para-127"><span class="math display" data-eq="R2" id="eq-R2">P(u)=a d u^2 + (b d+h^2a e)u
+       +[t^2c+t h^2H]d+h^2 B e.</span></p>
+<p id="para-128">Identical observations imply three roots, including any setting with zero spin. If <span class="math inline">a&gt;0</span>, the first two coefficients force <span class="math inline">d=e=0</span>. At <span class="math inline">a=0</span> positivity gives <span class="math inline">L=X=C_0=J=0</span>, leaving only <span class="math inline">D_0=c/\beta</span>. For actual reconstruction at <span class="math inline">a&gt;0</span> take the cross product with each observed spin, giving three linear equations for <span class="math inline">(D,H)</span>, with a unique solution by (R2).</p>
+<p id="para-129"><strong>Why two can fail.</strong> Fix any <span class="math inline">1&lt;u_1&lt;u_2</span>. Set <span class="math inline">a=1</span>, <span class="math inline">J=0</span>, <span class="math inline">X</span> small positive, <span class="math inline">L=1-X</span>, <span class="math inline">C_0=B</span>. The determinant of the two rows of (R2) vanishes precisely when</p>
+<p id="para-130"><span class="math display">(u_1+B)(u_2+B)=t(H-tC-DB),\qquad C=(L-D_0)/2 .</span></p>
+<p id="para-131">For <span class="math inline">t\ne0</span> take <span class="math inline">B</span> close to but different from <span class="math inline">-u_1</span> and solve for <span class="math inline">D_0</span>. At <span class="math inline">X=0,B=-u_1</span> the solution is <span class="math inline">(u_1^2-(1-\beta))/\beta&gt;u_1^2</span>, so nearby a strict interior choice is possible. Both <span class="math inline">W_i</span> are nonzero. For <span class="math inline">t=0</span> take <span class="math inline">B=-u_1</span> and sufficiently large <span class="math inline">D_0</span>, so <span class="math inline">V_1\ne0</span> even though <span class="math inline">W_1=0</span>. In either construction a nonzero small perturbation in the null direction keeps both spins proportional by positive factors close to one. Change each retention by the reciprocal factor around an interior value. The rate difference for other masses is a nonzero affine function. Thus two settings cannot identify the whole response, and a generic target changes too.</p>
+<p id="para-132"><strong>If retention is shared.</strong> With a common scale and unequal spin sums, two energies already determine that scale. Denote the two-point divided difference by brackets, let <span class="math inline">S_i=R W_i/(h v_i)</span>, <span class="math inline">T_i=R V_i</span> and <span class="math inline">K=[F]</span>. Then <span class="math inline">[S]=Ra</span>, <span class="math inline">S_1-u_1[S]=RB</span> and <span class="math inline">[T]=R(tK+h^2D)</span>. Eliminating <span class="math inline">RD</span> gives</p>
+<p id="para-133"><span class="math display">RK=h^2(u_2[S]+S_1)+t[T].</span></p>
+<p id="para-134">When <span class="math inline">K\ne0</span> this determines <span class="math inline">R</span> from the observations. Once the response is known use two-energy synthesis.</p>
+<h3 data-at="0.7889" data-num="7.3" data-page="13" id="sec-7.3">Sharp worst-case error and the price of high energies</h3>
+<p id="para-135">Fix <span class="math inline">Q^2&gt;0</span> and <span class="math inline">t</span>, and take all positive tensors within a fixed norm bound of positive radius. Constants below may depend on that bound and on the fixed kinematics, including <span class="math inline">t</span>. Use a Poisson experiment with independent tagged events, with intensity per unit fluence equal to the reduced Michel law above times a known factor comparable to <span class="math inline">u^{-2}</span>. This is the <span class="math inline">E^{-2}</span> factor at a fixed transfer. Allow adaptive settings <span class="math inline">1\le u\le U</span> with <span class="math inline">U\ge4</span>, possibly infinite. Assign cost <span class="math inline">u^p</span> to one unit of fluence for <span class="math inline">p\ge0</span>, and let the total cost be at most <span class="math inline">n</span>.</p>
+<p id="para-136">Put</p>
+<p id="para-137"><span class="math display">s=\begin{cases}2&amp;t\le0,\\4&amp;t&gt;0,\end{cases}
+ \qquad k=3+s/2,\quad p_0=\min(p,s),\quad
+ U_*=\min(U,n^{1/(6+p_0)}).</span></p>
+<p id="para-138">Then the minimax root mean squared error of (R1) has order</p>
+<p id="para-139"><span class="math display" data-eq="R3" id="eq-R3">\lambda=(n U_*^{\,s-p_0})^{-1/k}.</span></p>
+<p id="para-140">The lower bound holds even with the true unpolarized polynomial given. The upper bound uses a predetermined list of settings and requires no such information. In particular, <span class="math inline">p=0</span> needs at most energies of order <span class="math inline">n^{1/6}</span> for the unrestricted rate. For <span class="math inline">p=1</span> and no ceiling the exponent is <span class="math inline">2/7</span> on both sides. For a fixed ceiling, or <span class="math inline">p\ge s</span>, it is <span class="math inline">1/k</span>.</p>
+<p id="para-141">The small-<span class="math inline">Q^2</span> regime is not accessible for every target. For a nonnegative transfer energy and a heavier outgoing mass <span class="math inline">m'</span> the minimum incident energy satisfies <span class="math inline">E'\ge(Q^2+m'^2)/(2\sqrt{Q^2})</span>. For <span class="math inline">m=m_\mu</span>, <span class="math inline">m'=m_\tau</span>, the <span class="math inline">t&gt;0</span> case therefore requires over 14.9 GeV. It does not enter the 0.5–8 GeV tau example in Section <a href="#cost">8</a>.</p>
+<h4 data-at="0.4098" data-num="7.3.1" data-page="14" id="sec-7.3.1">Hard pairs</h4>
+<p id="para-142">Take <span class="math inline">a&gt;0</span> small, <span class="math inline">L=X=a/2</span>, <span class="math inline">D_0=1</span>, <span class="math inline">J=0</span>, so <span class="math inline">c=\beta(1-a/2)</span>. A common fixed rescaling will fit any norm bound. Keep <span class="math inline">F</span> fixed and change <span class="math inline">H</span> by <span class="math inline">e=\kappa a</span> for small fixed <span class="math inline">\kappa&gt;0</span>.</p>
+<ul>
+<li id="item-6"><p id="para-143">For <span class="math inline">t\le0</span> take <span class="math inline">C_0=0</span> and <span class="math inline">d=0</span>. Then <span class="math inline">P(u)=h^2a e u</span>.</p></li>
+<li id="item-7"><p id="para-144">For <span class="math inline">t&gt;0</span> take <span class="math inline">C_0=\sqrt{a t c/(1+t)}</span> and <span class="math inline">d=-h^2 a e/b</span>. Here <span class="math inline">B=C_0</span>, <span class="math inline">b=(1+t)B</span>, and <span class="math inline">bB=a t c</span>. Since <span class="math inline">L=X</span>, the constant multiplier of <span class="math inline">d</span> in (R2) is <span class="math inline">t c</span>. <strong>Both</strong> lower coefficients cancel. Thus <span class="math inline">P(u)=a d u^2=O(a^{5/2}u^2)</span>.</p></li>
+</ul>
+<p id="para-145">Both tensors are strictly positive for small <span class="math inline">a</span>. Indeed the original longitudinal determinant is at least <span class="math inline">a(1-\max(t,0))/2</span>. The changes are <span class="math inline">\Delta L=-\Delta X=\beta e</span>, <span class="math inline">\Delta D_0=(2-3\beta)e</span>, <span class="math inline">\Delta J=-\beta d</span> and <span class="math inline">\Delta C_0=(1-\beta)d</span>. The target moves by order <span class="math inline">a</span> in either case because <span class="math inline">f_0&gt;0</span> and <span class="math inline">d=o(a)</span>.</p>
+<p id="para-146">For <span class="math inline">u\le c_*/\sqrt a</span> with small fixed <span class="math inline">c_*&gt;0</span> the spin intensity <span class="math inline">V</span> stays bounded away from zero: as <span class="math inline">a\to0</span> its leading constant is <span class="math inline">\beta</span>. Choose an interior retention <span class="math inline">R_0</span> and set <span class="math inline">R_1=R_0V/(V+\Delta V)</span> on this region. This matches the first observed component. The remaining difference is bounded by a constant times <span class="math inline">v|P(u)|</span>. For larger <span class="math inline">u</span> set both retentions equal to <span class="math inline">R_0</span>. Throughout, the chosen retentions are bounded away from one and zero, <span class="math inline">F\asymp 1+a u^2</span> and the angular density relative to an unpolarized decay is bounded below by a positive constant.</p>
+<p id="para-147">The relative entropy per unit fluence is at most a constant times the squared spin-intensity difference divided by <span class="math inline">u^2 F</span>, by the Poisson Pearson bound. It is therefore at most <span class="math inline">C a^k u^s</span> on the low region. On the high region both spin-intensity differences are <span class="math inline">O(a+a^{3/2}u)</span> and the cost is at most <span class="math inline">C a^3</span>. Dividing by <span class="math inline">u^p</span>, the bound per unit budget is thus</p>
+<p id="para-148"><span class="math display">C a^k\min(U,a^{-1/2})^{s-p_0}.</span></p>
+<p id="para-149">For <span class="math inline">p&gt;s</span> use <span class="math inline">u^{-p}\le u^{-s}</span>. The chain rule adds this bound even for adaptive choices. With <span class="math inline">a</span> a sufficiently small multiple of (R3) the total divergence stays below a small constant: use <span class="math inline">\lambda\ge n^{-2/(6+p_0)}</span>. The two-point testing inequality gives the stated lower bound.</p>
+<h4 data-at="0.0816" data-num="7.3.2" data-page="15" id="sec-7.3.2">A stable inversion on a chosen scale</h4>
+<p id="para-150">Use <span class="math inline">u=2r,3r,4r</span> with <span class="math inline">r\ge1</span> and <span class="math inline">a r^2</span> bounded. All three true <span class="math inline">F</span> and spin intensities are bounded there because <span class="math inline">|b|+|D|+|B|\le C\sqrt a</span>. Suppose two candidate observations <span class="math inline">(F,RV,RW)</span> agree within <span class="math inline">\epsilon</span> at each of these settings. Interpolation gives</p>
+<p id="para-151"><span class="math display">|\Delta a|\le C\epsilon/r^2,\quad
+   |\Delta b|\le C\epsilon/r,\quad |\Delta c|\le C\epsilon .</span></p>
+<p id="para-152">In the second candidate temporarily replace its polynomial by the first, leaving <span class="math inline">D,H</span> unchanged. This changes its observed spin intensities by <span class="math inline">O(\epsilon)</span>, by the explicit formulas, and need not preserve positivity. Taking determinants with the true spin vector and using <span class="math inline">R\ge\rho</span> gives <span class="math inline">|P(u)|\le C\epsilon/r</span>. Interpolate (R2) at the three settings:</p>
+<p id="para-153"><span class="math display" data-eq="R4" id="eq-R4">|a r^2 d|,\quad |r(b d+h^2 a e)|,\quad
+   |K d+h^2 B e|\ \le C\epsilon/r,\qquad
+   K=t c+t(1-t)(L-X).</span></p>
+<p id="para-154">For <span class="math inline">a&gt;0</span> the first two imply <span class="math inline">|d|+|e|\le C\epsilon/(a^{3/2}r^3)</span>. For <span class="math inline">t\le0</span> improve this to <span class="math inline">C\epsilon/(a r^2)</span>. Indeed set <span class="math inline">m=b/(ar)</span>, <span class="math inline">l=B/(ar)</span>, <span class="math inline">z=K/(ar^2)</span>. Then <span class="math inline">m=(1+t)l+O(1)</span>, since <span class="math inline">b=(1+t)B-2tJ</span>, and <span class="math inline">z</span> is bounded <strong>above</strong>, since <span class="math inline">c\ge-Ca</span>. Divide (R4) by <span class="math inline">ar^2</span>. If <span class="math inline">m</span> is bounded the first two equations suffice. Otherwise <span class="math inline">l m-z\ge c_1 m^2</span> for sufficiently large <span class="math inline">|m|</span>, with <span class="math inline">c_1&gt;0</span>. Eliminate <span class="math inline">e/r</span> from the last two equations to get <span class="math inline">|m d|\le C\epsilon/(ar^3)</span>, then bound <span class="math inline">e/r</span>.</p>
+<p id="para-155">Combining with (R1), either case gives</p>
+<p id="para-156"><span class="math display" data-eq="R5" id="eq-R5">|\Delta A|\le C\epsilon/(ar^2)^{(k-2)/2}.</span></p>
+<p id="para-157">There is also the crude bound <span class="math inline">C(a+\epsilon)</span>, valid even at <span class="math inline">a=0</span>. It follows from <span class="math inline">(1+t)D=b-2J</span>, <span class="math inline">(1+t)H=c+L-X</span> and <span class="math inline">|J|,|L-X|\le a</span>, applied to the two original positive candidates.</p>
+<h4 data-at="0.5266" data-num="7.3.3" data-page="15" id="sec-7.3.3">A predetermined experiment attaining the bound</h4>
+<p id="para-158">Rescale the class so <span class="math inline">0\le a\le1</span>. Reserve a fixed fraction of the budget for a pilot at <span class="math inline">2,3,4</span> estimating <span class="math inline">a</span> by unpolarized interpolation. Its fourth central moment is <span class="math inline">O(n^{-2})</span> by the bounded Poisson intensities. The event <span class="math inline">|\hat a-a|&gt;\lambda</span> has probability <span class="math inline">O(\lambda^2)</span> since <span class="math inline">\lambda\ge n^{-1/3}</span>. Clip the final prediction to the bounded target range.</p>
+<p id="para-159">If <span class="math inline">p\ge s</span> just use <span class="math inline">r=1</span> with the rest of the budget. Otherwise prepare independent triples indexed by <span class="math inline">a_j=2^j\lambda</span>, from <span class="math inline">j=0</span> through the first <span class="math inline">a_j\ge1</span>. Use</p>
+<p id="para-160"><span class="math display">r_j=\max(1,\min(U/4,a_j^{-1/2}))</span></p>
+<p id="para-161">and allocate budget proportional to <span class="math inline">n2^{-j}</span>, equally within each triple. On the good pilot event choose the triple by rounding <span class="math inline">\max(\lambda,\hat a)</span>, clipped at one, upwards to the next <span class="math inline">a_j</span>. Then <span class="math inline">a\le2a_j</span>, and if <span class="math inline">a&gt;2\lambda</span> also <span class="math inline">a\asymp a_j</span>. The choice uses none of the triple data.</p>
+<p id="para-162">Estimate each reduced intensity by the event count and the unbiased angular moments, dividing by the known exposure and kinematic factor. Fit a feasible tensor and three retentions by minimum distance to these nine numbers. Compactness gives a minimizer, and the true observation vectors are feasible. Thus the RMS discrepancy <span class="math inline">\epsilon</span> for (R4) is at most <span class="math inline">C\,2^{j/2} r_j^{1+p/2}/\sqrt n</span> by the Poisson second moments. For <span class="math inline">p\ge s</span> take <span class="math inline">j=0,r_j=1</span> in this error expression.</p>
+<p id="para-163">For <span class="math inline">a\le2\lambda</span> the crude bound gives RMS <span class="math inline">O(\lambda)</span>, using <span class="math inline">r_0\lesssim U_*</span> and <span class="math inline">\lambda\ge n^{-2/(6+p_0)}</span>. For larger <span class="math inline">a</span> and <span class="math inline">p&lt;s</span>, (R5) gives</p>
+<p id="para-164"><span class="math display">C\,\frac{2^{j/2}}{\sqrt n\,a_j^{(k-2)/2} r_j^{(s-p)/2}}
+ \ \le\ C'\lambda.</span></p>
+<p id="para-165">Indeed <span class="math inline">r_j\gtrsim 2^{-j/2} U_*</span>, so the remaining power of <span class="math inline">2^j</span> is <span class="math inline">-p/4</span>. The case <span class="math inline">p\ge s</span> follows directly from (R5) with <span class="math inline">r=1</span>. This proves (R3).</p>
+<p id="para-166">The slow rates require access to tensors near <span class="math inline">a=0</span> and an unrestricted energy dependence of the scalar retention. If <span class="math inline">a</span> has a fixed positive lower bound, (R5) gives the ordinary <span class="math inline">n^{-1/2}</span> rate with three fixed beams. A small regular one-parameter perturbation at an interior response gives the matching lower bound for a nonconstant target. Known retention bounded away from zero also gives this rate on the full class by two-energy synthesis.</p>
+<h2 data-at="0.3234" data-num="8" data-page="16" id="cost">How much information is in a muon decay?</h2>
+<p id="para-167">Two fixed incident energies suffice algebraically to predict a given flux-integrated tau yield with spin data. A poor choice can cost tens of times as many events. Here we price the measurement with a freely varying nuclear response at every resolved transfer. For a fixed operating point the variance lower bound is attainable <strong>without</strong> a large-sample limit. The estimator that attains it remains unbiased when the response changes.</p>
+<h3 data-at="0.4683" data-num="8.1" data-page="16" id="sec-8.1">Two calculations with the same target</h3>
+<p id="para-168">Use the argon QE component, the 0.5–8 GeV far tau target, both horns, nominal oscillations and the TDR exposure and fluxes of the electron-power experiment. As there, one tensor per transfer and charge is shared across sites, beams and lepton masses. All observations are Poisson. Keep <span class="math inline">Q^2\ge.01</span> GeV<span class="math inline">^2</span> and count only transfers in the support of the target on this grid. The light leptons are observed with <strong>perfect tags</strong>, including the initial energy, charge and momentum transfer. There is no prior bound on the change of the divergence intensity beyond tensor positivity. Every positive-weight reference node tested is interior: <span class="math inline">L,D&gt;0</span>, <span class="math inline">LD&gt;C^2</span> and <span class="math inline">X&gt;|J|</span> in the notation of Section <a href="#kin">2</a>.</p>
+<h4 data-at="0.6555" data-num="8.1.1" data-page="16" id="sec-8.1.1">Use the tabulated beams</h4>
+<p id="para-169">Use the tabulated near and far electron and muon spectra with the same quadrature over 0.125–125.125 GeV as the electron calculation. At zero CP phase the far survival and appearance contributions to the muon sample use <span class="math inline">P_{\mu\mu}</span> and <span class="math inline">P_{e\mu}=P_{\mu e}</span>. The following are <strong>minimum relative standard deviations</strong> at each model for regular unbiased estimators of the expected tau count. The two reference models are evaluated separately. No tau events are observed.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Readout</th>
+<th style="text-align: right;">CRPA</th>
+<th style="text-align: right;">HF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Ordinary electron and muon rates</td>
+<td style="text-align: right;">80.91%</td>
+<td style="text-align: right;">76.45%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electron rates, with the entire muon scan known exactly</td>
+<td style="text-align: right;">80.33%</td>
+<td style="text-align: right;">75.89%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Muons only, one optimized spin projection per event</td>
+<td style="text-align: right;">0.416%</td>
+<td style="text-align: right;">0.406%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Muons only, full ideal decay energy and direction</td>
+<td style="text-align: right;">10.77%</td>
+<td style="text-align: right;">10.21%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electrons plus muons with optimized spin projection</td>
+<td style="text-align: right;">0.416%</td>
+<td style="text-align: right;">0.405%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electrons plus muons with full ideal decay</td>
+<td style="text-align: right;">10.64%</td>
+<td style="text-align: right;">10.09%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electrons plus muons, full ideal decay for a random 5%</td>
+<td style="text-align: right;">39.79%</td>
+<td style="text-align: right;">37.62%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-170">For CRPA there are 209.31 target events and 940744 electron and 79951809 muon calibration events in expectation. For HF the figures are 237.83, 1030712 and 87660136. The event count without spin is retained even when the decay is missing. The 5% row assigns eligibility independently at random per muon, with perfect spin retention for those read out.</p>
+<p id="para-171">There are two separate statistical questions here. The 25% hidden shift is about testing alternatives with a band on <em>every</em> electron rate and an explicit nuclear budget. The 80% figure above prices an unbiased prediction without these restrictions. Both calculations give idealized information limits. Actual muon stopping, capture, precession, depolarization and the inference of the incident energy would need their own measurement model. See the <a href="https://arxiv.org/abs/2403.08619" rel="noopener" target="_blank">Super-Kamiokande polarimetry analysis</a> for an example of the transport problem.</p>
+<h4 data-at="0.4326" data-num="8.1.2" data-page="17" id="sec-8.1.2">Allocate monoenergetic muon beams</h4>
+<p id="para-172">Now replace <strong>all</strong> calibration data by muons from an artificial choice of monoenergetic beams. At each selected energy use equal fluence for the two charges. Keep only the same target transfer support. Allocate <span class="math inline">N</span> expected accepted muon events at the reference among the selected energies. Write <span class="math inline">V/N</span> for the minimum relative variance. The table gives numerical lower and upper bounds on the best <span class="math inline">V</span> within each listed set for CRPA, rounded out. A 10% relative standard deviation costs <span class="math inline">100V</span> events. This is a count comparison. It assigns no price to producing beams or to fluence spent outside the selected region.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Choices in GeV</th>
+<th style="text-align: right;">Projective spin</th>
+<th style="text-align: right;">Full ideal decay</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1.5, 4</td>
+<td style="text-align: right;">22633.12–22633.17</td>
+<td style="text-align: right;">4229766–4229769</td>
+</tr>
+<tr>
+<td style="text-align: left;">0.5, 0.85, 1.5, 4</td>
+<td style="text-align: right;">899.00–899.01</td>
+<td style="text-align: right;">378160–378163</td>
+</tr>
+<tr>
+<td style="text-align: left;">0.35, 0.6, 0.85, 1.2, 1.5, 6</td>
+<td style="text-align: right;">456.55–456.57</td>
+<td style="text-align: right;">243418–243421</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sixteen choices from 0.2 to 6</td>
+<td style="text-align: right;">334.21–336.12</td>
+<td style="text-align: right;">211901–213721</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-173">The last row uses 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.60, 0.70, 0.85, 1, 1.2, 1.5, 1.8, 2.5, 4 and 6. For the four-energy design, the proportions of accepted events giving the upper bounds are approximately (12.2, 31.0, 34.9, 22.0)% and (9.7, 37.5, 46.2, 6.6)%. Lower energies often cannot cover the whole target. They can still greatly reduce the cost of signed extrapolation where they are available. The gain from the first to the second row compares <strong>these particular menus</strong>. Neither row optimizes over a continuum of beam locations.</p>
+<p id="para-174">Both tables use two midpoint subdivisions per transfer axis and eight per low-energy flux interval. For comparison one and four give CRPA relative SDs of 81.5%, 0.420% and 10.80% for ordinary counts, projective muons alone and full decays alone. Computations use floating point. The design bounds control allocation error on the specified grid.</p>
+<h3 data-at="0.0816" data-num="8.2" data-page="18" id="sec-8.2">A sharp variance calculation</h3>
+<p id="para-175">Here is the calculation behind the prices. Use one transfer and charge first. Write its five free coefficients as <span class="math inline">\theta=(a,b,c,D,H)</span>, so <span class="math inline">F_\mu=a u^2+bu+c</span>, and <span class="math inline">D,H</span> are the last row in the two-energy derivation. The three measurable intensities, with the common prefactor removed, are linear:</p>
+<p id="para-176"><span class="math display">\begin{pmatrix}F\\B\\C\end{pmatrix}=L\theta,\qquad
+ B=tF+(1-t^2)(Du+H),\qquad C=\sqrt{1-t^2}\sqrt{u^2-1}(au+b-tD).</span></p>
+<p id="para-177">The target covector is <span class="math inline">c_*=(f_2,f_1,f_0,(t'-t)f_1,(t'-t)f_0)^T</span>. Here <span class="math inline">f_j</span> are the three tau moments in Section <a href="#synth">6</a>. For each reference response set <span class="math inline">P=(B,C)^T/F</span>. Absorb the charge convention in the signs of the measured spin components. Use a real reference response, as in the tabulation. An extra component normal to the plane cancels in the expected value of every in-plane mark below.</p>
+<h4 data-at="0.3544" data-num="8.2.1" data-page="18" id="sec-8.2.1">Projective spin</h4>
+<p id="para-178">A scalar mark with coefficients <span class="math inline">x=(q,x_1,x_2)</span> can be measured by <strong>one</strong> spin axis per cell, along its last two components, as in (S1). Its expectation times the event intensity is <span class="math inline">x^T L\theta</span>, and its second moment times the intensity is <span class="math inline">x^T G x</span>, where</p>
+<p id="para-179"><span class="math display">G=F\begin{pmatrix}1&amp;P^T\\P&amp;I_2\end{pmatrix}.</span></p>
+<p id="para-180">The intensity information matrix is <span class="math inline">J=L^T G^{-1}L</span>. To see sharpness, take a local parameter direction <span class="math inline">Y</span> and form the spin observable <span class="math inline">O</span> with identity and Pauli coefficients <span class="math inline">G^{-1}L Y</span>. With unnormalized spin density <span class="math inline">R</span> the directional change of <span class="math inline">R</span> is <span class="math inline">(RO+OR)/2</span>, by multiplication of Pauli matrices. For any measurement with positive effects <span class="math inline">E_i</span> summing to identity, Cauchy–Schwarz gives</p>
+<p id="para-181"><span class="math display">\sum_i\frac{(\Re\operatorname{tr}(R O E_i))^2}
+               {\operatorname{tr}(R E_i)}
+ \le \operatorname{tr}(R O^2)=Y^T JY.</span></p>
+<p id="para-182">The projective measurement of <span class="math inline">O</span> attains equality. The intensity term matters because the event count is observed too.</p>
+<h4 data-at="0.6917" data-num="8.2.2" data-page="18" id="sec-8.2.2">Full passive readout</h4>
+<p id="para-183">To specify what a measurement would need, consider an ideal stopped-muon polarimeter. Let <span class="math inline">x=2E_{\rm decay}/m_\mu</span> and <span class="math inline">t</span> the cosine of the decay electron or positron relative to the transported production axis. Ignore the decay electron mass and photons and suppose a known scalar spin retention <span class="math inline">R&gt;0</span>, uniform acceptance and no sample selection bias. The tree-level V-A density after azimuthal integration is <span class="math display">p(x,t)=x^2[(3-2x)+sR P_S(1-2x)t],\qquad 0\le x\le1,\quad -1\le t\le1.</span> See the <a href="https://arxiv.org/abs/2403.08619" rel="noopener" target="_blank">Super-Kamiokande polarimetry analysis</a> for the importance of propagation, selection and depolarization in matter.</p>
+<p id="para-184">We now retain both decay angles and set retention to one. For the reference spin, the density relative to an unpolarized decay is <span class="math inline">1+P^T r</span>, with <span class="math inline">r</span> the two in-plane components of <span class="math inline">(1-2x)\mathbf n/(3-2x)</span> after charge convention, <span class="math inline">\mathbf n</span> the decay direction. The full information is</p>
+<p id="para-185"><span class="math display">J=\frac{1}{F}\left[
+       l l^T+K^T\mathbb E_0\frac{r r^T}{1+P^T r}\,K\right],
+ \qquad K=L_{1:}-P l^T ,</span></p>
+<p id="para-186">where <span class="math inline">l^T</span> is the first row of <span class="math inline">L</span> and the expectation uses the unpolarized decay. This follows by centering the intensity derivative. At fixed decay energy set <span class="math inline">B_x=(1-2x)/(3-2x)</span>, <span class="math inline">z=|P|B_x</span>, <span class="math inline">A=\operatorname{atanh}(z)/z</span> and <span class="math inline">D=(A-1)/z^2</span>, with continuous values at zero. Integrating the direction gives eigenvalues <span class="math inline">B_x^2 D</span> along <span class="math inline">P</span> and <span class="math inline">B_x^2(A-D)/2</span> transverse to <span class="math inline">P</span>. Then average in <span class="math inline">x</span> with density <span class="math inline">2x^2(3-2x)</span>. At zero spin both give <span class="math inline">(9\log 3-29/3)/3</span>. At unit spin the parallel limit is <span class="math inline">(\pi^2/2-(10/3)\log 2-37/18)/4</span>. The complete readout uses the reference in the score denominator. Unlike a linear moment of the decay direction, this is generally nonlinear in the observed decay angle.</p>
+<h4 data-at="0.3495" data-num="8.2.3" data-page="19" id="sec-8.2.3">Integrating the information</h4>
+<p id="para-187">Sum <span class="math inline">J</span> times the known rate prefactor and exposure over channels at a transfer, giving <span class="math inline">\mathcal I</span>. The unpolarized term alone is <span class="math inline">ll^T/F</span>, using the appropriate rate row also for electrons. The minimum reference variance for estimating the <strong>total</strong> is</p>
+<p id="para-188"><span class="math display">\int c_*^T \mathcal I^{-1}c_* .</span></p>
+<p id="para-189">The integral includes the sum over charges. In the calculation it is a sum with transfer-cell volumes. Indeed, vary the reference along the field <span class="math inline">Y=\mathcal I^{-1}c_*</span>. The change in the target and the maximum available directional information both equal the displayed value. Cauchy–Schwarz applied to the covariance with the likelihood score gives the variance lower bound for regular locally unbiased estimation. This uses interior reference tensors on the finite grid.</p>
+<p id="para-190">For attainment sum the <strong>uncentered</strong> event score in that direction. For projective spin this is the mark of <span class="math inline">O</span> above. For a passive decay it is</p>
+<p id="para-191"><span class="math display">\frac{(1,r^T)L Y}{F(1+P^T r)} .</span></p>
+<p id="para-192">Under any other response, integration against its intensity replaces one factor in the information inner product by the new parameter. The expectation is exactly the new target. The variance at the design response is the integrated directional information by the Poisson second-moment formula. The mark is held fixed when the true response changes. The proof does not give the same variance at every other response.</p>
+<h4 data-at="0.7605" data-num="8.2.4" data-page="19" id="sec-8.2.4">Choosing the energy allocation</h4>
+<p id="para-193">Use fixed options with contributions <span class="math inline">J_i</span> normalized by the expected number of accepted muons per unit fluence of each option at the reference. Include the kinematic prefactor in <span class="math inline">J_i</span>. For event shares <span class="math inline">w_i</span> let <span class="math inline">\mathcal I=\sum_i w_i J_i</span>, <span class="math inline">Y=\mathcal I^{-1}c_*</span> and <span class="math inline">d_i=\int Y^T J_i Y</span>. Normalize <span class="math inline">c_*</span> by the reference total. At any nonsingular design <span class="math inline">V=\sum w_i d_i</span> is its relative variance factor and</p>
+<p id="para-194"><span class="math display">V^2/\max_i d_i\ \le\ V_{\rm best}\ \le\ V .</span></p>
+<p id="para-195">The lower bound follows by testing <strong>any</strong> competing design against the same direction <span class="math inline">Y</span>. The code updates shares in proportion to <span class="math inline">w_i\sqrt{d_i}</span> and keeps the best upper and lower bounds, so the reported interval does not rely on convergence of the iteration.</p>
+<h2 data-at="0.4184" data-num="9" data-page="20" id="select">Which five per cent should be read out?</h2>
+<p id="para-196">At a budget of one readout in twenty, <strong>which</strong> decays one selects changes the best precision on a tau yield from 39.79% to 14.81%. This comparison assumes a calibrated spin response. Once the measurement must also calibrate itself, a different energy range becomes valuable.</p>
+<p id="para-197">Use the tagged argon experiment, with both ordinary electron and muon rates always retained. All numbers below are relative standard deviations at the reference. The decay is observed with a chosen probability based on the muon charge and <strong>total outgoing energy</strong> <span class="math inline">z</span> before seeing the decay. The choice is restricted to intervals cut at 0.30, 0.45, 0.60, 0.80, 1, 1.25, 1.5, 2, 2.5, 3, 4, 6 and 10 GeV. The budget is a fraction of the expected muons on the target support at the reference. The fluxes, event tags, other efficiencies and spin axes are assumed known. For a discussion of actual experimental losses see <a href="https://arxiv.org/abs/2403.08619" rel="noopener" target="_blank">Super-Kamiokande</a>.</p>
+<figure data-at="0.073" data-page="20" id="figure-2"><img alt="Precision of far-detector predictions under alternative sampling allocations." height="716" loading="lazy" src="/papers/25665366/figure-2.png" width="1991"/><figcaption><strong>Figure 2. </strong>Relative precision on the same far-detector tau target using a random sample or an optimized fraction of the tagged muon decays, with electrons included. Lines connect discrete designs. Retention is known and equal to one.</figcaption></figure>
+<h3 data-at="0.6507" data-num="9.1" data-page="20" id="sec-9.1">With a calibrated polarimeter</h3>
+<p id="para-198">With full spin retention on the CRPA grid (two transfer subdivisions and eight beam subdivisions), the comparison is</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Usable fraction</th>
+<th style="text-align: right;">Random readout</th>
+<th style="text-align: right;">Optimized by charge and energy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1%</td>
+<td style="text-align: right;">59.82%</td>
+<td style="text-align: right;">27.91%</td>
+</tr>
+<tr>
+<td style="text-align: left;">5%</td>
+<td style="text-align: right;">39.79%</td>
+<td style="text-align: right;">14.81%</td>
+</tr>
+<tr>
+<td style="text-align: left;">20%</td>
+<td style="text-align: right;">22.76%</td>
+<td style="text-align: right;">11.29%</td>
+</tr>
+<tr>
+<td style="text-align: left;">100%</td>
+<td style="text-align: right;">10.64%</td>
+<td style="text-align: right;">10.64%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-199">At 5%, a numerical lower and an attainable upper bound in this design class are 14.80700% and 14.80701%. For <span class="math inline">\mu^-</span> the solution uses about 5.2% below 0.30 GeV and all available readouts between 0.30 and 0.60 GeV. For <span class="math inline">\mu^+</span> it uses 81.7% below 0.30 GeV, 100% between 0.30 and 0.45, and 3.6% between 0.45 and 0.60 GeV. The low-energy preference here is a consequence of the predictor, the rate and the <strong>price per readout</strong>. It does not follow just from the number of events in a bin. At the coarser one/four grid the optimum is 14.88%, or 15.16% if the selection must be charge blind (the analysis still knows the charge).</p>
+<p id="para-200">Consider two separate losses, evaluated on the coarser grid. First cap the available fraction of stopped negative muons at 0.24. This uses the illustrative 76% nuclear capture fraction of <a href="https://arxiv.org/pdf/1202.5000#page=7" rel="noopener" target="_blank">Barker et al., p. 7</a>. Assume all muons stop, neglect spin-dependent selection in capture, and use the same free Michel law for survivors. Real decay in orbit can require a different analysis. Then vary the known spin-retention factors <span class="math inline">R_-,R_+</span> in that law.</p>
+<div class="data-table" id="table-6"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Maximum usable fractions</th>
+<th style="text-align: right;"><span class="math inline">(R_-,R_+)</span></th>
+<th style="text-align: right;">Random 5%</th>
+<th style="text-align: right;">Best 5%</th>
+<th style="text-align: right;">All usable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1, 1</td>
+<td style="text-align: right;">1, 1</td>
+<td style="text-align: right;">39.89%</td>
+<td style="text-align: right;">14.88%</td>
+<td style="text-align: right;">10.67%</td>
+</tr>
+<tr>
+<td style="text-align: left;">.24, 1</td>
+<td style="text-align: right;">1, 1</td>
+<td style="text-align: right;">39.89%</td>
+<td style="text-align: right;">21.85%</td>
+<td style="text-align: right;">20.66%</td>
+</tr>
+<tr>
+<td style="text-align: left;">.24, 1</td>
+<td style="text-align: right;">.2, .8</td>
+<td style="text-align: right;">72.15%</td>
+<td style="text-align: right;">65.60%</td>
+<td style="text-align: right;">64.28%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-201">The last pair of retentions is a stress test, <strong>not measured argon input</strong>. Random 5% means a 5% overall readout probability in each cell, including availability. The last two rows illustrate why the number of observed decays alone can be a poor design goal.</p>
+<h3 data-at="0.4094" data-num="9.2" data-page="21" id="sec-9.2">When the measurement must calibrate itself</h3>
+<p id="para-202">Give the experiment the same operating point but no external knowledge of the scalar spin retention for either charge. The following local calculation uses the limit <span class="math inline">R\to1</span> from below. Nuclear responses still vary independently by transfer and charge. Profile either one unknown scale per charge, or one per charge <strong>and</strong> outgoing energy interval. Use the coarser CRPA grid here.</p>
+<div class="data-table" id="table-7"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Unknown scales</th>
+<th style="text-align: right;">Random 5%</th>
+<th style="text-align: right;">5% selected as if calibrated</th>
+<th style="text-align: right;">5% optimized with scales free</th>
+<th style="text-align: right;">All</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">None</td>
+<td style="text-align: right;">39.89%</td>
+<td style="text-align: right;">14.88%</td>
+<td style="text-align: right;">14.88%</td>
+<td style="text-align: right;">10.67%</td>
+</tr>
+<tr>
+<td style="text-align: left;">One per charge</td>
+<td style="text-align: right;">42.57%</td>
+<td style="text-align: right;">31.22%</td>
+<td style="text-align: right;">21.07%</td>
+<td style="text-align: right;">11.83%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Per charge and energy interval</td>
+<td style="text-align: right;">50.40%</td>
+<td style="text-align: right;">36.26%</td>
+<td style="text-align: right;">34.33%</td>
+<td style="text-align: right;">24.32%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-203">For a scale common within charge, about <strong>35% of the readout budget</strong> now goes to <span class="math inline">\mu^-</span> above 10 GeV (1.77 points out of 5). At fixed transfer, <span class="math inline">a&gt;0</span>, the two ideal spin components in Section <a href="#retain">7</a> obey <span class="math inline">(V,W)/F\to(t,h)</span> at high energy. The leading direction <strong>and magnitude</strong> are known without specifying the tensor. This gives a calibration mechanism. Requiring readouts below 1.5 GeV instead gives 22.81% at the same budget, with growth in the 1.25–1.5 GeV share. With the negative-muon availability cap of .24, the common-scale optimum is 26.48%, or 28.11% if readouts must also be below 1.5 GeV.</p>
+<p id="para-204">As a cross-check, the HF grid gives 13.95%, 19.74% and 32.23% for the three separately optimized 5% designs. Under the .24 cap and .2/.8 retention stress test on CRPA, the three figures are 65.60%, 67.54% and 68.02%. For these additional calculations the absolute spin loss costs far more than the shared uncertainty in its size.</p>
+<p id="para-205">Fitting these scales is important. In the all-decay row, the <strong>fixed</strong> estimator tuned for unit retention has fractional bias <span class="math inline">-114.62\,\delta_--5.94\,\delta_+</span> at the reference nuclear response if the two true retentions are <span class="math inline">1+\delta_-,1+\delta_+</span>. A common one-part-in-a-thousand deficit thus shifts this particular prediction by +12.06%. The derivative is exact here because the unnormalized event density is affine in retention. Fitting one scale per charge removes this sensitivity at the reference at a much smaller cost in precision.</p>
+<p id="para-206">At the other extreme, allow a separate unknown scale at every tag, including transfer and incident energy. At the same unit retention limit, the local bound becomes <strong>69.68% even with all decays</strong>. With a random 5% the result is 72.45% and with energy-bin selection it is 72.10%. The three-setting theorem explains why a noiseless experiment can still be informative. The finite-exposure calculation shows how weak that information can be.</p>
+<h3 data-at="0.2219" data-num="9.3" data-page="22" id="sec-9.3">Information and allocation</h3>
+<p id="para-207">Here are formulas for reproducing both tables. At a muon tag use <span class="math inline">F,P,L,K</span> and the Michel angular precision of Section <a href="#cost">8</a>. Write <span class="math inline">W</span> for the resulting two-by-two angular precision, including the factor <span class="math inline">R^2</span> and evaluated at the shortened spin <span class="math inline">R P</span>. Strip off the same fluence, prefactor and integration weight as in that calculation. The additional information from one readout stream about (nuclear coefficients, log retention) is</p>
+<p id="para-208"><span class="math display">\begin{pmatrix}
+  K^T W K/F &amp; K^T W P\\
+  P^T W K &amp; F P^T W P
+ \end{pmatrix}.</span></p>
+<p id="para-209">Indeed <span class="math inline">K/F</span> is the derivative of <span class="math inline">P</span> and a unit change in log retention adds the radial derivative <span class="math inline">R P</span>. If the retention is free at this single tag, project away the radial direction. The remaining angular weight is the transverse eigenvalue times <span class="math inline">I-PP^T/|P|^2</span>. The tabulated spins used here are nonzero.</p>
+<p id="para-210">For shared parameters, <strong>sum before projecting</strong>. Let <span class="math inline">p_j</span> be the readout probability in a bin, <span class="math inline">c_j</span> its reference share of the muon count. Include all ordinary counts in <span class="math inline">H_0</span>. The total information has the form</p>
+<p id="para-211"><span class="math display">I=I_0+\sum_j p_j J_j=
+ \begin{pmatrix} H &amp; Z\\ Z^T &amp; B \end{pmatrix},
+ \qquad I_0=\operatorname{diag}(H_0,0).</span></p>
+<p id="para-212">At target covector <span class="math inline">(b,0)</span>, write <span class="math inline">g=Z^T H^{-1} b</span> and <span class="math inline">S=B-Z^T H^{-1}Z</span>. The variance lower bound is</p>
+<p id="para-213"><span class="math display">b^T H^{-1}b + g^T S^{-1}g.</span></p>
+<p id="para-214">The first term is the known-scale answer. Its optimal score alone has derivative <span class="math inline">g</span> with respect to the scale parameters. The second term is the cost of requiring zero derivative. The joint score attains the local bound by the same covariance argument as in Section <a href="#cost">8</a>. With unknown scales it is a statement about precision at the design point, <strong>not</strong> a globally unbiased plug-in estimator. Omit unobserved scale parameters in this formula.</p>
+<p id="para-215">For a candidate allocation solve <span class="math inline">I y=(b,0)</span> and set <span class="math inline">V=b^T y_{\rm nuclear}</span>, <span class="math inline">d_j=y^T J_j y</span>. Then</p>
+<p id="para-216"><span class="math display">\frac{V^2}{V+\max_q d^T(q-p)}
+       \ \le\ V_{\rm best}\ \le\ V,\qquad
+ 0\le q_j\le u_j,\qquad c^T q\le B_{\rm cost}.</span></p>
+<p id="para-217">This follows by testing any competitor against <span class="math inline">y</span>. Fill bins in decreasing order of <span class="math inline">d_j/c_j</span> to compute the lower bound. When a bin-specific scale has no observations, extend <span class="math inline">y</span> by the component minimizing <span class="math inline">d_j</span> in that bin. This is the continuous extension obtained by cancelling <span class="math inline">p_j</span> from its nuisance equation. The bounds hold regardless of the numerical optimizer. They concern the stated bin and charge rules, not arbitrary use of transfer or true energy in the selection.</p>
+<h2 data-at="0.1322" data-num="10" data-page="23" id="sec-10">What changes the extrapolation?</h2>
+<p id="para-218">The largest change at a single transfer can come entirely from interference. Yet in the integrated argon example, limiting the diagonal divergence intensity to a relative change of one reduces the hard upward shift nearly tenfold. The two observations are compatible. Fixing diagonal terms changes how far one can move around a given response, even though other positive responses can saturate the global amplification limit.</p>
+<p id="para-219">Polarization offers an experimental alternative. A second beam energy allows a second moment constraint to be satisfied. A third can be spent on calibration. The most useful extra sample then depends on whether a retained spin is already understood or must itself be measured. In the five per cent example a trigger based on charge and outgoing energy alone captures much of the benefit of observing every decay. Implementing this comparison with realistic stopping, charge tagging and spin transport would connect a nuclear-response uncertainty to an explicit detector design choice.</p>
+<h2 data-at="0.4018" data-num="A" data-page="23" id="pois">Finite Poisson power bounds</h2>
+<p id="para-220">How much can an ideal <strong>unbinned</strong> likelihood analysis extract from a small shape change? Here is a scalar answer with a uniform error bound. It also works on a discrete grid, with randomized decisions at likelihood ties. The small parameter is the largest change per event, not the inverse of the total count.</p>
+<p id="para-221">Let <span class="math inline">P</span> be a finite Poisson process with intensity measure <span class="math inline">\mu</span>, and <span class="math inline">P'</span> another with intensity <span class="math inline">(1+g)\mu</span>, <span class="math inline">|g|\le\eta&lt;1</span>. Write</p>
+<p id="para-222"><span class="math display">I=\int g^2\,d\mu,\quad s=\sqrt I,\quad M_3=\int g^3\,d\mu.</span></p>
+<p id="para-223">Information from independent runs adds in <span class="math inline">I</span>. Coordinates, labels and positions can all be part of the process space. At size <span class="math inline">\alpha</span> the best power is close to <span class="math inline">\Phi(\Phi^{-1}(\alpha)+s)</span>, where <span class="math inline">\Phi</span> is the standard normal distribution function. A useful numerical consequence at <span class="math inline">\alpha=.05</span>, <span class="math inline">\eta=1/281.81907\ldots</span> is</p>
+<ul>
+<li id="item-8"><p id="para-224"><span class="math inline">I\le .1315</span> implies best power below .10,</p></li>
+<li id="item-9"><p id="para-225">best power at most .10 implies <span class="math inline">I&lt;.1325</span>.</p></li>
+</ul>
+<p id="para-226">Use the exact mass ratio for <span class="math inline">\eta</span>. At the endpoints <code>poisson_shift.py</code> evaluates the finite bounds below. It is enough to check those two endpoints. Multiplying <span class="math inline">g</span> by <span class="math inline">0\le t\le1</span> is achieved by retaining a proportion <span class="math inline">t</span> of the events independently and adding an independent Poisson process with intensity <span class="math inline">(1-t)\mu</span>. This can only decrease best power. For the small-<span class="math inline">I</span> assertion one can also enlarge the exposure of the original experiment to reach the endpoint.</p>
+<h3 data-at="0.8252" data-num="A.1" data-page="23" id="sec-A.1">The likelihood comparison</h3>
+<p id="para-227">Write <span class="math inline">L=dP'/dP</span> and let <span class="math inline">h</span> be a log likelihood threshold. The Neyman–Pearson formula gives</p>
+<p id="para-228"><span class="math display">\mathcal P_\alpha
+ =\inf_{h\le-\log\alpha}
+  \left\{\alpha e^h+1-\mathbb E_P\min(L,e^h)\right\}.</span></p>
+<p id="para-229">The upper cutoff costs nothing since the objective is at least <span class="math inline">\alpha e^h</span> and the limiting value at <span class="math inline">-\infty</span> is 1. For <span class="math inline">s&gt;0</span>, put</p>
+<p id="para-230"><span class="math display">z=h/s-s/2,\qquad
+ G(h)=\alpha e^h+\Phi(-z)-e^h\Phi(-z-s).</span></p>
+<p id="para-231">This is the same objective with <span class="math inline">\log L</span> normal of mean <span class="math inline">-I/2</span> and variance <span class="math inline">I</span> under <span class="math inline">P</span>. Its minimum is at <span class="math inline">h_*=-I/2-s\Phi^{-1}(\alpha)</span>. Uniformly in <span class="math inline">h</span>,</p>
+<p id="para-232"><span class="math display" data-eq="P1" id="eq-P1">\left|\alpha e^h+1-\mathbb E_P\min(L,e^h)-G(h)
+       +\frac{M_3}{6I}(s-z)\phi(z)\right|
+ \le e^{h/2}\mathcal E(I,\eta),</span></p>
+<p id="para-233">where <span class="math inline">\phi=\Phi'</span> and the explicit error is given below. The error includes the high-frequency contribution of possible lattices. For <span class="math inline">I=0</span> the power is exactly <span class="math inline">\alpha</span>.</p>
+<p id="para-234">In the code we need only <span class="math inline">|M_3|\le\eta I</span>. For an upper bound evaluate at <span class="math inline">h_*</span>. For a lower bound split <span class="math inline">[-\infty,-\log\alpha]</span> into intervals. On each interval take the minimum of <span class="math inline">G</span> by clamping <span class="math inline">h_*</span> to it, subtract the endpoint maximum of <span class="math inline">e^{h/2}</span> times the error and subtract <span class="math inline">\eta/6</span> times the maximum of <span class="math inline">|s-z|\phi(z)</span>. The latter is at an endpoint or one of the roots of <span class="math inline">z^2-sz-1=0</span>. Thus a finite set of interval minima suffices. A simpler upper bound used in parallel is <span class="math inline">\alpha+\sqrt{\alpha(1-\alpha)(e^I-1)}</span>, by Cauchy–Schwarz and <span class="math inline">\mathbb E_P L^2=e^I</span>. If the size is below <span class="math inline">\alpha</span>, one can randomize to attain it.</p>
+<h3 data-at="0.4581" data-num="A.2" data-page="24" id="sec-A.2">Proof of (P1)</h3>
+<p id="para-235">Set <span class="math inline">p=1/2+it</span> and <span class="math inline">A=t^2+1/4</span>. Direct Poisson summation gives</p>
+<p id="para-236"><span class="math display">\psi(t)=\log\mathbb E_P L^p
+  =\int[(1+g)^p-1-pg]\,d\mu.</span></p>
+<p id="para-237">Use the continuous logarithm given by this integral. Write <span class="math inline">\psi_0=-IA/2</span> and <span class="math inline">\psi_3=M_3 A(3/2-it)/6</span>. By Fourier inversion of <span class="math inline">\exp(-|x|/2)</span>,</p>
+<p id="para-238"><span class="math display">\mathbb E_P\min(L,e^h)=\frac{e^{h/2}}{\pi}
+ \int_0^\infty
+   \operatorname{Re}\{e^{\psi(t)-ith}\}\,\frac{dt}{A}.</span></p>
+<p id="para-239">The expectation and integral interchange since <span class="math inline">\mathbb E_P\sqrt L\le1</span> and <span class="math inline">1/A</span> is integrable. Replacing <span class="math inline">e^\psi</span> by <span class="math inline">e^{\psi_0}(1+\psi_3)</span> gives the Gaussian expression plus the displayed cubic correction: integrate the Gaussian cosine transform and its derivative. Specifically the ratio of the integral with <span class="math inline">t\sin(th)</span> to the integral with <span class="math inline">\cos(th)</span> is <span class="math inline">h/I</span>.</p>
+<p id="para-240">Let <span class="math inline">d=-\log(1-\eta)</span>, <span class="math inline">T=1/(4d)</span> and</p>
+<p id="para-241"><span class="math display">k=\sqrt{1-\eta}/(1+\eta)^2,\quad
+ b=2k/\pi^2,\quad r=k(1/2-1/(16\cdot24)).</span></p>
+<p id="para-242">For <span class="math inline">0\le t\le T</span>, both <span class="math inline">\operatorname{Re}\psi</span> and <span class="math inline">\psi_0</span> are at most <span class="math inline">-rIt^2</span>: for <span class="math inline">\ell=\log(1+g)</span> use <span class="math inline">1-\cos(t\ell)\ge(t\ell)^2(1/2-1/(16\cdot24))</span>, <span class="math inline">|\ell|\ge |g|/(1+\eta)</span> and</p>
+<p id="para-243"><span class="math display">-\operatorname{Re}\psi
+ =\tfrac12\int(\sqrt{1+g}-1)^2\,d\mu
+    +\int\sqrt{1+g}(1-\cos(t\ell))\,d\mu .</span></p>
+<p id="para-244">The Taylor remainder after the quadratic term in <span class="math inline">(1+g)^p</span> gives <span class="math display">|\psi-\psi_0|\le I\eta A\sqrt{t^2+9/4}/[6(1-\eta)^{5/2}].</span> The next remainder bounds <span class="math inline">|\psi-\psi_0-\psi_3|</span> by <span class="math inline">I\eta^2 A(t^2+17/4)/[24(1-\eta)^{7/2}]</span> by AM–GM. Applying the second-order remainder for the exponential <strong>along the segment</strong> between the two exponents yields the following upper bound on the integrated absolute error divided by <span class="math inline">A</span> on <span class="math inline">[0,T]</span>:</p>
+<p id="para-245"><span class="math display">B=\int_0^\infty e^{-rIt^2}
+ \left[\frac12\left(\frac{I\eta}{6(1-\eta)^{5/2}}\right)^2
+ (t^2+1/4)(t^2+9/4)
+ +\frac{I\eta^2}{24(1-\eta)^{7/2}}(t^2+17/4)\right]dt.</span></p>
+<p id="para-246">Only three Gaussian moments occur. Beyond <span class="math inline">T</span> the approximating terms contribute at most</p>
+<p id="para-247"><span class="math display">B_0=e^{-IT^2/2}\left[T^{-1}+\eta(1+1.5/T)/6\right].</span></p>
+<p id="para-248">For the exact tail, take the probability measure <span class="math inline">g^2\,d\mu/I</span>. Jensen’s inequality, the real-part identity and <span class="math inline">1-\cos x\ge 2\,\operatorname{dist}(x,2\pi\mathbb Z)^2/\pi^2</span> bound <span class="math inline">|e^\psi|</span> by an average of</p>
+<p id="para-249"><span class="math display">\exp[-b I\,\operatorname{dist}(t,(2\pi/|\ell|)\mathbb Z)^2].</span></p>
+<p id="para-250">The cell nearest zero contributes at most <span class="math inline">e^{-bIT^2}/T</span>. On the cell of the <span class="math inline">j</span>-th positive peak, <span class="math inline">1/A</span> is at most <span class="math inline">d^2/[(2j-1)^2\pi^2]</span>. Integrate the Gaussian over the whole line for each such cell and sum the odd inverse squares. This gives <span class="math inline">B_1=e^{-bIT^2}/T+(d^2/8)\sqrt{\pi/(bI)}</span>. Together <span class="math inline">\mathcal E=(B+B_0+B_1)/\pi</span>, proving (P1).</p>
+<h3 data-at="0.5189" data-num="A.3" data-page="25" id="sec-A.3">From a hard pair to one test for a convex class</h3>
+<p id="para-251">Suppose each allowed alternative gives a pair <span class="math inline">(g,T)</span>: relative change to the measured intensity and gain in a scalar target. The set of such pairs is convex and contains <span class="math inline">(0,0)</span>. Write <span class="math inline">\langle f,g\rangle=\int fg\,d\mu</span>. Define the resolution as the infimum, over tests of size <span class="math inline">\le\alpha</span>, of the supremum of <span class="math inline">T</span> among alternatives with power below <span class="math inline">\pi_1&gt;\alpha</span>. The decision rule must be the <strong>same</strong> for all alternatives.</p>
+<p id="para-252">Pick a price <span class="math inline">P&gt;0</span>. Suppose <span class="math inline">(h,H)</span> maximizes <span class="math inline">T-P\langle g,g\rangle</span> up to additive error <span class="math inline">G</span>. Set <span class="math inline">I=\langle h,h\rangle&gt;0</span>. The moments below use this <span class="math inline">h</span>, and <span class="math inline">|h|,|g|\le\eta</span>. There are two uses for the same direction.</p>
+<ol>
+<li id="item-10"><p id="para-253">If the upper bound from (P1) for <span class="math inline">h</span> at the Gaussian threshold is below <span class="math inline">\pi_1</span>, the resolution is at least <span class="math inline">H</span>. We can also scale <span class="math inline">(h,H)</span> towards zero and use the scaled point.</p></li>
+<li id="item-11"><p id="para-254">A test with power at least <span class="math inline">\pi_1</span> whenever <span class="math inline">\langle h,g\rangle\ge J</span> gives an upper bound <span class="math inline">H+2P(J-I)+\xi</span>, where for <strong>any</strong> <span class="math inline">0&lt;\theta\le1</span></p></li>
+</ol>
+<p id="para-255"><span class="math display">\xi=G/\theta+\theta P(\sqrt I+\eta\sqrt N)^2.</span></p>
+<p id="para-256">Here <span class="math inline">N</span> bounds the reference intensity on relevant coordinates. Indeed insert <span class="math inline">(1-\theta)(h,H)+\theta(g,T)</span> into the penalized objective and rearrange the quadratic. Coordinates where the target does not respond may be set to the reference if the class allows this independently and <span class="math inline">h</span> also vanishes there. This is the case in the tau experiment.</p>
+<h4 data-at="0.0816" data-num="A.3.1" data-page="26" id="sec-A.3.1">Building the common test</h4>
+<p id="para-257">Here we give the finite-sample implementation for the case <span class="math inline">\alpha=.05</span>, <span class="math inline">\pi_1=.10</span>. Take <span class="math inline">c=-\Phi^{-1}(\pi_1)/(2\sqrt I)</span>. The mark <span class="math inline">k=h-ch^2</span> is bounded by <span class="math inline">m=\eta(1+c\eta)</span>. For the observed process <span class="math inline">N_{\rm obs}</span> form</p>
+<p id="para-258"><span class="math display">Z=\int k(dN_{\rm obs}-d\mu)+W,\qquad W\sim\mathcal N(0,4m^2)</span></p>
+<p id="para-259">with independent <span class="math inline">W</span>. The noise permits uniform control of lattice effects. Equivalently, reject with the normal tail probability at the selected threshold given the weighted count. The correction <span class="math inline">-ch^2</span> compensates for the unknown change in variance.</p>
+<p id="para-260">Let <span class="math inline">v=\int k^2d\mu</span>, <span class="math inline">U=\int k^3 d\mu</span>, <span class="math inline">V_0=v+4m^2</span>, <span class="math inline">V_\pm=V_0\pm\eta v</span>. Under the alternative let <span class="math inline">V=V_0+\int k^2g\,d\mu</span> and <span class="math inline">U_g=\int k^3(1+g)\,d\mu</span>. In particular <span class="math inline">V_-\le V\le V_+</span> and <span class="math inline">U_g\ge U-\eta m v</span>. The centered statistic obeys</p>
+<p id="para-261"><span class="math display" data-eq="P2" id="eq-P2">\left|\Pr_g(Z-\langle k,g\rangle&gt;z\sqrt V)-
+  \overline\Phi(z)-\frac{U_g}{6V^{3/2}}(z^2-1)\phi(z)\right|
+ \le B(V,m).</span></p>
+<p id="para-262">For completeness, put <span class="math inline">r=1/2-1/(16\cdot24)</span>, <span class="math inline">b=2/\pi^2</span> and <span class="math inline">D=V/(16m^2)</span>. One valid decreasing bound is</p>
+<p id="para-263"><span class="math display">\begin{aligned}
+ \pi B(V,m)={}&amp;
+ \frac{m^2}{V}\left(\frac{1}{48r^2}+\frac{1}{72r^3}\right)
+ +e^{-D/2}\left[D^{-1}+\frac{1+D^{-1}}{24}\right]\\
+ &amp;+\frac{e^{-bD}}{2bD}+\frac{e^{-2\pi^2}}{4\pi^2}.
+\end{aligned}</span></p>
+<p id="para-264">To prove (P2), compare the centered characteristic function to <span class="math inline">e^{-Vt^2/2}(1-iU_g t^3/6)</span>. The transform of the cubic term adds the stated correction to the Gaussian upper tail. Up to <span class="math inline">T=1/(4m)</span> the log transforms at the exact and Gaussian endpoints have real parts at most <span class="math inline">-rVt^2</span>. The absolute difference of these logs is at most <span class="math inline">Vm t^3/6</span> for <span class="math inline">t\ge0</span> and the remainder after the cubic is at most <span class="math inline">Vm^2 t^4/24</span>, by Taylor expansion of the Poisson log characteristic function. Interpolate the exponential as for (P1), divide by <span class="math inline">t</span> for CDF inversion and integrate. The two Gaussian moments give the first term. Beyond <span class="math inline">T</span>, the approximant contributes at most the second term by integration by parts. For the exact transform up to <span class="math inline">\pi/m</span>, use modulus at most <span class="math inline">e^{-bVt^2}</span>. Thereafter use just the factor <span class="math inline">e^{-2m^2t^2}</span> from <span class="math inline">W</span>. Their integrals after division by <span class="math inline">t</span> give the two remaining terms. All laws here are continuous after smoothing.</p>
+<p id="para-265">Choose <span class="math inline">z_0&gt;1</span> so the upper side of (P2) at <span class="math inline">g=0</span> is at most <span class="math inline">\alpha</span>, and <span class="math inline">z_1&gt;1</span> so the lower side is at least <span class="math inline">\pi_1</span> using the smallest possible standardized skew and <span class="math inline">B(V_-,m)</span>. For the latter divide <span class="math inline">U-\eta m v</span> by <span class="math inline">V_-^{3/2}</span> for a negative numerator and <span class="math inline">V_+^{3/2}</span> otherwise. Reject above <span class="math inline">z_0\sqrt{V_0}</span>. It suffices that <span class="math inline">\langle k,g\rangle+z_1\sqrt V\ge z_0\sqrt{V_0}</span>.</p>
+<p id="para-266">Put <span class="math inline">a=z_1/(2\sqrt{V_0})</span>. A sufficient threshold for <span class="math inline">\langle h,g\rangle</span> is</p>
+<p id="para-267"><span class="math display">\begin{aligned}
+ J={}&amp; (z_0-z_1)\sqrt{V_0}
+ +\eta I\left[|c-a|+a(2c\eta+c^2\eta^2)\right]\\
+ &amp;+\frac{z_1\eta^2v^2}
+ {2\sqrt{V_0}(\sqrt{V_-}+\sqrt{V_0})^2}.
+\end{aligned}</span></p>
+<p id="para-268">Indeed replace <span class="math inline">\sqrt V</span> by its tangent at <span class="math inline">V_0</span> minus the exact quadratic remainder <span class="math inline">(V-V_0)^2/[2\sqrt{V_0}(\sqrt V+\sqrt{V_0})^2]</span>. The difference between the linear variance correction and <span class="math inline">c\langle h^2,g\rangle</span> costs at most the bracketed term since <span class="math inline">|k^2-h^2|\le h^2(2c\eta+c^2\eta^2)</span>. This proves the common-test bound implemented in <code>poisson_minimax.py</code>. Only moments two through six of the single direction <span class="math inline">h</span> are needed.</p>
+<p id="para-269"><strong>Disclosures.</strong> The authors used OpenAI Codex for mathematical derivations, numerical analysis, code, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.232" data-page="27" id="references">References</h2>
+<p class="bib" data-at="0.232" data-page="27" id="cite.koz"><strong>[1] </strong>T. Kozynets, T. Stuttard and D. J. Koskinen. Deep inelastic scattering cross section uncertainties in tau neutrino appearance measurements. <a href="https://arxiv.org/abs/2409.01258" rel="noopener" target="_blank">arXiv:2409.01258</a>.</p>
+<p class="bib" data-at="0.2759" data-page="27" id="cite.bour"><strong>[2] </strong>C. Bourrely, J. Soffer and O. V. Teryaev. Positivity constraints for lepton polarization in neutrino deep inelastic scattering. <a href="https://arxiv.org/abs/hep-ph/0403176" rel="noopener" target="_blank">arXiv:hep-ph/0403176</a>.</p>
+<p class="bib" data-at="0.3181" data-page="27" id="cite.tdr"><strong>[3] </strong>DUNE Collaboration. Experiment simulation configurations approximating DUNE TDR. <a href="https://arxiv.org/abs/2103.04797v2" rel="noopener" target="_blank">arXiv:2103.04797v2</a>.</p>
+<p class="bib" data-at="0.3565" data-page="27" id="cite.argon"><strong>[4] </strong>GENIE Collaboration. <a href="https://github.com/GENIE-MC/Generator/tree/4a6d9e5e50ed9ae72636dd363a2f3fbf672330a6/data/evgen/hadron_tensors/crpa_susav2" rel="noopener" target="_blank">Tabulated hadron tensors</a>, release 3.06.02. Model implementation by S. Dolan et al., <a href="https://arxiv.org/abs/2110.14601" rel="noopener" target="_blank">arXiv:2110.14601</a>.</p>
+<p class="bib" data-at="0.4005" data-page="27" id="cite.rad"><strong>[5] </strong>O. Tomalak et al. QED radiative corrections for accelerator neutrinos. <a href="https://arxiv.org/abs/2105.07939" rel="noopener" target="_blank">arXiv:2105.07939</a>.</p>

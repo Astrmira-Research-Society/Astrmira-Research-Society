@@ -1,0 +1,699 @@
+<h2 data-at="0.371" data-num="1" data-page="1" id="sec-1">Where should one put the next clock?</h2>
+<p id="para-1">Consider two images of a variable source. The source brightens again, this time at a slightly displaced knot. The extra delay can be more valuable than the delays of a second quasar at a very different redshift. The distinction is where the new rays pass through the lens.</p>
+<p id="para-2">At fixed angular diameter distance ratios, a time delay compares a geometric path difference with a gravitational potential difference. Imaging constrains gradients of the latter. Even perfect knowledge of a gradient over each of two separated patches leaves the step in potential between them unknown. For two nearby knots using the same patches, differencing the two delays removes that step. A new source probing fresh patches can introduce as many steps as it measures.</p>
+<figure data-at="0.5695" data-page="1" id="figure-1"><img alt="The same two delay edges form either a tree on three regions or a cycle on two." height="280" loading="lazy" src="/papers/25665360/figure-1.png" width="1312"/><figcaption><strong>Figure 1. </strong>Dots represent regions of known relative potential on a single adjustable plane. Both experiments add one time difference. On the right, <span class="math inline">\tau_1-\tau_2</span> measures the scale if the reference delay difference is nonzero.</figcaption></figure>
+<p id="para-3">The mass in the annulus between images has long been central to the interpretation of time delays [<a href="#cite.koch">1</a>]. Local lens transformations and monopole redistributions [<a href="#cite.lies">2</a>, <a href="#cite.wag">3</a>] show why images can leave substantial freedom. Multi-plane transformations [<a href="#cite.sch">4</a>] give another route through changes in the source scales. The practical effort to measure resolved stellar kinematics [<a href="#cite.shajib">5</a>] motivates asking how much freedom survives when stellar information is exceptionally rich. We separate two settings.</p>
+<ol>
+<li id="item-1"><p id="para-4">For extended images we hold the deflections fixed on the observed regions. We first give the distance test, then realize its null direction at a finite amplitude. The primary galaxy carries a rotating luminous component. The second lens can have a luminous nucleus in the one-source case.</p></li>
+<li id="item-2"><p id="para-5">In a single galaxy we instead match three point images, all their delays and relative local maps. The stellar velocities fill the available phase space. A change of the depth along the line of sight can be compensated by a change of the stellar distribution. The second example uses an axial viewing direction.</p></li>
+</ol>
+<p id="para-6">These are inverse problems with different data. In particular the absolute angular map over open patches in the first experiment is stronger than a measurement of relative distortions at three points in the second. In both, keeping a solution requires controlling every image and constructing gravitating matter throughout space.</p>
+<h2 data-at="0.2247" data-num="2" data-page="2" id="test">A distance test for disconnected ray bundles</h2>
+<h3 data-at="0.2812" data-num="2.1" data-page="2" id="sec-2.1">The time contribution of an angular potential</h3>
+<p id="para-7">Keep dimensionless cosmology fixed and assume static thin lenses. For plane <span class="math inline">j</span> use the potential <span class="math inline">\hat\psi_j</span> whose angular gradient is the physical bending angle. Reference time coefficients are evaluated at <span class="math inline">H_*</span>. For a source <span class="math inline">s</span> the potential in the single-lens normalization would be <span class="math inline">D_{js}\hat\psi_j/D_s</span>. The corresponding term in the arrival time is</p>
+<p id="para-8"><span class="math display" data-eq="T1" id="eq-T1">-\frac{(1+z_j)D_jD_s}{c D_{js}}\,
+         \frac{D_{js}}{D_s}\hat\psi_j(\theta_j)
+ =-\frac{(1+z_j)D_j}{c}\hat\psi_j(\theta_j).</span></p>
+<p id="para-9">This cancellation also occurs with the next plane in place of the source in a multi-plane action. See <a href="https://arxiv.org/abs/1409.0015" rel="noopener" target="_blank">Schneider</a> and the explicit two-plane convention of Section <a href="#gaps">3</a>. Angles here are in radians.</p>
+<p id="para-10">Suppose all relevant deflection fields are fixed on open ray patches, including any known connections between them. All paths, geometric delays in reference units, angular magnifications and intra-patch potential differences are therefore fixed. The admissible changes of potential are constants on the connected components of these patches. Merge components whose relative constant is already known, including equal radii in a circular model. A lens fixed everywhere contributes no unknowns. One column in a matrix <span class="math inline">P</span> corresponds to each remaining component in each lens plane. An image path has entry 1 on each component it visits and 0 elsewhere. Stack the constant changes multiplied by <span class="math inline">(1+z_j)D_j/c</span> into <span class="math inline">v</span>.</p>
+<p id="para-11">Let <span class="math inline">D</span> take measured differences of paths <strong>within</strong> each timed source. Put <span class="math inline">M=DP</span> and <span class="math inline">\lambda=H_0/H_*</span>. If <span class="math inline">t</span> is the vector of relative times from a reference choice of constants, then</p>
+<p id="para-12"><span class="math display" data-eq="T2" id="eq-T2">\tau=\frac{t-Mv}{\lambda}.</span></p>
+<p id="para-13">There is no need to synchronize the emission times of the sources.</p>
+<div class="statement" data-at="0.6993" data-page="2" id="identifiability">
+<p id="para-14"><strong>Conditional identifiability theorem.</strong> If <span class="math inline">t\notin\operatorname{col}(M)</span>, some <span class="math inline">a</span> satisfies <span class="math inline">a^TM=0</span> and <span class="math inline">a^Tt\ne0</span>. Thus <span class="math inline">\lambda=a^Tt/(a^T\tau)</span> in exact data. Conversely, if <span class="math inline">t\in
+\operatorname{col}(M)</span>, solve <span class="math inline">Mv_0=-t</span>. For a reference with slack for small changes of the constants, <span class="math inline">v=(\lambda-1)v_0</span> is a local exact degeneracy. The criterion is invariant under the choice of reference constants. Fixed linear relations on the possible changes can be imposed by using <span class="math inline">M</span> times a basis for their allowed subspace. For a finite change one must also check its amplitude and global image coverage.</p>
+</div>
+<p id="para-15">For a single adjustable deflector traversed by all the paths, <span class="math inline">M</span> is an incidence matrix after component merging, with zero rows for within-component delays. A solution exists precisely when oriented sums of reference delays vanish on every cycle. This follows either from (T2) or by assigning a value along a spanning tree in each connected component and checking the remaining edges. Trivial cycles made by taking all redundant pairs within a single source sum to zero identically. A second timed knot whose paths terminate on the same two components as an earlier pair makes a two-edge cycle. The <em>difference</em> of their delays supplies distance information if nonzero. Two redshifts alone impose no such cycle.</p>
+<p id="para-16"><strong>Physical slack.</strong> In a projected lens with finitely many compact separated observed sets, choose smooth functions constant on their neighborhoods and zero beyond a compact set. Given positive background convergence bounded away from zero on the transitions, small changes by these functions preserve positivity by the Poisson equation. There is no change of total mass for compact potential changes. If the transition regions are uniformly separated from the images of every allowed source in the sense that the ray maps avoid the source sets with positive margin, small perturbations give no additional rays. In a multi-plane system this condition must hold on the <em>observer’s sky</em> for paths hitting any changed transition, using continuity of the composed maps. These conditions give local freedom in projected mass. For a spherical plane with strict spatial slopes on the affected compact radii in squared radius, smooth radial steps also have bounded Abel inverses and first derivatives, and the equilibrium construction in Appendix <a href="#warm">A</a> applies. General asymmetric total masses require a separate dynamical argument.</p>
+<p id="para-17"><strong>Information at finite precision.</strong> Let the measured times have positive definite covariance <span class="math inline">C</span> and let <span class="math inline">\Pi</span> be the orthogonal projector onto <span class="math inline">\operatorname{col}(C^{-1/2}M)</span>. In the whitened model the unknowns separate into <span class="math inline">1/\lambda</span> and <span class="math inline">v/\lambda</span>. The optimal linear unbiased contrast estimating <span class="math inline">1/\lambda</span> has inverse variance</p>
+<p id="para-18"><span class="math display" data-eq="T3" id="eq-T3">I=\big\|(1-\Pi)C^{-1/2}t\big\|^2,\qquad
+      \widehat{\lambda^{-1}} =
+      \frac{[(1-\Pi)C^{-1/2}t]^TC^{-1/2}\tau}{I},\quad I&gt;0.</span></p>
+<p id="para-19">Use independent differences or project out exact redundancies before whitening. Shared reference images generally make the covariance nondiagonal. Near a timing cancellation even a formally identifying cycle can yield very little information. Uncertainty in the deflection fields or in <span class="math inline">\Omega_m</span> is outside this conditional precision statement. Images often give only relative maps, a weaker data set. The negative examples below survive even with the stronger fields supplied.</p>
+<h2 data-at="0.4974" data-num="3" data-page="3" id="gaps">How large a step can a physical lens carry?</h2>
+<p id="para-20">The rank condition is local in parameter space. To give it an absolute scale we first solve a one-source problem in which a circular second deflector may be changed only in four annuli. We take a static, isolated Newtonian equilibrium on each thin lens plane. In the reference cosmology the second galaxy has a large core, mass about <span class="math inline">5.9\times10^{11}</span> solar masses and little or no light.</p>
+<h3 data-at="0.621" data-num="3.1" data-page="3" id="sec-3.1">What changing a potential step preserves</h3>
+<p id="para-21">We use the two-plane convention with deflections scaled to the final source. Use the angle of one arcsecond as unit, <span class="math inline">w=D_{13}D_2/(D_3D_{12})</span>, <span class="math inline">p=1-1/w</span>, and put</p>
+<p id="para-22"><span class="math display" data-eq="G1" id="eq-G1">u=x-\nabla\psi(x)/w,\qquad
+ y=x-\nabla\psi(x)-\nabla\phi(u),\qquad
+ F=\frac{w}{2}|x-u|^2-\psi(x)+\frac{1}{p}
+ \left(\frac{|u-y|^2}{2}-\phi(u)\right).</span></p>
+<p id="para-23">Relative times equal differences of <span class="math inline">F</span> times <span class="math inline">\mathcal T_{13}=(1+z_1)D_1D_3/(c_{\rm light}D_{13})</span> multiplied by one arcsecond squared in radians. At fixed dimensionless cosmology <span class="math inline">H_0\to (1+e)H_0</span> divides that time unit and every distance by <span class="math inline">1+e</span>.</p>
+<p id="para-24">Let the rear deflector have center <span class="math inline">D</span> and squared radius <span class="math inline">X=|u-D|^2</span>. Order all images of the variable point by increasing rear radius. Suppose successive bundles of rays leave disjoint open radial gaps. Change <span class="math inline">\phi</span> by a function constant between gaps, with step across gap <span class="math inline">i</span> given by</p>
+<p id="para-25"><span class="math display" data-eq="G2" id="eq-G2">\delta\phi_{i+1}-\delta\phi_i=e S_i,\qquad S_i=-p(F_{i+1}-F_i).</span></p>
+<p id="para-26">The deflections and all their derivatives on the observed patches stay fixed. The new stationary times in dimensionless units satisfy <span class="math inline">\Delta F'=(1+e)\Delta F</span> for every pair at the center. Thus both the sky map and the <strong>physical</strong> delays are unchanged if no new image appears. In particular there is <strong>no source dilation</strong>. The intrinsic source luminosity and size are free in physical units. A calibrated absolute luminosity would supply extra information.</p>
+<p id="para-27">This is related to the freedom in unsampled mass studied by <a href="https://arxiv.org/abs/1207.4692" rel="noopener" target="_blank">Liesenborgs and De Rijcke</a> and the local description in Wagner [<a href="#cite.wag">3</a>]. The potential can have different constants on disconnected observed sets. In a familiar monopole placed away from every image all constants can coincide. Here the radial ordering produces <em>different</em> constants with prescribed relative sizes. The two-plane distance factors also enter <a href="https://arxiv.org/abs/1409.0015" rel="noopener" target="_blank">Schneider’s multi-plane transformation</a>. Equation (G2) leaves even the final magnification fixed. The work below bounds its available amplitude, verifies the global image set and constructs the three-dimensional gravitating matter.</p>
+<h3 data-at="0.278" data-num="3.2" data-page="4" id="sec-3.2">One finite system</h3>
+<p id="para-28">Use the following dimensionless parameters as exact decimals,</p>
+<p id="para-29"><span class="math display">a=.29,\quad b=3.84,\quad p=.79,\quad c=1.56,\quad j=1.37,\quad
+ D=(1.28,0),\quad y_0=(.50,.15).</span></p>
+<p id="para-30">Write <span class="math inline">s=\sqrt{a^2+|x|^2}</span>, <span class="math inline">K=\sqrt{1+a^2}(\sqrt{1+a^2}+b)</span>, <span class="math inline">V=c^2</span>. The reference potentials and mean convergences are</p>
+<p id="para-31"><span class="math display">\psi=K\log\frac{s+b}{a+b},\qquad k=\frac{K}{s(s+b)},\qquad
+ \phi=\frac{jV}{2}\log(1+X/V),\qquad m=\frac{jV}{X+V}.</span></p>
+<p id="para-32">The deflections are <span class="math inline">kx</span> and <span class="math inline">m(u-D)</span>. With flat matter plus cosmological constant, <span class="math inline">\Omega_m=.3</span>, <span class="math inline">H_0=70</span>, <span class="math inline">z_1=.3</span>, <span class="math inline">z_s=2</span>, the required <span class="math inline">z_2\simeq.36379130735</span> gives 4.454 and 5.064 kpc per arcsec and a time unit of 43.4664 days. Both redshifts and <span class="math inline">p</span> stay fixed in the comparison. One arcsec on the primary is its isolated Einstein radius for the final source.</p>
+<div class="data-table" id="table-1"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Ray</th>
+<th style="text-align: right;">Observed <span class="math inline">x_1</span></th>
+<th style="text-align: right;"><span class="math inline">x_2</span></th>
+<th style="text-align: right;">Rear radius</th>
+<th style="text-align: right;">Signed magnification</th>
+<th style="text-align: right;">Days relative to 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">1.707985</td>
+<td style="text-align: right;">-.215707</td>
+<td style="text-align: right;">.308235</td>
+<td style="text-align: right;">10.847</td>
+<td style="text-align: right;">60.11296</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">1.959645</td>
+<td style="text-align: right;">-.279255</td>
+<td style="text-align: right;">.561280</td>
+<td style="text-align: right;">-12.350</td>
+<td style="text-align: right;">60.01944</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: right;">.546594</td>
+<td style="text-align: right;">-.104606</td>
+<td style="text-align: right;">.943714</td>
+<td style="text-align: right;">-2.084</td>
+<td style="text-align: right;">55.42833</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: right;">.258446</td>
+<td style="text-align: right;">-.063511</td>
+<td style="text-align: right;">1.187303</td>
+<td style="text-align: right;">.601</td>
+<td style="text-align: right;">55.75689</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">-.573010</td>
+<td style="text-align: right;">1.619212</td>
+<td style="text-align: right;">2.298339</td>
+<td style="text-align: right;">4.828</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-33">The fourth ray includes the usually difficult central image. All five are regular. Use the four gaps in this table, measured in radius. The last two columns are separate positive and negative capacities, rounded here. Only the smaller capacity across all four gaps counts for a common change of <span class="math inline">H_0</span>.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Rear gap (arcsec)</th>
+<th style="text-align: right;"><span class="math inline">S_i</span></th>
+<th style="text-align: right;">Sup <span class="math inline">e</span></th>
+<th style="text-align: right;">Sup <span class="math inline">-e</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">.329 to .541</td>
+<td style="text-align: right;">.00169963</td>
+<td style="text-align: right;">.352091</td>
+<td style="text-align: right;">.716601</td>
+</tr>
+<tr>
+<td style="text-align: left;">.582 to .923</td>
+<td style="text-align: right;">.08344334</td>
+<td style="text-align: right;">.034678</td>
+<td style="text-align: right;">.070019</td>
+</tr>
+<tr>
+<td style="text-align: left;">.965 to 1.167</td>
+<td style="text-align: right;">-.00597160</td>
+<td style="text-align: right;">.174277</td>
+<td style="text-align: right;">.087034</td>
+</tr>
+<tr>
+<td style="text-align: left;">1.208 to 2.278</td>
+<td style="text-align: right;">1.01337917</td>
+<td style="text-align: right;">.034079</td>
+<td style="text-align: right;">.069704</td>
+</tr>
+</tbody>
+</table></div>
+<figure data-at="0.0636" data-page="5" id="figure-2"><img alt="Ray bundles and radial gaps for one timed point source." height="1563" loading="lazy" src="/papers/25665360/figure-2.png" width="2257"/><figcaption><strong>Figure 2. </strong>One variable point. Radial gaps between the rear ray bundles allow a change of potential at fixed bending. The comparison at a second knot tests the change in the delay gradient.</figcaption></figure>
+<h3 data-at="0.8523" data-num="3.3" data-page="4" id="sec-3.3">Sharp capacity with decreasing surface density</h3>
+<p id="para-34">Fix the primary. Restrict to circular rear profiles with the same mean convergence outside these gaps, smooth at the joins and nonincreasing in projected density <span class="math inline">\kappa=(Xm)'</span>. A gap in <strong>squared radius</strong> is <span class="math inline">(A,B)</span>. Let <span class="math inline">Q=\kappa_A-\kappa_B&gt;0</span>. The measure <span class="math inline">-d\kappa/Q</span> is a probability with random location <span class="math inline">T\in[A,B]</span>. Keeping both boundary deflections fixes its mean <span class="math inline">M</span>. For the chosen reference,</p>
+<p id="para-35"><span class="math display" data-eq="G3" id="eq-G3">M=\frac{2AB+V(A+B)}{A+B+2V},\qquad
+ Xm(X)=A m(A)+\kappa_B(X-A)+Q[\mathbb E\min(X,T)-A].</span></p>
+<p id="para-36">Indeed at <span class="math inline">B</span> the expectation is <span class="math inline">M</span>. Integrating <span class="math inline">m=2\phi'</span> gives</p>
+<p id="para-37"><span class="math display" data-eq="G4" id="eq-G4">2[\phi(B)-\phi(A)] =
+ \kappa_B(B-A)+[m(A)-\kappa_A] A\log(B/A)+Q\mathbb E h(T),\qquad
+ h(t)=t-A+t\log(B/t).</span></p>
+<p id="para-38">Since <span class="math inline">h''=-1/t</span>, the endpoints of the allowed expectation are the chord at <span class="math inline">M</span> and <span class="math inline">h(M)</span>. Compute the upper and lower changes from the reference, divide by <span class="math inline">|S_i|</span> and exchange the signs when <span class="math inline">S_i&lt;0</span>. This yields the table. The smallest interval intersection has endpoints about <span class="math inline">-.069703738</span> and <span class="math inline">.034078688</span>.</p>
+<p id="para-39"><strong>Sharpness.</strong> Concentrating near <span class="math inline">M</span> approaches the upper endpoint. Two masses near the ends of the gap approach the lower one. Smooth positive densities of the measure can do this while agreeing with the original on neighborhoods of both joins. Retain narrow end layers and a small positive background elsewhere. Assign the remaining mass and first moment to interior smooth bumps, centered at the residual mean or straddling it. The end layers and the background can be taken arbitrarily small. Mixing two such constructions realizes any strict intermediate expectation exactly. Each gap can be filled independently. Decreasing <span class="math inline">\kappa</span> gives positive spatial density by spherical Abel inversion. The outer tail is unchanged, and a smooth DF completion in Appendix <a href="#warm">A</a> is available. For instance <span class="math inline">e=-.069</span> and <span class="math inline">.034</span> give 65.17 and 72.38 with the same data. The endpoints describe a supremum in this restricted class.</p>
+<h3 data-at="0.1583" data-num="3.4" data-page="6" id="sec-3.4">Excluding new images throughout the patch</h3>
+<p id="para-40">The image count is a global condition. The reference system reduces to one scalar test on two branches. At a source <span class="math inline">(q,t)</span> put <span class="math inline">r=\sqrt X</span>, <span class="math inline">d=D_1</span> here denoting the first coordinate of the center, and define</p>
+<p id="para-41"><span class="math display">L=|(q,t)-mD|,\quad n=((q,t)-mD)/L,\quad
+ s_* = d n_1\pm\sqrt{r^2-d^2 n_2^2},\qquad
+ z_*=\frac{(w-m)s_*-L}{w-1}.</span></p>
+<p id="para-42">Here <span class="math inline">t&gt;0</span> ensures <span class="math inline">L&gt;0</span>. The equations force <span class="math inline">x=z_* n</span>, <span class="math inline">u=s_* n</span>, including negative signed distances. The sole remaining condition is</p>
+<p id="para-43"><span class="math display" data-eq="G5" id="eq-G5">G=(1-k(z_* n)/w)z_*-s_*=0.</span></p>
+<p id="para-44">In the reference model <span class="math inline">r\le |y-D|+pK/(a+b)+jc/2&lt;8</span>. At the central source, sign brackets of width <span class="math inline">.00002</span> and derivatives of fixed sign isolate the five roots. Interval Newton steps enclose each within <span class="math inline">10^{-35}</span> in radius. Subdivision rejects both branches on the complement (5,337 accepted exclusions). The code also encloses the full two-plane Jacobian determinant away from zero at each root.</p>
+<p id="para-45">For the varied profiles use (G3) with the chord and Jensen bounds on <span class="math inline">\min(X,T)</span>. Both resulting bounds on <span class="math inline">m</span> are nonincreasing in <span class="math inline">X</span>. Cover the enclosed strip in <span class="math inline">(r,m)</span> by rectangles, bisecting as necessary, allowing <strong>the full source square</strong> <span class="math inline">|q-.50|,|t-.15|\le .001</span> in each test. Evaluate (G5) by outward ball arithmetic, rejecting negative discriminants. Near tangencies also use the mean value formula treating <span class="math inline">s_*,m,L</span> independently. Away from tangencies use a second mean value form in <span class="math inline">(r,m,q,t)</span>. A box is accepted only when both signs are excluded, including any possible zero of the discriminant. This covers even some unphysical profiles between the envelopes.</p>
+<p id="para-46">Consequently <strong>no</strong> ray in either model for that square samples the changed gaps. Everywhere else the equations coincide. Every image of every point in that field is shared, even if additional images of an off-center point were present in the reference model. Only the central point needs an explicit census. All inequalities use strict margins on compact sets, so small changes in source location, lens parameters and gap edges admit nearby examples, with the step areas retuned. There is no implied lower bound for an arbitrary geometry.</p>
+<h3 data-at="0.6771" data-num="3.5" data-page="6" id="sec-3.5">Decreasing density in space</h3>
+<p id="para-47">Use angular length units at each galaxy, surface density in critical units for the far source, space density in critical units divided by the length unit, and <span class="math inline">U=-\Phi</span> in <span class="math inline">G\Sigma_{\rm cr}</span> times that length. Then <span class="math inline">G=1</span> numerically. Put <span class="math inline">x_*=r_{\rm 3D}^2</span> and <span class="math inline">f(X)=\delta\phi'(X)</span>. Abel inversion gives</p>
+<p id="para-48"><span class="math display" data-eq="G6" id="eq-G6">\begin{aligned}
+ \kappa_0&amp;=jV^2/(X+V)^2,&amp; \rho_0&amp;=3jV^2/[4(x_*+V)^{5/2}],\\
+ \delta\kappa&amp;=2f+2X f',&amp;
+ \delta\rho&amp;=-\frac{1}{\pi}\int_{x_*}^\infty
+       \frac{4f'+2X f''}{\sqrt{X-x_*}}\,dX,\\
+ &amp;&amp;\delta\rho'&amp;=-\frac{1}{\pi}\int_{x_*}^\infty
+       \frac{6f''+2X f'''}{\sqrt{X-x_*}}\,dX .
+ \end{aligned}</span></p>
+<p id="para-49">The final derivative follows by translating the integrand, for compact <span class="math inline">C^2</span> piecewise quintic <span class="math inline">f</span>. There is no jump term. An outer change projects onto <em>all</em> smaller spatial radii via (G6). Thus a zero change of surface density in the protected bands allows substantial changes in their spatial density.</p>
+<p id="para-50">The frozen design gives the value, first and second derivative in unit-cell coordinates at 21 knots for each gap. Use the stored binary floating point ordinates as exact numbers. The radial edges, in <span class="math inline">10^{-4}</span> arcsec, are inset by .0005 arcsec from both ends. Cells have equal width in <span class="math inline">X</span>. Interpolate by quintic Hermite polynomials with zero end jets. In gap <span class="math inline">i</span> multiply the resulting piece <span class="math inline">f_i</span> by <strong>exactly</strong> <span class="math inline">eS_i/\int f_i\,dX</span> using the root of (G5) for each arrival time. This normalization matters even when the printed floating point step appears exact.</p>
+<p id="para-51">The two designs at <span class="math inline">e=\pm.0055</span> each obey the pointwise bound</p>
+<p id="para-52"><span class="math display" data-eq="G7" id="eq-G7">.05 &lt; \frac{\rho'(x_*)}{\rho_0'(x_*)} &lt; 2.8.</span></p>
+<p id="para-53">The exterior is exactly the original profile. Hence the total density is positive, strictly decreasing and finite in mass. Its projection is decreasing, so the no-extra-image proof above applies. Convex mixtures of the two designs have the corresponding intermediate <span class="math inline">e</span>.</p>
+<p id="para-54"><strong>Continuous check.</strong> We enclose (G6) with 192-bit balls on subdivisions of whole cells and gaps between them. To see why this works even at the leading edge of a cell <span class="math inline">[a_*,b_*]</span> of width <span class="math inline">h</span>, change variables to <span class="math inline">z=\sqrt{X-x_*}</span>. When the whole cell is active, put <span class="math inline">z=z_0+v\Delta</span>, with <span class="math inline">\Delta=h/(z_0+z_1)</span> the difference of its two endpoint depths. Then the normalized cell coordinate is <span class="math inline">v-(\Delta^2/h)v(1-v)</span>. When only part is active, use <span class="math inline">1-\big((b_*-x_*)/h\big)(1-v^2)</span>. Integrating these polynomials in <span class="math inline">v</span> from zero to one gives interval enclosures in the remaining parameter. 510 and 1,123 accepted intervals suffice. The sampled linear program used to find the splines supplies no assumption in (G7).</p>
+<p id="para-55">Convolution of each <span class="math inline">f_i</span> in <span class="math inline">X</span> with a sufficiently narrow smooth unit-integral positive kernel preserves its area and fits in the original gap. On a neighborhood of the affected spatial radii the right Abel integral commutes with this convolution, extending (G6) slightly to the left of zero. Its continuous first derivative converges uniformly. Strict margins therefore give smooth realizations. The dynamics and the optional second population in Section <a href="#stars">6</a> complete the proof.</p>
+<h3 data-at="0.5517" data-num="3.6" data-page="7" id="sec-3.6">Quantitative consequences</h3>
+<p id="para-56">Two identical data laws at <span class="math inline">H_-,H_+</span> impose a worst-case expected absolute fractional error of at least <span class="math inline">(H_+-H_-)/(H_++H_-)</span> in any class containing them. Indeed weight the two losses by <span class="math inline">H_\pm/(H_++H_-)</span> and use the triangle inequality. This remains true under common observational noise. The bound is <strong>.55%</strong> for the monotone spatial pair. For the sharp restricted projected class the limit is <strong>5.28%</strong>. These are minimax statements for these model classes, independent of a chosen population prior. The harmonic mean attains the bound for the two alternatives alone.</p>
+<p id="para-57">One direct test is to time a second knot at a different location. Stationarity of (G1) gives</p>
+<p id="para-58"><span class="math display">\frac{\partial(t_i-t_j)}{\partial y}
+ =-\frac{\mathcal T_{13}}{p}(u_i-u_j)</span></p>
+<p id="para-59">with the angular conversion understood. In this family <span class="math inline">(u_i-u_j)</span> is fixed, so the gradient scales as <span class="math inline">(1+e)^{-1}</span>. The central gradient for rays 2 and 5 is 13.5474 s per microarcsecond. Direct ray solving along its negative direction gives the following absolute separation of predictions for the two Hubble constants.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Source offset</th>
+<th style="text-align: right;">Difference of delays</th>
+<th style="text-align: right;">Largest image displacement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1 <span class="math inline">\mu</span>as</td>
+<td style="text-align: right;">.149 s</td>
+<td style="text-align: right;">.00666 mas</td>
+</tr>
+<tr>
+<td style="text-align: left;">10 <span class="math inline">\mu</span>as</td>
+<td style="text-align: right;">1.490 s</td>
+<td style="text-align: right;">.0666 mas</td>
+</tr>
+<tr>
+<td style="text-align: left;">100 <span class="math inline">\mu</span>as</td>
+<td style="text-align: right;">14.90 s</td>
+<td style="text-align: right;">.665 mas</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 mas</td>
+<td style="text-align: right;">149.13 s</td>
+<td style="text-align: right;">6.53 mas</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-60">At the last offset the source position along this direction must be known to about 11 <span class="math inline">\mu</span>as to keep its first-order timing effect below the separation. The required angular calibration, differential timing, source variability and any microlensing time shifts are substantive experimental conditions. Other direct tests include tracing the missing annuli with additional arcs, measuring the rear field with distributed orbit tracers, or using a calibrated source distance. Deflections entirely outside the changed region give no additional information along this family.</p>
+<h2 data-at="0.2828" data-num="4" data-page="8" id="multi">Two timed redshifts and six independent delays</h2>
+<h3 data-at="0.3393" data-num="4.1" data-page="8" id="sec-4.1">One tree at two distinct source redshifts</h3>
+<p id="para-61">Keep both reference deflectors, source A, and the distance units of Section <a href="#gaps">3</a>. In its normalization let the front bending efficiency of B relative to A be <span class="math inline">\gamma=1.089</span>, giving <span class="math inline">z_B=4.29761085\ldots</span> in the specified flat cosmology. Set <span class="math inline">y_B=(.4758,.015)</span> arcsec. The first-to-second ray map must be independent of the source, so the B parameters are</p>
+<p id="para-62"><span class="math display">K_B=\gamma K,\quad w_B=\gamma w,\quad p_B=1-1/w_B,\quad
+ j_B=j\,\frac{\gamma p_B}{p},\qquad
+ \mathcal T_{1B}=\mathcal T_{1A}/\gamma .</span></p>
+<p id="para-63">The formula for <span class="math inline">j_B</span> follows from (T1). The three additional rays are as follows.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Ray</th>
+<th style="text-align: right;">Observed <span class="math inline">x_1</span></th>
+<th style="text-align: right;"><span class="math inline">x_2</span></th>
+<th style="text-align: right;">Rear radius</th>
+<th style="text-align: right;">Signed magnification</th>
+<th style="text-align: right;">Days relative to B3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">B1</td>
+<td style="text-align: right;">1.436892</td>
+<td style="text-align: right;">-.014623</td>
+<td style="text-align: right;">.042202</td>
+<td style="text-align: right;">2.393</td>
+<td style="text-align: right;">60.131224</td>
+</tr>
+<tr>
+<td style="text-align: left;">B2</td>
+<td style="text-align: right;">2.416187</td>
+<td style="text-align: right;">-.038847</td>
+<td style="text-align: right;">.967979</td>
+<td style="text-align: right;">-4.098</td>
+<td style="text-align: right;">55.445654</td>
+</tr>
+<tr>
+<td style="text-align: left;">B3</td>
+<td style="text-align: right;">-1.457489</td>
+<td style="text-align: right;">.641606</td>
+<td style="text-align: right;">2.622815</td>
+<td style="text-align: right;">21.678</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-64">Allow changes only in the six radial gaps tabulated below. This gives additional knowledge of the deflection field <em>between</em> A3 and B2, hence a common <strong>change</strong> of potential there. In increasing order the protected bands contain</p>
+<p id="para-65"><span class="math display">B1,\quad A1,\quad A2,\quad (A3,B2),\quad A4,\quad A5,\quad B3.</span></p>
+<p id="para-66">The two sets of measured differences form a tree on seven vertices. Assign constants per unit <span class="math inline">e=\lambda-1</span> in the potential scaled to A. For the A bands take <span class="math inline">v_i^A=-p(F_i^A-F_1^A)</span>. At the B bands take <span class="math inline">v_i^B=v_3^A-p(F_i^B-F_2^B)/\gamma</span>. Multiplying these by <span class="math inline">\mathcal T_{1A}/p</span> with the arcsecond conversion gives the reference time constants in (T2) for <span class="math inline">e=1</span>. Successive differences in angular units give the middle column. Only the source centers are timed. Every angular feature on the square of half-width 1 mas around each center is preserved.</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Gap (arcsec)</th>
+<th style="text-align: right;">Step per unit <span class="math inline">e</span> (arcsec<span class="math inline">^2</span>)</th>
+<th style="text-align: right;">Timing error for 1% if this step is fixed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">.065 to .289</td>
+<td style="text-align: right;">.0000170805</td>
+<td style="text-align: right;">.41 s</td>
+</tr>
+<tr>
+<td style="text-align: left;">.329 to .541</td>
+<td style="text-align: right;">.0016996252</td>
+<td style="text-align: right;">57.1 s</td>
+</tr>
+<tr>
+<td style="text-align: left;">.582 to .923</td>
+<td style="text-align: right;">.0834433443</td>
+<td style="text-align: right;">2,805 s</td>
+</tr>
+<tr>
+<td style="text-align: left;">.980 to 1.167</td>
+<td style="text-align: right;">-.0059716027</td>
+<td style="text-align: right;">201 s</td>
+</tr>
+<tr>
+<td style="text-align: left;">1.208 to 2.278</td>
+<td style="text-align: right;">1.0133791693</td>
+<td style="text-align: right;">34,064 s</td>
+</tr>
+<tr>
+<td style="text-align: left;">2.319 to 2.560</td>
+<td style="text-align: right;">.0003148898</td>
+<td style="text-align: right;">7.48 s</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-67">Each row in the last column is a separate experiment. Specify the relative potential across that gap exactly, merging the two adjacent vertices. Assume independent timing errors of equal standard deviation per image and all angular inputs known. The table gives that standard deviation for a local fractional error of .01 near <span class="math inline">\lambda=1</span>, from (T3). A path within one source has noise <span class="math inline">\sqrt2</span> per unit error. An inter-source path through A3 and B2 has noise 2. The very different leverage comes from cancellations in the predicted times. For example the inner path uses the difference of two delays of about 4.685 days each, leaving about 81 seconds. A one-percent change on that path is under one second. These numbers exclude the cost of learning the additional constraint.</p>
+<figure data-at="0.358" data-page="9" id="figure-3"><img alt="Two source redshifts with a tree of independent delays." height="1581" loading="lazy" src="/papers/25665360/figure-3.png" width="2238"/><figcaption><strong>Figure 3. </strong>Two source planes. The time differences span a tree. The leverage of an extra constraint depends on the path it closes.</figcaption></figure>
+<h3 data-at="0.8425" data-num="4.2" data-page="9" id="sec-4.2">Nonnegative three-dimensional realization</h3>
+<p id="para-68">We use the interval procedure of Section <a href="#gaps">3</a>. The unperturbed root check takes 5,337 and 3,436 accepted exclusion intervals respectively. For each of the six gaps the same test on <em>both</em> source squares excludes every new ray. For eleven of the twelve tests the unrestricted envelope for nonincreasing surface density and fixed end mass suffices. For B in gap 4 we additionally require <span class="math inline">|\delta m_B|&lt;.00098</span> across the whole gap. We check this by the convex hull of the Bernstein coefficients of each of its quintics. The two designs have upper bounds .000473 and .000469. The stronger condition is uniform across the interpolation between them and is preserved by a narrow positive smoothing kernel.</p>
+<p id="para-69">Use the frozen six-gap design at <span class="math inline">e=\pm.0055</span>, normalizing the area of each potential derivative by the exact step from the enclosed rays, as in the one-source proof. The continuous spatial derivative ratio to the reference density stays strictly between .05 and 2.8 at all squared radii for each design. At fixed angular units only the rear potential changes. Thus the same inclined primary and dark halo proof in Section <a href="#stars">6</a> applies. The extra number of source redshifts and appearance of sizable differences in the physical source distances do not reduce the interval in this example.</p>
+<p id="para-70">The geometry was selected for available steps. It is not a random draw from a galaxy population. The finite designs have strict slack in slopes, ray exclusions, angular gaps and the extra bound on <span class="math inline">\delta m_B</span>. The six steps remain independently adjustable under small changes to source centers or redshifts. This follows by continuity of regular images, the tree solution and the six separate area normalizations. No equality of time delays of unrelated sources has to be maintained by tuning their locations.</p>
+<h2 data-at="0.4381" data-num="5" data-page="10" id="shear">Measuring the missing potential by shear</h2>
+<p id="para-71">Let <span class="math inline">l,h</span> be the two radial boundaries of a gap, <span class="math inline">m</span> the mean convergence inside radius <span class="math inline">r</span>, <span class="math inline">\bar\gamma_t</span> the azimuthally averaged tangential <strong>shear</strong> of the adjustable deflector. Scale these quantities to source A. Use <span class="math inline">\bar\gamma_t=m-\bar\kappa=-r\,dm/dr\,/2</span>. Integration by parts gives the exact relation</p>
+<p id="para-72"><span class="math display" data-eq="T4" id="eq-T4">\bar\phi(h)-\bar\phi(l)
+   =\frac{h^2 m(h)-l^2m(l)}{2}
+       +\int_l^h r\,\bar\gamma_t(r)\,dr .</span></p>
+<p id="para-73">For a circular deflector this is the missing potential difference. It also applies to an arbitrary perturbation constant on both full boundary circles with fixed gradients there, since angular averaging commutes with the Laplacian. In that case the difference of constants is exactly the difference of angular means. This use of the shear is related to <a href="https://arxiv.org/abs/astro-ph/9601039" rel="noopener" target="_blank">aperture measurements</a> and <a href="https://arxiv.org/abs/astro-ph/9607095" rel="noopener" target="_blank">aperture multipoles</a>. For the role of the annulus in delays see <a href="https://arxiv.org/abs/astro-ph/0205319" rel="noopener" target="_blank">Kochanek</a>. For two profiles with fixed <span class="math inline">m(l),m(h)</span> the <strong>area average</strong> of the change in tangential shear is exactly <span class="math inline">s=2\delta[\bar\phi(h)-\bar\phi(l)]/(h^2-l^2)</span>. One measurement of that average in a gap with nonzero step identifies the scale for the tree. It is an absolute shear in one lens plane and requires more information than an uncalibrated background shape.</p>
+<div class="statement" data-at="0.7575" data-page="10" id="shear-bound">
+<p id="para-74"><strong>Sharp stability bound.</strong> There is a second constraint <span class="math inline">\int_l^h\delta\bar\gamma_t\,dr/r=0</span>. In the area inner product <span class="math inline">\langle F\rangle=2\int_l^h F r\,dr/(h^2-l^2)</span>, the shear change is orthogonal to <span class="math inline">1/r^2</span>. Project the constant function 1 off this direction and obtain</p>
+<p id="para-75"><span class="math display">Q(r)=1-\frac{\xi}{r^2},\qquad
+ \xi=\frac{2\log(h/l)}{l^{-2}-h^{-2}},\qquad
+ E=\langle Q^2\rangle=1-\frac{4\log^2(h/l)}{(h^2-l^2)(l^{-2}-h^{-2})}.</span></p>
+<p id="para-76">Then <span class="math inline">\langle Q\delta\bar\gamma_t\rangle=s</span>, and Cauchy gives</p>
+<p id="para-77"><span class="math display" data-eq="T5" id="eq-T5">\|\delta\gamma\|_{\rm RMS}\ \ge\
+   \|\delta\bar\gamma_t\|_{\rm RMS}\ \ge\ |s|/\sqrt E .</span></p>
+</div>
+<p id="para-78">The first norm uses both shear components and the full annulus. Equality occurs for the radial shear change <span class="math inline">sQ/E</span> inside the annulus. Integrate <span class="math inline">m'</span> from the left endpoint. Orthogonality gives the correct right endpoint, and (T4) gives the required step. Smooth compactly supported approximations can preserve both moments by correcting with two interior bumps of different radii. Thus the infimum is sharp with fixed boundary deflections in the linear field problem. Positivity, smoothness norms or monotonicity at a fixed finite amplitude can raise the infimum. Under white shape noise, <span class="math inline">Q</span> also gives the minimum noise linear unbiased weight for the change, by the same projection.</p>
+<div class="data-table" id="table-6"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Gap</th>
+<th style="text-align: right;">Mean shear change</th>
+<th style="text-align: right;">Minimum RMS</th>
+<th style="text-align: right;">RMS of spatial pair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">.00000474</td>
+<td style="text-align: right;">.00000670</td>
+<td style="text-align: right;">.000298</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">.000203</td>
+<td style="text-align: right;">.000723</td>
+<td style="text-align: right;">.00207</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: right;">.00358</td>
+<td style="text-align: right;">.01372</td>
+<td style="text-align: right;">.02049</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: right;">-.000327</td>
+<td style="text-align: right;">.00326</td>
+<td style="text-align: right;">.00618</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">.00598</td>
+<td style="text-align: right;">.01697</td>
+<td style="text-align: right;">.02993</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: right;">.00000589</td>
+<td style="text-align: right;">.000103</td>
+<td style="text-align: right;">.000214</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-79"><strong>Observing cost.</strong> Gap 5 subtends just 11.72 square arcseconds on the rear plane. For a uniformly sampled ideal shear with independent noise .26 per component, <span class="math inline">N=(.26/.01697)^2\simeq235</span> effective samples give unit signal-to-noise for the weighted step. This uses a continuous uniform design and ignores source clustering and sampling error. Actual galaxy shapes usually respond to reduced shear <span class="math inline">g=\gamma/(1-\kappa)</span>, and the primary lens must also be removed. Even after ideal separation the pair has a reduced-shear RMS difference .02257 in this gap. A design matched to this particular pair with the same noise would require about 133 samples for unit signal-to-noise. The illustrative noise is an assumption. The result points to the value of <em>spatially extended resolved probes</em> or multiple clocks where effective source density is low.</p>
+<h2 data-at="0.5148" data-num="6" data-page="11" id="stars">Stellar observables on the two planes</h2>
+<p id="para-80">The independent clocks constrain projected potentials. To confront the stronger observation of a complete stellar spectrum we must realize the same light with a nonnegative stellar distribution function (DF) in each gravitating system.</p>
+<p id="para-81">Take the density and potential units of (G6). Use <span class="math inline">U=-\Phi</span>, zero at infinity, and binding energy <span class="math inline">\mathcal E=U-v^2/2</span>. Positions in each galaxy are divided by <span class="math inline">D_i</span> times one arcsecond in radians. At fixed angular model the velocity unit squared <span class="math inline">G\Sigma_{{\rm cr},i}D_i</span> times one arcsecond is independent of <span class="math inline">H_0</span>. This is important for comparing actual spectra.</p>
+<h3 data-at="0.6897" data-num="6.1" data-page="11" id="sec-6.1">Isotropic total matter on the first plane</h3>
+<p id="para-82">The reference primary’s mean convergence is a positive sum of Plummer terms. With <span class="math inline">x=r^2</span>, <span class="math inline">C=x+a^2</span> and <span class="math inline">d\mu(l)=2b\,dl/[\pi(l^2+b^2)]</span> on <span class="math inline">l&gt;0</span>,</p>
+<p id="para-83"><span class="math display" data-eq="D1" id="eq-D1">k=K\int\frac{d\mu(l)}{C+l^2},\qquad
+ U=\pi K\int\frac{d\mu(l)}{\sqrt{C+l^2}},\qquad
+ \rho=\frac{3K}{4}\int\frac{a^2+l^2}{(C+l^2)^{5/2}}d\mu(l).</span></p>
+<p id="para-84">The first integral follows from partial fractions at projected squared radius <span class="math inline">x</span>. The last two are in space. They give total mass <span class="math inline">\pi K</span> in the adopted units. Positivity of the individual Plummer DFs in their own fields would not prove positivity in this combined potential. We invert the total.</p>
+<p id="para-85">Put <span class="math inline">\eta=C/b^2</span>, <span class="math inline">\beta=x/C</span> and <span class="math inline">u=l/\sqrt{C+l^2}</span>. Define</p>
+<p id="para-86"><span class="math display">I_j=\int_0^1\frac{(1-u^2)^j}{1+(\eta-1)u^2}\,du,\quad
+ b_j=I_{1+j}/I_1,\quad a_j=\frac{I_{2+j}-\beta I_{3+j}}{I_2-\beta I_3}.</span></p>
+<p id="para-87">Primes below are <span class="math inline">x</span> derivatives. Differentiating (D1) before the substitution gives <span class="math inline">CU''/U'=-3b_1/2</span>, <span class="math inline">C^2U'''/U'=15 b_2/4</span>, <span class="math inline">C\rho''/\rho'=-7a_1/2</span> and <span class="math inline">C^2\rho'''/\rho'=63a_2/4</span>. Then</p>
+<p id="para-88"><span class="math display" data-eq="D2" id="eq-D2">\begin{aligned}
+ C\left(\frac{\rho''}{-\rho'}-\frac{U''}{-U'}\right)
+   &amp;=\frac{7a_1-3b_1}{2}&gt;.996,\\
+ \frac{C^2 U'^3}{\rho'}\frac{d^3\rho}{dU^3}
+   &amp;=\frac{63(a_2-a_1 b_1)+27b_1^2-15b_2}{4}&gt;.860.
+ \end{aligned}</span></p>
+<p id="para-89">Here is an interval check with a finite domain even though <span class="math inline">\eta</span> is unbounded. Each right hand side is fractional linear in <span class="math inline">\beta</span> so only <span class="math inline">\beta=0,1</span> matter. For each endpoint, the four moments are nondecreasing in <span class="math inline">\eta</span>. Indeed the ratio of the weights at larger and smaller <span class="math inline">\eta</span> increases in <span class="math inline">1-u^2</span>. Let <span class="math inline">m_n=\int_0^1(1-u^2)^n du</span>. Evaluate <span class="math inline">I_0</span> using arctangent or hyperbolic arctangent, and <span class="math inline">I_n=(m_{n-1}-\eta I_{n-1})/(1-\eta)</span> away from 1. At 1 use <span class="math inline">m_n</span>. At 0 use <span class="math inline">m_{n-1}</span> for <span class="math inline">n\ge1</span>. At infinity the <span class="math inline">b_j</span> and the <span class="math inline">\beta=0</span> moments converge to one. For <span class="math inline">\beta=1</span>, multiply both integrals by <span class="math inline">\eta</span> and cancel the extra factor <span class="math inline">u^2</span> in the limit, giving <span class="math inline">a_j=m_{2+j}/m_2</span>. We bound (D2) with balls on 242 intervals using the moments at both ends, including zero and infinity.</p>
+<p id="para-90">Thus <span class="math inline">\rho_{UU}</span> and <span class="math inline">\rho_{UUU}</span> are positive. As <span class="math inline">r</span> tends to infinity, <span class="math inline">U\sim\pi K/r</span>, <span class="math inline">\rho\sim{\rm const.}/r^4</span> from (D1) or the integrals above, with <span class="math inline">\rho_U(0)=\rho_{UU}(0)=0</span> at escape. Eddington inversion and differentiation in translated coordinates give</p>
+<p id="para-91"><span class="math display">f(\mathcal E)=\frac{1}{\sqrt8\pi^2}\int_0^\mathcal E
+ \frac{\rho_{UU}(u)}{\sqrt{\mathcal E-u}}\,du,\qquad
+ f'(\mathcal E)=\frac{1}{\sqrt8\pi^2}\int_0^\mathcal E
+ \frac{\rho_{UUU}(u)}{\sqrt{\mathcal E-u}}\,du .</span></p>
+<p id="para-92">Both are strictly positive in the bound interior. The total therefore has the energy derivative sign used in the radial argument below. The conclusion holds for all <span class="math inline">a,b&gt;0</span> in (D1).</p>
+<h3 data-at="0.5153" data-num="6.2" data-page="12" id="sec-6.2">A luminous fraction with fixed physical mass-to-light ratio</h3>
+<p id="para-93">Take conserved angular momentum <span class="math inline">\mathbf L</span>, a unit axis <span class="math inline">n</span>, <span class="math inline">L_n=\mathbf L\cdot n</span>, <span class="math inline">\ell=.026</span> and <span class="math inline">\lambda=1+e</span>. Split the dimensionless DF into stars and dark matter by</p>
+<p id="para-94"><span class="math display" data-eq="D3" id="eq-D3">f_*=\frac{f(\mathcal E)}{\lambda}
+ \left[.47+.35\,\frac{3L_n^2-L^2}{2(L^2+\ell^2)}
+            +.06\,\frac{L_n}{\sqrt{L^2+\ell^2}}\right],\qquad
+ f_{\rm dark}=f-f_* .</span></p>
+<p id="para-95">The bracket lies in <span class="math inline">[.235,.88]</span> and averages to .47 over orbital poles. In all examples of Section <a href="#gaps">3</a>, both DFs are positive and stationary. The fraction of stellar mass is <span class="math inline">.47/\lambda</span>. The angular part favors equatorial orbits with excess streaming in one direction. The stellar density is oblate, while the dark component compensates the quadrupole. The velocity ellipsoid and inclination need not be inferred to use the counterexample. Hold them fixed. For the illustrative <span class="math inline">62^\circ</span> inclination, <span class="math inline">n=(0,\sin62^\circ,\cos62^\circ)</span> with the observer along <span class="math inline">z</span>.</p>
+<p id="para-96">Under the distance change, physical length and total mass scale as <span class="math inline">1/\lambda</span>, the surface mass unit as <span class="math inline">\lambda</span> and the volume mass unit as <span class="math inline">\lambda^2</span>. Physical stellar surface brightness is unchanged by (D3) for fixed stellar mass-to-light ratio. The same cancellation holds at each velocity and dimensionless depth in the light integral. Physical <span class="math inline">U</span> and every physical velocity are unchanged at corresponding points. This includes a spectral coordinate formed using the line-of-sight velocity plus <span class="math inline">(U+v^2/2)/c_{\rm light}</span>, and arbitrary fixed local spectra and velocity-dependent light weights. This statement uses a continuous stellar population, no trigonometric distances, no proper motions, and no measured dimensional length standard inside the galaxy.</p>
+<p id="para-97">For illustration, at one arcsecond the spatial logarithmic density slope is 2.356 and circular speed 317.5 km/s. The projected major and minor axis RMS velocities are 197.69 and 179.83 km/s. The major axis has mean motion of magnitude 9.04 km/s there, reversing on the other side. These are numerical diagnostics of a full distributional equality. The profiles use the following quadrature. At radius <span class="math inline">r</span> parameterize transverse speed by <span class="math inline">v_t^2=2[U(x)-U(s)]</span> with <span class="math inline">s\ge x</span>. Integrating out <span class="math inline">v_r</span> in the isotropic DF gives mass measure <span class="math inline">-\rho'(s)ds</span> and radial pressure measure <span class="math inline">\rho(s)[-U'(s)]ds</span>. These identities follow by differentiating the velocity integrals with respect to their upper energy. Average (D3) on each transverse circle and integrate along the line of sight. Increasing quadrature order from 56 to 112 changes the tabulated RMS profiles by less than .0013 km/s. The independent surface density check uses the analytic derivative of <span class="math inline">x k(x)</span>.</p>
+<h3 data-at="0.2438" data-num="6.3" data-page="13" id="sec-6.3">A rear nucleus with the same absolute potential</h3>
+<p id="para-98">The two rear profiles from (G7) in Section <a href="#gaps">3</a> differ in potential even at the origin. We now repair that difference <strong>inside</strong> <span class="math inline">h=.28</span> arcsec, below the smallest ray radius. Keep the mass within <span class="math inline">h</span> fixed for each endpoint. This preserves its exterior potential and every exterior deflection. The change of projected potential is a single constant for exterior rays and cancels from the delays.</p>
+<p id="para-99">Let <span class="math inline">x=r^2</span> again. The inverse for the relative potential perturbation in terms of <span class="math inline">f=\delta\phi'</span> from (G6) is</p>
+<p id="para-100"><span class="math display">\delta U(x)=2\int_x^\infty \frac{f(X)}{\sqrt{X-x}}\,dX .</span></p>
+<p id="para-101">One can verify this by differentiating and applying <span class="math inline">4x U''+6U'=-4\pi\rho</span>, integrating the remaining total derivative by parts. For the exterior at the join compute <span class="math inline">\rho_h=\rho(h^2)</span>, <span class="math inline">U_h=U(h^2)</span>, <span class="math inline">M_h=-2h^3 U'(h^2)</span>. Choose common central density <span class="math inline">D_0=2</span> and depth <span class="math inline">P=6.733</span>. Inside <span class="math inline">h</span> use a superposition of uniform balls,</p>
+<p id="para-102"><span class="math display">\rho(r^2)=\rho_h+\int_{a_*}^h {\bf1}_{r&lt;t}\,d\nu(t),\qquad
+ a_*=.04,\qquad d\nu\ge0.</span></p>
+<p id="para-103">Writing <span class="math inline">m_i=\int t^i d\nu</span>, the required conditions are</p>
+<p id="para-104"><span class="math display" data-eq="D4" id="eq-D4">m_0=D_0-\rho_h,\qquad m_3=\frac{3M_h}{4\pi}-h^3\rho_h,\qquad
+ m_2=\frac{P-U_h+M_h/h-2\pi h^2\rho_h}{2\pi}.</span></p>
+<p id="para-105">The last equation uses the exact interior contribution of each ball to the central potential. At fixed <span class="math inline">m_0,m_3</span>, concavity of <span class="math inline">(t^3)^{2/3}</span> bounds the second moment between the chord on <span class="math inline">[a_*^3,h^3]</span> and <span class="math inline">m_0^{1/3}m_3^{2/3}</span>. The chord and single-ball bounds are sharp. We integrate the splines directly and verify both strict inequalities by ball arithmetic.</p>
+<div class="data-table" id="table-7"><table>
+<thead>
+<tr>
+<th style="text-align: left;"><span class="math inline">e</span></th>
+<th style="text-align: right;"><span class="math inline">\rho_h</span></th>
+<th style="text-align: right;"><span class="math inline">M_h</span></th>
+<th style="text-align: right;">Allowed <span class="math inline">P</span> before smoothing</th>
+<th style="text-align: right;">Target <span class="math inline">m_2</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">-.0055</td>
+<td style="text-align: right;">.609631</td>
+<td style="text-align: right;">.057856</td>
+<td style="text-align: right;">(6.716201, 6.734632)</td>
+<td style="text-align: right;">.006093</td>
+</tr>
+<tr>
+<td style="text-align: left;">+.0055</td>
+<td style="text-align: right;">.607008</td>
+<td style="text-align: right;">.057624</td>
+<td style="text-align: right;">(6.731887, 6.750408)</td>
+<td style="text-align: right;">.003607</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-106">After the smoothing in Section <a href="#gaps">3</a> the inequalities remain strict by continuity. Retain the exterior density derivative on an arbitrarily narrow layer below <span class="math inline">h</span>. Subtract its three moments and those of a small positive interior background tapered at <span class="math inline">a_*</span>. The residual is still strictly feasible. As in the proof for surface density, two mixtures of narrow interior bumps with the correct zeroth and third moments can bracket the residual second moment. Their convex combination meets all three constraints. This gives a smooth match, and the common <span class="math inline">U=P-2\pi D_0 r^2/3</span> for <span class="math inline">r&lt;a_*</span>. If strict decrease inside the nucleus is desired, include an arbitrarily small <strong>common</strong> positive density of <span class="math inline">d\nu</span> proportional to <span class="math inline">t\,dt</span> near zero and tapered smoothly to zero just past <span class="math inline">a_*</span>. Subtract its moments first. This keeps the interior potential identical between models and makes the central density a smooth function of <span class="math inline">r^2</span> with negative derivative. Convex interpolation between the completed profiles preserves the common core and all required arrival-time steps.</p>
+<p id="para-107"><strong>Ray check.</strong> For <span class="math inline">r&lt;h</span> the mean convergence could change. Both the old and new decreasing densities are sums of balls above <span class="math inline">\rho_h</span> with equal <span class="math inline">m_3&lt;.00045</span>. The fraction of a ball’s mass in a cylinder of radius <span class="math inline">r</span> is smallest for the largest ball. Thus the mean convergence change has magnitude at most</p>
+<p id="para-108"><span class="math display">\frac{4(.00045)}{3r^2}\left(1-\frac{r^2}{h^2}\right)^{3/2}.</span></p>
+<p id="para-109">A second uniform bound follows from the central columns. For the old profile the excess column is at most <span class="math inline">2h[\rho(0)-\rho_h]&lt;.035</span>. For the new profile it is at most <span class="math inline">2(m_3m_0^2)^{1/3}&lt;.195</span>. The record allows the relaxed change from <span class="math inline">-.04</span> to <span class="math inline">+.20</span> relative to the original mean convergence and the cylinder bound simultaneously. The two-branch test rejects all rays of the full source patch in this disk over the resulting envelope. Remaining margins allow smoothing.</p>
+<p id="para-110">Put a smooth luminous DF depending on binding energy above the common cutoff <span class="math inline">U(a_*^2)</span>, with sufficiently small positive amplitude and scaling <span class="math inline">1/\lambda</span> as in (D3). A function proportional to <span class="math inline">\exp[-1/(\mathcal E-U(a_*^2))]</span> on this range and zero below works. Its stars are confined to the common nucleus, about 203 pc at the reference distance. Use the equilibrium completion in Appendix <a href="#warm">A</a> on the positive spherical residual. The front lens map to this galaxy is unchanged and regular since <span class="math inline">k(0)&lt;w</span> and <span class="math inline">k</span> decreases. All its stellar spectra agree as well. A luminous envelope on orbits wholly exterior to the modified halo is also possible. Stars probing the altered radial range are a different observational condition.</p>
+<h3 data-at="0.4833" data-num="6.4" data-page="14" id="sec-6.4">Dynamical scope</h3>
+<p id="para-111">The stellar and dark splits sum to a self-consistent equilibrium at each lens. For the rear component the smooth completion permits <span class="math inline">f_H\le0</span> at fixed angular momentum, where <span class="math inline">H=-\mathcal E</span>. Its local smoothness is on positive radii. The construction allows large phase density and tangential bias. The sign controls a specific stability question as follows.</p>
+<p id="para-112">For a spherical total <span class="math inline">f(H,L)</span> let <span class="math inline">\mathcal D</span> be the streaming derivative along an orbit. Use a smooth compactly supported spherical canonical generator <span class="math inline">g</span>, first odd in radial velocity <span class="math inline">v_r</span>, with support at positive radius. The change of interior mass is, up to an overall sign, <span class="math inline">4\pi r^2\int f_H v_r g\,d^3v</span>. The radial second variation of energy, in a convention without a factor of one half, is</p>
+<p id="para-113"><span class="math display">Q=\int(-f_H)(\mathcal Dg)^2\,d^3x\,d^3v
+            -G\int_0^\infty \frac{(\delta M)^2}{r^2}\,dr.</span></p>
+<p id="para-114">This follows by transporting the DF along the canonical flow twice, using <span class="math inline">\{L,g\}=0</span> and one integration by parts. At fixed transverse velocity <span class="math inline">\int(-f_H)v_r^2\,d^3v=\rho</span> after integration over velocities. Cauchy gives a lower bound replacing the field term by <span class="math inline">-\int(-f_H)4\pi G\rho\,g^2\,d^3x\,d^3v</span>. Write <span class="math inline">g=r v_r h_*</span>. The identity <span class="math inline">\mathcal D^2(r v_r)=-(4\pi G\rho+\Phi_r/r)r v_r</span> follows by Poisson’s equation. Integrating the cross term by parts with the invariant weight gives</p>
+<p id="para-115"><span class="math display">Q\ge \int(-f_H)\left[(r v_r)^2(\mathcal D h_*)^2+
+                  \frac{\Phi_r}{r}g^2\right]d^3x\,d^3v\ge0 .</span></p>
+<p id="para-116">An even generator has zero density change and a nonnegative kinetic term. The parity cross terms vanish. This is the radial accessible energy argument for the total DF. On the first plane only the <strong>sum</strong> need be spherical, since identical collisionless gravitational transport closes the equation for the sum. In particular the argument applies to a common radial displacement of all components. The numerator in (D2) is a separate stronger sign check for that isotropic total.</p>
+<p id="para-117">For context see the discussion of radial energy monotonicity in <a href="https://arxiv.org/abs/1303.2988" rel="noopener" target="_blank">Wang et al.</a> and nonlinear results for classes of isotropic equilibria in <a href="https://arxiv.org/abs/math-ph/0010031" rel="noopener" target="_blank">Guo and Rein</a>. The inequality above is for the stated class of perturbations. Nonradial collective modes of the anisotropic rear halo, a formation history, stellar population gradients and a realistic population fraction for such massive weakly luminous lenses remain open physical issues.</p>
+<h2 data-at="0.2096" data-num="7" data-page="15" id="triplet">An ambiguity inside a single luminous deflector</h2>
+<p id="para-118">The dark rear plane made it possible to hold an extended angular map fixed. A different question arises for a point source. Can the lens itself carry the ambiguity when stars populate phase space all the way to escape? Here we preserve the Newtonian line profiles and the differential imaging data at three points. We restart the notation in core units.</p>
+<div class="statement" data-at="0.3364" data-page="15" id="single-galaxy">
+<p id="para-119"><strong>Construction.</strong> Two isolated finite-mass equilibrium galaxies have <strong>exactly the same full Newtonian line-of-sight velocity distribution at every sky position</strong>, including normalization and escape edges. A point source has exactly three images in each lens, including the central image. The image positions, relative magnifications and <strong>all delays</strong> are the same, at <span class="math inline">H_0</span> values differing by <strong>2%</strong>, for example 70 and 71.4 km/s/Mpc. The full lens-map Jacobians scale by 1.02 at all three images. Even the absolute observed fluxes of an ideal standard candle at the source redshift agree when distances are consistently changed.</p>
+<p id="para-120">Both stellar and dark components have ordinary positive distribution functions, increasing with binding energy at fixed axial angular momentum. Stars populate all accessible bound states. There is no external sheet or unpopulated stellar exterior. The smooth total potential changes shape throughout the galaxy. The same physical stellar mass-to-light ratio is allowed with a small stellar mass contribution.</p>
+</div>
+<p id="para-121">The galaxy is face-on and cored. We now specify the field, then construct a common fully populated velocity profile.</p>
+<figure data-at="0.0636" data-page="16" id="figure-4"><img alt="Three image paths through the luminous lens in the single-plane example." height="1575" loading="lazy" src="/papers/25665360/figure-4.png" width="2205"/><figcaption><strong>Figure 4. </strong>The single-plane example. Matching the three stationary paths and their first derivatives leaves a residual across an extended arc. The distribution-function bounds refer to positive binding energies.</figcaption></figure>
+<h3 data-at="0.5726" data-num="7.1" data-page="15" id="sec-7.1">The two fields</h3>
+<p id="para-122">Start with a unit Plummer sphere, use <span class="math inline">w=R^2</span> in angular core units, and choose the speed unit so the central relative potential is 1. View along <span class="math inline">z</span>. In the second field set <span class="math inline">X=u^2</span>, and specify the depth of the level <span class="math inline">u</span> by</p>
+<p id="para-123"><span class="math display" data-eq="P1" id="eq-P1">|z|=q(X)\sqrt{u^{-2}-1-w},\qquad
+ q(X)=1+\sum_{j=1}^{12}a_j X^j,\qquad 0&lt;u\le h=(1+w)^{-1/2}.</span></p>
+<p id="para-124">The equatorial potential and the monopole at infinity are fixed. The coefficients are defined by the exact linear equations below, including logarithms, with four fixed rational controls. Evaluation by ball arithmetic gives <span class="math inline">.9684&lt;q&lt;1.0146</span> for <span class="math inline">0\le X\le1</span>. Put <span class="math inline">Y=w u^4</span>, <span class="math inline">H=q-2(X-X^2-Y)q'</span>. Since <span class="math inline">H</span> is affine in <span class="math inline">0\le Y\le X-X^2</span>, checking both endpoints gives <span class="math inline">.9412&lt;H&lt;1.0146</span>. The bounds use 200 real subintervals with Taylor enclosures. The derivative of the squared depth with respect to the spherical squared-radius label <span class="math inline">u^{-2}-1</span> is <span class="math inline">qH&gt;0</span>. Thus all levels are nested and define a smooth field, also through the equator, axis and center. Both masses are finite and equal in dimensionless units, by the <span class="math inline">1/r</span> asymptotic with corrections <span class="math inline">O(r^{-3})</span>.</p>
+<p id="para-125">Normalize the spherical convergence to <span class="math inline">K/(1+w)^2</span>. By integration over the inverse curves in (P1), by parts in the line-of-sight integral, the lens potentials are</p>
+<p id="para-126"><span class="math display" data-eq="P2" id="eq-P2">\psi_1=\frac K2\log(1+w),\qquad
+ \psi_2=\psi_1-\frac K2\sum_j a_j B_j(1+w)^{-j},
+ \qquad B_j=\mathrm B(j,3/2).</span></p>
+<p id="para-127">For an angular core size <span class="math inline">\theta_c</span>, the physical mass unit is <span class="math inline">\pi K\Sigma_{\rm cr}(D_l\theta_c)^2</span>. The squared speed unit is <span class="math inline">\pi K G\Sigma_{\rm cr}D_l\theta_c</span>, independent of <span class="math inline">H_0</span> at fixed dimensionless expansion history. The length and mass units both scale inversely with <span class="math inline">H_0</span>.</p>
+<h3 data-at="0.6607" data-num="7.2" data-page="16" id="sec-7.2">An exact point-source and differential lens match</h3>
+<p id="para-128">Take the source on the real axis. The spherical lens equation is <span class="math inline">y=x-Kx/(1+x^2)</span>. Choose the three roots and the resulting parameters as</p>
+<p id="para-129"><span class="math display">A=9/20,\quad B=7/20,\quad C=(A-B)/(1+AB),\qquad
+ x_i=A,-B,-C,\quad y=ABC,\quad K=1+AB+(A-B)C.</span></p>
+<p id="para-130">The resulting <span class="math inline">K=1.16613930886</span> and <span class="math inline">y=.01360691145</span>. Write <span class="math inline">\lambda=1.02</span>, <span class="math inline">e=\lambda-1</span>, <span class="math inline">F_i=(x_i-y)^2/2-\psi_1(x_i)</span>, and <span class="math inline">\Delta\psi=\psi_2-\psi_1</span>. Require</p>
+<p id="para-131"><span class="math display" data-eq="P3" id="eq-P3">\begin{aligned}
+ \Delta\psi'(x_i)&amp;=-ey ,\\
+ \Delta\psi''(x_i)&amp;=-e[1-\psi_1''(x_i)],\\
+ [-ey x_i-\Delta\psi(x_i)]_{i:1}&amp;=e[F_i]_{i:1}\qquad(i=2,3).
+ \end{aligned}</span></p>
+<p id="para-132">Brackets mean difference from the first image. Derivatives here are with respect to the signed coordinate. The first two conditions hold at each of the three images and give source <span class="math inline">\lambda y</span> and a lens equation Jacobian multiplied by <span class="math inline">\lambda</span> in both radial and tangential directions. The last equality scales all stationary Fermat differences by <span class="math inline">\lambda</span> including the change in geometric delay. The term quadratic in the source shift is common and cancels.</p>
+<p id="para-133">Set the last four coefficients in order to</p>
+<p id="para-134"><span class="math display">(a_9,a_{10},a_{11},a_{12})
+   =(-1148677232,\ 608572248,\ -189153102,\ 26131881)/500000 .</span></p>
+<p id="para-135">Solve (P3) for the other eight. The implementation includes the source displacement as a ninth unknown with a ninth equation fixing it to <span class="math inline">ey</span>. These high-order controls were selected by exploring the linearized energy-derivative response on a grid in accessible phase space. They are part of the definition, and only the nonlinear certificate below is used to establish admissibility. The coefficients have large cancellations. The linear solve uses ball arithmetic at the specified precision to preserve these cancellations.</p>
+<p id="para-136">To exclude other images, the nonzero source and circular lens require every solution on its axis. Multiply the second lens equation by <span class="math inline">(1+x^2)^{13}</span> and factor out the known cubic <span class="math inline">(x-y)(1+x^2)-Kx</span>. The remainder vanishes by (P3) and the three distinct roots. For the quotient <span class="math inline">\sum c_j x^j</span> the code checks <span class="math inline">c_{2j}-(|c_{2j-1}|+|c_{2j+1}|)/2&gt;.9998</span>, using zero for missing coefficients. The quotient is everywhere positive by <span class="math inline">2|x|^{2j+1}\le x^{2j}+x^{2j+2}</span>. The three images are regular. The signed magnifications in the second lens are approximately <span class="math inline">89.08,-131.60,43.48</span>.</p>
+<p id="para-137">The two independent dimensionless delay differences change from .01102660 and .01296443 to .01124713 and .01322372. Changing <span class="math inline">H_0</span> by the same factor divides the time-delay distance by it and exactly preserves dimensional delays. Magnifications divide by <span class="math inline">\lambda^2</span>, while the flux of an object of fixed intrinsic luminosity increases by <span class="math inline">\lambda^2</span> because its luminosity distance decreased. Thus a point standard candle alone does not resolve this case. The same cancellation applies to a standard siren’s geometric-optics amplitude. The projected physical source scale also remains fixed to differential order. These arguments assume a shared change to the cosmological distance scale, with no independent absolute-distance observation.</p>
+<h4 data-at="0.5541" data-num="7.2.1" data-page="17" id="sec-7.2.1">A finite-resolution result for extended arcs</h4>
+<p id="para-138">The match is exact at the three points. Away from them we can bound the residual on <em>continuous</em> disks. With <span class="math inline">t=(1+R^2)^{-1}</span> the difference of the second lens map and <span class="math inline">\lambda</span> times the first is the radial vector <span class="math inline">\mathbf R D(t)</span>, with</p>
+<p id="para-139"><span class="math display">D(t)=e(Kt-1)-K\sum_j j B_j a_j t^{j+1}.</span></p>
+<p id="para-140">The radial and tangential derivatives are <span class="math inline">D-2t(1-t)D'</span> and <span class="math inline">D</span>. On each of 256 subintervals of <span class="math inline">t</span> use the sum of absolute Taylor coefficients after scaling that interval to <span class="math inline">[-1,1]</span>. Multiply by the largest radius in the interval for the map bound. The resulting upper bounds in units of <span class="math inline">\theta_c</span> for the map, and dimensionless for the derivative, are</p>
+<div class="data-table" id="table-8"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Disk radius</th>
+<th style="text-align: right;">Source-coordinate residual</th>
+<th style="text-align: right;">Jacobian operator norm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">.45</td>
+<td style="text-align: right;"><span class="math inline">2.90\times10^{-10}</span></td>
+<td style="text-align: right;"><span class="math inline">9.28\times10^{-9}</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">.50</td>
+<td style="text-align: right;"><span class="math inline">7.69\times10^{-9}</span></td>
+<td style="text-align: right;"><span class="math inline">5.76\times10^{-7}</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">.60</td>
+<td style="text-align: right;"><span class="math inline">9.43\times10^{-7}</span></td>
+<td style="text-align: right;"><span class="math inline">3.13\times10^{-5}</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">.75</td>
+<td style="text-align: right;"><span class="math inline">3.35\times10^{-5}</span></td>
+<td style="text-align: right;"><span class="math inline">5.77\times10^{-4}</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">1.00</td>
+<td style="text-align: right;"><span class="math inline">6.35\times10^{-4}</span></td>
+<td style="text-align: right;"><span class="math inline">5.05\times10^{-3}</span></td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-141">For example let the first source brightness be supported in <span class="math inline">|\beta|\le.03</span> and Lipschitz with constant 100 for unit peak intensity in angular core units. The second source is the same physical pattern <span class="math inline">I_2(\beta)=I_1(\beta/\lambda)</span>. Both images vanish outside the half-unit disk. The two outgoing radial maps are above .0335 there and have derivative above .44, checked on <span class="math inline">0\le t\le.8</span> by Taylor bounds. Inside the disk the difference of the two surface brightness maps is below <span class="math inline">7.6\times10^{-7}</span> of peak everywhere by the Lipschitz bound. A common positive normalized spatial PSF can only reduce the supremum. These are source-coordinate and brightness bounds. Near critical curves an image-position displacement would also require control of the inverse Jacobian.</p>
+<h3 data-at="0.2096" data-num="7.3" data-page="18" id="sec-7.3">Total DF and its derivative</h3>
+<p id="para-142">The high-order shape has small changes on the physical range but large coefficients in a monomial expansion. Using absolute values before assembling the inverse loses the cancellations needed for a sign certificate. The interval expansion keeps those cancellations through a finite order and bounds the remaining inverse series using two complex disks.</p>
+<p id="para-143">Let <span class="math inline">q=1+\xi p(X)</span> where <span class="math inline">p</span> is the degree-12 change in (P1) and the physical value is <span class="math inline">\xi=1</span>. The spherical case is <span class="math inline">\xi=0</span>. Define <span class="math inline">T=1-X+(q^2-1)Y/X</span>, <span class="math inline">D=XH_X+2YH_Y</span>. The quotient in <span class="math inline">T</span> is polynomial. The Poisson density, by the Laplacian in by differentiating the implicit depth, is</p>
+<p id="para-144"><span class="math display" data-eq="P4" id="eq-P4">\frac{4\pi\rho}{u^3}=\frac{N}{qH^3},\quad
+ N=(2q^2+1)H^2-(3T+8Yqq')qH+2T(Xq'H+qD).</span></p>
+<p id="para-145">Expand in <span class="math inline">\xi</span> about zero. Each coefficient is polynomial in <span class="math inline">X,Y</span>. The series represents the real density at <span class="math inline">\xi=1</span> by the bounds on <span class="math inline">q,H</span> in the field construction, since both are affine in <span class="math inline">\xi</span>. Every term of each coefficient has the elementary two-integral inverse obtained by integrating a power of the axial angular momentum against a power of the energy. For <span class="math inline">c X^iY^j</span> in <span class="math inline">4\pi\rho/u^3</span> put <span class="math inline">P=3+2i+4j</span>. The corresponding term relative to the Plummer distribution is</p>
+<p id="para-146"><span class="math display">\frac{c}{3}\frac{P!\Gamma(9/2)}{5!\,\Gamma(P-j-1/2)(2j-1)!!}
+(E^2)^{i+j-1}(EL^2)^j.</span></p>
+<p id="para-147">Indeed the angular average of the component power <span class="math inline">v_\phi^{2j}</span> at speed <span class="math inline">v</span> is <span class="math inline">v^{2j}/(2j+1)</span>, and the remaining speed integral is beta. Use positive binding energy <span class="math inline">E</span> and signed axial angular momentum <span class="math inline">L</span>, with <span class="math inline">f_{\rm Pl}=c_{\rm Pl} E^{7/2}</span> the mass DF of the unit Plummer sphere.</p>
+<p id="para-148"><strong>Finite part.</strong> Sum the normalized DF and derivative polynomials through order 29. On the exact physical parameter square <span class="math inline">0\le l,b\le1</span> use</p>
+<p id="para-149"><span class="math display" data-eq="P5" id="eq-P5">E^2=l(1+l)^2/4,\qquad E L^2=b(1-l)^2(1+l)/2 .</span></p>
+<p id="para-150">This follows by maximizing angular momentum at fixed energy on the common equatorial potential. Transform to the bivariate Bernstein basis at degree <span class="math inline">(1131,29)</span>. To collect coefficients in <span class="math inline">l</span> efficiently, set <span class="math inline">v=l/(1-l)</span>. In this coordinate <span class="math inline">E^2</span> has numerator <span class="math inline">v(v+1/2)^2</span> and <span class="math inline">EL^2</span> has numerator <span class="math inline">b(v+1/2)</span> over the same denominator <span class="math inline">(1+v)^3</span>. Clear the total denominator and divide the coefficient of <span class="math inline">v^k</span> by <span class="math inline">\binom{1131}k</span>. The endpoints follow by polynomial continuity. A second triangular transform acts on the <span class="math inline">b</span> coefficients. The smallest coefficients are above .23243 and .06698 respectively.</p>
+<p id="para-151"><strong>Analytic tail after the inversion.</strong> At order <span class="math inline">n</span> in <span class="math inline">\xi</span> and angular degree <span class="math inline">j</span>, write the density as <span class="math inline">w^j g_{nj}(u)/(4\pi)</span> with</p>
+<p id="para-152"><span class="math display">g_{nj}(u)=u^{3+4j} [\xi^n Y^j]\,N/(qH^3)\big|_{X=u^2}.</span></p>
+<p id="para-153">By the beta integral, for <span class="math inline">d=0,1</span>, the contribution to the <span class="math inline">d</span>-th energy derivative divided by that of <span class="math inline">f_{\rm Pl}</span> is</p>
+<p id="para-154"><span class="math display" data-eq="P6" id="eq-P6">\frac{7}{384}\,
+ \frac{L^{2j}}{(2j-1)!!\,(7/2)^d E^{7/2-d}}
+ \int_0^E\frac{g_{nj}^{(j+2+d)}(u)}{\sqrt{E-u}}\,du.</span></p>
+<p id="para-155">For a power of <span class="math inline">u</span> this is just the gamma quotient in the elementary inverse. In particular the derivative at the lower endpoint poses no problem. For <span class="math inline">j=0</span> the polynomial <span class="math inline">N(X,0)</span> is divisible by <span class="math inline">X</span>.</p>
+<p id="para-156">Partition <span class="math inline">u^2</span> into 96 equal intervals <span class="math inline">[a,b]</span> in <span class="math inline">[0,1]</span>. For this paragraph <span class="math inline">a,b</span> label those intervals. Set <span class="math inline">\delta=1/12</span>, <span class="math inline">\tau=4/5</span>, <span class="math inline">S=3</span> and</p>
+<p id="para-157"><span class="math display">l_*=\frac{4a}{(1+\sqrt a)^2},\quad
+ D_*=\max\!\left(\tfrac1{256},
+   \min\!\left(\tfrac{27}{512},\tfrac{b(1+l_*)(1-l_*)^2}{2}\right)
+                     \right),\quad
+ R_*=\frac{(1+\delta)^4 D_*}{2\delta\tau}.</span></p>
+<p id="para-158">For <span class="math inline">u\le E</span>, <span class="math inline">u^3 L^2\le D_*</span>. Indeed maximizing <span class="math inline">E^2 E L^2</span> in (P5) gives <span class="math inline">27/512</span> at <span class="math inline">l=1/2</span>. Also <span class="math inline">E\ge u\ge\sqrt a</span> implies <span class="math inline">l\ge l_*</span> because <span class="math inline">l\le E</span> in (P5) and <span class="math inline">4E^2/(1+E)^2</span> is increasing. Now use <span class="math inline">u^3L^2\le b\,EL^2</span> and monotonicity of the envelope in <span class="math inline">l</span>.</p>
+<p id="para-159">For <span class="math inline">|\zeta-u|\le\delta u</span>, the point <span class="math inline">\zeta^2</span> lies in the complex disk centered at <span class="math inline">(a+b)/2</span> with radius <span class="math inline">(b-a)/2+b\delta(2+\delta)</span>. On that disk, <span class="math inline">|Y|\le R_*</span> and <span class="math inline">|\xi|\le S</span>, bound the polynomial terms by the absolute coefficients after translating and scaling the <span class="math inline">X</span> disk. The maximum of the bounds on <span class="math inline">|q-1|</span> and <span class="math inline">|H-1|</span> is below .589 in the calculation. Thus the denominators stay separated from zero. Let <span class="math inline">B</span> bound the absolute right side of (P4), and <span class="math inline">G</span> bound its <span class="math inline">Y=0</span> restriction divided by <span class="math inline">X</span>, using the exact polynomial factor in the numerator. These are local interval bounds.</p>
+<p id="para-160">Cauchy’s estimates in <span class="math inline">\xi,Y</span> give</p>
+<p id="para-161"><span class="math display">|g_{n0}(\zeta)|\le S^{-n}G|\zeta|^5,\qquad
+ |g_{nj}(\zeta)|\le S^{-n} B\,R_*^{-j}|\zeta|^{3+4j}
+ \quad(j\ge1).</span></p>
+<p id="para-162">For the derivatives use a third Cauchy estimate with radius <span class="math inline">\delta u</span> and factorial <span class="math inline">(j+2+d)!</span>. In (P6), for <span class="math inline">j\ge1</span> bound <span class="math inline">u^{3j}L^{2j}</span> by <span class="math inline">D_*^{j-1}u^3L^2</span> and use <span class="math inline">EL^2\le1/2</span> on the final factor. The remaining power <span class="math inline">u^{4-d}L^2</span> is at most <span class="math inline">E^{3-d}/2</span>. At <span class="math inline">j=0</span> the corresponding power is <span class="math inline">u^{3-d}\le E^{3-d}</span>. Finally</p>
+<p id="para-163"><span class="math display">\frac{(j+2+d)!}{(2j-1)!!}
+ \le (j+3)^3(2j+1)2^{-j}
+ \le 96\binom{j+4}{4}\,2^{-j}.</span></p>
+<p id="para-164">Sum over <span class="math inline">j</span> <strong>inside</strong> the integral and use the maximum over intervals. Integrating <span class="math inline">1/\sqrt{E-u}</span> gives <span class="math inline">2\sqrt E</span>. A common bound on both normalized contributions at order <span class="math inline">n</span> is</p>
+<p id="para-165"><span class="math display">S^{-n}\max_{[a,b]}
+ \frac{7}{192\delta^3}
+ \left[6G(1+\delta)^5+
+       \frac{96 B(1+\delta)^3}{2D_*(1-\tau)^5}\right].</span></p>
+<p id="para-166">The maximum is below <span class="math inline">4.875\times10^{10}</span>. Summing over <span class="math inline">n&gt;29</span> gives less than .000356. These estimates bound the actual inverted polynomials, without assuming a convergent formal rearrangement at <span class="math inline">\xi=1</span>. Uniform relative convergence allows integration to reproduce (P4). Both the total DF and its binding-energy derivative are strictly positive, with ratios to their Plummer counterparts at least <strong>.2320 and .0666</strong>.</p>
+<h3 data-at="0.7908" data-num="7.4" data-page="19" id="sec-7.4">Complete stellar profiles with a strictly positive compensating DF</h3>
+<p id="para-167">Take a luminous DF proportional to <span class="math inline">E^p</span> with <span class="math inline">p=28</span> in the distorted lens. In this section <span class="math inline">p</span> denotes the energy exponent. In the spherical lens start with the same law and add the correction derived below. We derive the finite-amplitude bounds for the stellar component.</p>
+<p id="para-168">At fixed projected squared radius <span class="math inline">w</span> let <span class="math inline">J(t,w)</span> be the integral of <span class="math inline">f(t-(v_R^2+v_\phi^2)/2,\sqrt w v_\phi)</span> over the two transverse velocities with <span class="math inline">f=0</span> at negative energy. For line-of-sight velocity <span class="math inline">v</span>, the projected profile is the convolution of <span class="math inline">J</span> with the derivative of the full depth <span class="math inline">2q((h-s)^2)\sqrt{(h-s)^{-2}-h^{-2}}</span> in <span class="math inline">s</span>, evaluated at <span class="math inline">h-v^2/2</span>. Let <span class="math inline">G=\partial_t J</span> at available energy <span class="math inline">t</span>. Suppress a common luminosity factor. The distorted member has <span class="math inline">G/(2\pi)=t^p</span>. The compensating change in the spherical member is</p>
+<p id="para-169"><span class="math display" data-eq="P7" id="eq-P7">\sum_{j=1}^{12} a_j \sum_{n\ge0} d_{jn}
+                 t^{p+n}(1+w)^{n/2-j}.</span></p>
+<p id="para-170">To obtain <span class="math inline">d_{jn}</span> put <span class="math inline">c_r=[x^r]\sqrt{1-x/2}/(1-x)</span>, <span class="math inline">C_r=4^{-r}\binom{2r}r</span>, <span class="math inline">u_r=(2r+1)c_r</span> and <span class="math inline">v_{jr}=(2r+1)[x^r](1-x)^{2j}\sqrt{1-x/2}/(1-x)</span>. Use <span class="math inline">d_{j0}=1</span> and, for <span class="math inline">n\ge1</span>,</p>
+<p id="para-171"><span class="math display">k_{jn}=(v_{jn}-u_n)n C_n
+   -\sum_{r=1}^{n-1}\frac{u_r C_r}{\binom{n-1}r}\,k_{j,n-r},
+ \qquad d_{jn}=k_{jn}\,\mathrm B(n,p+1).</span></p>
+<p id="para-172">The formula follows by multiplying the convolution series and equating powers, using the beta integral on each monomial. Dividing the depth derivatives by the spherical one under convolution, in edge coordinates scaled by <span class="math inline">h</span>, gives the identity atom and the coefficients <span class="math inline">k_{jn}</span> on <span class="math inline">x^{n-1}</span>. Applying this quotient to the transverse integral, or its derivative with zero endpoint, gives (P7). Thus (P7) equates the entire projected profiles as soon as it is realized by a single positive DF. Energy, radius and angular momentum refer to the corresponding lens in the pair.</p>
+<h4 data-at="0.4176" data-num="7.4.1" data-page="20" id="sec-7.4.1">Positive denominator powers</h4>
+<p id="para-173">Put <span class="math inline">P=p+n</span>, <span class="math inline">\alpha=j-n/2</span>. For <span class="math inline">\alpha&gt;0</span> the inverse of the individual term <span class="math inline">t^P/(1+w)^\alpha</span> in <span class="math inline">G/(2\pi)</span> is of the form <span class="math inline">E^P K_{P,\alpha}(x)</span> with <span class="math inline">x=L^2/(2E)</span>. Let <span class="math inline">r=\lceil\alpha-1/2\rceil</span>. Average the following expression over <span class="math inline">\sigma\sim\mathrm{Beta}(\alpha,r+1/2-\alpha)</span>, using <span class="math inline">\sigma=1</span> for a zero second parameter,</p>
+<p id="para-174"><span class="math display" data-eq="P8" id="eq-P8">K_{P,\alpha}(x)=\mathbb E_\sigma
+ \sum_{i=0}^r(-1)^i\binom ri
+       \frac{P^{\underline i}}{(1/2)_i}
+       (\sigma x)^i(1-\sigma x)_+^{P-i}.</span></p>
+<p id="para-175">Here the underline denotes falling powers and parentheses denote rising powers. This follows by expanding the identity <span class="math inline">\sum_i\binom ri(-\sigma w)^i/(1+\sigma w)^{i+1/2}
+=(1+\sigma w)^{-r-1/2}</span> and using the inverse pair</p>
+<p id="para-176"><span class="math display">\frac{P!\, L^{2k}(E-\tau L^2/2)_+^{P-k}}{(P-k)!(2k-1)!!}
+\quad\longmapsto\quad
+\frac{G}{2\pi}=\frac{t^P w^k}{(1+\tau w)^{k+1/2}} .</span></p>
+<p id="para-177">Rescale <span class="math inline">v_\phi</span> by <span class="math inline">\sqrt{1+\tau w}</span> and integrate in polar coordinates to check it. All <span class="math inline">P-i</span> are positive. Differentiating the DF at fixed <span class="math inline">L</span> replaces <span class="math inline">P</span> by <span class="math inline">P-1</span> and multiplies by <span class="math inline">P</span>.</p>
+<p id="para-178">For <span class="math inline">0\le x\le1</span>, (P8) is the polynomial <span class="math inline">\mathstrut{}_2F_1(-P,\alpha;1/2;x)</span>, with degree-<span class="math inline">P</span> Bernstein coefficients <span class="math inline">(1/2-\alpha)_i/(1/2)_i</span> by Vandermonde summation. For <span class="math inline">x\ge1</span> the half-integer <span class="math inline">\alpha</span> cases vanish. For integer <span class="math inline">\alpha=r</span>, substituting <span class="math inline">y=\sigma x</span> and expanding <span class="math inline">(1-y/x)^{-1/2}</span> in the beta density gives</p>
+<p id="para-179"><span class="math display">K_{P,r}(x)=\frac{x^{-r}}{\mathrm B(r,1/2)}
+ \sum_{\ell\ge0}\frac{C_\ell}{x^\ell}
+    \mathrm B(r+\ell,P+1)
+    \frac{(1/2-r-\ell)_r}{(1/2)_r} .</span></p>
+<p id="para-180">The last factor comes from summing over <span class="math inline">i</span> in (P8). Every term has the same sign <span class="math inline">(-1)^r</span>. Continuity at 1 follows by dominated integration in (P8). Thus the absolute value is bounded by its value in magnitude at <span class="math inline">x=1</span>, the last Bernstein coefficient.</p>
+<p id="para-181">Sum the finite set <span class="math inline">n&lt;2j</span> together with the reference law. Divide by the baseline <span class="math inline">E^p</span> or its derivative. In the first region use bivariate Bernstein bounds in <span class="math inline">x,E</span> on the whole unit square, allowing up to six midpoint subdivisions in <span class="math inline">x</span>. In the second region sum the absolute bounds at 1. This step retains large cancellations among angular components at low <span class="math inline">x</span>.</p>
+<h4 data-at="0.107" data-num="7.4.2" data-page="21" id="sec-7.4.2">Remaining terms and escape</h4>
+<p id="para-182">For <span class="math inline">n\ge2j</span> put <span class="math inline">m=\lceil n/2\rceil-j</span>. Expand <span class="math inline">(1+w)^m</span> and, when <span class="math inline">n</span> is odd, retain a denominator <span class="math inline">(1+w)^{1/2}</span>. For each numerator <span class="math inline">w^i</span> in the latter case average the displayed inverse over <span class="math inline">\tau\sim\mathrm{Beta}(1/2,i)</span>, taking <span class="math inline">\tau=1</span> at <span class="math inline">i=0</span>. The result is bounded by the kernel at zero shift. Use <span class="math inline">2EL^2\le1-E^2</span> from (P5) and <span class="math inline">q=\lfloor n/2\rfloor</span>. After dividing by the stellar reference a bound for the term before multiplying by <span class="math inline">a_j d_{jn}</span> is</p>
+<p id="para-183"><span class="math display">\min\left(34\cdot2^p P,\quad
+   \max_{0\le i\le m}
+    \frac{\binom mi\binom Pi}{\binom{2i}i\binom qi}\right).</span></p>
+<p id="para-184">Indeed the remaining factors are bounded by <span class="math inline">(E^2)^{q-i}(1-E^2)^i</span>. Insert the binomial coefficients to bound a positive sum by the largest Bernstein coefficient. For the second bound take the sum <span class="math inline">A</span> of the zero-shift inverses with coefficients <span class="math inline">\binom mi</span>. At the outer equatorial turning point <span class="math inline">h\le2E</span> by the circular speed bound of the Plummer potential. Use the rectangle in absolute transverse velocities with lower corner <span class="math inline">(0,|L|/R)</span> and widths <span class="math inline">\sqrt h/(2P)</span>. Its four reflections have area <span class="math inline">h/P^2</span>. Throughout, the available energy is at least <span class="math inline">E(1-1.5/P)</span>, hence <span class="math inline">A</span> is at least <span class="math inline">.19 A(E,L)</span>. The full transverse integral is <span class="math inline">2\pi h^{P+1}(1+w)^m/(P+1)</span>. Consequently <span class="math inline">A(E,L)\le34P h^{P-2m}\le34P(2E)^p</span>. Multiply by <span class="math inline">P/p</span> to bound the relative energy derivative.</p>
+<p id="para-185">Compute through <span class="math inline">n=235</span>. For each <span class="math inline">j</span> put <span class="math inline">K_j=\max(4^j,\max_{1\le n\le235}|k_{jn}|/n^2)</span>. Then <span class="math inline">|k_{jn}|\le K_j n^2</span> continues to every order by the following induction. Divide the recurrence by <span class="math inline">K_j n^2</span>. Using <span class="math inline">C_r\le1/\sqrt{r+1}</span>, the coefficient sum for earlier normalized bounds is at most</p>
+<p id="para-186"><span class="math display">\frac{3}{n-1}+\frac{2\sqrt n}{n^2}+\frac{8\sqrt n}{(n-1)n^2}
+ +\frac{2n^{3/2}}{\binom{n-1}2}</span></p>
+<p id="para-187">by separating <span class="math inline">r=1,n-1,n-2</span> and bounding the interior by the smallest binomial. Adding <span class="math inline">(2n+1)C_n/n</span> still gives less than one for <span class="math inline">n&gt;235</span>. In the free term use <span class="math inline">|v_{jn}-u_n|\le(2n+1)(4^j-1)</span>. With <span class="math inline">L_0=235</span> the remaining relative cost including the derivative is at most</p>
+<p id="para-188"><span class="math display">\sum_j |a_j|K_j
+ \frac{34\cdot2^p p!(1+p/L_0)^2}
+      {p(p-4)L_0^{p-4}} .</span></p>
+<p id="para-189">This is below <span class="math inline">3\times10^{-11}</span>. The value and energy derivative therefore converge uniformly relative to their baselines including at arbitrarily low binding energy. The sums can be integrated to obtain (P7), giving the exact profile equality including the central velocity by continuity and the integrable spatial tail. The certified ratios of the compensating DF and its derivative to those of the power law are at least <strong>.1203 and .1213</strong>, with upper bounds below 2. These are ordinary functions. High derivatives across the boundaries in (P8) need not all exist.</p>
+<h3 data-at="0.7597" data-num="7.5" data-page="21" id="sec-7.5">Self-gravity, scope and verification</h3>
+<p id="para-190">To give the tracer a positive mass, let <span class="math inline">f_{\rm Pl}=c_{\rm Pl}E^{7/2}</span> as in the total density calculation. Take the spherical stellar DF in mass units to be <span class="math inline">.007 c_{\rm Pl}</span> times the compensated law normalized to <span class="math inline">E^{28}</span> before correction. Use <span class="math inline">.007 c_{\rm Pl}/1.02</span> times <span class="math inline">E^{28}</span> in the distorted member. At fixed redshifts the mass unit varies as <span class="math inline">H_0^{-1}</span> and luminosity at fixed flux as <span class="math inline">H_0^{-2}</span>. These normalizations therefore correspond to a common physical stellar mass-to-light ratio. The number .007 is a <strong>DF coefficient</strong>, not a measured aperture fraction. It was chosen small enough to make the following simple check uniform on phase space.</p>
+<p id="para-191">Divide both stellar DFs and their derivatives by their corresponding Plummer references. On the spherical side the value ratio is below <span class="math inline">.014</span> and the derivative ratio below <span class="math inline">.014\cdot28/(7/2)=.112</span>. On the distorted side the respective bounds are <span class="math inline">.007/1.02</span> and <span class="math inline">.056/1.02</span>, below the lower bounds in the total density calculation. Hence subtracting the stellar mass DFs from the total ones gives ordinary positive dark DFs with positive binding-energy derivatives. The sum generates the prescribed field. All components are stationary functions of conserved integrals. These signs alone do not prove dynamical stability against arbitrary perturbations.</p>
+<p id="para-192">The point experiment is deliberately exact. For the two identical data distributions in this idealized observation law, any estimator of <span class="math inline">H_0</span> has worst-case root mean squared error at least half the gap, .7 km/s/Mpc for the example 70 versus 71.4. This follows by averaging the two squared errors at the same observation. Adding common measurement noise preserves the bound for the same data vector. It is a two-model minimax bound conditional on the allowed class and measurements. Resolved source structure away from the three points, small-scale lensing by the stars, physical proper motions, the relativistic term and independently constrained mass or population priors can lead to different experiments. The field is cored and viewed along its symmetry axis. The three images are highly magnified. All-order equality of the Newtonian line profile exploits the axial geometry.</p>
+<h2 data-at="0.3978" data-num="8" data-page="22" id="sec-8">Choosing the observation</h2>
+<p id="para-193">A useful observing decision is to compute the contrast in (T3) twice, with and without a proposed datum. The first question is whether the new datum joins regions whose relative potential was free. The next is how much timing signal survives the subtraction. In the two-source lens the same formal increase of rank gives timing requirements differing by more than four orders of magnitude. Given an opportunity to follow a moving source, one can instead use the delay gradient of Section <a href="#gaps">3</a>. This uses the source displacement as a calibrated angular baseline.</p>
+<p id="para-194">The single-plane example identifies a separate opportunity. A fully populated line profile constrains escape but permits a change to the depth coordinate at fixed projected radius. Resolved source structure beyond the three stationary points tests a different part of this transformation. Which of these observations is cheaper will depend on the lens. The geometric design calculation can precede a fit to the additional data.</p>
+<p id="para-195"><strong>Computational material.</strong> The accompanying files give the fixed spline coefficients and the interval calculations. The projection and delay replay uses a separate numerical integration. For the single-plane pair, the linear solve, signs and tails use 2580-bit ball arithmetic. As a separate check, direct integration of the density and then the deflection gives a common source within <span class="math inline">2\times10^{-14}</span> core units and Jacobian and delay ratios within <span class="math inline">2\times10^{-12}</span> of 1.02. The sightline integrations at eight radii and seven fractions of escape agree to relative error <span class="math inline">6.5\times10^{-13}</span>. For the distinction between fixed distances and a rescaled luminosity distance in the point experiment see also [<a href="#cite.poon">6</a>].</p>
+<h2 data-at="0.7817" data-num="A" data-page="22" id="warm">Completing a spherical mass model by smooth orbits</h2>
+<div class="statement" data-at="0.8398" data-page="22" id="spherical-completion">
+<p id="para-196"><strong>Claim.</strong> In an attractive spherical potential, under the conditions below, every smooth strictly positive spherical tracer density is realized <strong>exactly</strong> by an ordinary smooth nonnegative equilibrium DF. Its orbits may all be restricted to an arbitrarily small open neighborhood of the circular orbits. We can simultaneously impose <span class="math inline">\partial_H f\le 0</span> at fixed angular momentum, where <span class="math inline">H</span> increases toward escape. The result works with extra smooth parameters, in particular the orbital pole. The latter extension gives a criterion for <em>nonspherical components</em> in the same spherical field.</p>
+</div>
+<p id="para-197">There are two distinct uses. A residual positive dark density in a spherical galaxy can be completed without prescribing the total DF first. Also, inequalities saturated by a formal shell of circular orbits can be sharp infima over smooth DFs at <strong>fixed exact light</strong>. No single member of the construction puts positive mass on the set of circular orbits.</p>
+<h3 data-at="0.1754" data-num="A.1" data-page="23" id="sec-A.1">Locality and regularity</h3>
+<p id="para-198">Take <span class="math inline">\Phi\in C^\infty(0,\infty)</span>, <span class="math inline">\Phi'&gt;0</span>, and</p>
+<p id="para-199"><span class="math display">J(c)^2=c^3\Phi'(c),\qquad
+ \omega(c)^2=\Phi''(c)+3\Phi'(c)/c&gt;0.</span></p>
+<p id="para-200"><span class="math inline">J</span> is the angular momentum of a circular orbit of radius <span class="math inline">c</span> and <span class="math inline">\omega</span> its radial epicyclic frequency. In Newtonian gravity with <span class="math inline">M(r)&gt;0</span> and nonnegative density these conditions follow from <span class="math inline">(J^2)'=G(M+cM')=c^3\omega^2</span>. Take bound circular orbits. Every compact interval of positive circular radii then admits sufficiently small bounded oscillations about them. For a finite isolated positive mass the circular energy is at most <span class="math inline">-GM(c)/(2c)</span> with zero at infinity. The potential can be specified externally or supplied by the sum of the components in the construction.</p>
+<p id="para-201">Use physical phase space at <strong>positive radius</strong>, including circular orbits. Smoothness is local on that domain. For a finite-mass target the phase integral is finite. The construction makes no uniform bound on phase density at the central endpoint, at infinity, or as we shrink the requested neighborhood. The density at <span class="math inline">r=0</span> is interpreted by its limit if one exists. There is no analyticity or formation prior. Monotonicity at fixed <span class="math inline">L</span> is a derivative sign, and dynamical stability against general perturbations is a separate problem.</p>
+<p id="para-202">The circular measure for arbitrary spherical light is classical, see the discussion in <a href="https://backoffice.biblio.ugent.be/download/8750872/8750874" rel="noopener" target="_blank">Baes (2022), §3</a>. Approximation and iterative improvement by spreading a cold disk in integral space have precedents such as <a href="https://doi.org/10.1086/301010" rel="noopener" target="_blank">Dehnen (1999)</a>. Our question is whether one can get <strong>exact density and simultaneous smoothness, positivity and an energy derivative sign</strong>, even for a positive profile having small-scale structure. Merely convolving the circular solution changes the density. A signed deconvolution could give negative phase density. Below, later corrections have nested support and are uniformly dominated by the first term there.</p>
+<h3 data-at="0.6004" data-num="A.2" data-page="23" id="sec-A.2">The local kernel</h3>
+<p id="para-203">Fix an interval <span class="math inline">I=(a,b)</span> with <span class="math inline">0&lt;a&lt;b&lt;\infty</span>. First take a local target of the form</p>
+<p id="para-204"><span class="math display">h(c)=h_0(c)\exp[-1/(c-a)-1/(b-c)],\qquad
+ w(c)=(c-a)^2(b-c)^2</span></p>
+<p id="para-205">on <span class="math inline">I</span>, extended by zero for <span class="math inline">h</span> outside. Here <span class="math inline">h_0</span> is smooth and strictly positive on the closed interval. Radii can be nondimensionalized once. For <span class="math inline">L=J(c)</span> write</p>
+<p id="para-206"><span class="math display">H_c=\Phi(c)+J(c)^2/(2c^2),\quad
+ D(r,c)=\Phi(r)+J(c)^2/(2r^2)-H_c,\quad
+ \sigma_\epsilon(c)=\epsilon\,\omega(c) w(c).</span></p>
+<p id="para-207">Then <span class="math inline">H-H_c=v_r^2/2+D(r,c)\ge0</span>. The radial derivative of <span class="math inline">D</span> has the sign of <span class="math inline">r-c</span> by strict monotonicity of <span class="math inline">J^2</span>. Locally <span class="math inline">D(r,c)=(r-c)^2 Q(r,c)</span> with <span class="math inline">Q</span> smooth and <span class="math inline">Q(c,c)=\omega(c)^2/2</span>. Choose a smooth kernel <span class="math inline">K(t)</span>, normalized by <span class="math inline">2\pi\int_0^1 K(t)\,dt=1</span>, strictly positive and strictly decreasing with <span class="math inline">K'&lt;0</span> on <span class="math inline">[0,1)</span>, vanishing flatly at 1 and beyond. A multiple of <span class="math inline">\exp[-1/(1-t)]</span> works. Extend it smoothly with compact support to negative <span class="math inline">t</span> for derivatives at the boundary. Only <span class="math inline">t\ge0</span> is sampled. For a smooth input <span class="math inline">u</span> on <span class="math inline">\bar I</span> put</p>
+<p id="para-208"><span class="math display" data-eq="W1" id="eq-W1">{\cal B}_\epsilon u(H,J(c))=
+ \frac{h(c)u(c)}{\pi c\,\omega(c)\,\sigma_\epsilon(c)^2}
+ K\!\left(\frac{H-H_c}{\sigma_\epsilon(c)^2}\right).</span></p>
+<p id="para-209">Set it to zero outside <span class="math inline">I</span> in <span class="math inline">c</span>. The exponential taper kills every power of <span class="math inline">1/w</span>, so (W1) extends smoothly. A nonzero contribution requires <span class="math inline">|r-c|\le C\epsilon w(c)</span> by the quadratic minimum and monotonicity away from it. For sufficiently small <span class="math inline">\epsilon</span>, all such <span class="math inline">r</span> stay in <span class="math inline">I</span> and <span class="math inline">w(c)/w(r)</span> stays bounded above and below: <span class="math inline">w</span> is Lipschitz and vanishes at both endpoints. The support lies in any specified neighborhood of the compact circular family after reducing <span class="math inline">\epsilon</span>.</p>
+<p id="para-210">The density is <span class="math inline">h(r)T_\epsilon u(r)</span>, where <span class="math inline">T_\epsilon</span> is defined by integrating (W1) with the spherical velocity measure <span class="math inline">(2\pi/r^2)J(c)J'(c)\,dc\,dv_r</span> and dividing by <span class="math inline">h(r)</span>. It has two useful bounds for each fixed integer <span class="math inline">k\ge0</span>,</p>
+<p id="para-211"><span class="math display" data-eq="W2" id="eq-W2">\|T_\epsilon u\|_{C^k}\le A_k\|u\|_{C^k},
+ \qquad
+ \|(I-T_\epsilon)u\|_{C^k}\le B_k\epsilon\|u\|_{C^{k+1}}.</span></p>
+<p id="para-212">Here and below the norms are on the <strong>closed</strong> interval, constants independent of the sufficiently small positive scale.</p>
+<p id="para-213">To verify (W2), change variables at fixed <span class="math inline">r</span> to <span class="math inline">c=r+\epsilon w(r)x</span>, <span class="math inline">v_r=\epsilon\omega(r)w(r)y</span>. Only a fixed compact box in <span class="math inline">(x,y)</span> contributes. In its integrand the kernel argument becomes</p>
+<p id="para-214"><span class="math display">\frac{w(r)^2}{w(c)^2}
+ \frac{\omega(r)^2 y^2/2+x^2 Q(r,c)}{\omega(c)^2}.</span></p>
+<p id="para-215">The coefficient multiplying <span class="math inline">K</span> and <span class="math inline">u(c)</span> is</p>
+<p id="para-216"><span class="math display">\frac{h(c)}{h(r)}
+ \frac{2J(c)J'(c)\,\omega(r)}{r^2 c\,\omega(c)^3}
+ \frac{w(r)^2}{w(c)^2}.</span></p>
+<p id="para-217">All coefficients extend smoothly in <span class="math inline">(r,\epsilon)</span> through the two ends and <span class="math inline">\epsilon=0</span>. For example, <span class="math inline">1/(r-a)-1/(c-a)=\epsilon x w(r)/[(r-a)(c-a)]</span> has a smooth extension and <span class="math inline">1+\epsilon xw(r)/(r-a)</span> is bounded away from zero. The right endpoint is identical with the appropriate sign. At <span class="math inline">\epsilon=0</span> the coefficient is 1 by <span class="math inline">2JJ'=r^3\omega^2</span>, the kernel is <span class="math inline">K((x^2+y^2)/2)</span> and its integral is 1. Thus <span class="math inline">T_0=I</span>. Differentiation in <span class="math inline">r</span> gives the first bound, and one additional <span class="math inline">\epsilon</span> derivative gives the second. There is no division by a small endpoint density left in either estimate.</p>
+<p id="para-218">A detail needed for <strong>all orders at once</strong> is that the first norm bound can use <span class="math inline">1+C_k\epsilon</span>. Take the maximum of the sup norms of derivatives up to <span class="math inline">k</span>. The term at derivative order <span class="math inline">j</span> containing <span class="math inline">u^{(j)}</span> has nonnegative kernel times <span class="math inline">(1+\epsilon w'(r)x)^j</span>, whose integrated weight is at most <span class="math inline">1+C_k\epsilon</span>. All coefficients of lower derivatives vanish at <span class="math inline">\epsilon=0</span> and are uniformly <span class="math inline">O_k(\epsilon)</span> on the fixed box. In particular</p>
+<p id="para-219"><span class="math display" data-eq="W3" id="eq-W3">\|I-T_\epsilon\|_{C^k\to C^k}\le 2+C_k\epsilon.</span></p>
+<p id="para-220">A crude bound growing arbitrarily with <span class="math inline">k</span> in place of 2 in (W3) would not suffice for the next step.</p>
+<h3 data-at="0.7145" data-num="A.3" data-page="24" id="sec-A.3">Signed residuals, positive sum</h3>
+<p id="para-221">Set <span class="math inline">\epsilon_j=\delta 2^{-j}</span> and</p>
+<p id="para-222"><span class="math display" data-eq="W4" id="eq-W4">u_0=1,\qquad u_{j+1}=(I-T_{\epsilon_j})u_j,\qquad
+ f=\sum_{j\ge0}{\cal B}_{\epsilon_j}u_j.</span></p>
+<p id="para-223">For any fixed <span class="math inline">k,m\ge0</span> and <span class="math inline">j\ge m</span>, use (W3) in <span class="math inline">C^{k+m}</span> for the first <span class="math inline">j-m</span> factors. Their product is bounded by a constant times <span class="math inline">2^{j-m}</span> since <span class="math inline">\sum_i\epsilon_i\le2\delta</span>. Apply the second estimate in (W2) to each of the final <span class="math inline">m</span> factors. Thus</p>
+<p id="para-224"><span class="math display" data-eq="W5" id="eq-W5">\|u_j\|_{C^k}\le C_{km}\,2^{j-m}
+          \prod_{i=j-m}^{j-1}\epsilon_i
+ \le C'_{km}\,\delta^m 2^{-(m-1)j}.</span></p>
+<p id="para-225">Constants can be chosen for all <span class="math inline">0&lt;\delta\le\delta_0</span>. For <span class="math inline">j&lt;m</span> use the first bound in (W5) with <span class="math inline">m=j</span>, giving <span class="math inline">O_j(\delta^j)</span>. For each fixed <span class="math inline">k</span> the <span class="math inline">C^k</span> norm of (W1) in <span class="math inline">(H,c)</span> is at most <span class="math inline">C_k\epsilon^{-2-2k}\|u\|_{C^k}</span>, by bounded derivatives of <span class="math inline">K</span> and flatness of <span class="math inline">h</span> against any power of <span class="math inline">1/w</span>. The same estimate holds on the zero-extended domain. Choosing <span class="math inline">m&gt;3+2k</span> proves convergence in <span class="math inline">C^k</span> for each <span class="math inline">k</span>. Velocity integration on the compact support now gives exactly <span class="math inline">h</span>: after <span class="math inline">N</span> terms the residual is <span class="math inline">h u_N</span>, which tends to zero. Smoothness holds even on the circular locus where all scales accumulate.</p>
+<p id="para-226">The crucial sign check is pointwise in <strong>the same</strong> <span class="math inline">c</span>. For <span class="math inline">t_0=(H-H_c)/\sigma_\delta(c)^2&gt;1/4</span> all later terms vanish. For <span class="math inline">0\le t_0\le1/4</span>, factor out the positive prefactor in (W1) at scale <span class="math inline">\delta</span>. The value and the negative <span class="math inline">t_0</span> derivative of the leading term are bounded below there by positive constants. The absolute corrections to them are bounded above by</p>
+<p id="para-227"><span class="math display">\|K\|_\infty\sum_{j\ge1}4^j\|u_j\|_\infty,\qquad
+ \|K'\|_\infty\sum_{j\ge1}16^j\|u_j\|_\infty .</span></p>
+<p id="para-228">Both are <span class="math inline">O(\delta)</span> by (W5), for example with <span class="math inline">m=7</span> for the tail. Reducing <span class="math inline">\delta</span> therefore guarantees <span class="math inline">f&gt;0</span> and <span class="math inline">\partial_H f&lt;0</span> on the occupied interior. Outside, <span class="math inline">f=0</span>. The use of signed corrections is entirely internal to this construction.</p>
+<p id="para-229">Finally take a locally finite cover of <span class="math inline">(0,\infty)</span> by precompact intervals as above, with locally finite closures. Divide their positive exponential tapers by their sum to form a smooth partition of unity. The desired density times each partition function is exactly a local <span class="math inline">h</span> with the required smooth positive <span class="math inline">h_0</span>. Choose <span class="math inline">\delta</span> separately on each interval, keeping every orbit in that interval. The resulting sum in phase space is locally finite at each positive radius. In particular it is smooth near zero angular momentum there, where sufficiently small <span class="math inline">L</span> is absent locally. Its velocity integral is the prescribed density. Each term depends only on conserved integrals, hence solves the stationary collisionless equation in the stated potential. This proves the claim.</p>
+<p id="para-230">All estimates work uniformly with smooth dependence on a compact parameter manifold, using joint derivatives in (W2) and (W3). For a given interval one chooses a <strong>single</strong> sufficiently small <span class="math inline">\delta</span> using the zeroth-order estimates in (W5). The convergence of higher derivatives needs no further reduction of <span class="math inline">\delta</span>. This distinction matters if the parameter is a direction. <strong>Disclosures.</strong> The authors used OpenAI Codex for derivations, numerical analysis, verification code, figure preparation and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.6723" data-page="25" id="references">References</h2>
+<p class="bib" data-at="0.6723" data-page="25" id="cite.koch"><strong>[1] </strong>C. S. Kochanek. What do gravitational lens time delays measure? <a href="https://arxiv.org/abs/astro-ph/0205319" rel="noopener" target="_blank">arXiv:astro-ph/0205319</a>.</p>
+<p class="bib" data-at="0.6939" data-page="25" id="cite.lies"><strong>[2] </strong>J. Liesenborgs and S. De Rijcke. Lensing degeneracies and mass substructure. <a href="https://arxiv.org/abs/1207.4692" rel="noopener" target="_blank">arXiv:1207.4692</a>.</p>
+<p class="bib" data-at="0.7172" data-page="25" id="cite.wag"><strong>[3] </strong>J. Wagner. Generalised model-independent characterisation of strong gravitational lenses IV. Formalism-intrinsic degeneracies. <a href="https://arxiv.org/abs/1809.03505" rel="noopener" target="_blank">arXiv:1809.03505</a>.</p>
+<p class="bib" data-at="0.7555" data-page="25" id="cite.sch"><strong>[4] </strong>P. Schneider. Generalized multi-plane gravitational lensing. Time delays, recursive lens equation, and the mass-sheet transformation. <a href="https://arxiv.org/abs/1409.0015" rel="noopener" target="_blank">arXiv:1409.0015</a>.</p>
+<p class="bib" data-at="0.7906" data-page="25" id="cite.shajib"><strong>[5] </strong>A. J. Shajib et al. TDCOSMO XII. Improved Hubble constant measurement from lensing time delays using spatially resolved stellar kinematics of the lens galaxy. <a href="https://arxiv.org/abs/2301.02656" rel="noopener" target="_blank">arXiv:2301.02656</a>.</p>
+<p class="bib" data-at="0.8323" data-page="25" id="cite.poon"><strong>[6] </strong>J. S. C. Poon et al. Galaxy lens reconstruction based on strongly lensed gravitational waves. Similarity transformation degeneracy and mass-sheet degeneracy. <a href="https://arxiv.org/abs/2406.06463" rel="noopener" target="_blank">arXiv:2406.06463</a>.</p>

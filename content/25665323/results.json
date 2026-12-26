@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cap-transfer",
+    "title": "A cap-set lower bound for Green’s Problem 16",
+    "statement": "A cap of size M ≥ 2 in dimension n over the three-element field gives exponent at least 2 log M/(2 log M + n log 3) for subsets of [1,N] on which every solution of 3x + y = 2z + 2w is constant. This also gives a lower bound for Green’s Problem 16, which permits coincidences.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "nine-point-cap",
+    "title": "An elementary exponent of 4/7",
+    "statement": "The nine points (s,t,s²+t²) over the three-element field give exponent 4/7. Reduction modulo two identifies the row indices of x and y, while reduction modulo three identifies the column indices of y, z and w. Recording i+j and fixing two inner products on words forces the remaining indices to agree.",
+    "page": 2,
+    "source": "§§1–2"
+  },
+  {
+    "id": "other-coefficients",
+    "title": "Which other coefficient patterns work",
+    "statement": "The same transfer applies to fixed positive coefficients in ax + by = cz + dw with a + b = c + d, odd a and b, even c and d, and a the only coefficient divisible by three.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "finite-group-packing",
+    "title": "The growth exponent exists",
+    "statement": "For an invariant integer linear form, a constant-solution-only subset B of a finite abelian group F gives an integer exponent at least log",
+    "page": 3,
+    "source": "Lemma 2 and §3"
+  },
+  {
+    "id": "finite-length",
+    "title": "An explicit loss at finite length",
+    "statement": "For any fixed c strictly between one and the ternary cap growth constant, the construction gives the power N^(2 log c/(2 log c + log 3)) with a multiplicative loss of at most exp(O((log N)^(2/3))).",
+    "page": 3,
+    "source": "§3"
+  },
+  {
+    "id": "multiple-labels",
+    "title": "Combining more than two reductions",
+    "statement": "For k reductions that identify the roles outside disjoint nonempty same-sign blocks, with pairwise intersecting complements, label rates γⱼ give exponent at least k/(1 + Σⱼ 1/γⱼ).",
+    "page": 4,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "colouring-cost",
+    "title": "The exact cost of the binary label",
+    "statement": "On an admissible fixed host, join distinct a and b if 3a + b = 2z + 2w is possible in either orientation with witnesses in the host. The least binary label length is the base-two logarithm of the chromatic number rounded up. On fixed-composition powers the asymptotic cost in nats is entropy minus directed independence rate.",
+    "page": 5,
+    "source": "§5"
+  },
+  {
+    "id": "weighted-sunflowers",
+    "title": "A weighted sunflower construction",
+    "statement": "For binary antichains excluding sunflower triples, a two-state transfer matrix gives a lower bound on weighted growth at every positive weight x. The bound is the sixth root of the matrix’s spectral radius and is useful near x = 0.56.",
+    "page": 5,
+    "source": "Appendix A, equation (A)"
+  },
+  {
+    "id": "refined-exponent",
+    "title": "A lower bound above 0.593558892",
+    "statement": "Substituting the weighted binary construction into Lu’s outer construction gives a ternary cap growth constant above 2.23043422. Theorem 1 then gives an exponent strictly above 0.593558892 for the integer problem.",
+    "page": 8,
+    "source": "Appendix A.2"
+  }
+]

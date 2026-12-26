@@ -1,0 +1,51 @@
+[
+  {
+    "id": "paley-excess",
+    "title": "Asymptotically maximal excess for both Paley types",
+    "statement": "For every growing sequence of odd prime powers q, row and column signs make the total sum of the Paley Hadamard matrix (1−o(1))N^(3/2), where N is q+1 or 2(q+1) according to q modulo four.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "simultaneous-regularity",
+    "title": "One switching controls both row and column sums",
+    "statement": "For the same signs, the mean squared deviations of both row sums and column sums normalized by √N from one are O(ε_q). The error scale is (log q)^(−1/14) for primes and exp(−c√(log log q)) otherwise.",
+    "page": 2,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "cuts-and-bisections",
+    "title": "The first correction for two extremal cuts",
+    "statement": "When q ≡ 1 modulo four, the maximum cut and minimum bisection of the Paley graph have sizes (q² + q^(3/2))/8 and (q² − q^(3/2))/8 respectively, up to O(q^(3/2) ε_q).",
+    "page": 2,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "prescribed-proportions",
+    "title": "Simultaneous discrepancy at prescribed proportions",
+    "statement": "For fixed proportions θᵢ summing to one and q ≡ 1 modulo four, there are parts of sizes θᵢq + O(1) whose quadratic-character sums divided by q^(3/2) tend to θᵢδᵢⱼ − θᵢθⱼ for all pairs at once. The negative of the entire matrix is attainable as well.",
+    "page": 2,
+    "source": "Theorem 2 and §6"
+  },
+  {
+    "id": "phase-rotation",
+    "title": "Rotating between two sets of four phases",
+    "statement": "In the symmetric case the normalized quadratic-character transform approximately interchanges a fourth-root-valued function and one with phases rotated by π/4. For q ≡ 3 modulo four a fourth-root-valued function approximates an eigenfunction with eigenvalue i.",
+    "page": 2,
+    "source": "Lemma 3 and §§4–5"
+  },
+  {
+    "id": "character-assignments",
+    "title": "Prescribing characters of several linear forms",
+    "statement": "Under explicit field-size bounds, any choice of quadratic-character signs on pairwise nonproportional nonzero homogeneous forms occurs while every form in a larger prescribed list stays nonzero.",
+    "page": 3,
+    "source": "Lemma 4"
+  },
+  {
+    "id": "metric-distortion",
+    "title": "A uniform correction to metric distortion",
+    "statement": "For Paley graphs and 1 ≤ p ≤ 2, minimum Lᵖ distortion is 2 − 4/(p√q) + o(q^(−1/2)) uniformly in p. Taking the symmetry orbit of a near-extremal cut supplies the matching upper bound even outside square orders.",
+    "page": 7,
+    "source": "§7"
+  }
+]

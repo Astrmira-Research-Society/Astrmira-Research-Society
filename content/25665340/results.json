@@ -1,0 +1,44 @@
+[
+  {
+    "id": "ehrhart-positivity",
+    "title": "Positive coefficients for every generalized snake",
+    "statement": "Every coefficient of the Ehrhart polynomial of the order polytope of a generalized snake poset is strictly positive. This resolves Conjecture 5.2 of Lee, Vindas-Meléndez and Wang.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "suffix-comparison",
+    "title": "One cut orders all positive-degree coefficients",
+    "statement": "Exchange left and right in the suffix after a cut. Every positive-degree coefficient decreases if the two letters at the cut agree and increases if they differ. Constant words maximize all these coefficients and alternating words minimize them, uniquely up to a global exchange.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "cut-factorization",
+    "title": "Factoring the difference across a cut",
+    "statement": "For an agreeing cut, classify the terms lost in the exchange by the innermost arc crossing it. Each contributes z times a product of independent interior and exterior Ehrhart numerators, with a forced zero at the contracted join when the signs conflict.",
+    "page": 3,
+    "source": "§3, equation (2)"
+  },
+  {
+    "id": "gegenbauer-expansion",
+    "title": "A positive expansion in the four-sphere basis",
+    "statement": "After a fractional-linear change of variable, the normalized numerator of every block is a convex combination of Gegenbauer polynomials of parameter 3/2, normalized at one. Only degrees of the block’s parity occur and the top coefficient is positive.",
+    "page": 3,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "order-polynomial",
+    "title": "From a positive expansion to ordinary coefficients",
+    "statement": "Conditioning on the last trunk label gives a beta-binomial mixture for the remaining labels. Its generating function gives nonnegative coefficients and supplies every required positive degree.",
+    "page": 6,
+    "source": "§5"
+  },
+  {
+    "id": "sharp-parameter",
+    "title": "Why the parameter stops at 3/2",
+    "statement": "For any larger Gegenbauer parameter, expanding the normalized quadratic (5x²−1)/4 already requires a negative constant coefficient. The convex expansion cannot extend to the whole family at such a parameter.",
+    "page": 6,
+    "source": "§5, final paragraph"
+  }
+]

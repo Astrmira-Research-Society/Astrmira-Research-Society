@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m0{animation:m0 5s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="120" cy="75" rx="20" ry="13.6" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="32" ry="21.76" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="44" ry="29.92" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="56" ry="38.08" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="68" ry="46.24" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="80" ry="54.4" class="f" opacity="0.55" stroke-width="0.9"/><ellipse cx="120" cy="75" rx="92" ry="62.56" class="f" opacity="0.55" stroke-width="0.9"/><path d="M14,75 226,75" class="f" opacity="0.4" stroke-width="0.8"/><circle cx="120" cy="75" r="3" class="f" stroke="none" fill="currentColor"/><path d="M131.3,54.64 162.63,82.4 141.33,110.21 53.66,85.16 72.28,31.34" class="i" stroke-width="1.6"/><path d="M103.98,66.86 141.33,110.21 198.43,42.3" class="g" stroke-width="1.6"/><path d="M131.3,54.64h0M162.63,82.4h0M141.33,110.21h0M53.66,85.16h0M72.28,31.34h0" class="i" stroke-width="6.2"/><path d="M103.98,66.86h0M141.33,110.21h0M198.43,42.3h0" class="g" stroke-width="6.2"/><ellipse cx="141.33" cy="110.21" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="141.33" cy="110.21" r="3" class="g" stroke="none" fill="currentColor"/><g class="m0" stroke-dasharray="100 101"><path d="M103.98,66.86 131.3,54.64" class="g" stroke-width="2.1" pathLength="100"/></g>
+</g>
+</svg>

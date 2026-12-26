@@ -35,7 +35,7 @@ export const topics = {
   graphs: {
     field: 'maths',
     title: 'Graph theory and enumeration',
-    introduction: 'How many rows can extend a Latin rectangle? Put columns on one side of a bipartite graph and symbols on the other. Each valid row gives a perfect matching. A different counting question asks how long a walk that never immediately reverses an edge can avoid revisiting a vertex.',
+    introduction: 'A valid row extending a Latin rectangle corresponds to a perfect matching. Other counting problems ask how a turn in a snake poset changes its lattice counts, or how many edges of a Paley graph a cut can cross.',
   },
   logic: {
     field: 'cs',
@@ -60,7 +60,7 @@ export const topics = {
   astro: {
     field: 'astro',
     title: 'Observational limits in astrophysics',
-    introduction: 'Which signals can escape a pulsar timing array? Can two distinct stellar interiors produce the same observable curves? These studies explore what astronomers can infer from spectra, orbital timing and the motions of stars.',
+    introduction: 'Which time delays determine the Hubble constant? Can two stellar interiors produce the same observable curves? These studies examine what survives the steps from a physical signal to a measurement, from averaging solar wind data to timing pulsars.',
   },
   correspondence: {
     field: 'cs',
@@ -110,7 +110,7 @@ export const topics = {
   neutrinos: {
     field: 'particle',
     title: 'Neutrino beams and detector design',
-    introduction: 'How much can an electron recoil in a near detector tell us about a neutrino beam at a distant detector? These measurements let us compare the value of recording an angle with the value of collecting more events.',
+    introduction: 'How much can an electron recoil in a near detector tell us about a distant beam? How accurately can electron and muon measurements predict tau-neutrino rates? These studies compare recording angles and spin with collecting more events.',
   },
 } as const satisfies Record<string, { field: Field; title: string; introduction: string }>;
 

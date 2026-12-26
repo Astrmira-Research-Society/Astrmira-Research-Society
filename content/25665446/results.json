@@ -1,0 +1,44 @@
+[
+  {
+    "id": "three-contributions",
+    "title": "Separating pressure, rotation and amplitude",
+    "statement": "The dip inferred by squaring a window-averaged field vector splits exactly into resolved magnetic pressure, cancellation from varying direction, and variation of the field magnitude. All three use the same flanking pressure for normalization.",
+    "page": 2,
+    "source": "§2, equations (1)–(2)"
+  },
+  {
+    "id": "switchback-559",
+    "title": "One crossing gives opposite signs",
+    "statement": "At Parker Solar Probe switchback 559 on 9 November 2018, squaring the one-second mean vector gives a dip of 25.40 percentage points. Squaring each native sample before averaging gives a rise of 10.70 points on the same samples.",
+    "page": 1,
+    "source": "§1"
+  },
+  {
+    "id": "window-width",
+    "title": "A reversal in which contribution dominates",
+    "statement": "Across 150 first-encounter and 58 second-encounter boundaries, directional cancellation accounts for 71% and 80% of the respective mean apparent dips at one second. Resolved pressure dominates both means at one eighth of a second.",
+    "page": 4,
+    "source": "§4 and Table 2"
+  },
+  {
+    "id": "sign-reversals",
+    "title": "How often a rise becomes a dip",
+    "statement": "In one-second windows the vector-first estimator turns 12 native rises in the first encounter and three in the second into dips. No reversal in the opposite direction occurs in this sample. Native pressure still falls below both flanks at 109 and 47 centers respectively.",
+    "page": 4,
+    "source": "§4 and Figure 2"
+  },
+  {
+    "id": "phase-average",
+    "title": "Sensitivity to phase and boundary selection",
+    "statement": "Averaging over 33 bin phases lowers the one-second rotation shares to 62% and 75% while preserving the reversal at one eighth of a second. Changing the search window also changes the crossover bracket through sample selection.",
+    "page": 5,
+    "source": "§4.1"
+  },
+  {
+    "id": "five-sample-recovery",
+    "title": "Power-first averaging is closer at 207 of 208 boundaries",
+    "statement": "Using five samples of the archived lower-rate product, the mean of squared magnitudes is closer to the matched full-rate contrast at 149 of 150 first-encounter boundaries and all 58 second-encounter boundaries. Median absolute errors drop from 35.30 to 1.41 and from 35.78 to 1.53 percentage points.",
+    "page": 6,
+    "source": "§5 and Table 3"
+  }
+]

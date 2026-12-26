@@ -1,0 +1,260 @@
+<h2 data-at="0.4136" data-num="1" data-page="1" id="sec-1">A rise recorded as a dip</h2>
+<p id="para-1">On 2018 November 9 at 14:42:30.199 UTC, Parker Solar Probe crossed a sharp rotation in the entry region of catalogued switchback 559. Compare a one-second interval centered there with intervals four seconds on either side. Squaring the mean vector in each interval gives a central dip of 25.40 percentage points. Squaring each native sample first gives a central <em>rise</em> of 10.70 points. Exactly the same samples enter both estimates.</p>
+<p id="para-2">A change in direction at fixed magnitude costs no magnetic pressure. In a time series, however, a box containing two opposed fields has a small mean field. This distinction matters where a sharp directional transition and a genuine change in magnitude occur together. Boundary field dropouts have been investigated as physical structures, including comparisons across the Alfvén critical surface [<a href="#cite.rasca">1</a>]. We ask a measurement question that can be answered within an observation, without assigning an origin to the transition. At a specified time resolution, how much of the measured dip would survive if the magnetic pressure itself were averaged?</p>
+<p id="para-3">We return to the first two encounters in the catalogue of Martinović et al. [<a href="#cite.martin">2</a>, <a href="#cite.catalog">3</a>] and the full-cadence FIELDS measurements [<a href="#cite.bale">4</a>]. We locate transitions by direction alone. We then keep each selected instant fixed and change only the observing window or the order of arithmetic. The native comparison uses the resolved power, including fluctuations at frequencies that will be lost in the averaged field. The archived lower-rate product offers a separate check on how much of that contrast remains accessible to a user with no full-rate data.</p>
+<h2 data-at="0.7785" data-num="2" data-page="1" id="sec-2">Three contributions from a single time series</h2>
+<p id="para-4">Let <span class="math inline">B=|\boldsymbol B|</span>, <span class="math inline">\hat b=\boldsymbol B/B</span> and average over the samples in a window. In magnetic pressure units with the common divisor <span class="math inline">2\mu_0</span> suppressed, form <span class="math display">S=\langle B^2\rangle,\qquad L=\langle B\rangle^2,\qquad V=|\langle \boldsymbol B\rangle|^2 .</span> Here <span class="math inline">\langle B\rangle^2</span> denotes the square of the mean magnitude. Both <span class="math inline">S-L</span> and <span class="math inline">L-V</span> are nonnegative in each window. The first is the variance of magnitude. For sample weights <span class="math inline">w_i\ge0</span> summing to one the second is <span class="math display" data-at="0.1318" data-eq="1" data-page="2" id="eq-1">L-V=\sum_{i,j} w_iw_j B_i B_j(1-\hat b_i\cdot\hat b_j).</span> This isolates a directional contribution even when the two sides have unequal amplitudes. The identity follows by expanding the two squared means. For a step of angle <span class="math inline">\theta</span> between fields of magnitude <span class="math inline">B</span>, with fraction <span class="math inline">p</span> of the bin on one side, the fractional loss is <span class="math inline">4p(1-p)\sin^2(\theta/2)</span>. The loss at a centered step can reach unity. Uniformly averaging over step phase reduces the prefactor from one to <span class="math inline">2/3</span>.</p>
+<p id="para-5">Let <span class="math inline">\Delta</span> subtract the central value from the mean of the two flanking values, and let <span class="math inline">S_f</span> be the flanking mean of <span class="math inline">S</span>. Then <span class="math display" data-at="0.3094" data-eq="2" data-page="2" id="eq-2">\underbrace{\frac{\Delta V}{S_f}}_{d_{\rm vec}}
+  =\underbrace{\frac{\Delta S}{S_f}}_{d_{\rm pow}}
+    \underbrace{-\frac{\Delta(L-V)}{S_f}}_{d_{\rm rot}}
+    \underbrace{-\frac{\Delta(S-L)}{S_f}}_{d_{\rm amp}}.</span> Positive values denote a dip. Either correction can have either sign because its flanks can also contain fluctuations. In the opening example <span class="math inline">d_{\rm rot}=35.94</span> and <span class="math inline">d_{\rm amp}=0.16</span> points. We take the decomposition before averaging over boundaries. All contributions use the same reference. A percentage share below is the ratio of two sample means, which stays meaningful when individual contrasts pass through zero.</p>
+<h2 data-at="0.4783" data-num="3" data-page="2" id="sec-3">Observations and selection</h2>
+<p id="para-6">We use entry and exit regions separately. Of 1,074 catalogue events, 921 have quality factor at least two. The two regions per event give 1,842 search intervals. Our native vectors are from the level-2 RTN magnetic data, version 02, in 80 six-hour files covering parts of 23 UTC dates from NASA SPDF [<a href="#cite.data">5</a>].</p>
+<p id="para-7"><strong>Clock and center.</strong> For each eligible native timestamp in the catalogue transition, take the Euclidean distance <span class="math inline">c</span> between the two means of <span class="math inline">\hat b</span> in the preceding and following half seconds. Reject candidate windows with missing coverage, invalid vectors or gaps longer than 22 ms. Choose the maximum <span class="math inline">c</span>. This makes a high contrast in direction part of the selection. No minimum in <span class="math inline">B</span> is sought. We require continuous coverage over six seconds on each side, constant mode, range and sample rate, at least 64 samples per instrument cycle and a median spacing no greater than 14 ms. Each gap, including the distance to a window edge, must be at most 1.5 times the median. All overlapping instrument minutes must have zero quality flags. Effective rates are about 73, 146 or 293 vectors per second. Nanosecond timestamps identify samples.</p>
+<p id="para-8"><strong>Overlaps.</strong> Process centers in decreasing <span class="math inline">c</span>, skipping any within 12 s of a retained center. In the primary group <span class="math inline">c\ge1</span>, corresponding to at least <span class="math inline">60^\circ</span> for steady flanks. We refer to these centers as sharp rotations. Centered boxes have widths <span class="math inline">1/8,1/4,1/2,1,2,4</span> s. Flank centers are at <span class="math inline">\pm4</span> s. For a local comparison we move the entire one-second triplet by <span class="math inline">-16</span> and <span class="math inline">+16</span> s and average the two results. These nearby locations can contain other structure.</p>
+<figure data-at="0.0752" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>From catalogue regions to the analysis sample. A switchback can contribute two centers.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Encounter 1</th>
+<th style="text-align: right;">Encounter 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Catalogue regions</td>
+<td style="text-align: right;">1,076</td>
+<td style="text-align: right;">766</td>
+</tr>
+<tr>
+<td style="text-align: left;">Timing, mode and quality checks</td>
+<td style="text-align: right;">1,021</td>
+<td style="text-align: right;">749</td>
+</tr>
+<tr>
+<td style="text-align: left;">Separated centers</td>
+<td style="text-align: right;">907</td>
+<td style="text-align: right;">627</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sharp rotations</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">58</td>
+</tr>
+<tr>
+<td style="text-align: left;">Distinct parent events of sharp rotations</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">55</td>
+</tr>
+<tr>
+<td style="text-align: left;">Sharp rotations with both shifted controls</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">58</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-9"><strong>Comparison across encounters.</strong> The primary measurement rule was fixed before extracting the windows. After examining encounter 1 (E1) we specified two predictions for encounter 2 (E2). First, the order of <span class="math inline">d_{\rm rot}</span> and <span class="math inline">d_{\rm pow}</span> should reverse between an eighth of a second and one second. Second, a coefficient fitted by inspection in E1 should predict short-window pressure from the chord. We report both. The archived-product and alternate-center comparisons were added subsequently.</p>
+<p id="para-10"><strong>Sampling variation.</strong> A center receives unit weight. For sensitivity to observing day we resample complete UTC days with replacement 20,000 times, retaining the within-day sets of centers and dividing by the total resampled count. Both groups span eleven active days each. Intervals are pointwise 2.5th and 97.5th percentiles. We also omit one day at a time. A day with several related boundaries is therefore removed as a unit.</p>
+<h2 data-at="0.7697" data-num="4" data-page="3" id="sec-4">The dominant term changes with resolution</h2>
+<figure data-at="0.2531" data-page="3" id="figure-1"><img alt="Contributions to the magnetic pressure contrast as the averaging width changes." height="769" loading="lazy" src="/papers/25665446/figure-1.png" width="1941"/><figcaption><strong>Figure 1. </strong>The same centers at six resolutions. Bands give day resampling intervals. The amplitude variance term is included in the vector-first total. Flanks remain at four seconds.</figcaption></figure>
+<figure data-at="0.0752" data-page="4" id="table-2"><figcaption><strong>Table 2. </strong>Components of the mean dip in percentage points. Rounding is independent by column. In phase averages all three windows move together.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Window</th>
+<th style="text-align: right;">Power <span class="math inline">d_{\rm pow}</span></th>
+<th style="text-align: right;">Rotation <span class="math inline">d_{\rm rot}</span></th>
+<th style="text-align: right;">Amplitude <span class="math inline">d_{\rm amp}</span></th>
+<th style="text-align: right;">Total <span class="math inline">d_{\rm vec}</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">1 s</td>
+<td style="text-align: right;">14.16</td>
+<td style="text-align: right;">36.89</td>
+<td style="text-align: right;">0.77</td>
+<td style="text-align: right;">51.81</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">1 s</td>
+<td style="text-align: right;">9.11</td>
+<td style="text-align: right;">37.50</td>
+<td style="text-align: right;">0.41</td>
+<td style="text-align: right;">47.03</td>
+</tr>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">0.125 s</td>
+<td style="text-align: right;">27.91</td>
+<td style="text-align: right;">4.32</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">32.38</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">0.125 s</td>
+<td style="text-align: right;">20.90</td>
+<td style="text-align: right;">4.19</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">25.25</td>
+</tr>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">1 s, phase average</td>
+<td style="text-align: right;">12.95</td>
+<td style="text-align: right;">22.78</td>
+<td style="text-align: right;">0.76</td>
+<td style="text-align: right;">36.49</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">1 s, phase average</td>
+<td style="text-align: right;">7.71</td>
+<td style="text-align: right;">23.61</td>
+<td style="text-align: right;">0.33</td>
+<td style="text-align: right;">31.66</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-11">At one second the directional contributions in the two encounters are within a point of each other. They exceed the resolved pressure contributions by 22.73 and 28.39 points, with day intervals <span class="math inline">[17.16,27.12]</span> and <span class="math inline">[20.26,38.51]</span>. At an eighth of a second the differences are <span class="math inline">-23.59</span> and <span class="math inline">-16.71</span> points. Both encounters change order between a quarter and half a second on the original grid. The E1 interval at half a second includes zero.</p>
+<p id="para-12">The native depression also survives a stricter definition. At one second the central <span class="math inline">S</span> is below <em>each</em> flank at 109 of 150 E1 centers and 47 of 58 E2 centers. Relative to the mean of the two shifted controls, the mean native dips increase by 14.91 points in E1 and 9.40 in E2, with intervals <span class="math inline">[10.88,21.12]</span> and <span class="math inline">[0.37,15.79]</span>. Restricting to the half with the closest flank pressures gives mean native terms of 9.59 and 7.85 points and rotation terms of 38.99 and 35.94.</p>
+<figure data-at="0.2682" data-page="4" id="figure-2"><img alt="Individual one-second pressure contrasts before and after averaging the vector field." height="857" loading="lazy" src="/papers/25665446/figure-2.png" width="1941"/><figcaption><strong>Figure 2. </strong>Individual one-second contrasts. The upper left quadrant contains central pressure rises that appear as dips when vectors are averaged first. The dashed line marks equality. All centers, including the large E2 rise, are retained.</figcaption></figure>
+<p id="para-13">In 12 E1 and three E2 cases a native increase becomes a dip. We find no change of the opposite sign. At the exit of E2 event 398, 2019 April 10 at 01:47:07.099 UTC, the native contribution is <span class="math inline">-5.31</span> points and the directional one is <span class="math inline">+32.65</span>. The largest native rise occurs instead at the exit of E2 event 322. The three rms magnitudes are 15.56, 34.49 and 27.69 nT. Here even the vector-first result retains a rise. Omitting that event changes the E2 mean native dip from 9.11 to 11.65 points and the rotation term from 37.50 to 36.25.</p>
+<h3 data-at="0.0838" data-num="4.1" data-page="5" id="sec-4.1">Phase and the width of the transition</h3>
+<p id="para-14">We translate the triplet over one bin width and use trapezoidal averaging on 33 equally spaced phases. At one second the rotation shares fall to 62 and 75 per cent. At one eighth of a second the resolved pressure still dominates. This behavior is consistent with the phase sensitivity in (<a href="#eq-1">1</a>). It is especially relevant to a time grid that was fixed before the boundary was identified.</p>
+<p id="para-15">A search centered on another scale can select a different population. In an additional comparison we vary the length on each side used to find the direction change. We add two intermediate measuring widths, 0.375 and 0.75 s. Selecting anew gives the following brackets for the crossing of the sample means.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Search half-width</th>
+<th style="text-align: right;">E1 count</th>
+<th style="text-align: right;">E1 bracket (s)</th>
+<th style="text-align: right;">E2 count</th>
+<th style="text-align: right;">E2 bracket (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">0.125 s</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">0.50–0.75</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">0.75–1</td>
+</tr>
+<tr>
+<td style="text-align: left;">0.5 s</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">0.375–0.50</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">0.25–0.375</td>
+</tr>
+<tr>
+<td style="text-align: left;">2 s</td>
+<td style="text-align: right;">243</td>
+<td style="text-align: right;">0.50–0.75</td>
+<td style="text-align: right;">130</td>
+<td style="text-align: right;">0.50–0.75</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-16">If instead we keep the primary set and relocate each center within two seconds and within the original transition, E1 stays in the 0.375–0.5 s bracket and E2 between 0.25 and 0.5 s. The crossover reflects selection as well as temporal structure. A conversion into a boundary thickness would need a crossing speed.</p>
+<h3 data-at="0.4301" data-num="4.2" data-page="5" id="sec-4.2">The chord prediction</h3>
+<p id="para-17">Put <span class="math inline">x=c^2/4</span>. A centered constant-strength step loses a fraction <span class="math inline">x</span> in the vector-first calculation. An empirical relation for the <em>native</em> short-window term in E1 suggested predicting the mean as <span class="math inline">0.64\bar x</span> for <span class="math inline">c&lt;1.5</span>. Pooling the corresponding E2 values gives a coefficient of 0.689. Within the 53 E2 rotations at <span class="math inline">1\le c&lt;1.5</span> the prediction is 21.94 points and the measured mean is 17.12. The ratio of sums is 0.499, with day interval <span class="math inline">[0.390,0.588]</span>. Weaker turns show discrepancies of the opposite sign. Only five E2 rotations reach <span class="math inline">c\ge1.5</span>. The ordering of the measured terms transfers across encounters more reliably than a fixed angular correction.</p>
+<h2 data-at="0.5967" data-num="5" data-page="5" id="sec-5">What can be recovered from the lower-rate product?</h2>
+<p id="para-18">We match all 208 centers to the official four-samples-per-cycle RTN series [<a href="#cite.data">5</a>, <a href="#cite.filter">6</a>]. Select the nearest sample and take either that sample alone or five consecutive samples centered there. The flanks are 18 sample spacings away, approximately 3.93 s. Midpoints between adjacent low-rate timestamps define the corresponding high-rate support. Use the high-rate flanking mean of <span class="math inline">S</span> for all denominators. This gives four matched calculations, with high or low cadence and squaring before or after averaging.</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Samples</th>
+<th style="text-align: right;"><span class="math inline">S_{\rm high}</span></th>
+<th style="text-align: right;"><span class="math inline">S_{\rm low}</span></th>
+<th style="text-align: right;"><span class="math inline">V_{\rm low}</span></th>
+<th style="text-align: right;"><span class="math inline">V_{\rm high}</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">24.08</td>
+<td style="text-align: right;">33.92</td>
+<td style="text-align: right;">33.92</td>
+<td style="text-align: right;">31.57</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">18.51</td>
+<td style="text-align: right;">27.11</td>
+<td style="text-align: right;">27.11</td>
+<td style="text-align: right;">25.59</td>
+</tr>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">13.62</td>
+<td style="text-align: right;">15.36</td>
+<td style="text-align: right;">51.30</td>
+<td style="text-align: right;">51.32</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">8.41</td>
+<td style="text-align: right;">10.20</td>
+<td style="text-align: right;">47.37</td>
+<td style="text-align: right;">47.38</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-19">Entries denote mean dips in points with the indicated operation. At one sample the mean excess over full-rate power is 9.83 and 8.60 points. The low-rate product itself differs from a matched high-rate vector average by 2.35 and 1.52 points. Onboard filtering and time compensation enter the comparison [<a href="#cite.filter">6</a>].</p>
+<p id="para-20">With five samples (about 1.092 s) the two orders of averaging separate. Squaring separately yields mean signed errors of <span class="math inline">+1.74</span> and <span class="math inline">+1.79</span> points. Making a single vector first gives <span class="math inline">+37.68</span> and <span class="math inline">+38.97</span>. We added an eventwise comparison of absolute errors relative to <span class="math inline">S_{\rm high}</span> to check for cancellation across centers.</p>
+<figure data-at="0.0752" data-page="6" id="figure-3"><img alt="Paired reconstruction errors at the five-sample cadence." height="719" loading="lazy" src="/papers/25665446/figure-3.png" width="1941"/><figcaption><strong>Figure 3. </strong>Five official samples per window. The empirical distribution of absolute contrast error compares two computations on identical input vectors. The reference uses the native samples on the matched interval.</figcaption></figure>
+<figure data-at="0.4773" data-page="6" id="table-3"><figcaption><strong>Table 3. </strong>Paired five-sample errors in percentage points. Gain is the decrease in mean absolute error from squaring before averaging. Intervals resample days.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Power first</th>
+<th style="text-align: right;">Vector first</th>
+<th style="text-align: right;">Gain [95% interval]</th>
+<th style="text-align: right;">Power first closer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">E1</td>
+<td style="text-align: right;">1.81</td>
+<td style="text-align: right;">37.70</td>
+<td style="text-align: right;">35.89 [34.82, 36.78]</td>
+<td style="text-align: right;">149/150</td>
+</tr>
+<tr>
+<td style="text-align: left;">E2</td>
+<td style="text-align: right;">1.80</td>
+<td style="text-align: right;">38.97</td>
+<td style="text-align: right;">37.17 [33.38, 41.63]</td>
+<td style="text-align: right;">58/58</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-21">The corresponding median errors fall from 35.30 to 1.41 and from 35.78 to 1.53 points. The smallest mean gains on omitting any day are 35.58 and 35.64. The sole exception is the exit of E1 event 2. There the reference dip is 60.38 points, the low-rate vector estimate 60.33 and the low-rate power estimate 63.00. The common high-rate denominator cancels in this ordering of absolute errors.</p>
+<h2 data-at="0.6996" data-num="6" data-page="6" id="sec-6">Interpreting an observed depression</h2>
+<p id="para-22">The window dependence distinguishes two signals. As the box narrows, the directional term falls while the native dip deepens. A local change in resolved magnetic pressure can therefore be strongest where the vector-first dip is least striking. The rotation term quantifies unresolved directional variation in the average. It has no implied conversion efficiency into plasma heat.</p>
+<p id="para-23">Two further checks indicate the role of selection. Allowing instrument flags gives 161 and 59 sharp centers and one-second rotation terms of 36.36 and 37.46 points. Including all separated unflagged centers regardless of chord reduces these terms to 13.21 and 10.15, with native dips of 4.99 and 3.99. Matching the E2 sampling mode of 128 samples per cycle leaves 77 E1 centers, with native and directional terms 13.16 and 37.09. An occurrence study or a study of pressure balance would additionally need the parent selection function or simultaneous plasma measurements.</p>
+<p id="para-24">The immediate application is to a processing decision. Keep the mean of the squared magnitudes together with each mean vector. If only a sequence of lower-rate vectors is available, squaring each one before further averaging preserves much of the resolved pressure contrast in these rotations. Recording the mean magnitude as well makes the rotational part of the loss exactly recoverable at the next averaging stage.</p>
+<p id="para-25"><strong>Data and acknowledgments.</strong> We thank the Parker Solar Probe FIELDS team and NASA SPDF. FIELDS was developed under NASA contract NNN06AA01C. The analysis files include both product manifests, the center and window tables, the additional E2 predictions and the code for the eventwise comparison. The matched measurements are derived from the public data in Refs. [<a href="#cite.catalog">3</a>, <a href="#cite.data">5</a>].</p>
+<p id="para-26"><strong>Disclosures.</strong> The authors used OpenAI Codex for data analysis, derivations, code, figure preparation and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.4017" data-page="7" id="references">References</h2>
+<p class="bib" data-at="0.4017" data-page="7" id="cite.rasca"><strong>[1] </strong>A. P. Rasca et al. Switchbacks and associated magnetic holes observed near the Alfvén critical surface. <em>ApJ</em> 959, 10 (2023). <a href="https://doi.org/10.3847/1538-4357/ad06b4" rel="noopener" target="_blank">doi:10.3847/1538-4357/ad06b4</a>.</p>
+<p class="bib" data-at="0.4464" data-page="7" id="cite.martin"><strong>[2] </strong>M. M. Martinović et al. Multiscale solar wind turbulence properties inside and near switchbacks measured by the Parker Solar Probe. <em>ApJ</em> 912, 28 (2021). <a href="https://doi.org/10.3847/1538-4357/abebe5" rel="noopener" target="_blank">doi:10.3847/1538-4357/abebe5</a>.</p>
+<p class="bib" data-at="0.4879" data-page="7" id="cite.catalog"><strong>[3] </strong>M. M. Martinović et al. Switchback database. <a href="https://doi.org/10.5281/zenodo.4579821" rel="noopener" target="_blank">doi:10.5281/zenodo.4579821</a>.</p>
+<p class="bib" data-at="0.5143" data-page="7" id="cite.bale"><strong>[4] </strong>S. D. Bale et al. The FIELDS instrument suite for Solar Probe Plus. <em>Space Sci. Rev.</em> (2016). <a href="https://doi.org/10.1007/s11214-016-0244-5" rel="noopener" target="_blank">doi:10.1007/s11214-016-0244-5</a>.</p>
+<p class="bib" data-at="0.5546" data-page="7" id="cite.data"><strong>[5] </strong>NASA SPDF. PSP FIELDS MAG level 2, <a href="https://spdf.gsfc.nasa.gov/pub/data/psp/fields/l2/mag_rtn/" rel="noopener" target="_blank">full cadence</a> and <a href="https://spdf.gsfc.nasa.gov/pub/data/psp/fields/l2/mag_rtn_4_per_cycle/" rel="noopener" target="_blank">four samples per cycle</a>.</p>
+<p class="bib" data-at="0.5822" data-page="7" id="cite.filter"><strong>[6] </strong>FIELDS team. <a href="https://fields.ssl.berkeley.edu/2021/06/release-notes-for-psp-fields-data-release-8/" rel="noopener" target="_blank">Release notes for PSP FIELDS data release 8</a>, MAG timing and triangle filter compensation.</p>

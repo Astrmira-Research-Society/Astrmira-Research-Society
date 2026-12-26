@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tangent-ball",
+    "title": "A one-in-nine chance of hitting an equal tangent ball",
+    "statement": "Condition the origin cluster in critical nearest-neighbor FK–Ising on the six-dimensional lattice to exit a Euclidean ball of radius n. Its probability of hitting the externally tangent open ball of radius sn in a fixed direction tends to s²/(1+2s)² for fixed s > 0. Equal radii give 1/9.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "Tangent targets"
+  },
+  {
+    "id": "tangent-plane",
+    "title": "A different constant for a tangent plane",
+    "statement": "Under the same exit conditioning, the chance of reaching beyond a plane at distance tn in a prescribed direction tends to 1/(4t²) for fixed t ≥ 1. At tangency the limit is 1/4.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "inversion",
+    "title": "Inversion of the continuum occupation law",
+    "statement": "In dimension six, spatial inversion with a weight of inverse eighth power on the occupation measure transforms the excursion intensity with a root factor of inverse fourth power. The same radial solution gives the external ball and half-space hitting laws.",
+    "page": 5,
+    "source": "§2"
+  },
+  {
+    "id": "mass-and-support",
+    "title": "The counting measure and the range converge together",
+    "statement": "On the large-excursion scale, the rescaled cluster converges jointly in weak measure topology and Hausdorff set topology to the integrated occupation measure and support of quadratic super-Brownian motion. Conditioning on exit or on a positive rescaled volume threshold gives the corresponding normalized excursion law.",
+    "page": 2,
+    "source": "Theorem 2",
+    "group": "Excursion limit"
+  },
+  {
+    "id": "green-normalization",
+    "title": "The lattice normalization from an incipient cluster",
+    "statement": "Let Bₙ be the expected sum of the two-point function over sites of the incipient infinite cluster within a box of radius n. Then Bₙ² is asymptotic to A³ log n/(32π³), where A is the spin amplitude. This fixes both the mass and intensity scales.",
+    "page": 2,
+    "source": "Theorem 2, equation (1.1)"
+  },
+  {
+    "id": "tail-constants",
+    "title": "Exact leading terms for radius and volume",
+    "statement": "The Euclidean exit probability is asymptotic to 48√A √(log n)/(√(32π³) n²). The volume tail above m is asymptotic to √(2/π) A^(3/4) (log m/(128π³))^(1/4) m^(−1/2).",
+    "page": 3,
+    "source": "Theorem 2, equations (1.2)–(1.3)"
+  },
+  {
+    "id": "three-site-limit",
+    "title": "A three-site limit without an aspect-ratio bound",
+    "statement": "For a lattice triangle of shortest side n tending to infinity, the probability that one cluster contains all three sites divided by the square root of the product of their three pair probabilities is asymptotic to 1/√(2 log n). The longest side may grow arbitrarily fast relative to n.",
+    "page": 3,
+    "source": "Theorem 3"
+  },
+  {
+    "id": "centroid-count",
+    "title": "Counting each large cluster once",
+    "statement": "Count clusters whose centroids fall in nU and whose volumes exceed v times the mass scale. For bounded U with negligible boundary and fixed v > 0, the count divided by log n converges in L¹ to the volume of U times √(2/π) v^(−3/2)/(96π³). The law extends to bounded continuous observables of centered mass measures.",
+    "page": 3,
+    "source": "Theorem 4",
+    "group": "Cluster populations"
+  },
+  {
+    "id": "cluster-covariance",
+    "title": "A covariance bound for two cluster observations",
+    "statement": "For increasing functions taking values in [0,1] of the two respective cluster vertex sets, the covariance lies between zero and the two-point connection probability. This controls fluctuations of the population statistic using a single-root limit.",
+    "page": 6,
+    "source": "Lemma 5"
+  },
+  {
+    "id": "negative-root",
+    "title": "A bounded transform from the less likely spin",
+    "statement": "At positive field, selecting the negative root color turns the magnetization into an expectation of one minus an exponential. Both the weighted cluster mass and the loss of log partition function on deletion enter with a nonpositive sign, keeping the test bounded.",
+    "page": 8,
+    "source": "§4, equation (4.1)",
+    "group": "Magnetic test"
+  },
+  {
+    "id": "support-identification",
+    "title": "Recovering the excursion law and its support",
+    "statement": "Inverting the transform near a strictly positive profile identifies the weighted measure law. A spatial mass estimate rules out macroscopic branches that would leave no mass in the limiting measure.",
+    "page": 10,
+    "source": "§5"
+  },
+  {
+    "id": "current-decoupling",
+    "title": "Quantitative separation of inner and outer currents",
+    "statement": "For critical current sources at the origin and at distance at least N, the inner law at scale n approaches the law with the second source at infinity. Both this total variation error and the error of replacing the joint inner and outer law by its product are O(1/√log(N/n)) for N/n ≥ 10.",
+    "page": 23,
+    "source": "Appendix A, Lemma 10"
+  }
+]
