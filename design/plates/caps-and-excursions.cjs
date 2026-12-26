@@ -1,6 +1,6 @@
 const {
   PI, ink, gold, fine, many, each, range, sample, polar, mid,
-  line, poly, fill, ring, dot, dots, box, band, guide, target, fade, draw, trace, move,
+  line, poly, fill, ring, dot, dots, box, band, guide, target, fade, draw, trace, move, animate,
 } = require('../collection.cjs');
 
 module.exports = {
@@ -94,17 +94,19 @@ module.exports = {
         [...range(11,i=>[0,11*i]),...range(10,i=>[0,99-11*i])],10,'ease-in-out',0,'transform="translate(0 44)"');
   },
 
-  // A tangent ball grows toward its limiting half-space. The contact stays fixed.
+  // Figure 2. Vary the radius ratio from 1 to 2 at inversive distance 7/2.
   25665478() {
-    const origin=[68,75], touch=[117,75], targetCentre=[166,75];
-    const cap = r => {
-      const a = Math.asin(49/r);
-      return sample(t => polar([117+r,75],r,PI+(2*t-1)*a));
-    };
-    return guide([17,75],[224,75]) + guide([117,12],[117,138]) +
-      ring(origin,49,ink,1.5) + ring(targetCentre,49,gold,1.55) +
-      each([55,69,104,190,480],(r,i) =>
-        fade(poly(cap(r),fine,1.15),[0.22,1,0.22,0.22],6,-5+0.6*i,0.74)) +
-      line([117,26],[117,124],ink,1.2,0.86) + dots([origin,targetCentre],3.15) + target(touch);
+    const origin = [42,75], radius = 29;
+    const x = s => origin[0] + radius * Math.sqrt(1 + s*s + 7*s);
+    const ratios = range(33, i => 1.5 + 0.5*Math.cos(PI*i/16));
+    const frames = ratios.map(s => 'transform:translate(' + x(s).toFixed(2) +
+      'px,75px) scale(' + s.toFixed(4) + ')');
+    return guide(origin,[x(2),75]) + ring(origin,radius,ink,1.65) + target(origin) +
+      many(9, i => {
+        const s = 1 + i/8;
+        return ring([x(s),75],radius*s,fine,0.9,i ? 0.56 : 1);
+      }) +
+      animate(ring([0,0],radius,gold,1.05) + dot([0,0],1.8,gold),frames,7,'linear',0,
+        'transform="translate(' + x(2).toFixed(2) + ' 75) scale(2)"');
   },
 };

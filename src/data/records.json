@@ -1,5 +1,372 @@
 [
   {
+    "id": "25297946",
+    "date": "2026-12-27",
+    "original": "The two largest extension counts of Latin rectangles",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25667252",
+    "family": "10.5281/zenodo.25297945",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25667252",
+    "license": "cc-by-4.0",
+    "abstract": "A Latin rectangle of height k and width mk admits the most choices for its next row when the forbidden positions form m disjoint blocks, with two small exceptions. We determine the unique second board for m ≥ 3 and k ≥ 2 outside those exceptions. A single interchange between two blocks attains it. If this costs G extensions, every other nonoptimal board loses more than 1.01G, and a cyclic interchange across three blocks costs exactly 3G/2. At height four and width twelve the third value comes instead from two inflated six-cycles, with loss 85G/81. A two-state transfer matrix computes the cost of the switch. We separate its four-cycle deficit from the rest and convert this separation to a permanent inequality by a computer-assisted signed integration argument.",
+    "keywords": [
+      "Latin rectangles",
+      "permanents",
+      "matching polynomials",
+      "extremal combinatorics",
+      "computer-assisted proof",
+      "extremal permanents"
+    ],
+    "versions": [
+      {
+        "title": "The two largest extension counts of Latin rectangles",
+        "doi": "10.5281/zenodo.25667252",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25667252"
+      },
+      {
+        "title": "The Two Exceptions to the Godsil–McKay Conjecture on Latin Rectangles",
+        "doi": "10.5281/zenodo.25297946",
+        "date": "2026-12-16",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25297946"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "latin-rectangle-extensions-v2-source.zip",
+        "url": "https://zenodo.org/records/25667252/files/latin-rectangle-extensions-v2-source.zip"
+      },
+      {
+        "name": "latin-rectangle-extensions-v2-checks.zip",
+        "url": "https://zenodo.org/records/25667252/files/latin-rectangle-extensions-v2-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 22,
+    "html": true
+  },
+  {
+    "id": "25275316",
+    "date": "2026-12-27",
+    "original": "Bounded independence under parallel and adaptive threshold tests",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25667237",
+    "family": "10.5281/zenodo.25275315",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25667237",
+    "license": "cc-by-4.0",
+    "abstract": "How much independence survives feedback from threshold tests? For d simultaneous additive scores of k-wise independent rows, the sharp worst-case error in the joint sign law is of order min{1, d/√k}. With feedback each batch of width m multiplies the effective number of cells by 1+m. If the product of these factors on every run is at most B and the tester may also read q < k rows at any times, the sharp transcript error is of order min{1, (B−1)/√(k−q)}. The result allows arbitrary row distributions, exact ties and adaptive batch widths. We combine a multiscale comparison with a boundary estimate on stopping lines. Two independent simulations of a prescribed answer string share the same raw observations, so the proof pays for those observations once.",
+    "keywords": [
+      "bounded independence",
+      "halfspaces",
+      "pseudorandomness",
+      "total variation distance",
+      "threshold functions",
+      "sandwiching polynomials",
+      "adaptive threshold tests"
+    ],
+    "versions": [
+      {
+        "title": "Bounded independence under parallel and adaptive threshold tests",
+        "doi": "10.5281/zenodo.25667237",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25667237"
+      },
+      {
+        "title": "How Much Independence Fools Multiple Halfspaces?",
+        "doi": "10.5281/zenodo.25275316",
+        "date": "2026-12-16",
+        "version": "1",
+        "url": "https://zenodo.org/records/25275316"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bounded-independence-thresholds-v2-checks.zip",
+        "url": "https://zenodo.org/records/25667237/files/bounded-independence-thresholds-v2-checks.zip"
+      },
+      {
+        "name": "bounded-independence-thresholds-v2-source.zip",
+        "url": "https://zenodo.org/records/25667237/files/bounded-independence-thresholds-v2-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25332713",
+    "date": "2026-12-27",
+    "original": "The observational resolution limit of dark matter cores and cusps",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25667238",
+    "family": "10.5281/zenodo.25332712",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25667238",
+    "license": "cc-by-4.0",
+    "abstract": "How deep into a dark halo can a stellar velocity survey resolve the mass profile? We construct a cusp and a core with the same Plummer light and stellar mass profile. Their enclosed masses differ by a factor greater than two at 0.02 projected half-light radii, yet even 10,000 exact six-dimensional measurements give at most 51.8% success in distinguishing them. We derive the minimax cost of resolving a localized core of radius h with a regular exterior orbit population. Without individual depths the cost changes from h^(−11/2) for exact line-of-sight velocities to h^(−9/2) for all three components. With depths it saturates at h⁻⁴. At saturation a rare cold population gives an explicit Poisson limit for the constructed pair. We quantify the leverage of selective follow-up and acceleration measurements and evaluate a geometric ceiling using published Sculptor target positions.",
+    "keywords": [
+      "Dark matter halos",
+      "Cusp–core problem",
+      "Stellar kinematics",
+      "Galactic dynamics",
+      "Distribution functions",
+      "Statistical identifiability",
+      "stellar accelerations"
+    ],
+    "versions": [
+      {
+        "title": "The observational resolution limit of dark matter cores and cusps",
+        "doi": "10.5281/zenodo.25667238",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25667238"
+      },
+      {
+        "title": "How Well Can Stellar Kinematics Distinguish Dark Matter Cores from Cusps?",
+        "doi": "10.5281/zenodo.25332713",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332713"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stellar-cusp-resolution-v2-source.zip",
+        "url": "https://zenodo.org/records/25667238/files/stellar-cusp-resolution-v2-source.zip"
+      },
+      {
+        "name": "stellar-cusp-resolution-v2-checks.zip",
+        "url": "https://zenodo.org/records/25667238/files/stellar-cusp-resolution-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1093/mnras/stu1059"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ae1f8a"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevLett.127.241104"
+      }
+    ],
+    "pages": 30,
+    "html": true
+  },
+  {
+    "id": "25332637",
+    "date": "2026-12-27",
+    "original": "Ground-state entanglement in the quantum Sherrington–Kirkpatrick model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25667241",
+    "family": "10.5281/zenodo.25332636",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25667241",
+    "license": "cc-by-4.0",
+    "abstract": "Can a weakly entangled subsystem be found by inspecting the disorder? In the quantum Sherrington–Kirkpatrick model every balanced cut has extensive ground-state entanglement at every fixed positive coupling. A typical growing subsystem retains a volume law down to arbitrarily small fractions of the spins. The weakest cuts behave differently. At zero longitudinal field every nontrivial cut has min-entropy bounded away from zero. Any fixed nonzero uniform longitudinal field allows subsystems of every prescribed subextensive size with vanishing entropy per spin. In a quantitative high-transverse-field regime the smallest one-spin Schmidt probability has order (log n)⁻². We obtain the bulk result from an exponential overlap bound for positive ground vectors and the rare-spin law from a local rotation and a cavity estimate.",
+    "keywords": [
+      "Quantum Ising model",
+      "Ground-state entanglement",
+      "Rényi entropy",
+      "Von Neumann entropy",
+      "Quantum spin glasses",
+      "Sherrington–Kirkpatrick model",
+      "Signed interactions",
+      "longitudinal fields"
+    ],
+    "versions": [
+      {
+        "title": "Ground-state entanglement in the quantum Sherrington–Kirkpatrick model",
+        "doi": "10.5281/zenodo.25667241",
+        "date": "2026-12-27",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25667241"
+      },
+      {
+        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
+        "doi": "10.5281/zenodo.25397479",
+        "date": "2026-12-18",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25397479"
+      },
+      {
+        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
+        "doi": "10.5281/zenodo.25332637",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332637"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-entanglement-v3-source.zip",
+        "url": "https://zenodo.org/records/25667241/files/ising-entanglement-v3-source.zip"
+      },
+      {
+        "name": "ising-entanglement-v3-checks.zip",
+        "url": "https://zenodo.org/records/25667241/files/ising-entanglement-v3-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1214/aoap/1034968224"
+      }
+    ],
+    "pages": 56,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25665478",
+    "date": "2026-12-27",
+    "original": "Conformal geometry of critical FK–Ising clusters in six dimensions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25667206",
+    "family": "10.5281/zenodo.25665477",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25667206",
+    "license": "cc-by-4.0",
+    "abstract": "How many distinct critical FK–Ising clusters meet two prescribed balls in six dimensions? On magnifying the balls and their separation by n, the count divided by log n converges in every finite Lᵖ to a function of their inversive distance alone. For radii r, s at large separation D this function is asymptotic to 288r²s²/D⁴. The limiting unrooted intensity is Möbius invariant. We obtain it from the joint limit of a rooted cluster's vertex set and counting measure, given by the range and occupation of quadratic super-Brownian motion. Conditioning the root cluster to exit a ball gives probabilities 1/9 and 1/4 for reaching a prescribed externally tangent equal ball and tangent half-space. The proof combines a magnetic deletion identity, a two-site covariance estimate and control of crossings with little mass in a separating region.",
+    "keywords": [
+      "FK–Ising model",
+      "random-cluster model",
+      "scaling limits",
+      "super-Brownian motion",
+      "random currents",
+      "conformal invariance",
+      "Möbius invariance"
+    ],
+    "versions": [
+      {
+        "title": "Conformal geometry of critical FK–Ising clusters in six dimensions",
+        "doi": "10.5281/zenodo.25667206",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25667206"
+      },
+      {
+        "title": "The range of critical FK–Ising clusters in six dimensions",
+        "doi": "10.5281/zenodo.25665478",
+        "date": "2026-12-26",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25665478"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-six-range-v2-source.zip",
+        "url": "https://zenodo.org/records/25667206/files/fk-six-range-v2-source.zip"
+      },
+      {
+        "name": "fk-six-range-v2-checks.zip",
+        "url": "https://zenodo.org/records/25667206/files/fk-six-range-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628828"
+      }
+    ],
+    "pages": 37,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25665323",
     "date": "2026-12-26",
     "original": "From cap sets to large sets avoiding 3x + y = 2z + 2w",
@@ -380,70 +747,6 @@
     ],
     "pages": 7,
     "html": true
-  },
-  {
-    "id": "25665478",
-    "date": "2026-12-26",
-    "original": "The range of critical FK–Ising clusters in six dimensions",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25665478",
-    "family": "10.5281/zenodo.25665477",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25665478",
-    "license": "cc-by-4.0",
-    "abstract": "Condition the cluster of the origin in critical nearest-neighbor FK–Ising on the six-dimensional integer lattice to leave a Euclidean ball of radius n. We obtain limiting probability 1/9 of hitting an externally tangent ball of the same radius, and 1/4 of crossing a prescribed tangent plane. More generally the rescaled vertex set and counting measure converge jointly, on the scale of large excursions, to the support and occupation measure of quadratic super-Brownian motion. The square of a Green sum seen from a typical cluster vertex grows logarithmically and fixes the lattice normalization. The proof uses a positive magnetic field with the root spin fixed to be negative, turning removal of the cluster into a bounded Laplace test. A separate covariance estimate gives a law of large numbers for the shapes of large clusters counted once at their centroids.",
-    "keywords": [
-      "FK–Ising model",
-      "random-cluster model",
-      "scaling limits",
-      "super-Brownian motion",
-      "random currents"
-    ],
-    "versions": [
-      {
-        "title": "The range of critical FK–Ising clusters in six dimensions",
-        "doi": "10.5281/zenodo.25665478",
-        "date": "2026-12-26",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25665478"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-six-range-checks.zip",
-        "url": "https://zenodo.org/records/25665478/files/fk-six-range-checks.zip"
-      },
-      {
-        "name": "fk-six-range-source.zip",
-        "url": "https://zenodo.org/records/25665478/files/fk-six-range-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25628828"
-      }
-    ],
-    "pages": 31,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25326955",
@@ -6514,79 +6817,6 @@
     "form": "study"
   },
   {
-    "id": "25332637",
-    "date": "2026-12-18",
-    "original": "Ground-State Entanglement in High-Field Quantum Ising Models",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25397479",
-    "family": "10.5281/zenodo.25332636",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25397479",
-    "license": "cc-by-4.0",
-    "abstract": "For an Ising interaction of either sign in a sufficiently strong transverse field, the sum of squared couplings across a cut determines the order of the ground-state Rényi entropy of every fixed order greater than one. The comparison holds simultaneously for all cuts, with constants independent of system size. In the presence of longitudinal fields it suffices that the one-spin magnetizations stay uniformly away from saturation. For the von Neumann entropy we give two sharp logarithmic envelopes. For Gaussian quantum Sherrington–Kirkpatrick couplings of variance k²/n, unit transverse fields and zero longitudinal fields, a separate signed argument gives the order k²|A||Aᶜ|/n simultaneously over all cuts and 0 < k ≤ 1/2 + η for some absolute η > 0, with high probability. The proof converts purity into an affinity between two classical laws and estimates both the response and the cost of swapping two ground-state replicas.",
-    "keywords": [
-      "Quantum Ising model",
-      "Ground-state entanglement",
-      "Rényi entropy",
-      "Von Neumann entropy",
-      "Quantum spin glasses",
-      "Sherrington–Kirkpatrick model",
-      "Signed interactions"
-    ],
-    "versions": [
-      {
-        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
-        "doi": "10.5281/zenodo.25397479",
-        "date": "2026-12-18",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25397479"
-      },
-      {
-        "title": "Ground-State Entanglement in High-Field Quantum Ising Models",
-        "doi": "10.5281/zenodo.25332637",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25332637"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ising-entanglement-v2-source.zip",
-        "url": "https://zenodo.org/records/25397479/files/ising-entanglement-v2-source.zip"
-      },
-      {
-        "name": "ising-entanglement-v2-checks.zip",
-        "url": "https://zenodo.org/records/25397479/files/ising-entanglement-v2-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1214/aoap/1034968224"
-      }
-    ],
-    "pages": 32,
-    "html": true,
-    "form": "study"
-  },
-  {
     "id": "25332488",
     "date": "2026-12-18",
     "original": "The Complexity of Marked Post Correspondence",
@@ -6740,65 +6970,6 @@
       }
     ],
     "pages": 9,
-    "html": true
-  },
-  {
-    "id": "25332713",
-    "date": "2026-12-17",
-    "original": "How Well Can Stellar Kinematics Distinguish Dark Matter Cores from Cusps?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25332713",
-    "family": "10.5281/zenodo.25332712",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25332713",
-    "license": "cc-by-4.0",
-    "abstract": "We construct two self-consistent spherical equilibria with identical Plummer light and identical stellar mass profiles. One dark halo has a 1/r cusp, the other a core of finite central density. At 0.02 projected half-light radii their enclosed masses differ by a factor exceeding two. Yet a survey of 10,000 independent members with exact three-dimensional positions and velocities has optimal equal-prior classification accuracy below 51.8% for this pair. The construction alters the force inside a radius h and repairs the stellar density with tightly bound orbits. The resulting difference in the phase-space laws is at most h⁴/28 in total variation. Complementary examples give a flat stellar core with radial dispersion bias in a Navarro–Frenk–White cusp, and exact Plummer light with isotropic second moments in a cusped total potential.",
-    "keywords": [
-      "Dark matter halos",
-      "Cusp–core problem",
-      "Stellar kinematics",
-      "Galactic dynamics",
-      "Distribution functions",
-      "Statistical identifiability"
-    ],
-    "versions": [
-      {
-        "title": "How Well Can Stellar Kinematics Distinguish Dark Matter Cores from Cusps?",
-        "doi": "10.5281/zenodo.25332713",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25332713"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "stellar-cusp-resolution-source.zip",
-        "url": "https://zenodo.org/records/25332713/files/stellar-cusp-resolution-source.zip"
-      },
-      {
-        "name": "stellar-cusp-resolution-checks.zip",
-        "url": "https://zenodo.org/records/25332713/files/stellar-cusp-resolution-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 13,
     "html": true
   },
   {
@@ -7538,64 +7709,6 @@
     "html": true
   },
   {
-    "id": "25297946",
-    "date": "2026-12-16",
-    "original": "The Two Exceptions to the Godsil–McKay Conjecture on Latin Rectangles",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25297946",
-    "family": "10.5281/zenodo.25297945",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25297946",
-    "license": "cc-by-4.0",
-    "abstract": "Which Latin rectangles admit the largest number of choices for the next row? When the width is a multiple of the height, Godsil and McKay proposed a disjoint-block pattern. Two exceptions were known. We prove the corrected conjecture of McKay and Wanless. The exceptions are exactly the rectangles of dimensions 2 × 6 and 3 × 9. For both remaining block counts, three and four, we obtain explicit lower bounds on the loss in terms of the number of missing four-cycles in the forbidden board. The computer-assisted proof combines moment comparisons for path trees, signed integration of rook polynomials and rational certificates.",
-    "keywords": [
-      "Latin rectangles",
-      "permanents",
-      "matching polynomials",
-      "extremal combinatorics",
-      "computer-assisted proof"
-    ],
-    "versions": [
-      {
-        "title": "The Two Exceptions to the Godsil–McKay Conjecture on Latin Rectangles",
-        "doi": "10.5281/zenodo.25297946",
-        "date": "2026-12-16",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25297946"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "latin-rectangle-extensions-source.zip",
-        "url": "https://zenodo.org/records/25297946/files/latin-rectangle-extensions-source.zip"
-      },
-      {
-        "name": "latin-rectangle-extensions-checks.zip",
-        "url": "https://zenodo.org/records/25297946/files/latin-rectangle-extensions-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 13,
-    "html": true
-  },
-  {
     "id": "25297919",
     "date": "2026-12-16",
     "original": "The Birthday Paradox for Nonbacktracking Walks",
@@ -7821,61 +7934,6 @@
     ],
     "relations": [],
     "pages": 6,
-    "html": true
-  },
-  {
-    "id": "25275316",
-    "date": "2026-12-16",
-    "original": "How Much Independence Fools Multiple Halfspaces?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25275316",
-    "family": "10.5281/zenodo.25275315",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25275316",
-    "license": "cc-by-4.0",
-    "abstract": "We determine the amount of independence required to fool an arbitrary Boolean function of d halfspaces. If every set of at most k input rows has its product law, the worst total variation error in the joint signs is Θ(min{1, d/√k}). This holds for arbitrary vector-valued row contributions, including distributions with atoms or without a first moment, and retains equality as a separate outcome. For finite inputs we obtain matching bounds on the degree needed for pointwise upper and lower approximations with small mean gap. The matching example uses parallel cuts of a parity-conditioned bit sum. The upper bound retests only scores near their thresholds and compares all fixed retest schedules before summing over them. This yields the sharp Θ(d²/ε²) independence requirement for small error ε.",
-    "keywords": [
-      "bounded independence",
-      "halfspaces",
-      "pseudorandomness",
-      "total variation distance",
-      "threshold functions",
-      "sandwiching polynomials"
-    ],
-    "versions": [
-      {
-        "title": "How Much Independence Fools Multiple Halfspaces?",
-        "doi": "10.5281/zenodo.25275316",
-        "date": "2026-12-16",
-        "version": "1",
-        "url": "https://zenodo.org/records/25275316"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "bounded-independence-thresholds-source-and-checks.zip",
-        "url": "https://zenodo.org/records/25275316/files/bounded-independence-thresholds-source-and-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 9,
     "html": true
   },
   {

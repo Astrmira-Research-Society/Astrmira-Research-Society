@@ -21,24 +21,87 @@
     "source": "§A.2"
   },
   {
+    "id": "heterogeneous-roster",
+    "title": "A resolution law for surveys with unequal precisions",
+    "statement": "For the localized alternatives and regular exterior orbit populations in Part C, the information contributions of independent stars add. Each contribution depends on the velocity components, depth error and velocity noise for that star. Positions alone contribute zero at identical light.",
+    "page": 9,
+    "source": "Theorem 2 and §C.1"
+  },
+  {
+    "id": "velocity-components",
+    "title": "Which velocity components change the sample-size exponent",
+    "statement": "Without individual depths, the sample size for fixed nontrivial worst-case accuracy has order h^(−11/2) with exact line-of-sight velocities, h⁻⁵ with both proper motions, and h^(−9/2) with all three components. With exact depths, both proper motions already attain the full h⁻⁴ order.",
+    "page": 9,
+    "source": "§C.1 and Theorem 2"
+  },
+  {
+    "id": "precision-saturation",
+    "title": "How much depth error can the full rate tolerate?",
+    "statement": "With three velocity components, the h⁻⁴ sample-size order is retained exactly when effective depth width d is at most of order √h and velocity noise is at most of order (h²/d)^(1/3). With exact depths this permits velocity noise of order h^(1/3).",
+    "page": 9,
+    "source": "§C.1"
+  },
+  {
+    "id": "orbit-free-test",
+    "title": "A test that does not require fitting the orbit distribution",
+    "statement": "Spatially weighted pressure and cold-population statistics attain the upper bound without specifying the stellar orbit law. A single pair of equilibria gives the matching lower order across velocity precisions.",
+    "page": 11,
+    "source": "Parts D–E"
+  },
+  {
+    "id": "poisson-limit",
+    "title": "The exact success limit at saturation",
+    "statement": "For the explicit pair with nh⁴ tending to Λ > 0 and exact six-dimensional data, optimal equal-prior success tends to 1 − exp(−Λ/28)/2. A rare cold population yields a Poisson experiment, with an intermediate limit for the specified crossover error scales.",
+    "page": 17,
+    "source": "Part F"
+  },
+  {
+    "id": "selective-follow-up",
+    "title": "Which stars merit proper-motion follow-up?",
+    "statement": "For the constructed pair in an ideal central roster without individual depths, order h^(−5/2) pilot spectra are necessary. At that order, selecting slow line-of-sight stars requires only order h⁻² two-component proper motions. Both orders are sharp for this design.",
+    "page": 19,
+    "source": "Part G, §§G.1–G.2"
+  },
+  {
+    "id": "sculptor-ceiling",
+    "title": "A geometric ceiling using Sculptor sightlines",
+    "statement": "At h = 0.10 the two hypothetical profiles give an equal-prior accuracy ceiling of 50% on the 119 proper-motion positions and at most 50.1058% on the 1,760 line-of-sight slots over the two specified centers, even supplying exact depths and velocities. These bounds use the target geometry alone.",
+    "page": 21,
+    "source": "§G.3"
+  },
+  {
+    "id": "acceleration",
+    "title": "The depth advantage for sky-plane acceleration",
+    "statement": "For the explicit model pair and fixed positive Gaussian acceleration noise, one-star squared Hellinger distance has order h⁴/max(h,min(d,1)) for depth error d. Exact depths give a sample-size cost of order h⁻³, compared with h⁻⁴ without depth.",
+    "page": 22,
+    "source": "§H.1"
+  },
+  {
+    "id": "unsigned-depth",
+    "title": "Why Doppler and sky-plane acceleration differ",
+    "statement": "With missing or unsigned depth, reflection symmetry cancels the conditional mean Doppler acceleration. At strong noise its squared Hellinger information pays a fourth-power noise penalty, compared with a second-power penalty for the sky-plane channel.",
+    "page": 24,
+    "source": "§H.5"
+  },
+  {
     "id": "radial-bias-inside-a-flat-stellar-core",
     "title": "Radial bias inside a flat stellar core",
     "statement": "An explicit spherical model supports a flat stellar core with radial dispersion bias in a Navarro–Frenk–White dark cusp. The construction includes stellar self-gravity, a positive dark distribution function and an alternative finite-mass continuation beyond the stellar region.",
-    "page": 9,
-    "source": "§§C.2–C.3, pp. 9–10"
+    "page": 25,
+    "source": "§§I.1–I.3"
   },
   {
     "id": "central-equality-and-failure-away-from-the-center",
     "title": "Central equality and failure away from the center",
     "statement": "In the NFW example the central cusp-slope and anisotropy relation holds with equality. The stellar density slope is quadratic in radius near zero while twice the anisotropy grows linearly, violating the global inequality throughout a punctured central neighborhood.",
-    "page": 10,
-    "source": "§C.4"
+    "page": 27,
+    "source": "§I.4"
   },
   {
     "id": "plummer-light-with-isotropic-second-moments-in-a-cusp",
     "title": "Plummer light with isotropic second moments in a cusp",
     "statement": "A separate family has an exact Plummer tracer profile in a cusped Hernquist total potential. A correction vanishing to second order on the physical relation permits a positive distribution function while preserving density and second moments, including the isotropic case.",
-    "page": 10,
-    "source": "Part D, pp. 10–12"
+    "page": 27,
+    "source": "Part J"
   }
 ]

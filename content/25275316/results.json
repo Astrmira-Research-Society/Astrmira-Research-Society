@@ -7,6 +7,27 @@
     "source": "Theorem 1.1"
   },
   {
+    "id": "raw-access-and-adaptive-threshold-trees",
+    "title": "Sharp transcript error with feedback and interleaved row reads",
+    "statement": "Consider additive threshold tests on k-wise independent rows. If each run reads at most q < k raw rows and the product of 1 + batch width never exceeds B ≥ 2, the worst total variation error from the product-law transcript has order min{1, (B−1)/√(k−q)}. The tester may adapt widths, stopping and the times of raw reads.",
+    "page": 2,
+    "source": "Theorem 1.2"
+  },
+  {
+    "id": "allowing-a-third-branch-for-equality",
+    "title": "An equality branch does not increase the sharp order",
+    "statement": "For depth r with one threshold per round, separate negative, zero and positive answers still give worst-case error of order min{1, (2ʳ−1)/√(k−q)} with up to q < k raw reads. Binary answers suffice for the matching lower bound.",
+    "page": 2,
+    "source": "Theorem 1.2 and §8"
+  },
+  {
+    "id": "balanced-batches",
+    "title": "How to allocate a fixed number of tests",
+    "statement": "For M tests in r rounds with 1 ≤ r ≤ M, write M = ur + b with 0 ≤ b < r. The sharp order is obtained with B = (1+u)^(r−b)(2+u)^b. Splitting the tests as evenly as possible in advance attains it up to absolute constants.",
+    "page": 2,
+    "source": "Corollary 1.3"
+  },
+  {
     "id": "multiscale-transfer-without-independent-levels",
     "title": "Multiscale transfer without independent levels",
     "statement": "Under the transfer hypotheses the ternary sign laws differ by O(d/√K) in total variation. The argument permits dependent levels and dependence between the base and the refinement terms.",
@@ -24,7 +45,7 @@
     "id": "weighted-edge-sums-on-high-girth-graphs",
     "title": "Weighted edge sums on high-girth graphs",
     "statement": "Replacing independent edge signs by products of fair vertex signs changes the weighted sum’s distribution function by O(1/√g) on a graph of girth g, without any largest-weight bound. Forests give exact agreement.",
-    "page": 7,
+    "page": 8,
     "source": "§6"
   },
   {
@@ -35,17 +56,17 @@
     "source": "Corollary 7.1"
   },
   {
-    "id": "raw-access-and-adaptive-threshold-trees",
-    "title": "Raw access and adaptive threshold trees",
-    "statement": "Reading q < k distinct raw rows before choosing d tests leaves error of order min(1,d/√(k−q)). For depth-r binary threshold trees the worst transcript error instead has order min(1,2ʳ/√k).",
-    "page": 8,
-    "source": "Corollary 8.1"
+    "id": "ordered-bins",
+    "title": "One ordered score attains the feedback rate",
+    "statement": "Fixed batch widths mⱼ can separate a single integer score into a product of (1+mⱼ) consecutive bins. Applying this to a parity-conditioned sum after revealing q bits gives the lower bound even when every query is a cut of the same sum.",
+    "page": 9,
+    "source": "§8"
   },
   {
-    "id": "allowing-a-third-branch-for-equality",
-    "title": "Allowing a third branch for equality",
-    "statement": "For a depth-r threshold tree with separate negative, zero and positive branches, applying the joint bound to all nodes gives transcript error O(min(1, 3ʳ/√k)). The binary construction supplies a lower bound of order min(1, 2ʳ/√k), leaving the sharp ternary rate open.",
-    "page": 9,
-    "source": "Raw observations and adaptive questions"
+    "id": "shared-raw-observations",
+    "title": "Two simulations can share the same raw observations",
+    "statement": "Forcing an answer string lets two conditional simulations use one tape of exact row reads. Combining a boundary estimate uniform over stopping lines with a one-sided transcript comparison leaves k−q degrees of independence for testing the proposed answers.",
+    "page": 11,
+    "source": "§§9–12"
   }
 ]

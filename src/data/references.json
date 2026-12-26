@@ -35,27 +35,39 @@
   ],
   "25332713": [
     {
-      "page": 13,
+      "page": 30,
+      "text": "X. Cao and W. Xiao. How well can stellar kinematics distinguish dark matter cores from cusps? Version 1 (2026). doi:10.5281/zenodo.25332713."
+    },
+    {
+      "page": 30,
+      "text": "E. Vitral et al. HSTPROMO internal proper motion kinematics of dwarf spheroidal galaxies. II. Velocity anisotropy and dark matter cusp slope of Sculptor. Tables 3–4. doi:10.3847/1538-4357/ae1f8a."
+    },
+    {
+      "page": 30,
+      "text": "M. Buschmann et al. Phys. Rev. Lett. 127, 241104 (2021). doi:10.1103/PhysRevLett.127.241104."
+    },
+    {
+      "page": 30,
       "text": "M. A. Breddels and A. Helmi. An analytic distribution function for a massless cored stellar system in a cuspy dark matter halo. arXiv:1308.1690."
     },
     {
-      "page": 13,
+      "page": 30,
       "text": "J. Sánchez Almeida, A. R. Plastino and I. Trujillo. Can cuspy dark matter dominated halos hold cored stellar mass distributions? arXiv:2307.01256."
     },
     {
-      "page": 13,
+      "page": 30,
       "text": "J. Sánchez Almeida, A. R. Plastino and I. Trujillo. Application of the Eddington inversion method to constrain the dark matter halo of galaxies using only observed surface brightness profiles. arXiv:2407.16519."
     },
     {
-      "page": 13,
+      "page": 30,
       "text": "J. F. Navarro, C. S. Frenk and S. D. M. White. A universal density profile from hierarchical clustering. arXiv:astro-ph/9611107."
     },
     {
-      "page": 13,
+      "page": 30,
       "text": "J. H. An and N. W. Evans. A cusp slope–central anisotropy theorem. arXiv:astro-ph/0511686."
     },
     {
-      "page": 13,
+      "page": 30,
       "text": "L. Hernquist. An analytical model for spherical galaxies and bulges. Astrophys. J. 356 (1990), 359–364."
     }
   ],
@@ -83,39 +95,43 @@
   ],
   "25332637": [
     {
-      "page": 32,
+      "page": 56,
+      "text": "X. Cao and W. Xiao. Ground-state entanglement in high-field quantum Ising models. Version 2. doi:10.5281/zenodo.25397479."
+    },
+    {
+      "page": 56,
       "text": "X. Cao and W. Xiao. Ground-State Entanglement in High-Field Quantum Ising Models. Version 1. doi:10.5281/zenodo.25332637."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "Y. Chen and R. Eldan. Localization schemes: A framework for proving mixing bounds for Markov chains. arXiv:2203.04163."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "P. M. Schindler, T. Guaita, T. Shi, E. Demler and J. I. Cirac. A variational Ansatz for the ground state of the quantum Sherrington–Kirkpatrick model. Phys. Rev. Lett. 129 (2022), 220401. arXiv:2204.02923."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "C. Manai and S. Warzel. Correlation inequalities for transversal field models with application to quantum glasses. arXiv:2608.23177."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "T.-D. Vuong. A computational phase diagram for the transverse field Ising model. arXiv:2610.02079."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "L. Gross. Logarithmic Sobolev inequalities. Amer. J. Math. 97 (1975), 1061–1083."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "P. Diaconis and L. Saloff-Coste. Logarithmic Sobolev inequalities for finite Markov chains. Ann. Appl. Probab. 6 (1996), 695–750. doi:10.1214/aoap/1034968224."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "F. Krzakala, A. Rosso, G. Semerjian and F. Zamponi. On the path integral representation for quantum spin models and its application to the quantum cavity method and to Monte Carlo simulations. arXiv:0807.2553."
     },
     {
-      "page": 32,
+      "page": 56,
       "text": "L. Causer, K. Sfairopoulos, J. F. Mair and J. P. Garrahan. Rejection-free quantum Monte Carlo in continuous time from transition path sampling. arXiv:2305.08935."
     }
   ],
@@ -449,15 +465,23 @@
   ],
   "25297946": [
     {
-      "page": 13,
+      "page": 22,
+      "text": "X. Cao and W. Xiao. The two exceptions to the Godsil–McKay conjecture on Latin rectangles. Version 1 (2026). doi:10.5281/zenodo.25297946."
+    },
+    {
+      "page": 22,
+      "text": "M. Sheng. Maximum one-row extensions of Latin rectangles. The two-exception conjecture of McKay and Wanless. Hexagon 2612.04794v1 (2026)."
+    },
+    {
+      "page": 22,
       "text": "C. D. Godsil and B. D. McKay. Asymptotic enumeration of Latin rectangles. J. Combin. Theory Ser. B 48 (1990), 19–44."
     },
     {
-      "page": 13,
-      "text": "B. D. McKay and I. M. Wanless. Maximising the permanent of \\((0,1)\\)-matrices and the number of extensions of Latin rectangles. Electron. J. Combin. 5 (1998), R11."
+      "page": 22,
+      "text": "B. D. McKay and I. M. Wanless. Maximising the permanent of (0,1)-matrices and the number of extensions of Latin rectangles. Electron. J. Combin. 5 (1998), R11."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
     }
   ],
@@ -611,19 +635,27 @@
   ],
   "25275316": [
     {
-      "page": 9,
+      "page": 15,
+      "text": "X. Cao and W. Xiao. How much independence fools multiple halfspaces? Version 1 (2026). doi:10.5281/zenodo.25275316."
+    },
+    {
+      "page": 15,
+      "text": "R. Asagiri and B. Chen. The sharp exponent for fooling Gaussian polynomial thresholds. Hexagon 2612.05853v1 (2026)."
+    },
+    {
+      "page": 15,
       "text": "I. Diakonikolas, P. Gopalan, R. Jaiswal, R. Servedio and E. Viola. Bounded independence fools halfspaces. arXiv:0902.3757."
     },
     {
-      "page": 9,
+      "page": 15,
       "text": "P. Gopalan, R. O’Donnell, Y. Wu and D. Zuckerman. Fooling functions of halfspaces under product distributions. arXiv:1001.1593."
     },
     {
-      "page": 9,
+      "page": 15,
       "text": "P. Gopalan and A. Yehudayoff. Inequalities and tail bounds for elementary symmetric polynomial with applications. arXiv:1402.3543."
     },
     {
-      "page": 9,
+      "page": 15,
       "text": "A. R. Klivans, K. Stavropoulos and A. Vasilyan. Sandwiching polynomials for geometric concepts with low intrinsic dimension. arXiv:2602.24178."
     }
   ],
@@ -7571,35 +7603,39 @@
   ],
   "25665478": [
     {
-      "page": 31,
+      "page": 37,
       "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. Ann. of Math. 194 (2021), 163–235. arXiv:1912.07973."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
     },
     {
-      "page": 31,
+      "page": 37,
+      "text": "X. Cao and W. Xiao. The range of critical FK–Ising clusters in six dimensions. Version 1. doi:10.5281/zenodo.25665478."
+    },
+    {
+      "page": 37,
       "text": "X. Cao and W. Xiao. Critical FK–Ising in six dimensions. Arms, capacity and spanning clusters. Version 1.1. doi:10.5281/zenodo.25628828."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\phi^4 models’ two-point functions. arXiv:2404.05700."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "J.-F. Le Gall. Spatial Branching Processes, Random Snakes and Partial Differential Equations. Birkhäuser, 1999."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "R. Panis. The incipient infinite cluster of the FK–Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
     },
     {
-      "page": 31,
+      "page": 37,
       "text": "A. Zahid. Random currents and logarithmic critical behaviour of the four-dimensional Ising model. Hexagon 2612.02821v1."
     }
   ]

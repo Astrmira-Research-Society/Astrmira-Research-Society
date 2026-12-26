@@ -17,6 +17,7 @@ const {
   grid,
   band,
   box,
+  move,
   fade,
   trace,
 } = require('../collection.cjs');
@@ -41,34 +42,23 @@ module.exports = {
     );
   },
 
-  // Forbidden boards of the two exceptional sizes, 2 × 6 and 3 × 9.
-  // A legal extra row uses one free square in each row and column.
+  // Figure 1. The best 4 × 12 board and the two-entry switch to the runner-up.
   25297946() {
-    return each([2, 3], (k, i) => {
-      const n = 3 * k,
-        size = i ? 99 : 84,
-        x = i ? 122 : 17,
-        y = 75 - size / 2,
-        step = size / n;
-      const placement = (shift) =>
-        dots(
-          range(n, (j) => [x + (j + 0.5) * step, y + (((j + shift) % n) + 0.5) * step]),
-          i ? 2.9 : 3.5,
-          gold,
-        );
-      return (
-        grid(x, y, size, size, n) +
-        box(x, y, size, size, ink, 1, 0.7) +
-        many(3, (j) => {
-          const d = (j * size) / 3;
-          return (
-            band(x + d, y + d, size / 3, size / 3, ink, 0.19) +
-            box(x + d, y + d, size / 3, size / 3, ink, 1.15, 0.95)
-          );
-        }) +
-        fade(placement(k), [1, 1, 0, 0, 1], 6, 0, 1) +
-        fade(placement(2 * k), [0, 0, 1, 1, 0], 6, 0, 0)
-      );
+    return each([13, 131], (x, switched) => {
+      const cell = (i, j, c) => band(x + 8*i + 1, 28 + 8*j, 6, 6, c, c === gold ? 1 : 0.72);
+      const marks = many(48, k => {
+        const row = Math.floor(k/4);
+        const col = 4*Math.floor(row/4) + k%4;
+        return col === row && (row === 1 || row === 5) ? '' : cell(col, row, ink);
+      });
+      const pair = each([1,5], i => {
+        const entry = cell(i, i, gold);
+        if (!switched) return entry;
+        const dx = i === 1 ? 32 : -32;
+        return move(entry, [[dx,0],[dx,0],[0,0],[0,0],[dx,0],[dx,0]], 6, 'ease-in-out', 0,
+          'transform="translate(' + dx + ' 0)"');
+      });
+      return grid(x,27,96,96,12) + box(x,27,96,96,ink,1,0.75) + marks + pair;
     });
   },
 

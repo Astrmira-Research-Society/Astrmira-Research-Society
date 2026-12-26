@@ -1,37 +1,72 @@
 [
   {
     "id": "the-corrected-latin-rectangle-conjecture",
-    "title": "The corrected Latin rectangle conjecture",
-    "statement": "For height k and width mk with m,k ≥ 2, the disjoint-block forbidden board uniquely maximises next-row choices up to equivalence except at 2 × 6 and 3 × 9. The paper completes the McKay–Wanless correction by treating three and four blocks.",
+    "title": "The two exceptions to the block maximum",
+    "statement": "For height k and width mk with m,k ≥ 2 the disjoint-block forbidden board uniquely maximizes next-row choices up to independent permutations of rows and columns, except at 2 × 6 and 3 × 9. The exceptional maxima are 82 and 12,108, compared with 80 and 12,096 on the corresponding block boards.",
+    "page": 2,
+    "source": "Theorem 1 and the exception table"
+  },
+  {
+    "id": "single-interchange",
+    "title": "The unique runner-up",
+    "statement": "For m ≥ 4 and k ≥ 2, or m = 3 and k ≥ 4, the second highest extension count occurs on just one board up to equivalence. It is obtained by interchanging two forbidden positions between distinct blocks. Different Latin rectangles can realize that board.",
     "page": 1,
     "source": "Theorem 1"
+  },
+  {
+    "id": "gap-to-rest",
+    "title": "A uniform gap after the second board",
+    "statement": "Write G for the number of extensions lost in one interchange. Throughout the nonexceptional range of Theorem 1 every board outside the first two classes loses more than 1.01G. A cyclic interchange between three blocks loses exactly 3G/2.",
+    "page": 1,
+    "source": "Theorem 1"
+  },
+  {
+    "id": "third-value",
+    "title": "The third count at height four and width twelve",
+    "statement": "The three highest distinct counts are 4,783,104, 4,772,736 and 4,772,224. Two disjoint inflated six-cycles attain the third value, just 512 below the runner-up. Their loss of 85G/81 bounds the best possible universal separation from above.",
+    "page": 2,
+    "source": "Theorem 2 and Figure 1"
+  },
+  {
+    "id": "switch-cost",
+    "title": "The exact switch cost and a relative bound",
+    "statement": "A two-state transfer matrix computes the switch loss G. For m ≥ 3 and k ≥ 2 its ratio to the block count is at most 2(k−1)²/[k²m(m−2)((m−1)k−1)²]. The ratio vanishes precisely at the two exceptional sizes.",
+    "page": 3,
+    "source": "Part I, §1 and Theorem 1"
+  },
+  {
+    "id": "square-deficit",
+    "title": "The first two four-cycle counts",
+    "statement": "For k ≥ 3 the block board alone has zero four-cycle deficit. The first positive deficit is 2(k−1)² and occurs only on the single-switch board. This separates the same two classes before comparing their permanents.",
+    "page": 4,
+    "source": "Part I, §2"
   },
   {
     "id": "stability-from-missing-four-cycles",
     "title": "Stability from missing four-cycles",
     "statement": "For three blocks and height k ≥ 5, relative extension loss at most ε forces every nonblock board to have a four-cycle deficit below 2000 k²(k−1)² ε.",
-    "page": 1,
-    "source": "From a defect to an extension loss"
-  },
-  {
-    "id": "scaling-the-four-block-loss",
-    "title": "Scaling the four-block loss",
-    "statement": "For four blocks, k ≥ 2 and n = 4k, let V = n!(3/4)ⁿ. A board inequivalent to the block board loses more than both V/(5000k²) and ΔV/(20000k⁴) extensions, where Δ counts missing four-cycles relative to the block board.",
-    "page": 2,
-    "source": "Part I, Eq. (1)"
+    "page": 12,
+    "source": "Part II, equation (1)"
   },
   {
     "id": "a-minimum-defect-in-the-three-block-case",
     "title": "A minimum defect in the three-block case",
     "statement": "For k ≥ 5, every inequivalent board is missing at least 2(k−1)² four-cycles relative to the three-block board. Its relative extension loss exceeds 1/(1000k²), even at the smallest defect.",
-    "page": 7,
-    "source": "Part II, Eq. (1)"
+    "page": 12,
+    "source": "Part II, §1"
   },
   {
     "id": "closing-the-signed-three-block-comparison",
     "title": "Closing the signed three-block comparison",
     "statement": "The computer-assisted argument uses positive quadrature for heights 5–20, a signed integral estimate for 21–459 and a uniform comparison from 460 onwards. The certificate check covers closed intervals between evaluation points.",
-    "page": 11,
-    "source": "Part II, §§4–6"
+    "page": 15,
+    "source": "Part II, §§4–7"
+  },
+  {
+    "id": "scaling-the-four-block-loss",
+    "title": "Scaling the four-block loss",
+    "statement": "For four blocks, k ≥ 2 and n = 4k, let V = n!(3/4)ⁿ. A board inequivalent to the block board loses more than both V/(5000k²) and ΔV/(20000k⁴) extensions, where Δ counts missing four-cycles relative to the block board.",
+    "page": 18,
+    "source": "Part III and §5"
   }
 ]

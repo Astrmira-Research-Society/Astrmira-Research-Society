@@ -1,90 +1,153 @@
 [
   {
+    "id": "balanced-cuts",
+    "title": "Extensive entanglement across all balanced cuts",
+    "statement": "In the Gaussian quantum Sherrington–Kirkpatrick model at every fixed positive coupling and fixed uniform longitudinal field, with high probability every cut whose smaller side has at least εn spins has min-entropy at least c(ε)n. The bound holds simultaneously after observing the disorder.",
+    "page": 1,
+    "source": "Theorem 1",
+    "group": "Subsystem choice"
+  },
+  {
+    "id": "typical-cuts",
+    "title": "The volume law persists for typical growing subsystems",
+    "statement": "For a fixed labeled set or a uniformly sampled set independent of the couplings, the min-entropy is at least a constant times the smaller size m with high probability as m grows, even if m/n tends to zero. The lower bound extends to all positive entropy orders and Z-basis mutual information.",
+    "page": 1,
+    "source": "Theorem 1 and §2"
+  },
+  {
+    "id": "field-dichotomy",
+    "title": "What changes when the subsystem can depend on the disorder",
+    "statement": "At zero longitudinal field every nontrivial cut simultaneously has min-entropy bounded away from zero with high probability. At any fixed nonzero uniform field and any prescribed m = o(n), one can select m spins whose von Neumann entropy per spin tends to zero.",
+    "page": 1,
+    "source": "Theorem 2"
+  },
+  {
+    "id": "ground-overlap",
+    "title": "An extensive interaction change forces exponentially small overlap",
+    "statement": "For two Ising Hamiltonians with common uniformly positive bounded transverse strengths, bounded longitudinal fields and bounded interaction operator norms, squared Hilbert–Schmidt separation at least aN between their interaction matrices forces ground-vector overlap at most exp(−cN). The bound is independent of the many-body spectral gap.",
+    "page": 3,
+    "source": "§1, fidelity theorem"
+  },
+  {
+    "id": "purity-transfer",
+    "title": "Transferring a purity estimate to small random cuts",
+    "statement": "For any pure spin state, exponentially small purity on all cuts with sizes from n/4 to n/2 implies expected purity at most C√m exp(−cm) for a uniformly sampled m-set, m ≤ n/2. The probability of min-entropy below a sufficiently small linear threshold decays exponentially in m.",
+    "page": 6,
+    "source": "§2"
+  },
+  {
+    "id": "vanishing-field",
+    "title": "Weak subsystems as the longitudinal field vanishes",
+    "statement": "The selection construction still gives vanishing entropy per spin for deterministic fields hₙ tending to zero when hₙ² log(|hₙ|n/mₙ) tends to infinity. For one spin, |hₙ|√log n tending to infinity suffices.",
+    "page": 14,
+    "source": "§4.4"
+  },
+  {
+    "id": "least-spin",
+    "title": "The least entangled spin has a logarithmic scale",
+    "statement": "For fixed nonzero uniform field and 0 < k ≤ 1/2 + η in the stated high-transverse-field regime, the minimum one-spin min-entropy has order (log n)⁻² with high probability. The minimum von Neumann entropy has order log log n/(log n)².",
+    "page": 2,
+    "source": "Theorem 3",
+    "group": "Weakest cuts"
+  },
+  {
+    "id": "selected-cuts",
+    "title": "Sharp bounds for small selected sets",
+    "statement": "Write L = 1 + log(n/m). In the regime of Theorem 3 every cut of prescribed smaller size m = o(n) has min-entropy and Z-basis mutual information at least cm/L² with high probability. For m ≤ c₀L² the minimum Rényi entropy at each fixed order above one has order m/L².",
+    "page": 2,
+    "source": "Theorem 3 and §7"
+  },
+  {
+    "id": "local-rotation",
+    "title": "Why the local field enters to the fourth power",
+    "statement": "Under the stated high-field margins, the smaller one-spin eigenvalue is comparable to (1+|u|)⁻⁴ for mean local field u. At large |u| its leading term is the actual bath-field variance divided by 4(1+u²)².",
+    "page": 15,
+    "source": "§5.1, equation (5.2)"
+  },
+  {
     "id": "a-squared-coupling-law-for-every-cut",
     "title": "A squared-coupling law for every cut",
     "statement": "At zero longitudinal field, with transverse fields bounded above and away from zero and a positive semidefinite diagonal completion strictly below the field matrix by a fixed relative margin, each fixed Rényi entropy of order above one, including infinity, is comparable to the sum F of squared couplings across the cut. The constants work simultaneously for all cuts and allow mixed interaction signs.",
-    "page": 1,
-    "source": "Theorem 1",
-    "group": "Entanglement across cuts"
+    "page": 25,
+    "source": "Theorem 4 and Part C",
+    "group": "High-field cuts"
   },
   {
     "id": "a-volume-law-for-data-dependent-cuts",
     "title": "A volume law for data-dependent cuts",
     "statement": "With unit transverse fields, zero longitudinal fields and independent Gaussian couplings of variance k²/n, the Rényi entropy at every fixed order p > 1, including infinity, is of order k²|A||Aᶜ|/n. One high-probability event covers every cut and all 0 < k ≤ 1/2 + η for some absolute η > 0. At fixed k this gives a volume law for balanced cuts chosen after seeing the couplings.",
-    "page": 2,
-    "source": "Theorem 2"
+    "page": 25,
+    "source": "Theorem 5 and Part G"
+  },
+  {
+    "id": "longitudinal-fields-under-a-magnetization-constraint",
+    "title": "Longitudinal fields under a magnetization constraint",
+    "statement": "The cut comparison extends to arbitrary longitudinal fields when every one-site ground-state magnetization stays uniformly away from saturation. The interpolation varies compensating fields to hold those magnetizations fixed.",
+    "page": 37,
+    "source": "Theorem 4 and Part D"
+  },
+  {
+    "id": "sharp-logarithmic-envelopes-for-von-neumann-entropy",
+    "title": "Sharp logarithmic envelopes for von Neumann entropy",
+    "statement": "For F > 0 and smaller side size s under the cut-law assumptions, the entropy lies between constant multiples of F log(e+1/F) and F log(e+s/F). Concentrating or spreading the interaction over independent dimers realizes both orders.",
+    "page": 40,
+    "source": "Part F, equation (1) and §F.3"
+  },
+  {
+    "id": "a-deterministic-cut-criterion-using-principal-submatrices",
+    "title": "A deterministic cut criterion using principal submatrices",
+    "statement": "At unit transverse field and zero longitudinal field, Proposition 6 controls the order-two entropy on every cut by the squared coupling sum. It uses a bounded operator norm, a strict bound on the norm of the entrywise square, a positive restricted row-mass margin R(K), and sufficiently small entries and spectral excess.",
+    "page": 42,
+    "source": "Proposition 6"
+  },
+  {
+    "id": "one-margin-for-every-cut-interpolation",
+    "title": "One margin for every cut interpolation",
+    "statement": "Starting from R(K) ≥ r with 0 < r ≤ 1/2, interpolating across a cut and scaling the interaction preserve a lower bound of 3r/4 with the scaled shift. Passing to the actual shift costs at most the original spectral excess, uniformly in the cut.",
+    "page": 42,
+    "source": "§G.2, equation (2)"
+  },
+  {
+    "id": "a-field-uniform-rate-for-whole-site-resampling",
+    "title": "A field-uniform rate for whole-site resampling",
+    "statement": "Under the norm and squared-entry bounds in Part G, the fine open-mesh generator that refreshes each site at rate one has Poincaré rate at least cR(J) − d(J) − max |Jᵢⱼ|. Here d(J) denotes the excess of the top eigenvalue of J above one, clipped at zero. The estimate is uniform over all real layer fields.",
+    "page": 42,
+    "source": "§G.1 and §K.5"
   },
   {
     "id": "a-log-sobolev-bound-for-the-ground-state-transform",
     "title": "A log-Sobolev bound for the ground-state transform",
     "statement": "For relative completion norm a below one, the paper bounds the log-Sobolev constant by C(a) divided by the smallest transverse field, independently of the longitudinal fields. For a ≤ 2/5 the certificate gives C(a) = 1 + a/(2(1−a)).",
-    "page": 3,
-    "source": "§A.1, Eq. (1)",
+    "page": 27,
+    "source": "§A.1, equation (1)",
     "group": "Entropy and sampling"
   },
   {
     "id": "entropy-contraction-by-updating-a-whole-worldline",
     "title": "Entropy contraction by updating a whole worldline",
     "statement": "Under the finite-temperature completion condition aβ < 1, entropy tensorizes over site paths with factor 1/(1−aβ). Resampling one uniformly chosen loop contracts relative entropy by a factor at most 1−(1−aβ)/n.",
-    "page": 6,
+    "page": 30,
     "source": "§B.1"
   },
   {
     "id": "continuous-and-discrete-worldline-samplers",
     "title": "Continuous and discrete worldline samplers",
     "statement": "A two-state bridge recursion updates one loop between events on other sites without a prescribed time grid. A separate mesh error bound yields a finite-grid algorithm with explicit dependence on inverse temperature, the completion margin and target accuracy.",
-    "page": 8,
-    "source": "§§B.3–B.4, pp. 8–9"
-  },
-  {
-    "id": "longitudinal-fields-under-a-magnetization-constraint",
-    "title": "Longitudinal fields under a magnetization constraint",
-    "statement": "The cut comparison extends to arbitrary longitudinal fields when every one-site ground-state magnetization stays uniformly away from saturation. The interpolation varies compensating fields to hold those magnetizations fixed.",
-    "page": 14,
-    "source": "Part D",
-    "group": "Fields and entropy bounds"
+    "page": 32,
+    "source": "§§B.3–B.4"
   },
   {
     "id": "uniform-control-of-the-imaginary-time-kernel",
     "title": "Uniform control of the imaginary-time kernel",
     "statement": "For a certified log-Sobolev constant L and D the log reciprocal of the smallest ground-state probability, the ground-normalized kernel differs from one entrywise by at most exp(2D exp(−2β/L))−1.",
-    "page": 16,
-    "source": "Part E"
-  },
-  {
-    "id": "sharp-logarithmic-envelopes-for-von-neumann-entropy",
-    "title": "Sharp logarithmic envelopes for von Neumann entropy",
-    "statement": "For F > 0 and smaller side size s under the cut-law assumptions, the entropy lies between constant multiples of F log(e+1/F) and F log(e+s/F). Concentrating or spreading the interaction over independent dimers realizes both orders.",
-    "page": 17,
-    "source": "Part F, Eq. (1) and §F.3, pp. 17–18"
-  },
-  {
-    "id": "a-deterministic-cut-criterion-using-principal-submatrices",
-    "title": "A deterministic cut criterion using principal submatrices",
-    "statement": "At unit transverse field and zero longitudinal field, Proposition 3 controls the order-two entropy on every cut by the squared coupling sum. It uses a bounded operator norm, a strict bound on the norm of the entrywise square, a positive restricted row-mass margin R(K), and sufficiently small entries and spectral excess.",
-    "page": 18,
-    "source": "Proposition 3",
-    "group": "Signed interactions"
-  },
-  {
-    "id": "one-margin-for-every-cut-interpolation",
-    "title": "One margin for every cut interpolation",
-    "statement": "Starting from R(K) ≥ r with 0 < r ≤ 1/2, interpolating across a cut and scaling the interaction preserve a lower bound of 3r/4 with the scaled shift. Passing to the actual shift costs at most the original spectral excess, uniformly in the cut.",
-    "page": 19,
-    "source": "§G.2, Eq. (2)"
-  },
-  {
-    "id": "a-field-uniform-rate-for-whole-site-resampling",
-    "title": "A field-uniform rate for whole-site resampling",
-    "statement": "Under the norm and squared-entry bounds in Part G, the fine open-mesh generator that refreshes each site at rate one has Poincaré rate at least cR(J) − d(J) − max |Jᵢⱼ|. Here d(J) denotes the excess of the top eigenvalue of J above one, clipped at zero. The estimate is uniform over all real layer fields.",
-    "page": 31,
-    "source": "§G.1, Eq. (1) and §K.5"
+    "page": 40,
+    "source": "Part E, equation (1)"
   },
   {
     "id": "schmidt-rank-at-prescribed-fidelity",
     "title": "Schmidt rank at prescribed fidelity",
     "statement": "Across each cut in the high-field regime, a vector with squared ground-state overlap at least 1−η needs Schmidt rank at least (1−η)² exp(cF). This lower bound coexists with classical sampling of measurement probabilities in the Z basis.",
-    "page": 32,
+    "page": 55,
     "source": "Entanglement and sampling"
   }
 ]

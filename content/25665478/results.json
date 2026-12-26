@@ -1,5 +1,34 @@
 [
   {
+    "id": "crossing-count",
+    "title": "A conformal limit for the number of distinct crossing clusters",
+    "statement": "Fix two Euclidean balls of radii r and s at center distance D > r+s. Dilate both balls and their separation by n and count each critical FK–Ising cluster meeting both once. The count divided by log n converges in every finite Lᵖ, p ≥ 1, to a positive finite function of (D²−r²−s²)/(2rs) alone.",
+    "page": 3,
+    "source": "Theorem 5",
+    "group": "All crossings"
+  },
+  {
+    "id": "mobius-intensity",
+    "title": "A Möbius-invariant intensity without a distinguished root",
+    "statement": "Integrating the rooted excursion law over the root and dividing by total occupation mass gives an unrooted intensity with normalization 1/(32π³). Under a Möbius map of local length scale λ it is invariant when the occupation measure is weighted by λ⁴ and pushed forward.",
+    "page": 4,
+    "source": "Theorem 5 and §4.2"
+  },
+  {
+    "id": "equal-crossings",
+    "title": "Different pairs of balls with the same limiting count",
+    "statement": "Two unit balls at center distance 3 and balls of radii 1 and 2 at center distance √19 both have inversive distance 7/2. Their limiting crossing counts per log n agree, even if either or both targets include their boundaries.",
+    "page": 4,
+    "source": "Figure 2 and Theorem 5"
+  },
+  {
+    "id": "distant-targets",
+    "title": "The leading constant for distant balls",
+    "statement": "At fixed radii and increasing separation D, the limiting count per log n is asymptotic to 288r²s²/D⁴. The proof separates a Green kernel between two regions with bounded absorption and then removes the absorption cutoffs uniformly.",
+    "page": 13,
+    "source": "Theorem 5 and §4.4"
+  },
+  {
     "id": "tangent-ball",
     "title": "A one-in-nine chance of hitting an equal tangent ball",
     "statement": "Condition the origin cluster in critical nearest-neighbor FK–Ising on the six-dimensional lattice to exit a Euclidean ball of radius n. Its probability of hitting the externally tangent open ball of radius sn in a fixed direction tends to s²/(1+2s)² for fixed s > 0. Equal radii give 1/9.",
@@ -18,7 +47,7 @@
     "id": "inversion",
     "title": "Inversion of the continuum occupation law",
     "statement": "In dimension six, spatial inversion with a weight of inverse eighth power on the occupation measure transforms the excursion intensity with a root factor of inverse fourth power. The same radial solution gives the external ball and half-space hitting laws.",
-    "page": 5,
+    "page": 6,
     "source": "§2"
   },
   {
@@ -62,29 +91,43 @@
     "id": "cluster-covariance",
     "title": "A covariance bound for two cluster observations",
     "statement": "For increasing functions taking values in [0,1] of the two respective cluster vertex sets, the covariance lies between zero and the two-point connection probability. This controls fluctuations of the population statistic using a single-root limit.",
-    "page": 6,
-    "source": "Lemma 5"
+    "page": 7,
+    "source": "Lemma 6"
+  },
+  {
+    "id": "rerooting",
+    "title": "Symmetry between the root and a marked occupation point",
+    "statement": "Under the excursion intensity integrated over roots, marking a point by occupation mass gives a measure symmetric in that point and the root. This identifies counting by centroid and reweighting a marked cluster as descriptions of the same unrooted measure.",
+    "page": 9,
+    "source": "Lemma 7"
+  },
+  {
+    "id": "small-mass-crossings",
+    "title": "Removing the local mass thresholds",
+    "statement": "For targets enlarged by a small fixed distance δ, crossings with at most v times the mass scale in either enlarged window contribute at most C exp(−c(δ⁴/v)^(1/3)) to the limiting upper mean per log n. This controls the crossings missed by a positive mass cutoff.",
+    "page": 11,
+    "source": "§4.3, equation (4.6)"
   },
   {
     "id": "negative-root",
     "title": "A bounded transform from the less likely spin",
     "statement": "At positive field, selecting the negative root color turns the magnetization into an expectation of one minus an exponential. Both the weighted cluster mass and the loss of log partition function on deletion enter with a nonpositive sign, keeping the test bounded.",
-    "page": 8,
-    "source": "§4, equation (4.1)",
+    "page": 14,
+    "source": "§5, equation (5.1)",
     "group": "Magnetic test"
   },
   {
     "id": "support-identification",
     "title": "Recovering the excursion law and its support",
     "statement": "Inverting the transform near a strictly positive profile identifies the weighted measure law. A spatial mass estimate rules out macroscopic branches that would leave no mass in the limiting measure.",
-    "page": 10,
-    "source": "§5"
+    "page": 16,
+    "source": "§6"
   },
   {
     "id": "current-decoupling",
     "title": "Quantitative separation of inner and outer currents",
     "statement": "For critical current sources at the origin and at distance at least N, the inner law at scale n approaches the law with the second source at infinity. Both this total variation error and the error of replacing the joint inner and outer law by its product are O(1/√log(N/n)) for N/n ≥ 10.",
-    "page": 23,
-    "source": "Appendix A, Lemma 10"
+    "page": 28,
+    "source": "Appendix A, Lemma 12"
   }
 ]
