@@ -30,7 +30,9 @@
     "activities": "Aktivitäten",
     "vision": "Ausblick",
     "next": "Mitwirken",
-    "title": "Gemeinnützige Forschungsgemeinschaft für unabhängige Forschende und Hochschulangehörige"
+    "title": "Gemeinnützige Forschungsgemeinschaft für unabhängige Forschende und Hochschulangehörige",
+    "independence": "Unabhängigkeit und Unterstützung",
+    "techLink": "Über Astrmira Tech"
   },
   "join": {
     "heading": "Mitmachen",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Die Situation unabhängig Forschender liegt uns besonders am Herzen. Alle sollen die Möglichkeit haben, sich mit anderen auszutauschen und gemeinsam zu forschen, auch ohne institutionelle Anbindung.",
     "activities": "Im Mittelpunkt stehen derzeit der fachliche Austausch und die gegenseitige Unterstützung. Mitglieder diskutieren ihre Fragen, lesen Entwürfe und teilen Erfahrungen. Aus gemeinsamen Interessen können Forschungsprojekte entstehen.",
-    "vision": "Wir möchten zu einer international anerkannten wissenschaftlichen Gesellschaft mit eigener Forschung heranwachsen. Wir wollen Tagungen veranstalten, Fachzeitschriften herausgeben und später auch Forschungsvorhaben finanziell fördern."
+    "vision": "Wir möchten zu einer international anerkannten wissenschaftlichen Gesellschaft mit eigener Forschung heranwachsen. Wir wollen Tagungen veranstalten, Fachzeitschriften herausgeben und später auch Forschungsvorhaben finanziell fördern.",
+    "independence": [
+      "Die Astrmira Research Society ist von Astrmira Tech unabhängig. Sie entscheidet selbst über ihre Ausrichtung, Mitgliedschaften, Personalfragen und Forschungsvorhaben. Ihre Mitglieder wählen ihre Forschungsthemen und Kooperationspartner frei.",
+      "Astrmira Tech unterstützt den laufenden Betrieb der Gesellschaft und die Forschung ihrer Mitglieder. Eine Mitwirkung in beiden Organisationen ist möglich. Gemeinsame Forschungsprojekte beruhen auf freiwilliger Zusammenarbeit.",
+      "Astrmira Tech hat in der Gesellschaft keinerlei Leitungs-, Entscheidungs- oder Vetorechte."
+    ]
   },
   "letter": {
     "invitation": "Astrmira lädt unabhängige Forschende und Angehörige von Hochschulen und Forschungsinstituten aller Fachgebiete ein, Entwürfe zu besprechen und gemeinsam zu forschen.",

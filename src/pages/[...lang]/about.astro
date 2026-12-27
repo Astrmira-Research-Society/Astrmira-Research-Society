@@ -1,6 +1,6 @@
 ---
 import { fieldLabel, fields } from '../../data/research';
-import { github } from '../../data/identity';
+import { github, techAbout } from '../../data/identity';
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
 import Link from '../../components/Link.astro';
@@ -9,7 +9,7 @@ export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
 const t = text(lang);
-const chapters = ['purpose','activities','vision'] as const;
+const chapters = ['purpose','activities','independence','vision'] as const;
 ---
 <Site lang={lang} section="about" title={t.about.title} description={t.text.intro}>
   <div class="inside wrap about">
@@ -19,7 +19,13 @@ const chapters = ['purpose','activities','vision'] as const;
       <button type="button" aria-label={t.about.trace}></button>
     </div>
     {chapters.map(key=>
-      <section class="split chapter"><h2>{t.about[key]}</h2><p>{t.chapters[key]}</p></section>
+      <section id={key} class="split chapter" aria-labelledby={key+'-title'}>
+        <h2 id={key+'-title'}>{t.about[key]}</h2>
+        <div class="chapter-copy">
+          {[t.chapters[key]].flat().map(paragraph => <p>{paragraph}</p>)}
+          {key==='independence' && <Link type="out" href={techAbout(lang)}>{t.about.techLink}</Link>}
+        </div>
+      </section>
     )}
     <section class="split chapter">
       <h2><a href={url(lang,'research')}>{t.home.library}</a></h2>
@@ -44,6 +50,9 @@ const chapters = ['purpose','activities','vision'] as const;
 </script>
 
 <style>
+  .chapter { scroll-margin-block-start: var(--bar); }
+  .chapter-copy { min-width: 0; }
+  .chapter-copy p + p, .chapter-copy :global(.out) { margin-block-start: 1.1rem; }
   .subject-links {
     display: flex; flex-wrap: wrap; gap: .6em 1.6em; margin-top: 1.25rem;
     font: 500 .96rem/1.65 var(--sans); color: var(--blue);

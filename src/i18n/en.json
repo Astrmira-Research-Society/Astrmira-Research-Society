@@ -30,7 +30,9 @@
     "activities": "Our activities",
     "vision": "Looking ahead",
     "next": "Get involved",
-    "title": "A nonprofit community for independent and university researchers"
+    "title": "A nonprofit community for independent and university researchers",
+    "independence": "Independence and support",
+    "techLink": "About Astrmira Tech"
   },
   "join": {
     "heading": "Join the Society",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "We take a particular interest in the scholarly lives of independent researchers. Everyone should have the opportunity to exchange ideas and pursue research with peers who share their interests, whether or not they are affiliated with a university or research institute.",
     "activities": "At present, the society focuses on scholarly exchange and mutual support among members. Members discuss their research, exchange drafts and share what they have learned. They may also collaborate on questions of common interest.",
-    "vision": "We hope Astrmira will grow into an international scholarly society respected for the quality of its work and able to conduct research of its own. We aspire to host academic conferences, publish scholarly journals and, when resources permit, offer research grants."
+    "vision": "We hope Astrmira will grow into an international scholarly society respected for the quality of its work and able to conduct research of its own. We aspire to host academic conferences, publish scholarly journals and, when resources permit, offer research grants.",
+    "independence": [
+      "Astrmira Research Society is independent of Astrmira Tech. We set our own direction, decide who joins and who takes on responsibilities, and organise our research. Members are free to choose their questions and collaborators.",
+      "Astrmira Tech supports the Society’s day-to-day operations and the research of its members. People can belong to both organisations and may choose to work together on a project.",
+      "Astrmira Tech has no authority to manage the Society, make decisions on its behalf or veto its decisions."
+    ]
   },
   "letter": {
     "invitation": "Independent researchers and colleagues at universities and research institutes are welcome to join Astrmira Research Society, exchange drafts and work together.",

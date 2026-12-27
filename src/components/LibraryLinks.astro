@@ -11,6 +11,8 @@ const t = text(lang);
 const to = (path: string) => url(lang, path);
 const links = [
   { label: t.nav.about, href: to('about'), terms: [societyRef.name, '星芒', t.about.title, t.text.intro, t.chapters.activities, 'about'] },
+  { label: t.about.independence, href: to('about')+'#independence',
+    terms: ['Astrmira Tech', '星芒科技', ...t.chapters.independence] },
   { label: t.nav.join, href: to('join'), terms: [societyRef.name, t.join.title, t.letter.invitation, t.letter.body, ...membership(lang).flatMap(q=>[q.question,q.answer]), contact, 'join membership contact email'] },
   { label: t.nav.members, href: to('members'), terms: [societyRef.name, t.members.independent, t.home.directory, 'members researchers'] },
   { label: ui[lang].map, href: to('research/topics'), terms: [ui[lang].topics, 'research map'] },

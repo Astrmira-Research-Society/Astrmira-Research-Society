@@ -30,7 +30,9 @@
     "activities": "Etkinlikler",
     "vision": "Gelecek planları",
     "next": "Katılım",
-    "title": "Bağımsız araştırmacılar ve akademisyenler için kâr amacı gütmeyen bilim topluluğu"
+    "title": "Bağımsız araştırmacılar ve akademisyenler için kâr amacı gütmeyen bilim topluluğu",
+    "independence": "Bağımsızlık ve destek",
+    "techLink": "Astrmira Tech hakkında"
   },
   "join": {
     "heading": "Bize katılın",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Bağımsız araştırmacıların akademik yaşamına özellikle önem veriyoruz. Bir kuruma bağlı olsun ya da olmasın herkesin meslektaşlarıyla tartışma ve ortak araştırma yapma fırsatı olmalı.",
     "activities": "Şu anda üyeler arası bilimsel paylaşım ve dayanışmaya odaklanıyoruz. Sorularımızı tartışıyor, taslakları ve deneyimlerimizi paylaşıyoruz. Ortak bir soru yeni bir çalışmaya dönüşebiliyor.",
-    "vision": "Kendi araştırmalarının niteliğiyle saygınlık kazanan uluslararası bir bilim topluluğu olmayı amaçlıyoruz. Konferanslar düzenlemek, akademik dergiler yayımlamak ve imkânlarımız elverdiğinde araştırma desteği vermek istiyoruz."
+    "vision": "Kendi araştırmalarının niteliğiyle saygınlık kazanan uluslararası bir bilim topluluğu olmayı amaçlıyoruz. Konferanslar düzenlemek, akademik dergiler yayımlamak ve imkânlarımız elverdiğinde araştırma desteği vermek istiyoruz.",
+    "independence": [
+      "Astrmira Research Society, Astrmira Tech’ten bağımsızdır. Topluluk kendi gelişim yönünü belirler, üyelik, atamalar ve araştırma faaliyetleri hakkında kararlarını kendisi alır. Üyeler araştırma konularını ve birlikte çalışacakları kişileri özgürce seçer.",
+      "Astrmira Tech topluluğun günlük işleyişini ve üyelerinin araştırmalarını destekler. Her iki kuruluşta da yer almak mümkündür. İki taraftan araştırmacılar kendi istekleriyle ortak çalışmalar yapabilir.",
+      "Astrmira Tech’in topluluğu yönetme, onun adına karar alma veya kararlarını veto etme yetkisi yoktur."
+    ]
   },
   "letter": {
     "invitation": "Astrmira, her alandan bağımsız araştırmacıları ve üniversite ya da araştırma enstitülerinde çalışan meslektaşlarını taslak paylaşmaya ve ortak araştırmalar yürütmeye davet ediyor.",

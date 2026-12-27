@@ -1,6 +1,6 @@
 ---
 import { type Language, type Section, languages, locales, text, society, societyName, url, contact } from '../data/site';
-import { organization, societyRef, website, siteId } from '../data/identity';
+import { organization, societyRef, techRef, website, siteId } from '../data/identity';
 import Locale from '../components/Locale.astro';
 import { canonicalPath } from '../data/indexing';
 import LanguageMenu from '../components/LanguageMenu.astro';
@@ -38,6 +38,15 @@ const page = {
   '@type': section === 'about' ? 'AboutPage' : section === 'join' ? 'ContactPage' : 'WebPage',
   name: fullTitle, url: canonical, description, inLanguage: locales[lang].tag,
   isPartOf: { '@id': siteId }, about: societyRef,
+  ...(section === 'about' && {
+    mainEntity: { '@id': societyRef['@id'] },
+    mentions: { '@id': techRef['@id'] },
+    hasPart: {
+      '@type': 'WebPageElement', '@id': canonical + '#independence',
+      name: text(lang).about.independence, inLanguage: locales[lang].tag,
+      text: text(lang).chapters.independence.join(' '), about: societyRef,
+    },
+  }),
 };
 const ld = schema || (missing ? null : {
   '@context': 'https://schema.org',

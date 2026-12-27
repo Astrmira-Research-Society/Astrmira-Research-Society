@@ -1,5 +1,5 @@
 import { authorIndex, collections, concepts } from '../data/discovery';
-import { github } from '../data/identity';
+import { github, techAbout } from '../data/identity';
 import { text } from '../data/site';
 import { questionIndex, questionsOf } from '../data/questions';
 import { normal } from '../scripts/query';
@@ -167,7 +167,11 @@ export const GET: APIRoute = async ({ params }) => {
         '',
         text('en').text.intro,
         '',
+        ...text('en').chapters.independence,
+        '',
         '- [About the Society](' + origin + '/en/about/)',
+        '- [Independence and support](' + origin + '/en/about/#independence)',
+        '- [About Astrmira Tech](' + techAbout('en') + ')',
         '- [Public member directory](' + origin + '/en/members/)',
         '- [Membership and contact](' + origin + '/en/join/)',
         '- [GitHub](' + github + ')',

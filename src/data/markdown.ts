@@ -12,7 +12,7 @@ import { members } from './members';
 import { categories, featuredBooks, homeSelection, papers, sharedByline, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
-import { github } from './identity';
+import { github, techAbout } from './identity';
 import { questionGroups, questionDescription } from './questions';
 import { commonTerms, subjectList, fieldList, localizedTerms } from './discovery';
 import { resultIndex, resultMarkdown } from './results';
@@ -147,9 +147,10 @@ export function markdownViews() {
       doc(
         '# ' + t.nav.about,
         t.text.intro,
-        ...(['purpose', 'activities', 'vision'] as const).flatMap((key) => [
+        ...(['purpose', 'activities', 'independence', 'vision'] as const).flatMap((key) => [
           '## ' + t.about[key],
-          t.chapters[key],
+          ...[t.chapters[key]].flat(),
+          key === 'independence' ? link(t.about.techLink, techAbout(lang)) : undefined,
         ]),
         '## ' + link(t.home.library, address('research')),
         t.library.description,

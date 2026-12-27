@@ -643,7 +643,7 @@ html:not(:lang(zh)) .invitation p {
 }
 
 .page-title p,
-.chapter > p,
+.chapter p,
 .letter > p,
 .prose > p:not(.authors) {
   font-size: clamp(16px, 1.16vw, 20px);
@@ -658,7 +658,7 @@ html:not(:lang(zh)) .invitation p {
   max-width: 31em;
   text-wrap: balance;
 }
-html:not(:lang(zh)) :is(.page-title p, .chapter > p, .letter > p, .prose > p:not(.authors)) {
+html:not(:lang(zh)) :is(.page-title p, .chapter p, .letter > p, .prose > p:not(.authors)) {
   letter-spacing: 0;
   line-height: 1.75;
 }
@@ -789,7 +789,7 @@ html:not(:lang(zh)) .page-title p {
 .about .next {
   margin-top: 0;
 }
-html:lang(zh) .about .chapter > p {
+html:lang(zh) .about .chapter p {
   text-wrap: balance;
 }
 /* Colophon */
@@ -1345,7 +1345,7 @@ html:lang(zh) .about .chapter > p {
   color: #c6d2df;
 }
 [data-theme='dark']
-  :is(.welcome, .page-title p, .chapter > p, .letter > p, .prose > p:not(.authors)) {
+  :is(.welcome, .page-title p, .chapter p, .letter > p, .prose > p:not(.authors)) {
   color: #bcc8d6;
 }
 [data-theme='dark'] .head-inner nav a[aria-current] {

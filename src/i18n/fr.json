@@ -30,7 +30,9 @@
     "activities": "Nos activités",
     "vision": "Nos projets",
     "next": "Participer",
-    "title": "Une association scientifique à but non lucratif pour chercheurs indépendants et universitaires"
+    "title": "Une association scientifique à but non lucratif pour chercheurs indépendants et universitaires",
+    "independence": "Indépendance et soutien",
+    "techLink": "Découvrir Astrmira Tech"
   },
   "join": {
     "heading": "Nous rejoindre",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Nous sommes particulièrement attentifs aux conditions de travail des chercheurs indépendants. Chacun devrait pouvoir discuter de ses idées et mener des recherches avec ses pairs, avec ou sans rattachement à un établissement.",
     "activities": "Pour le moment, l’entraide entre membres est au cœur de nos activités. Nous discutons de nos travaux, échangeons des manuscrits et partageons nos expériences. Une question commune peut donner lieu à une collaboration.",
-    "vision": "Nous souhaitons devenir une société savante internationale reconnue pour ses propres recherches. À terme, nous aimerions organiser des colloques, publier des revues et, lorsque nos moyens le permettront, financer des recherches."
+    "vision": "Nous souhaitons devenir une société savante internationale reconnue pour ses propres recherches. À terme, nous aimerions organiser des colloques, publier des revues et, lorsque nos moyens le permettront, financer des recherches.",
+    "independence": [
+      "Astrmira Research Society est indépendante d’Astrmira Tech. Elle décide de ses orientations, des adhésions, des nominations et de ses activités scientifiques. Ses membres choisissent librement leurs sujets et leurs partenaires de recherche.",
+      "Astrmira Tech soutient le fonctionnement quotidien de la société savante et les recherches de ses membres. On peut appartenir aux deux organisations et collaborer à des projets par choix mutuel.",
+      "Astrmira Tech n’a aucun pouvoir de gestion, de décision ou de veto sur les affaires de la société savante."
+    ]
   },
   "letter": {
     "invitation": "Astrmira accueille les chercheurs indépendants et ceux des universités et instituts de toutes disciplines pour échanger des manuscrits et mener des recherches ensemble.",

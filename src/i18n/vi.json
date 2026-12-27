@@ -30,7 +30,9 @@
     "activities": "Hoạt động",
     "vision": "Định hướng",
     "next": "Tham gia",
-    "title": "Cộng đồng học thuật phi lợi nhuận cho các nhà nghiên cứu độc lập và giảng viên đại học"
+    "title": "Cộng đồng học thuật phi lợi nhuận cho các nhà nghiên cứu độc lập và giảng viên đại học",
+    "independence": "Quyền tự chủ và sự hỗ trợ",
+    "techLink": "Tìm hiểu về Astrmira Tech"
   },
   "join": {
     "heading": "Tham gia hội",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Chúng tôi đặc biệt quan tâm đến đời sống học thuật của các nhà nghiên cứu độc lập. Dù có thuộc một tổ chức hay không, mọi người đều cần có cơ hội trao đổi và nghiên cứu cùng đồng nghiệp.",
     "activities": "Hiện nay, hội tập trung vào trao đổi học thuật và hỗ trợ lẫn nhau. Thành viên thảo luận câu hỏi nghiên cứu, trao đổi bản thảo và chia sẻ kinh nghiệm. Một câu hỏi chung có thể mở đầu cho sự hợp tác.",
-    "vision": "Chúng tôi mong xây dựng một hội khoa học quốc tế có uy tín nhờ chất lượng nghiên cứu độc lập. Trong tương lai, hội hướng tới tổ chức hội nghị, xuất bản tạp chí và tài trợ nghiên cứu khi có điều kiện."
+    "vision": "Chúng tôi mong xây dựng một hội khoa học quốc tế có uy tín nhờ chất lượng nghiên cứu độc lập. Trong tương lai, hội hướng tới tổ chức hội nghị, xuất bản tạp chí và tài trợ nghiên cứu khi có điều kiện.",
+    "independence": [
+      "Astrmira Research Society hoạt động độc lập với Astrmira Tech. Hội tự quyết định hướng phát triển, các vấn đề về hội viên, nhân sự và hoạt động nghiên cứu. Hội viên tự do lựa chọn đề tài và cộng sự.",
+      "Astrmira Tech hỗ trợ hoạt động hằng ngày của Hội và công việc nghiên cứu của hội viên. Một người có thể tham gia cả hai tổ chức. Các nhà nghiên cứu của hai bên có thể tự nguyện hợp tác.",
+      "Astrmira Tech không có quyền quản lý Hội, thay mặt Hội ra quyết định hay phủ quyết các quyết định của Hội."
+    ]
   },
   "letter": {
     "invitation": "Astrmira chào đón các nhà nghiên cứu độc lập và đồng nghiệp tại các trường đại học, viện nghiên cứu thuộc mọi lĩnh vực cùng trao đổi bản thảo và hợp tác nghiên cứu.",

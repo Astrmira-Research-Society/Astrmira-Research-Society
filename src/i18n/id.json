@@ -30,7 +30,9 @@
     "activities": "Kegiatan",
     "vision": "Rencana ke depan",
     "next": "Ikut serta",
-    "title": "Komunitas ilmiah nirlaba untuk peneliti independen dan peneliti universitas"
+    "title": "Komunitas ilmiah nirlaba untuk peneliti independen dan peneliti universitas",
+    "independence": "Kemandirian dan dukungan",
+    "techLink": "Tentang Astrmira Tech"
   },
   "join": {
     "heading": "Bergabung",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Kami memberi perhatian khusus pada kehidupan akademik peneliti independen. Setiap orang seharusnya dapat berdiskusi dan meneliti bersama rekan sebidang, dengan atau tanpa afiliasi kelembagaan.",
     "activities": "Saat ini kami mengutamakan pertukaran ilmiah dan dukungan antaranggota. Kami membahas pertanyaan, bertukar draf, dan berbagi pengalaman. Minat yang sama juga bisa mengawali riset bersama.",
-    "vision": "Kami ingin tumbuh menjadi perkumpulan ilmiah internasional yang dihargai karena mutu risetnya sendiri. Kami berharap dapat mengadakan konferensi, menerbitkan jurnal, dan kelak menyediakan hibah riset."
+    "vision": "Kami ingin tumbuh menjadi perkumpulan ilmiah internasional yang dihargai karena mutu risetnya sendiri. Kami berharap dapat mengadakan konferensi, menerbitkan jurnal, dan kelak menyediakan hibah riset.",
+    "independence": [
+      "Astrmira Research Society berdiri secara independen dari Astrmira Tech. Perhimpunan menentukan sendiri arah pengembangan, keanggotaan, pengangkatan pengurus, dan kegiatan risetnya. Anggota bebas memilih topik dan mitra penelitian.",
+      "Astrmira Tech mendukung kegiatan sehari-hari perhimpunan dan penelitian para anggotanya. Seseorang dapat terlibat dalam kedua organisasi. Para peneliti dari kedua pihak dapat bekerja sama atas kemauan sendiri.",
+      "Astrmira Tech tidak berwenang mengelola perhimpunan, mengambil keputusan atas namanya, atau memveto keputusannya."
+    ]
   },
   "letter": {
     "invitation": "Astrmira mengundang peneliti independen serta peneliti universitas dan lembaga riset dari semua bidang untuk bertukar draf dan melakukan riset bersama.",

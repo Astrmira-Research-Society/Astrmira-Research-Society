@@ -30,7 +30,9 @@
     "activities": "Actividades",
     "vision": "Perspectivas",
     "next": "Participa",
-    "title": "Comunidad científica sin ánimo de lucro para investigadores independientes y universitarios"
+    "title": "Comunidad científica sin ánimo de lucro para investigadores independientes y universitarios",
+    "independence": "Independencia y apoyo",
+    "techLink": "Conocer Astrmira Tech"
   },
   "join": {
     "heading": "Únete a la sociedad",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Nos interesa en especial la vida académica de los investigadores independientes. Toda persona debería poder discutir sus ideas e investigar con colegas, tenga o no una afiliación institucional.",
     "activities": "Hoy nos dedicamos al intercambio y al apoyo mutuo. Compartimos borradores, discutimos preguntas y aprendemos de la experiencia de otros miembros. A veces una inquietud común da pie a una investigación conjunta.",
-    "vision": "Aspiramos a ser una sociedad científica internacional reconocida por la calidad de sus propias investigaciones. Queremos organizar congresos, editar revistas académicas y, cuando sea posible, ofrecer ayudas a la investigación."
+    "vision": "Aspiramos a ser una sociedad científica internacional reconocida por la calidad de sus propias investigaciones. Queremos organizar congresos, editar revistas académicas y, cuando sea posible, ofrecer ayudas a la investigación.",
+    "independence": [
+      "Astrmira Research Society es independiente de Astrmira Tech. La sociedad decide su rumbo, la admisión y la baja de miembros, los nombramientos y las actividades de investigación. Cada miembro elige libremente sus temas y colaboradores.",
+      "Astrmira Tech apoya el funcionamiento diario de la sociedad y la investigación de sus miembros. Es posible pertenecer a ambas organizaciones y colaborar en proyectos por voluntad propia.",
+      "Astrmira Tech carece de autoridad para dirigir la sociedad, decidir en su nombre o vetar sus decisiones."
+    ]
   },
   "letter": {
     "invitation": "Astrmira invita a investigadores independientes y de universidades y centros de investigación de todas las disciplinas a compartir borradores y colaborar.",

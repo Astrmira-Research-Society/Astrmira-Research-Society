@@ -30,7 +30,9 @@
     "activities": "Attività",
     "vision": "Prospettive",
     "next": "Partecipa",
-    "title": "Comunità scientifica senza scopo di lucro per ricercatori indipendenti e universitari"
+    "title": "Comunità scientifica senza scopo di lucro per ricercatori indipendenti e universitari",
+    "independence": "Indipendenza e sostegno",
+    "techLink": "Scopri Astrmira Tech"
   },
   "join": {
     "heading": "Diventa socio",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Abbiamo particolarmente a cuore la vita accademica dei ricercatori indipendenti. Tutti dovrebbero poter discutere idee e fare ricerca con i propri pari, anche senza affiliazione istituzionale.",
     "activities": "Al momento ci dedichiamo allo scambio di idee e al sostegno reciproco. I soci si confrontano sui propri studi, si scambiano bozze e condividono esperienze. Da una domanda comune può nascere una collaborazione.",
-    "vision": "Vogliamo diventare una società scientifica internazionale stimata per la qualità delle proprie ricerche. Ci proponiamo di organizzare convegni, pubblicare riviste e, quando le risorse lo consentiranno, finanziare la ricerca."
+    "vision": "Vogliamo diventare una società scientifica internazionale stimata per la qualità delle proprie ricerche. Ci proponiamo di organizzare convegni, pubblicare riviste e, quando le risorse lo consentiranno, finanziare la ricerca.",
+    "independence": [
+      "Astrmira Research Society è indipendente da Astrmira Tech. La società scientifica decide in autonomia i propri indirizzi, le ammissioni e le uscite dei soci, le nomine e le attività di ricerca. I soci scelgono liberamente i temi di studio e i collaboratori.",
+      "Astrmira Tech sostiene le attività quotidiane della società scientifica e le ricerche dei soci. Si può far parte di entrambe le organizzazioni e collaborare a progetti comuni per libera scelta.",
+      "Astrmira Tech non ha poteri di gestione, decisione o veto sugli affari della società scientifica."
+    ]
   },
   "letter": {
     "invitation": "Astrmira invita ricercatori indipendenti e colleghi di università e istituti di ogni disciplina a scambiarsi bozze e a collaborare alla ricerca.",

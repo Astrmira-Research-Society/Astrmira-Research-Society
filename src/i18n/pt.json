@@ -30,7 +30,9 @@
     "activities": "Atividades",
     "vision": "Perspectivas",
     "next": "Participe",
-    "title": "Comunidade científica sem fins lucrativos para pesquisadores independentes e universitários"
+    "title": "Comunidade científica sem fins lucrativos para pesquisadores independentes e universitários",
+    "independence": "Independência e apoio",
+    "techLink": "Conheça a Astrmira Tech"
   },
   "join": {
     "heading": "Faça parte",
@@ -90,7 +92,12 @@
   "chapters": {
     "purpose": "Damos atenção especial à vida acadêmica de quem pesquisa de forma independente. Todos devem poder discutir ideias e trabalhar com colegas que tenham interesses semelhantes, com ou sem vínculo institucional.",
     "activities": "Hoje, nossas atividades se concentram na troca de experiências e no apoio mútuo. Os membros discutem problemas, compartilham manuscritos e podem iniciar pesquisas sobre temas de interesse comum.",
-    "vision": "Queremos nos tornar uma sociedade científica internacional reconhecida pela qualidade de sua própria pesquisa. Pretendemos organizar congressos, publicar periódicos e, quando houver recursos, financiar projetos de pesquisa."
+    "vision": "Queremos nos tornar uma sociedade científica internacional reconhecida pela qualidade de sua própria pesquisa. Pretendemos organizar congressos, publicar periódicos e, quando houver recursos, financiar projetos de pesquisa.",
+    "independence": [
+      "A Astrmira Research Society é independente da Astrmira Tech. A própria sociedade decide seus rumos, a entrada e saída de membros, as nomeações e as atividades de pesquisa. Cada membro escolhe livremente seus temas e parceiros de pesquisa.",
+      "A Astrmira Tech apoia o funcionamento diário da sociedade e as pesquisas de seus membros. É possível participar das duas organizações e colaborar em projetos por livre escolha.",
+      "A Astrmira Tech não tem autoridade para dirigir a sociedade, decidir em seu nome ou vetar suas decisões."
+    ]
   },
   "letter": {
     "invitation": "A Astrmira recebe pesquisadores independentes e de universidades e institutos de todas as áreas para trocar rascunhos e desenvolver pesquisas em conjunto.",

@@ -4,6 +4,15 @@ import { members } from './members';
 export const origin = 'https://astrmira.org';
 export const societyId = origin + '/#society';
 export const siteId = origin + '/#website';
+const techOrigin = 'https://www.astrmira.com';
+export const techRef = {
+  '@type': 'Organization', '@id': techOrigin + '/#organization', name: 'Astrmira',
+  alternateName: ['Astrmira Tech', '星芒科技'], url: techOrigin + '/',
+};
+export function techAbout(lang: Language) {
+  const prefix = lang === 'en' ? '' : '/' + (lang === 'zh' ? 'zh-cn' : lang);
+  return techOrigin + prefix + '/about/#research-society';
+}
 export const github = 'https://github.com/Astrmira-Research-Society';
 const localNames = languages.flatMap(lang => text(lang).society ?? []);
 export const societyNames = [...new Set([society, ...localNames, '星芒学社', '星芒學社'])];
@@ -12,7 +21,7 @@ export const societyRef = { '@type': 'Organization', '@id': societyId, name: soc
 
 export function organization(lang: Language) {
   return {
-    ...societyRef, alternateName: societyNames.slice(1), description: text(lang).text.intro,
+    ...societyRef, sponsor: techRef, alternateName: societyNames.slice(1), description: text(lang).text.intro,
     email: contact, logo: origin + '/assets/astrmira-ink.png', sameAs: [github],
   };
 }
