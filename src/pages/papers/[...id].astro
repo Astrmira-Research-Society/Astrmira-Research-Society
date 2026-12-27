@@ -44,7 +44,7 @@ const volume=book && anchors && {
   edition, last:book[edition], revision: p.versions.length > 1 ? p.doi : undefined,
   alternate:book.expanded ? {other,href:editionPath(p,other),last:book[other]} : undefined,
   anchors, questions:book.questions.map(q=>({key:q.key,page:q[edition],at:q.at})),
-  chapters:chaptersOf(book,edition).map(c=>({key:c.key,page:c.page,last:c.last,citation:chapterCitation(p,c,edition)})),
+  chapters:chaptersOf(book,edition).map(c=>({progressKey:c.progressKey ?? c.key,page:c.page,last:c.last,citation:chapterCitation(p,c,edition)})),
 };
 const canonical=origin+paperPath(p);
 const source=manuscript(p).replace(/<math\b[^>]*>[\s\S]*?<\/math>/g,math=>'<span class="native-equation">'+math+'</span>').replace(/<span class="math (inline|display)"([^>]*)>([^<]*)<\/span>/g,(_,kind,attrs,raw)=>{

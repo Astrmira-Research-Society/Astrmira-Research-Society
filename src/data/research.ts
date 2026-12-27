@@ -22,6 +22,7 @@ export type Paper = Omit<PaperRecord, 'authors' | 'form' | 'topic'> & {
   field: Field;
   topic: Topic;
   figure: string;
+  type?: string;
   venue?: string;
 };
 

@@ -7,6 +7,8 @@ interface Pagination {
 }
 export interface Division extends Pagination {
   key: string;
+  // Local reading history follows the chapter when a later release renumbers it.
+  progressKey?: string;
   title: string;
 }
 export interface Volume extends Pagination {
@@ -71,7 +73,7 @@ export function chapterCitation(p: Paper, chapter: ReturnType<typeof chaptersOf>
     '.” In ' +
     p.original +
     ' (' +
-    (volumeOf(p)?.expanded ? edition + ' edition' : p.venue || 'Book') +
+    (volumeOf(p)?.expanded ? edition + ' edition' : p.venue || (p.type === 'book' ? 'Book' : 'Preprint')) +
     (version ? ', v' + version : '') +
     ', PDF pp. ' +
     chapter.page +

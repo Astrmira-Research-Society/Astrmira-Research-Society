@@ -41,7 +41,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
         {chapters.map((c,j)=>{
           if(c.page<part[ed]! || c.page>=(parts[i+1]?.[ed]??Infinity))return null;
           const notes=resultsOf(paper).filter(r=>r.page>=main[j].page && r.page<=main[j].last);
-          return <div class="entry" data-chapter={c.key} data-start={c.page} data-end={c.last}>
+          return <div class="entry" data-chapter={c.key} data-progress-key={c.progressKey} data-start={c.page} data-end={c.last}>
             <a href={href(ed,c.key)} lang="en" class="chapter"><em>{c.number}</em><span>{c.title}</span><small>{c.page}–{c.last}</small></a>
             <div class="extra">
               <a hidden aria-label={l.progress} class="progress"></a>
@@ -284,7 +284,8 @@ const href = (ed: (typeof editions)[number], key: string) =>
         const key = 'ars-chapters-' + root.dataset.work + '-' + el.dataset.index;
         const saved = JSON.parse(localStorage.getItem(key) || '{}');
         for (const row of el.querySelectorAll<HTMLElement>('[data-chapter]')) {
-          const p = saved[row.dataset.chapter!];
+          const progressKey = row.dataset.progressKey ?? row.dataset.chapter!;
+          const p = saved[progressKey];
           if (!p) continue;
           const dest = new URL(row.querySelector<HTMLAnchorElement>('.chapter')!.href);
           const point = chapterPosition(p, root.dataset.revision, Number(row.dataset.start), Number(row.dataset.end));
@@ -299,7 +300,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
             'aria-label',
             link.getAttribute('aria-label')!.replace(/ \d+%$/, '') + ' ' + link.textContent,
           );
-          if (row.dataset.chapter === saved.last) {
+          if (progressKey === saved.last) {
             const resume = el.querySelector<HTMLAnchorElement>('.resume')!;
             resume.href = href;
             resume.hidden = false;

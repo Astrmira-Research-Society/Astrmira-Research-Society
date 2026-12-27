@@ -11,7 +11,7 @@ type VolumeData = {
   alternate?: { other: Edition; href: string; last: number };
   anchors: (Point & { other?: number })[];
   questions: Point[];
-  chapters: { key: string; page: number; last: number; citation: string }[];
+  chapters: { progressKey: string; page: number; last: number; citation: string }[];
 };
 type Destination = { page: number; y: number };
 
@@ -88,9 +88,9 @@ export function volumeReader(
   function resumeChapter() {
     try {
       const progress = JSON.parse(localStorage.getItem(key) || '{}');
-      const chapter = data.chapters.find(c => c.key === progress.last);
-      if (chapter && progress[chapter.key])
-        return chapterPosition(progress[chapter.key], data.revision, chapter.page, chapter.last);
+      const chapter = data.chapters.find(c => c.progressKey === progress.last);
+      if (chapter && progress[chapter.progressKey])
+        return chapterPosition(progress[chapter.progressKey], data.revision, chapter.page, chapter.last);
     } catch {}
   }
   function save() {
@@ -103,8 +103,8 @@ export function volumeReader(
         100,
         Math.max(1, Math.round((100 * (page + y - c.page)) / (c.last - c.page + 1))),
       );
-      progress[c.key] = { page, percent, revision: data.revision, at: Number(y.toFixed(5)) };
-      progress.last = c.key;
+      progress[c.progressKey] = { page, percent, revision: data.revision, at: Number(y.toFixed(5)) };
+      progress.last = c.progressKey;
       localStorage.setItem(key, JSON.stringify(progress));
     } catch {}
   }

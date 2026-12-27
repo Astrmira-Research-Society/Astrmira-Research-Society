@@ -84,7 +84,8 @@ export const GET: APIRoute = async ({ params }) => {
         const {doi,url,editions}=metadata(p);
         const results=resultIndex(p);
         const main=chaptersOf(volume,'main');
-        return json({doi,url,outline:volume.outline,questions:volume.questions,editions:editions!.map(ed=>({
+        const outline=volume.outline.map(({key,title,main,expanded})=>({key,title,main,expanded}));
+        return json({doi,url,outline,questions:volume.questions,editions:editions!.map(ed=>({
           ...ed,chapters:chaptersOf(volume,ed.edition).map((c,i)=>({
             key:c.key,title:c.title,page:c.page,last:c.last,url:ed.url+'#'+c.key,
             markdown:ed.url+'chapters/'+c.key+'.md',citation:chapterCitation(p,c,ed.edition),
