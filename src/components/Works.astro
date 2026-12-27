@@ -24,7 +24,10 @@ const { lang, papers, withResults = false } = Astro.props;
     {results.length > 0 && <details class="result-links">
       <summary>{ui[lang].contributions} <span>{results.length}</span></summary>
       <div lang="en" dir="ltr">
-        {results.map(r => <a href={r.url}><span>{r.title}</span><small>p. {r.page}</small></a>)}
+        {results.map(r => <div class="result-line">
+          <a href={r.url}>{r.title}{r.source && <small>{r.source}</small>}</a>
+          <a href={r.evidence} class="page" aria-label={r.title+' · PDF p. '+r.page}>PDF p. {r.page} ↗</a>
+        </div>)}
       </div>
     </details>}
   </li>})}
@@ -41,14 +44,15 @@ const { lang, papers, withResults = false } = Astro.props;
   li:last-child .result-links { margin-block: 14px 0; }
   summary { width: fit-content; cursor: pointer; padding-block: 4px; }
   summary span { margin-inline-start: .5em; color: var(--fine); font-variant-numeric: tabular-nums; }
-  .result-links div { margin-top: 10px; }
-  .result-links a {
+  .result-links > div { margin-top: 10px; }
+  .result-line {
     display: flex; align-items: baseline; justify-content: space-between; gap: 1.2rem;
     padding-block: .6em; border-top: 1px solid var(--hair);
     font: 1.12rem/1.45 var(--serif); overflow-wrap: anywhere;
   }
-  .result-links a:is(:hover,:focus-visible) span { text-decoration: underline; text-underline-offset: .2em; }
-  small { white-space: nowrap; color: var(--fine); font: .8rem var(--sans); }
+  .result-links a:is(:hover,:focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
+  .result-line small { display: block; color: var(--fine); font: .8rem/1.55 var(--sans); }
+  .result-line .page { white-space: nowrap; font: .82rem var(--sans); }
   @media (max-width: 900px) {
     .result-links { margin-inline-start: 0; margin-block-start: 0; }
   }

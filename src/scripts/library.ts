@@ -1,4 +1,5 @@
 import { normal, queryTerms, contains, institutionQuery } from './query';
+import { researchQuery } from './terminology';
 import { indicator } from './indicator';
 
 const section = document.querySelector<HTMLElement>('.library')!;
@@ -6,6 +7,7 @@ const search = section.querySelector<HTMLInputElement>('#search')!;
 const forms = Array.from(section.querySelectorAll<HTMLButtonElement>('.filters button'));
 const volumes = Array.from(section.querySelectorAll<HTMLElement>('.ab-volume'));
 const none = section.querySelector<HTMLElement>('.empty')!;
+const suggestions = none.querySelector<HTMLElement>('.suggestions')!;
 const languageLinks = document.querySelectorAll<HTMLAnchorElement>('a[data-language]');
 let form = 'all';
 let opened: HTMLElement | null = null;
@@ -123,8 +125,12 @@ const destinations = Array.from(links.querySelectorAll<HTMLAnchorElement>('a'), 
   a, words: normal(a.dataset.match!),
 }));
 const corpus = new Map(volumes.map((b) => [b, normal(b.dataset.words!)]));
-type Finding = { id: string; title: string; statement: string; source?: string; page: number };
-const findings = new Map<string, { id: string; title: string; page: number; words: string }[]>();
+type Finding = {
+  id: string; title: string; statement: string; source?: string; page: number;
+  url: string; evidence: string; group?: string;
+};
+type IndexedFinding = Omit<Finding, 'statement'> & { words: string };
+const findings = new Map<string, IndexedFinding[]>();
 let resultRequest: Promise<void> | undefined;
 // Load one shared index on the first query, independent of the full manuscript download.
 function prepareFindings() {
@@ -136,11 +142,9 @@ function prepareFindings() {
       for (const work of works) {
         findings.set(
           work.id,
-          work.results.map(({ id, title, page, statement, source }) => ({
-            id,
-            title,
-            page,
-            words: normal([title, statement, source, id.replaceAll('-', ' ')].join(' ')),
+          work.results.map(({ statement, ...row }) => ({
+            ...row,
+            words: normal([row.title, statement, row.group, row.source, row.id.replaceAll('-', ' ')].join(' ')),
           })),
         );
       }
@@ -184,6 +188,73 @@ let shelfSize = shelfPageSize();
 const pageSize = () => (view === 'list' ? 18 : shelfSize);
 let lastOrder = volumes.map((b) => b.dataset.id).join(',');
 const sortChoice = choices.find((s) => s.dataset.param === 'sort')!;
+function showFindings(row: HTMLElement, matches: IndexedFinding[]) {
+  const block = document.createElement(matches.length > 1 ? 'details' : 'div');
+  block.className = 'finding-list';
+  if (matches.length > 1) {
+    const summary = document.createElement('summary');
+    summary.textContent = section.dataset.results + ' · ' + matches.length;
+    block.append(summary);
+  }
+  for (const match of matches) {
+    const entry = document.createElement('div');
+    entry.lang = 'en';
+    entry.dir = 'ltr';
+    const result = document.createElement('a');
+    result.className = 'cat-finding';
+    result.href = match.url;
+    result.textContent = match.title;
+    const pdf = document.createElement('a');
+    pdf.href = match.evidence;
+    pdf.textContent = [match.source, 'PDF p. ' + match.page + ' ↗'].filter(Boolean).join(' · ');
+    entry.append(result, pdf);
+    block.append(entry);
+  }
+  row.querySelector('.cat-copy')!.append(block);
+}
+
+// Only suggest a work when several clues appear together in one passage.
+// Bibliographic identifiers, unrelated snippets and references do not contribute.
+function suggest(eligible: HTMLElement[], words: string[], concepts: Set<string>) {
+  const list = suggestions.querySelector('ul')!;
+  list.replaceChildren();
+  suggestions.hidden = true;
+  const terms = [...new Set(words)].filter(w =>
+    /\p{L}/u.test(w) && !/^(?:its|it|this|that|their|from|has|have|been|was|were|could|would|about|with|please)$/.test(w));
+  if ((!concepts.size && terms.length < 2) || /(?:doi\.org|10\.\d{4,}\/|orcid\.org)/i.test(search.value)) return;
+  const score = (s: string) => terms.filter(t => contains(s, t)).length;
+  let best = 0;
+  for (const b of eligible) {
+    const row = rows.get(b.dataset.id!)!;
+    const title = b.dataset.title!;
+    let overlap = Math.max(score(normal(title)), score(normal(row.querySelector('.cat-copy details p')?.textContent ?? '')));
+    let hit: IndexedFinding | undefined;
+    for (const r of findings.get(b.dataset.id!) ?? []) {
+      const count = score(r.words);
+      if (count > overlap) { overlap = count; hit = r; }
+    }
+    // A single unambiguous translated concept can be the only recognizable
+    // clue in a longer question, even if the work uses a different spelling.
+    const matchedConcept = [...concepts].some(term => corpus.get(b)!.includes(term));
+    if (overlap < 2 && !matchedConcept) continue;
+    if (matchedConcept) overlap += terms.length;
+    if (overlap < best) continue;
+    if (overlap > best) { list.replaceChildren(); best = overlap; }
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = hit?.url ?? row.querySelector<HTMLAnchorElement>('h2 a')!.href;
+    a.textContent = hit?.title ?? title;
+    if (hit) {
+      const work = document.createElement('small');
+      work.textContent = title + ' · p. ' + hit.page;
+      a.append(work);
+    }
+    li.append(a);
+    list.append(li);
+  }
+  suggestions.hidden = !list.childElementCount;
+}
+
 function rank(b: HTMLElement, phrase: string, words: string[]) {
   const title = normal(b.dataset.title!);
   const entry = corpus.get(b)!;
@@ -219,7 +290,8 @@ function render(animate = true, bookId?: string) {
     shelfSize = shelfPageSize();
   }
   const size = pageSize();
-  const query = resolveName(search.value);
+  const concepts = new Set<string>();
+  const query = researchQuery(resolveName(search.value), concepts);
   const phrase = normal(query);
   const words = queryTerms(query);
   for (const link of destinations) {
@@ -229,16 +301,17 @@ function render(animate = true, bookId?: string) {
   links.hidden = destinations.every(link => link.a.hidden);
   if (words.length && !resultRequest) prepareFindings().then(() => render(false, opened?.dataset.id));
   const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
-  matches = volumes.filter((b) => {
+  const eligible = volumes.filter((b) => {
     if (form !== 'all' && form !== b.dataset.form) return false;
-    if (filters.some((s) => !b.dataset[s.dataset.param!]!.split('|').includes(s.value))) return false;
-    return words.every(
-      (q) =>
-        contains(corpus.get(b)!, q) ||
-        findings.get(b.dataset.id!)?.some((r) => contains(r.words, q)) ||
-        (allText.checked && contains(bodies?.[b.dataset.id!] ?? '', q)),
-    );
+    return filters.every(s => b.dataset[s.dataset.param!]!.split('|').includes(s.value));
   });
+  matches = eligible.filter(b =>
+    words.every(q =>
+      contains(corpus.get(b)!, q) ||
+      findings.get(b.dataset.id!)?.some((r) => contains(r.words, q)) ||
+      (allText.checked && contains(bodies?.[b.dataset.id!] ?? '', q)),
+    ),
+  );
   const initial = sortChoice.options[0];
   initial.textContent = words.length ? initial.dataset.relevance! : initial.dataset.newest!;
   sortChoice.options[1].hidden = !words.length;
@@ -277,22 +350,14 @@ function render(animate = true, bookId?: string) {
     if (b.dataset.form === 'monograph' && showing.has(b)) matchEdition(b, row, phrase, list);
     const hits =
       words.length && showing.has(b)
-        ? findings.get(b.dataset.id!)?.filter((r) => words.every((q) => contains(r.words, q)))
+        ? findings.get(b.dataset.id!)?.filter((r) => words.every((q) => contains(r.words, q))) ?? []
         : [];
-    const hit = hits?.length === 1 ? hits[0] : undefined;
+    const hit = hits.length === 1 ? hits[0] : undefined;
     const details = b.querySelector<HTMLAnchorElement>('.ab-details')!;
     const hash = hit ? '#result-' + hit.id : '';
     if (details.hash !== hash) details.hash = hash;
-    row.querySelector('.cat-finding')?.remove();
-    if (list && hit) {
-      const link = document.createElement('a');
-      link.className = 'cat-finding';
-      link.lang = 'en';
-      link.dir = 'ltr';
-      link.href = details.href;
-      link.textContent = hit.title + ' · p. ' + hit.page;
-      row.querySelector('.cat-copy')!.append(link);
-    }
+    row.querySelector('.finding-list')?.remove();
+    if (list && hits.length) showFindings(row, hits);
     if (!row.hidden) {
       const a = row.querySelector('h2 a')!;
       const title = b.dataset.title!;
@@ -314,6 +379,7 @@ function render(animate = true, bookId?: string) {
     .querySelectorAll('button')
     .forEach((b) => (b.disabled = b.dataset.page === '1' ? page === pages : page === 1));
   none.hidden = matches.length !== 0 || (!links.hidden && !filters.length && form === 'all');
+  if (!none.hidden) suggest(eligible, words, concepts);
   mark();
   if (animate && !reduced.matches) {
     const items = Array.from(showing, (b) => (list ? rows.get(b.dataset.id!)! : b));

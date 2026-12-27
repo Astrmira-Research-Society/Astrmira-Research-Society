@@ -57,6 +57,15 @@ export const languagePaths = () => [
 export const url = (lang: Language | null, path = '') =>
   (lang ? '/' + lang + '/' : '/') + (path ? path + '/' : '');
 
+export function membership(lang: Language) {
+  const { join, chapters } = text(lang);
+  return [
+    { key: 'affiliation', question: join.independent, answer: join.affiliation },
+    { key: 'publications', question: join.papers, answer: join.links },
+    { key: 'collaboration', question: join.collaborate, answer: chapters.activities },
+  ];
+}
+
 export function profileText(lang: Language, member: Member) {
   const { name, role, affiliation } = member;
   return { name, role: role === 'independent' ? text(lang).members.independent : role, affiliation };

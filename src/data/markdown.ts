@@ -1,6 +1,7 @@
 import {
   contact,
   languagePaths,
+  membership,
   profileText,
   societyName,
   text,
@@ -12,7 +13,8 @@ import { categories, featuredBooks, homeSelection, papers, sharedByline, topics,
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
 import { github } from './identity';
-import { commonTerms, subjectList, fieldList } from './discovery';
+import { questionGroups, questionDescription } from './questions';
+import { commonTerms, subjectList, fieldList, localizedTerms } from './discovery';
 import { resultIndex, resultMarkdown } from './results';
 import reader from '../i18n/reader.json';
 
@@ -75,10 +77,21 @@ function overview(p: Paper, lang: Language) {
 export function markdownViews() {
   const views = new Map<string, () => string>();
   const add = (path: string, render: () => string) => views.set(path.slice(1) + 'index.md', render);
+  add('/questions/', () => doc(
+    '# Research questions', questionDescription,
+    ...questionGroups.map(group => doc('## ' + group.title,
+      ...group.questions.map(q => doc(
+        '### ' + link(q.text, q.url),
+        [q.source === 'open' ? 'Open problem' : q.source === 'title' ? 'Title' : 'Abstract',
+          link(q.title, q.workUrl), q.doi,
+          q.resultsUrl && link('Results & contributions', q.resultsUrl),
+          q.evidence && link('PDF p. ' + q.page, q.evidence)].filter(Boolean).join(' · '))))),
+  ));
   add('/papers/', () =>
     doc(
       '# Astrmira Research Bibliography',
       [
+        link('Research questions', '/questions/'),
         link('BibTeX', '/papers/library.bib'),
         link('RIS', '/papers/library.ris'),
         link('JSON', '/research/index.json'),
@@ -138,11 +151,17 @@ export function markdownViews() {
           '## ' + t.about[key],
           t.chapters[key],
         ]),
+        '## ' + link(t.home.library, address('research')),
+        t.library.description,
+        fieldList(lang, papers),
         [link(t.nav.members, address('members')), link(t.nav.join, address('join')), link('GitHub',github)].join(' · '),
       ),
     );
     add(path('join'), () =>
-      doc('# ' + t.join.heading, t.letter.invitation, t.letter.body, t.letter.reply, contact),
+      doc('# ' + t.join.heading, t.letter.invitation, t.letter.body, t.letter.reply, contact,
+        '## ' + t.join.before,
+        ...membership(lang).flatMap(({question,answer}) => ['### ' + question, answer]),
+        [link(t.home.directory, address('members')), link(t.home.library, address('research'))].join(' · ')),
     );
     add(path('members'), () =>
       doc('# ' + t.nav.members, people(), t.members.note, link(t.nav.join, address('join'))),
@@ -168,7 +187,10 @@ export function markdownViews() {
         t.library.description,
         fieldList(lang, papers),
         link(u.map, address('research/topics')) + ' · ' + link(u.bibliography, '/papers/'),
+        link(t.library.questions, '/questions/'),
         list(lang, papers),
+        lang !== 'en' ? localizedTerms(lang).map(term =>
+          '- ' + link(term.label, term.href) + ' · ' + term.name + ' · ' + link('Wikidata', term.source)).join('\n') : undefined,
       ),
     );
     add(path('research/topics'), () =>

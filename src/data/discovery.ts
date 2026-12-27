@@ -1,4 +1,5 @@
 import { categories, fieldLabel, institutions, papers, topics, worksOf, type Author, type Paper } from './research';
+import { vocabularyEntry } from './terminology';
 import { workPath, topicPath } from './indexing';
 import { memberUrl, origin, personRef, siteId, societyRef } from './identity';
 import { members, type Member } from './members';
@@ -40,7 +41,7 @@ for (const p of papers) {
     terms.set(key, term);
   }
 }
-export const concepts = [...terms.values()].sort((a,b) => b.works.length - a.works.length || a.name.localeCompare(b.name, 'en'));
+export const concepts = [...terms.values()].map(term => ({ ...term, ...vocabularyEntry(term.name) })).sort((a,b) => b.works.length - a.works.length || a.name.localeCompare(b.name, 'en'));
 
 const byId = new Map(papers.map(p => [p.id, p]));
 export const commonTerms = concepts.filter(term => term.works.length > 1)
@@ -52,6 +53,19 @@ export const commonTerms = concepts.filter(term => term.works.length > 1)
   }));
 const termLinks = new Map(commonTerms.map(term => [keywordKey(term.name), '/papers/#' + encodeURIComponent(term.anchor)]));
 export const termLink = (name: string) => termLinks.get(keywordKey(name));
+
+// Each translated label points to the original work or the shared bibliography entry.
+export function localizedTerms(lang: Language) {
+  if (lang === 'en') return [];
+  const items = new Map<string, { name: string; label: string; href: string; source: string }>();
+  for (const term of concepts) {
+    const label = term.labels?.[lang];
+    if (!term.id || !term.source || !label || keywordKey(label) === keywordKey(term.name)) continue;
+    const link = termLink(term.name) ?? workPath(byId.get(term.works[0])!);
+    items.set(term.id, { name: term.name, label, href: link, source: term.source });
+  }
+  return [...items.values()].sort((a,b) => a.label.localeCompare(b.label, lang));
+}
 
 export function workList(works: Paper[]) {
   return {

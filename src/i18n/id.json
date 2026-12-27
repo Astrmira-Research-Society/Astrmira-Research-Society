@@ -29,14 +29,22 @@
     "purpose": "Tujuan kami",
     "activities": "Kegiatan",
     "vision": "Rencana ke depan",
-    "next": "Ikut serta"
+    "next": "Ikut serta",
+    "title": "Komunitas ilmiah nirlaba untuk peneliti independen dan peneliti universitas"
   },
   "join": {
     "heading": "Bergabung",
     "write": "Hubungi kami",
     "copy": "Salin alamat surel",
     "copied": "Alamat disalin",
-    "fallback": "Alamat dipilih. Silakan salin secara manual."
+    "fallback": "Alamat dipilih. Silakan salin secara manual.",
+    "title": "Bergabung dan mencari rekan penelitian",
+    "before": "Sebelum menghubungi kami",
+    "independent": "Bisakah saya bergabung tanpa afiliasi universitas atau lembaga riset?",
+    "affiliation": "Bisa. Kami menyambut peneliti independen. Ceritakan pekerjaan Anda atau pertanyaan yang ingin Anda kaji bersama peneliti lain.",
+    "papers": "Apakah saya harus menyertakan publikasi?",
+    "links": "Tautan ke artikel atau profil akademik bersifat opsional. Anda dapat memulai percakapan dengan ide, draf, atau pertanyaan tentang metode.",
+    "collaborate": "Bagaimana para anggota bekerja sama?"
   },
   "members": {
     "independent": "Peneliti independen",
@@ -53,7 +61,9 @@
     "search": "Cari judul atau penulis",
     "placeholder": "Judul atau penulis",
     "empty": "Tidak ada hasil yang sesuai.",
-    "reset": "Hapus filter"
+    "reset": "Hapus filter",
+    "questions": "Pertanyaan penelitian",
+    "terms": "Istilah ilmiah"
   },
   "fields": {
     "physics": "Fisika statistik",

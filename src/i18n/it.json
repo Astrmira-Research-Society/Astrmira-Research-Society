@@ -29,14 +29,22 @@
     "purpose": "Finalità",
     "activities": "Attività",
     "vision": "Prospettive",
-    "next": "Partecipa"
+    "next": "Partecipa",
+    "title": "Comunità scientifica senza scopo di lucro per ricercatori indipendenti e universitari"
   },
   "join": {
     "heading": "Diventa socio",
     "write": "Scrivici",
     "copy": "Copia l’indirizzo email",
     "copied": "Indirizzo copiato",
-    "fallback": "Indirizzo selezionato. Copialo manualmente."
+    "fallback": "Indirizzo selezionato. Copialo manualmente.",
+    "title": "Come aderire e trovare collaboratori",
+    "before": "Prima di scriverci",
+    "independent": "Posso partecipare senza un’affiliazione universitaria?",
+    "affiliation": "Sì. Accogliamo i ricercatori indipendenti. Raccontaci a cosa stai lavorando o quale domanda vorresti esplorare con altri.",
+    "papers": "Devo allegare delle pubblicazioni?",
+    "links": "I link ad articoli e profili accademici sono facoltativi. Si può iniziare con un’idea, una bozza o una domanda su un metodo.",
+    "collaborate": "Come collaborano i soci?"
   },
   "members": {
     "independent": "Ricercatore indipendente",
@@ -53,7 +61,9 @@
     "search": "Cerca per titolo o autore",
     "placeholder": "Titolo o autore",
     "empty": "Nessun risultato.",
-    "reset": "Azzera filtri"
+    "reset": "Azzera filtri",
+    "questions": "Domande di ricerca",
+    "terms": "Termini scientifici"
   },
   "fields": {
     "physics": "Fisica statistica",

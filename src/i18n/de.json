@@ -29,14 +29,22 @@
     "purpose": "Unser Anliegen",
     "activities": "Aktivitäten",
     "vision": "Ausblick",
-    "next": "Mitwirken"
+    "next": "Mitwirken",
+    "title": "Gemeinnützige Forschungsgemeinschaft für unabhängige Forschende und Hochschulangehörige"
   },
   "join": {
     "heading": "Mitmachen",
     "write": "Schreiben Sie uns",
     "copy": "E-Mail-Adresse kopieren",
     "copied": "Adresse kopiert",
-    "fallback": "Adresse markiert. Bitte von Hand kopieren."
+    "fallback": "Adresse markiert. Bitte von Hand kopieren.",
+    "title": "Mitgliedschaft und Forschungskooperationen",
+    "before": "Vor der Kontaktaufnahme",
+    "independent": "Kann ich ohne Anbindung an eine Hochschule oder ein Institut mitmachen?",
+    "affiliation": "Ja. Unabhängige Forschende sind willkommen. Erzählen Sie uns von Ihrer Arbeit oder einer Frage, die Sie gemeinsam untersuchen möchten.",
+    "papers": "Muss ich Veröffentlichungen beifügen?",
+    "links": "Links zu Publikationen oder einem wissenschaftlichen Profil sind freiwillig. Eine Idee, ein Entwurf oder eine methodische Frage eignet sich gut für den Einstieg.",
+    "collaborate": "Wie arbeiten die Mitglieder zusammen?"
   },
   "members": {
     "independent": "Unabhängiger Forscher",
@@ -53,7 +61,9 @@
     "search": "Nach Titel oder Autor suchen",
     "placeholder": "Titel oder Autor",
     "empty": "Keine passenden Arbeiten gefunden.",
-    "reset": "Filter löschen"
+    "reset": "Filter löschen",
+    "questions": "Forschungsfragen",
+    "terms": "Fachbegriffe"
   },
   "fields": {
     "physics": "Statistische Physik",

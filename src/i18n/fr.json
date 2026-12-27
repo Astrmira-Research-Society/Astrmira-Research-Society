@@ -29,14 +29,22 @@
     "purpose": "Notre vocation",
     "activities": "Nos activités",
     "vision": "Nos projets",
-    "next": "Participer"
+    "next": "Participer",
+    "title": "Une association scientifique à but non lucratif pour chercheurs indépendants et universitaires"
   },
   "join": {
     "heading": "Nous rejoindre",
     "write": "Nous écrire",
     "copy": "Copier l’adresse e-mail",
     "copied": "Adresse copiée",
-    "fallback": "Adresse sélectionnée. Copiez-la manuellement."
+    "fallback": "Adresse sélectionnée. Copiez-la manuellement.",
+    "title": "Adhérer et trouver des partenaires de recherche",
+    "before": "Avant de nous écrire",
+    "independent": "Puis-je adhérer sans affiliation universitaire ?",
+    "affiliation": "Oui. Les chercheurs indépendants sont les bienvenus. Parlez-nous de vos travaux ou d’une question à explorer avec des collègues.",
+    "papers": "Dois-je joindre des publications ?",
+    "links": "Les liens vers des articles ou un profil universitaire sont facultatifs. Une idée, une ébauche ou une question de méthode suffit pour engager la discussion.",
+    "collaborate": "Comment les membres collaborent-ils ?"
   },
   "members": {
     "independent": "Chercheur indépendant",
@@ -53,7 +61,9 @@
     "search": "Rechercher par titre ou auteur",
     "placeholder": "Titre ou auteur",
     "empty": "Aucun résultat.",
-    "reset": "Effacer les filtres"
+    "reset": "Effacer les filtres",
+    "questions": "Questions de recherche",
+    "terms": "Termes scientifiques"
   },
   "fields": {
     "physics": "Physique statistique",

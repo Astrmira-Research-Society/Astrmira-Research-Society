@@ -1,5 +1,5 @@
 ---
-import { collectionSchema, fieldList } from '../../../data/discovery';
+import { collectionSchema, fieldList, localizedTerms } from '../../../data/discovery';
 import { societyNames } from '../../../data/identity';
 import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
@@ -21,6 +21,7 @@ const t = text(lang);
 const title = t.library.heading;
 const description = t.library.description + ' ' + fieldList(lang,papers);
 const u=words[lang];
+const terms=localizedTerms(lang);
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
 const months=[...new Set(volumes.map(p=>p.date.slice(0,7)))];
 const people=[...new Set(volumes.flatMap(p=>p.authors.map(a=>a.name)))];
@@ -30,7 +31,7 @@ const monthLabel = new Intl.DateTimeFormat(locales[lang].tag, {
 const categories = fields.filter(id=>papers.some(p=>p.field===id));
 ---
 <Site lang={lang} section="research" title={title} description={description} schema={collectionSchema(title,description,volumes)}>
-  <div class="wrap inside library" data-society={JSON.stringify(societyNames)} data-open={t.book.open} data-close={t.book.close} data-loading={u.loading} data-error={u.error}>
+  <div class="wrap inside library" data-society={JSON.stringify(societyNames)} data-open={t.book.open} data-close={t.book.close} data-results={u.results} data-loading={u.loading} data-error={u.error}>
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
     <defs>
       <clipPath id="ab-paper-profile" clipPathUnits="objectBoundingBox">
@@ -110,15 +111,37 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
     <div role="navigation" class="paging" aria-label={u.page} hidden><button type="button" data-page="-1"><Icon name="back"/>{u.previous}</button><span></span><button type="button" data-page="1">{u.next}<Icon name="arrow"/></button></div>
     <div class="empty" hidden>
       <p>{t.library.empty}</p>
+      <section class="suggestions" hidden>
+        <h2>{u.related}</h2>
+        <ul lang="en" dir="ltr"></ul>
+      </section>
       <button class="go" type="button">{t.library.reset}<Icon name="arrow"/></button>
     </div>
     <div class="library-exports">
       <a href="/papers/">{u.bibliography}{lang!=='en' && <small lang="en">EN</small>}</a>
+      <a href="/questions/">{t.library.questions}{lang!=='en' && <small lang="en">EN</small>}</a>
       <a href="/research/index.json" lang="en">JSON</a>
       <a href="/feed.xml" lang="en">RSS</a>
     </div>
+    {terms.length > 0 && <details class="vocabulary" id="terms">
+      <summary>{t.library.terms} <span>{terms.length}</span></summary>
+      <ul>{terms.map(term =>
+        <li><a href={term.href}><bdi>{term.label}</bdi><small lang="en" dir="ltr">{term.name}</small></a></li>
+      )}</ul>
+      <a class="term-source" href="https://www.wikidata.org/" lang="en">Wikidata · CC0 ↗</a>
+    </details>}
   </div>
 </Site>
+<style>
+  .vocabulary { border-top: 1px solid var(--hair); margin-top: 2rem; font-size: .95rem; }
+  .vocabulary summary { cursor: pointer; padding-block: 1.1rem; color: var(--blue); }
+  .vocabulary summary span { font-size: .85em; margin-inline-start: .6rem; color: var(--fine); }
+  .vocabulary ul { columns: 4 15rem; column-gap: 1.6rem; list-style: none; }
+  .vocabulary li { break-inside: avoid; padding-bottom: 1.1rem; overflow-wrap: anywhere; }
+  .vocabulary small { display: block; margin-top: .18rem; color: var(--secondary); font: 1rem/1.35 var(--serif); }
+  .vocabulary a:hover { text-decoration: underline; text-underline-offset: .22em; }
+  .term-source { display: inline-block; color: var(--secondary); font-size: .83rem; margin-top: .7rem; }
+</style>
 <script>
   import '../../../scripts/library';
 </script>

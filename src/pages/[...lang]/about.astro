@@ -1,4 +1,5 @@
 ---
+import { fieldLabel, fields } from '../../data/research';
 import { github } from '../../data/identity';
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
@@ -10,7 +11,7 @@ const { lang } = Astro.props;
 const t = text(lang);
 const chapters = ['purpose','activities','vision'] as const;
 ---
-<Site lang={lang} section="about">
+<Site lang={lang} section="about" title={t.about.title} description={t.text.intro}>
   <div class="inside wrap about">
     <Intro heading={t.nav.about}>{t.text.intro}</Intro>
     <div class="atlas">
@@ -20,6 +21,14 @@ const chapters = ['purpose','activities','vision'] as const;
     {chapters.map(key=>
       <section class="split chapter"><h2>{t.about[key]}</h2><p>{t.chapters[key]}</p></section>
     )}
+    <section class="split chapter">
+      <h2><a href={url(lang,'research')}>{t.home.library}</a></h2>
+      <p>{t.library.description}
+        <span class="subject-links">{fields.map(field =>
+          <a href={url(lang,'research')+'?field='+field}>{fieldLabel(lang, field)}</a>
+        )}</span>
+      </p>
+    </section>
     <div class="next split">
       <p>{t.about.next}</p>
       <div class="ways">
@@ -33,3 +42,13 @@ const chapters = ['purpose','activities','vision'] as const;
 <script>
   import '../../scripts/illustrations/atlas';
 </script>
+
+<style>
+  .subject-links {
+    display: flex; flex-wrap: wrap; gap: .6em 1.6em; margin-top: 1.25rem;
+    font: 500 .96rem/1.65 var(--sans); color: var(--blue);
+  }
+  .subject-links a { border-bottom: 1px solid var(--hair); }
+  .subject-links a:hover { border-color: currentColor; }
+  h2 a:hover { color: var(--blue); }
+</style>

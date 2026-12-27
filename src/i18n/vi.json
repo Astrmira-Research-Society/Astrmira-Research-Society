@@ -29,14 +29,22 @@
     "purpose": "Mục đích",
     "activities": "Hoạt động",
     "vision": "Định hướng",
-    "next": "Tham gia"
+    "next": "Tham gia",
+    "title": "Cộng đồng học thuật phi lợi nhuận cho các nhà nghiên cứu độc lập và giảng viên đại học"
   },
   "join": {
     "heading": "Tham gia hội",
     "write": "Viết cho chúng tôi",
     "copy": "Sao chép địa chỉ email",
     "copied": "Đã sao chép địa chỉ",
-    "fallback": "Đã chọn địa chỉ. Vui lòng sao chép thủ công."
+    "fallback": "Đã chọn địa chỉ. Vui lòng sao chép thủ công.",
+    "title": "Gia nhập và tìm cộng sự nghiên cứu",
+    "before": "Trước khi viết thư",
+    "independent": "Tôi có thể tham gia nếu không trực thuộc trường đại học hay viện nghiên cứu nào không?",
+    "affiliation": "Có. Chúng tôi hoan nghênh các nhà nghiên cứu độc lập. Hãy kể về công việc hiện tại hoặc câu hỏi bạn muốn cùng đồng nghiệp tìm hiểu.",
+    "papers": "Tôi có cần gửi các công trình đã công bố không?",
+    "links": "Bạn có thể gửi đường dẫn đến bài báo hoặc hồ sơ học thuật nếu muốn. Một ý tưởng, bản thảo hay câu hỏi về phương pháp cũng có thể mở đầu cuộc trao đổi.",
+    "collaborate": "Các thành viên hợp tác ra sao?"
   },
   "members": {
     "independent": "Nhà nghiên cứu độc lập",
@@ -53,7 +61,9 @@
     "search": "Tìm theo tiêu đề hoặc tác giả",
     "placeholder": "Tiêu đề hoặc tác giả",
     "empty": "Không có kết quả phù hợp.",
-    "reset": "Xóa bộ lọc"
+    "reset": "Xóa bộ lọc",
+    "questions": "Câu hỏi nghiên cứu",
+    "terms": "Thuật ngữ học thuật"
   },
   "fields": {
     "physics": "Vật lý thống kê",

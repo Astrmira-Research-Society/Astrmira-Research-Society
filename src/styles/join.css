@@ -69,3 +69,21 @@ html:not(.js) #copy-address {
     margin-bottom: 20px;
   }
 }
+
+.enquiries { margin-top: var(--section); }
+.enquiries .side { padding-block: 1.2rem; }
+.enquiries details { border-top: 1px solid var(--hair); scroll-margin-top: 2rem; }
+.enquiries summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 1em;
+  padding-block: 1.2rem; cursor: pointer; list-style: none;
+  font: 460 clamp(20px, 1.6vw, 26px)/1.4 var(--serif);
+}
+.enquiries summary::-webkit-details-marker { display: none; }
+.enquiries summary .icon { flex: none; color: var(--blue); }
+.enquiries details[open] .icon { transform: rotate(180deg); }
+.enquiries summary:hover { color: var(--blue); }
+.enquiries p {
+  max-width: 66ch; padding-bottom: 1.5rem;
+  color: var(--secondary); line-height: 1.85; text-wrap: pretty;
+}
+.enquiries .ways { padding-top: 1.5rem; border-top: 1px solid var(--hair); }

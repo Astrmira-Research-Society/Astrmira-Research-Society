@@ -29,14 +29,22 @@
     "purpose": "Our purpose",
     "activities": "Our activities",
     "vision": "Looking ahead",
-    "next": "Get involved"
+    "next": "Get involved",
+    "title": "A nonprofit community for independent and university researchers"
   },
   "join": {
     "heading": "Join the Society",
     "write": "Write to us",
     "copy": "Copy email address",
     "copied": "Email address copied",
-    "fallback": "Address selected. Please copy it manually."
+    "fallback": "Address selected. Please copy it manually.",
+    "title": "Joining the society and finding collaborators",
+    "before": "Before you write",
+    "independent": "Can I join without a university affiliation?",
+    "affiliation": "Yes. Independent researchers are welcome. Tell us what you are working on or which question you would like to explore with others.",
+    "papers": "Do I need to send publications?",
+    "links": "Links to papers and academic profiles are optional. You can start with an idea, a draft or a question about a method.",
+    "collaborate": "How do members work together?"
   },
   "members": {
     "independent": "Independent researcher",
@@ -53,7 +61,9 @@
     "search": "Search by title or author",
     "placeholder": "Title or author",
     "empty": "No matching research.",
-    "reset": "Clear filters"
+    "reset": "Clear filters",
+    "questions": "Research questions",
+    "terms": "Subject terms"
   },
   "fields": {
     "physics": "Statistical physics",

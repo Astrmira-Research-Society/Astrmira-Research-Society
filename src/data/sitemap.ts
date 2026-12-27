@@ -12,7 +12,9 @@ const profiles = 'src/data/members.ts';
 const selections = 'src/data/research.ts';
 const subjectIndex = 'src/data/topics.ts';
 const sky = 'src/data/sky.ts';
-const sources = [catalogue, profiles, selections, subjectIndex, sky, 'content', 'public/papers',
+const vocabulary = 'src/data/vocabulary.json';
+const questions = 'src/pages/questions.astro';
+const sources = [catalogue, profiles, selections, subjectIndex, sky, vocabulary, questions, 'content', 'public/papers',
   ...languages.map(lang => 'src/i18n/' + lang + '.json')];
 
 function git(...args: string[]) {
@@ -65,7 +67,7 @@ async function history() {
     const [, , , hash, status] = info.split(' ');
     const paper = path.match(/^(?:content|public\/papers)\/([^/]+)\//);
     if (paper) dates.set('text/' + paper[1], date);
-    else if (path.endsWith('.json') && status !== 'D') revisions.push({ path, date, hash });
+    else if (path !== vocabulary && path.endsWith('.json') && status !== 'D') revisions.push({ path, date, hash });
     else dates.set(path, date);
   }
 
@@ -86,6 +88,8 @@ async function history() {
         return entry;
       });
       track('list', list, date);
+      track('questions', items.filter(p => p.original.endsWith('?') || p.abstract?.includes('?') || p.form === 'monograph')
+        .map(p => [p.id, p.topic, p.doi, p.original, p.abstract?.split('?')[0]]), date);
       track('sky-links', items.map(p => [p.id, p.relations]), date);
       const groups = new Map<string, string[]>();
       for (const {id, topic = 'other'} of items) {
@@ -99,7 +103,7 @@ async function history() {
       const t = data;
       track(lang + '/', [t.society, t.text?.welcome, t.text?.membership, t.home], date);
       track(lang + '/about', [t.text?.intro, t.chapters, t.about], date);
-      track(lang + '/join', [t.join?.heading, t.letter], date);
+      track(lang + '/join', [t.join, t.letter, t.chapters?.activities], date);
       track(lang + '/members', t.members, date);
       track(lang + '/research', [t.library, t.fields], date);
     }
@@ -122,17 +126,18 @@ export async function sitemapDates() {
   }
   for (const p of records) add(workPath(p), 'text/' + p.id, 'record/' + p.id);
   add('/papers/', 'list');
+  add('/questions/', questions, 'questions', subjectIndex, ...featuredBooks.map(p => 'text/' + p.id));
   for (const lang of languages) {
     add(lang === 'en' ? '/' : url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id),
       ...featuredBooks.flatMap(p => ['entry/' + p.id, 'text/' + p.id]));
-    add(url(lang, 'about'), lang + '/about');
+    add(url(lang, 'about'), lang + '/about', lang + '/research', 'topics');
     add(url(lang, 'join'), lang + '/join');
     add(url(lang, 'members'), lang + '/members', profiles);
     for (const m of members) {
       add(url(lang, 'members/' + m.slug), lang + '/members', profiles, subjectIndex,
         ...worksOf(m.slug).map(p => 'record/' + p.id));
     }
-    add(url(lang, 'research'), lang + '/research', 'list', 'topics', subjectIndex);
+    add(url(lang, 'research'), lang + '/research', 'list', 'topics', subjectIndex, vocabulary);
     add(url(lang, 'research/topics'), 'topics', 'list', subjectIndex, sky, 'sky-links');
   }
   for (const topic of categories) {

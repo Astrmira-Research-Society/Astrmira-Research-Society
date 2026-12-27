@@ -43,6 +43,10 @@ Member records store one public name, affiliation and project description. The `
 
 ### Research
 
+The [question index](https://astrmira.org/questions/) preserves the opening of an abstract through its first question, including any setup. It falls back to an interrogative title. Only a monograph's explicit questions are marked as open problems. [JSON](https://astrmira.org/research/questions.json) carries the source links.
+
+The library and member searches share [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) labels (CC0). The build checks new public keywords against English Wikipedia titles and Wikidata labels, keeping matches and misses in [a generated snapshot](src/data/vocabulary.json). An unavailable service leaves the local snapshot and original keywords usable. An unchanged catalogue makes no requests. To refresh labels for already matched items, run `node scripts/vocabulary.mjs --refresh-labels`. The [concept index](https://astrmira.org/research/concepts.json) links each matched term to its source.
+
 An optional `content/<id>/results.json` collects the society's editorial notes on individual results. Each entry has a stable `id` slug, an English `title` and `statement`, and a one-based physical PDF `page` including the front matter. Use `source` for a theorem, table or section label. A `group` starts a new division in a long work. Preserve the scope of the claim and link to the edition that supports it. Keep existing IDs when editing wording so links to `#result-<id>` keep working.
 
 The reader and localized overviews render these notes after the abstract. The [results index](https://astrmira.org/research/results.json) and individual `metadata.json` files include the same statements with separate permalinks and PDF evidence links.

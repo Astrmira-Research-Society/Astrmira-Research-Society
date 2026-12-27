@@ -1,6 +1,7 @@
 import { fieldLabel, institutions, topics, type Paper } from './research';
 import { text, type Language } from './site';
 import { volumeOf } from './monographs';
+import { vocabularyEntry } from './terminology';
 import library from '../i18n/library.json';
 
 // Keep the published title, author byline and subject independent of search variants.
@@ -14,6 +15,7 @@ export function searchText(p: Paper, lang: Language, includeAbstract = false) {
     ...p.authors.flatMap(a => [a.name, a.orcid]),
     ...affiliations,
     topics[p.topic].title, fieldLabel(lang,p.field), fieldLabel('en',p.field), ...p.keywords,
+    ...p.keywords.map(term => vocabularyEntry(term)?.labels.en),
     library[lang][p.form], library.en[p.form], p.form, p.type,
     ...(book?.outline.map(c => c.title) ?? []), ...(book?.questions.map(c => c.question) ?? []),
     p.pages && p.pages + ' pages', book && 'book', includeAbstract && p.abstract,

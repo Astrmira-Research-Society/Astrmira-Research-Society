@@ -1,15 +1,16 @@
 ---
 import Site from '../../layouts/Site.astro';
+import Link from '../../components/Link.astro';
 import Intro from '../../components/Intro.astro';
 import Icon from '../../components/Icon.astro';
-import { languagePaths, contact, text, type Language } from '../../data/site';
+import { languagePaths, contact, text, membership, url, type Language } from '../../data/site';
 import '../../styles/join.css';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
-const {join,letter} = text(lang);
+const {join,letter,home} = text(lang);
 ---
-<Site lang={lang} section="join" description={letter.invitation}>
+<Site lang={lang} section="join" title={join.title} description={letter.invitation}>
   <div class="inside wrap join">
     <Intro heading={join.heading}>{letter.invitation}</Intro>
     <div class="split correspondence">
@@ -25,6 +26,21 @@ const {join,letter} = text(lang);
       </div>
     </div>
     <div class="stationery" aria-hidden="true"></div>
+    <section class="split enquiries" aria-labelledby="before">
+      <div class="side"><h2 id="before">{join.before}</h2></div>
+      <div>
+        {membership(lang).map(({key,question,answer}) =>
+          <details id={key}>
+            <summary>{question}<Icon name="chevron"/></summary>
+            <p>{answer}</p>
+          </details>
+        )}
+        <div class="ways">
+          <Link href={url(lang,'members')}>{home.directory}</Link>
+          <Link href={url(lang,'research')}>{home.library}</Link>
+        </div>
+      </div>
+    </section>
   </div>
 </Site>
 <script>

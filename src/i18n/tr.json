@@ -29,14 +29,22 @@
     "purpose": "Amacımız",
     "activities": "Etkinlikler",
     "vision": "Gelecek planları",
-    "next": "Katılım"
+    "next": "Katılım",
+    "title": "Bağımsız araştırmacılar ve akademisyenler için kâr amacı gütmeyen bilim topluluğu"
   },
   "join": {
     "heading": "Bize katılın",
     "write": "Bize yazın",
     "copy": "E-posta adresini kopyala",
     "copied": "Adres kopyalandı",
-    "fallback": "Adres seçildi. Lütfen elle kopyalayın."
+    "fallback": "Adres seçildi. Lütfen elle kopyalayın.",
+    "title": "Üyelik ve araştırma ortaklığı",
+    "before": "Bize yazmadan önce",
+    "independent": "Bir üniversiteye veya araştırma kurumuna bağlı olmadan katılabilir miyim?",
+    "affiliation": "Evet. Bağımsız araştırmacıları bekliyoruz. Üzerinde çalıştığınız konuyu veya başkalarıyla araştırmak istediğiniz bir soruyu anlatabilirsiniz.",
+    "papers": "Yayınlarımı göndermem gerekiyor mu?",
+    "links": "Makale veya akademik profil bağlantısı eklemek isteğe bağlıdır. Bir fikir, taslak veya yöntemle ilgili bir soru ile başlayabilirsiniz.",
+    "collaborate": "Üyeler nasıl iş birliği yapıyor?"
   },
   "members": {
     "independent": "Bağımsız araştırmacı",
@@ -53,7 +61,9 @@
     "search": "Başlık veya yazar ara",
     "placeholder": "Başlık veya yazar",
     "empty": "Eşleşen çalışma yok.",
-    "reset": "Filtreleri temizle"
+    "reset": "Filtreleri temizle",
+    "questions": "Araştırma soruları",
+    "terms": "Bilimsel terimler"
   },
   "fields": {
     "physics": "İstatistiksel fizik",

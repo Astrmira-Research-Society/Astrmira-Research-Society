@@ -88,6 +88,7 @@ const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
 </Site>
 <script>
   import { normal, queryTerms, contains, institutionQuery } from '../../../scripts/query';
+  import { researchQuery } from '../../../scripts/terminology';
   import { indicator } from '../../../scripts/indicator';
   const list = document.querySelector<HTMLElement>('.bibliography');
   if (list) {
@@ -103,7 +104,7 @@ const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
     const empty = list.querySelector<HTMLElement>('.no-results')!;
     function update() {
       const field = buttons.find(button=>button.getAttribute('aria-pressed')==='true')?.dataset.field;
-      const terms = queryTerms(resolveName(search.value));
+      const terms = queryTerms(researchQuery(resolveName(search.value)));
       for (const {item,words} of rows) {
         item.hidden = (field !== 'all' && item.dataset.field !== field) || terms.some(term=>!contains(words,term));
       }

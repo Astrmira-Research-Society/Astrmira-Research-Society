@@ -1,6 +1,7 @@
 import { authorIndex, collections, concepts } from '../data/discovery';
 import { github } from '../data/identity';
 import { text } from '../data/site';
+import { questionIndex, questionsOf } from '../data/questions';
 import { normal } from '../scripts/query';
 import type { APIRoute } from 'astro';
 import { papers, paperPath, paperByDoi } from '../data/research';
@@ -17,6 +18,7 @@ export function getStaticPaths() {
     ...views.keys(),
     'research/index.json',
     'research/results.json',
+    'research/questions.json',
     'research/identifiers.json',
     'papers/library.bib',
     'papers/library.ris',
@@ -98,7 +100,7 @@ export const GET: APIRoute = async ({ params }) => {
       case 'paper.md':
         return new Response(markdown(p,false,edition));
       default:
-        return json({ ...metadata(p), results: resultIndex(p) });
+        return json({ ...metadata(p), questions: questionsOf(p), results: resultIndex(p) });
     }
   }
   const all = papers.map(metadata);
@@ -108,6 +110,8 @@ export const GET: APIRoute = async ({ params }) => {
         const resultCount = resultsOf(papers[i]).length;
         return { ...m, resultCount, resultsUrl: resultCount ? m.url + '#contributions' : undefined };
       }));
+    case 'research/questions.json':
+      return json(questionIndex);
     case 'research/results.json':
       return json(papers.map(p => ({ id: p.id, doi: p.doi, title: p.original, results: resultIndex(p) })));
     case 'research/identifiers.json':
@@ -171,12 +175,14 @@ export const GET: APIRoute = async ({ params }) => {
         '## Library',
         '',
         '- [Bibliography](' + origin + '/papers/)',
+        '- [Research questions from original titles, abstracts and books](' + origin + '/questions/)',
+        '- [Question sources and open problems in JSON](' + origin + '/research/questions.json)',
         '- [Catalogue with abstracts and full-text links](' + origin + '/research/index.json)',
         '- [Editorial results index with source pages and permalinks](' + origin + '/research/results.json)',
         '- [DOI lookup, including related versions](' + origin + '/research/identifiers.json)',
         '- [Authors](' + origin + '/research/authors.json)',
         '- [Topics](' + origin + '/research/topics.json)',
-        '- [Author keywords across subjects](' + origin + '/research/concepts.json)',
+        '- [Author keywords and multilingual Wikidata labels across subjects](' + origin + '/research/concepts.json)',
         '- [References and relations](' + origin + '/research/references.json)',
         '- [Updates](' + origin + '/atom.xml)',
       ];

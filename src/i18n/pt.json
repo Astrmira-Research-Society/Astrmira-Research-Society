@@ -29,14 +29,22 @@
     "purpose": "Nosso propósito",
     "activities": "Atividades",
     "vision": "Perspectivas",
-    "next": "Participe"
+    "next": "Participe",
+    "title": "Comunidade científica sem fins lucrativos para pesquisadores independentes e universitários"
   },
   "join": {
     "heading": "Faça parte",
     "write": "Escreva para nós",
     "copy": "Copiar endereço de e-mail",
     "copied": "Endereço copiado",
-    "fallback": "Endereço selecionado. Copie-o manualmente."
+    "fallback": "Endereço selecionado. Copie-o manualmente.",
+    "title": "Como participar e encontrar parceiros de pesquisa",
+    "before": "Antes de nos escrever",
+    "independent": "Posso participar sem vínculo com uma universidade ou instituto?",
+    "affiliation": "Sim. Pesquisadores independentes são bem-vindos. Conte em que está trabalhando ou que questão gostaria de investigar com outras pessoas.",
+    "papers": "É preciso enviar publicações?",
+    "links": "Links para artigos e perfis acadêmicos são opcionais. Uma ideia, um rascunho ou uma dúvida sobre um método pode iniciar a conversa.",
+    "collaborate": "Como os membros colaboram?"
   },
   "members": {
     "independent": "Pesquisador independente",
@@ -53,7 +61,9 @@
     "search": "Buscar por título ou autor",
     "placeholder": "Título ou autor",
     "empty": "Nenhum trabalho encontrado.",
-    "reset": "Limpar filtros"
+    "reset": "Limpar filtros",
+    "questions": "Questões de pesquisa",
+    "terms": "Termos acadêmicos"
   },
   "fields": {
     "physics": "Física estatística",

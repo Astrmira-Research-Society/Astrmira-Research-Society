@@ -9,6 +9,7 @@ export function normal(text: string) {
   return text.normalize('NFKC').toLowerCase()
     .replace(/https?:\/\/(?:(?:dx\.)?doi\.org\/|orcid\.org\/|(?:www\.)?zenodo\.org\/records\/|arxiv\.org\/(?:abs|pdf)\/)/g, '')
     .replace(/\bdoi:\s*/g, '')
+    .replace(/\b([a-z]{2,})['’]s\b/g, '$1')
     .replace(/\b(\d{4})-(\d{4})-(\d{4})-(\d{3}[\dx])\b/g, '$1$2$3$4')
     .replace(/[‐‑‒–—-]/g, ' ')
     .replace(/\b([a-z]{2,})\s*(\d+)\s*([a-z])\b/g, '$1 $2 $3')

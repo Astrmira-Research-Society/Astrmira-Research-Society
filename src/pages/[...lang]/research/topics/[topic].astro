@@ -1,5 +1,6 @@
 ---
 import { collections, collectionSchema } from '../../../../data/discovery';
+import { questionGroups } from '../../../../data/questions';
 import Site from '../../../../layouts/Site.astro';
 import Works from '../../../../components/Works.astro';
 import PaperFigure from '../../../../components/PaperFigure.astro';
@@ -13,6 +14,7 @@ export function getStaticPaths(){
 interface Props {lang:Language;topic:Topic}
 const {lang,topic}=Astro.props, u=words[lang];
 const {title,introduction,works:group,authors}=collections.find(c=>c.id===topic)!;
+const questions=questionGroups.find(g=>g.id===topic);
 const schema=collectionSchema(title,introduction,group);
 ---
 <Site lang={lang} title={title} section="research" slug={'topics/'+topic} description={introduction} schema={schema}>
@@ -23,6 +25,8 @@ const schema=collectionSchema(title,introduction,group);
       <div class="prose" lang="en" dir="ltr"><h1 dir="auto">{title}</h1><p class="authors" dir="ltr">{authors.map((a,i)=><>{i>0?' · ':''}{a.member
         ? <a href={url(lang,'members/'+a.member)}>{a.name}</a> : a.name}</>)}</p><p dir="auto">{introduction}</p></div>
     </div>
-    <section class="split profile-research"><div class="side"><h2>{text(lang).members.works}</h2><Link href={url(lang,'research')+'?topic='+topic}>{u.shelf}</Link></div><Works lang={lang} papers={group} withResults/></section>
+    <section class="split profile-research"><div class="side"><h2>{text(lang).members.works}</h2><Link href={url(lang,'research')+'?topic='+topic}>{u.shelf}</Link>
+      {questions && <div><Link href={'/questions/#'+topic}>{text(lang).library.questions}</Link></div>}
+    </div><Works lang={lang} papers={group} withResults/></section>
   </article>
 </Site>
