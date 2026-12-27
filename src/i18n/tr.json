@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Kütüphane",
-    "description": "Üyelerin ve çalışma arkadaşlarının ön baskıları.",
+    "description": "Astrmira üyelerinin ve birlikte çalıştıkları araştırmacıların ön baskıları, sistematik çalışmaları ve monografileri. Sonuçları ve kaynakları yazar, konu veya DOI ile bulun.",
     "filter": "Alana göre süz",
     "all": "Tümü",
     "search": "Başlık veya yazar ara",
@@ -60,7 +60,8 @@
     "maths": "Matematik",
     "cs": "Bilgisayar bilimi",
     "astro": "Astrofizik",
-    "particle": "Parçacık fiziği"
+    "particle": "Parçacık fiziği",
+    "other": "Diğer araştırmalar"
   },
   "book": {
     "open": "Aç",
@@ -82,7 +83,7 @@
     "vision": "Kendi araştırmalarının niteliğiyle saygınlık kazanan uluslararası bir bilim topluluğu olmayı amaçlıyoruz. Konferanslar düzenlemek, akademik dergiler yayımlamak ve imkânlarımız elverdiğinde araştırma desteği vermek istiyoruz."
   },
   "letter": {
-    "invitation": "Her alandan ve farklı geçmişlerden araştırmacıları bekliyoruz.",
+    "invitation": "Astrmira, her alandan bağımsız araştırmacıları ve üniversite ya da araştırma enstitülerinde çalışan meslektaşlarını taslak paylaşmaya ve ortak araştırmalar yürütmeye davet ediyor.",
     "body": "Katılmak isterseniz bize yazın. İlgi alanlarınızdan, güncel çalışmalarınızdan veya tartışmak istediğiniz bir sorudan söz edebilirsiniz. Dilerseniz akademik profilinize ya da bir çalışmanıza bağlantı ekleyin.",
     "reply": "Her iletiyi dikkatle okuyup e-postayla yanıtlıyoruz."
   }

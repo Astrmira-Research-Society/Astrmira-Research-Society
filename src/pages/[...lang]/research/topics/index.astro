@@ -1,4 +1,5 @@
 ---
+import { fieldList } from '../../../../data/discovery';
 import Site from '../../../../layouts/Site.astro';
 import Link from '../../../../components/Link.astro';
 import Icon from '../../../../components/Icon.astro';
@@ -7,7 +8,7 @@ import legends from '../../../../i18n/sky.json';
 import words from '../../../../i18n/reader.json';
 import library from '../../../../i18n/library.json';
 import {languagePaths,url,type Language,text,dateLabel} from '../../../../data/site';
-import {topics, paperPath, type Topic} from '../../../../data/research';
+import { papers, fieldLabel, topics, paperPath, type Topic} from '../../../../data/research';
 import {regions,connections} from '../../../../data/sky';
 import '../../../../styles/sky.css';
 export const getStaticPaths = languagePaths;
@@ -16,7 +17,8 @@ const {lang} = Astro.props, u=words[lang], legend=legends[lang], t=text(lang);
 const topicUrl = (id: Topic) => url(lang,'research/topics/'+id);
 const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.read, loading:u.loading, error:u.error};
 ---
-<Site lang={lang} title={u.map} section="research" slug="topics">
+<Site lang={lang} title={u.map} section="research" slug="topics"
+  description={[u.map, u.topics, fieldList(lang, papers), t.home.library].join(' · ')}>
   <article class="wrap detail sky" data-labels={JSON.stringify(labels)}>
     <nav class="sky-head" aria-label={u.map}>
       <Link type="return" href={url(lang,'research')}>{t.home.library}</Link>
@@ -60,7 +62,7 @@ const labels = {...legend, topics:u.topics, pages:library[lang].pages, read:u.re
     <div id="sky-catalogue">
       {regions.map(({field,groups})=>(
         <section data-field={field}>
-          <h2>{t.fields[field]}</h2>
+          <h2>{fieldLabel(lang,field)}</h2>
           {groups.map(({id,papers})=>(
             <section data-topic={id} lang="en" dir="ltr">
               <h3><a href={topicUrl(id)}>{topics[id].title}</a></h3>

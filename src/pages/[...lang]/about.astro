@@ -1,4 +1,5 @@
 ---
+import { github } from '../../data/identity';
 import Site from '../../layouts/Site.astro';
 import Intro from '../../components/Intro.astro';
 import Link from '../../components/Link.astro';
@@ -24,6 +25,7 @@ const chapters = ['purpose','activities','vision'] as const;
       <div class="ways">
         <Link href={url(lang,'members')}>{t.nav.members}</Link>
         <Link href={url(lang,'join')}>{t.nav.join}</Link>
+        <Link type="out" href={github}>GitHub</Link>
       </div>
     </div>
   </div>

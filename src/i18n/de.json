@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Bibliothek",
-    "description": "Preprints der Mitglieder und ihrer Forschungspartner.",
+    "description": "Preprints, systematische Studien und Monografien der Mitglieder von Astrmira und ihrer Forschungspartner. Finden Sie Ergebnisse und Quellen nach Autor, Thema oder DOI.",
     "filter": "Nach Fachgebiet filtern",
     "all": "Alle",
     "search": "Nach Titel oder Autor suchen",
@@ -60,7 +60,8 @@
     "maths": "Mathematik",
     "cs": "Informatik",
     "astro": "Astrophysik",
-    "particle": "Teilchenphysik"
+    "particle": "Teilchenphysik",
+    "other": "Weitere Forschung"
   },
   "book": {
     "open": "Öffnen",
@@ -82,7 +83,7 @@
     "vision": "Wir möchten zu einer international anerkannten wissenschaftlichen Gesellschaft mit eigener Forschung heranwachsen. Wir wollen Tagungen veranstalten, Fachzeitschriften herausgeben und später auch Forschungsvorhaben finanziell fördern."
   },
   "letter": {
-    "invitation": "Wir begrüßen Forschende aller Fachrichtungen und mit unterschiedlichen Werdegängen.",
+    "invitation": "Astrmira lädt unabhängige Forschende und Angehörige von Hochschulen und Forschungsinstituten aller Fachgebiete ein, Entwürfe zu besprechen und gemeinsam zu forschen.",
     "body": "Wenn Sie mitmachen möchten, schreiben Sie uns kurz, was Sie interessiert, woran Sie gerade arbeiten oder welche Fragen Sie gern diskutieren würden. Links zu Ihrer wissenschaftlichen Webseite oder zu eigenen Arbeiten sind willkommen.",
     "reply": "Wir lesen jede Nachricht sorgfältig und antworten per E-Mail."
   }

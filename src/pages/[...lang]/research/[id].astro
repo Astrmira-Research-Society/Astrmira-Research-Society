@@ -1,5 +1,5 @@
 ---
-import {paperPath,topics,related,sharedByline} from '../../../data/research';
+import { fieldLabel, paperPath,topics,related,sharedByline} from '../../../data/research';
 import {schema,citations,references} from '../../../data/bibliography';
 import ui from '../../../i18n/reader.json';
 import CitationHead from '../../../components/CitationHead.astro';
@@ -51,7 +51,7 @@ const book=volumeOf(p), l=library[lang];
         {book ? <div class="detail-plate"><BookCover paper={p}/></div> : <div class="detail-plate" style={'--study: study-'+p.id}>
           <PaperFigure figure={p.figure} />
         </div>}
-        <div class="legend">{t.fields[p.field]} · <a href={url(lang,'research')+'?form='+p.form}>{l[p.form]}</a></div>
+        <div class="legend">{fieldLabel(lang,p.field)} · <a href={url(lang,'research')+'?form='+p.form}>{l[p.form]}</a></div>
         <div class="date">{p.venue || t.book.preprint} <span>·</span> <time datetime={p.date}>{dateLabel(lang,p.date)}</time></div>
         <a class="topic-ref" lang="en" dir="ltr" href={url(lang,'research/topics/'+p.topic)}>{topic}<Icon name="arrow"/></a>
       </aside>

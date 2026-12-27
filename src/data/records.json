@@ -1,6 +1,7 @@
 [
   {
     "id": "25297946",
+    "topic": "graphs",
     "date": "2026-12-27",
     "original": "The two largest extension counts of Latin rectangles",
     "authors": [
@@ -67,6 +68,7 @@
   },
   {
     "id": "25275316",
+    "topic": "orders",
     "date": "2026-12-27",
     "original": "Bounded independence under parallel and adaptive threshold tests",
     "authors": [
@@ -134,6 +136,7 @@
   },
   {
     "id": "25332713",
+    "topic": "astro",
     "date": "2026-12-27",
     "original": "The observational resolution limit of dark matter cores and cusps",
     "authors": [
@@ -214,6 +217,7 @@
   },
   {
     "id": "25332637",
+    "topic": "ising",
     "date": "2026-12-27",
     "original": "Ground-state entanglement in the quantum Sherrington–Kirkpatrick model",
     "authors": [
@@ -295,6 +299,7 @@
   },
   {
     "id": "25665478",
+    "topic": "fk",
     "date": "2026-12-27",
     "original": "Conformal geometry of critical FK–Ising clusters in six dimensions",
     "authors": [
@@ -368,6 +373,7 @@
   },
   {
     "id": "25665323",
+    "topic": "orders",
     "date": "2026-12-26",
     "original": "From cap sets to large sets avoiding 3x + y = 2z + 2w",
     "authors": [
@@ -431,6 +437,7 @@
   },
   {
     "id": "25665340",
+    "topic": "graphs",
     "date": "2026-12-26",
     "original": "Ehrhart positivity and sharp coefficient comparisons for generalized snake posets",
     "authors": [
@@ -489,6 +496,7 @@
   },
   {
     "id": "25665360",
+    "topic": "astro",
     "date": "2026-12-26",
     "original": "Which time delays identify the Hubble constant?",
     "authors": [
@@ -553,6 +561,7 @@
   },
   {
     "id": "25665366",
+    "topic": "neutrinos",
     "date": "2026-12-26",
     "original": "How well can light-lepton data predict tau-neutrino rates?",
     "authors": [
@@ -612,6 +621,7 @@
   },
   {
     "id": "25665446",
+    "topic": "astro",
     "date": "2026-12-26",
     "original": "Magnetic pressure at solar wind switchback boundaries: How much of a dip comes from averaging the field?",
     "authors": [
@@ -687,6 +697,7 @@
   },
   {
     "id": "25665452",
+    "topic": "graphs",
     "date": "2026-12-26",
     "original": "Asymptotically optimal signings of Paley matrices",
     "authors": [
@@ -750,6 +761,7 @@
   },
   {
     "id": "25326955",
+    "topic": "logic",
     "date": "2026-12-25",
     "original": "Transcendence and Thresholds for the Total Variation Distance of Labelled Markov Chains",
     "authors": [
@@ -855,6 +867,7 @@
   },
   {
     "id": "25297734",
+    "topic": "correspondence",
     "date": "2026-12-25",
     "original": "The Post Correspondence Problem Is Undecidable with Three Pairs",
     "authors": [
@@ -950,6 +963,7 @@
   },
   {
     "id": "25628962",
+    "topic": "graphs",
     "date": "2026-12-25",
     "original": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
     "authors": [
@@ -1013,6 +1027,7 @@
   },
   {
     "id": "25629005",
+    "topic": "adic",
     "date": "2026-12-25",
     "original": "The finite part of Riesz energy on self-similar sets",
     "authors": [
@@ -1070,6 +1085,7 @@
   },
   {
     "id": "25629011",
+    "topic": "fk",
     "date": "2026-12-25",
     "original": "The boundary mixing exponent of critical FK–Ising in dimensions four and higher",
     "authors": [
@@ -1127,6 +1143,7 @@
   },
   {
     "id": "25629015",
+    "topic": "astro",
     "date": "2026-12-25",
     "original": "When a detector track decides a galaxy redshift",
     "authors": [
@@ -1189,6 +1206,7 @@
   },
   {
     "id": "25629014",
+    "topic": "graphs",
     "date": "2026-12-25",
     "original": "When are random lifts of a Hamiltonian graph Hamiltonian?",
     "authors": [
@@ -1247,6 +1265,7 @@
   },
   {
     "id": "25629010",
+    "topic": "video",
     "date": "2026-12-25",
     "original": "Which Video Would You Keep? Evaluating Scores at Selection Time",
     "authors": [
@@ -1315,6 +1334,7 @@
   },
   {
     "id": "25629007",
+    "topic": "neutrinos",
     "date": "2026-12-25",
     "original": "How Much Exposure Is One Bit of Recoil Angle Worth?",
     "authors": [
@@ -1373,6 +1393,7 @@
   },
   {
     "id": "25458535",
+    "topic": "fk",
     "date": "2026-12-25",
     "original": "Three-Point Connectivity in FK–Ising: From Vertices to Sets",
     "authors": [
@@ -1449,6 +1470,7 @@
   },
   {
     "id": "25582715",
+    "topic": "graphs",
     "date": "2026-12-25",
     "original": "Extremal Eulerian Orientations and the Error in Pauling's Estimate",
     "authors": [
@@ -1527,6 +1549,7 @@
   },
   {
     "id": "25297877",
+    "topic": "orders",
     "date": "2026-12-25",
     "original": "A Coefficient-Uniform Power Gain for Four-Term Invariant Equations",
     "authors": [
@@ -1611,6 +1634,7 @@
   },
   {
     "id": "25582794",
+    "topic": "symbolic",
     "date": "2026-12-25",
     "original": "When Do Substring Compositions Count Ribbon Schur Functions?",
     "authors": [
@@ -1690,6 +1714,7 @@
   },
   {
     "id": "25582786",
+    "topic": "motion",
     "date": "2026-12-25",
     "original": "When Does a Gaussian Spectral Estimate Bound Dissipation?",
     "authors": [
@@ -1761,6 +1786,7 @@
   },
   {
     "id": "25582781",
+    "topic": "probability",
     "date": "2026-12-25",
     "original": "Which Spectral Perturbations Change Gaussian Persistence?",
     "authors": [
@@ -1841,6 +1867,7 @@
   },
   {
     "id": "25582737",
+    "topic": "potts",
     "date": "2026-12-25",
     "original": "Equilibrium and Repeated Phase Transitions in Locally Tree-Like Potts Models",
     "authors": [
@@ -1913,6 +1940,7 @@
   },
   {
     "id": "25582799",
+    "topic": "probability",
     "date": "2026-12-25",
     "original": "Nine Signs and the Lower Tail of Quadratic Rademacher Forms",
     "authors": [
@@ -1984,6 +2012,7 @@
   },
   {
     "id": "25582772",
+    "topic": "graphs",
     "date": "2026-12-25",
     "original": "Matching Roots in the Inner Gap of Left-Sided Ramanujan Hypergraphs",
     "authors": [
@@ -2051,6 +2080,7 @@
   },
   {
     "id": "25095290",
+    "topic": "regret",
     "date": "2026-12-25",
     "original": "Physical Conservation Collapse, Coupled Flux Modes, and Mode Quotients in Minimax-Regret Rectangle Selection",
     "authors": [
@@ -2156,6 +2186,7 @@
   },
   {
     "id": "25609698",
+    "topic": "astro",
     "date": "2026-12-25",
     "original": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
     "authors": [
@@ -2227,6 +2258,7 @@
   },
   {
     "id": "25609487",
+    "topic": "astro",
     "date": "2026-12-25",
     "original": "When Two Redshifts Are Both in the Spectrum: Repeated DESI Observations of GAMA Targets",
     "authors": [
@@ -2301,6 +2333,7 @@
   },
   {
     "id": "25609702",
+    "topic": "astro",
     "date": "2026-12-25",
     "original": "Can a missed periastron mimic orbital decay in WASP-12 b?",
     "authors": [
@@ -2399,6 +2432,7 @@
   },
   {
     "id": "25609696",
+    "topic": "fk",
     "date": "2026-12-25",
     "original": "Critical FK–Ising in Six Dimensions: Arms, Capacity and Spanning Clusters",
     "authors": [
@@ -2470,6 +2504,7 @@
   },
   {
     "id": "25606755",
+    "topic": "video",
     "date": "2026-12-25",
     "original": "Same Playback, Different Choices: A Reproducibility Test for Video Reward Models",
     "authors": [
@@ -2546,6 +2581,7 @@
   },
   {
     "id": "25609515",
+    "topic": "ising",
     "date": "2026-12-25",
     "original": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
     "authors": [
@@ -2616,6 +2652,7 @@
   },
   {
     "id": "25609517",
+    "topic": "probability",
     "date": "2026-12-25",
     "original": "How Many True Extremes Can a Calibrated Detector Find?",
     "authors": [
@@ -2681,6 +2718,7 @@
   },
   {
     "id": "25609413",
+    "topic": "fk",
     "date": "2026-12-25",
     "original": "The One-Arm Probability for Five-Dimensional FK–Ising",
     "authors": [
@@ -2739,6 +2777,7 @@
   },
   {
     "id": "25578116",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "The Post Correspondence Problem: From Three Tiles to Free Groups",
     "authors": [
@@ -2975,6 +3014,7 @@
   },
   {
     "id": "25570578",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "Low complexity and decidability in Post correspondence",
     "authors": [
@@ -3040,6 +3080,7 @@
   },
   {
     "id": "25570641",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "Computable trajectories, uncomputable observation times",
     "authors": [
@@ -3112,6 +3153,7 @@
   },
   {
     "id": "25422882",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "The Four Smallest Universal Generators by Word Equality",
     "authors": [
@@ -3187,6 +3229,7 @@
   },
   {
     "id": "25570855",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "Bounded residuals in circular PCP: two repetitions are decidable, three are not",
     "authors": [
@@ -3256,6 +3299,7 @@
   },
   {
     "id": "25570847",
+    "topic": "groups",
     "date": "2026-12-23",
     "original": "Equalizer ranks and residually free doubles",
     "authors": [
@@ -3324,6 +3368,7 @@
   },
   {
     "id": "25570845",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "One persistent bit in a local count",
     "authors": [
@@ -3392,6 +3437,7 @@
   },
   {
     "id": "25570869",
+    "topic": "symbolic",
     "date": "2026-12-23",
     "original": "Three-word codes on the line: delay and disjoint factorizations",
     "authors": [
@@ -3468,6 +3514,7 @@
   },
   {
     "id": "25458838",
+    "topic": "correspondence",
     "date": "2026-12-23",
     "original": "Recurrence, Entropy and Discovery in a Unique Infinite Post Correspondence Solution",
     "authors": [
@@ -3558,6 +3605,7 @@
   },
   {
     "id": "25422772",
+    "topic": "groups",
     "date": "2026-12-23",
     "original": "Undecidable Equalizers and the Exact Cost of Recovery",
     "authors": [
@@ -3643,6 +3691,7 @@
   },
   {
     "id": "25570867",
+    "topic": "symbolic",
     "date": "2026-12-23",
     "original": "Mapping classes of low-complexity subshifts and the symmetries of discrete time",
     "authors": [
@@ -3712,6 +3761,7 @@
   },
   {
     "id": "25570871",
+    "topic": "logic",
     "date": "2026-12-23",
     "original": "Undecidable returns in a fixed automatic walk",
     "authors": [
@@ -3771,6 +3821,7 @@
   },
   {
     "id": "25501803",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "When Contracting Runs Makes Pattern Avoidance Undecidable",
     "authors": [
@@ -3834,6 +3885,7 @@
   },
   {
     "id": "25501859",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Equalizer Rank Can Jump While All Finite Tree Ranks Stay Fixed",
     "authors": [
@@ -3897,6 +3949,7 @@
   },
   {
     "id": "25501869",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "How Often Must a Variable Tile Be Used in Post Correspondence?",
     "authors": [
@@ -3973,6 +4026,7 @@
   },
   {
     "id": "25501959",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "One Nonregular Degree for Three-Tile Correspondence with Bounded Marker Lag",
     "authors": [
@@ -4041,6 +4095,7 @@
   },
   {
     "id": "25501995",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "The Least Frequent Tile Controls Delay in Injective Post Correspondence",
     "authors": [
@@ -4108,6 +4163,7 @@
   },
   {
     "id": "25456228",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Two Cyclic Directions and One Unmatched Marker in Free-Group Correspondence",
     "authors": [
@@ -4189,6 +4245,7 @@
   },
   {
     "id": "25456015",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "Three Notions of Rank, One Decidability Threshold for Post Correspondence",
     "authors": [
@@ -4263,6 +4320,7 @@
   },
   {
     "id": "25269660",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "Which linear combinations of Lee–Yang zeros are monotone?",
     "authors": [
@@ -4356,6 +4414,7 @@
   },
   {
     "id": "25156159",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "Sharp susceptibility bounds and rigidity of Lee–Yang zeros",
     "authors": [
@@ -4476,6 +4535,7 @@
   },
   {
     "id": "25458426",
+    "topic": "rare",
     "date": "2026-12-21",
     "original": "Almost linearly many Lee–Yang zeros below the bulk edge of a random lift",
     "authors": [
@@ -4544,6 +4604,7 @@
   },
   {
     "id": "25458504",
+    "topic": "fk",
     "date": "2026-12-21",
     "original": "A logarithmic enhancement of the wired one-arm probability in four-dimensional FK-Ising",
     "authors": [
@@ -4599,6 +4660,7 @@
   },
   {
     "id": "25156188",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "Minimizers and stability of the transverse-field Ising gap",
     "authors": [
@@ -4710,6 +4772,7 @@
   },
   {
     "id": "25458550",
+    "topic": "rare",
     "date": "2026-12-21",
     "original": "Where is the Lee–Yang edge in a gapless ferromagnet?",
     "authors": [
@@ -4779,6 +4842,7 @@
   },
   {
     "id": "25458574",
+    "topic": "rare",
     "date": "2026-12-21",
     "original": "Which zero comes first? Poisson precursors in a diluted Ising ferromagnet",
     "authors": [
@@ -4844,6 +4908,7 @@
   },
   {
     "id": "25458801",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Undecidable Membership in Stable Domains of Free-Group Embeddings",
     "authors": [
@@ -4903,6 +4968,7 @@
   },
   {
     "id": "25458819",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Fixed Points and Equalizers at Infinity in Free Groups",
     "authors": [
@@ -4972,6 +5038,7 @@
   },
   {
     "id": "25458821",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Decidable Word Orbits and Universal Conjugacy Orbits",
     "authors": [
@@ -5048,6 +5115,7 @@
   },
   {
     "id": "25458823",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Five States and One Twist in Doubly Twisted Conjugacy",
     "authors": [
@@ -5122,6 +5190,7 @@
   },
   {
     "id": "25458842",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Finite Equalizers and Regular Ends of Free-Group Embeddings",
     "authors": [
@@ -5186,6 +5255,7 @@
   },
   {
     "id": "25458840",
+    "topic": "groups",
     "date": "2026-12-21",
     "original": "Large Periodic Subgroups without Nontrivial Fixed Points",
     "authors": [
@@ -5254,6 +5324,7 @@
   },
   {
     "id": "25458861",
+    "topic": "correspondence",
     "date": "2026-12-21",
     "original": "What Can Tile Counts Tell Us about Post Correspondence?",
     "authors": [
@@ -5323,6 +5394,7 @@
   },
   {
     "id": "25458863",
+    "topic": "adic",
     "date": "2026-12-21",
     "original": "Zariski Closures of Graph-Directed Similarities",
     "authors": [
@@ -5382,6 +5454,7 @@
   },
   {
     "id": "25459127",
+    "topic": "rare",
     "date": "2026-12-21",
     "original": "One hub, many Lee–Yang zeros",
     "authors": [
@@ -5447,6 +5520,7 @@
   },
   {
     "id": "25459231",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "Ordered susceptibility from a single high-temperature isotherm",
     "authors": [
@@ -5512,6 +5586,7 @@
   },
   {
     "id": "25459233",
+    "topic": "graphs",
     "date": "2026-12-21",
     "original": "Recovering short cycles from a window of polynomial zeros",
     "authors": [
@@ -5574,6 +5649,7 @@
   },
   {
     "id": "25459235",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "The first Lee–Yang zero in a frustrated Ising model",
     "authors": [
@@ -5635,6 +5711,7 @@
   },
   {
     "id": "25459237",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "How many Lee–Yang zeros lie on the first scale?",
     "authors": [
@@ -5709,6 +5786,7 @@
   },
   {
     "id": "25270058",
+    "topic": "ising",
     "date": "2026-12-21",
     "original": "Lee–Yang zeros on random lifts: a common random shift from criticality to the Airy edge",
     "authors": [
@@ -5812,6 +5890,7 @@
   },
   {
     "id": "25456175",
+    "topic": "correspondence",
     "date": "2026-12-20",
     "original": "Post Correspondence Is Undecidable for Elementary Morphisms of Width Two",
     "authors": [
@@ -5876,6 +5955,7 @@
   },
   {
     "id": "25456187",
+    "topic": "groups",
     "date": "2026-12-20",
     "original": "A Two-Generator Howson Group with Unbounded Intersection Ranks",
     "authors": [
@@ -5935,6 +6015,7 @@
   },
   {
     "id": "25422789",
+    "topic": "correspondence",
     "date": "2026-12-20",
     "original": "A Sharp Logarithmic Threshold for Injective Post Correspondence: The Cost of Approaching the Threshold",
     "authors": [
@@ -6003,6 +6084,7 @@
   },
   {
     "id": "25456189",
+    "topic": "correspondence",
     "date": "2026-12-20",
     "original": "When No Computable Invariant Proves Nonexistence in Post Correspondence",
     "authors": [
@@ -6075,6 +6157,7 @@
   },
   {
     "id": "25422819",
+    "topic": "correspondence",
     "date": "2026-12-20",
     "original": "Regular Proofs and Undecidable Reachability in Post Correspondence",
     "authors": [
@@ -6156,6 +6239,7 @@
   },
   {
     "id": "25456226",
+    "topic": "correspondence",
     "date": "2026-12-20",
     "original": "When Is an Equality Language Context-Free?",
     "authors": [
@@ -6233,6 +6317,7 @@
   },
   {
     "id": "25456232",
+    "topic": "adic",
     "date": "2026-12-20",
     "original": "Critical Projections of 2-adic Mahler Sets",
     "authors": [
@@ -6297,6 +6382,7 @@
   },
   {
     "id": "25422867",
+    "topic": "groups",
     "date": "2026-12-19",
     "original": "The Nilpotency Class of SSP Groups and the Maximal Order of Finite Examples",
     "authors": [
@@ -6364,6 +6450,7 @@
   },
   {
     "id": "25422854",
+    "topic": "groups",
     "date": "2026-12-19",
     "original": "Conjugacy Degrees in a One-Letter HNN Extension of the Free Group of Rank Two",
     "authors": [
@@ -6422,6 +6509,7 @@
   },
   {
     "id": "25422810",
+    "topic": "correspondence",
     "date": "2026-12-19",
     "original": "How Slowly Can Unmatched Output Grow in Post Correspondence?",
     "authors": [
@@ -6485,6 +6573,7 @@
   },
   {
     "id": "25422682",
+    "topic": "groups",
     "date": "2026-12-19",
     "original": "Quadratic Ranks of Equalizers of Free-Group Embeddings",
     "authors": [
@@ -6542,6 +6631,7 @@
   },
   {
     "id": "25397557",
+    "topic": "correspondence",
     "date": "2026-12-18",
     "original": "From Two to Three Pairs: Witnesses and Counting in Post Correspondence",
     "authors": [
@@ -6610,6 +6700,7 @@
   },
   {
     "id": "25397533",
+    "topic": "correspondence",
     "date": "2026-12-18",
     "original": "Polynomial-Time Post Correspondence in Free Groups of Source Rank Two",
     "authors": [
@@ -6682,6 +6773,7 @@
   },
   {
     "id": "25397525",
+    "topic": "correspondence",
     "date": "2026-12-18",
     "original": "Three Pairs in Infinite Post Correspondence: Solution Spaces and the Cost of Alignment",
     "authors": [
@@ -6750,6 +6842,7 @@
   },
   {
     "id": "25397511",
+    "topic": "logic",
     "date": "2026-12-18",
     "original": "Undecidability in Dimension Three: Orbits, Membership and Freeness of Integral Matrices",
     "authors": [
@@ -6818,6 +6911,7 @@
   },
   {
     "id": "25332488",
+    "topic": "correspondence",
     "date": "2026-12-18",
     "original": "The Complexity of Marked Post Correspondence",
     "authors": [
@@ -6894,6 +6988,7 @@
   },
   {
     "id": "25332777",
+    "topic": "correspondence",
     "date": "2026-12-18",
     "original": "Post Correspondence Remains Undecidable with Unique Equality Continuation",
     "authors": [
@@ -6974,6 +7069,7 @@
   },
   {
     "id": "25332687",
+    "topic": "motion",
     "date": "2026-12-17",
     "original": "How Much Dissipation Can a Single Trajectory Certify?",
     "authors": [
@@ -7034,6 +7130,7 @@
   },
   {
     "id": "25332597",
+    "topic": "ising",
     "date": "2026-12-17",
     "original": "A Local Variational Principle for Attractive Systems",
     "authors": [
@@ -7102,6 +7199,7 @@
   },
   {
     "id": "25332540",
+    "topic": "graphs",
     "date": "2026-12-17",
     "original": "Log-Concavity of Maximum Flows in Random Networks",
     "authors": [
@@ -7161,6 +7259,7 @@
   },
   {
     "id": "25332340",
+    "topic": "graphs",
     "date": "2026-12-17",
     "original": "The Euclidean Algorithm Maximizes Four-Cycles in Regular Bipartite Graphs",
     "authors": [
@@ -7234,6 +7333,7 @@
   },
   {
     "id": "25327411",
+    "topic": "astro",
     "date": "2026-12-17",
     "original": "The Angular Resolution of Pulsar Timing Arrays",
     "authors": [
@@ -7310,6 +7410,7 @@
   },
   {
     "id": "25327394",
+    "topic": "orders",
     "date": "2026-12-17",
     "original": "Small Complete Progression-Free Sets in Finite Vector Spaces",
     "authors": [
@@ -7373,6 +7474,7 @@
   },
   {
     "id": "25327310",
+    "topic": "fourier",
     "date": "2026-12-17",
     "original": "Sharp Markov and Bernstein Inequalities for Restricted Coefficients",
     "authors": [
@@ -7448,6 +7550,7 @@
   },
   {
     "id": "25327137",
+    "topic": "logic",
     "date": "2026-12-17",
     "original": "Small Probabilistic Automata with Undecidable Acceptance Problems",
     "authors": [
@@ -7523,6 +7626,7 @@
   },
   {
     "id": "25327084",
+    "topic": "geometry",
     "date": "2026-12-17",
     "original": "Points Surrounding the Origin in High Dimensions",
     "authors": [
@@ -7594,6 +7698,7 @@
   },
   {
     "id": "25298006",
+    "topic": "graphs",
     "date": "2026-12-16",
     "original": "How Few Perfect Matchings Can a Regular Bipartite Graph Have?",
     "authors": [
@@ -7652,6 +7757,7 @@
   },
   {
     "id": "25297997",
+    "topic": "motion",
     "date": "2026-12-16",
     "original": "The Cost of a Spectral Peak in Dissipation and States",
     "authors": [
@@ -7710,6 +7816,7 @@
   },
   {
     "id": "25297919",
+    "topic": "graphs",
     "date": "2026-12-16",
     "original": "The Birthday Paradox for Nonbacktracking Walks",
     "authors": [
@@ -7773,6 +7880,7 @@
   },
   {
     "id": "25275281",
+    "topic": "orders",
     "date": "2026-12-16",
     "original": "Entropy of Random Permutation Orders Below and Across the Shannon Point",
     "authors": [
@@ -7828,6 +7936,7 @@
   },
   {
     "id": "25275233",
+    "topic": "orders",
     "date": "2026-12-16",
     "original": "Exact Lengths and Sharp Weights for Subsequences with Bounded Turns",
     "authors": [
@@ -7883,6 +7992,7 @@
   },
   {
     "id": "25275109",
+    "topic": "motion",
     "date": "2026-12-16",
     "original": "How Many Observations Does It Take to Detect Hidden Dissipation?",
     "authors": [
@@ -7938,6 +8048,7 @@
   },
   {
     "id": "25270017",
+    "topic": "ising",
     "date": "2026-12-16",
     "original": "Ising cumulants and the first Lee–Yang zero on random lifts",
     "authors": [
@@ -7993,6 +8104,7 @@
   },
   {
     "id": "25269881",
+    "topic": "ising",
     "date": "2026-12-16",
     "original": "Ising laws with a Lee–Yang gap: exact mixtures and sharp variance bounds",
     "authors": [
@@ -8049,6 +8161,7 @@
   },
   {
     "id": "25275332",
+    "topic": "motion",
     "date": "2026-12-16",
     "original": "One Junction Suffices for Arbitrarily Many Optimal Resetting Rates",
     "authors": [
@@ -8104,6 +8217,7 @@
   },
   {
     "id": "25269854",
+    "topic": "ising",
     "date": "2026-12-16",
     "original": "One site versus two in the inverse Lee–Yang problem",
     "authors": [
@@ -8159,6 +8273,7 @@
   },
   {
     "id": "25275260",
+    "topic": "orders",
     "date": "2026-12-16",
     "original": "Perfect Sidon Sets of Odd Order and the Classification at Order Five",
     "authors": [
@@ -8214,6 +8329,7 @@
   },
   {
     "id": "25203424",
+    "topic": "motion",
     "date": "2026-12-15",
     "original": "Counting hidden velocities from a single trajectory",
     "authors": [
@@ -8283,6 +8399,7 @@
   },
   {
     "id": "25203293",
+    "topic": "logic",
     "date": "2026-12-15",
     "original": "Forgetting Is Not Enough: The Complexity of Finite-Window Decisions in Hidden Markov Models",
     "authors": [
@@ -8357,6 +8474,7 @@
   },
   {
     "id": "25242533",
+    "topic": "geometry",
     "date": "2026-12-15",
     "original": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
     "authors": [
@@ -8450,6 +8568,7 @@
   },
   {
     "id": "25203347",
+    "topic": "motion",
     "date": "2026-12-15",
     "original": "How many variables must change sign under time reversal?",
     "authors": [
@@ -8505,6 +8624,7 @@
   },
   {
     "id": "25203245",
+    "topic": "logic",
     "date": "2026-12-15",
     "original": "Minimum Rank in Irreducible Matrix Semigroups",
     "authors": [
@@ -8569,6 +8689,7 @@
   },
   {
     "id": "25236253",
+    "topic": "fourier",
     "date": "2026-12-15",
     "original": "Shape and Sharp Decay of Fourier Equilibrium Measures on an Interval",
     "authors": [
@@ -8637,6 +8758,7 @@
   },
   {
     "id": "25235987",
+    "topic": "fourier",
     "date": "2026-12-15",
     "original": "Sharp Bernstein–Nikolskii Constants on Expanding Tori",
     "authors": [
@@ -8695,6 +8817,7 @@
   },
   {
     "id": "25236228",
+    "topic": "motion",
     "date": "2026-12-15",
     "original": "Testing and approximation share a sharp dimension threshold in Gaussian motion with memory",
     "authors": [
@@ -8763,6 +8886,7 @@
   },
   {
     "id": "25203113",
+    "topic": "logic",
     "date": "2026-12-15",
     "original": "The Computability of Memory Exponents Depends on the Loss",
     "authors": [
@@ -8818,6 +8942,7 @@
   },
   {
     "id": "25236351",
+    "topic": "motion",
     "date": "2026-12-15",
     "original": "The cost of certifying the last hidden dimension in a Gaussian time series",
     "authors": [
@@ -8878,6 +9003,7 @@
   },
   {
     "id": "25203395",
+    "topic": "motion",
     "date": "2026-12-15",
     "original": "The cost of resolving memory in Gaussian motion",
     "authors": [
@@ -8939,6 +9065,7 @@
   },
   {
     "id": "25202792",
+    "topic": "correspondence",
     "date": "2026-12-15",
     "original": "The Exact Decidability Threshold for the Infinite Post Correspondence Problem",
     "authors": [
@@ -8994,6 +9121,7 @@
   },
   {
     "id": "25236092",
+    "topic": "fourier",
     "date": "2026-12-15",
     "original": "The First Correction to High-Dimensional Nikolskii Constants Changes Sign at p = 2",
     "authors": [
@@ -9052,6 +9180,7 @@
   },
   {
     "id": "25235851",
+    "topic": "orders",
     "date": "2026-12-15",
     "original": "Unique Multiset Sums Below the Subset Count: A Classification of Finite Abelian Groups",
     "authors": [
@@ -9110,6 +9239,7 @@
   },
   {
     "id": "25203182",
+    "topic": "logic",
     "date": "2026-12-15",
     "original": "Universal Slices of a Planar Self-Affine Set",
     "authors": [
@@ -9171,6 +9301,7 @@
   },
   {
     "id": "25235967",
+    "topic": "fourier",
     "date": "2026-12-15",
     "original": "Zeros of Extremal Polynomials and Point Evaluation on the Circle",
     "authors": [
@@ -9229,6 +9360,7 @@
   },
   {
     "id": "25162261",
+    "topic": "geometry",
     "date": "2026-12-14",
     "original": "Envelopes of Cubic Polynomials and Strong Epsilon-Nets for Axis-Parallel Ellipses",
     "authors": [
@@ -9290,6 +9422,7 @@
   },
   {
     "id": "25162227",
+    "topic": "geometry",
     "date": "2026-12-14",
     "original": "Hitting Every Facet of an Inscribed 4-Polytope Can Require Almost Every Vertex",
     "authors": [
@@ -9350,6 +9483,7 @@
   },
   {
     "id": "25162252",
+    "topic": "geometry",
     "date": "2026-12-14",
     "original": "Sharp Asymptotics for Strong Epsilon-Nets of Halfspaces and Balls",
     "authors": [
@@ -9410,6 +9544,7 @@
   },
   {
     "id": "25162256",
+    "topic": "geometry",
     "date": "2026-12-14",
     "original": "Sharp LP Integrality Gaps for Euclidean Navigable Graphs",
     "authors": [
@@ -9470,6 +9605,7 @@
   },
   {
     "id": "25156221",
+    "topic": "ising",
     "date": "2026-12-13",
     "original": "Determinantal powers of matching polynomials",
     "authors": [
@@ -9528,6 +9664,7 @@
   },
   {
     "id": "25156092",
+    "topic": "ising",
     "date": "2026-12-13",
     "original": "Estimating zero-free disks and strips from samples and moments",
     "authors": [
@@ -9590,6 +9727,7 @@
   },
   {
     "id": "25156008",
+    "topic": "ising",
     "date": "2026-12-13",
     "original": "Variance and the nearest zero of a Laplace transform",
     "authors": [
@@ -9647,6 +9785,7 @@
   },
   {
     "id": "25095564",
+    "topic": "regret",
     "date": "2026-12-11",
     "original": "Aspect-Constrained, Area-Capped, and Simultaneous-Order Minimax-Regret Rectangle Selection",
     "authors": [
@@ -9701,6 +9840,7 @@
   },
   {
     "id": "25095456",
+    "topic": "systems",
     "date": "2026-12-11",
     "original": "Exact Erasure Ambiguity, Saturation Thresholds, and Nominated-Byte Recovery for the Adler-32 Checksum",
     "authors": [
@@ -9750,6 +9890,7 @@
   },
   {
     "id": "25095593",
+    "topic": "regret",
     "date": "2026-12-11",
     "original": "Exact Geometry, Multi-Line Hierarchies, and Seat-Price Frontiers for Four-Dimensional Priced Regret-Minimizing Sets",
     "authors": [
@@ -9804,6 +9945,7 @@
   },
   {
     "id": "25094585",
+    "topic": "regret",
     "date": "2026-12-11",
     "original": "Minimax Regret for Free: Robust Maximum-Flux Rectangles via Shared-Boundary Cancellation",
     "authors": [
@@ -9861,6 +10003,7 @@
   },
   {
     "id": "25095540",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Physical-Quota Moment Representations under Quadratic Normalizers: Exact Multiplicity Atom Laws, Monodromy Secants, and Certified Rational Inner Boxes",
     "authors": [
@@ -9910,6 +10053,7 @@
   },
   {
     "id": "25095431",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Rational Moment Optimization under Arbitrary Exterior-Pole Multiplicities: Projective Multidegrees, Dense Real Attainment, Exposed Faces, and Confluent Gram Compression",
     "authors": [
@@ -9959,6 +10103,7 @@
   },
   {
     "id": "25094920",
+    "topic": "regret",
     "date": "2026-12-11",
     "original": "Regret-Minimizing Sets for Uncertain Users: A Dimension Trichotomy",
     "authors": [
@@ -10010,6 +10155,7 @@
   },
   {
     "id": "25095336",
+    "topic": "logic",
     "date": "2026-12-11",
     "original": "Retirable Recovery State, Scalar Handoff, and Guard-Feasibility Boundaries for Finite-State Bayesian Filters",
     "authors": [
@@ -10063,6 +10209,7 @@
   },
   {
     "id": "25095057",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Sequential Minimax Observation Design under Decay: Adaptive Equivalence, Low-Dimensional Convex Reduction, and Regularity Boundaries",
     "authors": [
@@ -10117,6 +10264,7 @@
   },
   {
     "id": "25095184",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Set-Membership Recovery under Uncertain Decay: Loss-Flux Convexification, Ordered Sweeps, Tolerance-Stable Gaps, and Calibrated NP-Completeness",
     "authors": [
@@ -10170,6 +10318,7 @@
   },
   {
     "id": "25095500",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Spectrahedral Shadows of Real Two-Pairing Bilinear Pencils: Complete Classification, Rational Trace Descent, and Exact Decision",
     "authors": [
@@ -10219,6 +10368,7 @@
   },
   {
     "id": "25094848",
+    "topic": "systems",
     "date": "2026-12-11",
     "original": "Stricter Is Not Safer: An Experimental Study of Correctness Oracles in Data Systems",
     "authors": [
@@ -10268,6 +10418,7 @@
   },
   {
     "id": "25095618",
+    "topic": "systems",
     "date": "2026-12-11",
     "original": "Transactional Endpoint Receipts, Online History Certificates, and Snapshot Coherence for Native SQL Pagination",
     "authors": [
@@ -10322,6 +10473,7 @@
   },
   {
     "id": "25095128",
+    "topic": "recovery",
     "date": "2026-12-11",
     "original": "Window-Channel Identifiability and Rate-Capped Phase Limits in Minimax Recovery under Decay",
     "authors": [
@@ -10375,6 +10527,7 @@
   },
   {
     "id": "2612-11517",
+    "topic": "systems",
     "date": "2026-12-07",
     "original": "TriviumDB: Resource-Bounded Embedded Vector, Graph, and Document Storage for Agentic Data Engineering",
     "authors": [
@@ -10421,6 +10574,7 @@
   },
   {
     "id": "2611-22159",
+    "topic": "systems",
     "date": "2026-11-17",
     "original": "Pelorus: Warped-Product Graph Indexing for Hyperbolic Vector Search",
     "authors": [
@@ -10462,6 +10616,7 @@
   },
   {
     "id": "24263064",
+    "topic": "systems",
     "date": "2026-11-16",
     "original": "Certify the Ranking, Share the Read: Output Contracts, Ownership Boundaries, and Shared-Read I/O for Exact Top-k Retrieval",
     "authors": [
@@ -10523,6 +10678,7 @@
   },
   {
     "id": "24264350",
+    "topic": "logic",
     "date": "2026-11-16",
     "original": "From Retirable Recovery State to Finite-Suffix Certificates: Bounded-Memory Assurance and Model-Uncertainty Boundaries for Finite-State Bayesian Filters",
     "authors": [
@@ -10582,6 +10738,7 @@
   },
   {
     "id": "24264760",
+    "topic": "regret",
     "date": "2026-11-16",
     "original": "Minimax-Regret Rectangle Selection under Shared Boundaries and Coupled Flux Modes: Time–Space Algorithms, APSP Reductions, and Conservation Boundaries",
     "authors": [
@@ -10646,6 +10803,7 @@
   },
   {
     "id": "24264578",
+    "topic": "recovery",
     "date": "2026-11-16",
     "original": "Optimal Recovery of Cumulative Production under Decay: Sequential Convex Reduction, Window-Channel Contrasts, and Calibration Boundaries",
     "authors": [
@@ -10714,6 +10872,7 @@
   },
   {
     "id": "24263537",
+    "topic": "recovery",
     "date": "2026-11-16",
     "original": "When Hessian Fidelity Fails: Finite-Action Reversals, Readout Rank, and Action-Scale Laws in Latent Gaussian Learning",
     "authors": [
@@ -10776,6 +10935,7 @@
   },
   {
     "id": "rs-11536138",
+    "topic": "quant",
     "date": "2026-11-02",
     "original": "Beyond Alignment: The Retrieval Value of Offline Teacher Information",
     "authors": [
@@ -10810,6 +10970,7 @@
   },
   {
     "id": "2610-22771",
+    "topic": "quant",
     "date": "2026-10-16",
     "original": "Cross-Precision Transfer, Non-Local Context, and Capacity-Readout Boundaries of Scale Calibration in Low-Bit LLMs",
     "authors": [
@@ -10858,6 +11019,7 @@
   },
   {
     "id": "2609-09867",
+    "topic": "quant",
     "date": "2026-09-09",
     "original": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
     "authors": [
@@ -10906,6 +11068,7 @@
   },
   {
     "id": "2609-09854",
+    "topic": "quant",
     "date": "2026-09-09",
     "original": "When Does Low-Bit Quantization Preserve the Decisions of Vector Search?",
     "authors": [

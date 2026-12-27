@@ -1,21 +1,55 @@
 ---
 import { dateLabel, text, url, type Language } from '../data/site';
-import { type Paper } from '../data/research';
+import { resultIndex } from '../data/results';
+import ui from '../i18n/reader.json';
+import { fieldLabel, type Paper } from '../data/research';
 import Icon from './Icon.astro';
 import library from '../i18n/library.json';
-interface Props { lang: Language; papers: Paper[] }
-const { lang, papers } = Astro.props;
+interface Props { lang: Language; papers: Paper[]; withResults?: boolean }
+const { lang, papers, withResults = false } = Astro.props;
 ---
 <ul class="paper-list">
-  {papers.map(p => <li>
+  {papers.map(p => {
+    const results = withResults ? resultIndex(p) : [];
+    return <li>
     <a class="paper-row" href={url(lang,'research/'+p.id)}>
       <span class="mini" style={'--study: study-'+p.id}><img src={'/figures/'+(p.figure || 'default')+'.svg'} width="240" height="150" alt="" loading="lazy" /></span>
       <div class="row-copy">
-        <div class="notation"><span>{text(lang).fields[p.field]}</span>{p.form!=='article' && <><em></em>{library[lang][p.form]}</>}<em></em>{p.venue || text(lang).book.preprint}</div>
+        <div class="notation"><span>{fieldLabel(lang,p.field)}</span>{p.form!=='article' && <><em></em>{library[lang][p.form]}</>}<em></em>{p.venue || text(lang).book.preprint}</div>
         <h3 lang="en" dir="ltr">{p.original}</h3>
         <div class="byline" dir="ltr">{p.authors.map(a=>a.name).join(', ')}</div>
       </div>
       <time datetime={p.date}>{dateLabel(lang,p.date)}</time><Icon name="arrow" />
     </a>
-  </li>)}
+    {results.length > 0 && <details class="result-links">
+      <summary>{ui[lang].contributions} <span>{results.length}</span></summary>
+      <div lang="en" dir="ltr">
+        {results.map(r => <a href={r.url}><span>{r.title}</span><small>p. {r.page}</small></a>)}
+      </div>
+    </details>}
+  </li>})}
 </ul>
+
+<style>
+  .result-links {
+    margin-inline-start: calc(clamp(111px, 9vw, 148px) + clamp(18px, 2.1vw, 42px));
+    margin-block: -16px 26px;
+    color: var(--blue);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  li:last-child .result-links { margin-block: 14px 0; }
+  summary { width: fit-content; cursor: pointer; padding-block: 4px; }
+  summary span { margin-inline-start: .5em; color: var(--fine); font-variant-numeric: tabular-nums; }
+  .result-links div { margin-top: 10px; }
+  .result-links a {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 1.2rem;
+    padding-block: .6em; border-top: 1px solid var(--hair);
+    font: 1.12rem/1.45 var(--serif); overflow-wrap: anywhere;
+  }
+  .result-links a:is(:hover,:focus-visible) span { text-decoration: underline; text-underline-offset: .2em; }
+  small { white-space: nowrap; color: var(--fine); font: .8rem var(--sans); }
+  @media (max-width: 900px) {
+    .result-links { margin-inline-start: 0; margin-block-start: 0; }
+  }
+</style>

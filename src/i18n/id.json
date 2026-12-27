@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Pustaka riset",
-    "description": "Pracetak karya anggota dan rekan penelitian mereka.",
+    "description": "Pracetak, kajian sistematis, dan monograf anggota Astrmira beserta rekan penelitiannya. Temukan hasil dan sumber berdasarkan penulis, topik, atau DOI.",
     "filter": "Saring menurut bidang",
     "all": "Semua",
     "search": "Cari judul atau penulis",
@@ -60,7 +60,8 @@
     "maths": "Matematika",
     "cs": "Ilmu komputer",
     "astro": "Astrofisika",
-    "particle": "Fisika partikel"
+    "particle": "Fisika partikel",
+    "other": "Riset lainnya"
   },
   "book": {
     "open": "Buka",
@@ -82,7 +83,7 @@
     "vision": "Kami ingin tumbuh menjadi perkumpulan ilmiah internasional yang dihargai karena mutu risetnya sendiri. Kami berharap dapat mengadakan konferensi, menerbitkan jurnal, dan kelak menyediakan hibah riset."
   },
   "letter": {
-    "invitation": "Kami menyambut peneliti dari segala bidang dan latar belakang.",
+    "invitation": "Astrmira mengundang peneliti independen serta peneliti universitas dan lembaga riset dari semua bidang untuk bertukar draf dan melakukan riset bersama.",
     "body": "Untuk bergabung, kirim surel kepada kami. Ceritakan minat, pekerjaan saat ini, atau pertanyaan yang ingin Anda bahas dengan rekan lain. Anda juga boleh menyertakan tautan ke profil akademik atau karya yang ingin dibagikan.",
     "reply": "Kami membaca setiap pesan dengan saksama dan membalas melalui surel."
   }

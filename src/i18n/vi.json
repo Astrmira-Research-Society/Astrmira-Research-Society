@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Thư viện",
-    "description": "Bản thảo trước xuất bản của các thành viên và cộng sự.",
+    "description": "Bản thảo trước xuất bản, nghiên cứu có hệ thống và sách chuyên khảo của các thành viên Astrmira cùng cộng sự. Tìm kết quả và nguồn theo tác giả, chủ đề hoặc DOI.",
     "filter": "Lọc theo lĩnh vực",
     "all": "Tất cả",
     "search": "Tìm theo tiêu đề hoặc tác giả",
@@ -60,7 +60,8 @@
     "maths": "Toán học",
     "cs": "Khoa học máy tính",
     "astro": "Vật lý thiên văn",
-    "particle": "Vật lý hạt"
+    "particle": "Vật lý hạt",
+    "other": "Nghiên cứu khác"
   },
   "book": {
     "open": "Mở",
@@ -82,7 +83,7 @@
     "vision": "Chúng tôi mong xây dựng một hội khoa học quốc tế có uy tín nhờ chất lượng nghiên cứu độc lập. Trong tương lai, hội hướng tới tổ chức hội nghị, xuất bản tạp chí và tài trợ nghiên cứu khi có điều kiện."
   },
   "letter": {
-    "invitation": "Chúng tôi chào đón các nhà nghiên cứu thuộc mọi lĩnh vực và hoàn cảnh.",
+    "invitation": "Astrmira chào đón các nhà nghiên cứu độc lập và đồng nghiệp tại các trường đại học, viện nghiên cứu thuộc mọi lĩnh vực cùng trao đổi bản thảo và hợp tác nghiên cứu.",
     "body": "Nếu muốn tham gia, bạn hãy viết cho chúng tôi về mối quan tâm, công việc hiện tại hoặc một câu hỏi muốn thảo luận cùng đồng nghiệp. Bạn có thể gửi kèm liên kết đến hồ sơ học thuật hoặc công trình muốn chia sẻ.",
     "reply": "Chúng tôi đọc kỹ từng thư và trả lời qua email."
   }

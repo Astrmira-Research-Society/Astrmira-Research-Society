@@ -1,21 +1,25 @@
 ---
+import { collectionSchema, fieldList } from '../../../data/discovery';
+import { societyNames } from '../../../data/identity';
 import Site from '../../../layouts/Site.astro';
 import Icon from '../../../components/Icon.astro';
 import ReadPaper from '../../../components/ReadPaper.astro';
 import Binding from '../../../components/Binding.astro';
 import BookCover from '../../../components/BookCover.astro';
+import LibraryLinks from '../../../components/LibraryLinks.astro';
 import LibraryChoice from '../../../components/LibraryChoice.astro';
 import { languagePaths, text, locales, url, type Language } from '../../../data/site';
 import words from '../../../i18n/reader.json';
 import library from '../../../i18n/library.json';
-import { fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
+import { fieldLabel, fields, papers, topics, categories as subjects, paperPath } from '../../../data/research';
 import { resultsOf } from '../../../data/results';
 import ResearchFilter from '../../../components/ResearchFilter.astro';
 export const getStaticPaths = languagePaths;
 interface Props { lang: Language }
 const { lang } = Astro.props;
 const t = text(lang);
-const {heading:title,description} = t.library;
+const title = t.library.heading;
+const description = t.library.description + ' ' + fieldList(lang,papers);
 const u=words[lang];
 const volumes = [...papers].sort((a,b)=>b.date.localeCompare(a.date));
 const months=[...new Set(volumes.map(p=>p.date.slice(0,7)))];
@@ -25,8 +29,8 @@ const monthLabel = new Intl.DateTimeFormat(locales[lang].tag, {
 });
 const categories = fields.filter(id=>papers.some(p=>p.field===id));
 ---
-<Site lang={lang} section="research" title={title} description={description}>
-  <div class="wrap inside library" data-open={t.book.open} data-close={t.book.close} data-loading={u.loading} data-error={u.error}>
+<Site lang={lang} section="research" title={title} description={description} schema={collectionSchema(title,description,volumes)}>
+  <div class="wrap inside library" data-society={JSON.stringify(societyNames)} data-open={t.book.open} data-close={t.book.close} data-loading={u.loading} data-error={u.error}>
     <svg aria-hidden="true" width="0" height="0" style="position:absolute">
     <defs>
       <clipPath id="ab-paper-profile" clipPathUnits="objectBoundingBox">
@@ -54,7 +58,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       <div class="facet-fields">
         <LibraryChoice name="field" label={library[lang].field}>
           <option value="">{library[lang].field}</option>
-          {categories.map(id=><option value={id}>{t.fields[id]}</option>)}
+          {categories.map(id=><option value={id}>{fieldLabel(lang,id)}</option>)}
         </LibraryChoice>
         <LibraryChoice name="topic" label={u.topics}>
           <option value="">{t.library.all}</option>
@@ -80,6 +84,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
       </LibraryChoice>
     </div>
     <output id="index-status"></output>
+    <LibraryLinks lang={lang}/>
     <div class="ab-shelf">{volumes.map(p=><Binding lang={lang} paper={p} />)}</div>
     <div class="catalogue">{volumes.map(p=>{
       const paperName=p.original;
@@ -89,7 +94,7 @@ const categories = fields.filter(id=>papers.some(p=>p.field===id));
           {p.form==='monograph' ? <BookCover paper={p}/> : <img alt="" loading="lazy" width="240" height="150" src={'/figures/'+p.figure+'.svg'}/>}
         </a>
         <div class="cat-copy">
-          <div class="cat-meta"><span>{t.fields[p.field]}</span><span>{library[lang][p.form]}</span><time dir="ltr">{p.date}</time></div>
+          <div class="cat-meta"><span>{fieldLabel(lang,p.field)}</span><span>{library[lang][p.form]}</span><time dir="ltr">{p.date}</time></div>
           <h2 lang="en" dir="ltr"><a href={href}>{paperName}</a></h2>
           <div class="cat-by" dir="ltr">{p.authors.map(a=>a.name).join(' · ')}</div>
           {p.abstract&&<details><summary>{u.abstract}</summary><p lang="en" dir="ltr">{p.abstract}</p></details>}

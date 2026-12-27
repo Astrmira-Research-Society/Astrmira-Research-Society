@@ -2,6 +2,7 @@
 import Site from '../../layouts/Site.astro';
 import Link from '../../components/Link.astro';
 import { papers, doiLink, paperPath } from '../../data/research';
+import { commonTerms, workList } from '../../data/discovery';
 import { origin, workPath } from '../../data/bibliography';
 import { volumeOf } from '../../data/monographs';
 
@@ -11,12 +12,7 @@ const monthLabel = new Intl.DateTimeFormat('en-GB', { month: 'long', year: 'nume
 const schema = {
   '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Astrmira Research Bibliography',
   url: origin + '/papers/',
-  mainEntity: {
-    '@type': 'ItemList',
-    itemListElement: works.map((p,i) => ({
-      '@type':'ListItem', position: i + 1, url: origin + workPath(p), name: p.original,
-    })),
-  },
+  mainEntity: workList(works),
 };
 ---
 <Site lang="en" localized={false} section="research" title="Bibliography" schema={schema}
@@ -26,7 +22,7 @@ const schema = {
     <div class="split title">
       <h1>Bibliography</h1>
       <div class="exports">
-        <span>All records</span>
+        {commonTerms.length > 0 && <a href="#keywords">Keyword index</a>}
         <a href="/papers/library.bib" download>BibTeX</a>
         <a href="/papers/library.ris" download>RIS</a>
         <a href="/research/index.json">JSON</a>
@@ -41,7 +37,8 @@ const schema = {
             <time datetime={p.date}>{p.date.slice(8)}</time>
             <div>
               <h3><a href={workPath(p)}>{p.original}</a></h3>
-              <p>{p.authors.map(a=>a.name).join(', ')}</p>
+              <p>{p.authors.map((a,i)=><>{i?', ':''}{a.member
+                ? <a href={'/en/members/'+a.member+'/'}>{a.name}</a> : a.name}</>)}</p>
               <div class="formats">
                 <a href={doiLink(p)}>{p.doi}</a>
                 {p.pages > 0 ? <>
@@ -59,9 +56,30 @@ const schema = {
           </li>)}
       </ol>
     </section>)}
+    {commonTerms.length > 0 && <section class="split month" id="keywords">
+      <div>
+        <h2>Keyword index</h2>
+        <p>Terms shared by two or more works.</p>
+        <a class="exports" href="/research/concepts.json">All keywords · JSON</a>
+      </div>
+      <div class="index">
+        {commonTerms.map(term=><details id={term.anchor}>
+          <summary>{term.name}<small>{term.works.length}</small></summary>
+          {term.works.map(p=><a href={workPath(p)}>{p.original}</a>)}
+        </details>)}
+      </div>
+    </section>}
   </article>
 </Site>
 <style>
+  #keywords, details { scroll-margin-top: 2rem; }
+  .index { min-width: 0; padding-block: 1.2rem; }
+  details { padding: .6rem 0; }
+  details + details { border-top: 1px solid var(--hair); }
+  details:target { color: var(--blue); }
+  summary { cursor: pointer; font: 460 1.3rem/1.45 var(--serif); overflow-wrap: anywhere; }
+  summary small { float: right; font: .85rem/2 var(--sans); color: var(--fine); }
+  details a { display: block; color: var(--blue); padding: .5rem 1.3rem; line-height: 1.5; }
   .bibliography { max-width: 1210px; }
   .title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1.4rem; padding-bottom: 3.5rem; }
   h1,h2,h3 { font-family: var(--serif); font-weight: 460; letter-spacing: -.024em; }
@@ -88,3 +106,15 @@ const schema = {
     .exports, .formats { font-size: 13px; }
   }
 </style>
+
+<script>
+  function showKeyword() {
+    if (!location.hash.startsWith('#term-')) return;
+    let id: string;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const term = document.getElementById(id);
+    if (term instanceof HTMLDetailsElement) term.open = true;
+  }
+  showKeyword();
+  window.addEventListener('hashchange', showKeyword);
+</script>

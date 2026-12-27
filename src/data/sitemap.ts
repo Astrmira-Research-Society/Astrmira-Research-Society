@@ -8,12 +8,11 @@ import { categories, featuredBooks, homeSelection, papers, worksOf } from './res
 import { members } from './members';
 
 const catalogue = 'src/data/records.json';
-const covers = 'src/data/covers.json';
 const profiles = 'src/data/members.ts';
 const selections = 'src/data/research.ts';
 const subjectIndex = 'src/data/topics.ts';
 const sky = 'src/data/sky.ts';
-const sources = [catalogue, covers, profiles, selections, subjectIndex, sky, 'content', 'public/papers',
+const sources = [catalogue, profiles, selections, subjectIndex, sky, 'content', 'public/papers',
   ...languages.map(lang => 'src/i18n/' + lang + '.json')];
 
 function git(...args: string[]) {
@@ -79,19 +78,17 @@ async function history() {
   }
   for await (const { path, date, data } of snapshots(revisions)) {
     if (path === catalogue) {
-      const items: typeof records = data;
+      const items: (Omit<typeof records[number], 'topic'> & { topic?: string })[] = data;
       const list = items.map(p => {
         track('record/' + p.id, p, date);
-        const entry = [p.id, p.original, p.date, p.doi, p.authors.map(a => a.name), !!p.pages, p.form];
+        const entry = [p.id, p.original, p.date, p.doi, p.authors.map(a => a.name), !!p.pages, p.form, p.topic, p.keywords];
         track('entry/' + p.id, entry, date);
         return entry;
       });
       track('list', list, date);
       track('sky-links', items.map(p => [p.id, p.relations]), date);
-    } else if (path === covers) {
-      const bindings: Record<string, { topic: string }> = data;
       const groups = new Map<string, string[]>();
-      for (const [id, { topic }] of Object.entries(bindings)) {
+      for (const {id, topic = 'other'} of items) {
         if (!groups.has(topic)) groups.set(topic, []);
         groups.get(topic)!.push(id);
       }
@@ -126,20 +123,20 @@ export async function sitemapDates() {
   for (const p of records) add(workPath(p), 'text/' + p.id, 'record/' + p.id);
   add('/papers/', 'list');
   for (const lang of languages) {
-    add(url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id),
+    add(lang === 'en' ? '/' : url(lang), lang + '/', selections, profiles, ...homeSelection.map(p => 'entry/' + p.id),
       ...featuredBooks.flatMap(p => ['entry/' + p.id, 'text/' + p.id]));
     add(url(lang, 'about'), lang + '/about');
     add(url(lang, 'join'), lang + '/join');
     add(url(lang, 'members'), lang + '/members', profiles);
     for (const m of members) {
-      add(url(lang, 'members/' + m.slug), lang + '/members', profiles,
-        ...worksOf(m.slug).map(p => 'entry/' + p.id));
+      add(url(lang, 'members/' + m.slug), lang + '/members', profiles, subjectIndex,
+        ...worksOf(m.slug).map(p => 'record/' + p.id));
     }
     add(url(lang, 'research'), lang + '/research', 'list', 'topics', subjectIndex);
     add(url(lang, 'research/topics'), 'topics', 'list', subjectIndex, sky, 'sky-links');
   }
   for (const topic of categories) {
-    const entries = papers.filter(p => p.topic === topic).map(p => 'entry/' + p.id);
+    const entries = papers.filter(p => p.topic === topic).flatMap(p => ['record/' + p.id, 'text/' + p.id]);
     add(topicPath(topic), 'topic/' + topic, subjectIndex, ...entries);
   }
   return pages;

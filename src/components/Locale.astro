@@ -55,7 +55,8 @@ const { mode = 'site' } = Astro.props;
         target = legacy[1] === 'home' ? '' : legacy[1] + '/' + (id ? id + '/' : '');
         url.hash = '';
       }
-      url.pathname = '/' + lang + '/' + target;
+      // Keep an explicit language choice on /en/ even for visitors whose browser prefers another language.
+      url.pathname = !target && !prefix && !requested && lang === defaultLanguage ? '/' : '/' + lang + '/' + target;
       url.searchParams.delete('lang');
       if (url.href !== location.href) {
         location.replace(url.href);

@@ -1,0 +1,35 @@
+---
+import { members } from '../data/members';
+import { categories, topics } from '../data/research';
+import { contact, text, url, type Language } from '../data/site';
+import { societyRef } from '../data/identity';
+import ui from '../i18n/reader.json';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const t = text(lang);
+const to = (path: string) => url(lang, path);
+const links = [
+  { label: t.nav.about, href: to('about'), terms: [societyRef.name, '星芒', t.text.intro, t.chapters.activities, 'about'] },
+  { label: t.nav.join, href: to('join'), terms: [societyRef.name, t.letter.invitation, t.letter.body, contact, 'join membership contact email'] },
+  { label: t.nav.members, href: to('members'), terms: [societyRef.name, t.members.independent, t.home.directory, 'members researchers'] },
+  { label: ui[lang].map, href: to('research/topics'), terms: [ui[lang].topics, 'research map'] },
+  ...members.map(m => ({ label: m.name, href: to('members/'+m.slug), terms: [m.orcid] })),
+  ...categories.map(id => ({ label: topics[id].title, href: to('research/topics/'+id), terms: [] })),
+];
+---
+<nav class="lookup-links" aria-label={t.controls.nav} hidden>
+  {links.map(link => <a hidden href={link.href} data-match={[link.label,...link.terms].join(' ')}>
+    <bdi>{link.label}</bdi> <span aria-hidden="true">→</span>
+  </a>)}
+</nav>
+<style>
+  .lookup-links:not([hidden]) {
+    display: flex; flex-wrap: wrap; gap: .65em 2em;
+    margin: 1em 0; padding-block: 1em; border-block: 1px solid var(--hair);
+    font: 500 .94rem/1.5 var(--sans); color: var(--blue);
+  }
+  .lookup-links span { margin-inline-start: .4em; display: inline-block; }
+  .lookup-links a:hover bdi { text-decoration: underline; text-underline-offset: .25em; }
+  .lookup-links:dir(rtl) span { transform: rotate(180deg); }
+</style>

@@ -1,3 +1,4 @@
+import { origin, personRef, societyRef } from './identity';
 import { institutions, paperPath, type Paper, paperByDoi, topics } from './research';
 import referenceLists from './references.json';
 import { workPath, topicPath } from './indexing';
@@ -5,7 +6,7 @@ import { chaptersOf, volumeOf, editionsOf, editionPath } from './monographs';
 export { workPath };
 const refs: Record<string, { page: number; text: string }[]> = referenceLists;
 export const references = (p: Paper) => refs[p.id] || [];
-export const origin = 'https://astrmira.org';
+export { origin } from './identity';
 export const latestDate = (p: Paper) =>
   p.versions.reduce((last, v) => (v.date > last ? v.date : last), p.date);
 const escapeBib = (s: string) => s.replace(/[&%#$__]/g, '\\$&');
@@ -82,6 +83,7 @@ export function metadata(p: Paper) {
     date: p.date,
     updated: latestDate(p),
     authors: p.authors,
+    authorProfiles: p.authors.map(a => personRef(a).url ?? null),
     language: 'en',
     type: p.type ?? 'preprint',
     status: p.venue,
@@ -101,6 +103,7 @@ export function metadata(p: Paper) {
     abstract: p.abstract || undefined,
     keywords: p.keywords,
     topic: p.topic,
+    field: p.field,
     subject: topics[p.topic].title,
     topicUrl: origin + topicPath(p.topic),
     license: p.license,
@@ -151,20 +154,15 @@ export function schema(p: Paper) {
     creativeWorkStatus: p.venue || 'Preprint',
     abstract: p.abstract || undefined,
     keywords: p.keywords,
+    about: { '@type': 'Thing', name: row.subject, url: row.topicUrl },
     license: p.license === 'cc-by-4.0' ? 'https://creativecommons.org/licenses/by/4.0/' : undefined,
     sameAs: [p.sourceUrl, ...p.also.map((d) => 'https://doi.org/' + d)],
     author: p.authors.map((a) => ({
-      '@type': 'Person',
-      name: a.name,
+      ...personRef(a),
       familyName: a.family,
       givenName: a.given,
-      affiliation: institutions(a).map(name => ({ '@type': 'Organization', name })),
-      '@id': a.orcid ? 'https://orcid.org/' + a.orcid : undefined,
-      url: a.member
-        ? origin + '/en/members/' + a.member + '/'
-        : a.orcid
-          ? 'https://orcid.org/' + a.orcid
-          : undefined,
+      affiliation: institutions(a).map(name =>
+        name === societyRef.name ? societyRef : { '@type': 'Organization', name }),
     })),
     encoding: p.pages
       ? [

@@ -1,3 +1,4 @@
+import { normal, queryTerms, contains, institutionQuery } from './query';
 import { indicator } from './indicator';
 
 const section = document.querySelector<HTMLElement>('.library')!;
@@ -116,7 +117,11 @@ const paging = section.querySelector<HTMLElement>('.paging')!;
 const allText = section.querySelector<HTMLInputElement>('#whole')!;
 const status = section.querySelector<HTMLOutputElement>('#index-status')!;
 const reset = section.querySelector<HTMLButtonElement>('.reset')!;
-const normal = (s: string) => s.normalize('NFKC').toLowerCase().replaceAll(/\s+/g, ' ');
+const resolveName = institutionQuery(section);
+const links = section.querySelector<HTMLElement>('.lookup-links')!;
+const destinations = Array.from(links.querySelectorAll<HTMLAnchorElement>('a'), a => ({
+  a, words: normal(a.dataset.match!),
+}));
 const corpus = new Map(volumes.map((b) => [b, normal(b.dataset.words!)]));
 type Finding = { id: string; title: string; statement: string; source?: string; page: number };
 const findings = new Map<string, { id: string; title: string; page: number; words: string }[]>();
@@ -179,11 +184,14 @@ let shelfSize = shelfPageSize();
 const pageSize = () => (view === 'list' ? 18 : shelfSize);
 let lastOrder = volumes.map((b) => b.dataset.id).join(',');
 const sortChoice = choices.find((s) => s.dataset.param === 'sort')!;
-function rank(b: HTMLElement, phrase: string) {
-  if (normal(b.dataset.title!).includes(phrase)) return 4;
-  if (corpus.get(b)!.includes(phrase)) return 3;
-  if (findings.get(b.dataset.id!)?.some((r) => r.words.includes(phrase))) return 2;
-  return Number(allText.checked && !!bodies?.[b.dataset.id!]?.includes(phrase));
+function rank(b: HTMLElement, phrase: string, words: string[]) {
+  const title = normal(b.dataset.title!);
+  const entry = corpus.get(b)!;
+  if (title.includes(phrase)) return 100;
+  const titleHits = words.filter(w => contains(title, w)).length;
+  const inEntry = words.every(w => contains(entry, w));
+  const result = findings.get(b.dataset.id!)?.some(r => words.every(w => contains(r.words, w)));
+  return 40 * titleHits / words.length + (entry.includes(phrase) ? 30 : inEntry ? 20 : 0) + (result ? 15 : 0);
 }
 async function prepare() {
   if (!allText.checked || bodies || loading) return;
@@ -211,7 +219,14 @@ function render(animate = true, bookId?: string) {
     shelfSize = shelfPageSize();
   }
   const size = pageSize();
-  const words = normal(search.value.trim()).split(' ').filter(Boolean);
+  const query = resolveName(search.value);
+  const phrase = normal(query);
+  const words = queryTerms(query);
+  for (const link of destinations) {
+    link.a.hidden = !phrase || !(link.words.includes(phrase) ||
+      (words.length > 1 && words.every(q => contains(link.words, q))));
+  }
+  links.hidden = destinations.every(link => link.a.hidden);
   if (words.length && !resultRequest) prepareFindings().then(() => render(false, opened?.dataset.id));
   const filters = choices.filter((s) => s.value && s.dataset.param !== 'sort');
   matches = volumes.filter((b) => {
@@ -219,9 +234,9 @@ function render(animate = true, bookId?: string) {
     if (filters.some((s) => !b.dataset[s.dataset.param!]!.split('|').includes(s.value))) return false;
     return words.every(
       (q) =>
-        corpus.get(b)!.includes(q) ||
-        findings.get(b.dataset.id!)?.some((r) => r.words.includes(q)) ||
-        (allText.checked && bodies?.[b.dataset.id!]?.includes(q)),
+        contains(corpus.get(b)!, q) ||
+        findings.get(b.dataset.id!)?.some((r) => contains(r.words, q)) ||
+        (allText.checked && contains(bodies?.[b.dataset.id!] ?? '', q)),
     );
   });
   const initial = sortChoice.options[0];
@@ -234,7 +249,7 @@ function render(animate = true, bookId?: string) {
     matches.sort((a, b) => a.dataset.title!.localeCompare(b.dataset.title!, document.documentElement.lang));
   else if (sort === 'asc') matches.reverse();
   else if (!sort && words.length) {
-    const scores = new Map(matches.map((b) => [b, rank(b, words.join(' '))]));
+    const scores = new Map(matches.map((b) => [b, rank(b, phrase, words)]));
     matches.sort((a, b) => scores.get(b)! - scores.get(a)!);
   }
   if (bookId) {
@@ -259,10 +274,10 @@ function render(animate = true, bookId?: string) {
     const row = rows.get(b.dataset.id!)!;
     b.hidden = list || !showing.has(b);
     row.hidden = !list || !showing.has(b);
-    if (b.dataset.form === 'monograph' && showing.has(b)) matchEdition(b, row, words.join(' '), list);
+    if (b.dataset.form === 'monograph' && showing.has(b)) matchEdition(b, row, phrase, list);
     const hits =
       words.length && showing.has(b)
-        ? findings.get(b.dataset.id!)?.filter((r) => words.every((q) => r.words.includes(q)))
+        ? findings.get(b.dataset.id!)?.filter((r) => words.every((q) => contains(r.words, q)))
         : [];
     const hit = hits?.length === 1 ? hits[0] : undefined;
     const details = b.querySelector<HTMLAnchorElement>('.ab-details')!;
@@ -298,7 +313,7 @@ function render(animate = true, bookId?: string) {
   paging
     .querySelectorAll('button')
     .forEach((b) => (b.disabled = b.dataset.page === '1' ? page === pages : page === 1));
-  none.hidden = matches.length !== 0;
+  none.hidden = matches.length !== 0 || (!links.hidden && !filters.length && form === 'all');
   mark();
   if (animate && !reduced.matches) {
     const items = Array.from(showing, (b) => (list ? rows.get(b.dataset.id!)! : b));

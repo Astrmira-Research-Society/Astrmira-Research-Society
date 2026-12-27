@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Research Library",
-    "description": "Browse preprints by members of Astrmira Research Society and their collaborators.",
+    "description": "Browse preprints, systematic studies and research monographs by Astrmira members and collaborators. Search results by author, topic or DOI and follow them to the source.",
     "filter": "Filter by field",
     "all": "All",
     "search": "Search by title or author",
@@ -60,7 +60,8 @@
     "maths": "Mathematics",
     "cs": "Computer science",
     "astro": "Astrophysics",
-    "particle": "Particle physics"
+    "particle": "Particle physics",
+    "other": "Other research"
   },
   "book": {
     "open": "Open",
@@ -82,7 +83,7 @@
     "vision": "We hope Astrmira will grow into an international scholarly society respected for the quality of its work and able to conduct research of its own. We aspire to host academic conferences, publish scholarly journals and, when resources permit, offer research grants."
   },
   "letter": {
-    "invitation": "Astrmira welcomes researchers from all disciplines and backgrounds.",
+    "invitation": "Independent researchers and colleagues at universities and research institutes are welcome to join Astrmira Research Society, exchange drafts and work together.",
     "body": "If you would like to join, please write to us. You might tell us about your research interests, your current work or a question you would like to discuss with colleagues. Feel free to include a link to your academic profile or any work you would like to share.",
     "reply": "We read each letter carefully and will reply by email."
   }

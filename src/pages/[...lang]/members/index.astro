@@ -1,4 +1,5 @@
 ---
+import { directorySchema } from '../../../data/discovery';
 import Site from '../../../layouts/Site.astro';
 import Link from '../../../components/Link.astro';
 import Icon from '../../../components/Icon.astro';
@@ -10,7 +11,8 @@ interface Props { lang: Language }
 const { lang } = Astro.props;
 const t = text(lang);
 ---
-<Site lang={lang} section="members" description={t.home.directory+' · '+t.members.note}>
+<Site lang={lang} section="members" schema={directorySchema(lang)}
+  description={[t.home.directory, members.map(m=>m.name).join(', '), t.members.note].join(' · ')}>
   <div class="inside wrap members">
     <header class="page-title">
       <h1>{t.nav.members}</h1>

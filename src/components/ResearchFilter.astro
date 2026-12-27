@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { text, type Language } from '../data/site';
-import { forms, type Field } from '../data/research';
+import { fieldLabel, forms, type Field } from '../data/research';
 import library from '../i18n/library.json';
 import words from '../i18n/reader.json';
 import '../styles/library.css';
@@ -15,7 +15,7 @@ const u = words[lang];
   <div class="filters" role="group" aria-label={categories ? site.library.filter : t.form}>
     {categories ? <>
       <button type="button" data-field="all" aria-pressed="true">{site.library.all}</button>
-      {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{site.fields[key]}</button>)}
+      {categories.map(key=><button type="button" data-field={key} aria-pressed="false">{fieldLabel(lang,key)}</button>)}
     </> : <>
       <button type="button" data-form="all" aria-pressed="true">{t.all}</button>
       {forms.map(key=><button type="button" data-form={key} aria-pressed="false">{t[key]}</button>)}

@@ -12,7 +12,7 @@ const { lang } = Astro.props;
 const t = text(lang);
 const name = societyName(lang);
 ---
-<Site lang={lang} section="home">
+<Site lang={lang} section="home" description={t.text.welcome}>
   <section class="front">
     <div class="mira" aria-hidden="true"><canvas width="1774" height="887"></canvas></div>
     <div class="wrap hero">

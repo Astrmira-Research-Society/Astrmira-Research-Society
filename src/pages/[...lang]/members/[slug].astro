@@ -6,7 +6,11 @@ import ResearchFilter from '../../../components/ResearchFilter.astro';
 import Link from '../../../components/Link.astro';
 import { languagePaths, profileText, text, url, dateLabel, type Language } from '../../../data/site';
 import { members, type Member } from '../../../data/members';
-import { worksOf, fields, selectPapers } from '../../../data/research';
+import ui from '../../../i18n/reader.json';
+import { memberProfile } from '../../../data/discovery';
+import { societyNames } from '../../../data/identity';
+import { searchText } from '../../../data/searchText';
+import { fields, selectPapers } from '../../../data/research';
 export function getStaticPaths() {
   return languagePaths().flatMap(({params,props})=>members.map(member=>({
     params:{...params,slug:member.slug},props:{...props,member}
@@ -16,21 +20,11 @@ interface Props { lang: Language; member: Member }
 const { lang, member: m } = Astro.props;
 const t = text(lang);
 const { name:title, role, affiliation } = profileText(lang,m);
-const papers = worksOf(m.slug).sort((a,b)=>b.date.localeCompare(a.date));
+const {works:papers, description, schema, subjects} = memberProfile(m, lang);
 const featured = selectPapers(m.featured ?? [], papers);
 const years = [...new Set(papers.map(p=>p.date.slice(0,4)))];
 const categories = fields.filter(field=>papers.some(p=>p.field===field));
 const orcid = m.orcid && 'https://orcid.org/'+m.orcid;
-const description = [title,role,affiliation,t.nav.members].filter(Boolean).join(' · ');
-const schema = {
-  '@context':'https://schema.org', '@type':'ProfilePage',
-  url:new URL(url(lang,'members/'+m.slug),Astro.site).href,
-  mainEntity:{
-    '@type':'Person','@id':orcid, name:title, jobTitle:role,
-    url:new URL(url('en','members/'+m.slug),Astro.site).href,
-    sameAs:[orcid, m.website].filter(Boolean),
-  },
-};
 ---
 <Site lang={lang} section="members" slug={m.slug} title={title} schema={schema} description={description}>
   <article class="inside wrap detail">
@@ -57,14 +51,20 @@ const schema = {
     {papers.length>0 && <section class="split profile-research" id="works">
       <div class="side">
         <h2>{t.members.works}</h2>
+        {subjects.length > 0 && <details class="profile-subjects">
+          <summary>{ui[lang].topics} · {subjects.length}</summary>
+          <ul>{subjects.map(s=><li><a href={url(lang,'research')+'?author='+encodeURIComponent(m.name)+'&topic='+s.id}>
+            <bdi lang="en">{s.name}</bdi><span>{s.count}</span>
+          </a></li>)}</ul>
+        </details>}
         <Link href={url(lang,'research')+'?view=list&author='+encodeURIComponent(m.name)}>{t.home.library}</Link>
       </div>
-      <div class="library bibliography">
+      <div class="library bibliography" data-society={JSON.stringify(societyNames)}>
         <ResearchFilter lang={lang} categories={categories} label={t.library.search}/>
         {years.map(year=><section class="year">
           <h3>{year}</h3>
           <ul>{papers.filter(p=>p.date.startsWith(year)).map(p=>
-            <li data-field={p.field} data-source={p.doi}>
+            <li data-field={p.field} data-source={searchText(p,lang)}>
               <a class="work" href={url(lang,'research/'+p.id)}>
                 <div>
                   <span class="work-title" lang="en" dir="ltr">{p.original}</span>
@@ -87,6 +87,7 @@ const schema = {
   </article>
 </Site>
 <script>
+  import { normal, queryTerms, contains, institutionQuery } from '../../../scripts/query';
   import { indicator } from '../../../scripts/indicator';
   const list = document.querySelector<HTMLElement>('.bibliography');
   if (list) {
@@ -94,17 +95,17 @@ const schema = {
     const filters = list.querySelector<HTMLElement>('.filters')!;
     const buttons = Array.from(filters.querySelectorAll('button'));
     const mark = indicator(filters,'[aria-pressed="true"]');
-    const normalize = (value: string) => value.normalize('NFKC').toLowerCase();
+    const resolveName = institutionQuery(list);
     const rows = Array.from(list.querySelectorAll('li'), item=>({
-      item, words: normalize(item.dataset.source+' '+item.textContent),
+      item, words: normal(item.dataset.source!),
     }));
     const years = list.querySelectorAll<HTMLElement>('.year');
     const empty = list.querySelector<HTMLElement>('.no-results')!;
     function update() {
       const field = buttons.find(button=>button.getAttribute('aria-pressed')==='true')?.dataset.field;
-      const terms = normalize(search.value).trim().split(/\s+/);
+      const terms = queryTerms(resolveName(search.value));
       for (const {item,words} of rows) {
-        item.hidden = (field !== 'all' && item.dataset.field !== field) || terms.some(term=>!words.includes(term));
+        item.hidden = (field !== 'all' && item.dataset.field !== field) || terms.some(term=>!contains(words,term));
       }
       years.forEach(year=>year.hidden = !year.querySelector('li:not([hidden])'));
       empty.hidden = rows.some(({item})=>!item.hidden);
@@ -176,5 +177,24 @@ const schema = {
   @media(max-width:580px) {
     .work { display: grid; gap: 6px; }
     .work time { grid-row: 1; }
+  }
+</style>
+
+<style>
+  .profile-subjects {
+    color: var(--blue); font-size: .92rem; line-height: 1.5;
+    margin-block-start: 1rem; max-width: 100%;
+  }
+  .profile-subjects summary { cursor: pointer; width: fit-content; padding-block: .3rem; }
+  .profile-subjects ul { margin-block-start: .5rem; }
+  .profile-subjects a {
+    display: flex; justify-content: space-between; gap: .8rem;
+    align-items: baseline; border-top: 1px solid var(--hair); padding-block: .55rem;
+  }
+  .profile-subjects a:hover bdi { text-decoration: underline; text-underline-offset: .25em; }
+  .profile-subjects span { color: var(--fine); font-variant-numeric: tabular-nums; }
+  @media (max-width: 760px) {
+    #works .side { flex-wrap: wrap; }
+    .profile-subjects { order: 1; flex-basis: 100%; margin-block-start: 0; }
   }
 </style>

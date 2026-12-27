@@ -1,5 +1,6 @@
 ---
 import { type Language, type Section, languages, locales, text, society, societyName, url, contact } from '../data/site';
+import { organization, societyRef, website, siteId } from '../data/identity';
 import Locale from '../components/Locale.astro';
 import { canonicalPath } from '../data/indexing';
 import LanguageMenu from '../components/LanguageMenu.astro';
@@ -24,21 +25,28 @@ const missing = section === 'missing';
 const current = section === 'home' || missing ? '' : section + (slug ? '/' + slug : '');
 const docTitle = title || (missing ? '404' : section === 'home' ? societyName(lang) : nav[section]);
 const fullTitle = docTitle === society ? society : docTitle + ' · ' + society;
-const to = (path = '') => url(lang, path);
-const absolute = (l: Language | null) => new URL(url(l, current), Astro.site).href;
+const to = (path = '') => lang === 'en' && !path && !Astro.params.lang ? '/' : url(lang, path);
+const absolute = (l: Language | null) =>
+  new URL(!current && l === 'en' ? '/' : url(l, current), Astro.site).href;
 const path = localized ? url(lang, current) : Astro.url.pathname;
 const primary = canonicalPath(path);
 const canonical = new URL(primary, Astro.site).href;
-const topic = current.startsWith('research/topics/');
-const editions = !localized || topic || path !== primary || schema?.['@type']==='ScholarlyArticle'
-  ? [] : languages;
+const overview = schema?.['@type'] === 'ScholarlyArticle' || schema?.['@type'] === 'Book';
+const editions = !localized || current.startsWith('research/topics/') || overview ? [] : languages;
 const sections = ['home', 'research', 'members', 'about', 'join'] as const;
-const ld = schema || (section === 'home' ? {
-  '@context': 'https://schema.org', '@type': 'Organization',
-  '@id': new URL('/#society', Astro.site).href, name: society, email: contact,
-  alternateName: text(lang).society,
-  url: Astro.site?.href, logo: new URL('/assets/astrmira-ink.png', Astro.site).href,
-} : null);
+const page = {
+  '@type': section === 'about' ? 'AboutPage' : section === 'join' ? 'ContactPage' : 'WebPage',
+  name: fullTitle, url: canonical, description, inLanguage: locales[lang].tag,
+  isPartOf: { '@id': siteId }, about: societyRef,
+};
+const ld = schema || (missing ? null : {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ...(section === 'home' ? [website] : []),
+    ...(section === 'home' || section === 'about' ? [organization(lang)] : []),
+    page,
+  ],
+});
 ---
 <!doctype html>
 <html lang={locales[lang].tag} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
@@ -69,7 +77,7 @@ const ld = schema || (section === 'home' ? {
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:site_name" content={society} />
-      <meta property="og:type" content={schema?.['@type']==='ScholarlyArticle'?'article':'website'} />
+      <meta property="og:type" content={overview ? 'article' : 'website'} />
       <meta property="og:image" content={new URL('/assets/folio-night.webp', Astro.site).href} />
     </>}
     <link rel="icon" href="/assets/icon-ink.png" type="image/png" sizes="64x64" />

@@ -9,6 +9,8 @@ export const topicPath = (id: string) => '/en/research/topics/' + id + '/';
 
 // Localized controls share the same topic introduction and paper text.
 export function canonicalPath(path: string) {
+  // The root serves English HTML and stays put for English visitors.
+  if (path === '/en/') return '/';
   const edition = path.match(/^\/papers\/([^/]+)\/expanded\/$/);
   if (edition) return works.get(edition[1]) ?? path;
   const detail = path.match(/^\/([^/]+)\/research\/(topics\/)?([^/]+)\/$/);
@@ -23,5 +25,5 @@ export function canonicalPath(path: string) {
 export function inSitemap(url: string) {
   const { pathname } = new URL(url);
   // Unprefixed site navigation selects a language in the browser.
-  return !/^\/(?:$|(?:about|join|members|research)\/)/.test(pathname) && canonicalPath(pathname) === pathname;
+  return !/^\/(?:about|join|members|research)\//.test(pathname) && canonicalPath(pathname) === pathname;
 }

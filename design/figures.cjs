@@ -10,7 +10,7 @@ for (const file of fs.readdirSync(join(__dirname, 'plates'))) {
   if (!file.endsWith('.cjs')) continue;
   const drawings = require('./plates/' + file);
   for (const [id, draw] of Object.entries(drawings)) {
-    const key = covers[id].figure ?? id;
+    const key = covers[id]?.figure ?? id;
     fs.writeFileSync(join(output, key + '.svg'), render(draw));
   }
 }

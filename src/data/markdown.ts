@@ -11,7 +11,9 @@ import { members } from './members';
 import { categories, featuredBooks, homeSelection, papers, sharedByline, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
-import { resultMarkdown } from './results';
+import { github } from './identity';
+import { commonTerms, subjectList, fieldList } from './discovery';
+import { resultIndex, resultMarkdown } from './results';
 import reader from '../i18n/reader.json';
 
 // Build from the same records as the HTML. In particular, an overview links
@@ -42,9 +44,10 @@ const resources = (p: Paper) => {
     .join(' · ');
 };
 
-function list(lang: Language, works: Paper[]) {
+function list(lang: Language, works: Paper[], showResults = false) {
   return works
-    .map((p) => '- ' + link(p.original, workPath(p)) + ' — ' + library[lang][p.form] + ' · ' + authorLine(p) + '\n  ' + resources(p))
+    .map((p) => '- ' + link(p.original, workPath(p)) + ' — ' + library[lang][p.form] + ' · ' + authorLine(p) + '\n  ' + resources(p)
+      + (showResults ? resultIndex(p).map(r => '\n  - ' + link(r.title, r.url) + ' · ' + link('PDF p. ' + r.page, r.evidence)).join('') : ''))
     .join('\n');
 }
 
@@ -55,6 +58,7 @@ function overview(p: Paper, lang: Language) {
     '# ' + p.original,
     authorLine(p),
     sharedByline(p),
+    link(topics[p.topic].title, m.topicUrl),
     link(p.pages ? labels.full : labels.abstract, m.url) + ' · ' + resources(p),
     '## ' + labels.abstract,
     p.abstract,
@@ -81,6 +85,8 @@ export function markdownViews() {
         link('Atom', '/atom.xml'),
       ].join(' · '),
       list('en', papers),
+      '## Keyword index',
+      commonTerms.map(t => '- ' + t.name + '\n' + t.works.map(p => '  - ' + link(p.original, workPath(p))).join('\n')).join('\n'),
     ),
   );
   for (const { params, props: { lang } } of languagePaths()) {
@@ -132,7 +138,7 @@ export function markdownViews() {
           '## ' + t.about[key],
           t.chapters[key],
         ]),
-        link(t.nav.join, address('join')),
+        [link(t.nav.members, address('members')), link(t.nav.join, address('join')), link('GitHub',github)].join(' · '),
       ),
     );
     add(path('join'), () =>
@@ -150,6 +156,7 @@ export function markdownViews() {
           m.orcid && link('ORCID ' + m.orcid, 'https://orcid.org/' + m.orcid),
           m.website && link(t.members.website, m.website),
           m.email,
+          subjectList(worksOf(m.slug)).map(s => link(s.name, s.url) + ' (' + s.count + ')').join(' · '),
           '## ' + t.members.works,
           list(lang, worksOf(m.slug)),
         );
@@ -159,6 +166,7 @@ export function markdownViews() {
       doc(
         '# ' + t.library.heading,
         t.library.description,
+        fieldList(lang, papers),
         link(u.map, address('research/topics')) + ' · ' + link(u.bibliography, '/papers/'),
         list(lang, papers),
       ),
@@ -166,7 +174,7 @@ export function markdownViews() {
     add(path('research/topics'), () =>
       doc(
         '# ' + u.map,
-        categories.map((id) => '- ' + link(topics[id].title, address('research/topics/' + id))).join('\n'),
+        categories.map((id) => '- ' + link(topics[id].title, address('research/topics/' + id)) + ' — ' + topics[id].introduction).join('\n'),
       ),
     );
     for (const id of categories) {
@@ -177,6 +185,7 @@ export function markdownViews() {
           list(
             lang,
             papers.filter((p) => p.topic === id),
+            true,
           ),
         ),
       );

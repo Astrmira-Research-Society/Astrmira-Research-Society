@@ -1,5 +1,5 @@
-export const fields = ['physics', 'maths', 'cs', 'astro', 'particle'] as const;
-export type Field = (typeof fields)[number];
+import records from './records.json';
+import { text, type Language } from './site';
 
 export const topics = {
   motion: {
@@ -64,8 +64,8 @@ export const topics = {
   },
   correspondence: {
     field: 'cs',
-    title: 'Post correspondence',
-    introduction: 'Choose a pair of words at each step and append one word to each of two rows. Can the rows ever match? Going from two pairs to three changes the cost of finding and counting matches. For rows extending infinitely in both directions, the choice of alignment matters too.',
+    title: 'Post correspondence problem (PCP)',
+    introduction: 'In the Post correspondence problem, each tile carries two words. Can a nonempty sequence of tiles produce the same word in both rows? For finite matches, decidability changes between two and three pairs. For rows extending infinitely in both directions, the choice of alignment matters too.',
   },
   groups: {
     field: 'maths',
@@ -112,7 +112,24 @@ export const topics = {
     title: 'Neutrino beams and detector design',
     introduction: 'How much can an electron recoil in a near detector tell us about a distant beam? How accurately can electron and muon measurements predict tau-neutrino rates? These studies compare recording angles and spin with collecting more events.',
   },
-} as const satisfies Record<string, { field: Field; title: string; introduction: string }>;
+  other: {
+    field: 'other',
+    title: 'Further research',
+    introduction: 'Works outside the current subject collections, searchable by author, keywords and results.',
+  },
+} as const satisfies Record<string, { field: string; title: string; introduction: string }>;
 
 export type Topic = keyof typeof topics;
-export const categories = Object.keys(topics) as Topic[];
+export type Field = (typeof topics)[Topic]['field'];
+export const topicOf = (record: { id: string; topic?: string }): Topic => {
+  if (!record.topic) return 'other';
+  if (!Object.hasOwn(topics, record.topic)) throw new Error('Unknown topic ' + record.topic + ' for ' + record.id);
+  return record.topic as Topic;
+};
+const active = new Set(records.map(topicOf));
+export const categories = (Object.keys(topics) as Topic[]).filter(id => active.has(id));
+export const fields = [...new Set(categories.map(id => topics[id].field))];
+export function fieldLabel(lang: Language, field: Field) {
+  const labels: Record<string, string> = text(lang).fields;
+  return labels[field] ?? field.replaceAll('-', ' ');
+}

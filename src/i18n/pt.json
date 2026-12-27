@@ -47,7 +47,7 @@
   },
   "library": {
     "heading": "Biblioteca",
-    "description": "Preprints dos membros da sociedade e de seus colaboradores.",
+    "description": "Preprints, estudos sistemáticos e monografias dos membros e colaboradores da Astrmira. Encontre resultados e fontes por autor, tema ou DOI.",
     "filter": "Filtrar por área",
     "all": "Todas",
     "search": "Buscar por título ou autor",
@@ -60,7 +60,8 @@
     "maths": "Matemática",
     "cs": "Computação",
     "astro": "Astrofísica",
-    "particle": "Física de partículas"
+    "particle": "Física de partículas",
+    "other": "Outras pesquisas"
   },
   "book": {
     "open": "Abrir",
@@ -82,7 +83,7 @@
     "vision": "Queremos nos tornar uma sociedade científica internacional reconhecida pela qualidade de sua própria pesquisa. Pretendemos organizar congressos, publicar periódicos e, quando houver recursos, financiar projetos de pesquisa."
   },
   "letter": {
-    "invitation": "Recebemos pesquisadores de todas as áreas e trajetórias.",
+    "invitation": "A Astrmira recebe pesquisadores independentes e de universidades e institutos de todas as áreas para trocar rascunhos e desenvolver pesquisas em conjunto.",
     "body": "Para participar, escreva para nós. Conte um pouco sobre seus interesses, seu trabalho atual ou uma questão que gostaria de discutir com colegas. Se quiser, inclua um link para seu perfil acadêmico ou para algum trabalho que deseje compartilhar.",
     "reply": "Lemos cada mensagem com atenção e respondemos por e-mail."
   }

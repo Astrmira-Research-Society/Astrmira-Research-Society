@@ -1,5 +1,9 @@
+import { authorIndex, collections, concepts } from '../data/discovery';
+import { github } from '../data/identity';
+import { text } from '../data/site';
+import { normal } from '../scripts/query';
 import type { APIRoute } from 'astro';
-import { papers, paperPath, paperByDoi, topics, type Paper } from '../data/research';
+import { papers, paperPath, paperByDoi } from '../data/research';
 import { metadata, citations, origin, references, workPath } from '../data/bibliography';
 import { pages, markdown } from '../data/manuscript';
 import { markdownViews } from '../data/markdown';
@@ -17,6 +21,7 @@ export function getStaticPaths() {
     'papers/library.bib',
     'papers/library.ris',
     'research/topics.json',
+    'research/concepts.json',
     'research/authors.json',
     'research/references.json',
     'research/text.json',
@@ -119,36 +124,14 @@ export const GET: APIRoute = async ({ params }) => {
           ]),
         ),
       );
-    case 'research/authors.json': {
-      // Prefer an identified byline over a later byline without an ORCID.
-      type Author = Paper['authors'][number];
-      const authors = new Map<string, Author & { works: string[] }>();
-      const known = new Map<string, Set<string>>();
-      for (const p of papers)
-        for (const a of p.authors) {
-          if (!a.orcid) continue;
-          if (!known.has(a.name)) known.set(a.name, new Set());
-          known.get(a.name)!.add(a.orcid);
-        }
-      for (const p of papers)
-        for (const a of p.authors) {
-          const ids = known.get(a.name);
-          const key = a.orcid ?? (ids?.size === 1 ? [...ids][0] : a.name);
-          const prev = authors.get(key);
-          if (!prev || (!prev.orcid && a.orcid)) authors.set(key, { ...a, works: prev?.works ?? [] });
-          authors.get(key)!.works.push(p.id);
-        }
-      return json([...authors.values()]);
-    }
+    case 'research/authors.json':
+      return json(authorIndex());
+    case 'research/concepts.json':
+      return json(concepts);
     case 'research/topics.json':
-      return json(
-        Object.entries(topics).map(([id, { field, title }]) => ({
-          id,
-          field,
-          en: title,
-          works: papers.filter((p) => p.topic === id).map((p) => p.id),
-        })),
-      );
+      return json(collections.map(({ id, field, title, introduction, url, works }) => ({
+        id, field, en: title, introduction, url, works: works.map(p => p.id),
+      })));
     case 'research/references.json':
       return json(
         all.map((p, i) => ({
@@ -168,7 +151,7 @@ export const GET: APIRoute = async ({ params }) => {
               // A line per physical page lets the client link to a matching edition
               // without downloading a second copy of either transcript.
               [...pages(p).text,...(volumeOf(p)?.expanded?pages(p,'expanded').text:[])]
-                .map(s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,' ')).join('\n'),
+                .map(normal).join('\n'),
             ]),
         ),
       );
@@ -178,6 +161,13 @@ export const GET: APIRoute = async ({ params }) => {
         '',
         '> Preprints and books by members and collaborators. Each work lists its authors, date, source and DOI. PDF text extraction may lose mathematical notation. The original PDF preserves equations and tables.',
         '',
+        text('en').text.intro,
+        '',
+        '- [About the Society](' + origin + '/en/about/)',
+        '- [Public member directory](' + origin + '/en/members/)',
+        '- [Membership and contact](' + origin + '/en/join/)',
+        '- [GitHub](' + github + ')',
+        '',
         '## Library',
         '',
         '- [Bibliography](' + origin + '/papers/)',
@@ -186,11 +176,12 @@ export const GET: APIRoute = async ({ params }) => {
         '- [DOI lookup, including related versions](' + origin + '/research/identifiers.json)',
         '- [Authors](' + origin + '/research/authors.json)',
         '- [Topics](' + origin + '/research/topics.json)',
+        '- [Author keywords across subjects](' + origin + '/research/concepts.json)',
         '- [References and relations](' + origin + '/research/references.json)',
         '- [Updates](' + origin + '/atom.xml)',
       ];
-      for (const [id, { title }] of Object.entries(topics)) {
-        lines.push('', '## ' + title, '');
+      for (const { id, title, introduction, url } of collections) {
+        lines.push('', '## [' + title + '](' + url + ')', '', introduction, '');
         for (const p of all.filter((p) => p.topic === id)) {
           const text = p.markdown
             ? ' · [Markdown](' + p.markdown + ')'

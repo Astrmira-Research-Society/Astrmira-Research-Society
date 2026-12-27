@@ -1,14 +1,22 @@
+import { existsSync } from 'node:fs';
 import records from './records.json';
 import covers from './covers.json';
 import { members } from './members';
-import { topics, type Field, type Topic } from './topics';
-export { fields, topics, categories, type Field, type Topic } from './topics';
+import { topics, topicOf, type Field, type Topic } from './topics';
+export { fields, fieldLabel, topics, categories, type Field, type Topic } from './topics';
 
 type PaperRecord = (typeof records)[number];
 export const forms = ['article', 'study', 'monograph'] as const;
 export type Form = (typeof forms)[number];
-type Author = PaperRecord['authors'][number] & { member?: string };
-export type Paper = Omit<PaperRecord, 'authors' | 'form'> & {
+export interface Author {
+  name: string;
+  given: string;
+  family: string;
+  orcid?: string;
+  member?: string;
+  affiliation?: string | string[];
+}
+export type Paper = Omit<PaperRecord, 'authors' | 'form' | 'topic'> & {
   form: Form;
   authors: Author[];
   field: Field;
@@ -18,7 +26,7 @@ export type Paper = Omit<PaperRecord, 'authors' | 'form'> & {
 };
 
 export function institutions(author: Author): string[] {
-  const names = 'affiliation' in author && author.affiliation;
+  const names = author.affiliation;
   return names ? [names].flat() : [];
 }
 
@@ -32,17 +40,18 @@ const membersByOrcid = new Map(members.filter(m => m.orcid).map(m => [m.orcid, m
 
 export const papers: Paper[] = records.map(record => {
   const binding = covers[record.id as keyof typeof covers];
-  if (!binding || !(binding.topic in topics)) throw new Error('Missing cover for ' + record.id);
-  const topic = binding.topic as Topic;
-  const authors = record.authors.map(author => {
-    const member = author.orcid && membersByOrcid.get(author.orcid);
-    return member ? { ...author, member } : author;
+  const topic = topicOf(record);
+  const figure = binding?.figure ?? record.id;
+  const authors = record.authors.map((author: Author) => {
+    // An explicit link also supports members without a public ORCID. A shared name alone is insufficient.
+    const member = (author.orcid && membersByOrcid.get(author.orcid)) || author.member;
+    return { ...author, member };
   });
   const form = forms.find(f => f === (record.form ?? 'article'));
   if (!form) throw new Error('Unknown work type for ' + record.id);
   return {
     ...record, authors, form, topic, field: topics[topic].field,
-    figure: 'figure' in binding ? binding.figure : record.id,
+    figure: existsSync('public/figures/' + figure + '.svg') ? figure : 'default',
   };
 });
 
@@ -60,7 +69,7 @@ export function related(p: Paper) {
     .filter((x): x is Paper => !!x);
   const inward = papers.filter((q) => q.relations.some((r) => paperByDoi.get(r.id.toLowerCase()) === p));
   return Array.from(
-    new Set([...direct, ...inward, ...papers.filter((q) => q.topic === p.topic)]),
+    new Set([...direct, ...inward, ...papers.filter((q) => p.topic !== 'other' && q.topic === p.topic)]),
   ).filter((q) => q !== p);
 }
 export function selectPapers(ids: string[], from = papers) {
