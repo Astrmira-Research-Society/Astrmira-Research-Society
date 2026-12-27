@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a-kinematic-test-for-incomplete-particle-records",
+    "title": "A kinematic test for incomplete particle records",
+    "statement": "Minimizing the unobserved energy over allowed isotope, breakup and recoil choices gives a support test with missing particles. A one-sided version bounds the number of affordable free tracks even when their momenta have been discarded.",
+    "page": 2,
+    "source": "§2.1"
+  },
+  {
+    "id": "two-individually-possible-labels-can-be-impossible-together",
+    "title": "Two individually possible labels can be impossible together",
+    "statement": "In a MicroBooNE simulation record, the muon with the leading proton and the muon with four nucleon counts separately admit completions. Combining these constraints requires at least 26.37 MeV beyond the recorded incident energy even with directions free.",
+    "page": 5,
+    "source": "§3, Opening example"
+  },
+  {
+    "id": "joint-exclusions-in-two-public-simulation-samples",
+    "title": "Joint exclusions in two public simulation samples",
+    "statement": "The electron and muon samples contain at least 581 and 1,566 records respectively with separate argon-40 witnesses at the recorded energy and no joint completion even allowing an extra 10 MeV and the tested isotope choices.",
+    "page": 7,
+    "source": "§3.2, Release comparison"
+  },
+  {
+    "id": "a-closed-four-momentum-ledger-can-miss-a-forbidden-exit",
+    "title": "A closed four-momentum ledger can miss a forbidden exit",
+    "statement": "In the 235.5 MeV carbon SuSAv2 sample all 50,000 records balance to 1 keV. None admits the outgoing lepton, free-nucleon multiplicities and combined nucleon kinetic energy together. The lepton alone excludes 1,543 records.",
+    "page": 8,
+    "source": "§4 and Figure 1"
+  },
+  {
+    "id": "a-forbidden-part-of-the-lepton-spectrum",
+    "title": "A forbidden part of the lepton spectrum",
+    "statement": "Outward-rounded integration bounds the inclusive impossible fraction between 3.1063% and 3.1301% in the specified carbon calculation. Changing only the subsequent hadronic final state cannot restore these events.",
+    "page": 9,
+    "source": "§4.1, Enclosing the integral"
+  },
+  {
+    "id": "reassigning-protons-cannot-repair-the-sample",
+    "title": "Reassigning protons cannot repair the sample",
+    "statement": "A tail-count comparison bounds how many leptons must remain unmatched under any reassignment of primary proton energies. At least 21,476 of 50,000 are missed with recoil included even at permissive masses.",
+    "page": 10,
+    "source": "§4.2.1"
+  },
+  {
+    "id": "separating-production-from-transport",
+    "title": "Separating production from transport",
+    "statement": "Projecting primary proton kinematics removes the tested primary obstruction for accepted carbon events. The exit multiplicities and total kinetic energy still fail the support test for 52.466% of the projected sample, exposing a separate transport problem.",
+    "page": 11,
+    "source": "§4.4 and Figure 2"
+  },
+  {
+    "id": "an-onset-boundary-for-the-unmodified-primary-prescription",
+    "title": "An onset boundary for the unmodified primary prescription",
+    "statement": "Global exclusions and strict admissible witnesses bracket consistency thresholds for four beam species on carbon, oxygen and argon. The muon-neutrino carbon threshold lies between 417.718 and 417.76 MeV for this generator rule.",
+    "page": 13,
+    "source": "§5.1, Threshold table"
+  },
+  {
+    "id": "a-lower-bound-uniform-over-feasible-lepton-points",
+    "title": "A lower bound uniform over feasible lepton points",
+    "statement": "For the specified Valencia pair prescription, a primary recoil is inadmissible with probability at least 48% on carbon, 23% on oxygen and 15% on argon. The bounds hold before transport without assuming a particular mixture of feasible lepton points.",
+    "page": 15,
+    "source": "§6, Recoil obstruction"
+  },
+  {
+    "id": "a-recoil-sampler-with-uniform-proposal-cost",
+    "title": "A recoil sampler with uniform proposal cost",
+    "statement": "For the modified carbon experiment a geometric proposal needs fewer than 50 candidate pairs in expectation everywhere above threshold. The intervention excludes a part of the original lepton population and changes the sampling law.",
+    "page": 18,
+    "source": "§6.3.1"
+  },
+  {
+    "id": "a-second-obstruction-after-two-body-production",
+    "title": "A second obstruction after two-body production",
+    "statement": "After primary recoil correction, all 5,591 events with two direct escapes pass the exit test. The other 24,409 fail it, with a gap of at least 4.13 MeV among cases with valid residual charge.",
+    "page": 19,
+    "source": "§6.3.2"
+  },
+  {
+    "id": "sharp-linear-mass-credits-for-argon",
+    "title": "Sharp linear mass credits for argon",
+    "statement": "Breakup witnesses and lower bounds on all remaining channels characterize admissible linear credits for incomplete exit records. In the no-pion case the best common per-nucleon credit lies between 7.58461 and 7.58977 MeV.",
+    "page": 22,
+    "source": "Appendix A, Linear corrections"
+  }
+]

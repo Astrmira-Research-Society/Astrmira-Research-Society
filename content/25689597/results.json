@@ -1,0 +1,58 @@
+[
+  {
+    "id": "the-transverse-scale-depends-on-how-a-star-is-centered",
+    "title": "The transverse scale depends on how a star is centered",
+    "statement": "Comparing NIRSpec G140M/F100LP to NIRCam in Westerlund 2 gives a transverse scale excess of 2.29% for Gaussian peak positions, 2.10% for Moffat fits and 1.40% for tapered first moments in the stated band.",
+    "page": 2,
+    "source": "§1 and Figure 1"
+  },
+  {
+    "id": "a-translation-free-test-of-a-scale-estimate",
+    "title": "A translation-free test of a scale estimate",
+    "statement": "Within-pointing differences remove the unknown offsets. For the transverse coordinate, pairwise inequalities with twice the error allowance characterize feasibility of the stellar location bounds.",
+    "page": 5,
+    "source": "§2, Pairwise constraints"
+  },
+  {
+    "id": "changing-the-slice-height-can-leave-an-interior-ray-fixed",
+    "title": "Changing the slice height can leave an interior ray fixed",
+    "statement": "In the exact inverse, a pure height rescaling changes the normalized slice coordinate reciprocally. The physical product stays fixed in the common interior, separating that effect from changes to aperture membership and other reference parameters.",
+    "page": 7,
+    "source": "§3, Slice coordinates"
+  },
+  {
+    "id": "the-origin-matters-when-transferring-a-calibration",
+    "title": "The origin matters when transferring a calibration",
+    "statement": "Transforming RX J1131 separately around each pointing reduces the rms residual from 12.36 to 6.98 mas. One transformation around a mosaic origin gives 19.62 mas instead. J1721 also changes its ordering of fits with detector selection.",
+    "page": 9,
+    "source": "§4, Figure 2"
+  },
+  {
+    "id": "a-stellar-calibration-predicts-a-quasar-stretch",
+    "title": "A stellar calibration predicts a quasar stretch",
+    "statement": "The stellar map predicts a 2.23% transverse stretch against 2.21% inferred in HE 0435. Applying the fixed two-dimensional map lowers the rms per image against Gaia from 22.56 to 4.88 milliarcseconds, with only translation fitted in the scored field.",
+    "page": 12,
+    "source": "§5, HE 0435−1223"
+  },
+  {
+    "id": "a-change-of-reference-can-reverse-the-correction",
+    "title": "A change of reference can reverse the correction",
+    "statement": "In WFI 2033 the rms against Gaia falls from 11.32 to 5.03 mas after matching calibration conventions. Directly applying the later convention instead raises it to 33.11 mas.",
+    "page": 12,
+    "source": "§5, WFI 2033−4723"
+  },
+  {
+    "id": "a-close-pair-check-with-a-shared-profile",
+    "title": "A close-pair check with a shared profile",
+    "statement": "The PG 1115+080 shared-profile measurement reduces the residual against Gaia from 23.38 to 3.53 mas. The mapped residual against independent NIRCam F150W imaging is 2.97 mas.",
+    "page": 2,
+    "source": "Table 1 and §6"
+  },
+  {
+    "id": "moving-the-aperture-affects-resolved-stellar-dispersions",
+    "title": "Moving the aperture affects resolved stellar dispersions",
+    "statement": "For the main central measurements the changes are +0.729 and +0.123 km/s in J1206 and B1608. Individual resolved bins shift by as much as +5.23 and +8.25 km/s respectively when spatial weights change with the detector spectra held fixed.",
+    "page": 17,
+    "source": "§7.3"
+  }
+]

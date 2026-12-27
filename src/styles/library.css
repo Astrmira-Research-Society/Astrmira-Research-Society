@@ -100,6 +100,10 @@ html:not(.js) .library .ab-shelf {
   --dye: light-dark(#e5e5ee, #1c2235);
   --top: light-dark(#f0f0f5, #252e43);
 }
+.library [data-field='quantum'] {
+  --dye: light-dark(#e9e3eb, #262235);
+  --top: light-dark(#f5eff5, #302b41);
+}
 .library [data-field='particle'] {
   --dye: light-dark(#dee8e7, #16292d);
   --top: light-dark(#ebf1f1, #203339);

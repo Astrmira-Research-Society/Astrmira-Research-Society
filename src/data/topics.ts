@@ -109,8 +109,18 @@ export const topics = {
   },
   neutrinos: {
     field: 'particle',
-    title: 'Neutrino beams and detector design',
-    introduction: 'How much can an electron recoil in a near detector tell us about a distant beam? How accurately can electron and muon measurements predict tau-neutrino rates? These studies compare recording angles and spin with collecting more events.',
+    title: 'Neutrino beams, detectors and event generation',
+    introduction: 'How much can an electron recoil in a near detector tell us about a distant beam? How accurately can electron and muon measurements predict tau-neutrino rates? In simulated events, can the measured lepton and the listed hadrons come from the same nucleus?',
+  },
+  learning: {
+    field: 'cs',
+    title: 'Training and inference in neural networks',
+    introduction: 'A model can give the same answer after an edit yet fail a follow-up question. Two networks with identical predictions can learn at different speeds. What do cached activations and optimizer states remember about the path that produced them?',
+  },
+  channels: {
+    field: 'quantum',
+    title: 'Quantum channels and information recovery',
+    introduction: 'When part of a quantum system is lost, what can an observer recover from what remains? In a random tensor network, two erasures can remove the same weight and leave different opportunities for decoding.',
   },
   other: {
     field: 'other',

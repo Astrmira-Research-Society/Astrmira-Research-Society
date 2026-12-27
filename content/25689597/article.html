@@ -1,0 +1,871 @@
+<h2 data-at="0.4546" data-num="1" data-page="1" id="sec-1">A distance between two point sources</h2>
+<p id="para-1">A relative position can be measured twice in an integral-field observation. The light of a multiply imaged quasar locates the images in the spectrograph. An independent image or an astrometric catalogue locates them on the sky. Absolute pointing can be poor while the two sets of separations agree. Conversely, a telescope can put their mean in precisely the right place and stretch the configuration by tens of milliarcseconds (mas).</p>
+<p id="para-2">This distinction matters for spatially resolved stellar kinematics. A spectrum of a foreground lens galaxy is assembled from detector samples assigned to a small area on the sky. The same observation may contain several bright, unresolved images of the background quasar. They give a direct way to test the angular assignment before interpreting absorption lines in the galaxy. Recent analyses of time-delay lenses [<a href="#cite.cosmo">2</a>, <a href="#cite.knabel">3</a>, <a href="#cite.mozumdar">4</a>] make this test possible on observations of scientific interest.</p>
+<p id="para-3">Beck [<a href="#cite.beck">1</a>] reported a wavelength-dependent motion of a compact source and structure in its emission lines. We ask a complementary question. At a <em>fixed</em> wavelength, does a displacement between two sources transfer between instruments? We estimate a linear response from a crowded stellar field, freeze it, and take it to lensed quasars. The prediction includes the direction of the effect in the instrument frame. The sky pattern must rotate with the instrument, and its sign can depend on the calibration reference selected for a visit.</p>
+<p id="para-4"><strong>The comparison.</strong> Let <span class="math inline">x_i</span> and <span class="math inline">y_i</span> be measured and reference image positions in a common tangent plane. Throughout, the two-dimensional rms per image means <span class="math display">D(X,Y)=\left[N^{-1}\sum_i
+ \big\|(x_i-\bar x)-(y_i-\bar y)\big\|^2\right]^{1/2}.</span> Only the translation is removed. In particular, a fit for rotation or scale in the scored images would absorb part of the prediction. The identity <span class="math inline">D^2=N^{-2}\sum_{i&lt;j}\|(x_i-x_j)-(y_i-y_j)\|^2</span> follows by expanding both sides. Six separations of a quadruple convey at most three independent vector differences. We report results by system, with changes of estimator and mask as sensitivity tests.</p>
+<figure data-at="0.0613" data-page="2" id="table-1"><figcaption><strong>Table 1. </strong>A guide to the tests. Entries are <span class="math inline">D</span> in mas. The last column records the change of procedure most relevant for interpreting each comparison. Estimators and reference catalogues are specified below.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">System</th>
+<th style="text-align: right;">Archive</th>
+<th style="text-align: right;">Stellar map</th>
+<th style="text-align: left;">Control or limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">J1206</td>
+<td style="text-align: right;">29.63</td>
+<td style="text-align: right;">3.93</td>
+<td style="text-align: left;">Motivating field</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608</td>
+<td style="text-align: right;">16.59</td>
+<td style="text-align: right;">3.71</td>
+<td style="text-align: left;">Motivating field</td>
+</tr>
+<tr>
+<td style="text-align: left;">RX J1131</td>
+<td style="text-align: right;">12.36</td>
+<td style="text-align: right;">6.98</td>
+<td style="text-align: left;">19.62 after one mosaic transform</td>
+</tr>
+<tr>
+<td style="text-align: left;">J1721</td>
+<td style="text-align: right;">mask sensitive</td>
+<td style="text-align: right;">mask sensitive</td>
+<td style="text-align: left;">Ordering changes with selection</td>
+</tr>
+<tr>
+<td style="text-align: left;">HE 0435</td>
+<td style="text-align: right;">22.56</td>
+<td style="text-align: right;">4.88</td>
+<td style="text-align: left;">11.08 with pitch alone</td>
+</tr>
+<tr>
+<td style="text-align: left;">WFI 2033</td>
+<td style="text-align: right;">11.32</td>
+<td style="text-align: right;">5.03</td>
+<td style="text-align: left;">33.11 without reference matching</td>
+</tr>
+<tr>
+<td style="text-align: left;">PG 1115</td>
+<td style="text-align: right;">23.38</td>
+<td style="text-align: right;">3.53</td>
+<td style="text-align: left;">2.97 against NIRCam F150W after mapping</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-5">The first fields motivated the investigation. We distinguish them from the subsequent program 1198 tests and identify where the close pairs required a second estimator. We also separate three operations on the same data. Reassigning a sky position, recalibrating a wavelength and selecting light for a new aperture affect different parts of the measurement. We perform the third operation with individual detector samples held fixed, which provides a paired measure of the sensitivity of inferred kinematics to astrometric registration.</p>
+<h2 data-at="0.4699" data-num="2" data-page="2" id="sec-2">Relative astrometry in Westerlund 2</h2>
+<p id="para-6">In the NIRSpec IFU G140M/F100LP raster, stellar separations transverse to the slices are larger than those measured with NIRCam. In the 1.470–1.545 µm band the fitted excess is <strong>2.29%</strong> for Gaussian peak positions, <strong>2.10%</strong> for a Moffat model, and <strong>1.40%</strong> for a tapered first moment. The nominal 824 µm slice spacing with a trial 807 µm coordinate assignment brings the Gaussian excess down to 0.18%. A change of pitch alone leaves a distinct along-slice discrepancy.</p>
+<p id="para-7">The 20 pointings in this experiment were used to calibrate NIRSpec itself. The NIRCam data provide a distinct measurement of the field. We use within-exposure separations, eliminating the need to know accurately how far the telescope moved. The other star visits and lens images are separate sky targets. These comparisons do not establish an absolute wavelength error or a universal correction to science cubes.</p>
+<h3 data-at="0.7012" data-num="2.1" data-page="2" id="sec-2.1">The independent image</h3>
+<p id="para-8">A NIRCam program, PID 3523, covered the very field scanned in PID 6641. The F164N exposure sequence began at MJD 60505.081 and the G140M/F100LP raster at 60506.665. Use MAST’s F164N mosaic and its F187N and F212N counterparts. These narrow filters give better dynamic range here than F150W or F162M. Take 299 <span class="math inline">\times</span> 299 pixel subimages at the proposal coordinates of W2-8984 by reading byte ranges from the original products. See the query and product names, WCS, ranges and hashes and point measurements.</p>
+<p id="para-9">Use west and north tangent-plane positions, projected onto the reference IFU axes. A constant choice of origin has no effect. Identify twelve compact peaks A through L in the region. The two very bright stars X and Y have missing cores and do not enter the reference. Fit an elliptical Moffat profile of index 2.5 with a local background plane in a radius of 128 mas. Use the mean of the three narrow-band positions as the primary reference. After fitting a translation, the largest coordinate RMS about this average is 0.68 mas across the three images. The common shifts between filters are much larger. Direct imaging can still have shared distortions, and the test does not resolve every potential companion. The wide-band trials include obvious saturation failures.</p>
+<p id="para-10">For two matched stars with proper motions in Gaia DR3, propagate the catalog positions from J2016.0 using the reported motions. The B–E separation is <strong>2661.86 mas</strong> in that calculation and <strong>2660.52 mas</strong> in NIRCam. The coordinate differences are -0.65 and +1.90 mas. The Gaia RUWE values are 2.85 and 1.06. The first cautions against taking the nominal uncertainties literally. This is one baseline. The extra catalog entries in the comparison without motions use the target motion as a proxy and have no role in setting the scale.</p>
+<figure data-at="0.0613" data-page="3" id="figure-1"><img alt="Positions and relative offsets in the Westerlund 2 field compared between NIRCam and NIRSpec." height="1402" loading="lazy" src="/papers/25689597/figure-1.png" width="2104"/><figcaption><strong>Figure 1. </strong>The Westerlund 2 reference field and detector measurements. Relative displacements within a pointing remove the unknown pointing offset. The ordinate of a scale comparison depends on how the source centre is measured.</figcaption></figure>
+<h3 data-at="0.744" data-num="2.2" data-page="3" id="sec-2.2">What is in an exposure</h3>
+<p id="para-11">MAST returns 40 NRS1 CAL files for this setting. The first 20 have <code>S_IMPRNT=COMPLETE</code> and the next 20, at the corresponding offsets, have <code>SKIPPED</code>. Retain the first 20 as the scans of the sky. The second set measures contamination through the closed-shutter system and is not a repeat exposure of the IFU sky. The headers show jwst 3.0.0, CRDS 1584 and IFUSLICER 0019. The commanded transverse span is 1961.25 mas. The reference pointings span 1956.03 mas, about 0.27% shorter. A 0.27% error of that kind cannot create the signal in the within-exposure comparison.</p>
+<p id="para-12">Read the calibrated detector science and DQ planes before cube construction. Use the first CAL file’s full serialized WCS for the intra-visit optics. Check common optical files and grating wheel geometry, retaining the individual reference pointings. The radial velocity correction in the headers changes by less than 2 m/s and the roll changes by less than 0.001<span class="math inline">^\circ</span>. We use one coordinate frame for the visit. A fixed frame removes tiny pointing-dependent details and does not replace a new pipeline reduction.</p>
+<p id="para-13">In each band take the median on each distinct detector row <strong>within</strong> each slice. Test three <span class="math inline">X_C</span> spacings at fixed slice number, along coordinate and wavelength. All three see the same detector intensities. For the nominal 824 µm placement, seed the fit from the imager and pointing plus one approximate offset, require coordinates within 1.355<span class="math inline">^{\prime\prime}</span> of the center on each axis, and keep a 0.305<span class="math inline">^{\prime\prime}</span> fitting radius. Exclude the do-not-use, saturation and jump bits from the nominal medians. Require a usable fraction above 0.30 and a saturated fraction below 0.50 per row. A core reaching more than 35% saturated samples on any track is excluded. Exact selection includes support and shape criteria. Freeze the list of tracks across the pitch trials. Use a robust Gaussian peak with an elliptical covariance and a brightness plane. The same light can be measured differently with a different profile or selection. We report those differences.</p>
+<h3 data-at="0.3659" data-num="2.3" data-page="4" id="sec-2.3">Remove the pointing nuisance before testing the geometry</h3>
+<p id="para-14">For frame <span class="math inline">i</span>, star <span class="math inline">j</span>, imager position <span class="math inline">u_j</span> and spectroscopic center <span class="math inline">v_{ij}</span>, fit</p>
+<p id="para-15"><span class="math display">v_{ij} = M u_j + b_i + e_{ij}.</span></p>
+<p id="para-16">The <span class="math inline">b_i</span> are entirely free. Subtracting each frame mean profiles them exactly in least squares, including when the set of stars changes. Use equal weights. The full results are descriptive transfer functions of a specified estimator. Repeated stars, exposures and spectral bands are correlated.</p>
+<p id="para-17">The estimated <span class="math inline">100(M-I)</span> at 1.470–1.545 µm, in transverse and along-slice coordinates, is</p>
+<p id="para-18"><span class="math display">\begin{pmatrix}2.286&amp;-0.049\\1.020&amp;-0.793\end{pmatrix}.</span></p>
+<p id="para-19">Before applying <span class="math inline">M</span>, the two RMS residuals in these coordinates are 17.15 and 9.55 mas. After the fit they are 6.82 and 2.79 mas. At the proposed effective pitch of 807 µm the corresponding response is <span class="math inline">\big(\begin{smallmatrix}0.180&amp;-0.046\\0.994&amp;-0.792\end{smallmatrix}\big)</span> in percent. With one translation for the whole series plus the header motion the nominal transverse excess is 2.304%. Using the commanded offsets it is 2.246%.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Change to the relative-position experiment</th>
+<th style="text-align: right;">Number of positions</th>
+<th style="text-align: right;">Transverse excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Full nominal reduction</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">2.286%</td>
+</tr>
+<tr>
+<td style="text-align: left;">First positions inspected, 1, 2, 11 and 20</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">2.145%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Remaining exposures</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">2.333%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Omit one star in turn</td>
+<td style="text-align: right;">varies</td>
+<td style="text-align: right;">2.191–2.423%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Alternate NIRCam band or estimator</td>
+<td style="text-align: right;">114</td>
+<td style="text-align: right;">2.268–2.311%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exclude every core with any saturation flag</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">2.221%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Moffat profile, index 2.5</td>
+<td style="text-align: right;">111</td>
+<td style="text-align: right;">2.104%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ordinary Gaussian loss</td>
+<td style="text-align: right;">104</td>
+<td style="text-align: right;">2.136%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tapered positive first moment</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">1.399%</td>
+</tr>
+<tr>
+<td style="text-align: left;">First ten pointings</td>
+<td style="text-align: right;">55</td>
+<td style="text-align: right;">1.912%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Last ten pointings</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">2.915%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-20">The last two subsets have different star leverage and sampling phases. A nearly integral step in slice units can keep the peak on one part of a slice over many successive frames. A small scatter in the fitted scale over wavelength would not account for this uncertainty. Even the initial four-frame analysis shows changes of several tenths of a percentage point as the estimator changes. The scan has only one useful direction of motion. Estimating two slopes from that motion alone would be ill-conditioned.</p>
+<h3 data-at="0.1392" data-num="2.4" data-page="5" id="sec-2.4">A deterministic error budget for the measured centers</h3>
+<p id="para-21">How large would individual coordinate discrepancies have to be to accommodate no transverse stretch? This can be asked even when all systematic errors are allowed to conspire.</p>
+<p id="para-22">Measure angles in units of 100 mas and put <span class="math inline">\theta=100(M-I)_{1,:}</span>. In one frame write <span class="math inline">d=u_j-u_k,\ z=100(v_{ij}-v_{ik}-d)_1</span>. A location error bounded by <span class="math inline">E</span> mas for each star in the nominal spectroscopic coordinate, after the affine prediction, is feasible if and only if</p>
+<p id="para-23"><span class="math display">|z-\theta\cdot d|\le2E</span></p>
+<p id="para-24">for every same-frame pair. Necessity follows by subtraction. For sufficiency, in each frame the spread of the residuals is at most <span class="math inline">2E</span>, so choose the midpoint as its translation. This holds independently for either coordinate. It is an error budget on fitted centers. It includes errors inherited from the optical reference if converted into predicted positions.</p>
+<p id="para-25">The linear program returns a lower-bound certificate from a few pairs, as well as an attaining fit. For the nominal coordinate assignment the minimum <span class="math inline">E</span> is <strong>28.38 mas</strong> for an identity transverse row and <strong>27.37 mas</strong> for unit transverse scale with arbitrary coupling to the along coordinate. For example, frame 8 I-F and frame 19 J-D have transverse residuals -50.558 and -56.768 mas. Weights 0.163835 and 0.336165 cancel their along displacements and sum to one half. Taking this linear combination forces at least 27.36 mas in a single center, independently of the fitted coupling. The unrounded values give the tight result. These two stars I and J are close together. Discarding both and restricting to A through H still requires 23.84 mas. Using only cores without saturation requires 24.35 mas.</p>
+<p id="para-26">Allowing the full transverse row of <span class="math inline">M</span> reduces the minimum to 10.79 mas. With the 807 µm assignment an identity row requires 11.34 mas. As an illustration, imposing a 15 mas uniform tolerance on the original measured centers allows a transverse excess between 1.45% and 2.76%. At 20 mas the interval expands to 0.80–3.15%. These tolerances have no confidence level. A detector response producing coherent centroid biases over this scale could explain some or all of a measured deviation. It is important to test the light itself.</p>
+<h2 data-at="0.6478" data-num="3" data-page="5" id="sec-3">Which coordinates does a slice update move?</h2>
+<p id="para-27">A change of the assigned slice center can move a reconstructed source by tens of milliarcsec <strong>with zero change of its calibrated wavelength</strong>. A different change in the same calibration delivery, the tilt of a slice, changes the wavelength in a position-dependent way. We can separate them by replaying the detector transformation.</p>
+<p id="para-28">This matters for the standard-star comparison and for the astrometry of the lenses. A discrepancy in relative positions at one wavelength, a motion of the centroid through wavelength and an apparent velocity difference across a source are three different observations.</p>
+<h3 data-at="0.8314" data-num="3.1" data-page="5" id="sec-3.1">What STScI reported and what has changed</h3>
+<p id="para-29">Beck, technical memorandum JWST-STScI-009029, pp. 1–12, 22 October 2025, studies the compact planetary nebula in PID 1492. The report finds spatial excursions up to about half a spaxel, and line shifts across the unresolved source extending over about 1.2 spectral pixels, with dependence on disperser. The latter survive changes to the cube weighting. The spatial and spectral follow-ups include PID 6641 and PID 6640 respectively. The report does not give a +2% transverse scale measurement for the current lens setting.</p>
+<p id="para-30">The current IFU issues page describes a fore-optics chromatic correction in jwst 3.0.0, reducing wavelength-dependent centroid drift to about 5 mas. It also describes the cross-slice emission-line problem. The build history and 12.3 and 13.0 release notes allow direct checks of the nominal reference contexts. Read their mappings in CRDS, with names and hashes in the audit.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Build</th>
+<th style="text-align: right;">CRDS pmap</th>
+<th style="text-align: right;">NIRSpec imap</th>
+<th style="text-align: right;">IFUSLICER / IFUPOST rmap</th>
+<th style="text-align: right;">CHROMCORR rmap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">TDCOSMO 2025, jwst 1.17.1</td>
+<td style="text-align: right;">1322</td>
+<td style="text-align: right;">0387</td>
+<td style="text-align: right;">0017 / 0019</td>
+<td style="text-align: right;">absent</td>
+</tr>
+<tr>
+<td style="text-align: left;">11.3</td>
+<td style="text-align: right;">1364</td>
+<td style="text-align: right;">0398</td>
+<td style="text-align: right;">0017 / 0019</td>
+<td style="text-align: right;">absent</td>
+</tr>
+<tr>
+<td style="text-align: left;">12.3</td>
+<td style="text-align: right;">1535</td>
+<td style="text-align: right;">0432</td>
+<td style="text-align: right;">0018 / 0020</td>
+<td style="text-align: right;">absent</td>
+</tr>
+<tr>
+<td style="text-align: left;">13.0</td>
+<td style="text-align: right;">1584</td>
+<td style="text-align: right;">0441</td>
+<td style="text-align: right;">0018 / 0020</td>
+<td style="text-align: right;">0002</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-31">The <em>maps</em> then choose individual <em>files</em> by exposure date. In 1584, for science NRS_IFU exposures, we get the following IFUSLICER selections and IFUPOST selections.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">USEAFTER</th>
+<th style="text-align: right;">Slicer / post files</th>
+<th style="text-align: right;">Slicer pitch (µm)</th>
+<th style="text-align: right;">Central step in scan axes (mas)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">2022-01-01</td>
+<td style="text-align: right;">0010 / 0009</td>
+<td style="text-align: right;">800</td>
+<td style="text-align: right;">103.457, 1.277</td>
+</tr>
+<tr>
+<td style="text-align: left;">2022-09-22</td>
+<td style="text-align: right;">0018 / 0017</td>
+<td style="text-align: right;">824</td>
+<td style="text-align: right;">106.570, 1.303</td>
+</tr>
+<tr>
+<td style="text-align: left;">2023-07-24</td>
+<td style="text-align: right;">0019 / 0018</td>
+<td style="text-align: right;">824</td>
+<td style="text-align: right;">106.568, 1.301</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-32">The step is a difference of two central rays at 1.50 µm and equal absolute along coordinate. It is not a measured width of a physical mirror. The first switch is in <strong>September 2022</strong>. RX J1131 in May 2023 uses 0018. The three GO 2974 lenses in 2024 use 0019. In particular the third row alone does not date the pitch change.</p>
+<p id="para-33">Both 0018 and 0019 have ASDF provenance dated 19 May 2025. They use PID <strong>6641</strong> for slice positions and sizes and describe coordinated changes in IFUPOST. The rotation corrections come from REF lamp data in 4462 and 6637. A configuration validity date earlier than the calibration data is thus unremarkable. The 6641 raster is a diagnostic of this calibration, not an independent replication. CHROMCORR 0002 lists five PRISM input cubes from different programs.</p>
+<p id="para-34">Knabel et al. report context 1535 with jwst 2.0.0 for the three GTO 1198 galaxies. The earlier context 1322 selects the 800 µm slicer even for observations after 22 September 2022. A calibration sensitivity measured with 1584 cannot be applied indiscriminately to both. Mozumdar et al. describe a customized pipeline based on jwst 2.0.0. The corresponding operations build already selects the updated slice references. Code version alone cannot tell us which CRDS context, local overrides, transformations or later alignments a custom run used.</p>
+<h3 data-at="0.7117" data-num="3.2" data-page="6" id="sec-3.2">A coordinate freedom of the internal calibration</h3>
+<p id="para-35">For slice <span class="math inline">j</span>, write the translation and linear part preceding the IFUPOST polynomials as</p>
+<p id="para-36"><span class="math display">(c,t)=o_j+\operatorname{diag}(w_j,h_j)(s_x,s_y),
+  \qquad
+  p_j=A_j[(c,t)+b_j]+a_j .</span></p>
+<p id="para-37">The IFUSLICER rotation and global shifts in these references are identity and zero. Light is traced through the post-slicer optics as a function of <span class="math inline">p_j,\lambda</span>. The sky side of the model instead uses <span class="math inline">(c,t),\lambda</span>. For any per-slice translation <span class="math inline">\delta_j</span>, the replacements</p>
+<p id="para-38"><span class="math display">o_j\longmapsto o_j+\delta_j,\qquad
+       b_j\longmapsto b_j-\delta_j</span></p>
+<p id="para-39">leave the <em>entire</em> post-slicer function unchanged. This includes the computed internal grating angles. At fixed normalized slit coordinates the internal calibration has no sensitivity to this choice of spatial origin. An external angular measurement or a source passing across known aperture boundaries can be sensitive. This identity applies to the internal ray map. It cannot preserve all possible sky illumination, throughput or mechanical boundary information.</p>
+<p id="para-40">In the jwst 3.0.0 inverse the slit is assigned <span class="math inline">s_x=0</span>, and <span class="math inline">s_y</span> is determined using a table of incoming grating direction cosine versus normalized height at a reference wavelength. Thus changing <span class="math inline">w_j</span> alone also drops out on the centerline. A pure change in <span class="math inline">h_j</span> rescales the inferred <span class="math inline">s_y</span> in the exact inverse, with <span class="math inline">h_js_y</span> unchanged in the common interior. Tabulation, boundaries and the accepted footprint can still change. Rebuilding the table is essential. Treating the change of normalized height as a physical motion at fixed detector row would give a spurious along-slice stretch.</p>
+<p id="para-41">The consecutive-configuration comparison checks actual files 0012/0014 against 0018/0017 and 0015/0016 against 0019/0018, in slicer/post order. All four post-slicer polynomials per slice have identical coefficients across each update. The changes in <span class="math inline">o_j+b_j</span> have maximum absolute components 0.401 and 0.0039 nm in the slicer coordinate, consistent with rounding. The affine matrices themselves also changed, with a largest row-angle difference of about 0.531<span class="math inline">^\circ</span>.</p>
+<h3 data-at="0.3858" data-num="3.3" data-page="7" id="sec-3.3">Separate the sky and detector experiments</h3>
+<p id="para-42"><strong>Sky side.</strong> Evaluate IFUFORE, FORE, CHROMCORR and OTE directly from the reference files. All 256 stored detector ray examples from the four lenses reproduce the recorded V2,V3 at floating precision. On a 30 by 7 grid at 1.5 µm, regress output coordinates on the old ones after removing the mean, in transverse and longitudinal instrument axes. The 0010 to 0019 change at fixed along coordinate gives +3.00095% transverse. Changing just the transverse spacing gives +2.99463%. Changing the remaining sky optics at fixed spacing gives +0.00613%. Including the tabulated along offsets of the paired reference update adds about +0.918 percentage points to the along response per transverse displacement, with appreciable slice structure. This term is comparable to the off-diagonal response seen in the stellar scans. A numerical resemblance does not establish that the prior offsets were correct.</p>
+<p id="para-43">At the ten wavelengths from 1.021 to 1.834 µm in the ray audit, switching CHROMCORR has a maximum common translation of 2.445 mas rounded up. At fixed wavelength, the largest difference of its action on <strong>two rays</strong> is 0.000185 mas rounded up. This directly rules out that term as the origin of a 50–60 mas separation discrepancy at the measured wavelengths. It does not measure residual physical chromaticity in flight.</p>
+<p id="para-44"><strong>Detector side.</strong> In the serialized CAL WCS of the first exposure in each of four lens data sets and the 6641 raster, use one native sample per slice, detector row and 300 Å segment, with <span class="math inline">1.00&lt;\lambda&lt;1.86</span> µm and <span class="math inline">|t|&lt;5.75</span> mm. There are 124,590 samples including the controls. These are coordinate evaluations with no selection on flux. The replay checks the existing table, both uses of the slit geometry and the affine matrix, modifies a private copy and rebuilds the full 1,000-node inverse table. The saved results give maxima, quantiles, RMS values and per-slice slopes. Use <span class="math inline">\Delta v=c\Delta\lambda/\lambda</span>.</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Trial on J1206</th>
+<th style="text-align: right;">Transverse RMS (mas)</th>
+<th style="text-align: right;">Along RMS (mas)</th>
+<th style="text-align: right;"><span class="math inline">\Delta v</span> RMS (km/s)</th>
+<th style="text-align: right;">max <span class="math inline">\lvert\Delta v\rvert</span> (km/s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">807 µm, paired origins</td>
+<td style="text-align: right;">19.003</td>
+<td style="text-align: right;">.234</td>
+<td style="text-align: right;">0 at reported precision</td>
+<td style="text-align: right;">below .0001</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prior centers and matched translations</td>
+<td style="text-align: right;">26.829</td>
+<td style="text-align: right;">10.314</td>
+<td style="text-align: right;">.000062</td>
+<td style="text-align: right;">.00020</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prior widths and lengths only</td>
+<td style="text-align: right;">below .00001</td>
+<td style="text-align: right;">.000005</td>
+<td style="text-align: right;">.000005</td>
+<td style="text-align: right;">.000040</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prior affine tilt only</td>
+<td style="text-align: right;">.00053</td>
+<td style="text-align: right;">.222</td>
+<td style="text-align: right;">6.496</td>
+<td style="text-align: right;">23.758</td>
+</tr>
+<tr>
+<td style="text-align: left;">Prior centers, geometry and tilt</td>
+<td style="text-align: right;">26.829</td>
+<td style="text-align: right;">10.184</td>
+<td style="text-align: right;">6.496</td>
+<td style="text-align: right;">23.758</td>
+</tr>
+<tr>
+<td style="text-align: left;">Deliberately mismatched 807 µm centers</td>
+<td style="text-align: right;">19.003</td>
+<td style="text-align: right;">.774</td>
+<td style="text-align: right;">51.493</td>
+<td style="text-align: right;">119.021</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-45">The last row is an invalid control with no matched IFUPOST translation. A seemingly large kinematic signal can be produced by this bookkeeping error. We find no evidence that the pipeline made that error. The physically relevant comparison with the preceding reference pair changes velocities mostly through tilt, with opposite signs along a slice. These are differences between calibrations and a deliberately uneven sample of sky positions. They are <strong>not</strong> uncertainties on velocity dispersion, measurements of an in-flight wavelength error or evidence of a bias in <span class="math inline">H_0</span>.</p>
+<h2 data-at="0.1954" data-num="4" data-page="8" id="sec-4">Transporting the stellar map to lensed quasars</h2>
+<p id="para-46">The quasar separations for the first three systems prompted this investigation. Their agreement with a star-based predictor is consequential, but the systems were not blind choices. The new tests on GTO 1198 have a different status. The stellar calibration also uses data that contributed to the reference-file update.</p>
+<h3 data-at="0.3255" data-num="4.1" data-page="8" id="sec-4.1">Local and global angular maps</h3>
+<p id="para-47">Let <span class="math inline">x</span> denote a nominal position in west and north coordinates in the cube tangent plane, <span class="math inline">p_e</span> the IFU aperture reference in exposure <span class="math inline">e</span> and <span class="math inline">R_e</span> the transformation to across and along the slicer. Apply</p>
+<p id="para-48"><span class="math display">x'_e=p_e+R_e^T M^{-1} R_e(x-p_e),\qquad
+ M=\begin{pmatrix}1.02234123&amp;-0.00016860\\
+                   0.01036177&amp;0.99176231\end{pmatrix}.</span></p>
+<p id="para-49">The matrix is the componentwise median of the first ten short-band stellar maps. No lens image position enters it. <span class="math inline">M</span> maps a reference displacement to the apparent NIRSpec displacement. No detector intensity or wavelength is changed.</p>
+<p id="para-50">Even at fixed roll, the difference between two image positions is changed by more than a single linear operation. Write <span class="math inline">A=R^TM^{-1}R</span>. For a linear centroid with per-image normalized exposure weights and means <span class="math inline">\bar p_i</span>,</p>
+<p id="para-51"><span class="math display">x'_i-x'_j=A(x_i-x_j)+(I-A)(\bar p_i-\bar p_j).</span></p>
+<p id="para-52">If each target is centered in its own observation, a local distortion can disappear entirely in the separations. Conversely, objects in the same exposure directly measure that distortion. The exposure weights can also change with wavelength, masking and estimator. Even an achromatic local mapping can then produce a chromatic astrometric residual in a mosaic.</p>
+<p id="para-53">Use the count of nominal tracks within 160 mas of each starting position as a simple approximation to the weights. With the first-order expansion of the matrix, centered predicted motions agree with actual refitted changes to 0.89, 0.84 and 1.84 mas RMS for J1206, B1608 and RX respectively. This tests a mechanism for the surprising mosaic result. A nonlinear centroid fit need not obey the linear identity exactly.</p>
+<figure data-at="0.0613" data-page="9" id="figure-2"><img alt="Residuals in the lens fields before and after applying the stellar calibration." height="1344" loading="lazy" src="/papers/25689597/figure-2.png" width="2013"/><figcaption><strong>Figure 2. </strong>Transfer to the motivating lens fields. The stellar response is fixed before fitting the quasar positions. In RX J1131 separate origins for the pointings matter. In J1721 the result depends on which detector samples survive.</figcaption></figure>
+<h3 data-at="0.7593" data-num="4.2" data-page="8" id="sec-4.2">Tests on CAL exposures</h3>
+<p id="para-54">Use the short detector tracks at the nominal slicer pitch. Each track is a median over the wavelength window at a fixed exposure, detector row and slit number. Fit a Gaussian core with a free elliptical width and tilted plane, within a radius of 380 mas and with soft clipping. Use a Moffat profile of index 2.5 as a check. Refit with each coordinate map. Remove one translation for the set of images in each comparison. Do not fit a rotation, scale or shear against the target. Report <span class="math inline">\sqrt{\sum_i\|\delta x_i-\overline{\delta x}\|^2/N}</span>, so a two-image residual is <strong>half</strong> the vector discrepancy in its separation.</p>
+<p id="para-55">Use Gaia DR3 for RX, Gaia and HST for J1206, radio, optical and IR for B1608 and Gaia and registered HST for J1721. The radio and optical comparisons for B1608 share registration information. The objects are not isolated calibration stars. Host arcs, deflector light, extinction and band-dependent source structure are relevant.</p>
+<div class="data-table" id="table-6"><table>
+<thead>
+<tr>
+<th style="text-align: left;">System and reference</th>
+<th style="text-align: right;">Archive</th>
+<th style="text-align: right;">Pitch 807 µm</th>
+<th style="text-align: right;">Global matrix</th>
+<th style="text-align: right;">Per pointing</th>
+<th style="text-align: right;">W2 moment predictor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">J1206, Gaia</td>
+<td style="text-align: right;">29.63</td>
+<td style="text-align: right;">11.62</td>
+<td style="text-align: right;">4.84</td>
+<td style="text-align: right;">3.93</td>
+<td style="text-align: right;">11.81</td>
+</tr>
+<tr>
+<td style="text-align: left;">J1206, HST</td>
+<td style="text-align: right;">28.99</td>
+<td style="text-align: right;">11.83</td>
+<td style="text-align: right;">5.56</td>
+<td style="text-align: right;">4.61</td>
+<td style="text-align: right;">11.11</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608, radio</td>
+<td style="text-align: right;">16.59</td>
+<td style="text-align: right;">9.29</td>
+<td style="text-align: right;">3.96</td>
+<td style="text-align: right;">3.71</td>
+<td style="text-align: right;">7.37</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608, optical</td>
+<td style="text-align: right;">16.81</td>
+<td style="text-align: right;">9.24</td>
+<td style="text-align: right;">4.45</td>
+<td style="text-align: right;">4.19</td>
+<td style="text-align: right;">8.02</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608, IR</td>
+<td style="text-align: right;">19.24</td>
+<td style="text-align: right;">10.86</td>
+<td style="text-align: right;">7.21</td>
+<td style="text-align: right;">7.07</td>
+<td style="text-align: right;">11.42</td>
+</tr>
+<tr>
+<td style="text-align: left;">RX J1131, Gaia</td>
+<td style="text-align: right;">12.36</td>
+<td style="text-align: right;">9.07</td>
+<td style="text-align: right;">19.62</td>
+<td style="text-align: right;">6.98</td>
+<td style="text-align: right;">6.76</td>
+</tr>
+<tr>
+<td style="text-align: left;">J1721, A and D</td>
+<td style="text-align: right;">9.50</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">12.39</td>
+<td style="text-align: right;">8.04</td>
+<td style="text-align: right;">6.80</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-56">Units are mas. The internal key <code>calcium</code> in the original astrometry archive denotes <strong>1.47–1.55 µm</strong> for GO 2974 and <strong>1.10–1.14 µm</strong> for RX. In particular this is <em>not</em> the Ca window of B1608 or J1721. The pitch column changes only the transverse coordinate in the original ray map. The global test uses the mean aperture reference, transforming the same sample positions before refitting. The last column substitutes an alternative stellar centroid estimator in the calibration.</p>
+<ul>
+<li id="item-1"><p id="para-57">J1206 has separation residuals of (+53.98,+24.46) mas in instrument axes, changing to (-6.36,+4.62). The two exposure sequences separately give 29.69 <span class="math inline">\to</span> 3.90 and 29.59 <span class="math inline">\to</span> 3.97. Omitting the second dither in both visits loses the northern peak in the fit. The other omissions retain the improvement.</p></li>
+<li id="item-2"><p id="para-58">B1608 retains RMS of 3.66–4.59 mas after the change across four single-pointing omissions. In RX one group of four pointings (06101) contains three quasar cores. Using only that group gives 21.25 <span class="math inline">\to</span> 6.39 mas. The full 16 exposures have very different core coverage for each image.</p></li>
+<li id="item-3"><p id="para-59">For J1721 only A and D qualify by the initial count and position criterion. B, C and E have 0, 1 and 0 nearby tracks. F hits a position bound. D hits a width bound. With a Moffat core A and D change from 2.49 to 14.03 mas. This sensitivity is important when the brightest objects are near a field boundary. We exclude J1721 from a quantitative validation of the angular map.</p></li>
+</ul>
+<h3 data-at="0.2796" data-num="4.3" data-page="10" id="sec-4.3">Repeat at each galaxy’s calcium wavelengths</h3>
+<p id="para-60">Independently read the DQ values on the selected tracks. CAL can include pixels with a saturation or jump flag after a usable slope has been estimated. Recompute the medians after removing saturated pixels and then also jumps. The original selection removes do-not-use pixels. Mask 3 removes bits 1 and 2, and mask 7 removes 1, 2 and 4. Here bit values are integer masks. A stricter selection need not yield better astrometry.</p>
+<p id="para-61">The following are relative 2D RMS in mas for archive <span class="math inline">\to</span> W2. The local window uses rest-frame 8340–8760 Å at <span class="math inline">1+z=</span> 1.7456, 1.6307, 1.295 and 1.1841 respectively, restricted to available detector data. Comparing the two sets avoids confusing intrinsic color dependence with a choice of window. The local comparisons in J1721 include F, so the image set differs from the upper table.</p>
+<div class="data-table" id="table-7"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target</th>
+<th style="text-align: right;">Original band, mask 7</th>
+<th style="text-align: right;">Local, mask 1</th>
+<th style="text-align: right;">Local, mask 3</th>
+<th style="text-align: right;">Local, mask 7</th>
+<th style="text-align: right;">Local, mask 7, Moffat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">J1206</td>
+<td style="text-align: right;">29.43 <span class="math inline">\to</span> 3.92</td>
+<td style="text-align: right;">31.38 <span class="math inline">\to</span> 4.38</td>
+<td style="text-align: right;">31.29 <span class="math inline">\to</span> 4.77</td>
+<td style="text-align: right;">31.51 <span class="math inline">\to</span> 3.89</td>
+<td style="text-align: right;">31.45 <span class="math inline">\to</span> 3.57</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608</td>
+<td style="text-align: right;">16.14 <span class="math inline">\to</span> 4.23</td>
+<td style="text-align: right;">17.31 <span class="math inline">\to</span> 3.50</td>
+<td style="text-align: right;">17.25 <span class="math inline">\to</span> 3.46</td>
+<td style="text-align: right;">18.42 <span class="math inline">\to</span> 2.84</td>
+<td style="text-align: right;">18.37 <span class="math inline">\to</span> 3.53</td>
+</tr>
+<tr>
+<td style="text-align: left;">RX J1131</td>
+<td style="text-align: right;">13.14 <span class="math inline">\to</span> 7.81</td>
+<td style="text-align: right;">11.56 <span class="math inline">\to</span> 5.23</td>
+<td style="text-align: right;">11.40 <span class="math inline">\to</span> 4.91</td>
+<td style="text-align: right;">10.95 <span class="math inline">\to</span> 5.16</td>
+<td style="text-align: right;">11.57 <span class="math inline">\to</span> 6.64</td>
+</tr>
+<tr>
+<td style="text-align: left;">J1721</td>
+<td style="text-align: right;">6.15 <span class="math inline">\to</span> 12.56</td>
+<td style="text-align: right;">14.23 <span class="math inline">\to</span> 14.95</td>
+<td style="text-align: right;">8.03 <span class="math inline">\to</span> 12.93</td>
+<td style="text-align: right;">7.47 <span class="math inline">\to</span> 11.90</td>
+<td style="text-align: right;">13.74 <span class="math inline">\to</span> 18.94</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-62">For the first three systems all the local images in both Gaussian fits pass an additional strict check for interior shape parameters and at least 10 mas clearance inside the convex hull of nearby samples. In J1721 all three pass for the local Gaussian with masks 3 and 7 and the prediction still degrades. The sensitivity is visible even in numerical replay. In a second environment the auxiliary H<span class="math inline">\beta</span> moment fit to J1721 accepted an additional image (two instead of one). We exclude that auxiliary selection from the evidence for a transferable scale. For J1206, B1608 and RX J1131 the nominal and W2 Gaussian calcium-window rms values reproduced to the precision displayed in the table. The changes in detector selection and wavelength give a measure of the transfer risk. They are not a calibrated uncertainty on inferred distances.</p>
+<h2 data-at="0.7476" data-num="5" data-page="10" id="sec-5">A change of sign between visits</h2>
+<h3 data-at="0.7877" data-num="5.1" data-page="10" id="sec-5.1">Status of the test</h3>
+<p id="para-63">We use the public JWST GTO 1198 observations also analyzed by Knabel et al. [<a href="#cite.knabel">3</a>]. A separate, fixed empirical response was measured from a Westerlund 2 raster. WFI 2033 and HE 0435 entered the test after the original sign, approximate size and reference choice were recorded. The comparison targets that first suggested the calibration issue played no role in fitting this matrix. The stellar raster itself is related to the reference update. The archival calibrated positions and intensities here can differ from custom reductions. No conclusion about a paper’s velocity or cosmology follows from the angular tests alone.</p>
+<div class="data-table" id="table-8"><table>
+<thead>
+<tr>
+<th style="text-align: left;">System</th>
+<th style="text-align: right;">Four NRS1 CAL files, sequence</th>
+<th style="text-align: right;">Date UTC</th>
+<th style="text-align: right;">PA_APER</th>
+<th style="text-align: right;">IFUSLICER</th>
+<th style="text-align: right;">Pitch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">WFI 2033</td>
+<td style="text-align: right;"><code>jw01198005001_02101</code></td>
+<td style="text-align: right;">2022 Sep 19</td>
+<td style="text-align: right;">196.229<span class="math inline">^\circ</span></td>
+<td style="text-align: right;">0010</td>
+<td style="text-align: right;">800 µm</td>
+</tr>
+<tr>
+<td style="text-align: left;">HE 0435</td>
+<td style="text-align: right;"><code>jw01198012001_02101</code></td>
+<td style="text-align: right;">2023 Jan 1</td>
+<td style="text-align: right;">180.234<span class="math inline">^\circ</span></td>
+<td style="text-align: right;">0018</td>
+<td style="text-align: right;">824 µm</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-64">Use exposures 1 through 4 with four-point dithers, pipeline 3.0.0 and CRDS <code>jwst_1584.pmap</code>. The date comes from the archival headers. The model pitch is verified from the magnitude of the separation of slicer coordinates for labels 1 and 3, neighboring entries in space. We use the magnitude because the signed step depends on the coordinate orientation. The red-window records retain source names and file digests.</p>
+<p id="para-65">For every exposure, map detector centers into slicer coordinates and from there into a common west/north frame. For the early case also replace the transverse and along-slice origins following the paired optical test before mapping back. A separate trial rescales the physical transverse center coordinate to a pitch of 807 µm. Neither changes flux. There is no regridded IFU cube in this comparison. Collapse a given band by the median over wavelengths for each fixed slice and detector row with at least four retained channels. Restrict to finite values with the DO_NOT_USE bit clear. Only a fitted translation is removed between each set of measured positions and its comparison. There is no fitted per-lens scale or rotation in the scores.</p>
+<figure data-at="0.0613" data-page="11" id="figure-3"><img alt="Position residuals against Gaia across visits, with shared-profile fits below." height="1228" loading="lazy" src="/papers/25689597/figure-3.png" width="2029"/><figcaption><strong>Figure 3. </strong>Transverse residuals against Gaia near <span class="math inline">1.5\,\mu</span>m (top) and two-dimensional residuals for the shared-profile fits (bottom). The final group uses quasar light at the wavelengths of the lens calcium triplet. The slopes in the upper panels are descriptive.</figcaption></figure>
+<h3 data-at="0.0698" data-num="5.2" data-page="12" id="sec-5.2">Absolute references and measured results</h3>
+<p id="para-66">Reference positions are from Gaia DR3 and independent NIRCam images in 1198. A direct image supplies four peaks in each filter, fitted individually after a common translation labels the four sources. The NIRCam to Gaia RMS values are 1.46 and 1.76 mas for WFI, 1.42 and .71 mas for HE, at F115W and F150W respectively. Centers, estimator variations and residuals.</p>
+<p id="para-67">Use the inverse of the frozen stellar response at each pointing. Here the matrix maps true to nominal position differences, with the transverse coordinate first,</p>
+<p id="para-68"><span class="math display">M=\begin{pmatrix}1.02234123&amp;-0.00016860\\
+                   0.01036177&amp;0.99176231\end{pmatrix}.</span></p>
+<p id="para-69">The originally specified independent elliptical Gaussian core fit at 1.47–1.545 µm succeeds on all four HE sources and three WFI sources. The fourth WFI width reaches the lower bound. Keep the same source set between nominal and transferred coordinates. The HE RMS values to Gaia, F115W and F150W are 22.56, 22.77 and 22.54 mas initially, and 4.88, 4.54 and 4.47 mas after the calibration. On WFI the three-image Gaia RMS goes from 14.43 to 7.44 mas with matched conventions and to 39.00 mas with the direct late map. Both the three-image failure and the original scores are retained in the WFI and HE records.</p>
+<h4 data-at="0.3927" data-num="5.2.1" data-page="12" id="sec-5.2.1">A shared profile for all four sources</h4>
+<p id="para-70">This estimator was proposed after the WFI width failure, before the HE measurements. Use one common shape in instrument coordinates with independently fitted peak positions and amplitudes, an affine background per group, and the union of nominal 385 mas fitting patches. Peak groups within 850 mas share a patch and background. Thus the closer WFI images are fitted together. A robust loss reduces outlying pixels. Keep the same selected rays between coordinate trials. All four fitted source centers lie within the sampled cores in the primary tests. The width, slope and profile controls can change the residuals.</p>
+<div class="data-table" id="table-9"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Primary band, RMS mas</th>
+<th style="text-align: right;">WFI Gaia</th>
+<th style="text-align: right;">F115W</th>
+<th style="text-align: right;">F150W</th>
+<th style="text-align: right;">HE Gaia</th>
+<th style="text-align: right;">F115W</th>
+<th style="text-align: right;">F150W</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Nominal</td>
+<td style="text-align: right;">11.32</td>
+<td style="text-align: right;">11.85</td>
+<td style="text-align: right;">11.81</td>
+<td style="text-align: right;">22.65</td>
+<td style="text-align: right;">22.85</td>
+<td style="text-align: right;">22.63</td>
+</tr>
+<tr>
+<td style="text-align: left;">807 µm</td>
+<td style="text-align: right;">4.97</td>
+<td style="text-align: right;">5.51</td>
+<td style="text-align: right;">5.76</td>
+<td style="text-align: right;">10.99</td>
+<td style="text-align: right;">11.27</td>
+<td style="text-align: right;">11.07</td>
+</tr>
+<tr>
+<td style="text-align: left;">Matched star map</td>
+<td style="text-align: right;">5.03</td>
+<td style="text-align: right;">5.86</td>
+<td style="text-align: right;">4.59</td>
+<td style="text-align: right;">4.65</td>
+<td style="text-align: right;">4.34</td>
+<td style="text-align: right;">4.29</td>
+</tr>
+<tr>
+<td style="text-align: left;">Direct late map</td>
+<td style="text-align: right;">33.11</td>
+<td style="text-align: right;">33.63</td>
+<td style="text-align: right;">33.27</td>
+<td style="text-align: right;">4.65</td>
+<td style="text-align: right;">4.34</td>
+<td style="text-align: right;">4.29</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-71">For HE the single-axis transverse slope error is +2.196% nominally and +.056% after correction. For WFI it is -1.084% and -.374%. The four-source HE affine fit before correction gives fractional errors in percent <span class="math inline">\left(\begin{smallmatrix}2.212&amp;-.337\\1.079&amp;-.601\end{smallmatrix}\right)</span>. The substantial off-diagonal entry is consistent with the observed residual after changing just the pitch. The fitted coefficients are exploratory diagnostics given the small number of image pairs.</p>
+<p id="para-72">Across the six overlapping windows all four HE cores give 21.76–25.81 mas nominally, 4.65–6.39 mas using the star map and 10.64–15.01 mas for the 807 µm control. Dropping each exposure in turn in the primary band gives 4.35–5.23 mas with the star map. At WFI the same omission test gives 5.14–6.59 mas, and 28.00–34.90 mas applying the late matrix directly. The Gaussian, Moffat and approximate unit-square integration controls have common-shape HE star-map residuals of 4.65, 4.34 and 4.44 mas. A Moffat with the same approximate integration gives 3.71 mas. The integration is a sampling sensitivity test, with no exact physical pixel-response claim.</p>
+<h3 data-at="0.0698" data-num="5.3" data-page="13" id="sec-5.3">Detector quality correction</h3>
+<p id="para-73"><strong>Pixel flags must be applied before aggregation.</strong> The original post-collapse <code>core</code> metadata applied bit operations to the numeric median of DQ integers. This can mix distinct flags and even produce a value never present in the sample. The <code>valid</code> sets used in the original position comparisons depend only on successful fits to the DO_NOT_USE-cleared fluxes. They never depended on the subgroup. The subgroup fields are retained only to trace the error.</p>
+<p id="para-74">Return to the CAL detector samples. Verify that the original median values are reproduced exactly as float32. Store total, saturated, jump and clean counts plus a bitwise OR per row, flagging <strong>before</strong> taking the median. In the primary band within 160 mas of the original fit centers, HE has 13,238 contributing detector samples, of which 176 have bit 2 and 6,714 have bit 4. WFI has 13,692 with 201 and 8,677 respectively. These categories can overlap. They concern archived DQ, not a count of unusable final slope measurements. A ramp with a jump can still supply information. See the STScI DQ conventions and jump step.</p>
+<p id="para-75">Repeat with all three low bits clear in each contributing channel, still requiring four channels per track. This leaves 6,463 HE and 4,989 WFI detector samples before the track-count cut in the same patches. Every HE row in the four cores has at least four remaining samples, versus 88 of 117 for WFI. The shared-profile comparison after this change gives</p>
+<div class="data-table" id="table-10"><table>
+<thead>
+<tr>
+<th style="text-align: left;">RMS to Gaia, mas</th>
+<th style="text-align: right;">Nominal</th>
+<th style="text-align: right;">Matched star</th>
+<th style="text-align: right;">807 µm</th>
+<th style="text-align: right;">Direct late</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">WFI</td>
+<td style="text-align: right;">13.17</td>
+<td style="text-align: right;">6.12</td>
+<td style="text-align: right;">7.67</td>
+<td style="text-align: right;">33.21</td>
+</tr>
+<tr>
+<td style="text-align: left;">HE</td>
+<td style="text-align: right;">22.33</td>
+<td style="text-align: right;">5.10</td>
+<td style="text-align: right;">11.16</td>
+<td style="text-align: right;">5.10</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-76">The main direction and the independent benefit of the second coordinate in HE survive this cut. A change of estimator, sample selection or comparison band is not an independent sky realization. These are empirical residuals including measurement limitations of all references, not calibrated uncertainty bars for a universal correction.</p>
+<h2 data-at="0.542" data-num="6" data-page="13" id="sec-6">A close pair in PG 1115 and an independent spectral test</h2>
+<h3 data-at="0.582" data-num="6.1" data-page="13" id="sec-6.1">Four point sources</h3>
+<p id="para-77">The four NRS1 CAL files start with <code>jw01198011001_02101</code>, use IFUSLICER 0018, and have PA_APER close to 254.555<span class="math inline">^\circ</span>. The fixed stellar correction <strong>W2</strong> comes from a Westerlund 2 field. The pitch control changes the transverse pitch alone to 807 µm. Fit only a translation when comparing image locations against the reference. The table reports 2D RMS per quasar image in mas for the joint profile estimator.</p>
+<div class="data-table" id="table-11"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Window and reference</th>
+<th style="text-align: right;">Nominal</th>
+<th style="text-align: right;">W2</th>
+<th style="text-align: right;">Pitch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1.470–1.545 µm, Gaia</td>
+<td style="text-align: right;">23.38</td>
+<td style="text-align: right;">3.53</td>
+<td style="text-align: right;">10.45</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same, F115W</td>
+<td style="text-align: right;">22.93</td>
+<td style="text-align: right;">3.91</td>
+<td style="text-align: right;">10.88</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same, F150W</td>
+<td style="text-align: right;">22.76</td>
+<td style="text-align: right;">2.97</td>
+<td style="text-align: right;">10.50</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same, Gaia with stringent pixel selection</td>
+<td style="text-align: right;">24.38</td>
+<td style="text-align: right;">3.91</td>
+<td style="text-align: right;">11.10</td>
+</tr>
+<tr>
+<td style="text-align: left;">Lens Ca region, Gaia</td>
+<td style="text-align: right;">25.21</td>
+<td style="text-align: right;">4.51</td>
+<td style="text-align: right;">10.93</td>
+</tr>
+<tr>
+<td style="text-align: left;">Lens Ca region, F115W</td>
+<td style="text-align: right;">24.84</td>
+<td style="text-align: right;">4.93</td>
+<td style="text-align: right;">11.40</td>
+</tr>
+<tr>
+<td style="text-align: left;">Lens Ca region, F150W</td>
+<td style="text-align: right;">24.67</td>
+<td style="text-align: right;">4.25</td>
+<td style="text-align: right;">11.05</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-78">In the first row, omitting single dithers yields W2 residuals of 3.43–4.88 mas. The steeper-wing choice gives 7.38 mas and including pixel integration with that wing choice gives 3.36 mas. The original separate core fits give 24.85 to 4.32 mas on all images. Only one image satisfies the stricter single-core condition there, too few for a separate relative score. The joint result uses a common profile and has all four centers covered. The six overlapping spectral windows and the three references do not constitute 18 independent tests.</p>
+<h3 data-at="0.1427" data-num="6.2" data-page="14" id="sec-6.2">Foreground stellar spectra</h3>
+<p id="para-79">NIRCam positions supply the offsets of the deflector from the quasar centroid. Use a centered .55 arcsec square, detector footprints, a common median continuum per detector track, and propagation from the selected calibrated detector samples. The instrument precision of the following comparison is limited by different observations, stellar mixtures, source light, line contamination, masking, and sky treatment. See Knabel et al. 2026 Tables II, V and VI for their systemic and aperture measurements.</p>
+<div class="data-table" id="table-12"><table>
+<thead>
+<tr>
+<th style="text-align: left;">System</th>
+<th style="text-align: right;">Library</th>
+<th style="text-align: right;">Vacuum <span class="math inline">v</span></th>
+<th style="text-align: right;"><span class="math inline">\sigma</span></th>
+<th style="text-align: right;"><span class="math inline">\sigma_{\rm mapped}-\sigma_{\rm nominal}</span></th>
+<th style="text-align: right;">Independent dither range of <span class="math inline">\sigma</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">WFI 2033</td>
+<td style="text-align: right;">Indo-US</td>
+<td style="text-align: right;">126.43</td>
+<td style="text-align: right;">210.38</td>
+<td style="text-align: right;">+.01</td>
+<td style="text-align: right;">200.8–244.5</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">XSL</td>
+<td style="text-align: right;">128.10</td>
+<td style="text-align: right;">197.56</td>
+<td style="text-align: right;">-.01</td>
+<td style="text-align: right;">186.4–230.6</td>
+</tr>
+<tr>
+<td style="text-align: left;">HE 0435 January</td>
+<td style="text-align: right;">Indo-US</td>
+<td style="text-align: right;">-125.81</td>
+<td style="text-align: right;">202.71</td>
+<td style="text-align: right;">-.41</td>
+<td style="text-align: right;">175.9–222.4</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">XSL</td>
+<td style="text-align: right;">-130.27</td>
+<td style="text-align: right;">189.58</td>
+<td style="text-align: right;">-.37</td>
+<td style="text-align: right;">164.5–211.0</td>
+</tr>
+<tr>
+<td style="text-align: left;">PG 1115</td>
+<td style="text-align: right;">Indo-US</td>
+<td style="text-align: right;">-221.29</td>
+<td style="text-align: right;">232.81</td>
+<td style="text-align: right;">-.77</td>
+<td style="text-align: right;">199.3–260.5</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">XSL</td>
+<td style="text-align: right;">-226.62</td>
+<td style="text-align: right;">230.30</td>
+<td style="text-align: right;">-.76</td>
+<td style="text-align: right;">194.4–259.2</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-80">All speeds are km/s. Reference redshifts are .6575, .4546 and .311 respectively. The WFI transformation includes the change from the early reference convention. For each row, the nominal test and the dither fits retain the common mixture learned on the full mapped aperture. The ranges measure actual dependence on the subset, including ordinary noise. They are not estimated systematic errors. Conditional covariance ignores uncertainty in the continuum normalizations and unmodeled correlations.</p>
+<p id="para-81">The PG centroid predictions of -221 km/s agree to within .3 and 5.7 km/s in the two libraries. WFI is 16–18 km/s above the +110 prediction. HE was the motivating observation. For PG the difference between the published -138.3 and the Indo-US fit is +83.0 km/s. Using the direct flux sum changes the PG fit to -218.83 and 231.33 km/s. The analogous HE dispersion changes by about 16 km/s. The atmospheric wavelength difference is a plausible diagnostic of the <strong>velocity reference</strong>. Neither the exact origin of the shift nor a width bias follows from this agreement alone.</p>
+<h2 data-at="0.6418" data-num="7" data-page="14" id="sec-7">Moving the extraction apertures</h2>
+<h3 data-at="0.6818" data-num="7.1" data-page="14" id="sec-7.1">Fixed photons and new selection weights</h3>
+<p id="para-82">We start from the detector reconstruction for program 2974 including its inferred archive rejections. Use the stored exposure, slice and detector pixel indices to recover the four vertices for each spectral sample from the original GWCS. Check the flux values, DQ, slit and coordinates against the previous selection. Keep the measured wavelength, spectral width, rate and noise of every column fixed. On the original sky grid the maximum row sum of absolute differences from the stored projection matrix is <span class="math inline">4.72\times10^{-13}</span> for J1206 and <span class="math inline">4.02\times10^{-13}</span> for B1608. These small residuals measure agreement of two evaluations of the same reconstruction. The baseline comparison with the archive has its own larger uncertainties.</p>
+<p id="para-83">For an input vertex <span class="math inline">x</span> in pointing <span class="math inline">e</span>, with aperture reference <span class="math inline">p_e</span>, set <span class="math inline">T_e=R_e^T M^{-1}R_e</span> as in the quasar test, and assign</p>
+<p id="para-84"><span class="math display">x'_e=p_e+T_e(x-p_e)-\bar d,\qquad
+ \bar d={1\over N}\sum_e (T_e-I)(x_{\rm gal}-p_e).</span></p>
+<p id="para-85">This fixes the mean centroid of the galaxy under the transformation. The galaxy center comes from the continuum bands outside the calcium window. The implied common shifts before removing the mean are (-0.56,-16.55) and (-6.08,-1.47) mas west and north respectively. Absolute registration is not known to this precision. A separate test omits the subtraction. The common-mosaic test instead sets all origins to <span class="math inline">x_{\rm gal}</span>.</p>
+<p id="para-86">Recompute all polygon and spectral overlaps, normalize the weights <em>per output voxel</em>, apply the external detector selection and integrate the apertures, renormalizing after masking. The central square is 0.55 arcsec wide on a 0.1 arcsec grid with exact fractional cell weights. The resolved footprints are digitized from the published bins, with the same tangent-plane convention as in the quasar test. No attempt is made to rerun the pipeline outlier detector in the new coordinates.</p>
+<ul>
+<li id="item-4"><p id="para-87">For the 656,570 J1206 and 324,549 B1608 input samples, the largest motion along either axis is less than 0.36 grid cell under the W2 matrix. All tested transforms move the retained vertices by less than 0.44 cell along either axis. We require a complete surrounding ring of active output cells, full geometric bin area and no holes at any wavelength. This excludes six edge bins of B1608 (18, 19, 21, 23, 24, 25, zero based). All 20 J1206 bins qualify. Edge values in the output are diagnostic only. Selection outside the original footprint was not reconstructed.</p></li>
+<li id="item-5"><p id="para-88">In a fixed wavelength channel let <span class="math inline">m_0,m_1</span> be the two normalized vectors of detector weights. The median <span class="math inline">\frac12\|m_1-m_0\|_1</span> across channels is <strong>1.70%</strong> for J1206 and <strong>1.51%</strong> for B1608 in the central square. The RMS flux shift is 2.55 and 1.47 nominal channel errors. Much of it is absorbed by normalization and continuum.</p></li>
+<li id="item-6"><p id="para-89">This uses the public CAL data in context</p>
+<ol start="1584">
+<li id="item-7"><p id="para-90">It tests an assigned angular coordinate change including both aperture membership and resampling. It leaves the detector wavelength, PSF, flat, photometric calibration, source model and rejection decisions fixed.</p></li>
+</ol></li>
+</ul>
+<figure data-at="0.0613" data-page="16" id="figure-4"><img alt="Change in stellar velocity dispersion when the extraction aperture moves." height="1344" loading="lazy" src="/papers/25689597/figure-4.png" width="2021"/><figcaption><strong>Figure 4. </strong>Changes in the widths measured from the same photons after updating spatial weights. Central apertures average over variations that are appreciable in resolved extractions.</figcaption></figure>
+<h3 data-at="0.5858" data-num="7.2" data-page="15" id="sec-7.2">The two libraries and two exposure sequences</h3>
+<p id="para-91">Fit a Gaussian velocity distribution plus free strength and additive cubic continuum, propagating the detector noise to a full spectral covariance. The standard comparison fixes the baseline mixture in each library from the central fit on 8400–8800 Å for J1206 and 8300–8800 Å for B1608. The test window for both is rest vacuum 8300–8800 Å. Also reselect the stellar mixture separately on each new central spectrum, using 727 Indo-US or 448 XSL VIS stars. The empirical resolution curve and nominal channel integration follow the baseline extraction. Use the external mask called <code>both</code> unless specified.</p>
+<div class="data-table" id="table-13"><table>
+<thead>
+<tr>
+<th style="text-align: left;">System and library</th>
+<th style="text-align: right;">Fixed mixture, archive <span class="math inline">\to</span> W2</th>
+<th style="text-align: right;">Change</th>
+<th style="text-align: right;">Refit mixture, archive <span class="math inline">\to</span> W2</th>
+<th style="text-align: right;">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">J1206, Indo-US</td>
+<td style="text-align: right;">318.12 <span class="math inline">\to</span> 318.85</td>
+<td style="text-align: right;">+0.73</td>
+<td style="text-align: right;">324.60 <span class="math inline">\to</span> 325.63</td>
+<td style="text-align: right;">+1.04</td>
+</tr>
+<tr>
+<td style="text-align: left;">J1206, XSL</td>
+<td style="text-align: right;">321.37 <span class="math inline">\to</span> 322.12</td>
+<td style="text-align: right;">+0.75</td>
+<td style="text-align: right;">313.54 <span class="math inline">\to</span> 314.40</td>
+<td style="text-align: right;">+0.86</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608, Indo-US</td>
+<td style="text-align: right;">290.05 <span class="math inline">\to</span> 290.17</td>
+<td style="text-align: right;">+0.12</td>
+<td style="text-align: right;">290.05 <span class="math inline">\to</span> 290.10</td>
+<td style="text-align: right;">+0.05</td>
+</tr>
+<tr>
+<td style="text-align: left;">B1608, XSL</td>
+<td style="text-align: right;">273.53 <span class="math inline">\to</span> 273.67</td>
+<td style="text-align: right;">+0.14</td>
+<td style="text-align: right;">273.53 <span class="math inline">\to</span> 273.13</td>
+<td style="text-align: right;">-0.39</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-92">All velocities in km/s. On the earlier J1206 fitting window the refitted changes are +0.85 and +0.48. The new implementation reproduces the previous fixed-mixture fits on their original windows to within 0.007 km/s over 102 velocity and width pairs. Re-optimizing the mixture matters for the <em>absolute</em> width and is a different operation from changing the spatial selection. Even the sign of a small shift can depend on the fitting choice.</p>
+<div class="data-table" id="table-14"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Fixed Indo-US in J1206</th>
+<th style="text-align: right;">First two Ca lines, archive <span class="math inline">\to</span> W2</th>
+<th style="text-align: right;">Third line, archive <span class="math inline">\to</span> W2</th>
+<th style="text-align: right;">Full window, archive <span class="math inline">\to</span> W2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">First sequence</td>
+<td style="text-align: right;">339.15 <span class="math inline">\to</span> 339.58</td>
+<td style="text-align: right;">227.86 <span class="math inline">\to</span> 227.08</td>
+<td style="text-align: right;">314.54 <span class="math inline">\to</span> 315.01</td>
+</tr>
+<tr>
+<td style="text-align: left;">Second sequence</td>
+<td style="text-align: right;">339.28 <span class="math inline">\to</span> 340.15</td>
+<td style="text-align: right;">273.61 <span class="math inline">\to</span> 273.78</td>
+<td style="text-align: right;">322.13 <span class="math inline">\to</span> 323.11</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">338.96 <span class="math inline">\to</span> 339.61</td>
+<td style="text-align: right;">249.31 <span class="math inline">\to</span> 248.82</td>
+<td style="text-align: right;">318.12 <span class="math inline">\to</span> 318.85</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-93">The line windows are 8425–8615 and 8580–8745 Å with quadratic continua. They overlap slightly. The saved fits also include disjoint windows and the previous wide fit. These coadds differ from the matched detector test which fixes pixel membership and per-track amplitudes. A purely angular relabeling leaves a truly fixed detector spectrum unchanged. The third-line repeat discrepancy survives the independent re-extraction.</p>
+<h3 data-at="0.0698" data-num="7.3" data-page="17" id="sec-7.3">Which residuals respond most?</h3>
+<div class="data-table" id="table-15"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Change in fixed Indo-US wide dispersion</th>
+<th style="text-align: right;">J1206</th>
+<th style="text-align: right;">B1608</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">W2, main measurement</td>
+<td style="text-align: right;">+0.729</td>
+<td style="text-align: right;">+0.123</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pitch only, 807 µm trial</td>
+<td style="text-align: right;">+0.354</td>
+<td style="text-align: right;">-0.083</td>
+</tr>
+<tr>
+<td style="text-align: left;">W2 moment estimator</td>
+<td style="text-align: right;">+0.530</td>
+<td style="text-align: right;">-0.003</td>
+</tr>
+<tr>
+<td style="text-align: left;">Transform around a single mosaic center</td>
+<td style="text-align: right;">+0.194</td>
+<td style="text-align: right;">-0.185</td>
+</tr>
+<tr>
+<td style="text-align: left;">Omit translation to the galaxy center</td>
+<td style="text-align: right;">-0.689</td>
+<td style="text-align: right;">+0.109</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inverse trial</td>
+<td style="text-align: right;">-0.758</td>
+<td style="text-align: right;">-0.134</td>
+</tr>
+<tr>
+<td style="text-align: left;">W2 with archive masking alone</td>
+<td style="text-align: right;">+0.619</td>
+<td style="text-align: right;">+0.029</td>
+</tr>
+<tr>
+<td style="text-align: left;">W2 with extra saturation removal instead of external mask</td>
+<td style="text-align: right;">+0.923</td>
+<td style="text-align: right;">-0.528</td>
+</tr>
+<tr>
+<td style="text-align: left;">W2, omit each of four dither indices</td>
+<td style="text-align: right;">+0.12 to +1.10</td>
+<td style="text-align: right;">-0.08 to +0.24</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-94">Among complete bins the median absolute change is 2.55 and 1.00 km/s respectively. The largest Indo-US changes are J1206 bin 1 (+5.23) and B1608 bin 17 (+8.25), where XSL gives +8.30 in the latter. B1608 bin 17’s mean velocity also shifts by -7.59 km/s. The previously identified detector site in B1608 bin 22 is a different effect. That bin’s change here is -3.39 km/s. These are changes in estimated spectra at the digitized locations. They must not be applied to a published velocity map obtained with different cleaning and source separation.</p>
+<h3 data-at="0.4012" data-num="7.4" data-page="17" id="sec-7.4">A paired error for a change of width</h3>
+<p id="para-95">With detector noise covariance <span class="math inline">D</span>, the two extraction matrices <span class="math inline">M_0,M_1</span> on the same input columns give <span class="math inline">C_{ij}=M_i D M_j^T</span>. Keep the <strong>cross</strong> covariance, not just the two diagonal blocks. For a row derivative <span class="math inline">g_i</span> of fitted velocity or width with respect to the extracted spectrum the variance of the linearized change is</p>
+<p id="para-96"><span class="math display">g_1 C_{11}g_1^T +g_0 C_{00}g_0^T-2g_1 C_{10}g_0^T .</span></p>
+<p id="para-97">To obtain <span class="math inline">g</span>, whiten the flux and project out the continuum with a matrix <span class="math inline">P</span>. Normalize the projected model to a unit vector <span class="math inline">h(v,\sigma)</span>. With positive fitted amplitude the profiled optimum maximizes <span class="math inline">h^TPy</span>. Its derivative is <span class="math inline">-H^{-1}(Dh)^T P</span> for the Hessian <span class="math inline">H</span> of that correlation. Retain the second derivative terms, checking step sizes numerically. This is local to an interior solution and a fixed mixture. Changing the best stellar subset, calibration, PSF or mask can add error.</p>
+<p id="para-98">For the central Indo-US spectrum the resulting formal errors on the <em>change</em> are 0.142 and 0.160 km/s. The flux derivative alone predicts +0.717 and +0.121. Refitting with old covariance gives +0.725 and +0.121. The further change on updating the covariance is +0.004 and +0.002. No independence of spectral channels is assumed, but input detector errors are treated as independent and no significance for an instrumental bias is assigned. The propagation describes measured sensitivity.</p>
+<h2 data-at="0.7501" data-num="8" data-page="17" id="sec-8">Using a relative calibration</h2>
+<p id="para-99">The three most informative comparisons change one choice at a time. In HE 0435, changing the scalar pitch accounts for roughly half the rms improvement available from the full stellar response. In WFI 2033, the same late map applied to early coordinates makes the configuration worse. In RX J1131 even the right matrix performs poorly about a single mosaic origin. These comparisons suggest recording the reference files, exposure origins and estimator together whenever an angular response is transferred to a new field.</p>
+<p id="para-100">For an application to lens kinematics we would first compare the point sources within their actual extraction windows. A stellar map that passes that test can be applied to the detector footprints in a second extraction with common photon and mask choices. Reporting the difference alongside the nominal result preserves its paired character. For a close or masked image a joint profile and a stricter mask can disagree. The appropriate result for such a configuration is the observed range of responses, as in J1721.</p>
+<p id="para-101">The calcium comparison limits one explanation for the disagreement between windows. In J1206 the angular change moves their difference by <span class="math inline">1.13\,{\rm km\,s^{-1}}</span>, in the direction of a larger discrepancy. The large angular improvement can therefore coexist with almost no improvement in this spectral diagnostic. Assigning a distance shift would require carrying the spectra, their covariance and a new dynamical inference through the same reduction. The present test ends at the measured spectral response.</p>
+<p id="para-102"><strong>A further observational test.</strong> At two different rolls a sky-fixed separation is unchanged in the tangent plane. If the same two sources have common exposure weights at each roll, the leading difference predicted by the stellar affine response is <span class="math inline">(R_1^T M R_1-R_2^T M R_2)\Delta x</span> for reference separation <span class="math inline">\Delta x</span>. The isotropic part cancels exactly. A roll difference near <span class="math inline">90^\circ</span> reverses the symmetric traceless part and doubles its contribution to the difference. This supplies a differential test of the shear without fitting it to the quasar images. Unequal weights require the pointing term derived above.</p>
+<p id="para-103"><strong>Observations and data.</strong> This work uses publicly available NASA/ESA/CSA JWST observations obtained from the Mikulski Archive for Space Telescopes at STScI, including programs 1198, 2974, 3523 and 6641, and Gaia DR3 [<a href="#cite.gaia">5</a>]. STScI is operated by AURA under NASA contract NAS 5-03127. The companion material identifies calibrated files and reference contexts [<a href="#cite.stsci">6</a>], includes reduced measurements and scripts, and separates compact-data fits from steps requiring archive files and external stellar libraries.</p>
+<p id="para-104"><strong>Disclosures.</strong> The authors used OpenAI Codex for the derivations, software, numerical analysis, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.5815" data-page="18" id="references">References</h2>
+<p class="bib" data-at="0.5815" data-page="18" id="cite.beck"><strong>[1] </strong>T. Beck, Evidence for problems in the JWST NIRSpec IFU calibration distortion model, <a href="https://www.stsci.edu/files/live/sites/www/files/home/jwst/documentation/technical-documents/_documents/JWST-STScI-009029.pdf" rel="noopener" target="_blank">JWST-STScI-009029</a> (2025).</p>
+<p class="bib" data-at="0.6223" data-page="18" id="cite.cosmo"><strong>[2] </strong>TDCOSMO Collaboration, S. Birrer et al., TDCOSMO 2025. Cosmological constraints from strong lensing time delays, <a href="https://arxiv.org/abs/2506.03023" rel="noopener" target="_blank">arXiv:2506.03023</a>.</p>
+<p class="bib" data-at="0.6615" data-page="18" id="cite.knabel"><strong>[3] </strong>S. Knabel et al., TDCOSMO XXIX. JWST/NIRSpec IFU spatially resolved kinematics of three time-delay lenses, <a href="https://arxiv.org/abs/2609.03089" rel="noopener" target="_blank">arXiv:2609.03089</a>.</p>
+<p class="bib" data-at="0.6984" data-page="18" id="cite.mozumdar"><strong>[4] </strong>P. Mozumdar et al., TDCOSMO XXX. Spatially resolved kinematics of the deflectors in time-delay lens systems B1608+656 and SDSSJ1206+4332 from JWST-NIRSpec observation, <a href="https://arxiv.org/abs/2609.09411" rel="noopener" target="_blank">arXiv:2609.09411</a>.</p>
+<p class="bib" data-at="0.7383" data-page="18" id="cite.gaia"><strong>[5] </strong>Gaia Collaboration, A. Vallenari et al., Gaia Data Release 3. Summary of the content and survey properties, <em>A&amp;A</em> 674, A1 (2023). <a href="https://doi.org/10.1051/0004-6361/202243940" rel="noopener" target="_blank">doi:10.1051/0004-6361/202243940</a>.</p>
+<p class="bib" data-at="0.7766" data-page="18" id="cite.stsci"><strong>[6] </strong>STScI, <a href="https://jwst-docs.stsci.edu/known-issues/nirspec-known-issues/nirspec-ifu-known-issues" rel="noopener" target="_blank">NIRSpec IFU known issues</a> and <a href="https://jwst-crds.stsci.edu/" rel="noopener" target="_blank">Calibration Reference Data System</a>.</p>

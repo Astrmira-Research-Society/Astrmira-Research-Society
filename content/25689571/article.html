@@ -1,0 +1,454 @@
+<h2 data-at="0.4317" data-num="1" data-page="1" id="sec-1">An order without its contents</h2>
+<p id="para-1">A customer switches from order A to order B and back. We stop before asking a question, copy the cache and ask the two copies different questions. The first returns the number of A. The second names a product in B.</p>
+<figure data-at="0.531" data-page="1" id="table-1"><figcaption><strong>Table 1. </strong>Two continuations of one document. The selected order is <code>W4125188</code>. Each row forks before either question. No output prefix or grammar was supplied. The edit to B refreshes the suffix. The rows differ in what was refreshed on return to A.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Route to the final prompt</th>
+<th style="text-align: right;">Order</th>
+<th style="text-align: right;">First product</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Complete A</td>
+<td style="text-align: right;"><code>W4125188</code></td>
+<td style="text-align: right;">2524789262</td>
+</tr>
+<tr>
+<td style="text-align: left;">Restore request and both identifiers</td>
+<td style="text-align: right;"><code>W4125188</code></td>
+<td style="text-align: right;"><strong>6945232052</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;">Also restore product fields</td>
+<td style="text-align: right;"><code>W4125188</code></td>
+<td style="text-align: right;">2524789262</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complete suffix on return</td>
+<td style="text-align: right;"><code>W4125188</code></td>
+<td style="text-align: right;">2524789262</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-2">The unexpected output in Table <a href="#table-1">1</a> is the first product of <code>W7808613</code>, also owned by this customer. We suppress the leading hash in the order numbers. In this 208-token development example the order strings, down to the stop token, agree on all ten greedy steps. The product answers diverge on the first token. In CPU FP32 the largest total variation distance between aligned conditional distributions is .00719 for the order and .90751 for the product. An FP16 GPU replay gives .00703 and .89910 and exactly the same strings. An edit that looks innocuous through one question can be large through another.</p>
+<p id="para-3">What would have counted as a successful undo? Comparing the final text accepts all four rows. Replaying the first question accepts them as well. An application that changes a shipment may need the second property to hold for a question that has yet to be chosen.</p>
+<p id="para-4"><strong>What a row remembers.</strong> In a causal transformer [<a href="#cite.tr">1</a>], a key or a value at position <span class="math inline">i</span> can depend on an entire prefix. Reusing that row preserves a computation. An especially subtle case occurs when the row has itself been recomputed under the correct text. A predecessor used in that computation may still have been stale. Fixing the predecessor later leaves the consumer untouched. Thus per-position version numbers need not describe the state from which generation continues.</p>
+<p id="para-5">We study three increasingly demanding tests. Can we recover a specified output? Can we undo a sequence of edits for more than one possible continuation? Can we certify the dependency structure of the requested portion of a cache? The first test can be cheap. Its success gives little leverage on the last two. We give a constructive criterion for the third and use the first two to see where practical repairs fall short.</p>
+<p id="para-6"><strong>Relations to existing methods.</strong> Exact prefix sharing and paged storage [<a href="#cite.prefix">8</a>, <a href="#cite.hydra">9</a>] exploit equality of the computation leading into a shared state. For an edited document this equality may end long before most of the unchanged text. Work on budgeted repair studies consecutive windows, changes of local states, attention from a particular query and downstream consumers of edited facts [<a href="#cite.contig">10</a>, <a href="#cite.patch">12</a>, <a href="#cite.budget">13</a>, <a href="#cite.epcr">11</a>]. Edit-Path Cache Repair traces distant consumers and refreshes them in causal order. Here the principal experiment fixes the updated state <em>before</em> the question is known. We vary the history while controlling work, including the ordered list of version labels written at each row. This bears on incremental computation [<a href="#cite.change">7</a>]. A general dynamic dependence graph records the computation. Causal order and the nested prefixes will let us compress a particular validity query into a single extra integer per row.</p>
+<h2 data-at="0.4552" data-num="2" data-page="2" id="sec-2">A contract for edited states</h2>
+<p id="para-7">Let <span class="math inline">x_v</span> be a mutable prefix followed by static suffix tokens <span class="math inline">s_1,\ldots,s_m</span> at fixed positions. The version <span class="math inline">v</span> names the contents and positional semantics of the prefix. In the structural results, all suffix rows can attend to the whole prefix, the prefix is fresh when used, and stochastic operations are disabled.</p>
+<p id="para-8">Write <span class="math inline">F(v)</span> for a complete prefill and <span class="math inline">U_{v,S}</span> for a forward pass refreshing the prefix and suffix rows <span class="math inline">S</span>. In each layer this pass writes all selected keys and values before attention reads them. It leaves the complement in place. A history <span class="math inline">H</span> ending at <span class="math inline">v</span> produces <span class="math inline">C_H</span> by composing these operators. Questions are processed afresh. For a question <span class="math inline">q</span> and answer prefix <span class="math inline">a</span>, let <span class="math inline">p_C(\cdot\mid q,a)</span> be the next-token law. There are three natural comparisons.</p>
+<ol>
+<li id="item-1"><p id="para-9"><em>Answer agreement</em> compares decoded strings from <span class="math inline">C_H</span> and <span class="math inline">F(v)</span> for designated questions. We report correctness separately. A reference can be wrong.</p></li>
+<li id="item-2"><p id="para-10"><em>Path independence</em> compares histories with a common end. A canonical approximate state <span class="math inline">B(v)</span> can pass this test while being inaccurate. Conversely, accurate isolated writes can compound into a path-dependent answer.</p></li>
+<li id="item-3"><p id="para-11"><em>Structural freshness</em> asks whether each required row has the dependency tree of the corresponding row of <span class="math inline">F(v)</span>. Exact arithmetic and deterministic operations make this sufficient for numerical agreement. It can be more conservative than equality for a particular set of weights.</p></li>
+</ol>
+<p id="para-12">For a greedy comparison we measure peak single-step total variation <span class="math display">D_q(C,C')=\max_{a\in\mathcal P}\frac12\sum_z
+ |p_C(z\mid q,a)-p_{C'}(z\mid q,a)|.</span> The set <span class="math inline">\mathcal P</span> contains the empty answer and the common prefixes up to and including the prefix used for the first discrepant decision. It ends when a branch stops or the output budget is reached. After divergence the processes condition on different strings. Counting a later accidental match would mix cache error with divergence of the generated histories. <span class="math inline">D_q</span> measures distributions along this path only.</p>
+<h3 data-at="0.1748" data-num="2.1" data-page="3" id="sec-2.1">A locality check that is exact</h3>
+<p id="para-13">Suppose every call refreshes an initial segment of the static suffix. Every overwritten row reads the correct prefix and all causal predecessors in that pass. Hence it equals the corresponding full-version row. An untouched row retains its initial full-version state. By induction the last writing version of each row determines the entire state in exact arithmetic. A round trip <span class="math inline">A\to B\to A</span> with equal widths restores the original computation. A wider outward pass leaves a strip of B. The rows beyond the strip can be exactly those of A.</p>
+<p id="para-14">Now let <span class="math inline">X&lt;S&lt;Y</span> be three separated rows and refresh <span class="math inline">X,Y</span> at B. On returning to A refresh either <span class="math inline">X,S</span> or <span class="math inline">Y,S</span>. Next refresh the other end and finally refresh <span class="math inline">X,Y</span> together. The histories have identical final texts, write counts, last write times per row, and version sequences per row. Every row was last written at A. In one history <span class="math inline">S</span> consumes the old <span class="math inline">X</span> and in the other it consumes the restored <span class="math inline">X</span>. A dependency difference can enter the cached state at <span class="math inline">S</span> at depth two. There is no causal route from a later row <span class="math inline">Y</span> to <span class="math inline">S</span>. This example separates the information in a local write log from that in the global schedule.</p>
+<h2 data-at="0.434" data-num="3" data-page="3" id="theory">Exact recovery after sparse writes</h2>
+<p id="para-15">Consider <span class="math inline">L</span> layers of dense causal attention, numbered from zero, with <span class="math inline">D=L-1</span>. The input to projection zero at a static row depends only on that token and its fixed position. At higher levels treat the prefix identity, the row state and the ordered predecessor states as formal arguments. Suppressing fixed operators, write the dependency of a refreshed row as <span class="math display">T_{\ell+1}(j)=(v,T_\ell(1),\ldots,T_\ell(j)).</span> The row’s own previous state includes its residual path. We retain the full arguments even if particular parameter values erase one. Floating-point equality would additionally require compatible execution shapes and kernels.</p>
+<div class="statement" data-at="0.6481" data-page="3" id="theorem-3.1"><p id="para-16"><strong>Theorem 3.1</strong> (Validity depth). For each row store its most recent writing version <span class="math inline">w_i</span> and the greatest depth <span class="math inline">h_i</span> through which its dependency tree agrees with the full computation at <span class="math inline">w_i</span>. For target <span class="math inline">v</span> put <span class="math inline">a_i=h_i</span> if <span class="math inline">w_i=v</span> and <span class="math inline">a_i=0</span> otherwise. An update of <span class="math inline">S</span> at <span class="math inline">v</span> leaves unselected records unchanged and gives <span class="math display">w'_j=v,\qquad h'_j=\min\{D,\ 1+\min_{i&lt;j,\ i\notin S}a_i\},\quad j\in S,</span> where the minimum of the empty set is infinite. The record is exact after any number of calls starting at a full prefill.</p></div>
+
+<p id="para-17"><em>Proof.</em> Equality at depth <span class="math inline">d&gt;0</span> implies equality at the same row at depth <span class="math inline">d-1</span> by the last argument of the tree. Hence valid levels form an initial segment. A different prefix label prevents equality at level one. For a selected row and <span class="math inline">1\le d\le D</span>, an unselected predecessor failing at <span class="math inline">d-1</span> occurs as a direct argument and makes depth <span class="math inline">d</span> invalid. Conversely, if every unselected predecessor passes at <span class="math inline">d-1</span>, all pass at the smaller depths too. Starting at zero, the selected rows up through <span class="math inline">j</span> therefore agree at each successive depth through <span class="math inline">d</span>: each reads either one of these valid rows or a selected row already computed at the preceding depth. This proves the formula and the induction over calls. <span class="math inline">\square</span></p>
+<p id="para-18">A left-to-right scan maintains the smallest depth among skipped rows. For the preceding return experiment the affected <span class="math inline">S</span> has height one in the second history. Even refreshing <span class="math inline">Y</span> many times cannot lift it above depth two while the invalid <span class="math inline">S</span> persists. A version audit alone accepts both histories.</p>
+<div class="statement" data-at="0.2068" data-page="4" id="theorem-3.2"><p id="para-19"><strong>Theorem 3.2</strong> (Least refresh). Let <span class="math inline">0\le d_j\le D</span> be desired validity depths, zero at unconstrained rows. If reevaluation is the only recovery operation, define <span class="math inline">U=\{j:a_j&lt;d_j\}</span>. The unique least row set that achieves the demands is <span class="math display">S_* = U \cup \bigcup_{j\in U}\{i&lt;j:a_i&lt;d_j-1\}.</span> It suffices to write <span class="math inline">S_*</span> once. Even a multi-pass solution must touch every member. If all row-local intermediate inputs can be retained and computation resumed, the least number of new row-level cells is <span class="math display">\sum_i(r_i-a_i)_+,\qquad
+ r_i=\max\{d_i,0,\max_{j&gt;i,\ j\in U}(d_j-1)\}.</span></p></div>
+
+<p id="para-20"><em>Proof.</em> Each member of <span class="math inline">U</span> requires a write. The write producing its requested level must see every earlier row valid at the preceding depth. Every earlier deficit there therefore requires a write too. For sufficiency, Theorem <a href="#theorem-3.1">3.1</a> gives all requested levels in <span class="math inline">U</span> when <span class="math inline">S_*</span> is written together. A row included as a predecessor of <span class="math inline">j</span> reaches at least <span class="math inline">d_j-1</span>, strictly more than its starting height. Thus demands it already met survive the pass. For the cell count the same direct arguments and row-local paths down to <span class="math inline">a_i</span> are necessary. Compute those cells in increasing depth. Dependencies of added predecessors at lower levels are included among the direct predecessors of the original target. This supplies every required cell. <span class="math inline">\square</span></p>
+<p id="para-21"><strong>Implementation.</strong> Starting at <span class="math inline">m</span> with <span class="math inline">b=0</span>, include row <span class="math inline">i</span> if <span class="math inline">a_i&lt;\max(d_i,b)</span>. If <span class="math inline">a_i&lt;d_i</span>, set <span class="math inline">b\gets\max(b,d_i-1)</span> before scanning <span class="math inline">i-1</span>. The test uses the original deficit: a row added to complete another target cannot create a larger demand farther left. This costs <span class="math inline">O(m)</span> time and constant auxiliary space beyond the records and output. Ordinary caches often lack intermediate residuals, so the cell formula cannot be read directly as GPU running time.</p>
+<p id="para-22"><strong>What can be saved?</strong> At a previously unseen prefix all <span class="math inline">a_i</span> vanish. Full structural recovery of a dense deep suffix requires all its rows. On rollback some untouched rows can be fully valid. With <span class="math inline">D=4</span>, current heights <span class="math inline">(4,0,4,1,4)</span> and a request for row four through depth three, the answer is <span class="math inline">\{2,4\}</span>. Row five could be used through depth four as stored even if those two rows were left alone. It was written in a computation in which the dependencies were valid at that time. An earlier snapshot, an algebraic shortcut or a different mask changes the allowed operations.</p>
+<h3 data-at="0.7534" data-num="3.1" data-page="4" id="sec-3.1">The latency of a complete sweep</h3>
+<p id="para-23">Fix a new prefix and start with zero valid heights. Every sweep updates each row once at time <span class="math inline">t(i)</span>, in nondecreasing order of time, tied rows together. Let <span class="math inline">R_d(j)</span> be the first sweep after which row <span class="math inline">j</span> reaches depth <span class="math inline">d</span>. For <span class="math inline">1\le d\le D</span>, <span class="math display">R_d(j)=1+\max_{i_1\le\cdots\le i_d=j}
+  \sum_{s&lt;d}{\bf1}\{t(i_s)&gt;t(i_{s+1})\}.</span> Level one takes a single sweep. For level <span class="math inline">d</span> each predecessor must be ready through <span class="math inline">d-1</span>. A predecessor scheduled strictly later must be available from the previous sweep. Validity at a given level persists in subsequent sweeps by this same induction. Taking the maximum of the preceding requirements and expanding gives the formula. Repeated indices allow shorter chains. In causal position order one sweep suffices. With <span class="math inline">B</span> contiguous blocks in reverse order the last block needs <span class="math inline">\min(B,d)</span> sweeps. There are <span class="math inline">B-1</span> possible descents and a chain through consecutive blocks attains the smaller of this count and <span class="math inline">d-1</span>.</p>
+<p id="para-24">The companion implementation compares the update to explicitly nested trees on three rows, five layers, two versions and four writes of arbitrary subsets. It exercises 1,648 state transitions and 11,250 demand plans. An independent schedule calculation tests 36,864 choices of time assignment and depth. These finite checks catch indexing errors at ties and the first layer.</p>
+<h2 data-at="0.2961" data-num="4" data-page="5" id="sec-4">Two questions about the same state</h2>
+<h3 data-at="0.3358" data-num="4.1" data-page="5" id="sec-4.1">A test in which the old answer is still legal</h3>
+<p id="para-25">Take the retail database from <span class="math inline">\tau^2</span>-Bench [<a href="#cite.tau">4</a>]. A request selects one of a customer’s orders. A later user-details record lists all orders, including the earlier selection and the current selection. We change only which order is requested. Both remain well-formed, exist in the database and belong to the customer. A schema validator and an ownership check would allow either one.</p>
+<p id="para-26">We select a pair of orders by a fixed hash, test both directions, and separate the 64 development customers from 241 held-out customers. The word held-out refers to the customer split. We reused that split for follow-up mechanisms, so later tests on the same customers are paired diagnostics. The illustrative free-generation example in Table <a href="#table-1">1</a> came from development. All model results use the Instruct checkpoints of Qwen2.5 [<a href="#cite.qwen">3</a>]. GPU measurements used an RTX 3090, FP16 and scaled dot-product attention. Runs keep question and generated rows private.</p>
+<p id="para-27">In the two-question experiment each order carries product identifiers, names and item identifiers. The first products of the two selected orders must differ. This removes seven customers, leaving 234 customers and 468 directions. For each direction we start from the complete other version. We refresh the seven request digits and a prescribed set of table rows. From that cache we fork two questions, one about the selected order and one about the first product of that order. We decode the seven digits following the order marker and ten product digits respectively, maximizing over the decimal alphabet at each step using the branch’s own generated history. No candidate list is supplied. This measures argument retrieval given a specified intent. In a separate unconstrained development test the smaller model did not initiate the requested tool call in any of 128 full runs. We therefore keep tool use distinct from argument retrieval.</p>
+<figure data-at="0.0769" data-page="6" id="table-2"><figcaption><strong>Table 2. </strong>Qwen2.5-3B. Direct (order) and linked (product) correctness out of 468. Within the 381 cases with both complete answers correct, <span class="math inline">D</span> counts retained direct answers; <span class="math inline">W</span> counts wrong products among those <span class="math inline">D</span>; <span class="math inline">B</span> counts the subset of <span class="math inline">W</span> equal to the other order’s product. Budgets omit the request.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Refreshed region</th>
+<th style="text-align: right;">Rows</th>
+<th style="text-align: right;">Direct</th>
+<th style="text-align: right;">Linked</th>
+<th style="text-align: right;"><span class="math inline">D</span></th>
+<th style="text-align: right;"><span class="math inline">W</span></th>
+<th style="text-align: right;"><span class="math inline">B</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Full reference</td>
+<td style="text-align: right;">all</td>
+<td style="text-align: right;">468</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same-text request</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">468</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;">381</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Changed request alone</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">189</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">135</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">120</td>
+</tr>
+<tr>
+<td style="text-align: left;">Adjacent window</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">232</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">169</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: right;">153</td>
+</tr>
+<tr>
+<td style="text-align: left;">Both identifier fields</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">296</td>
+<td style="text-align: right;">276</td>
+</tr>
+<tr>
+<td style="text-align: left;">Both product starts</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">191</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">123</td>
+</tr>
+<tr>
+<td style="text-align: left;">Both fields, separated</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">188</td>
+<td style="text-align: right;">172</td>
+</tr>
+<tr>
+<td style="text-align: left;">Start of each record</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">257</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">124</td>
+<td style="text-align: right;">102</td>
+</tr>
+<tr>
+<td style="text-align: left;">Start of each record</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">464</td>
+<td style="text-align: right;">298</td>
+<td style="text-align: right;">377</td>
+<td style="text-align: right;">86</td>
+<td style="text-align: right;">72</td>
+</tr>
+<tr>
+<td style="text-align: left;">Adjacent window</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">264</td>
+<td style="text-align: right;">113</td>
+<td style="text-align: right;">199</td>
+<td style="text-align: right;">155</td>
+<td style="text-align: right;">151</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-28"><strong>Keeping the denominator fixed.</strong> On the complete-correct set, the two identifier writes lost four direct answers. Of the 377 remaining, 296 failed on the linked question. In 276 cases we can name the particular wrong product in advance. This is stronger evidence of history dependence than a fall in aggregate accuracy. Even so, the conditional denominator selects tasks the reference can solve. Table <a href="#table-2">2</a> also reports unconditional counts, including improvements over an imperfect reference.</p>
+<p id="para-29"><strong>Changing what is next to an identifier.</strong> In the serialization used here the first product starts 16 tokens after the first digit of the order. With 19 tokens per record we can refresh both complete numbers and their separators (<span class="math inline">8+11</span>), or the contiguous first 19 positions. The latter includes only three product digits but recovers 65 more products overall. The intervening tokens have unchanged text. They are also positions at which the interpretation of that text can be updated. An alternative explanation involves the first product digits themselves; these data do not localize the effect to one intervening token.</p>
+<p id="para-30">The smaller checkpoint gives a useful weak-reference control. It answers both questions correctly on only 164 full cases. With both identifiers refreshed, the conditional counts <span class="math inline">(D,W,B)</span> are <span class="math inline">(162,19,9)</span>, with both 32-row blocks <span class="math inline">(162,15,1)</span>. Low disagreement on an insensitive query can coexist with poor underlying task performance. The difference between scales confounds weights, computation and capability.</p>
+<figure data-at="0.3312" data-page="6" id="figure-1"><img alt="Refreshing order IDs alone preserves most order answers but loses many product answers." height="565" loading="lazy" src="/papers/25689571/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>One cache, two success criteria on the same 381 edits. Green counts edits with both answers correct, and orange counts correct order identifiers whether or not the product is correct. Both 19-row spans together cost 38 writes, the same budget as the separated fields.</figcaption></figure>
+<p id="para-31"><strong>Which customers benefit?</strong> Figure <a href="#figure-1">1</a> holds the 381 directions fixed, counting a failure on either branch as a failure of the joint task. An extra correct product need not be attached to an order that is itself recovered. On the joint criterion, moving the same 38 writes from the separated fields to contiguous spans repairs 69 directions and loses five. The gain is <span class="math inline">64/381=16.8</span> percentage points. Extending the spans from 19 to 32 rows per record gains another 41 and loses three. Compared with writing the two identifiers alone, the longest of these spans repairs 210 joint failures without losing any of the 81 joint successes in this sample.</p>
+<p id="para-32">Both directions of a change belong to one customer. To preserve that dependence we resample the 234 customer groups with replacement 20,000 times and reapply the full-reference success condition inside each draw. The central 95% bootstrap range for the 38-write paired gain is 12.4 to 21.4 points. For the proportion of incorrect products among retained orders the range is 74.1–82.7% with both identifiers refreshed, and 19.2–26.5% with two 32-row spans. These intervals describe customer variation in this controlled experiment. They do not include variation across checkpoints or prompt designs.</p>
+<h3 data-at="0.2443" data-num="4.2" data-page="7" id="sec-4.2">Swapping the order of writes</h3>
+<p id="para-33">Put <span class="math inline">X</span> and <span class="math inline">Y</span> at the starts of the earlier and later records. Each consists of the first <span class="math inline">h</span> rows beginning at the first digit. Let <span class="math inline">S</span> contain offsets <span class="math inline">h</span> through 26 inclusive at the chosen records. Throughout, the request itself is recomputed. The following two routes cost the same, including the shape of each write. <span class="math display">\begin{array}{c|cccc}
+\text{version}&amp;B&amp;B&amp;B&amp;A\\\hline
+\text{earlier first}&amp;X&amp;S&amp;Y&amp;X,Y\\
+\text{later first}&amp;Y&amp;S&amp;X&amp;X,Y
+\end{array}</span> Every row sees the same list of versions at its own writes. Its last write time also matches. In both schedules <span class="math inline">S</span> is last written in B. At that instant the state it reads differs. In this experiment we compare the two schedules directly, so the count of discrepancies does not assign correctness to one of them.</p>
+<figure data-at="0.4619" data-page="7" id="table-3"><figcaption><strong>Table 3. </strong>Schedule intervention on 468 directed edits, 0.5B. The last column counts product changes when both order answers and both answers from the full reference are correct, with the denominator determined by this execution.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Retained region</th>
+<th style="text-align: right;">Order changed</th>
+<th style="text-align: right;">Product changed</th>
+<th style="text-align: right;">Restricted changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Both records, <span class="math inline">h=8</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">24/163</td>
+</tr>
+<tr>
+<td style="text-align: left;">Both records, <span class="math inline">h=16</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">21/163</td>
+</tr>
+<tr>
+<td style="text-align: left;">Earlier only, <span class="math inline">h=8</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">18/163</td>
+</tr>
+<tr>
+<td style="text-align: left;">Earlier only, <span class="math inline">h=16</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">17/163</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-34">All 45 changes in the first row occur with the order correct in both schedules. Omitting <span class="math inline">S</span>, refreshing it on return, or running a same-text loop gives zero product changes. The 163 cases here and 164 in the earlier calculation refer to separate full runs. The prefill and batch conventions matter at individual decision boundaries. The stronger all-final-labels-A schedule of Section 2 isolates the logical ambiguity without relying on this last-B strip.</p>
+<h2 data-at="0.7414" data-num="5" data-page="7" id="sec-5">A controlled intervention at a distant record</h2>
+<p id="para-35">For a simpler lookup, remove the products and keep the list of valid identifiers. After the request we append the same tool result and ask for the argument of <code>get_order_details</code>. Greedy decoding starts immediately after the fixed syntax and the order marker. Each of the <span class="math inline">10^7</span> strings is available. An answer must match all seven digits. Matching the old answer means the output equals the other version’s identifier. A different test reads the logit margin between the two candidates at their first distinct digit, conditioning on the common correct prefix. This margin is useful for localization but easier than generating the entire identifier.</p>
+<p id="para-36">The edited input interval is the shortest differing digit span. A text match locates the two downstream copies, using the old and new inputs before decoding. Refreshing a copy writes its seven digits and following separator at their actual positions, through the model. This differs from transplanting a state from a full computation. In the latter experiment the full target state is already known.</p>
+<figure data-at="0.0769" data-page="8" id="figure-2"><img alt="Old orders, new orders and other outputs under different repair schedules at two model sizes." height="693" loading="lazy" src="/papers/25689571/figure-2.png" width="1550"/><figcaption><strong>Figure 2. </strong>Argument generation after a change of order. Both checkpoints see the same 241 customers. The wrong previous order is a separate outcome, since it passes a check against the customer’s history.</figcaption></figure>
+<p id="para-37">Complete prefill recovers all 482 identifiers on 0.5B and 481 on 3B. With a request-only refresh the corresponding counts fall to 181 and 90. The previous identifier accounts for 294 and 385 answers. Writing both copies brings the correct counts to 475 and 479, leaving four previous-order answers on 0.5B and none on 3B.</p>
+<p id="para-38"><strong>A paired comparison.</strong> At equal cost the old copy alone succeeds where the new copy fails in 255 directions on 0.5B and 262 on 3B. The reverse counts are both zero. The net gains in percentage points are 52.90 and 54.36; resampling customers with both directions gives percentile intervals <span class="math inline">[50.00,55.81]</span> and <span class="math inline">[51.45,57.26]</span>. At a single row the strict asymmetry breaks: six and four cases favor the new copy. This dependence on the granularity of the write suggests that a field has internal structure.</p>
+<p id="para-39"><strong>Positions and repeated requests.</strong> Permuting the two entries while holding the request fixed changes which record occurs later. For 0.5B, pooled over the original and swapped layouts, refreshing just the request produces the previous order on 480 of 482 trials with the old copy later, and on 108 of 482 with it earlier. The trials are paired. Moving the list towards the start of the table removes the advantage of a trailing window. In that layout 3B gives 96 correct for each of field-only, next 16 and last 16, while refreshing old, new and both gives 397, 254 and 469. The old-copy advantage survives but narrows.</p>
+<p id="para-40">In another test we start at A, change to B with both copies refreshed, then return to A with only the request refreshed. The 3B model produces the intermediate identifier 311 times. Restoring both copies on return eliminates all identifier deviations from full A in this experiment, as does the null loop. Rewriting the same locations in both directions is a special advantage of rollback. A one-way edit leaves four deviations even with both copies refreshed.</p>
+<h3 data-at="0.1395" data-num="5.1" data-page="9" id="sec-5.1">Keys, values and the direction of causation</h3>
+<p id="para-41">Let <span class="math inline">C</span> denote a clean same-text write, <span class="math inline">S</span> a stale write to the same final text, and <span class="math inline">F</span> the first-distinct-digit margin. Swap a region <span class="math inline">R</span> in both directions. Use the symmetric contrast <span class="math display">I_R=\tfrac12\{F(C)-F(C[R\leftarrow S])+F(S[R\leftarrow C])-F(S)\}.</span> It averages the marginal effects of <span class="math inline">R</span> when the complement is clean and when it is stale. Overlapping regions have different complements. Their scores do not add. The two leading 0.5B key heads were chosen on the 64 development customers by scanning layers and heads; we then used the 241 other customers. The row interventions had previously been evaluated on these customers.</p>
+<figure data-at="0.3247" data-page="9" id="table-4"><figcaption><strong>Table 4. </strong>Reciprocal transplants at the old record, 0.5B. Counts are nonpositive margins out of 482. Unmodified clean and stale counts are 0 and 294. Layer and head indices start at zero.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Region</th>
+<th style="text-align: right;">Damage clean</th>
+<th style="text-align: right;">Left after repair</th>
+<th style="text-align: right;">Mean <span class="math inline">I_R</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">All keys and values</td>
+<td style="text-align: right;">218</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8.240</td>
+</tr>
+<tr>
+<td style="text-align: left;">All keys</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">8.464</td>
+</tr>
+<tr>
+<td style="text-align: left;">All values</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">.466</td>
+</tr>
+<tr>
+<td style="text-align: left;">Keys at first difference</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">5.966</td>
+</tr>
+<tr>
+<td style="text-align: left;">Layer 15, head 0, keys</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">291</td>
+<td style="text-align: right;">.149</td>
+</tr>
+<tr>
+<td style="text-align: left;">Layer 15, head 1, keys</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">4.196</td>
+</tr>
+<tr>
+<td style="text-align: left;">Layers 15,16, head 1, keys</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5.838</td>
+</tr>
+<tr>
+<td style="text-align: left;">Layers 15,16, head 1, values</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">274</td>
+<td style="text-align: right;">.263</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-42">Two observations constrain a mechanism. First, the two selected key heads on the eight rows repair 292 errors. Transplanting their values repairs 30 and breaks ten. Yet their key contrast is only about half the mean full margin difference of 11.407. A change can move a decision far enough without reproducing all logits. Second, restoring the key of layer 15 head 1 only at the first distinct digit does not reduce the 294 errors. Its effect across the eight rows is much larger. A useful location depends on which part of the computation one is willing to rewrite.</p>
+<p id="para-43">The two heads that were influential on a separate evidence-revision task (layers 9 and 11, head 1) leave 295 errors here. The experiment identifies a route through which old context affects this particular decision. It would be premature to hard-code those head numbers in a general cache.</p>
+<h2 data-at="0.7201" data-num="6" data-page="9" id="sec-6">What survives repeated use?</h2>
+<p id="para-44">The transplant experiments have access to a perfect target state. We now consider a cheaper intervention which can operate from the previous state alone. The field is still known and the table still contains literal copies. For a task in which the request can simply be parsed and bound to the tool, a deterministic binding is preferable. Our use of the field is to measure what a neural state records and what it takes to change that state.</p>
+<h3 data-at="0.0855" data-num="6.1" data-page="10" id="sec-6.1">Estimating a change of match status</h3>
+<p id="para-45">Let <span class="math inline">\chi_{ij}(v)</span> indicate agreement between the request in version <span class="math inline">v</span> and record <span class="math inline">i</span> up to digit <span class="math inline">j</span>. At the following separator use full-field agreement. Define <span class="math inline">s_{ij}=\chi_{ij}(A)-\chi_{ij}(B)</span>. Given paired full prefills from the development split, align the keys by undoing the rotary position map <span class="math inline">P_{ij}</span> [<a href="#cite.rope">2</a>]. Fit one vector for every offset <span class="math inline">j</span> and selected head <span class="math inline">h</span> by least squares through the origin: <span class="math display">u_{jh}=\frac{\sum_i s_{ij}P_{ij}^{-1}(K^A_{ijh}-K^B_{ijh})}
+                 {\sum_i s_{ij}^2}.</span> Here <span class="math inline">i</span> ranges over all records in all paired documents. Partial prefix matches contribute even on records other than the two orders in the request. The first two denominators were 124 and 131 and the other six were 128. Rotations use FP32 and products accumulate in FP64. We select heads <span class="math inline">(15,1),(16,1),(16,0),(20,1)</span> in layer–head notation using the development intervention study. The eight 64-component directions per head occupy 8,192 bytes at FP32.</p>
+<p id="para-46">For an edit <span class="math inline">a\to b</span> recompute the changed request. At the selected table rows add <span class="math display">P_{ij}u_{jh}\min\{0,\chi_{ij}(b)-\chi_{ij}(a)\}</span> to the existing key and leave the values alone. This removes an estimated former match and leaves creation of a new match to the updated request. No target logits or target cache enter this write. In this execution the uncorrected 0.5B request gives 180 exact strings and the correction gives 481 out of 482. The remaining answer belongs to a third order. The one-case difference from the earlier uncorrected run is a reason to compare interventions within the same execution.</p>
+<h3 data-at="0.4742" data-num="6.2" data-page="10" id="sec-6.2">A path integral with an undesirable sign</h3>
+<p id="para-47">Success on one write suggests iterating it. This fails even if arithmetic is exact. At a fixed offset and head absorb the rotation into <span class="math inline">u</span>, and write <span class="math inline">c_t</span> for the match bit. After <span class="math inline">m</span> changes the accumulated displacement is <span class="math display">u\sum_{t=1}^m\min(0,c_t-c_{t-1})
+ =\tfrac12u\left(c_m-c_0-\sum_{t=1}^m|c_t-c_{t-1}|\right).</span> This follows from <span class="math inline">2\min(0,x)=x-|x|</span>. Every closed excursion with a change of match status therefore has nonzero cost. A signed difference telescopes. A one-sided difference taken against a fixed anchor also stays bounded.</p>
+<figure data-at="0.6537" data-page="10" id="table-5"><figcaption><strong>Table 5. </strong>Repeated use of the one-sided rule. At every checkpoint we evaluate the integer coefficient analytically, apply the total shift once in FP32 and convert to FP16. Each column uses the same 482 directions.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Round trips</th>
+<th style="text-align: right;">Correct at start</th>
+<th style="text-align: right;">Correct after switch</th>
+<th style="text-align: right;">Off list after switch</th>
+<th style="text-align: right;"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;">481</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;">478</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">478</td>
+<td style="text-align: right;">421</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">473</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-48">The intervention at the last checkpoint has driven the keys well beyond their fitted domain. The point of computing the integer coefficient is to separate a defect in the update law from accumulation of rounding errors. The latter can affect even a telescoping rule.</p>
+<p id="para-49"><strong>An anchored alternative.</strong> Store the original and once-corrected key at every relevant offset in the anchor. Compute the desired match status against that anchor, and toggle by copying the two stored vectors. No vector is obtained by repeatedly adding an increment. For fixed layout and fixed computation of the prefix, induction over edits shows that each vector equals its single-edit value from that anchor. It can still depend on which anchor was chosen.</p>
+<p id="para-50">For the development stress case of nine orders we used each order in turn as the anchor. All 81 single-target arguments were correct. An online replay visited the targets in reverse and forward order, with 1,024 additional random requests for one anchor. On all 1,195 steps the active and spare rows and initial query logits matched their corresponding single-edit references elementwise. This comparison does not decode a new complete string at every step. It checks the implementation of a path-independent map for this workload.</p>
+<h2 data-at="0.2972" data-num="7" data-page="11" id="sec-7">How often do ordinary revisions expose a difference?</h2>
+<p id="para-51">A repeated decimal field makes the route to a stale state easy to inspect. We assess the same question on two kinds of paragraph. VitaminC [<a href="#cite.vit">5</a>] provides real evidence revisions. We retain equal-token-length pairs in the test split with a common case and claim, opposing support and refutation labels and a recorded revision identifier, using at most one pair per revision. The file order is only a pairing convention. In SQuAD v1.1 development data [<a href="#cite.squad">6</a>] we require agreement of the annotators on a unique four-digit span absent from the question. We change the last two digits to give an unused answer, at most one question per paragraph. The new extraction target is constructed.</p>
+<p id="para-52">The first hexadecimal character of the SHA-256 digest of the UTF-8 page name allocates 0–3 to development, the rest to evaluation. We use both directions per pair. For the undo test we write the edit and the next 16 rows on departure, then only the edit on return. Its control writes the current text twice at the same positions. Generate greedily for at most three tokens on VitaminC and six on SQuAD, normalizing Yes/No case and one final period on the former and stripping surrounding whitespace on the latter. All SQuAD outputs that exhausted the budget and failed exact match already contained incompatible characters.</p>
+<figure data-at="0.5865" data-page="11" id="table-6"><figcaption><strong>Table 6. </strong>Undo versus a same-shape null history on 0.5B. Intervals resample whole pages 10,000 times, keeping both directions and all revisions together.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Source</th>
+<th style="text-align: right;">Pages</th>
+<th style="text-align: right;">Directions</th>
+<th style="text-align: right;">Null correct</th>
+<th style="text-align: right;">Undo correct</th>
+<th style="text-align: right;">Changed (95% interval)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">VitaminC</td>
+<td style="text-align: right;">700</td>
+<td style="text-align: right;">3,862</td>
+<td style="text-align: right;">2,207</td>
+<td style="text-align: right;">1,956</td>
+<td style="text-align: right;">605 (13.82–17.81%)</td>
+</tr>
+<tr>
+<td style="text-align: left;">SQuAD</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">592</td>
+<td style="text-align: right;">545</td>
+<td style="text-align: right;">543</td>
+<td style="text-align: right;">10 (0.72–2.78%)</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-53">On VitaminC, 428 changes go from the correct answer to the other label and 177 in reverse. On the 419 pairs on which full computation answers both versions correctly, 409 of 838 directions switch to the intermediate label. This subset is selected for evidence sensitivity. It illustrates a failure mode that overall accuracy partially hides. Among 819 single-token pairs with a following row there are 457 changes in 1,638 directions. Restricting instead to all widths with at least 32 suffix tokens still gives 90 of 478.</p>
+<p id="para-54">The SQuAD shifts have a different character. None of the ten changed judgments simply repeats the intermediate four digits. For example, a passage changes 1996 to 1947 and back. The final output is 1988. The complete run and the null round trip both answer 1996. Checking only for exact emission of the obsolete answer misses such cases.</p>
+<p id="para-55"><strong>Scaling the checkpoint.</strong> On the same hash-selected 512 VitaminC pairs from 274 pages the two checkpoints have 163 and 48 undo changes respectively. Among 202 pairs which the 3B full computation solves in both directions, 42 of 404 outputs change from correct to the old label. For a one-way write, adding one following row reduces disagreements against matched controls from 167 to 13 on 0.5B and from 48 to 20 on 3B. Adding 16 rows leaves one and four. These are different operating points within one model family. The reversal of their relative sensitivity between the paragraph and the identifier task argues for testing both tasks before selecting a policy.</p>
+<h2 data-at="0.2831" data-num="8" data-page="12" id="sec-8">Sharing rows beyond a mutable field</h2>
+<p id="para-56">If a document will be served with many requests in the same slots, one can choose its initial state. We build an immutable cache in which the slots have fixed dummy inputs and are hidden as keys from every static row. Static rows can still attend to one another. The cache therefore contains the customer data but has never seen any particular choice of order.</p>
+<p id="para-57">For branch <span class="math inline">b</span> a sorted set <span class="math inline">S_b</span> contains the mutable fields and the rows refreshed for this request. At each layer we materialize these private rows before attention. For a query at position <span class="math inline">u</span> the two visible sets are <span class="math display">\{i\le u:i\text{ in the document},\ i\notin S_b\},\qquad
+ \{i\le u:i\text{ already written privately for }b\}.</span> Private entries include the question and continuation. The sets are disjoint. If <span class="math inline">m_j,l_j,z_j</span> are the maximum score, shifted exponential sum and shifted value numerator in segment <span class="math inline">j</span>, put <span class="math inline">m=\max_j m_j</span>. Attention returns <span class="math display">\frac{\sum_j e^{m_j-m} z_j}{\sum_j e^{m_j-m}l_j}.</span> Omit empty segments. This is the elementary segmented softmax identity used in shared-prefix attention. The distinctive choice is which rows may be shared <em>after</em> the first change. Static rows never acquire private state. In real arithmetic, induction over layers gives the same private rows as explicitly copying the static table and overwriting those positions. The masked base is an approximation to full attention on the current text.</p>
+<h3 data-at="0.6838" data-num="8.1" data-page="12" id="sec-8.1">Space and numerical agreement</h3>
+<p id="para-58">With <span class="math inline">N</span> document rows, <span class="math inline">B</span> branches and <span class="math inline">a</span> private document rows per branch the difference in retained document rows relative to independent copies is <span class="math inline">(B-1)N-Ba</span>. One resident version can instead use an in-place cache. For simultaneous queries we count actual reserved private lengths, including generation, and charge for the masked-out base locations too.</p>
+<p id="para-59">The prototype implements the read using a Triton kernel and Qwen projections. On 683 branches across the 241 customers, refreshing one copy of the selected record gives 682 correct arguments on 0.5B. All 683 generated numbers agree with explicitly materializing the same approximation. Peak aligned total variation between these two implementations averages .000121, with maximum .007315. Between the kernel and full computation the corresponding numbers are .008863 and .565468. Execution error and approximation error are separately measurable.</p>
+<figure data-at="0.0769" data-page="13" id="table-7"><figcaption><strong>Table 7. </strong>Sum of effective KV storage across customer batches, 12,288 bytes per row. The figures exclude weights, allocator overhead, temporary tensors and 1,815,893 bytes of auxiliary metadata for the shared design.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Layout</th>
+<th style="text-align: right;">Bytes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Independent logical tables</td>
+<td style="text-align: right;">4,694,618,112</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ideal exact prefix sharing to first slot</td>
+<td style="text-align: right;">3,266,187,264</td>
+</tr>
+<tr>
+<td style="text-align: left;">Immutable base with private rows</td>
+<td style="text-align: right;">1,921,228,800</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-60">The reduction is 41.18% against this prefix convention. The table adds bytes across batches; it is not a measurement of peak device memory. Our device timings include competing jobs. The kernel still reads much of the static table and we draw no speedup estimate from the byte count.</p>
+<h3 data-at="0.3366" data-num="8.2" data-page="13" id="sec-8.2">The failure of a fix that passed every original case</h3>
+<p id="para-61">The lone 0.5B failure selects the first of nine orders instead of the last. Rotating that customer’s nine records through every position gives 81 diagnostics. Refreshing the selected identifier alone fails six times. Refreshing the marker and first digit of <em>each</em> record gives zero errors. The latter rule needs boundaries but no target identity. Replaying it on the original 683 branches gives exact agreement of all argument strings. This is a post hoc repair on the same customers.</p>
+<p id="para-62">Transferring the rule unchanged to 3B gives 633 correct kernel outputs. All 50 errors are other orders of the same customer. There are 51 deviations from full computation, including one correction. The explicitly materialized approximation and the kernel themselves disagree once. Thus both the learned model and the implementation matter. A high confidence in the wrong record is possible even with few candidates. When a reliable application binding is available, its identity check should refer to the current request.</p>
+<h2 data-at="0.5798" data-num="9" data-page="13" id="sec-9">Implications for incremental inference</h2>
+<p id="para-63">An edited-cache service makes two decisions. It chooses what to keep and it decides when an answer is evidence that the state has recovered. Our examples show why the second decision is difficult. Identical token sequences can carry different dependency trees. One readout can recover exactly while another continues to select the intermediate product. A fix inferred from a single change can count every past change when applied repeatedly.</p>
+<p id="para-64">For rollback with known positions, an implementation can retain version and depth and restore just the rows required under Theorem <a href="#theorem-3.2">3.2</a>. For repeated structured edits with an accepted approximation, an anchor makes the update a function of the current request. For multiple possible future requests, a base that never saw the mutable content gives stronger independence from the initial value at the cost of missing dependencies. An application can test these choices by forking the same restored state into distinct tasks, equalizing the update cost and adding reverse and same-text controls.</p>
+<p id="para-65">The boundary of the structural result is operational. Position changes, sliding attention, global normalization and sparse routing can change predecessor sets. A row-local counter for a dense fixed suffix need not suffice there. An open problem is to obtain a useful middle guarantee between exact structural validity and agreement on a small, fixed set of answers. It would have to specify which future questions are protected and what change in their output laws is acceptable.</p>
+<p id="para-66"><strong>Availability.</strong> The accompanying evaluation files include the two-query outputs and a standalone tabulation, matched edits, intervention summaries and the dependency implementation. The synthetic customer records come from the linked public benchmark. No external tool actions were executed.</p>
+<p id="para-67"><strong>Disclosures.</strong> The authors used OpenAI Codex for the derivations, software, numerical analysis, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.2687" data-page="14" id="references">References</h2>
+<p class="bib" data-at="0.2687" data-page="14" id="cite.tr"><strong>[1] </strong>A. Vaswani et al. Attention is all you need. <em>NeurIPS</em>, 2017.</p>
+<p class="bib" data-at="0.2976" data-page="14" id="cite.rope"><strong>[2] </strong>J. Su et al. RoFormer: Enhanced transformer with rotary position embedding. <em>Neurocomputing</em>, 568:127063, 2024.</p>
+<p class="bib" data-at="0.3365" data-page="14" id="cite.qwen"><strong>[3] </strong>Qwen Team. Qwen2.5 Technical Report. <a href="https://arxiv.org/abs/2412.15115" rel="noopener" target="_blank">arXiv:2412.15115</a>. Checkpoints Qwen2.5-0.5B-Instruct and Qwen2.5-3B-Instruct.</p>
+<p class="bib" data-at="0.3801" data-page="14" id="cite.tau"><strong>[4] </strong>V. Barres et al. <span class="math inline">\tau^2</span>-Bench: Evaluating conversational agents in a dual-control environment. <a href="https://arxiv.org/abs/2506.07982" rel="noopener" target="_blank">arXiv:2506.07982</a>. <a href="https://github.com/sierra-research/tau2-bench/tree/9daa383b5fe51615248e320759c86a9e100ba5fa/data/tau2/domains/retail" rel="noopener" target="_blank">Retail data revision</a>.</p>
+<p class="bib" data-at="0.4196" data-page="14" id="cite.vit"><strong>[5] </strong>T. Schuster, A. Fisch and R. Barzilay. Get your vitamin C! Robust fact verification with contrastive evidence. <em>NAACL</em>, 2021.</p>
+<p class="bib" data-at="0.4627" data-page="14" id="cite.squad"><strong>[6] </strong>P. Rajpurkar et al. SQuAD: 100,000+ questions for machine comprehension of text. <em>EMNLP</em>, 2016.</p>
+<p class="bib" data-at="0.4901" data-page="14" id="cite.change"><strong>[7] </strong>U. A. Acar, G. E. Blelloch and R. Harper. Adaptive functional programming. <em>ACM TOPLAS</em> 28, 2006.</p>
+<p class="bib" data-at="0.5165" data-page="14" id="cite.prefix"><strong>[8] </strong>W. Kwon et al. Efficient memory management for large language model serving with PagedAttention. <em>SOSP</em>, 2023.</p>
+<p class="bib" data-at="0.5554" data-page="14" id="cite.hydra"><strong>[9] </strong>J. Juravsky et al. Hydragen: High-throughput LLM inference with shared prefixes. <a href="https://arxiv.org/abs/2402.05099" rel="noopener" target="_blank">arXiv:2402.05099</a>.</p>
+<p class="bib" data-at="0.5844" data-page="14" id="cite.contig"><strong>[10] </strong>M. Mao, W. Mackey and X. Lin. Contiguity, Not Importance: Budgeted Repair of Stale KV Caches After Document Edits. <a href="https://arxiv.org/abs/2609.17983" rel="noopener" target="_blank">arXiv:2609.17983</a>.</p>
+<p class="bib" data-at="0.6235" data-page="14" id="cite.epcr"><strong>[11] </strong>H. Tian et al. Edit-Path Cache Repair for Long-Context Editing. <a href="https://arxiv.org/abs/2612.38268" rel="noopener" target="_blank">arXiv:2612.38268</a>.</p>
+<p class="bib" data-at="0.6523" data-page="14" id="cite.patch"><strong>[12] </strong>G. Yang et al. PatchKV. Efficient KV cache recovery for dynamically edited LLM contexts. <a href="https://arxiv.org/abs/2609.26219" rel="noopener" target="_blank">arXiv:2609.26219</a>.</p>
+<p class="bib" data-at="0.6787" data-page="14" id="cite.budget"><strong>[13] </strong>H. Kang and C. D. Yoo. Budgeted Cache Repair for Cross-Context KV-Cache Reuse. <a href="https://arxiv.org/abs/2610.02233" rel="noopener" target="_blank">arXiv:2610.02233</a>.</p>

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "unbounded-negativity-with-no-odd-cycles",
+    "title": "Unbounded negativity with no odd cycles",
+    "statement": "Identifying a specified vertex in even numbers of copies of a single connected simple bipartite graph sends the linear Ehrhart coefficient of its symmetric edge polytope to negative infinity. Every resulting graph with at least two copies has diameter four.",
+    "page": 1,
+    "source": "Theorem 1.1"
+  },
+  {
+    "id": "a-one-point-test-for-vertex-identifications",
+    "title": "A one-point test for vertex identifications",
+    "statement": "An integral of the transformed Ehrhart numerator raised to the copy count gives the linear coefficient. All even-copy coefficients are nonnegative exactly when the transform stays within the unit interval in absolute value. A single violation forces divergence to negative infinity.",
+    "page": 2,
+    "source": "Lemma 2.1"
+  },
+  {
+    "id": "two-perfect-matchings-certify-maximal-support",
+    "title": "Two perfect matchings certify maximal support",
+    "statement": "A lattice point in the jth dilate has at most 2j occupied coordinates. At equality its signs define two opposite-sign bipartite blocks, and membership is equivalent to a perfect matching in each block.",
+    "page": 3,
+    "source": "Lemma 3.1"
+  },
+  {
+    "id": "a-limit-for-the-ehrhart-numerator",
+    "title": "A limit for the Ehrhart numerator",
+    "statement": "Finite coefficient and tail estimates separate small-support errors from joint matching probabilities. If those probabilities factor asymptotically for each fixed size, the numerator at scale 1/m² converges locally uniformly to the square of a matching-probability series.",
+    "page": 4,
+    "source": "Proposition 3.2 and Corollary 3.3"
+  },
+  {
+    "id": "a-missing-edge-changes-the-limiting-series",
+    "title": "A missing edge changes the limiting series",
+    "statement": "In the dense random bipartite comparison the one-edge defect has normalized size one, while at size j ≥ 2 the leading term is 2j. Bounding the resulting alternating series at missing-edge probability 2⁻³⁰ gives a value below −3.",
+    "page": 5,
+    "source": "§4, Lemmas 4.1–4.2"
+  },
+  {
+    "id": "a-deterministic-graph-over-a-finite-field",
+    "title": "A deterministic graph over a finite field",
+    "statement": "Nonorthogonality between two copies of a vector space over the field of order 2³⁰ approximates the joint matching events with an explicit finite error. Two extra vertices control distances and connect the graph.",
+    "page": 7,
+    "source": "§5, Lemma 5.1"
+  },
+  {
+    "id": "a-finite-witness-without-lattice-enumeration",
+    "title": "A finite witness without lattice enumeration",
+    "statement": "A derivative bound converts the excess at one point into an interval of uniform excess. This gives an explicit sufficient even copy count for a negative coefficient without computing the lattice counts of the resulting polytope.",
+    "page": 8,
+    "source": "§5, An explicit negative example"
+  }
+]

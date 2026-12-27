@@ -1,0 +1,58 @@
+[
+  {
+    "id": "local-recovery-on-both-sides-of-a-cut",
+    "title": "Local recovery on both sides of a cut",
+    "statement": "For a weighted Gaussian polar encoding of fixed logical dimension, strict comparisons of the two logarithmic spectra yield local success operations on both sides. Each acts asymptotically as a scaled identity in diamond norm, while joint success on one codeword vanishes uniformly over inputs.",
+    "page": 4,
+    "source": "Theorem 2.1"
+  },
+  {
+    "id": "a-finite-register-for-the-entire-local-channel",
+    "title": "A finite register for the entire local channel",
+    "statement": "With no equal-scale mass beyond the unit vacuum, each local output and a register of dimension 2m + 2 simulate one another with vanishing diamond error in probability. The register retains a coherent random vacuum amplitude.",
+    "page": 4,
+    "source": "Theorem 2.2"
+  },
+  {
+    "id": "optimal-heralded-recovery",
+    "title": "Optimal heralded recovery",
+    "statement": "For positive nonvacuum masses and no additional ties, the best exact success probability on side A is its strict-comparison weight divided by the sum of total nonvacuum weight and squared vacuum amplitude. This bound is asymptotically optimal for physical decoders of vanishing diamond error.",
+    "page": 4,
+    "source": "Theorem 2.2 and §4"
+  },
+  {
+    "id": "the-mass-left-unresolved-by-equal-scales",
+    "title": "The mass left unresolved by equal scales",
+    "statement": "After removing the vacuum term, the squared Hilbert–Schmidt norm missed by both local projections converges to mτ, where τ is the extra tie mass. This identifies the obstruction to closing the three-sector decomposition.",
+    "page": 8,
+    "source": "§4, Closing the channel at the vacuum"
+  },
+  {
+    "id": "deterministic-decoding-reduces-to-one-variable",
+    "title": "Deterministic decoding reduces to one variable",
+    "statement": "In the tie-free case the optimal entanglement fidelity is the sum of explicit terms and a concave maximization over one interval, with strict interior concavity under the stated positivity conditions. Independent Choi optimizations check the finite formula.",
+    "page": 11,
+    "source": "Theorem 5.1"
+  },
+  {
+    "id": "two-spectral-regimes-for-haar-leaves",
+    "title": "Two spectral regimes for Haar leaves",
+    "statement": "At the specified bond scales, real qubit leaves have a uniform limiting measure of logarithmic exponents on [0,1]. Complex leaves and higher-dimensional real leaves instead concentrate at exponent one. Predetermined subsets retain the corresponding fraction of the measure.",
+    "page": 13,
+    "source": "Theorem 6.1"
+  },
+  {
+    "id": "from-leaf-weights-to-compound-poisson-spectra",
+    "title": "From leaf weights to compound Poisson spectra",
+    "statement": "Summing over subsets of independent leaves converts the limiting jump measures into convolution exponentials. After normalization the spectra are compound Poisson laws. Continuous jumps in the real qubit case leave only the shared vacuum atom.",
+    "page": 15,
+    "source": "§6.3"
+  },
+  {
+    "id": "equal-erased-weight-can-leave-strictly-different-channels",
+    "title": "Equal erased weight can leave strictly different channels",
+    "statement": "Removing the strongest n^(γ+o(1)) leaves and removing a predetermined fraction γ lose the same limiting filter weight. For an interior fraction, the surviving strongest-cut channel simulates the predetermined-cut channel and improves both heralding probability and deterministic fidelity. The strict-comparison weight gain is at least λ²γ(1−γ)/2.",
+    "page": 16,
+    "source": "Lemma 7.1 and Theorem 7.2"
+  }
+]

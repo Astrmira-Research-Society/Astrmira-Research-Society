@@ -81,6 +81,15 @@ function form(
       const radius = 0.52 + 0.32 * x;
       return rotate([radius * c, radius * s, 0.14 * x], 0.75, 0.5 * x, b);
     }
+    case 'quantum': {
+      const radius = 0.52 + 0.18 * x;
+      const side = u < 0.5 ? -1 : 1;
+      return rotate([radius * c + 0.32 * side, radius * s, 0.07 * sin(3 * a + b)], side * 0.86, 0.18 * x, -0.22);
+    }
+    case 'channels':
+      return torus(a, u, 2, 3, 0.18);
+    case 'learning':
+      return [0.86 * (a / PI - 1), 0.39 * sin(a * 1.5 + x) + 0.2 * x, 0.54 * x + 0.17 * cos(2 * a + b)];
     case 'neutrinos':
       return [0.9 * c, 0.47 * s * cos(b), 0.47 * s * sin(b) + 0.16 * cos(2 * a)];
     case 'motion':

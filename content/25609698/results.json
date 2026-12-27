@@ -1,69 +1,128 @@
 [
   {
+    "id": "a-large-difference-outside-the-survey-window",
+    "title": "A large difference outside the survey window",
+    "statement": "With rapid phase conversion the sharp law has two stable configurations at 0.801405 solar masses whose radii differ by about 159 m. The continuous comparison law has a different low-mass sequence, despite the close match on the observed branch.",
+    "page": 5,
+    "source": "§2.2, The unobserved lower branch"
+  },
+  {
+    "id": "a-77-6-density-jump-hidden-across-an-entire-mass-interval",
+    "title": "A 77.6% density jump hidden across an entire mass interval",
+    "statement": "For the detached pair of causal equations of state, computer-assisted bounds at every common mass from 1 to 2.2 solar masses give a radius difference below 0.15 mm and relative quadrupolar tidal difference below 2.71 × 10⁻⁷. The principal branches cover the interval monotonically.",
+    "page": 7,
+    "source": "§3.1, Result and definitions"
+  },
+  {
+    "id": "uniform-bounds-at-matched-masses",
+    "title": "Uniform bounds at matched masses",
+    "statement": "Validated cells track the stellar equations through the layers. Eliminating the two different central pressures at equal mass encloses the small differences in radius, inertia, tide, quadrupole and the specified slope response across a continuum of stars.",
+    "page": 10,
+    "source": "§3, Eliminating central pressure"
+  },
+  {
+    "id": "the-full-allowed-jump-can-be-hidden",
+    "title": "The full allowed jump can be hidden",
+    "statement": "With the specified thermodynamic anchors, speed bounds and systematic errors, a continuous law and a law spending the entire jump budget B admit the same five observed curves within tolerance. The ambiguity diameter for the largest jump is B and the minimax absolute error is B/2.",
+    "page": 12,
+    "source": "§4.2"
+  },
+  {
+    "id": "optimal-mass-selection-under-independent-noise",
+    "title": "Optimal mass selection under independent noise",
+    "statement": "For radius and log tide measured with the specified independent Gaussian errors, the largest standardized separation determines the optimal equal-prior testing error even with adaptive mass choices. Over 1–2.2 solar masses the maximal pair needs 95 trials for 5% error, while the detached pair requires more than 3.56 × 10¹¹.",
+    "page": 13,
+    "source": "§4.3"
+  },
+  {
+    "id": "an-anchored-radius-arc-determines-the-intervening-law",
+    "title": "An anchored radius arc determines the intervening law",
+    "statement": "With the low phase and relative chemical normalization fixed and the high phase admitting the specified analytic continuation, an exact open mass–radius arc on a regular increasing branch recovers the intermediate equation of state, including interface pressures and jumps. Central pressures need not be observed.",
+    "page": 14,
+    "source": "§5.1"
+  },
+  {
+    "id": "infinitesimal-uniqueness-at-an-anchored-layer",
+    "title": "Infinitesimal uniqueness at an anchored layer",
+    "statement": "The analytically continued high-pressure orbit and the area constraint force an infinitesimal change preserving the radius arc to vanish under the section’s hypotheses. Analyticity of the intervening reference layer itself is unnecessary.",
+    "page": 19,
+    "source": "§5.7"
+  },
+  {
+    "id": "no-holder-stability-for-the-nonlinear-inverse",
+    "title": "No Hölder stability for the nonlinear inverse",
+    "statement": "On the specified smooth class, pairs separated by order n⁻ˢ can have exponentially close outputs in any fixed finite collection of the allowed analytic channels. This yields logarithmic lower bounds for deterministic noise and for adaptive Gaussian observations.",
+    "page": 20,
+    "source": "§5.7, equation (8)"
+  },
+  {
     "id": "different-equations-of-state-with-identical-observable-curves",
     "title": "Different equations of state with identical observable curves",
     "statement": "Two smooth causal equations of state sharing a known low-pressure segment can differ below the lightest observed star yet have exactly identical radius and dimensionless tidal deformability at each mass in an open interval on a stable increasing branch. The constructed interval can be short.",
-    "page": 3,
-    "source": "Theorem G, §2",
-    "group": "Gaps in the sequence"
+    "page": 22,
+    "source": "Theorem G, §7"
   },
   {
     "id": "a-joint-null-direction-in-radius-coordinates",
     "title": "A joint null direction in radius coordinates",
     "statement": "A nonzero signed variation of the radius curve supported in the missing segment can leave both fixed-mass responses zero on the observed interval. Its induced density perturbation may continue above the gap.",
-    "page": 3,
+    "page": 22,
     "source": "Theorem G, first construction"
   },
   {
     "id": "a-density-perturbation-invisible-to-the-residual-tide",
     "title": "A density perturbation invisible to the residual tide",
     "statement": "At a smooth background a nonzero density perturbation supported strictly inside the pressure gap can cancel the linearized residual A_Λ − κ A_R throughout the observed interval. The radius response can still detect this perturbation.",
-    "page": 10,
-    "source": "§3"
+    "page": 30,
+    "source": "§8"
   },
   {
     "id": "uniqueness-from-one-exterior-response",
     "title": "Uniqueness from one exterior response",
     "statement": "At a fixed known analytic background on a regular increasing branch, a compact density perturbation is determined at linear order by any one of the radius, tidal or residual responses under the paper’s kernel hypotheses. The proof propagates integrals against analytic test functions.",
-    "page": 14,
-    "source": "§4, analytic kernel theorem",
-    "group": "Analytic recovery"
+    "page": 34,
+    "source": "§9, analytic kernel theorem"
   },
   {
     "id": "the-sharp-cost-of-noise-and-sparse-measurements",
     "title": "The sharp cost of noise and sparse measurements",
     "statement": "For compactly supported inputs in a unit C^s ball, the optimal sup error for derivative order j < s is of order (log(1/δ))^(−(s−j)) with deterministic error δ. With n measurements the logarithm is replaced by min(n, log(1/δ)). The lower bound allows deterministic adaptive sampling.",
-    "page": 15,
-    "source": "§4, equations (3)–(4)"
+    "page": 35,
+    "source": "§9, equations (3)–(4)"
   },
   {
     "id": "gaussian-errors-and-separated-intervals",
     "title": "Gaussian errors and separated intervals",
     "statement": "For independent Gaussian noise of fixed positive variance the optimal expected sup error has order (log n)^(−(s−j)). Across a strictly positive gap the fractional integral operator has two-sided exponential singular-value bounds. The spectral claim requires separation.",
-    "page": 15,
-    "source": "§4, statistical and spectral bounds"
+    "page": 35,
+    "source": "§9, statistical and spectral bounds"
+  },
+  {
+    "id": "tide-and-radius-weight-pressure-differently",
+    "title": "Tide and radius weight pressure differently",
+    "statement": "Under positive regular-tangent pressure flux, the two fixed-mass sensitivity kernels are positive and their tidal-to-radius ratio increases strictly with pressure. The ratio extends continuously through interfaces, distinguishing perturbations with a single change of sign.",
+    "page": 42,
+    "source": "Appendix A, Theorem B"
   },
   {
     "id": "the-sign-of-the-tidal-normal",
     "title": "The sign of the tidal normal",
     "statement": "For the regular stars covered by the theorem, the projected radial tangent W_R is strictly negative and the tidal tangent is a finite positive multiple of it. The determinant statement continues through mass turning points where dividing by the mass derivative fails.",
-    "page": 22,
-    "source": "Appendix A, Theorem A",
-    "group": "Stellar derivatives"
+    "page": 42,
+    "source": "Appendix A, Theorem A"
   },
   {
     "id": "recovering-an-ordered-sequence-through-a-jump",
     "title": "Recovering an ordered sequence through a jump",
     "statement": "Given the low-pressure law and a continuous oriented arc covering every intermediate central pressure, either the mass–radius or mass–tide arc suffices under the phase hypotheses. The result includes the critical jump. A catalogue missing an unstable interval lacks the required arc.",
-    "page": 26,
-    "source": "Appendix B, Theorem 1 and ordered-arc corollary",
-    "group": "Phase boundaries"
+    "page": 47,
+    "source": "Appendix B, Theorem 1 and ordered-arc corollary"
   },
   {
     "id": "a-sharp-local-inverse-exponent-of-four-sevenths",
     "title": "A sharp local inverse exponent of four sevenths",
     "statement": "With the initial right density fixed and a bounded C² prior on a short next phase, a directed arc discrepancy at most δ bounds the density error by C δ^(4/7). Smooth localized changes near the end of the prefix attain the exponent.",
-    "page": 30,
+    "page": 50,
     "source": "Appendix B, Theorem 2, equation (7)"
   }
 ]

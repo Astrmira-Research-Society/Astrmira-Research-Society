@@ -1,0 +1,1119 @@
+<h2 data-at="0.423" data-num="1" data-page="1" id="intro">A residual four-vector needs a mass</h2>
+<p id="para-1">In one simulated argon interaction, a muon and the leading proton are affordable. The muon and the multiplicities of the emerging nucleons are also affordable if their velocities can change. Keep the leading proton energy as well as those counts and even the most favorable completion needs another 26 MeV. Which marginal distribution should one test to find this problem?</p>
+<p id="para-2">An event generator has to make a choice that an inclusive calculation leaves open. Having sampled a lepton, it must assign a nuclear final state. The assignment can always be made to balance algebraically by storing a four-vector for the remnant. A physical remnant has to belong to an allowed mass spectrum. Moreover, separating free nucleons costs binding energy even when their outgoing kinetic energies are negligible. A conservation check on the sum of the fields in a record and a test of their joint support answer different questions.</p>
+<p id="para-3">The relation between a cross-section model and a Monte Carlo final state has a long history in GENIE [<a href="#cite.genie">1</a>, <a href="#cite.review">2</a>]. The Valencia implementation [<a href="#cite.schwehr">3</a>] describes the construction of a primary pair and the assignment of the residual system. The SuSAv2 study of Dolan, Megias and Bolognesi [<a href="#cite.dolan">4</a>] compares semi-inclusive hadron predictions to a microscopic calculation. These comparisons motivate an absolute check. We give the unobserved particles all available kinematic freedom. Failure after this relaxation precludes <em>every</em> reweighting of unobserved directions and excitations that preserves the retained quantities. Success by itself supplies no cross-section prediction.</p>
+<h3 data-at="0.7782" data-num="1.1" data-page="1" id="sec-1.1">The hierarchy of tests</h3>
+<p id="para-4">Let <span class="math inline">P=(M,\mathbf 0)+k</span> be the initial four-momentum in the target frame, and <span class="math inline">p_\ell</span> the measured charged lepton. For a fully specified observed subsystem <span class="math inline">V</span> the missing four-vector <span class="math inline">Q=P-p_\ell-P_V</span> has a putative charge and baryon number. If <span class="math inline">G</span> is a lower bound on the total rest mass of any system carrying these quantum numbers, then <span class="math display">Q^0\ge\sqrt{G^2+|\mathbf Q|^2}.</span> The reverse triangle inequality for future-directed causal vectors proves the test even for many fragments. If a particle must be present but its momentum is free, add its rest mass to <span class="math inline">G</span>. If its energy alone is specified, minimize over its direction first. Discarding the momentum constraint altogether gives a simpler necessary energy inequality. These nested tests localize which joint assignment fails.</p>
+
+<figure data-at="0.0624" data-page="2" id="figure-1"><div class="data-table" id="table-1"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Information retained in addition to the muon</th>
+<th style="text-align: right;">Excluded</th>
+<th style="text-align: right;">Fraction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">None</td>
+<td style="text-align: right;">1,543</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:3px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">1,543 / 50,000</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">At least one free proton</td>
+<td style="text-align: right;">1,900</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:4px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">1,900 / 50,000</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Exit multiplicities</td>
+<td style="text-align: right;">10,824</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:22px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">10,824 / 50,000</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Exit proton count and proton kinetic sum</td>
+<td style="text-align: right;">45,452</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:91px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">45,452 / 50,000</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Add the neutron count</td>
+<td style="text-align: right;">47,535</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:95px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">47,535 / 50,000</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Both counts and the combined kinetic sum</td>
+<td style="text-align: right;">50,000</td>
+<td style="text-align: right;"><span aria-hidden="true" style="display:block;width:100px;height:.65em;background:currentColor"></span><span style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">50,000 / 50,000</span></td>
+</tr>
+</tbody>
+</table></div><figcaption><strong>Figure 1. </strong>Carbon at <span class="math inline">235.5</span> MeV, a single stock sample of 50,000 events. Each row is a separate projection. The last row permits arbitrary sharing of the combined kinetic sum and need not retain the proton sum. Bars are fractions of this sample.</figcaption></figure>
+<p id="para-5">Two uses of the test require different interpretations. A primary pair at the weak vertex is a proposed on-shell allocation before transport. A collision can change that allocation. A particle that a simulation exports as a free final particle is a stronger commitment. For the public files we use the meaning of the fields given by the data producers. If a field is instead meant as an internal effective degree of freedom, it must be reinterpreted before it can be used as a free-particle target.</p>
+<p id="para-6">Figure <a href="#figure-1">1</a> shows why the choice of projection matters. An analysis with just the lepton can miss most of a failure that is visible after adding a single kinetic sum. We begin with real simulation files, where intermediate vertices need not be available. We then turn to dedicated runs in which proposals and exits can be examined separately. Throughout, energy and momentum use MeV and MeV/<span class="math inline">c</span> with <span class="math inline">c=1</span> in formulas.</p>
+<h2 data-at="0.5363" data-num="2" data-page="2" id="cal">Bounds from partial calorimetry</h2>
+<p id="para-7"><strong>A simulated charged-current event transfers 59.845 MeV to argon. It lists 19 protons and 14 neutrons at that vertex. Their kinetic energy adds up to just 51.770 MeV.</strong> Yet even setting every kinetic energy to zero leaves a rest-energy shortfall of <strong>more than 206 MeV</strong>. At fixed incoming and lepton energies, at least 22 of these tracks cannot be kept as free nucleons, even granting an extra 10 MeV.</p>
+<p id="para-8">This is run/subrun/event 7020/1783/89176, row 27323 (zero-based), in <a href="https://doi.org/10.5281/zenodo.8370883" rel="noopener" target="_blank">MicroBooNE’s inclusive NoWire file 00</a>. The public <a href="https://github.com/uboone/OpenSamples/blob/main/file-content-hdf5.md" rel="noopener" target="_blank">field definitions</a> identify the primary tracks as particles emerging from the neutrino interaction. We test that reading of the simulation record. The events are Monte Carlo on cosmic-ray backgrounds. The numbers below are raw counts in specified files. They measure support of truth labels, not a discrepancy in measured cross sections.</p>
+<h3 data-at="0.7526" data-num="2.1" data-page="2" id="sec-2.1">A sharp rule for a partial calorimeter</h3>
+<p id="para-9">For a stationary argon nucleus take any subset of the primary free nucleons, pions and photons. Add kinetic energies for nucleons and total energies otherwise. Add <strong>7.58 per nucleon</strong> and subtract <strong>1.30 times the absolute net pion charge</strong>, in MeV. This bounds the transfer from below for either beam sign, even if the argon isotope is unknown. 7.59 already fails for a proton-neutron pair on argon-40. The exact coefficients and proof include separate prices for protons and neutrons and a small exothermic exception for pions.</p>
+<h3 data-at="0.0709" data-num="2.2" data-page="3" id="sec-2.2">A one-sided bound that needs no hadron momenta</h3>
+<p id="para-10">All energies are in MeV. Allow any of the three stable argon isotopes at rest. Give the target its entire atomic mass. Allow the remaining baryons to form any ordinary fragments, ignoring their charge, motion and excitation. With <code>a</code> primary protons, <code>b</code> primary neutrons and <span class="math inline">\omega=E_\nu-E_\ell</span>, a necessary condition is</p>
+<p id="para-11"><span class="math display">a(m_p-930)+b(m_n-930) \ \le\ \omega+25 .</span></p>
+<p id="para-12">Indeed every tabulated nucleus up to mass number 40 has mass at least 930 per baryon, also after partitioning. And <span class="math inline">M_A-930A&lt;25</span> for each target. mass_floor.py checks all 315 entries through <span class="math inline">A=40</span> in <a href="https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt" rel="noopener" target="_blank">AME2020</a>. It subtracts <span class="math inline">Zm_e</span> from atomic masses on the outgoing side, dropping positive electronic binding corrections. Even displacing each tabulated excess by five quoted uncertainties in the adverse direction gives a minimum of 930.33847 per baryon and maximum target surplus of 24.72426. This is a sensitivity check on a finite mass table including estimated entries. Mass constants follow <a href="https://physics.nist.gov/cuu/Constants/Table/allascii.txt" rel="noopener" target="_blank">CODATA</a>. Assume ordinary nuclear breakup without baryon pair production. A missing free nucleon costs more than leaving its baryon in the mass floor, so an incomplete list of tracks still gives a lower bound.</p>
+<p id="para-13">Add <span class="math inline">K_p+K_n</span> if their momentum magnitudes are kept. Add photon and pion <strong>total</strong> energies if keeping those particles too. To tolerate both rounding and small energy shifts we flag strict excesses <strong>above 10</strong> throughout this first check. Maximum affordable track count follows by keeping the cheaper protons first, then neutrons, with this extra credit. This solves the relaxed count problem exactly and gives a lower bound on the number of free-track labels that any physical repair has to change.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">File</th>
+<th style="text-align: right;">Simple CC</th>
+<th style="text-align: right;">Counts alone</th>
+<th style="text-align: right;">Of these, pass naive kinetic balance</th>
+<th style="text-align: right;">Minimum total relabels</th>
+<th style="text-align: right;">Counts + nucleon motion</th>
+<th style="text-align: right;">Also photons and pions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Electron 00</td>
+<td style="text-align: right;">6,147</td>
+<td style="text-align: right;">39</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">228</td>
+<td style="text-align: right;">682</td>
+<td style="text-align: right;">1,274</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electron 01</td>
+<td style="text-align: right;">5,903</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">318</td>
+<td style="text-align: right;">676</td>
+<td style="text-align: right;">1,181</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inclusive 00, muon</td>
+<td style="text-align: right;">10,879</td>
+<td style="text-align: right;">115</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">701</td>
+<td style="text-align: right;">1,468</td>
+<td style="text-align: right;">2,257</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-14">The fourth column means <span class="math inline">K_p+K_n+E_{\pi,\gamma}\le\omega</span>. An example is electron file 00, row 1426, event 7014/701/35073. Its 19 protons and 13 neutrons carry 76.461 of the 87.508 transferred. The count shortfall is 169.012. Even the protons alone fail. On <span class="math inline">^{40}</span>Ar, minimize the remaining eight baryons’ mass by partitioning them into two alpha particles. The count shortfall sharpens to 184.047. The neutron tracks have 8 <code>nCapture</code> and 5 <code>neutronInelastic</code> endpoints.</p>
+<p id="para-15"><strong>An effect after forgetting the pairing.</strong> Keep only lepton + nucleons in the primary list and condition on at least 19 emitted nucleons. In inclusive file 00 there are 296 such muon events. Even an arbitrary reassignment of the whole hadron lists to the transfers within this cohort forces at least <strong>102</strong> failures, or at least <strong>167.196 MeV per event</strong> to cover the excess if paying linearly (rounded). These are separate optima. Let <span class="math inline">U</span> be the left-hand side plus nucleon kinetic energy and <span class="math inline">B=\omega+35</span>. At each threshold <span class="math inline">t</span> at least <span class="math inline">\#\{U&gt;t\}-\#\{B&gt;t\}</span> assignments fail. The maximum is attained by matching the smallest demands to the first adequate budgets in sorted order, discarding inadequate budgets. For total positive excess the sorted pairing instead attains the integrated tail bound, since the two sets above each threshold are then nested. The unconstrained marginal comparison over <strong>all</strong> 7,382 such muon events without the multiplicity cut forces zero failures. Keeping the topology is decisive.</p>
+<h3 data-at="0.7558" data-num="2.3" data-page="3" id="sec-2.3">A prediction from the cascade code</h3>
+<p id="para-16">In the many-body <strong>nucleon-probe</strong> branch of GENIE’s <a href="https://github.com/GENIE-MC/Generator/blob/b1c78c537be2fd89d28c1cc9d3d08f9df744392b/src/Physics/HadronTransport/HAIntranuke2018.cxx#L1219-L1463" rel="noopener" target="_blank">hA2018 source</a> let <span class="math inline">T</span> be the incident nucleon’s energy minus its tabulated mass. For a successful pure-nucleon decay with zero configured removal energy, the kinetic energy supplied to <span class="math inline">m</span> daughters is</p>
+<p id="para-17"><span class="math display">T+\delta_m,\qquad \delta_m =
+ \begin{cases}5m &amp; m\le18,\\25 &amp; m&gt;18.\end{cases}</span></p>
+<p id="para-18">The code adds the daughter rest masses to a composite system, debits the remnant, and performs phase-space decay (<a href="https://github.com/GENIE-MC/Generator/blob/b1c78c537be2fd89d28c1cc9d3d08f9df744392b/src/Physics/HadronTransport/INukeUtils2018.cxx#L1680-L1866" rel="noopener" target="_blank">kinematics</a>, <a href="https://github.com/GENIE-MC/Generator/blob/b1c78c537be2fd89d28c1cc9d3d08f9df744392b/config/HAIntranuke2018.xml#L39" rel="noopener" target="_blank">configuration</a>). Four-vector bookkeeping with an unconstrained remnant can close even if its mass is below every physical residual. The same two offsets occur for nucleon probes in <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/HadronTransport/HAIntranuke2018.cxx#L1229-L1402" rel="noopener" target="_blank">R-3_08_00</a>.</p>
+<p id="para-19">Above 18 the implementation splits the list of protons followed by neutrons round-robin into <strong>five</strong> groups. Each receives exactly a fifth of the kinetic budget. This predicts the group sizes, sequence of species and four independent kinetic-energy contrasts without using the energy transfer. Electron file 00, event 7025/172/8643, has 13 protons and 14 neutrons. The prescribed 6,6,5,5,5 consecutive tracks carry respectively 14.06854974, 14.06854975, 14.06854922, 14.06855037 and 14.06854945 MeV when converted from the stored momenta.</p>
+<p id="para-20">Use the consecutive Geant4 IDs 1 through <span class="math inline">m+1</span>, lepton first and only nucleons thereafter. Requiring the predicted species order, then a maximum group spread below 1 keV, gives:</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">File</th>
+<th style="text-align: right;"><span class="math inline">m&gt;18</span> with consecutive IDs</th>
+<th style="text-align: right;">Predicted order</th>
+<th style="text-align: right;">Also equal groups</th>
+<th style="text-align: right;">Also fail kinetic + count</th>
+<th style="text-align: right;">Equal groups at <span class="math inline">10\le m\le18</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Electron 00, discovery</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">0 / 182</td>
+</tr>
+<tr>
+<td style="text-align: left;">Electron 01</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">0 / 170</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inclusive 00, muon</td>
+<td style="text-align: right;">109</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0 / 409</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-21">For <span class="math inline">m=18</span> with protons followed by neutrons, the muon median of <span class="math inline">\omega-K_p-K_n</span> is <span class="math inline">-61.217</span> (10 records). At 19 on the five-group signature it is <span class="math inline">+3.796</span> (13). Adding back the respective offsets gives 28.783 and 28.796. This identification is conditional on a signature, not an estimate of the frequency of any microscopic generator channel. The <a href="https://arxiv.org/abs/2110.14028" rel="noopener" target="_blank">MicroBooNE tune paper</a> [<a href="#cite.tune">7</a>] provides the model context. The reduced files do not store a per-event generator build, tune and cascade history.</p>
+<h3 data-at="0.4388" data-num="2.4" data-page="4" id="sec-2.4">What survives a proton threshold?</h3>
+<p id="para-22">In inclusive 00 take positive-PDG muon neutrinos with just a muon and nucleons as primaries, muon momentum above 100 MeV/c and leading proton momentum in <span>[</span>250,1000<span>]</span> MeV/c. Keep the 1, 2 or 3+ proton category at 250 MeV/c. This uses the momentum scales of <a href="https://arxiv.org/abs/2609.40237" rel="noopener" target="_blank">MicroBooNE’s multiplicity analysis</a>, with our own interior-volume and truth cuts. Hold <span class="math inline">E_\nu</span> and <span class="math inline">E_\mu</span> fixed. No measured event is assumed to have a known true neutrino energy.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Category</th>
+<th style="text-align: right;">Events</th>
+<th style="text-align: right;">Loose all momenta</th>
+<th style="text-align: right;">Loose visible <span class="math inline">p</span></th>
+<th style="text-align: right;">Exact category</th>
+<th style="text-align: right;">Exact + leading <span class="math inline">|p|</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">3,871</td>
+<td style="text-align: right;">392</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">1,095</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td style="text-align: left;">3+</td>
+<td style="text-align: right;">679</td>
+<td style="text-align: right;">312</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-23">The two loose columns keep all nucleon momenta or only above-threshold proton momenta, respectively, with a 10 MeV guard. The last two impose exact charge accounting with the proton category fixed, include mass intervals and recoil, and use a 0.01 MeV margin. The final column also fixes the leading momentum magnitude. Even with <strong>10 MeV extra</strong>, 3 and 20 obstructions survive there. For example, in 6687/52/2639 only 22.919 MeV is transferred, but one 250 MeV/c proton already needs 32.735 MeV of kinetic energy plus the conversion and removal cost.</p>
+<p id="para-24">charged.py brackets a precise kinematic question. Allow photons and ordinary nuclear remnants before weak decay. For <span class="math inline">k=1,2,3</span> retain only <span class="math inline">k</span> protons, absorbing any extras into the unobserved system with baryon number <span class="math inline">A-k</span> and charge <span class="math inline">19-k</span>. Minimize its rest mass over all partitions of that charge using AME2020. For the reverse construction on argon-40 use a single ground-state residual (<span class="math inline">^{39}</span>Ar, <span class="math inline">^{38}</span>Cl or <span class="math inline">^{37}</span>S) and exactly <span class="math inline">k</span> protons. Use adverse mass uncertainties and an electronic binding interval from zero to 0.1 MeV per atom involved in that construction (<a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=argon&amp;units=1" rel="noopener" target="_blank">argon ionization energies</a>).</p>
+<p id="para-25">For the lengths of the incoming momentum, muon momentum and retained proton momenta let <span class="math inline">\rho=(2\max p_i-\sum p_i)_+</span>. This is the minimum possible resultant by the polygon inequality and free choice of directions. The energy required by the remnant is at least <span class="math inline">\sqrt{M_R^2+\rho^2}</span>. Unspecified retained protons can be set right at threshold for minimization. Indeed the derivative of their energy is at least <span class="math inline">250/\sqrt{250^2+m_p^2}</span> while recoil can save at most <span class="math inline">\max(E_\nu,1000)/M_R</span> per unit of added momentum. The code checks the strict inequality on the sample. In the constructive direction place these protons infinitesimally above threshold and let two opposing photons carry any surplus. Thus all <strong>5,639</strong> remaining category rows and all <strong>5,580</strong> remaining category-plus-leading rows have witnesses on argon-40. The corresponding 6 and 65 failures persist even using the cheapest of the three target isotopes. The counts refer to kinematic completions with directions discarded, independent of their dynamical likelihood.</p>
+<h3 data-at="0.2432" data-num="2.5" data-page="5" id="sec-2.5">Data and reproduction</h3>
+<p id="para-26">We thank the MicroBooNE Collaboration [<a href="#cite.mu">6</a>] for the <a href="https://doi.org/10.5281/zenodo.7261921" rel="noopener" target="_blank">electron</a> and <a href="https://doi.org/10.5281/zenodo.8370883" rel="noopener" target="_blank">inclusive</a> simulated Booster Neutrino Beam samples overlaid on cosmic data from the <a href="https://doi.org/10.1088/1748-0221/12/02/P02017" rel="noopener" target="_blank">MicroBooNE detector</a>. The releases are <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>. All selections, transformations and checks here are our own.</p>
+<p id="para-27">AME2020 [<a href="#cite.ame">5</a>] <a href="https://raw.githubusercontent.com/openmc-dev/openmc/6131136bd1a1433af676841c3493b0c79991b88b/openmc/data/mass_1.mas20.txt" rel="noopener" target="_blank">byte copy used</a>. The supplement records the digest of the mass table.</p>
+<p id="para-28">Use the event triplet and independently check the HDF5 sequence index. Require charged current, exactly one corresponding primary lepton with on-shell energy within 10 keV of the event label, and only protons, neutrons, pions or photons besides. Include both beam signs unless specified. For the inclusive muon check require <span class="math inline">10&lt;x&lt;245</span>, <span class="math inline">|y|&lt;105</span>, <span class="math inline">10&lt;z&lt;1026</span> cm. All <code>start_process=primary</code> tracks must start within 0.001 cm of the stored neutrino vertex. A triplet alone can join two interactions! For instance in 7017/567/28384 tracks 434–437 start at a second vertex nearly 2.9 m away. All 18 multi-vertex candidates in the 10,934 interior muon CC rows are excluded. Particle ordering and equality of group energies are used for the source signature only.</p>
+<p id="para-29">For related calorimetric observables see <a href="https://arxiv.org/abs/2502.19467" rel="noopener" target="_blank">Coyle, Li and Machado</a> and <a href="https://arxiv.org/abs/2502.16325" rel="noopener" target="_blank">Gallmeister and Mosel</a>. The lower bound above tests the minimum required rest mass of a free final state. Its count-only form never infers an average cost per track from the width of a missing-energy distribution.</p>
+<h2 data-at="0.5572" data-num="3" data-page="5" id="release">Two individually admissible labels</h2>
+<p id="para-30">An event in the <a href="https://doi.org/10.5281/zenodo.8370883" rel="noopener" target="_blank">MicroBooNE inclusive simulation</a> lists a muon, two protons and two neutrons. The muon and the most energetic proton alone are kinematically possible. So are the muon and the <strong>counts</strong> of all four nucleons with their momenta forgotten. Keep both pieces of information, however, and the incident neutrino needs at least <strong>26.37 MeV more</strong> than the recorded energy. All directions are free. No neutron kinetic energy is charged.</p>
+<p id="para-31">This is run/subrun/event 5611/14/739, NoWire file 01, zero-based row 21,259. The incident energy is 1,369.822 MeV, the transfer 114.634 and the leading proton’s kinetic energy 105.304. On argon-40 alone the two separate projections have constructive slack of 0.725 and 78.796 MeV respectively. The combined exclusion even permits an independent choice of argon isotope.</p>
+<h3 data-at="0.7735" data-num="3.1" data-page="5" id="sec-3.1">What a partial event determines</h3>
+<p id="para-32">Let <span class="math inline">S</span> include total energies of the lepton and all tracks whose momentum magnitudes we retain. Their resultant momentum fills <span class="math inline">[L,U]</span>, where <span class="math inline">U</span> is the sum of the magnitudes and <span class="math inline">L=\max(0,2p_{\max}-U)</span>. This is the polygon inequality with free directions. The minimum hidden invariant mass <span class="math inline">R</span> includes the required but unmeasured free nucleons and the cheapest partition of any other baryons at the remaining charge. Additional particles may share a velocity. As in the mass calculation, unobserved photons may carry a surplus. An unobserved charged pion can restore a charge outside <span class="math inline">[0,A_{\rm rem}]</span>. Use the nearest feasible nuclear charge. thresholds.py checks that each change of one unit between adjacent charges costs less than a compensating pion throughout the mass brackets, using an explicit partition against the neighbouring lower bound.</p>
+<p id="para-33">For target mass <span class="math inline">M</span> at rest and trial beam energy <span class="math inline">E</span>, the exact test in this relaxation is</p>
+<p id="para-34"><span class="math display">E+M-S\ge\sqrt{R^2+\operatorname{dist}(E,[L,U])^2}.</span></p>
+<p id="para-35">Write <span class="math inline">b=S-M+R</span> and <span class="math inline">c=\min(U,\max(L,b))</span>. The left-hand side grows at least as quickly as the right-hand side. At <span class="math inline">b</span> the only remaining obstacle is recoil. If <span class="math inline">b</span> lies below <span class="math inline">L</span>, the crossing occurs before <span class="math inline">L</span>. If <span class="math inline">b&gt;U</span> it remains on the same branch. Squaring on that branch gives the lower endpoint</p>
+<p id="para-36"><span class="math display">E_*=\max\left(0,b+\frac{(c-b)^2}{2(R+c-b)}\right).</span></p>
+<p id="para-37">Use zero penalty when <span class="math inline">c=b</span> and infinity if <span class="math inline">c\ne b</span> and <span class="math inline">R+c-b\le0</span>. For an exclusion take the nuclear lower bounds and the target upper bound. For a witness use upper masses of fragments strictly below all strong breakup thresholds, target lower mass, and allow any other required baryons to be free. The bracket for each measured proton energy uses the 1-Lipschitz dependence of <span class="math inline">\sqrt{p^2+m^2}</span> on mass.</p>
+<h3 data-at="0.3697" data-num="3.2" data-page="6" id="sec-3.2">All 38 files</h3>
+<p id="para-38">We thank the MicroBooNE Collaboration for the <a href="https://doi.org/10.5281/zenodo.7261921" rel="noopener" target="_blank">electron sample</a> and <a href="https://doi.org/10.5281/zenodo.8370883" rel="noopener" target="_blank">inclusive sample</a>, simulated interactions overlaid on cosmic data. <a href="https://doi.org/10.1088/1748-0221/12/02/P02017" rel="noopener" target="_blank">Detector</a> and <a href="https://github.com/uboone/OpenSamples/blob/main/file-content-hdf5.md" rel="noopener" target="_blank">field conventions</a>. The data are <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener" target="_blank">CC BY 4.0</a>. All selections and calculations below are our own. Use the same primary, charge, vertex, and lepton checks. The first files in the preceding study are included in these totals.</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;">NoWire files</th>
+<th style="text-align: right;">Input rows</th>
+<th style="text-align: right;">CC rows in scope</th>
+<th style="text-align: right;">Rejected for mixed vertices</th>
+<th style="text-align: right;">Kept after all checks</th>
+<th style="text-align: right;">Positive PDG, no pion or photon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Electron 00–19</td>
+<td style="text-align: right;">89,339</td>
+<td style="text-align: right;">89,339</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">88,426</td>
+<td style="text-align: right;">49,958</td>
+</tr>
+<tr>
+<td style="text-align: left;">Inclusive 00–17, interior muon CC</td>
+<td style="text-align: right;">753,467</td>
+<td style="text-align: right;">192,690</td>
+<td style="text-align: right;">493</td>
+<td style="text-align: right;">191,484</td>
+<td style="text-align: right;">129,970</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-39">No repeated event triplets among the kept rows within either sample. Both signs combined, the simple 930 MeV per baryon test excludes the free particle <strong>counts alone</strong> in 740 and 2,013 records respectively, with an extra 10 MeV. Of those, 448 and 1,206 have a nonpositive excess when only listed kinetic and meson/photon energies are compared with the transfer.</p>
+<p id="para-40">The five-cluster signature recurs on the full releases. Of 678 and 1,729 high-multiplicity events with consecutive IDs, 314 and 875 have both the predicted ordering and equal kinetic group sums within 1 keV. All 1,189 fail the crude kinetic-plus-count test. All 1,189 have <span class="math inline">27\le\omega-K_p-K_n+25\le32</span> MeV. The same signature occurs zero times in 2,782 and 7,356 controls with 10–18 nucleons. This identifies a pattern in reduced simulation output. The causal tests on specified generator builds are separate.</p>
+<h4 data-at="0.7015" data-num="3.2.1" data-page="6" id="sec-3.2.1">The charged tracks tell a different story</h4>
+<p id="para-41">Use the last column of the table, then require at least one proton at 250 MeV/c or above. For the muon sample also require muon momentum above 100 MeV/c and no primary proton above 1 GeV/c. Call the list of momentum magnitudes for <strong>all</strong> protons at or above 250 MeV/c <span class="math inline">P</span> and the minimum counts of all free protons and neutrons <span class="math inline">C</span>. In each calculation retain the lepton energy, the CC charge and the beam energy label plus 10 MeV, dropping every other constraint. The intervals below are lower and upper bounds on the number of incompatible records, including isotope choice and mass uncertainties. They are for this simulation, without detector efficiencies.</p>
+<div class="data-table" id="table-6"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Sample</th>
+<th style="text-align: right;">Size</th>
+<th style="text-align: right;"><span class="math inline">P</span></th>
+<th style="text-align: right;"><span class="math inline">C</span></th>
+<th style="text-align: right;"><span class="math inline">P</span> and <span class="math inline">C</span> together</th>
+<th style="text-align: right;">Only the joint projection fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Electron</td>
+<td style="text-align: right;">42,779</td>
+<td style="text-align: right;">616–620</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">1,574–1,583</td>
+<td style="text-align: right;">833–843</td>
+</tr>
+<tr>
+<td style="text-align: left;">Muon</td>
+<td style="text-align: right;">100,614</td>
+<td style="text-align: right;">1,439–1,447</td>
+<td style="text-align: right;">343</td>
+<td style="text-align: right;">4,014–4,029</td>
+<td style="text-align: right;">2,237–2,257</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-42">For the lower endpoint of the final column we construct the two separate witnesses and exclude every joint realization. Even requiring both separate witnesses to use argon-40 <strong>at the original energy</strong> while allowing 10 MeV extra and any isotope for the joint exclusion leaves 581 and 1,566 examples. Only 3 and 10 events respectively are directly excluded by both individual lower bounds.</p>
+<p id="para-43">None of the 2,055 events excluded by <span class="math inline">P</span> alone has more than 18 nucleons. <strong>1,863 have four or fewer and 1,595 have no primary neutron.</strong> A cut removing the most conspicuous high multiplicities misses the entire class. Requiring argon-40 throughout gives 700–709 and 1,612–1,623 exclusions by <span class="math inline">P</span>. With any isotope, even a 50 MeV margin leaves 10 and 22 exclusions.</p>
+<h4 data-at="0.296" data-num="3.2.2" data-page="7" id="sec-3.2.2">A projection onto direct captures alone</h4>
+<p id="para-44">Return to the last column of the first table without proton cuts. Retain only a lower bound on free neutrons equal to the number of primary neutron tracks whose own recorded endpoint is <code>nCapture</code>. Drop all other hadron data. Test every lower bound from zero to the observed count at <span class="math inline">E+10</span>. The table reports minimum losses from this primary-track interpretation. Subsequent captures by secondary neutrons, visible flashes and all-neutron efficiencies are different observables.</p>
+<div class="data-table" id="table-7"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Sample</th>
+<th style="text-align: right;">Tagged events</th>
+<th style="text-align: right;">Direct tracks</th>
+<th style="text-align: right;">Events forced to lose a label</th>
+<th style="text-align: right;">Minimum labels lost</th>
+<th style="text-align: right;">Forced below eight among events with at least eight</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Electron</td>
+<td style="text-align: right;">2,272</td>
+<td style="text-align: right;">3,933</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">96</td>
+<td style="text-align: right;">12 / 22</td>
+</tr>
+<tr>
+<td style="text-align: left;">Muon</td>
+<td style="text-align: right;">5,826</td>
+<td style="text-align: right;">9,831</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">32 / 53</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-45">The lepton alone passes the necessary test throughout these tagged events. Of the 41 and 89 exclusions, 40 and 81 have no proton at 250 MeV/c. The largest excesses are 134.84 and 140.99 MeV (rounded down), at 6835/13/668 and 7055/677/33895.</p>
+<h3 data-at="0.5376" data-num="3.3" data-page="7" id="sec-3.3">If the beam labels can be permuted</h3>
+<p id="para-46">Fix a cohort, lepton energies and selected hadron information. Suppose even the correspondence with the incident energies is lost. Preserve the full empirical incident-energy distribution, giving each label the same 10 MeV allowance. Write <span class="math inline">b_i=E_i+10</span> and <span class="math inline">d_i=E_{*,i}</span>.</p>
+<ul>
+<li id="item-1"><p id="para-47">The minimum failures over arbitrary permutations are <span class="math inline">\max_t(\#\{i:b_i\le t\}-\#\{i:d_i\le t\})_+</span>. This follows from the nested sets of demands a capacity can meet. Sorting capacities and matching each to the smallest remaining feasible demand attains the bound.</p></li>
+<li id="item-2"><p id="para-48">When perfect reassignment is possible, how many entries <strong>must change energy</strong>? Every <span class="math inline">b_i&lt;d_i</span> must move. For those indices, sum the indicators of <span class="math inline">[b_i,d_i)</span> to form a demand curve. Releasing an otherwise good label <span class="math inline">j</span> gives one unit of coverage on <span class="math inline">[d_j,b_j)</span>. A chosen set works exactly when it covers that curve everywhere, by applying the first statement to the moved rows. Sweep the cuts from left to right. Whenever the active coverage falls short, choose the available intervals reaching furthest to the right. An optimum containing all earlier choices can exchange any additional interval needed at this cut for a greedy one. Earlier cuts remain covered and future coverage cannot decrease. Check all capacity values, including expirations of chosen intervals. release.py verifies the sorted assignment on the moved set.</p></li>
+</ul>
+<p id="para-49">In the proton windows, <strong>every</strong> event can pass <span class="math inline">P</span> after an unrestricted permutation. The minimum number of changed labels is 627–631 for the electron cohort and 1,468–1,476 for the muon cohort. For <span class="math inline">C</span> the analogous numbers are <strong>exactly 137 and 366</strong>. In contrast, retain the counts and lepton energies within the positive-PDG no-meson/no-photon cohort with at least 19 nucleons (no proton cut). Even the best permutation must leave exactly <strong>16 of 1,918</strong> and <strong>30 of 4,948</strong> incompatible. On argon-40 those figures increase to 19 and 33. These exact integers agree at both conservative mass endpoints. The exercise diagnoses what is lost on marginalization. It does not treat incident energies as adjustable experimental data.</p>
+<h2 data-at="0.1779" data-num="4" data-page="8" id="qe">A controlled quasielastic experiment</h2>
+<p id="para-50">At 235.5 MeV on carbon-12, <strong>all 50,000</strong> unweighted GENIE SuSAv2 CCQE events in a stock run fail a simple necessary condition. Keep the muon, count the free protons and neutrons and add up their kinetic energies. There is too little energy for the rest of the nucleus <strong>even after</strong> allowing the outgoing nucleons to exchange energy and turn in arbitrary directions. Yet all 50,000 records balance four-momentum to within 1 keV when the generator’s final remnant four-vector is included.</p>
+<p id="para-51">There is a rare exception to the mechanism. We exhibit an allowed two-proton exit, obtain a small upper bound on its probability and sample it by changing measure. The point of the 50,000-event result is the scale of the discrepancy. The support statements below come from kinematics and the source.</p>
+<p id="para-52">The setup is a stationary carbon-12 target, a monoenergetic <span class="math inline">\nu_\mu</span> beam, and the quasielastic (one-particle–one-hole) channel in <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/config/G21_11a/ModelConfiguration.xml#L33-L69" rel="noopener" target="_blank">GENIE R-3_08_00, G21_11a_00_000</a>. The generator draws a lepton from an inclusive SuSAv2 table, assigns an outgoing proton conditional on the transfer, and transports it through the nucleus with hA2018. All three steps can be checked separately. <a href="https://arxiv.org/abs/1905.08556" rel="noopener" target="_blank">Dolan, Megias and Bolognesi</a> explain the kinematic prescription and compare a constant removal parameter with the momentum-dependent choice. Our test is whether a joint measure on physical final states can have the specified outputs. A test of the underlying inclusive calculation alone has a different answer.</p>
+<p id="para-53">Figure <a href="#figure-1">1</a> compares projections of this one sample. Keeping the assigned <em>primary</em> proton kinetic energy with the lepton already excludes all 50,000 assignments. After transport, keeping only the exit multiplicities excludes 10,824. At the other extreme the last test in Figure <a href="#figure-1">1</a> keeps a <em>single</em> combined kinetic sum and lets the proton share vary. Counts are lower bounds. The smallest excess energy in this last test is 4.247 MeV and the median is 41.21 MeV. The mass and recoil test allows arbitrary ordinary nuclear fragments and radiation. All masses are bracketed on the side favouring feasibility, using AME2020 and a partition minimum. Energies and momenta here are in MeV and MeV/c.</p>
+<h3 data-at="0.6201" data-num="4.1" data-page="8" id="sec-4.1">What already fails in the lepton spectrum?</h3>
+<p id="para-54">For a measured energy transfer <span class="math inline">\omega</span> and three-momentum transfer of length <span class="math inline">q</span> on a target of mass <span class="math inline">M</span>, a final state of minimum rest mass <span class="math inline">F</span> requires</p>
+<p id="para-55"><span class="math display">(M+\omega)^2-q^2\ \ge\ F^2 .</span></p>
+<p id="para-56">Use <span class="math inline">F=G(12,7)</span> with <span class="math inline">G</span> the minimum total fragment mass at the specified baryon number and charge. For at least one free proton use <span class="math inline">F=m_p+G(11,6)</span>. Both minima here use a single residual nuclide. We allow the whole nucleus to take up momentum. The same test applies regardless of how a cascade assigns the remaining energy.</p>
+<p id="para-57">These are continuous rate fractions obtained from the actual <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/data/evgen/hadron_tensors/crpa_susav2/SuSAv2_1000060120_QE_Full.dat" rel="noopener" target="_blank">carbon tensor</a>. They include the positive-part prescription and the weak <span class="math inline">Q^2</span> cut, at fixed <span class="math inline">E=235.50</span> and generator muon mass 105.66.</p>
+<div class="data-table" id="table-8"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Portion of the integral</th>
+<th style="text-align: right;">Outward bounds</th>
+<th style="text-align: right;">Stock events</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Impossible even inclusively</td>
+<td style="text-align: right;">3.1063–3.1301%</td>
+<td style="text-align: right;">3.086%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Impossible if any proton must be free</td>
+<td style="text-align: right;">3.7721–3.7872%</td>
+<td style="text-align: right;">3.800%</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\omega\ge101.116</span>, used in the rare-event calculation</td>
+<td style="text-align: right;">3.0987–3.1045%</td>
+<td style="text-align: right;">3.080%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-58">Thus a change downstream of the muon cannot keep every lepton event and turn each one into a physical free-proton reaction. If arbitrary reallocation of probability is allowed, the forbidden fraction is the exact minimum total variation change of the lepton law. Every supported law removes that fraction. Renormalizing the allowed part attains it. Kinematically, on the allowed part a two-body state with any surplus energy assigned to excitations or radiation suffices.</p>
+<h4 data-at="0.2581" data-num="4.1.1" data-page="9" id="sec-4.1.1">Enclosing the integral</h4>
+<p id="para-59">susa_bounds.py reads the decimal entries as integers at a common scale. With <span class="math inline">d=(q^2-\omega^2+m_\mu^2)/(2E)</span> the density in <span class="math inline">d\omega\,dq</span> is proportional to <span class="math inline">[q(A+m_\mu^2 B)/d]_+</span> in the tensor convention. On a 5 MeV table square, multiply by <span class="math inline">2Eq</span> before taking the positive part. With <span class="math inline">U=2Ed</span>, <span class="math inline">H=2E\omega+U</span>, the five coefficients multiplying the bilinear entries in order <span class="math inline">00,03,11,\Im12,33</span> are</p>
+<p id="para-60"><span class="math display">\left(q^2(4E(E-\omega)-U),
+ -2q((2E-\omega)H-2Eq^2),
+ 4E^2q^2-H^2+2Uq^2,
+ -2q(2Eq^2-\omega H),
+ H^2-q^2(4E\omega+U)\right).</span></p>
+<p id="para-61">The resulting polynomial has degree at most five in each variable. Recover its Bernstein coefficients exactly from six by six evaluations. Where the physical support or a threshold is uncertain, subdivide by de Casteljau. The physical test uses <span class="math inline">(E-q)^2+m_\mu^2\le(E-\omega)^2</span>, <span class="math inline">\omega\le E-m_\mu</span>, and <span class="math inline">q^2-\omega^2\ge100</span>.</p>
+<p id="para-62">On <span class="math inline">q\in[a,b]</span>, bound <span class="math inline">1/q</span> by the midpoint tangent below and the secant above. Both are multiples of <span class="math inline">a+b-q</span>. The mean of <span class="math inline">q</span> in Bernstein basis index <span class="math inline">j</span> is <span class="math inline">a+(j+1)(b-a)/7</span>. The integral of the polynomial times the lower line, clipped at zero <strong>after</strong> integration, is a lower bound on a fully contained square. Use zero lower bound on an uncertain one. Replacing each negative Bernstein coefficient by zero gives an upper polynomial everywhere. Multiply by the upper line and integrate on the entire square. The bounds use integer arithmetic and outward rounding. The table uses depth 9. Depth 8 already gives 3.1007–3.1357%, 3.7659–3.7934% and 3.0947–3.1058%, respectively.</p>
+<h3 data-at="0.5866" data-num="4.2" data-page="9" id="sec-4.2">A primary proton that no spectator can afford</h3>
+<p id="para-63">The exact threshold analysis gives an onset between 417.718 and 417.760 MeV for this beam sign, lepton and target. Here a shorter argument suffices. Write <span class="math inline">T_i\ge0</span> for the struck neutron kinetic energy and <span class="math inline">T_0</span> for that of the assigned proton. The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/QuasiElastic/EventGen/QELEventGeneratorSuSA.cxx#L434-L569" rel="noopener" target="_blank">one-nucleon step</a> enforces</p>
+<p id="para-64"><span class="math display">\omega-T_0=b(q)-1.297919-T_i,\qquad
+   b(q)=\max(5,\min(28.9558,.0564q-17.687)).</span></p>
+<p id="para-65">The 235.5 MeV beam has <span class="math inline">q&lt;446.1</span>, hence <span class="math inline">b&lt;7.48</span>. Even ignoring recoil, one proton requires <span class="math inline">\omega-T_0&gt;17.426</span>. There is a gap of more than 11.24 MeV at every kinematic point. The discrepancy is present even for a stationary initial nucleon. For the 26,301 unchanged escapes, the observed sum <span class="math inline">V=T_\mu+T_p</span> ran from 126.16 to 163.80 MeV. Its physical carbon-12 upper bound is 112.449 MeV, including beam and mass slack.</p>
+<h4 data-at="0.807" data-num="4.2.1" data-page="9" id="sec-4.2.1">Can the individual spectra be right if the pairing is wrong?</h4>
+<p id="para-66">Erase <strong>every</strong> association between a lepton and a proton. For each lepton find the interval of allowed proton kinetic energies. In the hadronic centre of momentum (CM), with <span class="math inline">W^2=(M+\omega)^2-q^2</span>, the proton momenta form a ball of radius</p>
+<p id="para-67"><span class="math display">p_*=\sqrt{E_*^2-m_p^2},\qquad E_*=(W^2+m_p^2-R^2)/(2W)</span></p>
+<p id="para-68">when <span class="math inline">W\ge R+m_p</span>, with <span class="math inline">R</span> the lightest allowed spectator mass. The ball is empty otherwise. Boosting back gives maximum energy <span class="math inline">\gamma E_*+qp_*/W</span> where <span class="math inline">\gamma=(M+\omega)/W</span>. The minimum is <span class="math inline">m_p</span> if the ball contains the lab-rest proton, otherwise <span class="math inline">\gamma E_*-qp_*/W</span>. To see that adverse mass endpoints also bracket the allowed kinetic interval, note that at fixed <span class="math inline">T</span> the cost <span class="math inline">T+m_p+\sqrt{R^2+(q-\sqrt{T(T+2m_p)})^2}</span> increases with <span class="math inline">m_p</span>. The absolute derivative of the momentum in the recoil term is <span class="math inline">T/\sqrt{T(T+2m_p)}&lt;1</span> for <span class="math inline">T&gt;0</span>.</p>
+<p id="para-69">reassociate.py visits the proton energies in ascending order. Among intervals containing each current value, assign the one ending first. An exchange with a later assignment cannot reduce the number of matches. This finds the largest admissible subset even for fractional couplings of the empirical distributions, by integrality of bipartite matching. A short independent certificate uses any cut <span class="math inline">x</span>. Every lepton with upper endpoint <span class="math inline">\le x</span> needs a proton of kinetic energy <span class="math inline">\le x</span>. Count empty intervals at <span class="math inline">-\infty</span>. The excess of these leptons over such protons lower-bounds the number missed.</p>
+<div class="data-table" id="table-9"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Stock carbon sample</th>
+<th style="text-align: right;">Pairs</th>
+<th style="text-align: right;">Missed even without recoil</th>
+<th style="text-align: right;">Missed with recoil, permissive masses</th>
+<th style="text-align: right;">Witness cut <span class="math inline">x</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">235.5, primary</td>
+<td style="text-align: right;">50,000</td>
+<td style="text-align: right;">21,330</td>
+<td style="text-align: right;">21,476</td>
+<td style="text-align: right;">39.500</td>
+</tr>
+<tr>
+<td style="text-align: left;">235.5, single proton exit</td>
+<td style="text-align: right;">26,301</td>
+<td style="text-align: right;">10,532</td>
+<td style="text-align: right;">10,587</td>
+<td style="text-align: right;">43.932</td>
+</tr>
+<tr>
+<td style="text-align: left;">600, primary</td>
+<td style="text-align: right;">30,000</td>
+<td style="text-align: right;">3,177</td>
+<td style="text-align: right;">3,271</td>
+<td style="text-align: right;">63.936</td>
+</tr>
+<tr>
+<td style="text-align: left;">600, single proton exit</td>
+<td style="text-align: right;">18,883</td>
+<td style="text-align: right;">1,751</td>
+<td style="text-align: right;">1,795</td>
+<td style="text-align: right;">65.181</td>
+</tr>
+<tr>
+<td style="text-align: left;">2500, primary</td>
+<td style="text-align: right;">30,000</td>
+<td style="text-align: right;">2,173</td>
+<td style="text-align: right;">2,224</td>
+<td style="text-align: right;">56.190</td>
+</tr>
+<tr>
+<td style="text-align: left;">2500, single proton exit</td>
+<td style="text-align: right;">18,458</td>
+<td style="text-align: right;">1,174</td>
+<td style="text-align: right;">1,198</td>
+<td style="text-align: right;">65.056</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-70">Cuts are rounded for display. The exact empirical cut used in the script attains the matching optimum in every row. With the other mass endpoints the first entry with recoil becomes 21,477. The single-exit answer stays at <strong>10,587 out of 26,301</strong>. In that sample even the means alone exceed the no-recoil budget by 26.46 MeV. Thus an intervention limited to changing the correlation cannot suffice.</p>
+<h3 data-at="0.5197" data-num="4.3" data-page="10" id="sec-4.3">Can a collision make the exit possible?</h3>
+<p id="para-71">The answer is yes, but only in a small part of the specified hA outcome space. At 235.5 MeV the ordinary binary and cluster energy ledgers give the following exclusions, conditional on their stated bookkeeping. See the two-proton calculation for the argument and the separate assumptions on the random draws.</p>
+<ul>
+<li id="item-3"><p id="para-72">The 26,301 escapes all inherit the primary deficit.</p></li>
+<li id="item-4"><p id="para-73">The 8,747 phase-space breakups add energy while requiring removal of more nucleons. Even omitting recoil, the minimum cost plus the energy added is above 47.70 MeV.</p></li>
+<li id="item-5"><p id="para-74">Among the 14,952 ordinary binary collisions only <span class="math inline">pp</span> with initial proton kinetic energy at least 100 has a chance. The two Fermi kinetic energies must sum to less than 2.586 MeV. The muon must have kinetic energy below 28.724 MeV. In particular <strong>all 48,422 records with muon kinetic energy at least 29 MeV</strong> are in a forbidden region for these exits.</p></li>
+</ul>
+<p id="para-75">Integrating over the tabulated lepton spectrum and the generator’s two Fermi laws gives at most 26 possible kinetic-sum completions per million CCQE lepton draws on those paths, or 19 if the momenta are fixed. The upper bounds include the possibility of repeated attempts at the second draw. In a separate simulation deliberately concentrating on the necessary region, 22 out of 100,000 <strong>biased</strong> trials had physical final momentum sums. One such event leaves over 0.75 MeV for additional radiation even with both recorded proton momenta. The probability in the original law is much smaller than 22 in 100,000. The importance weights account for the lepton, both Fermi draws and any preceding retries.</p>
+<h3 data-at="0.3984" data-num="4.4" data-page="11" id="sec-4.4">Intervention before the cascade</h3>
+<figure data-at="0.0624" data-page="11" id="figure-2"><img alt="Comparison of failed support tests for stock, fixed removal energy and projected primary events." height="627" loading="lazy" src="/papers/25689593/figure-2.png" width="1550"/><figcaption><strong>Figure 2. </strong>Which inconsistency survives a change at the primary vertex? Each setting has 50,000 recorded carbon exits. Above the rule the checks use a lepton alone or its assigned primary proton. Below it they use released nucleons after transport. With a centre-of-momentum projection no retained primary proton fails the energy test, but 26,233 exits fail the combined test. The rows are different constraints on the same records and their percentages cannot be added.</figcaption></figure>
+<p id="para-76">At fixed transfer an on-shell primary with a spectator of mass at least <span class="math inline">R</span> is feasible precisely inside the CM ball above. Keep the lepton when <span class="math inline">W\ge R+m_p</span>. If the current proton is outside the ball, move it to the nearest point. This is a radial projection in the hadronic CM. It uniquely minimizes Euclidean displacement of the CM three-momentum and leaves the CM direction unchanged. Boost back and put every remaining component on the spectator. The physical check uses <span class="math inline">R=10254.021</span> MeV, rounded <strong>above</strong> the carbon-11 bound. The target and outgoing proton in the callback retain their library masses.</p>
+<p id="para-77">susa_project.py applies this intervention to a separate build, leaving the subsequent hA code alone. It follows the existing rejection path for a lepton outside the one-proton support. We study conditional shapes. The spline used to select the sole process has not been renormalized for the veto. For comparison, <code>FixEb</code> uses the generator’s built-in constant 25 MeV parameter. The samples are independent, with 50,000 recorded exits per setting.</p>
+<div class="data-table" id="table-10"><table>
+<thead>
+<tr>
+<th style="text-align: left;">KDAR carbon</th>
+<th style="text-align: right;">Stock</th>
+<th style="text-align: right;">Fixed 25</th>
+<th style="text-align: right;">CM projection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Lepton alone excluded</td>
+<td style="text-align: right;">1,543</td>
+<td style="text-align: right;">1,467</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Assigned primary proton energy excluded</td>
+<td style="text-align: right;">50,000</td>
+<td style="text-align: right;">38,731</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Unchanged escape excluded / escapes</td>
+<td style="text-align: right;">26,301 / 26,301</td>
+<td style="text-align: right;">18,101 / 24,153</td>
+<td style="text-align: right;">0 / 23,755</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exit counts excluded</td>
+<td style="text-align: right;">10,824</td>
+<td style="text-align: right;">11,142</td>
+<td style="text-align: right;">10,374</td>
+</tr>
+<tr>
+<td style="text-align: left;">Proton count and kinetic sum excluded</td>
+<td style="text-align: right;">45,452</td>
+<td style="text-align: right;">37,107</td>
+<td style="text-align: right;">17,533</td>
+</tr>
+<tr>
+<td style="text-align: left;">All counts and combined kinetic sum excluded</td>
+<td style="text-align: right;">50,000</td>
+<td style="text-align: right;">43,940</td>
+<td style="text-align: right;">26,233</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mean primary proton kinetic energy</td>
+<td style="text-align: right;">62.80</td>
+<td style="text-align: right;">42.87</td>
+<td style="text-align: right;">35.42</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mean exit <span class="math inline">V=T_\mu+\sum T_p</span></td>
+<td style="text-align: right;">136.54</td>
+<td style="text-align: right;">120.29</td>
+<td style="text-align: right;">113.09</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">V\ge125</span></td>
+<td style="text-align: right;">41,949</td>
+<td style="text-align: right;">18,920</td>
+<td style="text-align: right;">9,363</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">V\ge150</span></td>
+<td style="text-align: right;">11,256</td>
+<td style="text-align: right;">2,157</td>
+<td style="text-align: right;">60</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-78">The constant-parameter run logged 144 failures of the 1,000-trial nucleon loop. The projection run rejected 1,973 of 51,973 proposals. For the 50,000 retained proposals the mean paired proton energy loss was 28.66 MeV. The projection changes the distribution of the struck momentum inferred by impulse balance: 9,508 would be more than 1 MeV/c above the corresponding local Fermi momentum. This is a diagnostic intervention to isolate support, not a proposed spectral function.</p>
+<p id="para-79">In the projected sample <strong>26,233 of the 26,245 interacting exits</strong> still violate the combined kinetic test. Of these, 9,129 are cluster events. The initial-state and cascade effects can be large separately. The comparison to the released JSNS<span class="math inline">^2</span> spectrum tests which differences in <span class="math inline">V</span> matter even if the response and other reaction channels are only weakly specified.</p>
+<h4 data-at="0.1592" data-num="4.4.1" data-page="12" id="sec-4.4.1">Higher-energy and release controls</h4>
+<p id="para-80">Use the same lepton and all-nucleon tests on two further samples per energy, 30,000 each. The exit column includes only records with exactly a muon and free nucleons among stable final particles. Selection uses no energy cut. The primary test uses every event.</p>
+<div class="data-table" id="table-11"><table>
+<thead>
+<tr>
+<th style="text-align: left;"><span class="math inline">\nu_\mu</span> energy</th>
+<th style="text-align: right;">Model</th>
+<th style="text-align: right;">Primary excluded</th>
+<th style="text-align: right;">Exit counts and total kinetic sum excluded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">600</td>
+<td style="text-align: right;">Stock</td>
+<td style="text-align: right;">28,250</td>
+<td style="text-align: right;">28,504 / 29,994</td>
+</tr>
+<tr>
+<td style="text-align: left;">600</td>
+<td style="text-align: right;">CM projection</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">11,041 / 29,996</td>
+</tr>
+<tr>
+<td style="text-align: left;">2500</td>
+<td style="text-align: right;">Stock</td>
+<td style="text-align: right;">24,833</td>
+<td style="text-align: right;">25,165 / 29,237</td>
+</tr>
+<tr>
+<td style="text-align: left;">2500</td>
+<td style="text-align: right;">CM projection</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10,299 / 29,249</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-81">The projection vetoed 263 and 170 incident proposals and moved 28,326 and 25,152 retained protons at the two energies. In <strong>all</strong> the unchanged projected exits the one-proton kinematic test passed. The high fractions above are channel and tune specific. For the other GENIE CCQE model all 100,000 lepton points in the carbon KDAR example admit a free proton.</p>
+<p id="para-82">We also built <a href="https://github.com/GENIE-MC/Generator/tree/4a6d9e5e50ed9ae72636dd363a2f3fbf672330a6" rel="noopener" target="_blank">R-3_06_02</a> with its public SuSAv2 and hA sources, using the PYTHIA8 decayer in place of the configured PYTHIA6 decayer. That release’s library neutron mass is 939.565413 MeV. In 30,000 new carbon KDAR records 943 lepton points fail inclusive support, 1,136 fail one-proton support, and all 30,000 fail the final combined kinetic test. The smallest excess is 6.66 MeV. The result also connects to an independent event-level test of the lepton tensor.</p>
+<h2 data-at="0.5212" data-num="5" data-page="12" id="onset">Locating the onset at the primary vertex</h2>
+<p id="para-83">For 235.5 MeV muon neutrinos on carbon-12, the standard SuSAv2 one-particle–one-hole generator can never supply an unaltered primary proton with a kinematically possible energy. This holds <strong>at every lepton point</strong> it can generate. Even allowing a new proton direction and arbitrary breakup of the spectator does not help.</p>
+<p id="para-84">The statement concerns the semi-inclusive prescription in <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/QuasiElastic/EventGen/QELEventGeneratorSuSA.cxx#L426-L571" rel="noopener" target="_blank">GENIE R-3_08_00</a>, tune <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/config/G21_11a/EventGenerator.xml#L159-L170" rel="noopener" target="_blank">G21_11a_00_000</a>, <code>QELEventGeneratorSuSA/Default</code>. It applies before intranuclear transport and hence also to an unchanged escape. It is a <strong>consistency threshold of this prescription</strong>, distinct from the physical reaction threshold. The full event study tests what survives the cascade.</p>
+<h3 data-at="0.7204" data-num="5.1" data-page="12" id="sec-5.1">A sharp boundary</h3>
+<p id="para-85">For each beam let <span class="math inline">E_*</span> be the infimum incident energy with a positive-rate lepton point and allowed initial momentum at which the assigned outgoing kinetic energy can accompany a free nucleon. Keep the lepton four-vector. Allow any nucleon direction and any ordinary residual fragments and radiation conserving baryon number, charge and four-momentum. Use ground-state targets at rest. The incident and charged-lepton kinematics, including lepton masses, use the generator convention. Test the nucleon kinetic energy against physical final masses. All energies below are in MeV.</p>
+<div class="data-table" id="table-12"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target</th>
+<th style="text-align: right;"><span class="math inline">\nu_e</span></th>
+<th style="text-align: right;"><span class="math inline">\nu_\mu</span></th>
+<th style="text-align: right;"><span class="math inline">\bar\nu_e</span></th>
+<th style="text-align: right;"><span class="math inline">\bar\nu_\mu</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Carbon-12</td>
+<td style="text-align: right;">407.255–407.30</td>
+<td style="text-align: right;">417.718–417.76</td>
+<td style="text-align: right;">371.436–371.48</td>
+<td style="text-align: right;">382.565–382.61</td>
+</tr>
+<tr>
+<td style="text-align: left;">Oxygen-16</td>
+<td style="text-align: right;">410.684–410.79</td>
+<td style="text-align: right;">420.398–420.51</td>
+<td style="text-align: right;">365.460–365.50</td>
+<td style="text-align: right;">375.983–376.03</td>
+</tr>
+<tr>
+<td style="text-align: left;">Argon-40</td>
+<td style="text-align: right;">189.205–189.83</td>
+<td style="text-align: right;">205.997–206.56</td>
+<td style="text-align: right;">218.364–218.64</td>
+<td style="text-align: right;">232.831–233.09</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-86">Each left endpoint is a global exclusion. Each right endpoint has a strict witness. These are deterministic enclosures, not Monte Carlo uncertainties. A positive rate at the upper witness need not give an appreciable fraction of events.</p>
+<p id="para-87">The prescription is described by <a href="https://arxiv.org/pdf/1905.08556#page=3" rel="noopener" target="_blank">Dolan, Megias and Bolognesi, Sec. II</a> and discussed in <a href="https://arxiv.org/pdf/2207.02086#page=12" rel="noopener" target="_blank">a semi-inclusive comparison</a>. It uses a momentum-dependent energy parameter and shifts momentum to the spectator to keep the primary nucleon on shell. The source already notes the possibility that the initial kinetic energy exceeds the chosen removal energy. The exclusion here holds even at <strong>zero</strong> initial kinetic energy.</p>
+<h3 data-at="0.294" data-num="5.2" data-page="13" id="sec-5.2">A lower bound without a scan</h3>
+<p id="para-88">Write <span class="math inline">\omega</span> for energy transfer and <span class="math inline">q</span> for the <strong>length</strong> of the three-momentum transfer. Put <span class="math inline">s=+1</span> for neutrinos and <span class="math inline">-1</span> for their antiparticles. The outgoing particle is a proton for <span class="math inline">s=+1</span>, a neutron for <span class="math inline">s=-1</span>. Write <span class="math inline">T_i</span> for the on-shell initial kinetic energy used by the code. The code assigns primary kinetic energy <span class="math inline">T</span> by</p>
+<p id="para-89"><span class="math display">c=\omega-T=b(q)-s\,1.297919-T_i,\qquad
+ b(q)=\max(5,\min(28.9558,0.0564q-17.687)+a).</span></p>
+<p id="para-90">The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/config/G21_11a/CommonParam.xml#L140-L151" rel="noopener" target="_blank">offsets</a> <span class="math inline">a=0,-4,+8</span> correspond to carbon, oxygen and argon. They are differences from the carbon value. The coefficient 1.297919 is the neutron–proton difference in this build’s particle table.</p>
+<p id="para-91">Let <span class="math inline">M</span> be the physical target mass, <span class="math inline">m</span> the emitted nucleon mass, <span class="math inline">R</span> the least possible remaining mass and <span class="math inline">Q=m+R-M</span>. Put <span class="math inline">K_m(p)=\sqrt{m^2+p^2}-m</span>. At outgoing momentum magnitude <span class="math inline">p</span>, <span class="math inline">T=K_m(p)</span>. Aligning the outgoing nucleon with the transfer minimizes the spectator momentum. A necessary condition is</p>
+<p id="para-92"><span class="math display">c\ge Q+K_R(q-p).</span></p>
+<p id="para-93">For each target and sign, <span class="math inline">5-s\,1.297919&lt;Q</span>. The floor branch is therefore impossible. On the rest of the domain the cap can only lower the available energy, so <span class="math inline">c\le\alpha q-b_0</span>, where <span class="math inline">\alpha=.0564</span> and <span class="math inline">b_0=17.687+s\,1.297919-a</span>.</p>
+<p id="para-94">For any <span class="math inline">\lambda\ge0</span>,</p>
+<p id="para-95"><span class="math display">\omega \ge K_m(p)+(1+\lambda)\big[Q+K_R(q-p)\big]
+                     -\lambda(\alpha q-b_0).</span></p>
+<p id="para-96">Use the supporting line <span class="math inline">K_m(x)\ge vx-m(1-\sqrt{1-v^2})</span> twice, with slopes <span class="math inline">v</span> and <span class="math inline">u=v/(1+\lambda)</span>. The unknown <span class="math inline">p</span> cancels. We obtain</p>
+<p id="para-97"><span class="math display">\omega\ge A-hq,\quad h=\alpha\lambda-v,\qquad
+ A=(1+\lambda)Q+\lambda b_0-m(1-\sqrt{1-v^2})
+                 -(1+\lambda)R(1-\sqrt{1-u^2}).</span></p>
+<p id="para-98">Usually take <span class="math inline">0&lt;h&lt;1</span>. With incident energy <span class="math inline">E</span> and outgoing lepton momentum <span class="math inline">p_\ell</span>, the triangle inequality <span class="math inline">q\le E+p_\ell</span> gives</p>
+<p id="para-99"><span class="math display">\boxed{\displaystyle
+ E\ge\frac{A+m_\ell\sqrt{1-h^2}}{1+h}.}</span></p>
+<p id="para-100">Indeed <span class="math inline">E_\ell-h p_\ell\ge m_\ell\sqrt{1-h^2}</span>. A lower bound on <span class="math inline">Q</span> and upper bounds on <span class="math inline">m,R</span> suffice in <span class="math inline">A</span>. The multipliers are just witnesses. No optimality assumption about their numerical choice enters the proof.</p>
+<h4 data-at="0.0709" data-num="5.2.1" data-page="14" id="sec-5.2.1">Why these supporting lines are enough</h4>
+<p id="para-101">In the kinematic relaxation that keeps the affine law and its cap but drops the tensor and initial-momentum support, there is no loss to this method. Let <span class="math inline">C</span> be the cap on <span class="math inline">c</span> and assume <span class="math inline">0&lt;Q&lt;\min(m,C)</span>, <span class="math inline">Q+b_0&gt;0</span> and <span class="math inline">\alpha&gt;0</span>. Minimize <span class="math inline">E</span> over real <span class="math inline">E,q,p</span> subject to</p>
+<p id="para-102"><span class="math display">\begin{aligned}
+ \sqrt{m_\ell^2+(E-q)^2}+K_m(p)+Q+K_R(q-p)&amp;\le E,\\
+ Q+K_R(q-p)&amp;\le\alpha q-b_0,\qquad Q+K_R(q-p)\le C .
+\end{aligned}</span></p>
+<p id="para-103">These inequalities are necessary since <span class="math inline">p_\ell\ge|E-q|</span>. The optimum has <span class="math inline">q&gt;0</span>, and replacing <span class="math inline">p</span> by its projection onto <span class="math inline">[0,q]</span> can only help. The first inequality is tight at the minimum, realized by collinear lepton kinematics. Equality in the recoil cost uses <span class="math inline">T_i=\min(\alpha q-b_0,C)-Q-K_R(q-p)\ge0</span>.</p>
+<p id="para-104">To see dual exactness, permit a second multiplier <span class="math inline">\xi\ge0</span> for the cap. In <span class="math inline">A</span> replace <span class="math inline">1+\lambda</span> throughout by <span class="math inline">1+\lambda+\xi</span>, take <span class="math inline">u=v/(1+\lambda+\xi)</span>, and subtract <span class="math inline">\xi C</span>. The boxed lower bound holds also for <span class="math inline">-1&lt;h&lt;1</span> by the supporting line of <span class="math inline">\sqrt{m_\ell^2+(E-q)^2}</span> with slope <span class="math inline">-h</span>. The program is convex, with compact nonempty sublevel sets. A strictly feasible point is obtained with <span class="math inline">p=q</span> large and then <span class="math inline">E</span> large, since <span class="math inline">Q&lt;m</span>. At a minimizing point set <span class="math inline">v=K_m'(p)</span>, <span class="math inline">u=K_R'(q-p)</span> and <span class="math inline">h=(q-E)/\sqrt{m_\ell^2+(E-q)^2}</span>. The first constraint has strictly positive Lagrange multiplier <span class="math inline">1/(1+h)</span> by stationarity in <span class="math inline">E</span>. Divide the other two multipliers by this one. Stationarity in <span class="math inline">p,q</span> gives precisely <span class="math inline">v=(1+\lambda+\xi)u</span> and <span class="math inline">h=\alpha\lambda-v</span>. All three supporting lines are then tight and complementary slackness gives equality in the bound. The table and Fermi support enter when testing whether this relaxed optimum can actually be approached.</p>
+<p id="para-105"><strong>An extra constraint in argon.</strong> For neutrinos on argon <span class="math inline">q\le340</span> already fails <span class="math inline">c\ge Q</span>, and <span class="math inline">q\ge420</span> requires <span class="math inline">E\ge210</span> since <span class="math inline">\omega\ge0</span>. Between those momenta, all five carbon table entries vanish through 15 MeV of effective energy transfer. The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/QuasiElastic/XSection/SuSAv2QELPXSec.cxx#L315-L354" rel="noopener" target="_blank">energy shift</a> is +8 MeV. Thus every positive-rate point here has <span class="math inline">\omega&gt;23</span>. We may use a steeper supporting line <span class="math inline">h=1.58021532</span> and mix with <span class="math inline">\omega\ge23</span>. For <span class="math inline">0&lt;r&lt;1</span> put <span class="math inline">\theta=r/h</span>. Apply the boxed bound with intercept <span class="math inline">\theta A+(1-\theta)23</span> and slope <span class="math inline">r</span>. The table restriction improves the kinematic bound and is needed to locate the onset in these two cases.</p>
+<h3 data-at="0.5565" data-num="5.3" data-page="14" id="sec-5.3">How close can the bound be?</h3>
+<p id="para-106">susa_threshold.py stores all twelve sets of multipliers and <strong>different</strong> attainable upper points. It checks the bounds by rational arithmetic with square roots rounded outwards. Use the AME2020 mass brackets, refining the total electronic binding of <a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=O&amp;units=1" rel="noopener" target="_blank">oxygen</a> and <a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?at_num_out=1&amp;biblio=1&amp;e_out=0&amp;el_name_out=1&amp;ion_charge_out=1&amp;spectra=chlorine&amp;unc_out=1&amp;units=1" rel="noopener" target="_blank">chlorine</a> to 1.9–2.2 and 12–13 keV respectively. The lower endpoint allows all partitions. For the upper point exhibit the actual <span class="math inline">(A-1)</span> nuclide, whose mass is bracketed on the adverse side.</p>
+<p id="para-107">Set the vertex radius to 1 fm and the initial momentum parallel to the transfer with magnitude 1.05 MeV/c. For example, in carbon with <span class="math inline">\nu_\mu</span>, take <span class="math inline">(E,q,\omega)=(417.76,675.34,139.34)</span> MeV. The lepton cosine is <span class="math inline">-0.9999244</span>. The assigned kinetic energy is 120.23633 MeV. The spectator energy budget exceeds the required energy by more than 0.20 keV even with the adverse masses. The aligned direction is produced by the generator’s own rescaling of the momentum. Strict slack and nonzero rates give open neighbourhoods. This is why an endpoint argument works even though random generation is very unlikely to hit such points.</p>
+<p id="para-108">We evaluated the bilinear interpolation and signed contraction at each witness using the decimal table. Separately susa-witness.cxx checks the positive histogram bin, masses, energy parameter and the actual <code>SuSAv2QELPXSec</code> rate for all twelve points. The smallest native rate was <span class="math inline">4.00\times10^{-13}</span> in the generator’s natural units to three significant figures.</p>
+<h2 data-at="0.0709" data-num="6" data-page="15" id="val">A recoil obstruction uniform in the lepton spectrum</h2>
+<p id="para-109">Keep a neutrino reaction’s lepton and the primary pair of outgoing nucleons. Remove their four-momenta from the initial target and beam. Can <strong>any</strong> ordinary nuclear residue carry the rest?</p>
+<p id="para-110">For a specific widely used two-body-current prescription the answer is no with probability at least <strong>48% on carbon, 23% on oxygen and 15% on argon</strong>, before intranuclear transport. This holds <em>at each feasible lepton point</em>, for either beam sign. One may even forget all final directions and keep just the total nucleon kinetic energy. On carbon more than 15% then exceed the entire energy budget, allowing even the particle identities to change. The cause can be isolated analytically.</p>
+<p id="para-111">These are conditional bounds on a generator, not estimates of the physical cross sections for two-nucleon knockout. A strong interaction inside a nucleus can change the particles before they escape. Below we also test the outgoing particles <strong>after</strong> transport. A separate calculation at kaon decay at rest determines how much of the lepton cross section has <em>no</em> admissible primary pair and why increasing a rejection budget converges very slowly.</p>
+<h3 data-at="0.3327" data-num="6.1" data-page="15" id="sec-6.1">The model, specified at the level where it matters</h3>
+<p id="para-112">Consider charged-current Valencia MEC in <a href="https://github.com/GENIE-MC/Generator/tree/d26af907a2c59784ca2c59c5ec83373c763aabb9" rel="noopener" target="_blank">GENIE R-3_08_00</a>, tune <code>G18_10a_02_11a</code>. Use the library masses and distributions of this configuration. We work in its continuous sampling law, with independent uniform random inputs. Call the initial pair <span class="math inline">nn,pn</span> or <span class="math inline">pp</span>. A neutrino raises its charge by one, an antineutrino lowers it. The library masses of the three clusters are 1879.1, 1877.8 and 1876.6 MeV, respectively.</p>
+<p id="para-113">The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/Multinucleon/EventGen/MECGenerator.cxx#L1394-L1587" rel="noopener" target="_blank">pair generator</a> draws two independent nuclear momenta. Importantly, it uses <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/NuclearState/NuclearModelMap.h" rel="noopener" target="_blank">the overload without a radius</a>, which sets the radius to <strong>zero</strong>. The two individual energies drop out. Write <span class="math inline">p</span> for the length of the momentum sum, <span class="math inline">m</span> for the initial cluster mass, <span class="math inline">E_p=\sqrt{m^2+p^2}</span> and <span class="math inline">B</span> for twice the removal energy. For transfer <span class="math inline">(\omega,\mathbf q)</span> the pair receives total energy <span class="math inline">E_p+\omega-B</span> and momentum <span class="math inline">\mathbf p+\mathbf q</span>. Accept if its mass is at least that of the new cluster. On success the algorithm assigns the spectator energy <span class="math inline">M+B-E_p</span> and momentum <span class="math inline">-\mathbf p</span>. The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/Multinucleon/EventGen/MECGenerator.cxx#L444-L550" rel="noopener" target="_blank">two-body decay</a> can additionally fail if the selected mass is below the sum of the actual daughter masses. The argument works with either the first mass cut or the maximum of both cuts.</p>
+<p id="para-114">Use MeV throughout this section. The <a href="https://github.com/GENIE-MC/Generator/blob/d26af907a2c59784ca2c59c5ec83373c763aabb9/src/Physics/NuclearState/LocalFGM.cxx#L192-L263" rel="noopener" target="_blank">local Fermi model</a> places probability <span class="math inline">j^2/\sum_{i=1}^L i^2</span> uniformly in each radial bin <span class="math inline">[j,j+1)</span>, <span class="math inline">1\le j\le L</span>. Directions are uniform. The grid used to set the weight has pitch <span class="math inline">1000/999</span> MeV/c, the sampled histogram has pitch one. We queried the model’s <code>Prob</code> method in all 1,000 bins for each species and target. The largest difference from the formula was below <span class="math inline">7\cdot10^{-18}</span>. The same probe reports the removal energies and central Fermi momenta.</p>
+<div class="data-table" id="table-13"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target</th>
+<th style="text-align: right;"><span class="math inline">B</span></th>
+<th style="text-align: right;">Central <span class="math inline">k_n,k_p</span></th>
+<th style="text-align: right;">Last occupied <span class="math inline">L_n,L_p</span></th>
+<th style="text-align: right;">Largest <span class="math inline">p</span>, as a supremum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">C-12</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">268.625, 268.625</td>
+<td style="text-align: right;">268, 268</td>
+<td style="text-align: right;">538</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">252.572, 252.572</td>
+<td style="text-align: right;">252, 252</td>
+<td style="text-align: right;">506</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">280.353, 262.214</td>
+<td style="text-align: right;">280, 261</td>
+<td style="text-align: right;">562</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-115">This is a property of the factorized implementation. For context see <a href="https://arxiv.org/pdf/1601.02038#page=16" rel="noopener" target="_blank">Schwehr, Cherdack and Gran, §§4.6–4.8</a> on iteration losses, removal energy and decay, and <a href="https://arxiv.org/pdf/1905.08556#page=3" rel="noopener" target="_blank">Dolan, Megias and Bolognesi, §II</a> on the separate modeling of hadrons and the inclusive reaction. Our question is about the mass left to the spectators <strong>on acceptance</strong>.</p>
+<h3 data-at="0.817" data-num="6.2" data-page="15" id="sec-6.2">A bound independent of beam energy, angle and response table</h3>
+<p id="para-116">Let <span class="math inline">i</span> be the number of initial protons in the pair. Let <span class="math inline">G=G(A-2,Z-i)</span> be the lowest rest mass over all nuclear fragmentations of the remaining baryons and charge. Use the AME2020 brackets and partition minimum, taking the <strong>lower</strong> residual mass <span class="math inline">G</span> and <strong>upper</strong> stripped target mass <span class="math inline">M</span>. The spectator needs more than <span class="math inline">d</span> MeV extra at fixed momentum if</p>
+<p id="para-117"><span class="math display">E_p+\sqrt{G^2+p^2}&gt; M+B+d=:H.</span></p>
+<p id="para-118">Thus only a radial tail is needed. The critical radius <span class="math inline">r</span> satisfies</p>
+<p id="para-119"><span class="math display">r^2=\frac{(H^2-(m+G)^2)(H^2-(m-G)^2)}{4H^2}.</span></p>
+<p id="para-120">The lepton has disappeared from the test but <strong>not</strong> from the law of <span class="math inline">p</span>. Selection on the outgoing mass can preferentially keep small momenta. The key step is to control that preference uniformly.</p>
+<h4 data-at="0.2595" data-num="6.2.1" data-page="16" id="sec-6.2.1">A one-parameter comparison</h4>
+<p id="para-121">Let <span class="math inline">q=|\mathbf q|\ge\omega\ge0</span> with <span class="math inline">q&gt;0</span> and <span class="math inline">\delta=\omega-B</span>. Use <span class="math inline">f</span> for the final pair mass threshold. Before the mass cut the direction of <span class="math inline">\mathbf p</span> is uniform even at fixed <span class="math inline">p</span>. Its probability of acceptance is</p>
+<p id="para-122"><span class="math display">A(p)=\left[\frac12+\frac{C}{4qp}
+            +\frac{\delta p}{2q(E_p+m)}\right]_{[0,1]},\qquad
+ C=m^2-f^2+\delta^2-q^2+2m\delta.</span></p>
+<p id="para-123">Brackets denote clipping. For any finite number of independent trials, conditional on success the radial distribution is proportional to <span class="math inline">A(p)</span> times the prior. This follows by summing a geometric series. If a further daughter-mass cut is applied to the accepted pair, use the stricter mass in <span class="math inline">A</span> because the factor from the earlier trials is constant in <span class="math inline">p</span>. All bounds refer to this stage, before further selection on any intranuclear outcome.</p>
+<p id="para-124">For most of the domain it suffices to consider</p>
+<p id="para-125"><span class="math display">g_x(p)=\tfrac12(1+\min(1,x/p)),\qquad x\ge0 .</span></p>
+<p id="para-126">The following comparison also controls the small adverse tilt from a negative <span class="math inline">\delta</span>. Write <span class="math inline">P</span> for the maximum momentum sum.</p>
+<ul>
+<li id="item-6"><p id="para-127">If <span class="math inline">C&gt;0</span>, the numerator for acceptance in <strong>all</strong> directions, <span class="math inline">C+2\delta(E_p-m)-2pq</span>, decreases strictly. If it stays nonnegative throughout, keep the prior. Otherwise let <span class="math inline">x</span> be its zero. Up to <span class="math inline">x</span> both <span class="math inline">A</span> and <span class="math inline">g_x</span> equal one. Above it</p>
+<p id="para-128"><span class="math display">A(p)=g_x(p)\left(1+\frac{\delta}{q}\frac{p-x}{E_p+E_x}\right).</span></p>
+<p id="para-129">For <span class="math inline">\delta\ge0</span> the ratio is nondecreasing, hence weighting by <span class="math inline">A</span> gives at least the tail under <span class="math inline">g_x</span>. For <span class="math inline">\delta&lt;0</span>, <span class="math inline">q\ge B+\delta</span> and <span class="math inline">C&gt;0</span> imply <span class="math inline">|\delta|&lt;(m^2-f^2-B^2)/(2(m-B))&lt;0.656</span> MeV, possible only for a neutrino in these conversions. Since <span class="math inline">P\le562</span> and <span class="math inline">q&gt;49.344</span>, the ratio lies in <span class="math inline">[0.998,1]</span>.</p></li>
+<li id="item-7"><p id="para-130">If <span class="math inline">C\le0</span>, <span class="math inline">A</span> is nondecreasing for <span class="math inline">\delta\ge0</span>. For <span class="math inline">\delta\le-1.5</span> this follows too: the derivative before clipping multiplied by <span class="math inline">4qp^2</span> equals <span class="math inline">q^2+f^2-m^2-\delta^2-2\delta m^2/E_p&gt;0</span>. Here <span class="math inline">m^2-f^2&lt;4885</span> MeV<span class="math inline">^2</span>, <span class="math inline">|\delta|\le59</span> and <span class="math inline">m^2/E_p&gt;1790</span> MeV. For <span class="math inline">-1.5&lt;\delta&lt;0</span> put <span class="math inline">J(p)=1+\delta p/[q(E_p+m)]</span>. Then <span class="math inline">0.994&lt;J\le1</span> and <span class="math inline">(pJ)'=1+\delta p/(qE_p)&gt;0</span> since <span class="math inline">q&gt;48.5</span>. The ratio <span class="math inline">A/J=[1+C/(2qpJ)]_+/2</span> is nondecreasing.</p></li>
+</ul>
+<p id="para-131">In each case a nondecreasing likelihood ratio increases every upper tail by the covariance inequality. A further factor in <span class="math inline">[\rho,1]</span> maps a lower bound <span class="math inline">u</span> to at least <span class="math inline">\rho u/(1-u+\rho u)</span>, by comparing odds. At 235.5 MeV with a muon, <span class="math inline">\delta&gt;-1.5</span> and <span class="math inline">\omega=B+\delta</span> imply <span class="math inline">q&gt;80</span> MeV/c on carbon. For negative <span class="math inline">\delta</span> in this range the derivative is positive and <span class="math inline">C&lt;0</span>. Neither tilt loss is needed there.</p>
+<h4 data-at="0.0709" data-num="6.2.2" data-page="17" id="sec-6.2.2">Minimizing over all tilts with one tangent</h4>
+<p id="para-132">For the prior let <span class="math inline">a(t)=\Pr(p&gt;t)</span> and <span class="math inline">b(t)=\mathbb E[{\bf1}_{p&gt;t}/p]</span>. If <span class="math inline">0\le x\le r</span>, the tail after weighting by <span class="math inline">g_x</span> is exactly</p>
+<p id="para-133"><span class="math display">\frac{a(r)+x b(r)}{D(x)},\qquad
+ D(x)=2-a(x)+x b(x)=1+\mathbb E\min(1,x/p).</span></p>
+<p id="para-134">For <span class="math inline">x&gt;r</span> it can only increase, since the weight below <span class="math inline">r</span> is already one. The denominator is concave. Its tangent at <strong>any</strong> <span class="math inline">y&gt;0</span> is <span class="math inline">2-a(y)+x b(y)</span>. Replacing <span class="math inline">D</span> by this tangent gives a lower bound whose minimum occurs at 0 or <span class="math inline">r</span>. In particular we never need to certify where a numerical optimizer stops.</p>
+<p id="para-135">recoil_tail.py evaluates <span class="math inline">a,b</span> by primitives using real balls. For radii <span class="math inline">u,v</span>, the conditional density of <span class="math inline">p</span> is <span class="math inline">p/(2uv)</span> on <span class="math inline">[|u-v|,u+v]</span>. Thus the two integrands after angular integration have numerators <span class="math inline">((u+v)^2-\max(t,|u-v|)^2)_+</span> and <span class="math inline">(u+v-\max(t,|u-v|))_+</span>, with denominators <span class="math inline">4uv</span> and <span class="math inline">2uv</span>. For each <span class="math inline">u</span> split the second radial variable at <span class="math inline">|u-t|</span> and <span class="math inline">u+t</span>. In the middle region use its truncated moments of orders <span class="math inline">0,1,-1</span>. The other regions contribute zero, or <span class="math inline">1</span> and <span class="math inline">1/\max(u,v)</span>. Integrate in <span class="math inline">u</span> on intervals ending at integers and at crossings of those boundaries with integers. The remaining primitives include <span class="math inline">\int\log(t+u)\,du/u=\log t\log u-\operatorname{Li}_2(-u/t)</span> and the corresponding real branches for <span class="math inline">|t-u|</span>. An auxiliary ball model only selects the tangent. Radii round up to 0.0001 MeV/c. A first example is <span class="math inline">pn</span> on C-12 with <span class="math inline">d=0</span>. At <span class="math inline">r=266.5198</span> the prior tail is 0.54050248. The tangent near <span class="math inline">y=147.77</span> gives 0.4846368 before tilt correction, compared with 0.4846907 for <span class="math inline">g_y</span> itself.</p>
+<p id="para-136"><strong>Lower bounds in percent</strong>, rounded down, uniform over the indicated conversion and lepton phase space. The probability is conditional on passing the pair mass test. Each row also holds for mixtures over leptons with the same initial species.</p>
+<div class="data-table" id="table-14"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Initial nucleus, pair</th>
+<th style="text-align: right;">Any deficit</th>
+<th style="text-align: right;">Above 1 MeV</th>
+<th style="text-align: right;">Above 10 MeV</th>
+<th style="text-align: right;">Above 25 MeV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">C-12 <span class="math inline">nn</span></td>
+<td style="text-align: right;">57.74</td>
+<td style="text-align: right;">55.55</td>
+<td style="text-align: right;">37.97</td>
+<td style="text-align: right;">17.16</td>
+</tr>
+<tr>
+<td style="text-align: left;">C-12 <span class="math inline">pn</span></td>
+<td style="text-align: right;">48.41</td>
+<td style="text-align: right;">46.43</td>
+<td style="text-align: right;">30.76</td>
+<td style="text-align: right;">12.91</td>
+</tr>
+<tr>
+<td style="text-align: left;">C-12 <span class="math inline">pp</span></td>
+<td style="text-align: right;">48.22</td>
+<td style="text-align: right;">46.24</td>
+<td style="text-align: right;">30.63</td>
+<td style="text-align: right;">12.84</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16 <span class="math inline">nn</span></td>
+<td style="text-align: right;">34.98</td>
+<td style="text-align: right;">33.05</td>
+<td style="text-align: right;">18.65</td>
+<td style="text-align: right;">4.95</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16 <span class="math inline">pn</span></td>
+<td style="text-align: right;">24.55</td>
+<td style="text-align: right;">23.01</td>
+<td style="text-align: right;">11.87</td>
+<td style="text-align: right;">2.34</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16 <span class="math inline">pp</span></td>
+<td style="text-align: right;">23.78</td>
+<td style="text-align: right;">22.28</td>
+<td style="text-align: right;">11.40</td>
+<td style="text-align: right;">2.18</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40 <span class="math inline">nn</span></td>
+<td style="text-align: right;">15.73</td>
+<td style="text-align: right;">14.70</td>
+<td style="text-align: right;">7.38</td>
+<td style="text-align: right;">1.32</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40 <span class="math inline">pn</span></td>
+<td style="text-align: right;">17.30</td>
+<td style="text-align: right;">16.14</td>
+<td style="text-align: right;">7.88</td>
+<td style="text-align: right;">1.26</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40 <span class="math inline">pp</span></td>
+<td style="text-align: right;">16.81</td>
+<td style="text-align: right;">15.59</td>
+<td style="text-align: right;">7.09</td>
+<td style="text-align: right;">0.85</td>
+</tr>
+</tbody>
+</table></div>
+<h4 data-at="0.6586" data-num="6.2.3" data-page="17" id="sec-6.2.3">Forget the particles, retain their energy</h4>
+<p id="para-137">The sum of the two primary kinetic energies computed with the library’s daughter masses <span class="math inline">m_D</span> is <span class="math inline">T=E_p+\omega-B-m_D</span>. Retain just <span class="math inline">T</span>, even allowing it to become energy of radiation or a different mixture of escaping particles. The most generous possible test is <span class="math inline">T+G(A,Z+s)\le M+\omega</span>, where <span class="math inline">s</span> is the beam charge change. Again the transfer cancels. Use the same proof with <span class="math inline">r^2=(M+B+m_D-G(A,Z+s)+d)^2-m^2</span> for a deficit above <span class="math inline">d</span>. To retain the original pair species, replace <span class="math inline">G(A,Z+s)</span> by the minimal physical mass of the daughters plus <span class="math inline">G(A-2,Z-i)</span>. This relaxation drops <strong>all</strong> recoil costs and all directions.</p>
+<div class="data-table" id="table-15"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target, beam</th>
+<th style="text-align: right;">Energy alone</th>
+<th style="text-align: right;">Energy alone, &gt;10 MeV</th>
+<th style="text-align: right;">Same pair, energy alone</th>
+<th style="text-align: right;">Same pair, &gt;10 MeV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">C-12 <span class="math inline">\nu</span></td>
+<td style="text-align: right;">22.69%</td>
+<td style="text-align: right;">10.56%</td>
+<td style="text-align: right;">39.73%</td>
+<td style="text-align: right;">21.67%</td>
+</tr>
+<tr>
+<td style="text-align: left;">C-12 <span class="math inline">\bar\nu</span></td>
+<td style="text-align: right;">15.29%</td>
+<td style="text-align: right;">6.23%</td>
+<td style="text-align: right;">39.51%</td>
+<td style="text-align: right;">21.53%</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16 <span class="math inline">\nu</span></td>
+<td style="text-align: right;">9.22%</td>
+<td style="text-align: right;">2.55%</td>
+<td style="text-align: right;">18.08%</td>
+<td style="text-align: right;">6.88%</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16 <span class="math inline">\bar\nu</span></td>
+<td style="text-align: right;">4.57%</td>
+<td style="text-align: right;">0.79%</td>
+<td style="text-align: right;">17.35%</td>
+<td style="text-align: right;">6.50%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40 <span class="math inline">\nu</span></td>
+<td style="text-align: right;">2.21%</td>
+<td style="text-align: right;">0.28%</td>
+<td style="text-align: right;">13.45%</td>
+<td style="text-align: right;">5.71%</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40 <span class="math inline">\bar\nu</span></td>
+<td style="text-align: right;">2.40%</td>
+<td style="text-align: right;">0.27%</td>
+<td style="text-align: right;">14.49%</td>
+<td style="text-align: right;">5.46%</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-138">The minimum runs over both possible initial pair labels for each sign. For example every neutrino <span class="math inline">pn\to pp</span> event puts both primary kinetic energies into protons. Even the proton sum alone can then fail. A detector threshold, nuclear energy exchange and transport can all change which part of that sum is measured.</p>
+<h3 data-at="0.2691" data-num="6.3" data-page="18" id="sec-6.3">Changing the primary generator</h3>
+<p id="para-139">We tested two separate modifications of the carbon code at 235.5 MeV. The first, finite-budget thinning, preserves the probability law of the existing pair step. This makes a large comparison feasible. The second, recoil_kernel.h, changes both the support and the law. We give it an explicit conservative spectator mass <span class="math inline">R</span> (the upper AME endpoint for B-10 or C-10), keep the two histogram draws conditional on two free daughters being possible, and transfer exactly the required energy to the spectator. This is a controlled kinematic comparison. Choosing the ground-state threshold is the most generous physical phase space and does not estimate a spectral function.</p>
+<h4 data-at="0.4394" data-num="6.3.1" data-page="18" id="sec-6.3.1">A sampler with no threshold slowdown</h4>
+<p id="para-140">Write <span class="math inline">H=M+\omega</span>, <span class="math inline">s=H^2-q^2</span>, let <span class="math inline">d</span> be the sum of the two daughter masses and align the third coordinate with <span class="math inline">\mathbf q</span>. If <span class="math inline">s\le(R+d)^2</span>, reject the proposed lepton and pair label. Above that threshold, set</p>
+<p id="para-141"><span class="math display">\gamma=H/\sqrt{s},\qquad
+ c=\frac{q(s+R^2-d^2)}{2s},\qquad
+ a=\frac{\sqrt{(s-(R+d)^2)(s-(R-d)^2)}}{2\sqrt{s}} .</span></p>
+<p id="para-142">Keeping the spectator on shell gives the <em>exact</em> admissible ellipsoid for the initial pair momentum,</p>
+<p id="para-143"><span class="math display">\left|\mathbf p_\perp\right|^2+(p_z+c)^2/\gamma^2&lt;a^2.</span></p>
+<p id="para-144">Indeed the condition is <span class="math inline">H\sqrt{R^2+p^2}+q p_z&lt;(s+R^2-d^2)/2</span>. Completing the square gives the ellipsoid and the unsquared sign is positive throughout, as is also clear in the hadronic centre of mass. Replace <span class="math inline">B</span> by <span class="math inline">E_p+\sqrt{R^2+p^2}-M</span>. The initial cluster is kept on its library mass shell for constructing the record. Its energy <strong>net</strong> of this debit is <span class="math inline">M-\sqrt{R^2+p^2}</span>.</p>
+<p id="para-145">Let <span class="math inline">K=269</span> MeV/c, the radius cap for each draw. For <span class="math inline">a&lt;K</span>, draw <span class="math inline">\mathbf p</span> uniformly on the ellipsoid by an affine stretch of a uniform ball. Independently draw <span class="math inline">\mathbf u</span> in the <span class="math inline">K</span>-ball and put <span class="math inline">\mathbf v=\mathbf p-\mathbf u</span>. Otherwise draw <span class="math inline">\mathbf u,\mathbf v</span> uniformly in two <span class="math inline">K</span>-balls and check their sum against the ellipsoid. For each vector of norm <span class="math inline">x</span> use acceptance weight <span class="math inline">(\lfloor x\rfloor/x)^2</span> if <span class="math inline">1\le x&lt;K</span> and zero elsewhere. Accept with the product weight. This gives exactly the two independent histogram laws restricted to the admissible set. The change <span class="math inline">(\mathbf u,\mathbf v)\mapsto(\mathbf u,\mathbf p)</span> has determinant one.</p>
+<p id="para-146">In this experiment <strong>the expected number of proposals is below 50 everywhere above threshold</strong>, even as <span class="math inline">a</span> tends to zero. To see this use <span class="math inline">q&lt;450</span>, <span class="math inline">c&lt;375</span>, <span class="math inline">\gamma^2&lt;1.002</span>. For the small ellipsoid take the quarter of the unscaled ball with cosine at least <span class="math inline">1/2</span> to the positive third axis. Here <span class="math inline">|\mathbf p|&lt;376</span>, since <span class="math inline">|\mathbf p|^2\le\max(c^2,K^2)+0.002K^2</span>. For the large ellipsoid use the same quarter of a <span class="math inline">K</span>-ball about its centre, without stretching. It is contained in the ellipsoid and gives the same volume fraction relative to the second proposal ball. The intersection of the two <span class="math inline">K</span>-balls at separation 376 has relative volume <span class="math inline">(4K+376)(2K-376)^2/(16K^3)</span>. Remove two balls of radius 10. The remaining radial weights are at least <span class="math inline">0.9^2</span> each. Hence acceptance exceeds</p>
+<p id="para-147"><span class="math display">\frac{0.9^4}{4}
+ \left[\frac{(4K+376)(2K-376)^2}{16K^3}-2(10/K)^3\right]&gt;0.02005.</span></p>
+<p id="para-148">The timing bound counts candidate pairs, not individual random draws, lepton proposals or transport. The original lepton table puts <strong>5.75276%</strong> outside this two-free-particle intervention. This is an explicit change in the allowed lepton population. A full inclusive model would need to address alternative final channels and total normalization there.</p>
+<h4 data-at="0.2412" data-num="6.3.2" data-page="19" id="sec-6.3.2">A second obstruction appears in the cascade</h4>
+<p id="para-149">The recoil intervention fixes the energy of the primary pair. In 30,000 independent generator events, <strong>all 5,591</strong> pairs with two direct escapes still passed the exit test. <strong>All 24,409</strong> other events failed it, by at least 4.13 MeV among those with valid residual charge. The distinction is explained by the energy cost of liberating another nucleon.</p>
+<p id="para-150">Here is a sufficient condition for that failure. Begin with two incident free-mass nucleons and a spectator of momentum <span class="math inline">-\mathbf p</span> and mass at most the upper ground-state endpoint <span class="math inline">R</span> for <span class="math inline">(A-2,Z-i)</span>. Suppose each nucleon either escapes unchanged, undergoes one binary hA collision below 100 MeV or produces an hA phase-space cluster with a kinetic gain of 5 MeV per daughter. Require at least one nonsingle exit and only nucleons plus the residue. On events with clusters require at least four outgoing nucleons in total and at least 15 MeV of aggregate cluster gain. Use the momentum caps above. Work first at the recorded target mass.</p>
+<ul>
+<li id="item-8"><p id="para-151">For one or two binary collisions with no cluster, the change in the outgoing four-vector is the sum of the on-shell four-vectors of the newly sampled target nucleons. Let <span class="math inline">L</span> be their mass sum plus the ground floor of the remaining residue. By the reverse triangle inequality for future timelike momenta, the original spectator needs energy at least <span class="math inline">\sqrt{L^2+p^2}</span>. As <span class="math inline">L&gt;R</span>, the deficit is at least <span class="math inline">\sqrt{L^2+P^2}-\sqrt{R^2+P^2}</span>. This argument allows completely arbitrary Fermi momenta for the newly sampled nucleons.</p></li>
+<li id="item-9"><p id="para-152">With at least one cluster there are at least four outgoing nucleons. The primary kinetic sum increases by at least 15 MeV because a subthreshold binary adds a nonnegative kinetic energy. Minimize the sum <span class="math inline">F</span> of final nucleon and residual masses over <strong>all</strong> compositions of at least four outgoing nucleons. Even discarding the final recoil, the deficit is at least <span class="math inline">F+15-m_D-\sqrt{R^2+P^2}</span>.</p></li>
+</ul>
+<p id="para-153">propagation.py evaluates both minima over pair labels, beam signs, and feasible residual charges. The uniform bounds in MeV are</p>
+<div class="data-table" id="table-16"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Target</th>
+<th style="text-align: right;">Binary only</th>
+<th style="text-align: right;">At least one cluster</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">C-12</td>
+<td style="text-align: right;">3.721</td>
+<td style="text-align: right;">3.220</td>
+</tr>
+<tr>
+<td style="text-align: left;">O-16</td>
+<td style="text-align: right;">4.522</td>
+<td style="text-align: right;">11.656</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ar-40</td>
+<td style="text-align: right;">6.005</td>
+<td style="text-align: right;">23.315</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-154">For a different input spectator subtract its energy excess over <span class="math inline">\sqrt{R^2+p^2}</span> at that momentum. For a different initial target mass subtract the extra target energy as well (under 0.002 MeV on carbon). Thus modest excitation can be included. A binary paying the 25 MeV debit is outside this bound. The largest incident kinetic energy in the recoil run was 95.55 MeV. We classify the actual trees: in 52 instances a code-4 tag led to a single unchanged exit rather than a second phase-space decay. The first decay remains in the event. Conversely, 43 actual clusters had two daughters, each in a cascade already containing a larger cluster. Their 10 MeV gains count toward the aggregate, and we do not classify these as binary collisions. Splitting the 24,409 exits by the <strong>actual</strong> number of binaries and clusters gives</p>
+<div class="data-table" id="table-17"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Binaries</th>
+<th style="text-align: right;">Clusters</th>
+<th style="text-align: right;">Exits</th>
+<th style="text-align: right;">Smallest gap among valid charges (MeV)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">9,538</td>
+<td style="text-align: right;">4.132</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4,243</td>
+<td style="text-align: right;">10.194</td>
+</tr>
+<tr>
+<td style="text-align: left;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5,490</td>
+<td style="text-align: right;">18.783</td>
+</tr>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4,172</td>
+<td style="text-align: right;">37.821</td>
+</tr>
+<tr>
+<td style="text-align: left;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">966</td>
+<td style="text-align: right;">59.053</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-155">The code verifies the unchanged singles, inferred struck species, four-vector costs of binary vertices and the kinetic gain of every cluster before testing these inequalities. The maximum four-vector closure error against the recorded remnant was below <span class="math inline">10^{-10}</span> MeV in both 30,000-event runs.</p>
+<h4 data-at="0.2947" data-num="6.3.3" data-page="20" id="sec-6.3.3">Comparing the two runs</h4>
+<p id="para-156">Keep the same inclusive lepton model and hA settings. Each column contains 30,000 saved events with its own seed. Differences include the altered lepton and pair selection. In particular the comparison of the two columns is not an event-by-event treatment effect. Within <strong>each</strong> event the primary/exit comparison holds its lepton fixed.</p>
+<div class="data-table" id="table-18"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Test or observable</th>
+<th style="text-align: right;">Original pair law, accelerated</th>
+<th style="text-align: right;">Recoil intervention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Lepton selections</td>
+<td style="text-align: right;">30,555</td>
+<td style="text-align: right;">31,787</td>
+</tr>
+<tr>
+<td style="text-align: left;">Saved lepton alone excluded by &gt;1 MeV</td>
+<td style="text-align: right;">395</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Same two daughter species excluded by &gt;1 MeV, momenta free</td>
+<td style="text-align: right;">1,129</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Primary pair four-vectors excluded by &gt;1 MeV</td>
+<td style="text-align: right;">18,368</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Two direct escapes</td>
+<td style="text-align: right;">6,027</td>
+<td style="text-align: right;">5,591</td>
+</tr>
+<tr>
+<td style="text-align: left;">Excluded by &gt;1 MeV among those escapes</td>
+<td style="text-align: right;">3,951</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exit counts excluded by &gt;1 MeV</td>
+<td style="text-align: right;">7,471</td>
+<td style="text-align: right;">6,725</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exit counts and proton kinetic sum excluded by &gt;1 MeV</td>
+<td style="text-align: right;">22,535</td>
+<td style="text-align: right;">20,128</td>
+</tr>
+<tr>
+<td style="text-align: left;">Full exit four-vectors excluded by &gt;1 MeV</td>
+<td style="text-align: right;">27,775</td>
+<td style="text-align: right;">24,409</td>
+</tr>
+<tr>
+<td style="text-align: left;">Free neutron and <span class="math inline">T_\mu+\sum T_p\ge110</span> MeV</td>
+<td style="text-align: right;">11,188</td>
+<td style="text-align: right;">9,486</td>
+</tr>
+<tr>
+<td style="text-align: left;">Mean <span class="math inline">T_\mu+\sum T_p</span> in MeV</td>
+<td style="text-align: right;">108.19</td>
+<td style="text-align: right;">102.39</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-157">Here a fixed exit consists of the lepton and all asymptotic nucleons before detector simulation. We allow arbitrary neutral radiation to share surplus energy. An impossible nuclear charge is counted as an exclusion (50 and 53 exits respectively). The count and kinetic-sum tests restore all unmeasured momenta optimally. The neutron test uses neither a direction nor a neutron energy. These are event-generator labels, not a model for detector light output.</p>
+<p id="para-158">In the original-law sample <strong>all 18,368</strong> large primary failures still failed at exit. Among points which allow <em>some</em> primary pair of the selected species, 17,140 of 28,772 actually selected pairs fail by more than 1 MeV. Even discarding the entire low-transfer continuation leaves 17,362 failures among 28,994. In the intervention, all 1,787 lost lepton selections failed the analytic two-free-daughter cut, and every other one reached the saved event record. The mean and maximum numbers of pair proposals were 1.94 and 26.</p>
+<p id="para-159">The unmodified, seed-matched 20-event run in the threshold study also exhibits the effect directly: 12 primary failures above 1 MeV, including four of the six pairs that escaped unchanged. This small sample was chosen to replay a rejection, not to estimate a rate.</p>
+<h2 data-at="0.0709" data-num="7" data-page="21" id="sec-7">What an event record should certify</h2>
+<p id="para-160">Output-level feasibility is useful precisely because the generator is modular. A physically admissible inclusive table can be combined with a prescription for drawing an incompatible partner momentum. A valid pair can undergo a collision that changes the energy available for removal. Editing only the last four-vector can restore a numerical sum without addressing either transition. Recording the minimum admissible mass alongside the residual would turn these steps into separately testable interfaces.</p>
+<p id="para-161">Consider an analysis with fixed lepton and hadronic observables <span class="math inline">Y</span>. Write <span class="math inline">\mathcal A</span> for the projection of the physical final-state space onto <span class="math inline">Y</span>, and <span class="math inline">B</span> for a certified subset of its complement. Every physically supported prediction <span class="math inline">\nu</span> obeys <span class="math inline">\nu(B)=0</span>. For a generated law <span class="math inline">\mu</span>, the total variation distance between its projection and <em>any</em> such prediction is therefore at least <span class="math inline">\mu(B)</span>. Under any coupling that makes all events admissible, at least this fraction must change a retained quantity. The assertion applies to the chosen projection at truth level. Detector response can push distinct events to the same observed bin and reduce the distance. A bound from one tune is not a lower bound on the discrepancy of a detector-level neutrino analysis.</p>
+<p id="para-162">A finer experimental question is which measurements retain the obstruction. Proton thresholds, absence of neutron energies and freedom to move the beam label each enlarge the feasible region. They can be priced one at a time by repeating the completion test. This procedure also specifies a direct way to falsify a claim of incompatibility: exhibit an allowed residual with its mass, momentum and charge, for the <em>same</em> observed quantities and energy allowance.</p>
+<h2 data-at="0.4198" data-num="A" data-page="21" id="sec-A">Sharp mass credits and input intervals</h2>
+<p id="para-163">At the exit of a struck argon nucleus, count any subset of the outgoing free nucleons, pions and photons. Write <span class="math inline">p,n</span> for the numbers of protons and neutrons seen, <span class="math inline">q=N_{\pi^+}-N_{\pi^-}</span> for the signed pion count, and <span class="math inline">H</span> for the sum of their energies, <strong>kinetic for nucleons and total for pions and photons</strong>, once per particle. All energies here are in MeV.</p>
+<p id="para-164">For electron or muon charged current, either beam sign, the same one-sided bound works even if the isotope is unknown:</p>
+<p id="para-165"><span class="math display">E_\nu \ \ge\ E_\ell + H + 7.58(p+n)-1.30|q|.</span></p>
+<p id="para-166"><strong>7.59 already fails</strong>, even without pions. The obstruction is <span class="math inline">\nu+{}^{40}\mathrm{Ar}\to\ell^-+p+n+{}^{38}\mathrm{Ar}</span> with the residual at rest. The cost per nucleon here includes the weak conversion. It is not a fitted average separation energy.</p>
+<p id="para-167">Use a stationary ground-state nucleus of mass number 36, 38 or 40. Allow any partition of the other baryons into ordinary nuclear fragments in AME2020, including free nucleons, before weak decay. The full primary state besides those fragments and the charged lepton may contain photons and pions. The statement concerns on-shell <em>emission</em>. It does not apply directly to calorimeter deposits, particles knocked out of <strong>other</strong> nuclei, a pion counted along with its decay photons, or other charge carriers. Sharpness is for kinematics, with no lower bound on a cross section.</p>
+<p id="para-168">The question is how much <strong>rest energy</strong> a particle list forces. A different question is the width of the neutrino-energy distribution for a given observation, studied with a lepton and proton by <a href="https://arxiv.org/abs/2104.01701" rel="noopener" target="_blank">González-Jiménez et al.</a> and for inclusive lepton information by <a href="https://arxiv.org/abs/2512.21505" rel="noopener" target="_blank">Verma</a>.</p>
+<h3 data-at="0.814" data-num="A.1" data-page="21" id="sec-A.1">The full answer for linear corrections</h3>
+<p id="para-169">Let <span class="math inline">M_{a,z}</span> denote a stripped ground-state nuclear mass. Set</p>
+<p id="para-170"><span class="math display">\begin{aligned}
+ B&amp;=m_p+(M_{38,18}-M_{40,18})/2,&amp;
+ V&amp;=B+m_n-m_p,\\
+ X&amp;=m_p+(M_{33,16}-M_{36,18})/3,&amp;
+ Y&amp;=m_n+M_{39,19}-M_{40,18},\\
+ D&amp;=m_p+(M_{34,16}-M_{36,18})/2,&amp;
+ \Gamma&amp;=M_{40,18}-M_{40,20}.
+\end{aligned}</span></p>
+<p id="para-171">For pure argon-40 replace both <span class="math inline">X,D</span> by <span class="math inline">m_p+M_{39,18}-M_{40,18}</span>. Put <span class="math inline">S=B+V</span>. For nonnegative coefficients, the inequality</p>
+<p id="para-172"><span class="math display">E_\nu-E_\ell\ \ge\ H+xp+yn-d_+(q)_+-d_-(-q)_+</span></p>
+<p id="para-173">holds for <strong>every</strong> full list and every sublist exactly when</p>
+<p id="para-174"><span class="math display">\begin{gathered}
+ d_-\ge\Gamma,\qquad x\le X,\quad y\le Y,\quad x+y\le S,\\
+ 2x\le 2B+d_-,\qquad 2x\le 2D+d_+,\qquad
+ 2y\le 2V+\min(d_+,d_-).
+\end{gathered}</span></p>
+<p id="para-175">In particular the best common credit at common pion price <span class="math inline">d\ge\Gamma</span> is <span class="math inline">B+\min(d,m_n-m_p)/2</span>. With no pions the best single credit is <span class="math inline">S/2\in[7.58461,7.58977]</span>. For zero observed net pion charge one can instead add <strong>15.16 per matched proton-neutron pair</strong> and <strong>8.32 per extra proton</strong> (8.54 on pure argon-40) or <strong>8.77 per extra neutron</strong>. All four round downwards. This can be applied without knowing how many neutrons were missed.</p>
+<h4 data-at="0.3856" data-num="A.1.1" data-page="22" id="sec-A.1.1">Why the constraints are necessary</h4>
+<p id="para-176">Each row has one initial argon nucleus and the appropriate final charged lepton. With zero residual momentum the entire difference <span class="math inline">E_\nu-E_\ell-H</span> is just the final rest-mass cost for the nucleons and residual, less the initial nuclear mass.</p>
+<div class="data-table" id="table-19"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Beam</th>
+<th style="text-align: right;">Target</th>
+<th style="text-align: right;">Emitted besides the lepton</th>
+<th style="text-align: right;">Residual</th>
+<th style="text-align: right;">Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">pn</span></td>
+<td style="text-align: right;">Ar-38</td>
+<td style="text-align: right;"><span class="math inline">S</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;"><span class="math inline">ppp</span></td>
+<td style="text-align: right;">S-33</td>
+<td style="text-align: right;"><span class="math inline">3X</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">p</span></td>
+<td style="text-align: right;">Ar-39</td>
+<td style="text-align: right;">pure-target <span class="math inline">X</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">n</span></td>
+<td style="text-align: right;">K-39</td>
+<td style="text-align: right;"><span class="math inline">Y</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">pp\pi^-</span></td>
+<td style="text-align: right;">Ar-38</td>
+<td style="text-align: right;"><span class="math inline">2B</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;"><span class="math inline">pp\pi^+</span></td>
+<td style="text-align: right;">S-34</td>
+<td style="text-align: right;"><span class="math inline">2D</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu,\bar\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">nn\pi^+,nn\pi^-</span> respectively</td>
+<td style="text-align: right;">Ar-38</td>
+<td style="text-align: right;"><span class="math inline">2V</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\nu</span></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;"><span class="math inline">\pi^-</span></td>
+<td style="text-align: right;">Ca-40</td>
+<td style="text-align: right;"><span class="math inline">-\Gamma</span></td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-177">For the first seven rows choose 1 GeV incident energy and momentum 100 MeV/c for each emitted hadron. Set the lepton energy by balance. The incident, lepton and hadron momentum lengths satisfy the strict polygon inequalities (even the smallest slack is over 80 MeV/c), so directions realizing zero recoil exist. For the last row use an 18 GeV electron neutrino and a 16 GeV/c pion. The pion energy exceeds its momentum by less than 0.61 MeV, while <span class="math inline">\Gamma&gt;0.82</span> MeV. Thus the electron and pion can carry the incident momentum while <span class="math inline">E_\pi=E_\nu-E_\ell+\Gamma</span>. The lower mass of the <strong>stripped</strong> Ca-40 is essential. Inferring the sign directly from the neutral-atom mass difference would give the wrong answer.</p>
+<h4 data-at="0.7705" data-num="A.1.2" data-page="22" id="sec-A.1.2">Why no other breakup is worse</h4>
+<p id="para-178">For a full list let <span class="math inline">s=+1</span> for <span class="math inline">\nu</span>, <span class="math inline">-1</span> for <span class="math inline">\bar\nu</span>. The remaining mass number and charge are <span class="math inline">A-p-n</span> and <span class="math inline">z=18+s-p-q</span>. For their minimum total mass <span class="math inline">G</span>, energy conservation gives</p>
+<p id="para-179"><span class="math display">E_\nu-E_\ell-H\ \ge\ p m_p+n m_n+G(A-p-n,z)-M_{A,18}.</span></p>
+<p id="para-180">Compute <span class="math inline">G</span> by taking the minimum of a tabulated single nucleus and all splits into two smaller systems with the same total mass number and charge. Include the empty system with mass zero. The recursion is exact by splitting off any one fragment. Allowing even unbound tabulated entries makes the lower bound more permissive.</p>
+<p id="para-181">Here is the support function of the proposed coefficient region. Let <span class="math inline">r=|p-n|</span>, <span class="math inline">u=\min(2|q|,r)</span>. For extra protons take <span class="math inline">(L,C)=(D,X)</span> if <span class="math inline">q&gt;0</span>, <span class="math inline">(B,X)</span> otherwise. For extra neutrons use <span class="math inline">(V,Y)</span>. The largest correction the region can ask for is</p>
+<p id="para-182"><span class="math display">S\min(p,n)+Lu+C(r-u)-\Gamma(-q-r/2)_+ .</span></p>
+<p id="para-183">Indeed, pair the two species at price <span class="math inline">S</span>, then use <span class="math inline">\min(C,L+d/2)</span> as an upper bound on each extra nucleon, and pay <span class="math inline">|q|d</span> for the relevant sign. This concave piecewise-linear expression peaks at <span class="math inline">d=2(C-L)</span> when <span class="math inline">r&gt;2|q|</span>, otherwise at the smallest permitted <span class="math inline">d</span>. For negative <span class="math inline">q</span> the kink is above <span class="math inline">\Gamma</span> for either species. Choose the unused penalty to be 4, set the price of the excess species to its cap or the sloping bound, whichever is lower, and the other to bring the sum to <span class="math inline">S</span>. The mass orderings checked below guarantee feasibility. At <span class="math inline">q=0</span> take both penalties to be 4. For a tie in counts one can always use <span class="math inline">(B,V)</span>.</p>
+<p id="para-184">credits.py checks the right side of the energy bound against this support, even <strong>dropping</strong> the last, nonpositive term except for the zero-nucleon calcium case. It covers all 64,280 choices of <span class="math inline">(A,s,p,n,z)</span> with <span class="math inline">0\le z\le A-p-n</span>, and separately all 24,682 on pure argon-40. Extra oppositely charged pion pairs do not change <span class="math inline">q</span>. Exact cancellations for intact targets, Ca-40 and the single residues in the table are taken symbolically. For example, for Ar-38 left by Ar-40 the three possible costs are <span class="math inline">2B,S,2V</span> and the first and third require at least one net pion. The code still checks every split of each such residue. The least remaining margin exceeds 0.18 MeV (0.53 for pure argon-40).</p>
+<p id="para-185">For a partial list first truncate both penalties at 4. All constraints are preserved. Adding a particle cannot decrease the truncated bound: each charged pion brings over 139 MeV and can cost at most 4. The untruncated bound on the sublist is no larger. This proves the same classification for arbitrary omissions. It also explains why one may take the maximum of several such bounds on the observed event.</p>
+<p id="para-186">Run <code>python credits.py mass_1.mas20.txt</code> with the AME2020 byte copy and constants. The finite certificate uses integer arithmetic in units of <span class="math inline">1/(6\cdot10^8)</span> MeV and adverse endpoints. Vary the tabulated mass excesses by five quoted uncertainties, including estimated entries. Vary each of <span class="math inline">m_p,m_n,m_e,u</span> by 10 eV. From the atomic mass subtract <span class="math inline">Zm_e</span> and add the positive electronic binding. The NIST ionization energies sum to about 14.40 keV for <a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Ar&amp;units=1" rel="noopener" target="_blank">Ar</a> and 18.51 keV for <a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?spectra=Ca&amp;units=1" rel="noopener" target="_blank">Ca</a>. Use 13–16 and 17–20 keV, respectively, the light-element intervals in the carbon analysis and 0–100 keV elsewhere. These are explicit input intervals for a robustness calculation, not joint confidence levels.</p>
+<p id="para-187"><strong>Data and software.</strong> The accompanying material includes scripts, run commands, selection and mass conventions. The original simulation files and generator data are obtained from the linked releases. We thank the MicroBooNE and GENIE collaborations. No event counts in this paper are counts of failures in measured neutrino data.</p>
+<p id="para-188"><strong>Disclosures.</strong> The authors used OpenAI Codex for the derivations, software, numerical analysis, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.0953" data-page="24" id="references">References</h2>
+<p class="bib" data-at="0.0953" data-page="24" id="cite.genie"><strong>[1] </strong>C. Andreopoulos et al. The GENIE neutrino Monte Carlo generator. <em>Nucl. Instrum. Methods A</em> 614 (2010), 87–104. <a href="https://arxiv.org/abs/0905.2517" rel="noopener" target="_blank">arXiv:0905.2517</a>.</p>
+<p class="bib" data-at="0.1337" data-page="24" id="cite.review"><strong>[2] </strong>GENIE Collaboration. <a href="https://github.com/GENIE-MC/Generator/tree/d26af907a2c59784ca2c59c5ec83373c763aabb9" rel="noopener" target="_blank">Generator release R-3_08_00</a>. See the linked source routines in Sections <a href="#qe">4</a>–<a href="#val">6</a>.</p>
+<p class="bib" data-at="0.1587" data-page="24" id="cite.schwehr"><strong>[3] </strong>J. Schwehr, D. Cherdack and R. Gran. GENIE implementation of IFIC Valencia model for QE-like 2p2h neutrino-nucleus cross section. <a href="https://arxiv.org/abs/1601.02038" rel="noopener" target="_blank">arXiv:1601.02038</a>.</p>
+<p class="bib" data-at="0.1953" data-page="24" id="cite.dolan"><strong>[4] </strong>S. Dolan, G. D. Megias and S. Bolognesi. Implementation of the SuSAv2-MEC 1p1h and 2p2h models in GENIE and analysis of nuclear effects in T2K measurements. <a href="https://arxiv.org/abs/1905.08556" rel="noopener" target="_blank">arXiv:1905.08556</a>.</p>
+<p class="bib" data-at="0.2362" data-page="24" id="cite.ame"><strong>[5] </strong>M. Wang et al. The AME 2020 atomic mass evaluation (II). <em>Chinese Phys. C</em> 45 (2021), 030003.</p>
+<p class="bib" data-at="0.2595" data-page="24" id="cite.mu"><strong>[6] </strong>MicroBooNE Collaboration. Inclusive and electron-neutrino simulation samples. <a href="https://doi.org/10.5281/zenodo.8370883" rel="noopener" target="_blank">doi:10.5281/zenodo.8370883</a> and <a href="https://doi.org/10.5281/zenodo.7261921" rel="noopener" target="_blank">doi:10.5281/zenodo.7261921</a>.</p>
+<p class="bib" data-at="0.2954" data-page="24" id="cite.tune"><strong>[7] </strong>MicroBooNE Collaboration. New theory-driven GENIE tune for MicroBooNE. <a href="https://arxiv.org/abs/2110.14028" rel="noopener" target="_blank">arXiv:2110.14028</a>.</p>

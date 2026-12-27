@@ -1,5 +1,577 @@
 [
   {
+    "id": "25689571",
+    "topic": "learning",
+    "date": "2026-12-27",
+    "original": "Same Prompt, Different Answers: The Hidden History of KV Caches",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25689571",
+    "family": "10.5281/zenodo.25689570",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689571",
+    "license": "cc-by-4.0",
+    "abstract": "What does it mean to undo an edit to a language model's context? In a controlled retail lookup, two questions branch off the same repaired key–value cache. One asks for the requested order, the other for its first product. On 381 directed edits for which Qwen2.5-3B answers both correctly after full computation, refreshing both order identifiers preserves 377 direct answers. In 296 of these 377 cases the product is wrong. The mechanism is temporal: a refreshed row can inherit an obsolete state from another row whose own entry is later repaired. We construct schedules with matching per-row version histories, last write times and work, but different predictions. For a fixed suffix in a dense causal decoder, one depth per row in addition to the version characterizes structural validity. A backward scan gives the unique least set of rows to recompute. Experiments on evidence revisions, order selection and recurrent edits separate this guarantee from recovery of a particular answer. A shared immutable context supports a second operating point when many variants must coexist.",
+    "keywords": [
+      "KV cache",
+      "incremental inference",
+      "large language models",
+      "cache consistency",
+      "transformers",
+      "context editing"
+    ],
+    "versions": [
+      {
+        "title": "Same Prompt, Different Answers: The Hidden History of KV Caches",
+        "doi": "10.5281/zenodo.25689571",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689571"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "kv-edit-history-source.zip",
+        "url": "https://zenodo.org/records/25689571/files/kv-edit-history-source.zip"
+      },
+      {
+        "name": "kv-edit-history-checks.zip",
+        "url": "https://zenodo.org/records/25689571/files/kv-edit-history-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 14,
+    "html": true
+  },
+  {
+    "id": "25609698",
+    "topic": "astro",
+    "date": "2026-12-27",
+    "original": "Hiding Strong Phase Transitions in Neutron Stars",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689562",
+    "family": "10.5281/zenodo.25609697",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689562",
+    "license": "cc-by-4.0",
+    "abstract": "A first-order transition can occupy a macroscopic part of every star in a mass survey and leave almost no trace in the radius curve. We exhibit two causal barotropes, one continuous and one with a 77.6% jump relative to the outer energy density. For every mass from 1 to 2.2 solar masses on their principal branches, computer-assisted bounds give a radius difference below 0.15 mm and a relative quadrupolar tidal difference below 2.71 × 10⁻⁷. The two laws admit different low-mass branches under rapid conversion. A second construction hides the entire permitted jump for specified thermodynamic anchors and sound-speed bounds at coarser resolution. With an anchored analytic upper phase, an exact open radius arc can nevertheless determine the intervening material. We locate the role of the anchor by constructing exact smooth coincidences when the continuation is free, and derive a sharp logarithmic stability law for a separated linear inverse problem.",
+    "keywords": [
+      "neutron stars",
+      "equation of state",
+      "tidal deformability",
+      "inverse stellar structure",
+      "inverse problems",
+      "first-order phase transitions",
+      "mass-radius relation",
+      "radial stability"
+    ],
+    "versions": [
+      {
+        "title": "Hiding Strong Phase Transitions in Neutron Stars",
+        "doi": "10.5281/zenodo.25689562",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25689562"
+      },
+      {
+        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+        "doi": "10.5281/zenodo.25628595",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628595"
+      },
+      {
+        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
+        "doi": "10.5281/zenodo.25609698",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609698"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "stellar-gap-inverse-v2-checks.zip",
+        "url": "https://zenodo.org/records/25689562/files/stellar-gap-inverse-v2-checks.zip"
+      },
+      {
+        "name": "stellar-gap-inverse-v2-source.zip",
+        "url": "https://zenodo.org/records/25689562/files/stellar-gap-inverse-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4171/rmi/1107"
+      }
+    ],
+    "pages": 52,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25689593",
+    "topic": "neutrinos",
+    "date": "2026-12-27",
+    "original": "When Energy Conservation Is Not Enough in Neutrino Event Generation",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689593",
+    "family": "10.5281/zenodo.25689592",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689593",
+    "license": "cc-by-4.0",
+    "abstract": "Can a list of simulated particles come from one nucleus? We minimize the energy of the unobserved system over its recoil, isotope and breakup channels. The resulting support test can reject two jointly assigned labels even if each has a physical completion on its own. We find at least 2,147 such records in two public MicroBooNE simulation releases, allowing an extra 10 MeV in the joint test. In a dedicated 235.5 MeV carbon sample, all 50,000 GENIE SuSAv2 quasielastic records close the four-momentum ledger to 1 keV. None admits the listed free-nucleon counts and kinetic sum together with the lepton. For a separate Valencia two-nucleon prescription, at every feasible lepton point the probability of an inadmissible primary recoil is at least 48% on carbon, 23% on oxygen and 15% on argon. Controlled changes to the production step isolate a second loss of support during transport. These tests concern the specified simulated outputs and permit direct checks without reconstructing a residual excitation spectrum.",
+    "keywords": [
+      "neutrino interactions",
+      "event generators",
+      "GENIE",
+      "nuclear kinematics",
+      "MicroBooNE",
+      "intranuclear transport"
+    ],
+    "versions": [
+      {
+        "title": "When Energy Conservation Is Not Enough in Neutrino Event Generation",
+        "doi": "10.5281/zenodo.25689593",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689593"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "nuclear-event-support-checks.zip",
+        "url": "https://zenodo.org/records/25689593/files/nuclear-event-support-checks.zip"
+      },
+      {
+        "name": "nuclear-event-support-source.zip",
+        "url": "https://zenodo.org/records/25689593/files/nuclear-event-support-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.8370883"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.7261921"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1088/1748-0221/12/02/P02017"
+      }
+    ],
+    "pages": 24,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25327411",
+    "topic": "astro",
+    "date": "2026-12-27",
+    "original": "What Can a Pulsar Timing Array Resolve? From Exact Sky Reconstruction to Statistical Invisibility",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689563",
+    "family": "10.5281/zenodo.25327410",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689563",
+    "license": "cc-by-4.0",
+    "abstract": "With N pulsars at known distances, K distinct positive frequencies chosen in advance can identify an intensity sky through harmonic degree of order min(N√K, N²) for almost every array from exact population cross-spectra. Even a frequency continuum saturates at order N². What remains in one finite observation? We exhibit 32 strictly positive skies with 10% rms anisotropy using only degrees 3 through 16. On the 67 directions of the NANOGrav 15-year array, under a specified Gaussian background, time and distance envelope and arrival-count budget, every test of size 5% has power below 5.737% on at least one of them, even without measurement noise. Between these experiments we quantify the best single-frequency gain. Averaging out the pulsar phases costs an exponential factor in L²/N in uniform norms at degree L.",
+    "keywords": [
+      "Pulsar timing arrays",
+      "gravitational-wave background",
+      "anisotropy",
+      "angular resolution",
+      "spherical harmonics",
+      "inverse problems",
+      "NANOGrav",
+      "statistical detection",
+      "sky reconstruction"
+    ],
+    "versions": [
+      {
+        "title": "What Can a Pulsar Timing Array Resolve? From Exact Sky Reconstruction to Statistical Invisibility",
+        "doi": "10.5281/zenodo.25689563",
+        "date": "2026-12-27",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25689563"
+      },
+      {
+        "title": "The Angular Resolution of Pulsar Timing Arrays",
+        "doi": "10.5281/zenodo.25327411",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327411"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "pulsar-array-resolution-v2-checks.zip",
+        "url": "https://zenodo.org/records/25689563/files/pulsar-array-resolution-v2-checks.zip"
+      },
+      {
+        "name": "pulsar-array-resolution-v2-source.zip",
+        "url": "https://zenodo.org/records/25689563/files/pulsar-array-resolution-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.16051178"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1086/183954"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/acdac6"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/2041-8213/acf4fd"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4357/ae9759"
+      }
+    ],
+    "pages": 22,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25689589",
+    "topic": "graphs",
+    "date": "2026-12-27",
+    "original": "Symmetric edge polytopes of bipartite graphs can have arbitrarily negative linear Ehrhart coefficients",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689589",
+    "family": "10.5281/zenodo.25689588",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689589",
+    "license": "cc-by-4.0",
+    "abstract": "We construct connected simple bipartite graphs of diameter four whose symmetric edge polytopes have linear Ehrhart coefficients tending to −∞. The base graph is defined by nonorthogonality over a finite field and two additional vertices. The key step counts lattice points of maximal support by two perfect-matching events. After rescaling, the Ehrhart numerator tends to the square of a series of matching probabilities. A defect at the one-edge graph forces this series below −3 at a negative argument. An explicit finite estimate then allows the vertex identification argument of Nistal to be carried out within the class of bipartite graphs.",
+    "keywords": [
+      "Ehrhart theory",
+      "symmetric edge polytopes",
+      "bipartite graphs",
+      "perfect matchings",
+      "lattice polytopes",
+      "finite fields"
+    ],
+    "versions": [
+      {
+        "title": "Symmetric edge polytopes of bipartite graphs can have arbitrarily negative linear Ehrhart coefficients",
+        "doi": "10.5281/zenodo.25689589",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689589"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bipartite-symmetric-edges-source.zip",
+        "url": "https://zenodo.org/records/25689589/files/bipartite-symmetric-edges-source.zip"
+      },
+      {
+        "name": "bipartite-symmetric-edges-checks.zip",
+        "url": "https://zenodo.org/records/25689589/files/bipartite-symmetric-edges-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25689597",
+    "topic": "astro",
+    "date": "2026-12-27",
+    "original": "From Stars to Lensed Quasars: An Empirical Calibration of JWST/NIRSpec Astrometry",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689597",
+    "family": "10.5281/zenodo.25689596",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689597",
+    "license": "cc-by-4.0",
+    "abstract": "Can relative astrometry calibrated on a stellar field predict the separations of quasar images in a different JWST pointing? We compare the G140M/F100LP integral-field unit (IFU) data of Westerlund 2 with NIRCam imaging and measure a transverse scale excess of 2.29% for Gaussian peak positions. A two-dimensional response estimated from the stars predicts a 2.23% stretch, compared with 2.21% inferred from HE 0435−1223. Removing the predicted response reduces the two-dimensional rms per image against Gaia from 22.56 to 4.88 milliarcseconds and from 23.38 to 3.53 in a shared-profile test on PG 1115+080. In WFI 2033−4723 the sign reverses across a change of calibration reference. The residual falls from 11.32 to 5.03 milliarcseconds after matching conventions, but rises to 33.11 without that step. A mosaic tests the origin of the transformation, and J1721+8842 reveals sensitivity to detector selection. Moving the extraction footprints changes central stellar dispersions by about a kilometre per second or less in the systems tested, while appreciably larger shifts occur in resolved apertures. These measurements distinguish angular registration from a change to the spectral solution.",
+    "keywords": [
+      "JWST",
+      "NIRSpec",
+      "astrometry",
+      "strong gravitational lensing",
+      "instrument calibration",
+      "stellar kinematics"
+    ],
+    "versions": [
+      {
+        "title": "From Stars to Lensed Quasars: An Empirical Calibration of JWST/NIRSpec Astrometry",
+        "doi": "10.5281/zenodo.25689597",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689597"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "nirspec-astrometry-checks.zip",
+        "url": "https://zenodo.org/records/25689597/files/nirspec-astrometry-checks.zip"
+      },
+      {
+        "name": "nirspec-astrometry-source.zip",
+        "url": "https://zenodo.org/records/25689597/files/nirspec-astrometry-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1051/0004-6361/202243940"
+      }
+    ],
+    "pages": 18,
+    "html": true
+  },
+  {
+    "id": "25689595",
+    "topic": "learning",
+    "date": "2026-12-27",
+    "original": "Has the Network Lost Its Ability to Learn? Measuring Plasticity Across Optimizers, Parameterizations, and Time",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25689595",
+    "family": "10.5281/zenodo.25689594",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689595",
+    "license": "cc-by-4.0",
+    "abstract": "Two networks finish the same sequence of 64 tasks. After 16 updates on a new permutation, one trails by 15.29 percentage points. We exchange just the scales of two hidden matrices, compensating adjacent layers so that every initial prediction is preserved. The slower history now leads by 5.02 points under the same numerical optimizer. The ordering reverses in seven of eight paired seeds. At either common scale a disadvantage remains. We separate the effects of parameterization, assistance from the optimizer, and the value assigned to retaining the previous task. In a separate test, giving each history the same calibration budget shrinks a 17.95-point deficit to 1.10 points under equal weighting of acquisition and retention. In two language models the sign of a restart benefit depends on age or evaluation horizon. We give an exact change of coordinates for AdamW, characterize the minimum second moment consistent with its first, and quantify how often a single ranking can agree with several evaluations. The useful unit of comparison is a trained state paired with an admissible update rule, a time horizon and a prediction objective.",
+    "keywords": [
+      "continual learning",
+      "loss of plasticity",
+      "AdamW",
+      "optimizer state",
+      "representation learning",
+      "catastrophic forgetting"
+    ],
+    "versions": [
+      {
+        "title": "Has the Network Lost Its Ability to Learn? Measuring Plasticity Across Optimizers, Parameterizations, and Time",
+        "doi": "10.5281/zenodo.25689595",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689595"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "measuring-plasticity-checks.zip",
+        "url": "https://zenodo.org/records/25689595/files/measuring-plasticity-checks.zip"
+      },
+      {
+        "name": "measuring-plasticity-source.zip",
+        "url": "https://zenodo.org/records/25689595/files/measuring-plasticity-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1038/s41586-024-07711-7"
+      }
+    ],
+    "pages": 20,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25689591",
+    "topic": "channels",
+    "date": "2026-12-27",
+    "original": "Where Does Quantum Information Go in a Random Tensor Network?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25689591",
+    "family": "10.5281/zenodo.25689590",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25689591",
+    "license": "cc-by-4.0",
+    "abstract": "We determine the channel available to a local observer of a weighted Gaussian polar encoding with fixed logical dimension m. If the two logarithmic weight spectra have no common atom except a unit vacuum, the physical channel and an explicit register of dimension 2m+2 simulate each other with vanishing diamond error. The register retains a coherent random vacuum amplitude. Its remaining branches are determined by a strict comparison of the two spectra. We find the optimal probability of heralded recovery and reduce optimal deterministic entanglement fidelity to a concave maximization over one interval. For a growing star of independent real Haar qubit tensors, the relevant spectra are compound Poisson laws with continuous jumps. Erasing the strongest n^(γ+o(1)) leaves and erasing a predetermined fraction γ remove the same limiting filter weight but leave strictly ordered channels. With additional equal-scale mass we obtain simultaneous local recovery bounds and identify the exact squared norm left unresolved.",
+    "keywords": [
+      "random tensor networks",
+      "quantum error correction",
+      "quantum channels",
+      "entanglement fidelity",
+      "information spectrum",
+      "Haar random tensors"
+    ],
+    "versions": [
+      {
+        "title": "Where Does Quantum Information Go in a Random Tensor Network?",
+        "doi": "10.5281/zenodo.25689591",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689591"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "haar-information-routing-checks.zip",
+        "url": "https://zenodo.org/records/25689591/files/haar-information-routing-checks.zip"
+      },
+      {
+        "name": "haar-information-routing-source.zip",
+        "url": "https://zenodo.org/records/25689591/files/haar-information-routing-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 18,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25297946",
     "topic": "graphs",
     "date": "2026-12-27",
@@ -2183,78 +2755,6 @@
     ],
     "pages": 23,
     "html": true
-  },
-  {
-    "id": "25609698",
-    "topic": "astro",
-    "date": "2026-12-25",
-    "original": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25628595",
-    "family": "10.5281/zenodo.25609697",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25628595",
-    "license": "cc-by-4.0",
-    "abstract": "Two distinct smooth causal equations of state can agree exactly on both the radius and the dimensionless tidal deformability as functions of gravitational mass throughout an open interval of a stable stellar sequence. They share a known low-pressure segment and differ below the lightest observed star. The interval can be short. We construct the pair by prescribing a missing segment of the radius curve. Under a separate support condition on the density perturbation itself we construct a nontrivial kernel for the linearized residual tide. At an analytic background the compact-density inverse is injective. For a strictly separated gap we obtain the sharp logarithmic modulus by propagating analytic test integrals.",
-    "keywords": [
-      "neutron stars",
-      "equation of state",
-      "tidal deformability",
-      "inverse stellar structure",
-      "inverse problems"
-    ],
-    "versions": [
-      {
-        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
-        "doi": "10.5281/zenodo.25628595",
-        "date": "2026-12-25",
-        "version": "1.1",
-        "url": "https://zenodo.org/records/25628595"
-      },
-      {
-        "title": "What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence",
-        "doi": "10.5281/zenodo.25609698",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609698"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "stellar-gap-inverse-checks.zip",
-        "url": "https://zenodo.org/records/25628595/files/stellar-gap-inverse-checks.zip"
-      },
-      {
-        "name": "stellar-gap-inverse-source.zip",
-        "url": "https://zenodo.org/records/25628595/files/stellar-gap-inverse-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.4171/rmi/1107"
-      }
-    ],
-    "pages": 32,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25609487",
@@ -7330,83 +7830,6 @@
     "pages": 77,
     "html": true,
     "form": "study"
-  },
-  {
-    "id": "25327411",
-    "topic": "astro",
-    "date": "2026-12-17",
-    "original": "The Angular Resolution of Pulsar Timing Arrays",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25327411",
-    "family": "10.5281/zenodo.25327410",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25327411",
-    "license": "cc-by-4.0",
-    "abstract": "An array of N pulsars supplies N(N − 1)/2 distinct pairs. How many angular modes of a gravitational-wave intensity sky can these pairs recover stably? For the Earth term, the best possible minimum gain in uniform norms up to spherical harmonic degree L is L⁻² exp[−Θ(L²/N)] for 1 ≤ L ≤ cN. Every geometry suppresses an entire subspace of dimension proportional to L². Two rings per patch attain the exponential order. With known pulsar phases and complex population cross-spectra, suitably placed arrays instead achieve gain of order L⁻² up to linear degree. On the 67 directions of the NANOGrav 15-year search, a positive synthetic sky with 28.7% rms anisotropy changes every Earth-term pair by less than 2 × 10⁻⁸. Rotating the same sky by a quarter turn increases the largest change by five orders of magnitude.",
-    "keywords": [
-      "Pulsar timing arrays",
-      "gravitational-wave background",
-      "anisotropy",
-      "angular resolution",
-      "spherical harmonics",
-      "inverse problems"
-    ],
-    "versions": [
-      {
-        "title": "The Angular Resolution of Pulsar Timing Arrays",
-        "doi": "10.5281/zenodo.25327411",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25327411"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "pulsar-array-resolution-source.zip",
-        "url": "https://zenodo.org/records/25327411/files/pulsar-array-resolution-source.zip"
-      },
-      {
-        "name": "pulsar-array-resolution-checks.zip",
-        "url": "https://zenodo.org/records/25327411/files/pulsar-array-resolution-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1086/183954"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/2041-8213/acdac6"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/2041-8213/acf4fd"
-      },
-      {
-        "kind": "cites",
-        "id": "10.3847/1538-4357/ae9759"
-      }
-    ],
-    "pages": 13,
-    "html": true
   },
   {
     "id": "25327394",

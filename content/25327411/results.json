@@ -17,7 +17,7 @@
     "id": "optimal-gains-when-pulsar-phases-are-known",
     "title": "Optimal gains when pulsar phases are known",
     "statement": "With complex population cross-spectra, N and the dimensionless distance scale W both sufficiently large multiples of L, one can place distinct pulsars at known distances in [W/2,W] to obtain optimal minimum gains of order 1/L in RMS norms and 1/L² in uniform norms.",
-    "page": 2,
+    "page": 3,
     "source": "Theorem 2"
   },
   {
@@ -32,13 +32,13 @@
     "title": "A near-invisible synthetic signal on 67 NANOGrav directions",
     "statement": "A positive synthetic sky with 880 nonconstant coefficients at degrees 9 through 30 has RMS anisotropy 0.286751 and a maximum Earth-term pair change of 1.931 × 10⁻⁸ in the numerical replay. The experiment fixes catalog directions and uses no timing residuals.",
     "page": 4,
-    "source": "§3, Figure 1, pp. 3–4"
+    "source": "§3, Figure 1"
   },
   {
     "id": "a-quarter-turn-changes-the-response-by-five-orders-of-magnitude",
     "title": "A quarter turn changes the response by five orders of magnitude",
     "statement": "Rotating the same sky by 90 degrees with the array held fixed preserves positivity and every angular power while increasing the peak pair change to 2.621 × 10⁻³. Even a one-degree rotation increases it more than twenty thousandfold.",
-    "page": 4,
+    "page": 5,
     "source": "§3, Rotation control"
   },
   {
@@ -54,5 +54,47 @@
     "statement": "For an L²-normalized harmonic of degree L > 4, each coherent response is bounded by a constant times W²(2eW/(L−4))^(L−4). When degree greatly exceeds array depth the response can be very small without vanishing exactly.",
     "page": 12,
     "source": "§6, Converse checks and scope"
+  },
+  {
+    "id": "the-exact-bandwidth-of-frequency-synthesis",
+    "title": "The exact bandwidth of frequency synthesis",
+    "statement": "For K prescribed distinct positive frequencies and N pulsars at known distances, exact complex population cross-spectra identify a common sky to degree of order min(N√K, N²) for almost every array. Even an open frequency interval saturates at order N².",
+    "page": 13,
+    "source": "§7, Theorem 3"
+  },
+  {
+    "id": "a-continuous-spectrum-has-finite-rank-per-pair",
+    "title": "A continuous spectrum has finite rank per pair",
+    "statement": "For skies of degree at most L, the delay measure of a pulsar pair needs at most 4L + 15 real parameters. If the resulting rank budget is too small even after fixing the mean, strictly positive indistinguishable skies exist.",
+    "page": 14,
+    "source": "§7, Delay representation"
+  },
+  {
+    "id": "two-delay-edges-recover-both-pulsar-distances",
+    "title": "Two delay edges recover both pulsar distances",
+    "statement": "When the intensity is continuous and positive at the two specified poles and the geometry is nondegenerate, the two delay endpoints determine both distances. Their jump sizes recover two intensity values from exact open-band data. Analytic continuation can be unstable.",
+    "page": 14,
+    "source": "§7, Delay edges and distance"
+  },
+  {
+    "id": "an-explicit-family-invisible-to-a-finite-timing-experiment",
+    "title": "An explicit family invisible to a finite timing experiment",
+    "statement": "On 67 NANOGrav directions, 32 positive skies use degrees 3–16 with 10% rms anisotropy. Under the stated Gaussian spectrum, timing fit, distance and arrival budgets, every size-5% test has power at most 5.737% for at least one sky, even without measurement noise.",
+    "page": 16,
+    "source": "§8, Theorem 4"
+  },
+  {
+    "id": "a-finite-certificate-for-arbitrary-permitted-observing-times",
+    "title": "A finite certificate for arbitrary permitted observing times",
+    "statement": "Three quadratic forms separate the Earth, single-pulsar and pair delay contributions to an upper bound on the covariance perturbation. This lets one check a family of sky patterns uniformly over the permitted observation schedules.",
+    "page": 19,
+    "source": "§8, Three Gram matrices"
+  },
+  {
+    "id": "a-mixture-bound-for-an-unknown-sky-pattern",
+    "title": "A mixture bound for an unknown sky pattern",
+    "statement": "Pairing integer templates with their sign reversals gives a total variation bound of 0.007369 against isotropy for the 32-member mixture. The test-power bound applies to the average over the family, allowing a particular known pattern to be easier to detect.",
+    "page": 20,
+    "source": "§8, Table 1"
   }
 ]

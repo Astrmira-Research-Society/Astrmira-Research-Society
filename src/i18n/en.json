@@ -73,6 +73,7 @@
     "cs": "Computer science",
     "astro": "Astrophysics",
     "particle": "Particle physics",
+    "quantum": "Quantum information",
     "other": "Other research"
   },
   "book": {

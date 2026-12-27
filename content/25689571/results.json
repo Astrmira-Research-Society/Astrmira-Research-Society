@@ -1,0 +1,86 @@
+[
+  {
+    "id": "a-row-can-inherit-a-state-that-has-since-been-repaired",
+    "title": "A row can inherit a state that has since been repaired",
+    "statement": "Two edit schedules leave the same text, per-row version sequences, last write times and write counts. Moving an earlier write across an intervening row changes that row’s dependencies at depth two. Refreshing only initial segments avoids this failure.",
+    "page": 3,
+    "source": "§2.1"
+  },
+  {
+    "id": "validity-is-an-initial-segment-of-layers",
+    "title": "Validity is an initial segment of layers",
+    "statement": "For a fixed suffix in a dense causal decoder, the last writing version and a single depth per row suffice to track agreement with the full dependency tree. A forward scan maintains the smallest valid depth among skipped predecessors.",
+    "page": 3,
+    "source": "Theorem 3.1"
+  },
+  {
+    "id": "the-unique-least-set-of-rows-to-refresh",
+    "title": "The unique least set of rows to refresh",
+    "statement": "With reevaluation as the only repair, a backward scan selects the deficient rows and precisely the predecessors they need. One pass on this set suffices. Even a multipass plan must touch each selected row. Retaining intermediate inputs also permits a layer-level cost bound.",
+    "page": 4,
+    "source": "Theorem 3.2"
+  },
+  {
+    "id": "how-many-sweeps-does-a-repair-take",
+    "title": "How many sweeps does a repair take?",
+    "statement": "For a new prefix and a repeated schedule that writes each row once per sweep, the first sweep reaching a specified depth is one plus the maximum number of strict backward time steps along a causal chain of that length. Simultaneous writes incur no such delay.",
+    "page": 4,
+    "source": "§3.1"
+  },
+  {
+    "id": "a-correct-identifier-can-point-to-the-wrong-product",
+    "title": "A correct identifier can point to the wrong product",
+    "statement": "On the 381 directed edits solved on both branches by full Qwen2.5-3B computation, refreshing both identifier fields retains 377 correct order answers. Of these, 296 return a wrong product, including 276 that return the other order’s product.",
+    "page": 6,
+    "source": "Table 2 and Figure 1"
+  },
+  {
+    "id": "write-order-changes-a-linked-answer",
+    "title": "Write order changes a linked answer",
+    "statement": "Swapping the order of writes on the two records at width eight changes 45 product answers and no order answers across 468 directed edits on the 0.5B model. The effect persists when retaining rows only at the earlier record.",
+    "page": 7,
+    "source": "§4.2, Table 3"
+  },
+  {
+    "id": "reciprocal-transplants-separate-keys-from-values",
+    "title": "Reciprocal transplants separate keys from values",
+    "statement": "On the 0.5B task, moving the keys of two selected heads at eight rows from a clean run repairs 292 errors. Moving their values repairs 30 and introduces ten, localizing a mechanism for this particular intervention.",
+    "page": 9,
+    "source": "§5.1, Table 4"
+  },
+  {
+    "id": "a-one-sided-correction-accumulates-around-a-closed-path",
+    "title": "A one-sided correction accumulates around a closed path",
+    "statement": "The accumulated shift is proportional to the endpoint difference minus total variation of the match bit. A round trip can therefore drift even in exact arithmetic. After 16 round trips only nine of 482 switches retain the correct answer.",
+    "page": 10,
+    "source": "§6.2, Table 5"
+  },
+  {
+    "id": "an-anchor-restores-path-independence",
+    "title": "An anchor restores path independence",
+    "statement": "Copying original or once-corrected vectors from a fixed anchor reproduces the corresponding one-edit state at every step. A nine-order stress test matches the single-edit rows and initial query logits elementwise on 1,195 steps.",
+    "page": 11,
+    "source": "§6.2"
+  },
+  {
+    "id": "undoing-edits-to-ordinary-evidence",
+    "title": "Undoing edits to ordinary evidence",
+    "statement": "Against a same-shape null history, the 0.5B model switches to the intermediate label in 409 of 838 directed VitaminC round trips on pairs it solves both ways from scratch. Holding pages together in resampling accounts for shared evidence.",
+    "page": 11,
+    "source": "§7, Table 6"
+  },
+  {
+    "id": "sharing-an-immutable-document-across-branches",
+    "title": "Sharing an immutable document across branches",
+    "statement": "Masking mutable slots from static rows lets branches retain only private replacements alongside a shared base. The reported batches save 41.18% in summed effective KV storage against the tested prefix scheme, excluding auxiliary metadata, temporary allocations and weights.",
+    "page": 12,
+    "source": "§8 and Table 7"
+  },
+  {
+    "id": "a-repair-rule-fails-across-model-sizes",
+    "title": "A repair rule fails across model sizes",
+    "statement": "Refreshing each record’s marker and first digit matches all 683 original argument strings in a post hoc 0.5B check. Unchanged on 3B, the kernel selects the wrong order of the same customer on 50 branches.",
+    "page": 13,
+    "source": "§8.2"
+  }
+]

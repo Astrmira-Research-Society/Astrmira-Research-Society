@@ -237,47 +237,59 @@
   ],
   "25327411": [
     {
-      "page": 13,
+      "page": 22,
+      "text": "X. Cao and W. Xiao. The Angular Resolution of Pulsar Timing Arrays. First version, 2026. doi:10.5281/zenodo.25327411."
+    },
+    {
+      "page": 22,
+      "text": "NANOGrav Collaboration. 15-year data release, version 2.1.0. doi:10.5281/zenodo.16051178."
+    },
+    {
+      "page": 22,
+      "text": "NIST Digital Library of Mathematical Functions. Bessel integrals, Eq. 10.22.57, recurrence relations and large-argument asymptotics."
+    },
+    {
+      "page": 22,
       "text": "R. W. Hellings and G. S. Downs. Upper limits on the isotropic gravitational radiation background from pulsar timing analysis. Astrophysical Journal Letters 265 (1983). doi:10.1086/183954."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "R. N. Manchester, G. B. Hobbs, A. Teoh and M. Hobbs. The ATNF pulsar catalogue. Astronomical Journal 129 (2005). arXiv:astro-ph/0412641."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "G. Agazie et al. The NANOGrav 15-year data set: Observations and timing of 68 millisecond pulsars. arXiv:2306.16217, 2023."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "G. Agazie et al. The NANOGrav 15 yr data set: Evidence for a gravitational-wave background. Astrophysical Journal Letters (2023). doi:10.3847/2041-8213/acdac6."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "G. Agazie et al. The NANOGrav 15 yr data set: Search for anisotropy in the gravitational-wave background. Astrophysical Journal Letters (2023). doi:10.3847/2041-8213/acf4fd."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "Y. Ali-Haïmoud, T. L. Smith and C. M. F. Mingarelli. Fisher formalism for anisotropic gravitational-wave background searches with pulsar timing arrays. arXiv:2006.14570, 2020."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "D. Agarwal, J. D. Romano, Y. Ali-Haïmoud and T. L. Smith. Addressing leakage and mode suppression in angular power spectrum estimation for gravitational-wave backgrounds using pulsar timing arrays. arXiv:2602.20075, 2026."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "D. Agarwal. Equivalence of mapping gravitational wave background anisotropy across bases at equal information content. arXiv:2608.05200, 2026."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "T. T. Moursy et al. Pulsar timing array sensitivity to anisotropy: empirical sensitivity curves, scaling relations, and the multi-resolution pixel basis. doi:10.3847/1538-4357/ae9759, 2026."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "S. A. Andrianov and S. M. Kopeikin. Gravitational-wave sky mapping with pulsar timing arrays: the full Earth–pulsar response and resolution operational regimes. arXiv:2607.19329, 2026."
     },
     {
-      "page": 13,
+      "page": 22,
       "text": "K. Zhou and J. Li. Full-Stokes response to a stochastic gravitational-wave background in pulsar timing arrays: fully analytic overlap reduction functions at finite distance and coherence of close pulsar pairs. arXiv:2611.05219, 2026."
     }
   ],
@@ -7221,51 +7233,55 @@
   ],
   "25609698": [
     {
-      "page": 32,
+      "page": 52,
+      "text": "X. Cao and W. Xiao. What Mass, Radius and Tides Determine Across a Gap in the Neutron-Star Sequence. Earlier version. Zenodo 25628595."
+    },
+    {
+      "page": 52,
       "text": "L. Lindblom. Determining the nuclear equation of state from neutron-star masses and radii. Astrophys. J. 398 (1992), 569–573."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "D. Goel. Gravitational-Wave Tides Self-Calibrate Cosmic Expansion and Decode Neutron-Star Cores. Preprint 2612.02024v1, 2026."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "C. A. Raithel and E. R. Most. Degeneracy in the inference of phase transitions in the neutron star equation of state from gravitational wave data. arXiv:2208.04294."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "T. Hinderer. Tidal Love numbers of neutron stars. arXiv:0711.2420, corrected version."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "J. Takátsy and P. Kovács. Comment on tidal Love numbers and a first-order phase transition. arXiv:2007.01139."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "R. Li et al. Towards constraining QCD phase transitions in neutron star interiors. arXiv:2501.15810."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "L. Lindblom. Phase transitions and the mass-radius curves of relativistic stars. arXiv:gr-qc/9802072."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "M. G. Alford, S. Han and M. Prakash. Generic conditions for stable hybrid stars. arXiv:1302.4732."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "V. P. Gonçalves and L. Lazzari. Impact of slow conversions on hybrid stars with sequential QCD phase transitions. arXiv:2201.03304."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "L. Lindblom, S. M. Lewis and F. Weber. Representing equations of state with strong first-order phase transitions. arXiv:2506.06201."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "J. H. Schwarz. The generalized Stieltjes transform and its inverse. arXiv:math-ph/0405050."
     },
     {
-      "page": 32,
+      "page": 52,
       "text": "M. V. de Hoop and J. Ilmavirta. Abel transforms with low regularity with applications to X-ray tomography on spherically symmetric manifolds. arXiv:1702.07625."
     }
   ],
@@ -7637,6 +7653,206 @@
     {
       "page": 37,
       "text": "A. Zahid. Random currents and logarithmic critical behaviour of the four-dimensional Ising model. Hexagon 2612.02821v1."
+    }
+  ],
+  "25689571": [
+    {
+      "page": 14,
+      "text": "A. Vaswani et al. Attention is all you need. NeurIPS, 2017."
+    },
+    {
+      "page": 14,
+      "text": "J. Su et al. RoFormer: Enhanced transformer with rotary position embedding. Neurocomputing, 568:127063, 2024."
+    },
+    {
+      "page": 14,
+      "text": "Qwen Team. Qwen2.5 Technical Report. arXiv:2412.15115. Checkpoints Qwen2.5-0.5B-Instruct and Qwen2.5-3B-Instruct."
+    },
+    {
+      "page": 14,
+      "text": "V. Barres et al. \\tau^2-Bench: Evaluating conversational agents in a dual-control environment. arXiv:2506.07982. Retail data revision."
+    },
+    {
+      "page": 14,
+      "text": "T. Schuster, A. Fisch and R. Barzilay. Get your vitamin C! Robust fact verification with contrastive evidence. NAACL, 2021."
+    },
+    {
+      "page": 14,
+      "text": "P. Rajpurkar et al. SQuAD: 100,000+ questions for machine comprehension of text. EMNLP, 2016."
+    },
+    {
+      "page": 14,
+      "text": "U. A. Acar, G. E. Blelloch and R. Harper. Adaptive functional programming. ACM TOPLAS 28, 2006."
+    },
+    {
+      "page": 14,
+      "text": "W. Kwon et al. Efficient memory management for large language model serving with PagedAttention. SOSP, 2023."
+    },
+    {
+      "page": 14,
+      "text": "J. Juravsky et al. Hydragen: High-throughput LLM inference with shared prefixes. arXiv:2402.05099."
+    },
+    {
+      "page": 14,
+      "text": "M. Mao, W. Mackey and X. Lin. Contiguity, Not Importance: Budgeted Repair of Stale KV Caches After Document Edits. arXiv:2609.17983."
+    },
+    {
+      "page": 14,
+      "text": "H. Tian et al. Edit-Path Cache Repair for Long-Context Editing. arXiv:2612.38268."
+    },
+    {
+      "page": 14,
+      "text": "G. Yang et al. PatchKV. Efficient KV cache recovery for dynamically edited LLM contexts. arXiv:2609.26219."
+    },
+    {
+      "page": 14,
+      "text": "H. Kang and C. D. Yoo. Budgeted Cache Repair for Cross-Context KV-Cache Reuse. arXiv:2610.02233."
+    }
+  ],
+  "25689593": [
+    {
+      "page": 24,
+      "text": "C. Andreopoulos et al. The GENIE neutrino Monte Carlo generator. Nucl. Instrum. Methods A 614 (2010), 87–104. arXiv:0905.2517."
+    },
+    {
+      "page": 24,
+      "text": "GENIE Collaboration. Generator release R-3_08_00. See the linked source routines in Sections 4–6."
+    },
+    {
+      "page": 24,
+      "text": "J. Schwehr, D. Cherdack and R. Gran. GENIE implementation of IFIC Valencia model for QE-like 2p2h neutrino-nucleus cross section. arXiv:1601.02038."
+    },
+    {
+      "page": 24,
+      "text": "S. Dolan, G. D. Megias and S. Bolognesi. Implementation of the SuSAv2-MEC 1p1h and 2p2h models in GENIE and analysis of nuclear effects in T2K measurements. arXiv:1905.08556."
+    },
+    {
+      "page": 24,
+      "text": "M. Wang et al. The AME 2020 atomic mass evaluation (II). Chinese Phys. C 45 (2021), 030003."
+    },
+    {
+      "page": 24,
+      "text": "MicroBooNE Collaboration. Inclusive and electron-neutrino simulation samples. doi:10.5281/zenodo.8370883 and doi:10.5281/zenodo.7261921."
+    },
+    {
+      "page": 24,
+      "text": "MicroBooNE Collaboration. New theory-driven GENIE tune for MicroBooNE. arXiv:2110.14028."
+    }
+  ],
+  "25689589": [
+    {
+      "page": 8,
+      "text": "L. Ferroni and A. Higashitani, Examples and counterexamples in Ehrhart theory, arXiv:2307.10852."
+    },
+    {
+      "page": 8,
+      "text": "P. Hall, On representatives of subsets, J. London Math. Soc. 10 (1935), 26–30."
+    },
+    {
+      "page": 8,
+      "text": "J. Nistal, Symmetric edge polytopes need not be Ehrhart positive, aiXiv 2612.04104, v2 (2026)."
+    },
+    {
+      "page": 8,
+      "text": "R. P. Stanley, Decompositions of rational convex polytopes, Ann. Discrete Math. 6 (1980), 333–342."
+    }
+  ],
+  "25689597": [
+    {
+      "page": 18,
+      "text": "T. Beck, Evidence for problems in the JWST NIRSpec IFU calibration distortion model, JWST-STScI-009029 (2025)."
+    },
+    {
+      "page": 18,
+      "text": "TDCOSMO Collaboration, S. Birrer et al., TDCOSMO 2025. Cosmological constraints from strong lensing time delays, arXiv:2506.03023."
+    },
+    {
+      "page": 18,
+      "text": "S. Knabel et al., TDCOSMO XXIX. JWST/NIRSpec IFU spatially resolved kinematics of three time-delay lenses, arXiv:2609.03089."
+    },
+    {
+      "page": 18,
+      "text": "P. Mozumdar et al., TDCOSMO XXX. Spatially resolved kinematics of the deflectors in time-delay lens systems B1608+656 and SDSSJ1206+4332 from JWST-NIRSpec observation, arXiv:2609.09411."
+    },
+    {
+      "page": 18,
+      "text": "Gaia Collaboration, A. Vallenari et al., Gaia Data Release 3. Summary of the content and survey properties, A&A 674, A1 (2023). doi:10.1051/0004-6361/202243940."
+    },
+    {
+      "page": 18,
+      "text": "STScI, NIRSpec IFU known issues and Calibration Reference Data System."
+    }
+  ],
+  "25689595": [
+    {
+      "page": 20,
+      "text": "S. Dohare et al. Loss of plasticity in deep continual learning. Nature 632 (2024), 768–774. doi:10.1038/s41586-024-07711-7."
+    },
+    {
+      "page": 20,
+      "text": "C. Lyle et al. Understanding plasticity in neural networks. ICML (2023). PMLR 202."
+    },
+    {
+      "page": 20,
+      "text": "C. Lyle et al. Disentangling the causes of plasticity loss in neural networks. arXiv:2402.18762."
+    },
+    {
+      "page": 20,
+      "text": "L. Dinh, R. Pascanu, S. Bengio and Y. Bengio. Sharp minima can generalize for deep nets. ICML (2017). arXiv:1703.04933."
+    },
+    {
+      "page": 20,
+      "text": "I. Loshchilov and F. Hutter. Decoupled weight decay regularization. ICLR (2019). arXiv:1711.05101."
+    },
+    {
+      "page": 20,
+      "text": "B. Ellis et al. Adam on local time. Addressing nonstationarity in RL with relative Adam timesteps. arXiv:2412.17113."
+    },
+    {
+      "page": 20,
+      "text": "L. Liu et al. On the variance of the adaptive learning rate and beyond. ICLR (2020). arXiv:1908.03265."
+    },
+    {
+      "page": 20,
+      "text": "J. F. Hernandez-Garcia, T. Figliolia and B. Millidge. Can scale save us from plasticity loss in large language models? arXiv:2606.24752."
+    },
+    {
+      "page": 20,
+      "text": "J. Wang et al. Predicting plasticity in deep continual learning. A theoretical perspective. arXiv:2605.09044."
+    },
+    {
+      "page": 20,
+      "text": "Y. Ren et al. Learning dynamics of continual learning. A unified view of data attribution, forgetting, and plasticity loss. arXiv:2609.33620."
+    },
+    {
+      "page": 20,
+      "text": "P. Mi et al. CoLES. A continual learning evaluation suite for forgetting and plasticity in LLM post-training. arXiv:2612.40958."
+    },
+    {
+      "page": 20,
+      "text": "J. G. Kemeny. Mathematics without numbers. Daedalus 88 (1959), 577–591."
+    }
+  ],
+  "25689591": [
+    {
+      "page": 18,
+      "text": "P. Hayden, S. Nezami, X.-L. Qi, N. Thomas, M. Walter and Z. Yang, Holographic duality from random tensor networks, JHEP 11 (2016), 009. arXiv:1601.01694."
+    },
+    {
+      "page": 18,
+      "text": "C. Akers and G. Penington, Leading order corrections to the quantum extremal surface prescription, arXiv:2008.03319."
+    },
+    {
+      "page": 18,
+      "text": "N. Cheng, C. Lancien, G. Penington, M. Walter and F. Witteveen, Random tensor networks with nontrivial links, arXiv:2206.10482."
+    },
+    {
+      "page": 18,
+      "text": "D. Kretschmann, D. Schlingemann and R. F. Werner, The information-disturbance tradeoff and the continuity of Stinespring’s representation, arXiv:quant-ph/0605009."
+    },
+    {
+      "page": 18,
+      "text": "A. Winter, Tight uniform continuity bounds for quantum entropies. Conditional entropy, relative entropy distance and energy constraints, arXiv:1507.07775."
     }
   ]
 }

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "faster-online-training-can-accompany-slower-adaptation",
+    "title": "Faster online training can accompany slower adaptation",
+    "statement": "The permuted-task experiment measures online accuracy on the parent trajectory and later adaptation on independent copies. It separates acquisition on a new task from the cost to the prior one, including a case where clearing the hidden second moment severely lowers both scores.",
+    "page": 4,
+    "source": "§3, Continuation probes"
+  },
+  {
+    "id": "an-exact-coordinate-change-for-adamw",
+    "title": "An exact coordinate change for AdamW",
+    "statement": "For positive function-preserving rescalings of the ReLU network, transforming both raw moments, step sizes, stabilizers and decay coefficients transports the optimizer trajectory. Global clipping requires evaluating its factor in the original gradient norm.",
+    "page": 5,
+    "source": "§4.1, Proposition 4.1"
+  },
+  {
+    "id": "exchanging-scales-reverses-a-measured-plasticity-gap",
+    "title": "Exchanging scales reverses a measured plasticity gap",
+    "statement": "After 64 tasks the fresh-optimizer difference at 16 updates changes from −15.29 to +5.02 percentage points when exchanging hidden matrix scales while preserving initial predictions. Seven of eight paired seeds reverse. A disadvantage persists at either common scale.",
+    "page": 6,
+    "source": "§4.2, Figure 2"
+  },
+  {
+    "id": "separating-history-from-parameter-scale",
+    "title": "Separating history from parameter scale",
+    "statement": "A symmetric decomposition of the crossed experiment assigns −10.16 points to scale and −5.13 to history at 16 updates. The two contributions shrink to −3.42 and −1.23 at 128 updates.",
+    "page": 7,
+    "source": "§4.3"
+  },
+  {
+    "id": "equal-calibration-budgets-change-the-comparison",
+    "title": "Equal calibration budgets change the comparison",
+    "statement": "On new seeds the 16-update acquisition gap falls from 17.95 to 1.10 percentage points when each history selects a rule with equal weight on new and prior accuracy. Increasing the prior-task weight changes the chosen tradeoff.",
+    "page": 9,
+    "source": "§6, Equal opportunities to recalibrate"
+  },
+  {
+    "id": "recent-replay-shifts-the-retention-cost",
+    "title": "Recent replay shifts the retention cost",
+    "statement": "With a fixed replay allowance, preferentially replaying recent examples changes the loss on the immediately preceding task. Reporting scores by lag exposes costs that remain on older tasks.",
+    "page": 10,
+    "source": "§7.2"
+  },
+  {
+    "id": "exactly-which-adamw-moments-can-coexist",
+    "title": "Exactly which AdamW moments can coexist?",
+    "statement": "For fixed age and raw first moment m, a weighted projection gives the least attainable second moment m²/Cₜ. Equality is compulsory after one update. From the second update on every larger value is attainable by some coordinatewise gradient history.",
+    "page": 11,
+    "source": "§8.1"
+  },
+  {
+    "id": "a-clock-change-can-be-absorbed-into-the-update-rule",
+    "title": "A clock change can be absorbed into the update rule",
+    "statement": "With the same raw moments, jointly adjusting the learning rate, epsilon and weight decay reproduces another bias-correction clock. This distinguishes a counter reset from erasing gradient information.",
+    "page": 12,
+    "source": "§8.3"
+  },
+  {
+    "id": "small-gradients-determine-the-cost-of-retaining-momentum",
+    "title": "Small gradients determine the cost of retaining momentum",
+    "statement": "A weighted small-gradient mass with exponent α gives power growth below two, logarithmic growth at two and a finite inverse-square moment above two as epsilon vanishes. The criterion allows dependence between old momentum and new gradients.",
+    "page": 13,
+    "source": "§8.5"
+  },
+  {
+    "id": "a-restart-effect-changes-with-checkpoint-age",
+    "title": "A restart effect changes with checkpoint age",
+    "statement": "On both text corpora, the early same-domain effect of clearing the second moment reverses by age 1,024 in DistilGPT2. A comparison at one training age cannot determine the sign at later checkpoints.",
+    "page": 14,
+    "source": "§9.1, DistilGPT2"
+  },
+  {
+    "id": "an-early-advantage-reverses-on-both-domain-switches",
+    "title": "An early advantage reverses on both domain switches",
+    "statement": "At age 1,024 the transient step-size intervention lowers target loss relative to continuation at one and eight updates in both Wiki–IMDb directions. It raises target loss at 32 and 128 updates, with additional source loss at the final horizon.",
+    "page": 17,
+    "source": "§9.7, Qwen2.5-0.5B-Instruct"
+  },
+  {
+    "id": "a-ceiling-on-agreement-across-evaluations",
+    "title": "A ceiling on agreement across evaluations",
+    "statement": "A subset recurrence computes the greatest number of pairwise preferences that any one ranking can satisfy, with a declared indifference band. The held-out comparisons distinguish disagreement below the winner from a change in the best decision.",
+    "page": 18,
+    "source": "§10.2"
+  }
+]
