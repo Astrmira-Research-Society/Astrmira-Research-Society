@@ -41,7 +41,7 @@ const anchors=book && original?.toc.map((entry,i)=>{
 });
 if(outline?.length)throw new Error('Incomplete PDF contents for '+p.id);
 const volume=book && anchors && {
-  edition, last:book[edition],
+  edition, last:book[edition], revision: p.versions.length > 1 ? p.doi : undefined,
   alternate:book.expanded ? {other,href:editionPath(p,other),last:book[other]} : undefined,
   anchors, questions:book.questions.map(q=>({key:q.key,page:q[edition],at:q.at})),
   chapters:chaptersOf(book,edition).map(c=>({key:c.key,page:c.page,last:c.last,citation:chapterCitation(p,c,edition)})),
@@ -125,6 +125,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
         {book && <>
           {book.expanded && <a class="switch-edition mobile-switch" href={editionPath(p,other)}>⇄ <span></span></a>}
           <a class="book-index" href={'/en/research/'+p.id+'/#contents'}><Icon name="list"/><span data-ui="contents"></span></a>
+          {p.resources.length > 0 && <a class="book-materials" href={'/en/research/'+p.id+'/#materials'}><Icon name="download"/><span data-ui="resources">Materials</span></a>}
           <button id="cite-chapter" hidden><Icon name="copy"/><span></span></button>
         </>}
         <button id="copy-position"><Icon name="link"/><span data-ui="positionLink"></span></button>
@@ -173,6 +174,8 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
               {book?.expanded && <a href={editionPath(p,other)}>{expanded?'Main edition':'Expanded edition'}</a>}
               <a href={p.sourceUrl}>{p.doi}</a>
             </div>
+            {expanded && p.resources.length > 0 &&
+              <p class="text-notice">Attachments are available separately in <a class="book-materials" href={'/en/research/'+p.id+'/#materials'}>Materials</a>, alongside the original expanded PDF.</p>}
             <h2 id="abstract">Abstract</h2>
             <p id="summary">{p.abstract}</p>
           </div>

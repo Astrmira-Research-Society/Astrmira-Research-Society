@@ -16,6 +16,7 @@ export function citations(p: Paper) {
   const authors = p.authors.map((a) => a.family + ', ' + a.given);
   const address = 'https://doi.org/' + p.doi;
   const book = p.type === 'book';
+  const volume = book || p.form === 'monograph';
   const note = p.venue || 'Preprint';
   const version = p.versions.find(v => v.doi === p.doi)?.version;
   const bibtex =
@@ -32,14 +33,14 @@ export function citations(p: Paper) {
     year +
     '},\n  publisher = {' +
     p.source +
-    '},\n  note = {' + note + (book && version ? ', v'+version : '') + '},\n  doi = {' +
+    '},\n  note = {' + note + (volume && version ? ', v'+version : '') + '},\n  doi = {' +
     p.doi +
     '},\n  url = {' +
     address +
     '}\n}';
   const ris = [
     book ? 'TY  - BOOK' : 'TY  - UNPB',
-    ...(book ? ['N1  - '+note, 'SP  - 1', 'EP  - '+p.pages, ...(version ? ['ET  - '+version] : [])] : []),
+    ...(volume ? ['N1  - '+note, 'SP  - 1', 'EP  - '+p.pages, ...(version ? ['ET  - '+version] : [])] : []),
     'TI  - ' + p.original,
     ...authors.map((a) => 'AU  - ' + a),
     'PY  - ' + year,
@@ -51,7 +52,7 @@ export function citations(p: Paper) {
   ].join('\r\n');
   const csl = {
     type: book ? 'book' : 'article',
-    ...(book ? {version, 'number-of-pages': p.pages} : {}),
+    ...(volume ? {version, 'number-of-pages': p.pages} : {}),
     id: p.doi,
     title: p.original,
     author: p.authors.map(({ family, given }) => ({ family, given })),
@@ -68,7 +69,7 @@ export function citations(p: Paper) {
     year +
     '). ' +
     p.original.replace(/[.]$/, '') +
-    ' [' + note + (book && version ? ', v'+version : '') + ']. ' +
+    ' [' + note + (volume && version ? ', v'+version : '') + ']. ' +
     p.source +
     '. ' +
     address;

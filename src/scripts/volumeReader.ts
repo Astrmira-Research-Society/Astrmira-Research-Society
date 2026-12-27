@@ -1,11 +1,13 @@
 import type { Edition } from '../data/monographs';
 import type { Language } from '../data/site';
 import labels from '../i18n/library.json';
+import { chapterPosition } from './chapterProgress';
 
 type Point = { page: number; at: number; key: string };
 type VolumeData = {
   edition: Edition;
   last: number;
+  revision?: string;
   alternate?: { other: Edition; href: string; last: number };
   anchors: (Point & { other?: number })[];
   questions: Point[];
@@ -26,6 +28,7 @@ export function volumeReader(
   const links = document.querySelectorAll<HTMLAnchorElement>('.switch-edition');
   const index = document.querySelector<HTMLAnchorElement>('.book-index')!;
   index.href = base + (data.edition === 'expanded' ? '?edition=expanded' : '') + '#contents';
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('.book-materials')) link.href = base + '#materials';
   const results = document.querySelector<HTMLAnchorElement>('.main-results');
   if (results) results.href = '/papers/' + work + '/?lang=' + lang + '#contributions';
   const cite = document.querySelector<HTMLButtonElement>('#cite-chapter')!;
@@ -82,6 +85,14 @@ export function volumeReader(
     a.addEventListener('pointerdown', update);
     a.addEventListener('click', update);
   }
+  function resumeChapter() {
+    try {
+      const progress = JSON.parse(localStorage.getItem(key) || '{}');
+      const chapter = data.chapters.find(c => c.key === progress.last);
+      if (chapter && progress[chapter.key])
+        return chapterPosition(progress[chapter.key], data.revision, chapter.page, chapter.last);
+    } catch {}
+  }
   function save() {
     const { page, y } = point(),
       c = chapterAt(page);
@@ -92,10 +103,10 @@ export function volumeReader(
         100,
         Math.max(1, Math.round((100 * (page + y - c.page)) / (c.last - c.page + 1))),
       );
-      progress[c.key] = { page, percent, at: Number(y.toFixed(5)) };
+      progress[c.key] = { page, percent, revision: data.revision, at: Number(y.toFixed(5)) };
       progress.last = c.key;
       localStorage.setItem(key, JSON.stringify(progress));
     } catch {}
   }
-  return { data, landmarks, save, chapterLabel };
+  return { data, landmarks, save, chapterLabel, resumeChapter };
 }

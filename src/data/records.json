@@ -1,5 +1,147 @@
 [
   {
+    "id": "25242533",
+    "topic": "geometry",
+    "date": "2026-12-27",
+    "original": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "member": "xu-cao",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Wenrui Zhao",
+        "family": "Zhao",
+        "given": "Wenrui",
+        "member": "wenrui-zhao",
+        "affiliation": "Shandong University"
+      }
+    ],
+    "doi": "10.5281/zenodo.25692010",
+    "family": "10.5281/zenodo.25147505",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25692010",
+    "license": "cc-by-4.0",
+    "abstract": "For balls in three dimensions and axis-parallel ellipses in the plane, the worst minimum size of a strong 1/R-net is asymptotic to R ln R, even for unit balls with a common point. On N sites at threshold r, with R=N/r tending to infinity, it is asymptotic to N(1 − exp(−ln R/r)). For halfspaces in fixed dimension d ≥ 4 the leading term is (⌊d/2⌋ − 1) R ln R. Weak nets for planar axis-parallel rectangles have linear size.\n\nFor ellipse axis ratios in any fixed interval of positive length bounded away from zero and infinity, the primal strong, dual strong and weak orders are R α(R), R ln(2+α(R)) and R, where α is the inverse Ackermann function. Our construction gives Θ(n α(n)) runs on an envelope of n full cubic polynomials with logarithmic-bit integer coefficients.\n\nOne sequence in four dimensions attains the optimal order at every threshold for unit balls. We solve Problems 7, 8 and 9 in Chapter 47 of the Handbook of Discrete and Computational Geometry. For n simplices of codimension one in fixed dimension d ≥ 3 with m intersecting d-tuples, we prove the existence of 1/r-cuttings of size O_d(r^(d−1) + m(r/n)^d). For fixed d ≥ 2, the optimal worst-case sample size for estimating all ball frequencies to additive error η is Θ_d(η^(−2d/(d+1)) (ln(1/η))^(d/(d+1))). For relative approximation we disprove the proposed bound under the handbook definition of shallow-cell complexity and prove it under a direct count of shallow traces.\n\nFor planar convex sets (Problem 2) the weak-net bounds are Ω(R (log R)^(4−o(1))) and O(R^(3/2)/√(ln R)). We characterize each candidate power above one by the total halfplane depth of a family of concave chains. The optimal order remains open. Near the critical net bound, one query distribution gives sharp mean square errors across sampling budgets. We characterize which class proportions allow equality and derive inverse tests for covers with shared edges.\n\nInscribed simplicial four-polytopes can require a fraction 1 − o(1) of their vertices to meet all facets. In fixed dimensions d ≥ 6 this holds even without simplex facets. The undirected strict navigation budget is strongly NP-complete on planar integer sites even with all distances distinct. In growing dimension we determine the leading integrality gaps for single-source, directed and undirected navigation.",
+    "keywords": [
+      "computational geometry",
+      "strong epsilon-nets",
+      "three-dimensional balls",
+      "axis-parallel ellipses",
+      "geometric transversals",
+      "polytope facets",
+      "navigable graphs",
+      "integrality gaps",
+      "sum of squares",
+      "weak epsilon-nets",
+      "Lean 4",
+      "strong NP-completeness",
+      "quadratic residuals",
+      "numerical rank",
+      "Davenport–Schinzel sequences",
+      "Delaunay tetrahedra",
+      "sign rank",
+      "discrete geometry",
+      "power margin",
+      "convex polytopes",
+      "shallow-cell complexity",
+      "ball discrepancy",
+      "absolute and relative approximations",
+      "triangle cuttings",
+      "inverse theorems",
+      "convex sets",
+      "simplex cuttings"
+    ],
+    "versions": [
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25692010",
+        "date": "2026-12-27",
+        "version": "5",
+        "url": "https://zenodo.org/records/25692010"
+      },
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25499008",
+        "date": "2026-12-22",
+        "version": "4",
+        "url": "https://zenodo.org/records/25499008"
+      },
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25242533",
+        "date": "2026-12-15",
+        "version": "3",
+        "url": "https://zenodo.org/records/25242533"
+      },
+      {
+        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
+        "doi": "10.5281/zenodo.25160343",
+        "date": "2026-12-14",
+        "version": "2",
+        "url": "https://zenodo.org/records/25160343"
+      },
+      {
+        "title": "Geometric Algorithms and Complexity: Strong Epsilon-Nets, Navigable Graphs, and Formal Proofs",
+        "doi": "10.5281/zenodo.25147506",
+        "date": "2026-12-13",
+        "version": "1",
+        "url": "https://zenodo.org/records/25147506"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "Geometric-Transversals-v5-index.tsv",
+        "url": "https://astrmira.org/papers/25242533/Geometric-Transversals-v5-index.tsv"
+      },
+      {
+        "name": "Geometric-Transversals-v5-expanded.pdf",
+        "url": "https://zenodo.org/records/25692010/files/Geometric-Transversals-v5-expanded.pdf"
+      },
+      {
+        "name": "Geometric-Transversals-v5-source.zip",
+        "url": "https://zenodo.org/records/25692010/files/Geometric-Transversals-v5-source.zip"
+      },
+      {
+        "name": "B-Computations.zip",
+        "url": "https://astrmira.org/papers/25242533/expanded/B-Computations.zip"
+      },
+      {
+        "name": "C-Lean.zip",
+        "url": "https://astrmira.org/papers/25242533/expanded/C-Lean.zip"
+      },
+      {
+        "name": "D-Research.zip",
+        "url": "https://astrmira.org/papers/25242533/expanded/D-Research.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "references",
+        "id": "https://github.com/Astrmira/strong-epsilon-nets-3d-balls"
+      },
+      {
+        "kind": "references",
+        "id": "https://github.com/Astrmira/geometric-algorithms-and-complexity"
+      }
+    ],
+    "pages": 582,
+    "html": false,
+    "form": "monograph"
+  },
+  {
     "id": "25689571",
     "topic": "learning",
     "date": "2026-12-27",
@@ -8894,100 +9036,6 @@
     "pages": 24,
     "html": false,
     "form": "study"
-  },
-  {
-    "id": "25242533",
-    "topic": "geometry",
-    "date": "2026-12-15",
-    "original": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "member": "xu-cao",
-        "orcid": "0009-0003-3054-2054",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenrui Zhao",
-        "family": "Zhao",
-        "given": "Wenrui",
-        "member": "wenrui-zhao",
-        "affiliation": "Shandong University"
-      }
-    ],
-    "doi": "10.5281/zenodo.25242533",
-    "family": "10.5281/zenodo.25147505",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25242533",
-    "license": "cc-by-4.0",
-    "abstract": "How many sample points suffice to meet every range containing an ε fraction of a finite sample? Write R = 1/ε. For three-dimensional balls and planar axis-parallel ellipses the worst minimum size is asymptotic to R ln R. Unit balls with a common point already attain this bound. Sites on m concentric spheres give sharp order R min{m, 1 + ln R}. For separated tests on the spherical lift we determine sharp residual thresholds for two through thirteen moving orthonormal quadratic equations. For ellipses we determine the joint dependence of primal and dual strong nets on the number and span of the axis ratios and on the number of axis-parallel lines carrying the centers. On any fixed ratio interval with distinct positive finite endpoints, the primal, dual and weak orders are R α(R), R ln(2 + α(R)) and R, respectively. Here α is the inverse Ackermann function. The construction uses integer cubics with O(log n)-bit coefficients and Θ(n α(n)) envelope changes. At threshold r on N sites, the worst strong net size for three-dimensional balls is asymptotic to N(1 − exp(−ln(N/r)/r)) as N/r tends to infinity. We then ask how many samples are needed to attain a constant fraction of the optimum at every threshold. One rational sequence suffices for four-dimensional unit balls. For covering deep points by input rectangles, the sharp number of families is of order ln N. We construct inscribed simplicial four-polytopes whose facet transversals contain a fraction 1 − o(1) of the vertices. In dimensions at least six we attain the same limit without simplex facets. On integer sites in the plane, the undirected edge budget for strict navigation is strongly NP-complete. We determine the leading navigation cover gap in growing dimension and distinguish sum-of-squares optimization from budget refutation. This third version contains a 291-page main edition and a 440-page expanded edition. The expanded edition develops the longer arguments within the same 19 chapters and four appendices. Chapter 11 gives sharp residual thresholds for moving quadratic equations and treats numerical rank, paired projections and mean residuals. Theorem 19.5 proves strong NP-completeness for the undirected edge budget on integer sites in the Euclidean plane. It permits distance ties and requires strict progress at each step. The reduction gives exact integer and fractional optima. The two PDFs are available separately. The materials archive (tar.xz) includes TeX sources, Lean 4 proof projects, finite certificates, verification programs and a bilingual guide to 86 statements. Open index.html after extraction. The guide distinguishes proved results, bounds, individual examples and conditional statements, and specifies the scope of formal verification.",
-    "keywords": [
-      "computational geometry",
-      "strong epsilon-nets",
-      "three-dimensional balls",
-      "axis-parallel ellipses",
-      "geometric transversals",
-      "polytope facets",
-      "navigable graphs",
-      "integrality gaps",
-      "sum of squares",
-      "weak epsilon-nets",
-      "Lean 4",
-      "strong NP-completeness",
-      "quadratic residuals",
-      "numerical rank",
-      "Davenport–Schinzel sequences",
-      "Delaunay tetrahedra",
-      "sign rank",
-      "discrete geometry",
-      "power margin",
-      "convex polytopes"
-    ],
-    "versions": [
-      {
-        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
-        "doi": "10.5281/zenodo.25242533",
-        "date": "2026-12-15",
-        "version": "3",
-        "url": "https://zenodo.org/records/25242533"
-      },
-      {
-        "title": "Geometric Transversals across Scales: Strong ε-Nets, Polytope Facets, and Navigable Graphs",
-        "doi": "10.5281/zenodo.25160343",
-        "date": "2026-12-14",
-        "version": "2",
-        "url": "https://zenodo.org/records/25160343"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "Geometric-Transversals-v3-Expanded.pdf",
-        "url": "https://zenodo.org/records/25242533/files/Geometric-Transversals-v3-Expanded.pdf"
-      },
-      {
-        "name": "Geometric-Transversals-v3-Materials.tar.xz",
-        "url": "https://zenodo.org/records/25242533/files/Geometric-Transversals-v3-Materials.tar.xz"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "references",
-        "id": "https://github.com/Astrmira/strong-epsilon-nets-3d-balls"
-      }
-    ],
-    "pages": 291,
-    "html": false,
-    "form": "monograph"
   },
   {
     "id": "25203347",

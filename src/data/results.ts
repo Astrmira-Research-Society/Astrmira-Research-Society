@@ -8,6 +8,9 @@ interface Result {
   statement: string;
   page: number;
   source?: string;
+  indexId?: string;
+  expandedPage?: number;
+  expandedSource?: string;
   group?: string;
 }
 
@@ -20,6 +23,7 @@ export const resultsOf = (p: Paper) => files['../../content/' + p.id + '/results
 export function resultIndex(p: Paper) {
   const entries = resultsOf(p);
   const base = origin + workPath(p);
+  const expanded = volumeOf(p)?.expanded;
   const pdf = p.pages ? base + 'paper.pdf' : p.versions
     .find(v => v.doi === p.doi && v.url.startsWith('https://arxiv.org/abs/'))
     ?.url.replace('/abs/', '/pdf/');
@@ -30,6 +34,10 @@ export function resultIndex(p: Paper) {
         !Number.isInteger(r.page) || r.page < 1 || (p.pages && r.page > p.pages) || !pdf) {
       throw new Error('Invalid result or source in ' + p.id + ' / ' + r.id);
     }
+    if (r.expandedPage !== undefined && (!expanded || !Number.isInteger(r.expandedPage) ||
+        r.expandedPage < 1 || r.expandedPage > expanded)) {
+      throw new Error('Invalid expanded page in ' + p.id + ' / ' + r.id);
+    }
     ids.add(r.id);
     if (r.group) group = r.group;
     return {
@@ -37,6 +45,7 @@ export function resultIndex(p: Paper) {
       kind: 'editorial',
       url: base + '#result-' + r.id,
       evidence: pdf + '#page=' + r.page,
+      expandedEvidence: r.expandedPage ? base + 'expanded/paper.pdf#page=' + r.expandedPage : undefined,
     };
   });
 }
@@ -51,9 +60,12 @@ export function resultMarkdown(p: Paper) {
   for (const r of rows) {
     if (r.group && r.group !== group) lines.push('### ' + r.group);
     group = r.group;
-    const label = [r.source, 'PDF p. ' + r.page].filter(Boolean).join(' · ');
+    const label = [r.indexId, r.source, (r.expandedPage ? 'Main PDF p. ' : 'PDF p. ') + r.page].filter(Boolean).join(' · ');
+    const expanded = r.expandedEvidence
+      ? ' · [' + (r.expandedSource ? r.expandedSource + ' · ' : '') + 'Expanded PDF p. ' + r.expandedPage + '](' + r.expandedEvidence + ')'
+      : '';
     lines.push((group ? '#### ' : '### ') + '[' + r.title + '](' + r.url + ')',
-      r.statement + ' [' + label + '](' + r.evidence + ')');
+      r.statement + ' [' + label + '](' + r.evidence + ')' + expanded);
   }
   return lines.join('\n\n');
 }

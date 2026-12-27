@@ -381,7 +381,7 @@ function tick() {
   }
 }
 function savePosition() {
-  store(currentKey, position());
+  store(currentKey, { ...position(), revision: volume?.data.revision });
   volume?.save();
 }
 primary.addEventListener(
@@ -671,6 +671,8 @@ el('#show-results')?.addEventListener('click', () => {
 contributions?.addEventListener('click', (event) => {
   const link = (event.target as Element).closest<HTMLAnchorElement>('a');
   if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !ready) return;
+  // Only the current edition's PDF can be opened in this reading pane.
+  if (link.classList.contains('expanded-evidence')) return;
   event.preventDefault();
   event.stopPropagation();
   const source = link.closest<HTMLElement>('[data-evidence]');
@@ -1209,7 +1211,10 @@ async function init() {
   if (!res.ok) throw new Error('Missing page metadata');
   info = await res.json();
   const id = decodeURIComponent(location.hash.slice(1));
-  const last = !embedded && !id && !params.has('format') ? load<Place | null>(currentKey, null) : null;
+  const last = !embedded && !id && !params.has('format')
+    ? load<Place & { revision?: string } | null>(currentKey, null) : null;
+  const revised = volume && last && last.revision !== volume.data.revision;
+  const chapter = revised ? volume?.resumeChapter() : undefined;
   if (volume && params.has('q')) find.value = params.get('q')!;
   await mode(
     id
@@ -1219,7 +1224,10 @@ async function init() {
   await document.fonts.ready;
   const offset = Number(params.get('at'));
   if (id && byId(id)) go(id, false, volume && offset > 0 && offset <= 1 ? offset : 0);
-  else if (last && byId(last.id)) {
+  else if (chapter) {
+    go((pdf ? 'page-' : 'text-') + chapter.page, false, chapter.at);
+    notify(u.resume);
+  } else if (!revised && last && byId(last.id)) {
     restorePosition(last);
     if (primary.scrollTop > 120) notify(u.resume);
   }

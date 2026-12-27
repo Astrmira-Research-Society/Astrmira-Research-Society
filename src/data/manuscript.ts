@@ -59,6 +59,9 @@ export function markdown(p: Paper, withIndex = false, edition: Edition = 'main',
     ...(current ? [(volume?.expanded ? (edition==='expanded'?'Expanded':'Main')+' edition · ' : '')+current.pageCount+' PDF pages · [Contents]('+row.contents+')'] : []),
     `[${p.source}](${p.sourceUrl})` +
       (p.license === 'cc-by-4.0' ? ' · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)' : ''),
+    ...(volume?.expanded && !selected && p.resources.length
+      ? ['## Materials', ...p.resources.map(f => '- [' + f.name + '](' + f.url + ')')]
+      : []),
     ...(selected ? ['## '+selected.title,chapterCitation(p,selected,edition)] : ['## Abstract',p.abstract]),
   ];
   if (withIndex) {

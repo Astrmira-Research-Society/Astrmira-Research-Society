@@ -4,3 +4,6 @@
 *.webp binary
 *.woff2 binary
 *.pdf binary
+# Keep the byte sequence of deposited research files.
+public/papers/**/*.tsv -text -diff
+public/papers/**/*.zip binary

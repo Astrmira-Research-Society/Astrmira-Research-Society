@@ -5,6 +5,7 @@ import { volumeOf } from '../data/monographs';
 import type { Paper } from '../data/research';
 import type { Language } from '../data/site';
 import ui from '../i18n/reader.json';
+import library from '../i18n/library.json';
 
 interface Props { paper: Paper; lang?: Language; reader?: boolean }
 const { paper, lang = 'en', reader = false } = Astro.props;
@@ -41,9 +42,14 @@ const exponent = (s: string) => s.startsWith('^(') ? s.slice(2, -1) : s.slice(1)
                 <h3><a class="permalink" href={reader || !paper.pages ? '#result-' + r.id : r.url}>{r.title}<Icon name="link"/></a></h3>
                 <p>{r.statement.split(powers).map((part, i) => i % 2 ? <sup>{exponent(part)}</sup> : part)}</p>
                 <a class="evidence" href={r.evidence}>
+                  {r.indexId && <span>{r.indexId}</span>}
                   {r.source && <span>{r.source}</span>}
-                  <span>PDF p. {r.page}</span><Icon name="diagonal"/>
+                  <span>{r.expandedPage ? library[lang].main + ' · ' : ''}PDF p. {r.page}</span><Icon name="diagonal"/>
                 </a>
+                {r.expandedEvidence && <a class="evidence expanded-evidence" href={r.expandedEvidence}>
+                  {r.expandedSource && <span>{r.expandedSource}</span>}
+                  <span>{library[lang].expanded} · PDF p. {r.expandedPage}</span><Icon name="diagonal"/>
+                </a>}
               </div>
             </div>
           </li>
@@ -95,13 +101,14 @@ const exponent = (s: string) => s.startsWith('^(') ? s.slice(2, -1) : s.slice(1)
     display: inline-flex; align-items: center; gap: .55em; font: 480 13px/1.5 var(--sans);
     min-height: 32px; color: var(--blue); font-variant-numeric: tabular-nums;
   }
+  .evidence:has(+ .expanded-evidence) { margin-inline-end: 1.25em; }
   .evidence span + span::before { content: '·'; margin-inline-end: .55em; }
   .evidence :global(svg) { width: 14px; height: 14px; flex: none; }
   .contributions .finding .permalink:is(:hover,:focus-visible), li:target .finding h3 { color: var(--blue); }
   li:target .ordinal, .permalink:is(:hover,:focus-visible) :global(svg) { opacity: 1; }
   .contributions .evidence:hover, .contributions nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
   @container (max-width: 480px) {
-    .finding { grid-template-columns: 1.85em minmax(0,1fr); }
+    .finding { grid-template-columns: 2.15em minmax(0,1fr); }
     .ordinal { font-size: .89em; }
     .contributions .finding h3 { font-size: 1.07em; }
     .contributions .finding p { font-size: .95em; }

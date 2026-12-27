@@ -69,6 +69,7 @@ const book=volumeOf(p), l=library[lang];
           {book && <a href="#contents">{u.contents}</a>}
           {!book && p.pages>0&&<Link type="out" href={base+'paper.pdf'}>PDF</Link>}
           {resultsOf(p).length > 0 && <a href="#contributions">{u.results}</a>}
+          {book && p.resources.length>0 && <a href="#materials">{u.resources}</a>}
           <a href="#cite">{u.cite}</a>
           {p.id==='25203424'&&<a href={base+'?lang='+lang+'#a-population-identity-and-its-statistical-obstacle'}>§ 1.2 · <span lang="en">Time reversal</span></a>}
           <a href={doiLink(p)} dir="ltr" class="doi">{p.doi}</a>
@@ -97,7 +98,7 @@ const book=volumeOf(p), l=library[lang];
           {p.also.map(v=><a href={'https://doi.org/'+v}>Preprints.org · {v}</a>)}
           {p.license==='cc-by-4.0'&&<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>}
         </details>
-        {p.resources.length>0&&<details class="files"><summary>{u.resources}</summary>{p.resources.map(f=><a dir="ltr" href={f.url}>{f.name}</a>)}</details>}
+        {p.resources.length>0&&<details class="files" id="materials" open={!!book}><summary>{u.resources}</summary>{p.resources.map(f=><a dir="ltr" href={f.url}>{f.name}</a>)}</details>}
         {p.relations.length>0&&<details class="files"><summary>{u.related}</summary>{p.relations.map(r=><a dir="ltr" href={r.id.startsWith('10.')?'https://doi.org/'+r.id:r.id}>{r.kind} · {r.id}</a>)}</details>}
         {p.pages>0&&<details class="files refs" id="references"><summary>{u.references} · {references(p).length}</summary>
           <ol dir="ltr" lang="en">{references(p).map(r=><li><a href={base+'?lang='+lang+'&format=pdf#page-'+r.page}>{r.text}</a></li>)}</ol>

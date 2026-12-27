@@ -1215,308 +1215,628 @@
   ],
   "25242533": [
     {
-      "page": 289,
+      "page": 577,
       "text": "A. J. Wilkie, O-minimal structures, Astérisque 326, 2009, Theorem 5.2."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Conway, L. Dhulipala, M. Farach-Colton, R. Johnson, B. Landrum, C. Musco, Y. Shechter, T. Suel, and R. Wen. Efficiently constructing sparse navigable graphs. Proc. SODA 2026, https://arxiv.org/abs/2507.13296."
     },
     {
-      "page": 289,
+      "page": 577,
+      "text": "I. Kostitsyna, M. Löffler, V. Polishchuk and F. Staals. On the complexity of minimum-link path problems. In Proc. SoCG 2016, LIPIcs 51, article 49, 2016."
+    },
+    {
+      "page": 577,
+      "text": "E. Petrank. The hardness of approximation: Gap location. Comput. Complexity 4(2) (1994), 133–157."
+    },
+    {
+      "page": 577,
       "text": "A. Kupavskii, N. H. Mustafa, and J. Pach. New lower bounds for ε-nets. In Proc. 32nd International Symposium on Computational Geometry (SoCG 2016), LIPIcs vol. 51, pp. 54:1–54:16, 2016."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Kurpisz, A. Potechin and E. S. Wirth. SoS certification for symmetric quadratic functions and its connection to constrained Boolean hypercube optimization. arXiv:2107.04100."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Kurpisz. Sum-of-squares bounds via Boolean function analysis. ICALP 2019, article 79."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Wiernik and M. Sharir. Planar realizations of nonlinear Davenport–Schinzel sequences by segments. Discrete Comput. Geom. 3 (1988), 15–47. doi:10.1007/BF02187894."
     },
     {
-      "page": 289,
+      "page": 577,
+      "text": "B. Aronov, M. de Berg, E. Ezra and M. Sharir. Improved bounds for the union of locally fat objects in the plane. SIAM J. Comput. 43(2) (2014), 543–572."
+    },
+    {
+      "page": 577,
       "text": "B. Aronov, E. Ezra, and M. Sharir. Small-size ε-nets for axis-parallel rectangles and boxes. SIAM J. Comput. 39(7) (2010), 3248–3282."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "B. Ghazi and E. Lee. LP/SDP hierarchy lower bounds for decoding random LDPC codes. Proc. SODA 2015 / IEEE Trans. Inf. Theory 64 (2018), 1110–1128."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "B. N. Clark, C. J. Colbourn and D. S. Johnson. Unit disk graphs. Discrete Mathematics 86 (1990), 165–177."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "D. H. J. Polymath. A new proof of the density Hales–Jewett theorem. Annals of Mathematics 175 (2012), 1283–1327. arXiv:0910.3926."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "D. Haussler and E. Welzl. ε-nets and simplex range queries. Discrete Comput. Geom. 2(2) (1987), 127–151."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Andrzejak, B. Aronov, S. Har-Peled, R. Seidel, and E. Welzl. Results on k-sets and j-facets via continuous motion. Proc. 14th Annual Symposium on Computational Geometry, 1998, 192–199."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "N. Robertson, D. Sanders, P. Seymour, and R. Thomas. The four-colour theorem. J. Combin. Theory Ser. B 70 (1997), 2–44."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "G. Gonthier et al. A formal proof of the Four Color Theorem. Coq/Rocq development, Microsoft Research and Inria."
     },
     {
-      "page": 289,
-      "text": "Four Color Theorem in Lean 4 contributors. Four Color Theorem in Lean 4. Lean port of [14] directed by R. D. Barish, revision 20fa34599f51 (2026)."
+      "page": 577,
+      "text": "Four Color Theorem in Lean 4 contributors. Four Color Theorem in Lean 4. Lean port of [17] directed by R. D. Barish, revision 20fa34599f51 (2026)."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "E. Katz. Anisotropy, the Parseval–Rayleigh identity, and the g-theorem for simplicial spheres. Preprint, arXiv:2508.15041 (2025, revised 2026)."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "E. Welzl, Entering and leaving j-facets, Discrete Comput. Geom. 25, 2001."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "E. Pyrga and S. Ray. New existence proofs for ε-nets. In Proc. 24th Annual Symposium on Computational Geometry (SoCG 2008), pp. 199–207, 2008."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "F. C. Machado and F. M. de Oliveira Filho. Improving the semidefinite programming bound for the kissing number by exploiting polynomial symmetry. Experimental Mathematics 27 (2018), 362–369."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "A. Rainer. Ultradifferentiable extension theorems. A survey. arXiv:2107.01061, Theorem 3.6 and Remark 3.8."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "S. Pettie. Sharp bounds on Davenport–Schinzel sequences of every order. arXiv:1204.1086, Theorem 1.2."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "G. Nivasch. Improved bounds and new techniques for Davenport–Schinzel sequences and their generalizations. J. ACM 57 (2010), article 17. arXiv:0807.0484."
     },
     {
-      "page": 289,
+      "page": 577,
       "text": "G. Schoenebeck. Linear level Lasserre lower bounds for certain k-CSPs. Proc. FOCS 2008, pp. 593–602."
     },
     {
-      "page": 289,
+      "page": 578,
       "text": "H. Cohn and Y. Zhao, Sphere packing bounds via spherical codes, Duke Mathematical Journal, 2014, Eq. (2.6)."
     },
     {
-      "page": 289,
+      "page": 578,
       "text": "H. D. Mittelmann and F. Vallentin. High-accuracy semidefinite programming bounds for kissing numbers. Experimental Mathematics 19 (2010), 175–179."
     },
     {
-      "page": 289,
-      "text": "H. Edelsbrunner, A. Garber, M. Saghafian, and E. Welzl. The deepest pairs of points are not as deep as conjectured. Preprint (Nov 2026), https://arxiv.org/abs/2611.19600. Geometric Transversals across Scales RESEARCH"
+      "page": 578,
+      "text": "H. Edelsbrunner, A. Garber, M. Saghafian, and E. Welzl. The deepest pairs of points are not as deep as conjectured. Preprint (Nov 2026), https://arxiv.org/abs/2611.19600."
     },
     {
-      "page": 290,
-      "text": "H. Wang and J. Xue. Near-optimal algorithms for geometric hitting set and set cover. Proc. SoCG 2024."
+      "page": 578,
+      "text": "H. Wang and J. Xue. Algorithms for Halfplane Coverage and Related Problems. Proc. SoCG 2024, LIPIcs 293, 79:1–79:15. doi:10.4230/LIPIcs.SoCG.2024.79."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "I. Dinur, V. Guruswami, S. Khot, and O. Regev. A new multilayered PCP and the hardness of hypergraph vertex cover. SIAM J. Comput. 34 (2005), 1129–1146."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "I. Hoshen and W. Samotij. Optimal lower bounds for ε-nets for lines in the plane. Preprint (2026), https://arxiv.org/abs/2608.11457."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. Balogh and J. Solymosi. On the number of points in general position in the plane. Discrete Anal. (2018), Paper No. 16, https://doi.org/10.19086/da.4438."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. Komlós, J. Pach, and G. Woeginger. Almost tight bounds for ε-nets. Discrete Comput. Geom. 7(2) (1992), 163–173."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "E. Ezra. Shallow packings in geometry. arXiv:1412.5215, Theorem 1.4 and Corollaries 4.1–4.2."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "S. Har-Peled, H. Kaplan, M. Sharir and S. Smorodinsky. Epsilon-nets for halfspaces revisited. arXiv:1410.3154."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. Matoušek, R. Seidel, and E. Welzl. How to net a lot with little: small ε-nets for disks and halfspaces. In Proc. 6th Annual Symposium on Computational Geometry (SoCG 1990), pp. 16–22, 1990."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. Pach and G. Tardos. Tight lower bounds for the size of ε-nets. J. Amer. Math. Soc. 26(3) (2013), 645–658, https://doi.org/10.1090/S0894-0347-2012-00759-0. Binary construction in Section 2 of the authors’ manuscript."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. Pach and M. Sharir. On the boundary of the union of planar convex sets. Discrete Comput. Geom. 21 (1999), 321–328."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "J. S. Ellenberg and D. Gijswijt. On large subsets of Fn q with no three-term arithmetic progression. Ann. of Math. 185 (2017), 339–343."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "K. Kedem, R. Livne, J. Pach and M. Sharir, On the union of Jordan regions and collision-free translational motion amidst polygonal obstacles, Discrete Comput. Geom. 1 (1986), 59–71."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "K. L. Clarkson and K. Varadarajan. Improved approximation algorithms for geometric set cover. Discrete Comput. Geom. 37 (2007), 43–58."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "L. de Moura and S. Ullrich. The Lean 4 theorem prover and programming language. In Automated Deduction – CADE 28, LNCS vol. 12699, pp. 625–635, 2021, https://doi.org/10.1007/978-3-030-79876-5_37."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "M. Aschenbrenner, A. Dolich, D. Haskell, D. Macpherson and S. Starchenko, Vapnik–Chervonenkis density in some theories without the independence property, I, Theorem 1.1."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "M. G. Dobbins and S. Lee. Polytopes with large transversal ratio. arXiv:2603.16298, 2026."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "B. Mohar. Face covers and the genus problem for apex graphs. Journal of Combinatorial Theory, Series B 82 (2001), 102–117. doi:10.1006/jctb.2000.2026."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "M. Tulsiani. CSP gaps and reductions in the Lasserre hierarchy. Proc. STOC 2009, pp. 303–312."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "N. Alon. A non-linear lower bound for planar epsilon-nets. Discrete Comput. Geom. 47(2) (2012), 235–244."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "N. Bus, S. Garg, N. H. Mustafa, and S. Ray. Tighter estimates for ε-nets for disks. Comput. Geom. 53 (2016), 27–35, https://doi.org/10.1016/j.comgeo.2015.12.002."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "N. H. Mustafa and K. R. Varadarajan. Epsilon-approximations and epsilon-nets. In J. E. Goodman, J. O’Rourke, and C. D. Tóth (eds.), Handbook of Discrete and Computational Geometry, 3rd ed., Ch. 47, pp. 1241–1267, CRC Press, 2017, https://arxiv.org/abs/1702.03676."
     },
     {
-      "page": 290,
+      "page": 578,
       "text": "N. Sauer. On the density of families of sets. J. Combin. Theory Ser. A 13 (1972), 145–147, https://doi.org/10.1016/0097-3165(72)90019-2."
     },
     {
-      "page": 290,
+      "page": 579,
       "text": "O. Aichholzer, J. García, D. Orden and P. Ramos, New results on lower bounds for the number of (at most k)-facets."
     },
     {
-      "page": 290,
+      "page": 579,
       "text": "O. R. Musin, The kissing problem in three dimensions."
     },
     {
-      "page": 290,
+      "page": 579,
       "text": "Rao, Eom and Kim, arXiv:2610.16703, Section 3, in particular Lemma 3.2."
     },
     {
-      "page": 290,
-      "text": "S. Laue, Geometric Set Cover and Hitting Sets for Polytopes in R3, Theorem 1.14. Geometric Transversals across Scales RESEARCH"
+      "page": 579,
+      "text": "S. Laue, Geometric Set Cover and Hitting Sets for Polytopes in R3, Theorem 1.14."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "S. Shelah. A combinatorial problem; stability and order for models and theories in infinitary languages. Pacific J. Math. 41 (1972), 247–261, https://doi.org/10.2140/pjm.1972.41.247."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "S. Zerbib, A linear bound for piercing axis-parallel rectangles, Hexagon 2612.01301v1 (2026)."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "G. Kant. Drawing planar graphs using the canonical ordering. Algorithmica 16 (1996), 4–32. doi:10.1007/BF02086606."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "T. M. Chan, E. Grant, J. Könemann, and M. Sharpe. Weighted capacitated, priority, and geometric set cover via improved quasi-uniform sampling. Proc. SODA 2012, pp. 1576–1585."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "T. S. Tomar. The kissing numbers in dimensions five, six and seven are at most 43, 76 and 132. Preprint, 2026."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "The mathlib Community. The Lean mathematical library. In Proc. 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP 2020), pp. 367–381, https://doi.org/10.1145/3372885.3373824."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "X. Cao, W. Xiao and W. Zhao. Geometric Algorithms and Complexity: Strong Epsilon-Nets, Navigable Graphs, and Formal Proofs. Research archive. Zenodo, 2026. doi:10.5281/zenodo.25147506."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "R. Raman and S. Ray. Planar support for non-piercing regions and applications. ESA 2018, LIPIcs 112, 69:1–69:14. doi:10.4230/LIPIcs.ESA.2018.69."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "M. R. Fellows, D. Hermelin, F. A. Rosamond and S. Vialette. On the parameterized complexity of multiple-interval graph problems. Theoret. Comput. Sci. 410 (2009), 53–61. doi:10.1016/j.tcs.2008.09.065."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "J. Friedman. A proof of Alon’s second eigenvalue conjecture and related problems. Mem. Amer. Math. Soc. 195 (2008), no. 910. arXiv:cs/0405020."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "S. Har-Peled and M. Lee. Weighted geometric set cover problems revisited. Journal of Computational Geometry 3 (2012), 65–85. doi:10.20382/jocg.v3i1a4."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "M. Grötschel, L. Lovász and A. Schrijver. Geometric Algorithms and Combinatorial Optimization. Springer, 1988."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "R. Mennuni. The domination monoid in o-minimal theories. arXiv:2008.01770, Facts 5.4 and 5.8."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "S. Basu, R. Pollack and M.-F. Roy. Algorithms in Real Algebraic Geometry, second edition. Springer, 2006, Chapters 5, 11 and 14. doi:10.1007/3-540-33099-2."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "C. D’Andrea and A. Dickenstein. Explicit formulas for the multivariate resultant. arXiv:math/0007036."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "C. D’Andrea and M. Sombra. A Poisson formula for the sparse resultant. doi:10.1112/plms/pdu069. arXiv:1310.6617."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "M. Chlebík and J. Chlebíková. Inapproximability results for bounded variants of optimization problems. FCT 2003, LNCS 2751, 27–38. doi:10.1007/978-3-540-45077-1_4. See also ECCC TR03-026."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "M. Chlebík and J. Chlebíková. Complexity of approximating bounded variants of optimization problems. Theor. Comput. Sci. 354(3) (2006), 320–338. doi:10.1016/j.tcs.2005.11.029."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "C. Keller and S. Smorodinsky. New sufficient conditions for linear-sized epsilon-nets and (p, 2)-theorems. arXiv:2507.07269, Section 1.2.3."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "R. Baber. Some Results in Extremal Combinatorics. Ph.D. thesis, University College London, 2011, Theorem 2.4.2."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "A. G. Vosper. The critical pairs of subsets of a group of prime order. J. London Math. Soc. 31 (1956), 200–205 and addendum, 280–282."
     },
     {
-      "page": 291,
+      "page": 579,
       "text": "A. Freitas Ramos, D. Barros Hulak and R. J. Guerra Barretto de Queiroz. Vosper’s theorem and the Cauchy–Davenport theorem via the polynomial method. Archive of Formal Proofs, 2026."
     },
     {
-      "page": 291,
+      "page": 580,
       "text": "M. Talagrand. Concentration of measure and isoperimetric inequalities in product spaces. Preprint, 1994, Theorem 4.1.1 and Lemma 4.1.2."
     },
     {
-      "page": 291,
+      "page": 580,
       "text": "H. E. Warren. Lower bounds for approximation by non-linear manifolds. Trans. Amer. Math. Soc. 133 (1968), 167–178. See also L. Rónyai, L. Babai and M. K. Ganapathy, Theorem 2.2."
+    },
+    {
+      "page": 580,
+      "text": "O. E. Raz and A. Wigderson. Subspace arrangements, graph rigidity and derandomization through submodular optimization. Preprint, 2019, Theorem 5.2."
+    },
+    {
+      "page": 580,
+      "text": "S. Tanigawa. Generic rigidity matroids with Dilworth truncations. Preprint, 2012."
+    },
+    {
+      "page": 580,
+      "text": "M. Klazar. Generalized Davenport–Schinzel sequences. Results, problems, and applications. Integers 2 (2002), A11."
+    },
+    {
+      "page": 580,
+      "text": "Y. Caro and Z. Tuza. Improved lower bounds on k-independence. J. Graph Theory 15 (1991), 99–107."
+    },
+    {
+      "page": 580,
+      "text": "R. Krauthgamer and J. R. Lee. Navigating nets. Simple algorithms for proximity search. SODA (2004)."
+    },
+    {
+      "page": 580,
+      "text": "E. Eiben, T. Koana and M. Wahlström. FPT algorithms over linear delta-matroids with applications. ESA, LIPIcs 388 (2026), Article 89."
+    },
+    {
+      "page": 580,
+      "text": "MIT Hardness Group, J. Brunner, E. D. Demaine, F. Frei, T. Gomez, M. Hecher, J. Li and J. Lynch. ETH is dead, long live SH. Preprint, 2026, Section 2."
+    },
+    {
+      "page": 580,
+      "text": "H. J. Ryser. Combinatorial properties of matrices of zeros and ones. Canad. J. Math. 9 (1957), 371–377."
+    },
+    {
+      "page": 580,
+      "text": "J. Banks, C. Moore, J. Neeman and P. Netrapalli. Information-theoretic thresholds for community detection in sparse networks. Proc. COLT, PMLR 49 (2016), 383–416."
+    },
+    {
+      "page": 580,
+      "text": "E. Mossel, J. Neeman and A. Sly. Consistency thresholds for the planted bisection model. arXiv:1407.1591, 2014."
+    },
+    {
+      "page": 580,
+      "text": "Q. Zhang and V. Y. F. Tan. Exact recovery in the general hypergraph stochastic block model. arXiv:2105.04770, 2022 revision."
+    },
+    {
+      "page": 580,
+      "text": "I. Dumitriu and H.-X. Wang. Optimal and exact recovery on the general nonuniform hypergraph stochastic block model. Ann. Statist. 54 (2026), 48–73."
+    },
+    {
+      "page": 580,
+      "text": "M. Göös, R. Jain and T. Watson. Extension complexity of independent set polytopes. Preprint, 2016, Theorem 1 and the following paragraph."
+    },
+    {
+      "page": 580,
+      "text": "Claude, Anthropic. A 2o(n) time algorithm for 3-SAT. Hexagon 2610.00577v1, 2026."
+    },
+    {
+      "page": 580,
+      "text": "T. Koana, S. Kumabe and J. Nederlof. Subexponential-time algorithms for k-Set Cover and Hamiltonicity via containers. Preprint, 2026."
+    },
+    {
+      "page": 580,
+      "text": "R. Alexander. Geometric methods in the study of irregularities of distribution. Combinatorica 10 (1990), 115–136."
+    },
+    {
+      "page": 580,
+      "text": "S. Buzaglo, R. Pinchasi and G. Rote. Topological hypergraphs. In J. Pach (ed.), Thirty Essays on Geometric Graph Theory, Springer, 2013, 71–81."
+    },
+    {
+      "page": 580,
+      "text": "N. H. Mustafa. Sampling in Combinatorial and Geometric Set Systems. Mathematical Surveys and Monographs, vol. 265, American Mathematical Society, 2022, Chapter 6, Theorem 6.2, and Chapter 16, Section 3."
+    },
+    {
+      "page": 580,
+      "text": "K. Dutta and A. Ghosh. Size sensitive packing number for Hamming cube and its consequences. Preprint, 2014, pp. 2, 5."
+    },
+    {
+      "page": 580,
+      "text": "S. Lovett and R. Meka. Constructive discrepancy minimization by walking on the edges. Preprint, 2012, Theorem 4."
+    },
+    {
+      "page": 580,
+      "text": "N. Bansal. On a generalization of iterated and randomized rounding. Preprint, 2019 revision, Theorem 2.5 and Section 4.1."
+    },
+    {
+      "page": 580,
+      "text": "H. Edelsbrunner, R. Seidel and M. Sharir. On the zone theorem for hyperplane arrangements. SIAM J. Comput. 22 (1993), 418–429."
+    },
+    {
+      "page": 580,
+      "text": "M. Rudelson and R. Vershynin. Small ball probabilities for linear images of high-dimensional distributions. Int. Math. Res. Not. 2015 (2015), 9594–9617."
+    },
+    {
+      "page": 581,
+      "text": "J. Matoušek, E. Welzl and L. Wernisch. Discrepancy and approximations for bounded VC-dimension. Combinatorica 13 (1993), 455–466."
+    },
+    {
+      "page": 581,
+      "text": "J. Matoušek. Tight upper bounds for the discrepancy of half-spaces. Discrete Comput. Geom. 13 (1995), 593–601."
+    },
+    {
+      "page": 581,
+      "text": "E. A. Carlen, D. Cordero-Erausquin and E. H. Lieb. Asymmetric covariance estimates of Brascamp–Lieb type and related inequalities for log-concave measures. arXiv:1106.0709."
+    },
+    {
+      "page": 581,
+      "text": "T. A. Courtade, M. Fathi and A. Pananjady. Existence of Stein kernels under a spectral gap, and discrepancy bounds. arXiv:1703.07707."
+    },
+    {
+      "page": 581,
+      "text": "M. Fathi. Higher-order Stein kernels for Gaussian approximation. arXiv:1812.02703."
+    },
+    {
+      "page": 581,
+      "text": "Y. Lei. Tusnády’s problem and online two-sample thinning. arXiv:2611.08455."
+    },
+    {
+      "page": 581,
+      "text": "T. L. Loi. Lecture 1. O-minimal structures. Proc. Centre Math. Appl., Australian National University 43, Theorems 2.10 and 2.19."
+    },
+    {
+      "page": 581,
+      "text": "S. Basu. Combinatorial complexity in o-minimal geometry. arXiv:math/0612050, Theorem 2.2."
+    },
+    {
+      "page": 581,
+      "text": "J. Batson, D. A. Spielman and N. Srivastava. Twice-Ramanujan sparsifiers. arXiv:0808.0163, Theorem 3.1."
+    },
+    {
+      "page": 581,
+      "text": "R. Vershynin. Integer cells in convex sets. arXiv:math/0403278."
+    },
+    {
+      "page": 581,
+      "text": "M. Powell. The Borsuk–Ulam theorem. Lecture notes, 2010, Theorem 1.1."
+    },
+    {
+      "page": 581,
+      "text": "A. Akopyan and R. Karasev. Gromov’s waist of non-radial Gaussian measures and radial non-Gaussian measures. arXiv:1808.07350, Theorem 1.1."
+    },
+    {
+      "page": 581,
+      "text": "S. J. Szarek and M. Talagrand. On the convexified Sauer–Shelah theorem. J. Combin. Theory Ser. B 69 (1997), 183–192."
+    },
+    {
+      "page": 581,
+      "text": "P. McMullen. The maximum numbers of faces of a convex polytope. Mathematika 17 (1970), 179–184."
+    },
+    {
+      "page": 581,
+      "text": "A. Ribó Mor, G. Rote, and A. Schulz. Small grid embeddings of 3-polytopes. arXiv:0908.0488."
+    },
+    {
+      "page": 581,
+      "text": "B. Chazelle. Cutting hyperplanes for divide-and-conquer. Discrete Comput. Geom. 9 (1993), 145–158."
+    },
+    {
+      "page": 581,
+      "text": "C. Reiher and T. Schoen. Note on the theorem of Balog, Szemerédi, and Gowers. arXiv:2308.10245, Theorem 1.2."
+    },
+    {
+      "page": 581,
+      "text": "B. Green and I. Z. Ruzsa. Freiman’s theorem in an arbitrary abelian group. J. Lond. Math. Soc. 75 (2007), 163–175, Theorem 1.1 and Section 4."
+    },
+    {
+      "page": 581,
+      "text": "J. S. Milne. Jacobian varieties, Sections 1–6."
+    },
+    {
+      "page": 581,
+      "text": "S. Smorodinsky and M. Sharir. Selecting points that are heavily covered by pseudo-circles, spheres or rectangles. Combinatorics, Probability and Computing 13 (2004)."
+    },
+    {
+      "page": 581,
+      "text": "P. Ashok, S. Govindarajan, and N. Rajgopal. Selection lemmas for various geometric objects. International Journal of Computational Geometry & Applications 26 (2016), Section 6.2."
+    },
+    {
+      "page": 581,
+      "text": "A. Milojević, P. Morawski, J. Pach, A. Sadhu, B. Sudakov, G. Tardos, I. Tomon, and J. Zeng. Quadratic and linear bounds for quasiplanar graphs. arXiv:2611.21416v4, Theorem 1.2."
+    },
+    {
+      "page": 581,
+      "text": "B. Bukh, J. Matoušek, and G. Nivasch. Lower bounds for weak ε-nets and stair-convexity. arXiv:0812.5039."
+    },
+    {
+      "page": 581,
+      "text": "N. Rubin. An improved bound for weak ε-nets in the plane. arXiv:1808.02686."
+    },
+    {
+      "page": 581,
+      "text": "J. Solymosi and J. Tidor. Tight examples for the Szemerédi–Trotter theorem. arXiv:2612.39750."
+    },
+    {
+      "page": 581,
+      "text": "J. Tidor. A structural theorem for tight Szemerédi–Trotter configurations. Hexagon 2612.06239v1, 2026."
+    },
+    {
+      "page": 581,
+      "text": "A. Pór. Universality of vector sequences and universality of Tverberg partitions. arXiv:1805.07197, Theorem 1.3."
+    },
+    {
+      "page": 581,
+      "text": "H. Kaplan, J. Matoušek, and M. Sharir. Simple proofs of classical theorems in discrete geometry via the Guth–Katz polynomial partitioning technique. arXiv:1102.5391."
+    },
+    {
+      "page": 581,
+      "text": "S. Barone and S. Basu. Refined bounds on the number of connected components of sign conditions on a variety. arXiv:1104.0636."
+    },
+    {
+      "page": 582,
+      "text": "A. Bloch. Les théorèmes de M. Valiron sur les fonctions entières et la théorie de l’uniformisation. Annales de la Faculté des sciences de Toulouse, 3e série, 17 (1925), 1–22."
+    },
+    {
+      "page": 582,
+      "text": "C. Schütt and E. Werner. The convex floating body. Math. Scand. 66 (1990), 275–290, Lemma 4."
+    },
+    {
+      "page": 582,
+      "text": "Y. Solomon and B. Weiss. Dense forests and Danzer sets. arXiv:1406.3807, Theorem 1.4."
+    },
+    {
+      "page": 582,
+      "text": "M. Sharir and J. Zahl. Cutting algebraic curves into pseudo-segments and applications. arXiv:1604.07877, Theorem 1.3."
+    },
+    {
+      "page": 582,
+      "text": "E. Cesaratto, J. von zur Gathen, and G. Matera. The number of reducible space curves over a finite field. arXiv:1307.1633, Section 2.1, inequality (1)."
+    },
+    {
+      "page": 582,
+      "text": "J. Erickson. Spring embedding. Computational topology lecture notes, 2023. See the polyhedral characterization and Whitney’s theorem."
+    },
+    {
+      "page": 582,
+      "text": "R. Apfelbaum and M. Sharir. Large complete bipartite subgraphs in incidence graphs of points and hyperplanes. SIAM J. Discrete Math. 21 (2007)."
+    },
+    {
+      "page": 582,
+      "text": "T. T. Do. A note on the largest bipartite subgraph in point-hyperplane incidence graphs. arXiv:1810.01551, 2018."
+    },
+    {
+      "page": 582,
+      "text": "A. Milojević, I. Tomon and B. Sudakov. Incidence bounds via extremal graph theory. arXiv:2401.06670, 2024."
+    },
+    {
+      "page": 582,
+      "text": "B. Lund. Two theorems on point-flat incidences. arXiv:1708.00039, Theorems 1–5."
+    },
+    {
+      "page": 582,
+      "text": "M. Sharir and N. Solomon. Incidences between points and lines in three dimensions. arXiv:1501.02544, Theorem 1."
+    },
+    {
+      "page": 582,
+      "text": "N. Rubin. Stronger bounds for weak epsilon-nets in higher dimensions. arXiv:2104.12654, Theorem 2.8."
+    },
+    {
+      "page": 582,
+      "text": "S. Starchenko. Notes on o-minimality. Proposition 2.24, Theorem 3.6, Claim 3.9 and Theorem 5.10."
+    },
+    {
+      "page": 582,
+      "text": "S. Bhore, R. Browne, and D. W. Zheng. Strong lower bounds for weak epsilon-nets. Preprint (2026)."
+    },
+    {
+      "page": 582,
+      "text": "C. Keller. An improved lower bound for weak ε-nets in the plane. Preprint (2026)."
+    },
+    {
+      "page": 582,
+      "text": "M. Dyer, B. Gärtner, N. Megiddo, and E. Welzl. Linear programming. In Handbook of Discrete and Computational Geometry, 3rd ed., Chapter 49 (2017)."
+    },
+    {
+      "page": 582,
+      "text": "G. Liu and H. Wang. Minimum-weight half-plane hitting set. Preprint (2025)."
+    },
+    {
+      "page": 582,
+      "text": "V. V. Nikulin. Integral symmetric bilinear forms and some of their applications. Math. USSR-Izv. 14 (1980), 103–167."
+    },
+    {
+      "page": 582,
+      "text": "R. Schulze-Pillot. Lecture notes on quadratic forms and their arithmetic. Section 6.3, p. 79. arXiv:2008.12847."
+    },
+    {
+      "page": 582,
+      "text": "The Stacks Project Authors. Abelian varieties, Lemma 39.9.8."
+    },
+    {
+      "page": 582,
+      "text": "K. Schütte. Überdeckungen der Kugel mit höchstens acht Kreisen. Math. Ann. 129 (1955), 181–186."
+    },
+    {
+      "page": 582,
+      "text": "L. Wimmer. Covering the sphere with equal circles. Discrete Comput. Geom. 57 (2017), 763–781."
+    },
+    {
+      "page": 582,
+      "text": "NIST Digital Library of Mathematical Functions. Asymptotic approximations for classical orthogonal polynomials, Eq. (18.15.4_5)."
+    },
+    {
+      "page": 582,
+      "text": "J. Matoušek. Reporting points in halfspaces. Computational Geometry 2 (1992), 169–186."
+    },
+    {
+      "page": 582,
+      "text": "G. Pisier. Grothendieck’s theorem, past and present. arXiv:1101.4195."
     }
   ],
   "25203347": [

@@ -1,6 +1,6 @@
 {
-  "main": 291,
-  "expanded": 440,
+  "main": 582,
+  "expanded": 905,
   "outline": [
     {
       "key": "results",
@@ -9,236 +9,290 @@
       "expanded": 2
     },
     {
-      "key": "introduction",
-      "title": "What is being selected?",
-      "main": 6,
-      "expanded": 6
+      "key": "inverse-guide",
+      "title": "A guide to the inverse theorems",
+      "main": 7,
+      "expanded": 7
     },
     {
-      "key": "part-I",
-      "title": "Strong nets at a prescribed threshold",
+      "key": "introduction",
+      "title": "What is being selected?",
       "main": 9,
       "expanded": 9
     },
     {
+      "key": "part-I",
+      "title": "Strong nets at a prescribed threshold",
+      "main": 12,
+      "expanded": 12
+    },
+    {
       "key": "chapter-1",
       "title": "One incidence table, three geometries",
-      "main": 10,
-      "expanded": 10
+      "main": 13,
+      "expanded": 13
     },
     {
       "key": "chapter-2",
       "title": "Equal radii and curvature",
-      "main": 21,
-      "expanded": 21
+      "main": 23,
+      "expanded": 23
     },
     {
       "key": "chapter-3",
-      "title": "Shallow cuts and joint bounds",
-      "main": 31,
-      "expanded": 31
+      "title": "Shallow traces and relative approximation",
+      "main": 37,
+      "expanded": 42
     },
     {
       "key": "part-II",
       "title": "Aspect ratios and envelopes",
-      "main": 36,
-      "expanded": 38
+      "main": 52,
+      "expanded": 63
     },
     {
       "key": "chapter-4",
       "title": "Cubic graphs and local ellipses",
-      "main": 37,
-      "expanded": 39
+      "main": 53,
+      "expanded": 64
     },
     {
       "key": "chapter-5",
       "title": "Three selection problems for one family",
-      "main": 44,
-      "expanded": 46
+      "main": 73,
+      "expanded": 86
     },
     {
       "key": "chapter-6",
-      "title": "Weighted piercing of rectangles",
-      "main": 64,
-      "expanded": 90
+      "title": "Weighted piercing and weak nets for convex sets",
+      "main": 95,
+      "expanded": 136
     },
     {
       "key": "part-III",
       "title": "Finite transversals and limiting profiles",
-      "main": 70,
-      "expanded": 96
+      "main": 148,
+      "expanded": 264
     },
     {
       "key": "chapter-7",
       "title": "Eleven points and finite certificates",
-      "main": 71,
-      "expanded": 97
+      "main": 149,
+      "expanded": 265
     },
     {
       "key": "chapter-8",
       "title": "How many sites may be omitted?",
-      "main": 88,
-      "expanded": 131
+      "main": 177,
+      "expanded": 317
     },
     {
       "key": "chapter-9",
       "title": "The leading term and the critical curve",
-      "main": 94,
-      "expanded": 137
+      "main": 183,
+      "expanded": 323
     },
     {
       "key": "part-IV",
       "title": "One sample at many thresholds",
-      "main": 101,
-      "expanded": 144
+      "main": 194,
+      "expanded": 334
     },
     {
       "key": "chapter-10",
-      "title": "Prefixes, sequences and a fixed law",
-      "main": 102,
-      "expanded": 145
+      "title": "Sequences, ball frequencies and curvature",
+      "main": 195,
+      "expanded": 335
     },
     {
       "key": "chapter-11",
       "title": "Precision, entropy and separation",
-      "main": 119,
-      "expanded": 183
+      "main": 229,
+      "expanded": 400
     },
     {
       "key": "chapter-12",
       "title": "Counting the samples needed across scales",
-      "main": 148,
-      "expanded": 269
+      "main": 276,
+      "expanded": 521
     },
     {
       "key": "part-V",
       "title": "Empty spheres and supporting faces",
-      "main": 172,
-      "expanded": 321
+      "main": 325,
+      "expanded": 603
     },
     {
       "key": "chapter-13",
       "title": "Empty tetrahedra and inscribed polytopes",
-      "main": 173,
-      "expanded": 322
+      "main": 326,
+      "expanded": 604
     },
     {
       "key": "chapter-14",
-      "title": "Polytopes without simplex facets",
-      "main": 177,
-      "expanded": 326
+      "title": "Facet constructions and arithmetic restrictions",
+      "main": 336,
+      "expanded": 624
     },
     {
       "key": "part-VI",
       "title": "Navigable graphs and covering relaxations",
-      "main": 180,
-      "expanded": 329
+      "main": 353,
+      "expanded": 650
     },
     {
       "key": "chapter-15",
       "title": "Strict navigation in two geometries",
-      "main": 181,
-      "expanded": 330
+      "main": 354,
+      "expanded": 651
     },
     {
       "key": "chapter-16",
       "title": "Sharing a hard instance across sources",
-      "main": 190,
-      "expanded": 339
+      "main": 378,
+      "expanded": 676
     },
     {
       "key": "chapter-17",
-      "title": "Depth and sampling in dimension three",
-      "main": 209,
-      "expanded": 358
+      "title": "Depth, sampling and simplex cuttings",
+      "main": 399,
+      "expanded": 697
     },
     {
       "key": "chapter-18",
       "title": "Exactness with and without a budget",
-      "main": 227,
-      "expanded": 376
+      "main": 423,
+      "expanded": 734
     },
     {
       "key": "chapter-19",
       "title": "Graph decisions and approximation",
-      "main": 233,
-      "expanded": 382
+      "main": 429,
+      "expanded": 740
     },
     {
       "key": "open-questions",
       "title": "What remains open",
-      "main": 259,
-      "expanded": 408
+      "main": 493,
+      "expanded": 815
     },
     {
       "key": "part-A",
       "title": "Technical appendices",
-      "main": 261,
-      "expanded": 410
+      "main": 495,
+      "expanded": 817
     },
     {
       "key": "appendix-A",
       "title": "Parity constraints and cuts",
-      "main": 262,
-      "expanded": 411
+      "main": 496,
+      "expanded": 818
     },
     {
       "key": "appendix-B",
       "title": "Certificates and independent calculations",
-      "main": 269,
-      "expanded": 418
+      "main": 540,
+      "expanded": 863
     },
     {
       "key": "appendix-C",
       "title": "Formal statements and proof correspondence",
-      "main": 276,
-      "expanded": 425
+      "main": 558,
+      "expanded": 881
     },
     {
       "key": "appendix-D",
       "title": "Result and source index",
-      "main": 286,
-      "expanded": 435
+      "main": 570,
+      "expanded": 893
     },
     {
       "key": "references",
       "title": "References",
-      "main": 289,
-      "expanded": 438
+      "main": 577,
+      "expanded": 900
     }
   ],
   "questions": [
     {
+      "key": "question-chains",
+      "title": "Weak nets for planar convex sets",
+      "question": "For 1 < q ≤ 3/2 and h = q/(q−1), can one arrange m^(h+o(1)) strictly concave chains on as many sites, with row lengths and site degrees m^(1+o(1)), while keeping the sum of their halfplane depths at most m^(1+o(1)) everywhere?",
+      "main": 493,
+      "expanded": 815,
+      "at": 0.2049
+    },
+    {
+      "key": "question-cuttings",
+      "title": "Constructing simplex cuttings",
+      "question": "What time suffices to construct a cutting of the size in Theorem 17.4? What changes if adjacent cells must meet face to face?",
+      "main": 493,
+      "expanded": 815,
+      "at": 0.3445
+    },
+    {
       "key": "question-sample",
       "title": "Prescribing the sample",
-      "question": "Can a bounded number of samples in three dimensions attain a fixed fraction of the optimum at every threshold?",
-      "main": 259,
-      "expanded": 408,
-      "at": 0.243
+      "question": "For balls in three dimensions, can a bounded list of N-point samples attain a fixed fraction of the pointwise maximum at every threshold?",
+      "main": 493,
+      "expanded": 815,
+      "at": 0.4397
+    },
+    {
+      "key": "question-critical",
+      "title": "Sampling at the critical fraction",
+      "question": "At a limiting critical fraction of one half, does a single query law still force the sharp mean square error for unrestricted real weights?",
+      "main": 493,
+      "expanded": 815,
+      "at": 0.8532
+    },
+    {
+      "key": "question-ratios",
+      "title": "Prescribed ellipse ratios",
+      "question": "For a finite list of ellipse ratios, do the spacings characterize both strong costs?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.111
     },
     {
       "key": "question-shape",
       "title": "Prescribing the shape",
-      "question": "Which order-three Davenport–Schinzel sequences occur on envelopes of full cubic polynomials?",
-      "main": 259,
-      "expanded": 408,
-      "at": 0.606
+      "question": "Which order-three Davenport–Schinzel sequences occur on envelopes of full cubics?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.1969
     },
     {
       "key": "question-omitted",
-      "title": "Counting the omitted points",
-      "question": "Is H(16, 3) equal to eleven or twelve?",
-      "main": 259,
-      "expanded": 408,
-      "at": 0.787
+      "title": "Counting omitted points",
+      "question": "Is H(16, 3) eleven or twelve?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.3139
+    },
+    {
+      "key": "question-facets",
+      "title": "Facet transversals",
+      "question": "In which lowest dimension can the transversal fraction approach one with no simplex facets?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.4048
+    },
+    {
+      "key": "question-covering",
+      "title": "Self-induced covering",
+      "question": "In the geometric regime of Theorem 16.3, can one clear every label in a demand and preserve all prescribed global statistics with the same witness at cost 1 + o(1)?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.4839
     },
     {
       "key": "question-navigation",
-      "title": "Self-induced covering",
-      "question": "Does strong NP-completeness of the undirected planar budget problem persist when all distances from each site are distinct?",
-      "main": 260,
-      "expanded": 409,
-      "at": 0.084
+      "title": "Strict navigation with distinct distances",
+      "question": "Can Theorem 19.5 give an exact fractional optimum and distinct distances together?",
+      "main": 494,
+      "expanded": 816,
+      "at": 0.5753
     }
   ]
 }

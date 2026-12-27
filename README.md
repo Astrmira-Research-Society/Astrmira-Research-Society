@@ -59,7 +59,7 @@ The optional editorial `form` describes how the work is organized, independently
 
 Each monograph uses `volume.json` for the parts, chapters, front and back matter and open questions. The [Post correspondence volume](content/25578116/volume.json) has one PDF. Its stable chapter links, citations, chapter Markdown files and `chapters.json` use physical PDF page numbers. Section links use the keys and vertical offsets in `pages.json`. A repository record released as a book uses `type: "book"` for citation exports, independently of its editorial form.
 
-The [geometry volume](content/25242533/volume.json) has two editions of the same deposit. The expanded PDF lives at `expanded/paper.pdf` with a separate `expanded.json` transcript. Both tables of contents use the same ordered headings. The editorial evidence links use the main edition. Reading progress and notes are local to each edition.
+The [geometry volume](content/25242533/volume.json) has two editions of the same deposit. The expanded PDF lives at `expanded/paper.pdf` with a separate `expanded.json` transcript. Both tables of contents use the same ordered headings. Results can include an `indexId` from the authors’ concordance, an `expandedPage` and an `expandedSource` when the numbering differs. Both page references count PDF pages, including front matter. The expanded reading copy has the same pages as the deposit, with the three ZIP attachments distributed separately under Materials alongside the original Zenodo download. Chapter progress is local to each edition and uses the saved chapter percentage when the DOI changes.
 
 The static reader uses these files for each work with a local edition.
 

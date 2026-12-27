@@ -23,7 +23,7 @@ const main = chaptersOf(book, 'main');
 const href = (ed: (typeof editions)[number], key: string) =>
   editionPath(paper, ed) + '?lang=' + lang + '#' + key;
 ---
-<section id="contents" class="contents" data-work={paper.id} data-copied={u.copied}>
+<section id="contents" class="contents" data-work={paper.id} data-revision={paper.versions.length > 1 ? paper.doi : undefined} data-copied={u.copied}>
   <header><h2>{u.contents}</h2><span>{structure(book,l.structure)}</span></header>
   {editions.length>1 && <div class="editions" role="group" aria-label={u.contents}>
     {editions.map(ed=><button data-ed={ed} aria-pressed={ed==='main'}>{l[ed]} <bdi>{book[ed]+' '+l.pages}</bdi></button>)}
@@ -41,7 +41,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
         {chapters.map((c,j)=>{
           if(c.page<part[ed]! || c.page>=(parts[i+1]?.[ed]??Infinity))return null;
           const notes=resultsOf(paper).filter(r=>r.page>=main[j].page && r.page<=main[j].last);
-          return <div class="entry" data-chapter={c.key}>
+          return <div class="entry" data-chapter={c.key} data-start={c.page} data-end={c.last}>
             <a href={href(ed,c.key)} lang="en" class="chapter"><em>{c.number}</em><span>{c.title}</span><small>{c.page}–{c.last}</small></a>
             <div class="extra">
               <a hidden aria-label={l.progress} class="progress"></a>
@@ -235,6 +235,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
   }
 </style>
 <script>
+  import { chapterPosition } from '../scripts/chapterProgress';
   const root = document.querySelector<HTMLElement>('#contents')!;
   const switches = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-ed]'));
   const indexes = Array.from(root.querySelectorAll<HTMLElement>('[data-index]'));
@@ -286,8 +287,9 @@ const href = (ed: (typeof editions)[number], key: string) =>
           const p = saved[row.dataset.chapter!];
           if (!p) continue;
           const dest = new URL(row.querySelector<HTMLAnchorElement>('.chapter')!.href);
-          if (p.at) dest.searchParams.set('at', String(p.at));
-          dest.hash = 'page-' + p.page;
+          const point = chapterPosition(p, root.dataset.revision, Number(row.dataset.start), Number(row.dataset.end));
+          if (point.at) dest.searchParams.set('at', String(point.at));
+          dest.hash = 'page-' + point.page;
           const href = dest.href;
           const link = row.querySelector<HTMLAnchorElement>('.progress')!;
           link.hidden = false;
