@@ -50,7 +50,7 @@
   },
   "members": {
     "independent": "Ricercatore indipendente",
-    "undisclosed": "Non divulgato",
+    "schoolUndisclosed": "Istituto di istruzione non dichiarato",
     "note": "Compaiono solo i soci che lo desiderano.",
     "website": "Sito personale",
     "projects": "Progetti in corso",

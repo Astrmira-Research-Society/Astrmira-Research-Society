@@ -50,7 +50,7 @@
   },
   "members": {
     "independent": "Unabhängiger Forscher",
-    "undisclosed": "Nicht öffentlich",
+    "schoolUndisclosed": "Bildungseinrichtung nicht angegeben",
     "note": "Die Aufnahme ins Verzeichnis erfolgt auf eigenen Wunsch.",
     "website": "Webseite",
     "projects": "Laufende Projekte",
