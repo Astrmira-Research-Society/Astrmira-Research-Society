@@ -9,7 +9,7 @@ export interface Member {
   email?: string;
   featured?: string[];
   projects?: { title: string; text: string; href?: string }[];
-  motif?: 'peaks' | 'swallow' | 'sail' | 'wave' | 'lighthouse' | 'pines';
+  motif?: 'peaks' | 'swallow' | 'sail' | 'wave' | 'lighthouse' | 'pines' | 'iris';
 }
 
 export const members: Member[] = [
@@ -51,6 +51,12 @@ export const members: Member[] = [
     slug: 'silas-adrian-keller',
     name: 'Silas Adrian Keller',
     motif: 'pines',
+    role: 'independent',
+  },
+  {
+    slug: 'paige-sullivan',
+    name: 'Paige Sullivan',
+    motif: 'iris',
     role: 'independent',
   },
 ];

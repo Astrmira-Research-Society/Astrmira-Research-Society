@@ -126,6 +126,23 @@ const full = size === 'profile';
     </>}
   </>}
 
+  {motif === 'iris' && <>
+    <path class="star" d="M139 28Q141 45 155 47Q141 49 139 66Q137 49 123 47Q137 45 139 28Z"/>
+    {!compact && <>
+      <circle cx="69" cy="35" r="2.1"/><circle cx="37" cy="82" r="2.4"/><circle cx="170" cy="94" r="1.8"/>
+      <path class="etch" d="M53 42A76 76 0 0 1 118 26M163 139A76 76 0 0 1 124 172" opacity=".6"/>
+    </>}
+    <g class="iris">
+      <path d="M96 179Q96 136 92 92H100Q106 133 101 179ZM93 175Q56 153 35 114Q80 134 93 175ZM104 179Q113 134 165 111Q139 157 104 179Z"/>
+      <path d="M96 86C86 69 68 51 88 37Q92 35 96 28Q127 46 104 74ZM87 87C60 89 44 73 47 53Q74 52 87 87ZM106 87Q121 64 154 72Q139 92 106 87Z"/>
+      <path d="M94 92C75 81 42 86 35 106Q51 104 59 116Q67 98 94 92ZM101 93C125 81 151 86 164 105Q150 101 138 116Q129 98 101 93Z"/>
+      <path class="brass" d="M97 88C86 99 71 108 77 123Q82 135 97 137Q111 136 118 123C125 106 106 101 97 88Z"/>
+      <path class="cut" d="M97 96Q90 114 97 128Q104 114 97 96Z"/>
+      {!compact && <path class="cut" d="M96 40Q96 61 101 64L97 76Q89 54 96 40ZM55 60Q72 69 80 83Q62 71 55 60ZM67 149Q81 159 89 170ZM111 168Q126 143 151 123Z"/>}
+      {full && <path class="etch snow" d="M82 120Q81 110 90 104M113 120Q114 110 104 104M49 99Q59 93 72 93M124 93Q138 93 149 100"/>}
+    </g>
+  </>}
+
   {motif === 'star' && <>
     <path class="star" d="M100 30C104 87 113 94 164 100C113 106 104 113 100 170C96 113 87 106 36 100C87 94 96 87 100 30Z"/>
     {!compact && <path class="line" d="M44 44L73 73M127 127L156 156M44 156L73 127M127 73L156 44"/>}
@@ -168,12 +185,13 @@ const full = size === 'profile';
     .bookplate:not(.engraving-byline) :is(.rim, .water, .line) { stroke-width: 3; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    .star, .bird, .reflection, .sun, .boat, .foam, .beacon {
+    .star, .bird, .reflection, .sun, .boat, .foam, .beacon, .iris {
       transform-box: fill-box;
       transform-origin: center;
       transition: transform 750ms var(--glide);
     }
     .boat { transform-origin: 50% 95%; }
+    .iris { transform-origin: 50% 100%; }
     .beacon { transform-origin: 125px 73px; transform-box: view-box; }
     :global(.member-entry:is(:hover,:focus-visible)) .bookplate,
     :global(.member-author:is(:hover,:focus-visible)) .bookplate,
@@ -184,6 +202,7 @@ const full = size === 'profile';
       --swell: rotate(-3deg);
       --rise: translateY(-5px);
       --sweep: rotate(-9deg);
+      --sway: rotate(3deg);
     }
     .star { transform: var(--glint, none); }
     .bird { transform: var(--flight, none); }
@@ -192,5 +211,6 @@ const full = size === 'profile';
     .sun { transform: var(--rise, none); }
     .foam { transform: var(--drift, none); }
     .beacon { transform: var(--sweep, none); }
+    .iris { transform: var(--sway, none); }
   }
 </style>
