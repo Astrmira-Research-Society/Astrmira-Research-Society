@@ -9,7 +9,7 @@ export interface Member {
   email?: string;
   featured?: string[];
   projects?: { title: string; text: string; href?: string }[];
-  motif?: 'peaks' | 'swallow' | 'sail' | 'wave';
+  motif?: 'peaks' | 'swallow' | 'sail' | 'wave' | 'lighthouse';
 }
 
 export const members: Member[] = [
@@ -39,6 +39,12 @@ export const members: Member[] = [
     slug: 'miura-iori',
     name: 'Miura Iori',
     motif: 'wave',
+    role: 'independent',
+  },
+  {
+    slug: 'flynn-a-hayes',
+    name: 'Flynn A. Hayes',
+    motif: 'lighthouse',
     role: 'independent',
   },
 ];

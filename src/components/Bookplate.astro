@@ -86,6 +86,26 @@ const full = size === 'profile';
     </>}
   </>}
 
+  {motif === 'lighthouse' && <>
+    <path class="star" d="M70 28Q72 45 85 46Q72 48 70 64Q68 48 55 46Q68 45 70 28Z"/>
+    <g class="brass beacon">
+      <path d="M125 73L18 100A82 82 0 0 1 23 72Z" opacity=".3"/>
+      <path d="M125 73L18 100 18 94ZM125 73L23 72 25 68Z"/>
+    </g>
+    <path d="M103 61L123 46 125 33 127 46 147 61ZM102 82H148L145 89H105ZM112 91H138L146 132H104Z"/>
+    <path class="brass" d="M117 65H133V78H117Z"/>
+    <path class="cut" d="M111 103L138 94 140 103 109 114Z"/>
+    <path d="M58 148L81 137 87 126 102 124 111 117 140 121 155 111 169 117 190 107Q187 129 176 148Z"/>
+    {compact ? <path class="brass" d="M37 137H79L47 144ZM53 158H138L72 165Z"/> : <>
+      <path d="M109 64H113V82H109ZM137 64H141V82H137Z"/>
+      <path class="cut" d="M83 143L93 130 118 123 101 134 104 130ZM134 140L156 117 165 121 155 123 149 133 150 126Z"/>
+      <path class="line" d="M25 134H68M35 145H79M53 155H159M72 163H145M89 171H123"/>
+      <path class="brass reflection" d="M32 137H72L51 141H37ZM43 149H97L60 153ZM63 159H97L77 162Z"/>
+      <g><circle cx="96" cy="36" r="2"/><circle cx="44" cy="56" r="2.2"/><circle cx="164" cy="79" r="2"/></g>
+      {full && <path class="etch" d="M30 113H73M43 120H66M103 81V75H113M137 75H147V81M122 111V116M129 109V115"/>}
+    </>}
+  </>}
+
   {motif === 'star' && <>
     <path class="star" d="M100 30C104 87 113 94 164 100C113 106 104 113 100 170C96 113 87 106 36 100C87 94 96 87 100 30Z"/>
     {!compact && <path class="line" d="M44 44L73 73M127 127L156 156M44 156L73 127M127 73L156 44"/>}
@@ -128,12 +148,13 @@ const full = size === 'profile';
     .bookplate:not(.engraving-byline) :is(.rim, .water, .line) { stroke-width: 3; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    .star, .bird, .reflection, .sun, .boat, .foam {
+    .star, .bird, .reflection, .sun, .boat, .foam, .beacon {
       transform-box: fill-box;
       transform-origin: center;
       transition: transform 750ms var(--glide);
     }
     .boat { transform-origin: 50% 95%; }
+    .beacon { transform-origin: 125px 73px; transform-box: view-box; }
     :global(.member-entry:is(:hover,:focus-visible)) .bookplate,
     :global(.member-author:is(:hover,:focus-visible)) .bookplate,
     .engraving-profile:hover {
@@ -142,6 +163,7 @@ const full = size === 'profile';
       --drift: translateX(7px);
       --swell: rotate(-3deg);
       --rise: translateY(-5px);
+      --sweep: rotate(-9deg);
     }
     .star { transform: var(--glint, none); }
     .bird { transform: var(--flight, none); }
@@ -149,5 +171,6 @@ const full = size === 'profile';
     .boat { transform: var(--swell, none); }
     .sun { transform: var(--rise, none); }
     .foam { transform: var(--drift, none); }
+    .beacon { transform: var(--sweep, none); }
   }
 </style>

@@ -112,6 +112,6 @@ Publish only information the researcher approves for public release. A member ne
 
 Set `role` to `'independent'` for the localized independent researcher label. Author credits link to profiles by ORCID or an explicit `member` slug. Names alone never link a paper to a researcher.
 
-Choose a member seal with `motif` (`peaks`, `swallow`, `sail` or `wave`). Omit it to use the society star. [Bookplate.astro](src/components/Bookplate.astro) renders the same motif across languages with finer engraving on large profiles and a simplified silhouette in paper bylines.
+Choose a member seal with `motif` (`peaks`, `swallow`, `sail`, `wave` or `lighthouse`). Omit it to use the society star. [Bookplate.astro](src/components/Bookplate.astro) renders the same motif across languages with finer engraving on large profiles and a simplified silhouette in paper bylines.
 
 The repository is public. Keep membership correspondence and unpublished material outside it.
