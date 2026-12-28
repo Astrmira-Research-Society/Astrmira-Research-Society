@@ -588,7 +588,7 @@ time {
   color: var(--fine);
 }
 .paper-row > .icon,
-.person-row > .icon {
+.member-entry > .icon {
   justify-self: end;
   stroke-width: 1.2;
   width: 22px;

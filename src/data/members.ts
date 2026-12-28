@@ -30,15 +30,15 @@ export const members: Member[] = [
     featured: ['2612-11517', '2611-22159', '2609-09854'],
   },
   {
-    slug: 'wenrui-zhao',
-    name: 'Wenrui Zhao',
-    motif: 'sail',
-    role: 'independent',
-  },
-  {
     slug: 'miura-iori',
     name: 'Miura Iori',
     motif: 'wave',
+    role: 'independent',
+  },
+  {
+    slug: 'wenrui-zhao',
+    name: 'Wenrui Zhao',
+    motif: 'sail',
     role: 'independent',
   },
   {

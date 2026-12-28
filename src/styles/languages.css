@@ -110,7 +110,7 @@ html:is(:lang(ar),:lang(hi),:lang(ja),:lang(ko)) :is(h1,h2,h3,p):not(.intro h1, 
 /* The artwork and the binding keep their physical orientation. */
 [dir='rtl'] :is(.mira, .front:after) { transform: scaleX(-1); }
 [dir='rtl'] .intro h1 { text-align: right; }
-[dir='rtl'] :is(.go,.return,.paper-row,.person-row) > .icon { scale: -1 1; }
+[dir='rtl'] :is(.go,.return,.paper-row,.member-entry) > .icon { scale: -1 1; }
 [dir='rtl'] .ab-block { direction: ltr; }
 [dir='rtl'] .library :is(.ab-inside, .ab-front) { direction: rtl; text-align: start; }
 [dir='rtl'] .library .ab-imprint span:first-child { direction: ltr; }
