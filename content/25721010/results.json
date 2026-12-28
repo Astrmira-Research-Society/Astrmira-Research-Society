@@ -1,0 +1,44 @@
+[
+  {
+    "id": "complex-density",
+    "title": "Simple roots throughout the complex plane at width three",
+    "statement": "Every complex number is approximated by simple Ehrhart roots of order polytopes of graded finite posets of width exactly three, in the original variable and without rescaling.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "finite-block",
+    "title": "One block of three seven-element chains",
+    "statement": "The separator operation multiplies the relevant amplitudes. Repeating three disjoint chains of length seven gives an interior peak of modulus above one. A terminal chain tunes it against the endpoint of the beta integral.",
+    "source": "§§1.1–2",
+    "page": 2
+  },
+  {
+    "id": "vertical-strings",
+    "title": "A root count and spacing along a vertical segment",
+    "statement": "For a segment of length L avoiding integers and outside finitely many exceptional real parts, a tube of width O(1/log N) contains L log N/(2π) + O(1) simple roots for N repeated blocks. Successive complex displacements are uniformly (2πi + o(1))/log N.",
+    "source": "Theorem 2",
+    "page": 6
+  },
+  {
+    "id": "real-filter",
+    "title": "Real targets can be reached by real roots",
+    "statement": "A single auxiliary graded width-two block selects the sign of the interior contribution when needed. Every real number is a limit of simple real roots within the width-three family.",
+    "source": "§5",
+    "page": 7
+  },
+  {
+    "id": "numerator",
+    "title": "Real-rooted numerators coexist with dense Ehrhart roots",
+    "statement": "The constructed polytopes are Gorenstein with regular unimodular flag triangulations. Their h* polynomials are palindromic, have only negative real zeros and are strictly ultra log-concave in their own degree.",
+    "source": "§6",
+    "page": 8
+  },
+  {
+    "id": "join-criterion",
+    "title": "A criterion using joins and pyramids",
+    "statement": "An amplitude of modulus greater than one at an interior point suffices for complex density under repeated lattice joins and pyramids. The sign filter additionally gives real approximation when the class admits it.",
+    "source": "§7",
+    "page": 10
+  }
+]

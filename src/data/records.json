@@ -1,5 +1,776 @@
 [
   {
+    "id": "25720880",
+    "topic": "graphs",
+    "date": "2026-12-28",
+    "original": "Rank Four Is the Threshold for the Uniform Ehrhart Bound",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720880",
+    "family": "10.5281/zenodo.25720879",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720880",
+    "license": "cc-by-4.0",
+    "abstract": "The bases of a rank-r matroid on n elements span a subpolytope of the hypersimplex. We determine when this inclusion bounds the coefficients of its Ehrhart polynomial. The bound holds for every connected matroid of rank at most three. In rank four it can fail by an unbounded amount even for rational vector configurations. A finite example on 156 points already violates the quadratic bound. One rational family exceeds the uniform coefficient in each fixed degree j ≥ 2 for all sufficiently large parameters. We compute the excess asymptotically. The positive result comes from a weighted form of stressed-hyperplane relaxation. The negative result comes from the difference between two local contributions on five and six points.",
+    "keywords": [
+      "matroids",
+      "Ehrhart polynomials",
+      "hypersimplices",
+      "matroid base polytopes",
+      "coefficient inequalities"
+    ],
+    "versions": [
+      {
+        "title": "Rank Four Is the Threshold for the Uniform Ehrhart Bound",
+        "doi": "10.5281/zenodo.25720880",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25720880"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "rank-four-ehrhart-source.zip",
+        "url": "https://zenodo.org/records/25720880/files/rank-four-ehrhart-source.zip"
+      },
+      {
+        "name": "rank-four-ehrhart-checks.zip",
+        "url": "https://zenodo.org/records/25720880/files/rank-four-ehrhart-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1515/advgeom-2023-0020"
+      }
+    ],
+    "pages": 15,
+    "html": true
+  },
+  {
+    "id": "25720944",
+    "topic": "astro",
+    "date": "2026-12-28",
+    "original": "Tidal Tomography of a Single Relativistic Star",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720944",
+    "family": "10.5281/zenodo.25720943",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720944",
+    "license": "cc-by-4.0",
+    "abstract": "How well can the interior of one star be resolved from its static tidal multipoles? For a spherical perfect fluid, a tail of the dimensional response in one electric or magnetic sector determines even the unknown gravitational mass. A singularity of the interpolated exterior reference gives the mass. A half-line inverse problem then recovers the radius and the equilibrium profile, including density steps. For N consecutive normalized coefficients with deterministic error ε, the effective order is m = min{N, log(1/ε)}. With bounded phase slopes and separated steps the maximum hidden jump on an interior shell is O(m⁻¹). A jump of fixed strength can move by O(m⁻²). We attain both orders in the electric sector with solutions of the nonlinear stellar equations. In a numerical experiment a star with a 23.24% density jump and a continuous model agree closely in eleven static tides, slow rotation and six selected mode frequencies.",
+    "keywords": [
+      "neutron stars",
+      "tidal deformability",
+      "inverse stellar structure",
+      "phase transitions",
+      "dense matter"
+    ],
+    "versions": [
+      {
+        "title": "Tidal Tomography of a Single Relativistic Star",
+        "doi": "10.5281/zenodo.25720944",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25720944"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tidal-tomography-checks.zip",
+        "url": "https://zenodo.org/records/25720944/files/tidal-tomography-checks.zip"
+      },
+      {
+        "name": "tidal-tomography-source.zip",
+        "url": "https://zenodo.org/records/25720944/files/tidal-tomography-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25689562"
+      }
+    ],
+    "pages": 25,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25628962",
+    "topic": "graphs",
+    "date": "2026-12-28",
+    "original": "Schrijver's Conjecture on Eulerian Orientations and Sharp Stability",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720908",
+    "family": "10.5281/zenodo.25628961",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720908",
+    "license": "cc-by-4.0",
+    "abstract": "How large can the number of Eulerian orientations be if the degrees are prescribed? Schrijver proposed a product bound assigning to a vertex of degree d the (d+1)st root of the number of regular tournaments on d+1 labelled vertices. We give a computer-assisted proof for arbitrary mixed degrees. Equality holds precisely for disjoint unions of odd cliques. On every other component we bound the logarithmic loss in terms of the sum of log(dᵥ+1)/dᵥ³ over its vertices. The two smallest possible ratios are isolated, and both occur on five vertices. One extremizer has a cut vertex and the other has two hubs. A random ordering reduces the global inequality to local comparisons. Exact counts with specified boundary orientations handle the configurations where the local estimate alone is insufficient.",
+    "keywords": [
+      "Eulerian orientations",
+      "Schrijver conjecture",
+      "extremal graph theory",
+      "stability",
+      "graph enumeration"
+    ],
+    "versions": [
+      {
+        "title": "Schrijver's Conjecture on Eulerian Orientations and Sharp Stability",
+        "doi": "10.5281/zenodo.25720908",
+        "date": "2026-12-28",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25720908"
+      },
+      {
+        "title": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
+        "doi": "10.5281/zenodo.25628962",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25628962"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "mixed-eulerian-v2-source.zip",
+        "url": "https://zenodo.org/records/25720908/files/mixed-eulerian-v2-source.zip"
+      },
+      {
+        "name": "mixed-eulerian-v2-checks.zip",
+        "url": "https://zenodo.org/records/25720908/files/mixed-eulerian-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628520"
+      }
+    ],
+    "pages": 24,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25609515",
+    "topic": "ising",
+    "date": "2026-12-28",
+    "original": "The First Lee–Yang Zero Is Spectrally Ambiguous on Almost Every Tree",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720929",
+    "family": "10.5281/zenodo.25609514",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720929",
+    "license": "cc-by-4.0",
+    "abstract": "Choose a tree uniformly, with or without labels, and put the same ferromagnetic coupling on every edge. With probability tending to one, its zero-field covariance spectrum at all temperatures is compatible with at least cn different first Lee–Yang zero curves on trees of the same degree sequence. These curves are strictly ordered throughout the positive temperature axis. Any fixed number of magnetization moments and fixed budget of anonymous local probes may also be prescribed. We then ask how far apart the zeros can lie. At polynomial size the extremal order under matching moments is (log k)²/k² in the regime of k matched orders and first angles in a compact interior interval. With degree and couplings fixed in advance we approach the exponent two. Finally, adding a uniform pair interaction turns first zeros into sufficient data for recovering the magnetization law.",
+    "keywords": [
+      "Lee-Yang zeros",
+      "Ising model",
+      "inverse problems",
+      "susceptibility",
+      "spectral graph theory",
+      "random trees",
+      "response spectra"
+    ],
+    "versions": [
+      {
+        "title": "The First Lee–Yang Zero Is Spectrally Ambiguous on Almost Every Tree",
+        "doi": "10.5281/zenodo.25720929",
+        "date": "2026-12-28",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25720929"
+      },
+      {
+        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+        "doi": "10.5281/zenodo.25628829",
+        "date": "2026-12-25",
+        "version": "1.1",
+        "url": "https://zenodo.org/records/25628829"
+      },
+      {
+        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
+        "doi": "10.5281/zenodo.25609515",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609515"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-response-spectrum-v2-source.zip",
+        "url": "https://zenodo.org/records/25720929/files/ising-response-spectrum-v2-source.zip"
+      },
+      {
+        "name": "ising-response-spectrum-v2-checks.zip",
+        "url": "https://zenodo.org/records/25720929/files/ising-response-spectrum-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.87.410"
+      }
+    ],
+    "pages": 26,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25721006",
+    "topic": "astro",
+    "date": "2026-12-28",
+    "original": "Does Spatially Resolved Stellar Spectroscopy Break the Mass-Sheet Degeneracy?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25721006",
+    "family": "10.5281/zenodo.25721005",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25721006",
+    "license": "cc-by-4.0",
+    "abstract": "We construct a stable spherical lens for which increasingly rich finite spectroscopy leaves a continuous ambiguity in the Hubble constant. Each experiment can prescribe the full radial profiles of all even velocity moments through any finite order, together with finitely many localized spectral readings. An internal redistribution changes the force within the stellar population while preserving these data, the images of a rescaled source and the delays in seconds. One reference galaxy works for a countable sequence of experiments. The competing galaxy and the permitted interval can depend on the experiment. Separately, we test two force scales on SDSS J0029−0055. Orbit populations differing by 10% in force can fit the same inner kinematics and photometry. Higher resolution light also rules out an entire class of orbit populations for a steeper trial field. These two tests distinguish the leverage of a particular observation from uniqueness over the dynamical model class.",
+    "keywords": [
+      "strong gravitational lensing",
+      "mass-sheet degeneracy",
+      "stellar kinematics",
+      "time-delay cosmography",
+      "Hubble constant"
+    ],
+    "versions": [
+      {
+        "title": "Does Spatially Resolved Stellar Spectroscopy Break the Mass-Sheet Degeneracy?",
+        "doi": "10.5281/zenodo.25721006",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721006"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "lensing-spectroscopy-checks.zip",
+        "url": "https://zenodo.org/records/25721006/files/lensing-spectroscopy-checks.zip"
+      },
+      {
+        "name": "lensing-spectroscopy-source.zip",
+        "url": "https://zenodo.org/records/25721006/files/lensing-spectroscopy-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25665360"
+      }
+    ],
+    "pages": 23,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25721008",
+    "topic": "ising",
+    "date": "2026-12-28",
+    "original": "Brownian Motion and the Microscopic Clock of Critical Ising Paths",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25721008",
+    "family": "10.5281/zenodo.25721007",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25721008",
+    "license": "cc-by-4.0",
+    "abstract": "In the critical nearest-neighbour Ising model on the integer lattice in dimension d > 4, follow the odd bonds of the point-to-infinity current in a fixed order of directions. Count one unit of time for every traversal, including revisits. We prove convergence in this time to Brownian motion and identify the diffusion coefficient by a distant-site occupation ratio. The variance per coordinate per step strictly exceeds that of nonbacktracking walk. Changing only the local priority of the directions can change the limiting variance: two explicit orders differ in relative speed by 1/(2(2d)³) + O(d⁻⁴) as d tends to infinity. The proof uses eventual agreement after a finite change in the parity configuration and a stationary law viewed from a typical edge.",
+    "keywords": [
+      "critical Ising model",
+      "random currents",
+      "Brownian motion",
+      "invariance principle",
+      "diffusion coefficient"
+    ],
+    "versions": [
+      {
+        "title": "Brownian Motion and the Microscopic Clock of Critical Ising Paths",
+        "doi": "10.5281/zenodo.25721008",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721008"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-path-clock-source.zip",
+        "url": "https://zenodo.org/records/25721008/files/ising-path-clock-source.zip"
+      },
+      {
+        "name": "ising-path-clock-checks.zip",
+        "url": "https://zenodo.org/records/25721008/files/ising-path-clock-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRev.162.480"
+      }
+    ],
+    "pages": 27,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25721010",
+    "topic": "graphs",
+    "date": "2026-12-28",
+    "original": "Ehrhart Roots Are Dense in the Complex Plane Already at Width Three",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25721010",
+    "family": "10.5281/zenodo.25721009",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25721010",
+    "license": "cc-by-4.0",
+    "abstract": "Every complex number is a limit of simple roots of Ehrhart polynomials of order polytopes of graded posets of width three. For a vertical segment of length L avoiding the integers, outside finitely many exceptional real parts, one sequence of polynomials places L log N/(2π) + O(1) simple zeros in a tube of width O(1/log N) about it. Here N counts repeated blocks. Every real number is also a limit of simple real roots in the same class. All our numerators h* are palindromic with only negative real zeros. The construction repeats a fixed poset of 21 elements. A terminal chain tunes the competition between the endpoint and an interior maximum in a beta integral. A single auxiliary block selects the sign needed for real roots. No rescaling of the variable is made.",
+    "keywords": [
+      "Ehrhart polynomials",
+      "order polytopes",
+      "partially ordered sets",
+      "root distribution",
+      "lattice polytopes"
+    ],
+    "versions": [
+      {
+        "title": "Ehrhart Roots Are Dense in the Complex Plane Already at Width Three",
+        "doi": "10.5281/zenodo.25721010",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721010"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "width-three-roots-checks.zip",
+        "url": "https://zenodo.org/records/25721010/files/width-three-roots-checks.zip"
+      },
+      {
+        "name": "width-three-roots-source.zip",
+        "url": "https://zenodo.org/records/25721010/files/width-three-roots-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25721012",
+    "topic": "graphs",
+    "date": "2026-12-28",
+    "original": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25721012",
+    "family": "10.5281/zenodo.25721011",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25721012",
+    "license": "cc-by-4.0",
+    "abstract": "In a simple d-regular bipartite graph, prescribe k of the d edges at every vertex. The logarithm of the number of feasible subgraphs per vertex exceeds the Bethe estimate by at most (1/2 + o(1))(log d)/d, uniformly in the graph and in k/d on compact subintervals of (0,1). Complete bipartite graphs attain the leading constant at every such density. We reveal one side of the graph in random order. Conditioning a product predictor on its required sum reduces the question to estimating a single lattice probability. An entropy bound controls late exposures, and an exponential tilt recovers the sharp constant away from the end of the order.",
+    "keywords": [
+      "regular factors",
+      "bipartite graphs",
+      "entropy bounds",
+      "Bethe approximation",
+      "asymptotic enumeration"
+    ],
+    "versions": [
+      {
+        "title": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
+        "doi": "10.5281/zenodo.25721012",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721012"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "regular-factor-entropy-checks.zip",
+        "url": "https://zenodo.org/records/25721012/files/regular-factor-entropy-checks.zip"
+      },
+      {
+        "name": "regular-factor-entropy-source.zip",
+        "url": "https://zenodo.org/records/25721012/files/regular-factor-entropy-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628520"
+      }
+    ],
+    "pages": 10,
+    "html": true
+  },
+  {
+    "id": "25689571",
+    "topic": "learning",
+    "date": "2026-12-28",
+    "original": "Same Prompt, Different Answers: Consistency and Repair of KV Caches",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25720932",
+    "family": "10.5281/zenodo.25689570",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720932",
+    "license": "cc-by-4.0",
+    "abstract": "After an edit, a language model can retrieve the right order number and name a product from a different order. On 381 directed edits for which full computation answers both questions correctly, refreshing both identifiers retains 377 direct answers but fails on the product in 296 of those cases. A repaired cache row can inherit old state from a predecessor that is itself repaired later. We show how to recover exact structural validity in a dense causal decoder with fixed positions using a version and a depth per row. When approximate reuse is acceptable, we separately measure the cost of rebuilding private rows over an immutable suffix. On 24 long templates, construction makes this approach slower for the first version. Including a second version brings cumulative speedups of 1.75× and 1.62× on two checkpoints. Their generation sequences change in zero and seven of 48 requests, respectively.",
+    "keywords": [
+      "KV cache",
+      "incremental inference",
+      "large language models",
+      "cache consistency",
+      "transformers",
+      "context editing"
+    ],
+    "versions": [
+      {
+        "title": "Same Prompt, Different Answers: Consistency and Repair of KV Caches",
+        "doi": "10.5281/zenodo.25720932",
+        "date": "2026-12-28",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25720932"
+      },
+      {
+        "title": "Same Prompt, Different Answers: The Hidden History of KV Caches",
+        "doi": "10.5281/zenodo.25689571",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689571"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "kv-edit-history-v2-source.zip",
+        "url": "https://zenodo.org/records/25720932/files/kv-edit-history-v2-source.zip"
+      },
+      {
+        "name": "kv-edit-history-v2-checks.zip",
+        "url": "https://zenodo.org/records/25720932/files/kv-edit-history-v2-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 17,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25609413",
+    "topic": "fk",
+    "date": "2026-12-28",
+    "original": "One arm and the near-critical cluster law in five-dimensional FK–Ising",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720947",
+    "family": "10.5281/zenodo.25609412",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720947",
+    "license": "cc-by-4.0",
+    "abstract": "For the critical nearest-neighbour FK–Ising model on the five-dimensional integer lattice, the probability that the origin cluster reaches distance n is of order n^(−3/2), as conjectured by van Engelenburg, Garban, Panis and Severo. Its volume tail is of order m^(−3/7). At inverse temperature βc − t we obtain two-sided one-arm bounds with exponential factors on the scale n√t. The proof estimates the information in a single cluster. Averaging the loss of a two-point function upon deletion of that cluster gives an exact three-site connection probability. Summing this loss over scales bounds the Fisher information by a constant times the susceptibility to the power 5/4. We also determine how much of a cluster one needs to observe to distinguish two temperatures. At inverse temperatures βc − s and βc − t with 0 ≤ s < t small, the Hellinger distance between the cluster laws is of order t^(3/8) − s^(3/8). For suitable constants 0 < a < b, a positive fraction of the integers k in [a t^(−7/4), b t^(−7/4)] preserve this order when the observation is reduced to the single bit indicating whether cluster volume is at least k.",
+    "keywords": [
+      "FK-Ising model",
+      "critical phenomena",
+      "one-arm probability",
+      "Fisher information",
+      "random clusters",
+      "near-critical percolation"
+    ],
+    "versions": [
+      {
+        "title": "One arm and the near-critical cluster law in five-dimensional FK–Ising",
+        "doi": "10.5281/zenodo.25720947",
+        "date": "2026-12-28",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25720947"
+      },
+      {
+        "title": "The One-Arm Probability for Five-Dimensional FK–Ising",
+        "doi": "10.5281/zenodo.25609413",
+        "date": "2026-12-25",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25609413"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-five-arm-v2-checks.zip",
+        "url": "https://zenodo.org/records/25720947/files/fk-five-arm-v2-checks.zip"
+      },
+      {
+        "name": "fk-five-arm-v2-source.zip",
+        "url": "https://zenodo.org/records/25720947/files/fk-five-arm-v2-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 13,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25332540",
+    "topic": "graphs",
+    "date": "2026-12-28",
+    "original": "Disjoint paths and log-concavity in random networks",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25720964",
+    "family": "10.5281/zenodo.25332539",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25720964",
+    "license": "cc-by-4.0",
+    "abstract": "For independent bond percolation on a locally finite graph, the probability of at least k edge-disjoint open paths between two fixed vertices is log-concave in k. This proves a conjecture of Gladkov (2024). More generally, maximum flow preserves log-concavity of the tails of independent nonnegative integer capacities. We encode the feasibility probabilities of all integral demands by Lorentzian polynomials. The key is to record each attainable load vector once, however many flows realise it. The same construction characterises dependent choices at a vertex. If the open outgoing arcs form a uniformly chosen member of a family of r-subsets, the choice preserves the Lorentzian property in every network exactly when the family consists of all bases of a matroid.",
+    "keywords": [
+      "Maximum flow",
+      "Network reliability",
+      "Percolation",
+      "Log-concavity",
+      "Lorentzian polynomials",
+      "Edge-disjoint paths",
+      "matroids"
+    ],
+    "versions": [
+      {
+        "title": "Disjoint paths and log-concavity in random networks",
+        "doi": "10.5281/zenodo.25720964",
+        "date": "2026-12-28",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25720964"
+      },
+      {
+        "title": "Log-Concavity of Maximum Flows in Random Networks",
+        "doi": "10.5281/zenodo.25332540",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25332540"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "random-network-flows-v2-source.zip",
+        "url": "https://zenodo.org/records/25720964/files/random-network-flows-v2-source.zip"
+      },
+      {
+        "name": "random-network-flows-v2-checks.zip",
+        "url": "https://zenodo.org/records/25720964/files/random-network-flows-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.2307/3213860"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4007/annals.2020.192.3.4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1515/9781400875184"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2307/1426466"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5802/alco.179"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00605-025-02134-6"
+      }
+    ],
+    "pages": 9,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25578116",
     "topic": "correspondence",
     "date": "2026-12-27",
@@ -434,72 +1205,6 @@
     "pages": 582,
     "html": false,
     "form": "monograph"
-  },
-  {
-    "id": "25689571",
-    "topic": "learning",
-    "date": "2026-12-27",
-    "original": "Same Prompt, Different Answers: The Hidden History of KV Caches",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": [
-          "Astrmira Research Society",
-          "Astrmira Tech."
-        ]
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": [
-          "Astrmira Research Society",
-          "Astrmira Tech."
-        ]
-      }
-    ],
-    "doi": "10.5281/zenodo.25689571",
-    "family": "10.5281/zenodo.25689570",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25689571",
-    "license": "cc-by-4.0",
-    "abstract": "What does it mean to undo an edit to a language model's context? In a controlled retail lookup, two questions branch off the same repaired key–value cache. One asks for the requested order, the other for its first product. On 381 directed edits for which Qwen2.5-3B answers both correctly after full computation, refreshing both order identifiers preserves 377 direct answers. In 296 of these 377 cases the product is wrong. The mechanism is temporal: a refreshed row can inherit an obsolete state from another row whose own entry is later repaired. We construct schedules with matching per-row version histories, last write times and work, but different predictions. For a fixed suffix in a dense causal decoder, one depth per row in addition to the version characterizes structural validity. A backward scan gives the unique least set of rows to recompute. Experiments on evidence revisions, order selection and recurrent edits separate this guarantee from recovery of a particular answer. A shared immutable context supports a second operating point when many variants must coexist.",
-    "keywords": [
-      "KV cache",
-      "incremental inference",
-      "large language models",
-      "cache consistency",
-      "transformers",
-      "context editing"
-    ],
-    "versions": [
-      {
-        "title": "Same Prompt, Different Answers: The Hidden History of KV Caches",
-        "doi": "10.5281/zenodo.25689571",
-        "date": "2026-12-27",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25689571"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "kv-edit-history-source.zip",
-        "url": "https://zenodo.org/records/25689571/files/kv-edit-history-source.zip"
-      },
-      {
-        "name": "kv-edit-history-checks.zip",
-        "url": "https://zenodo.org/records/25689571/files/kv-edit-history-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 14,
-    "html": true
   },
   {
     "id": "25609698",
@@ -1968,70 +2673,6 @@
     ],
     "pages": 19,
     "html": true
-  },
-  {
-    "id": "25628962",
-    "topic": "graphs",
-    "date": "2026-12-25",
-    "original": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25628962",
-    "family": "10.5281/zenodo.25628961",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25628962",
-    "license": "cc-by-4.0",
-    "abstract": "Which connected Eulerian graphs come closest to the clique bound once equality is excluded? We give a computer-assisted proof of the degree-product bound proposed by Schrijver, together with a componentwise strengthening. Charge each vertex of a noncomplete component log(d+1)/d³ at its actual degree d. The two smallest ratios of logarithmic deficit to charge among connected noncomplete graphs are 0.302048… and 0.373391…. They occur only on two five-vertex graphs. Every other such graph has ratio at least 0.374. The argument combines a random ordering of the vertices with exact comparisons across small cuts. We present the reduction and the global summation here. The accompanying proof supplement contains the local inequalities, finite certificates and analytic estimates for unbounded degrees.",
-    "keywords": [
-      "Eulerian orientations",
-      "Schrijver conjecture",
-      "extremal graph theory",
-      "stability"
-    ],
-    "versions": [
-      {
-        "title": "Eulerian Orientations in Mixed Degrees and the First Two Stability Constants",
-        "doi": "10.5281/zenodo.25628962",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25628962"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "mixed-eulerian-checks.zip",
-        "url": "https://zenodo.org/records/25628962/files/mixed-eulerian-checks.zip"
-      },
-      {
-        "name": "mixed-eulerian-source.zip",
-        "url": "https://zenodo.org/records/25628962/files/mixed-eulerian-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25609715"
-      }
-    ],
-    "pages": 21,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25629005",
@@ -3516,77 +4157,6 @@
     "html": true
   },
   {
-    "id": "25609515",
-    "topic": "ising",
-    "date": "2026-12-25",
-    "original": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25628829",
-    "family": "10.5281/zenodo.25609514",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25628829",
-    "license": "cc-by-4.0",
-    "abstract": "Two attachment sites of a sixteen-vertex tree produce ferromagnets with identical zero-field covariance spectra at every positive temperature. All bonds have the same strength and degrees are at most three. The limiting Lee–Yang edges differ, with linearly many zeros between them. Repeated grouping preserves any prescribed finite number of magnetization moments as well. For an active experiment we recover the entire magnetization law of an n-spin ferromagnet from ⌊n/2⌋ first zeros under uniform pair feedback. This count is optimal. Every choice of distinct settings works through nine spins, and the first counterexample occurs at ten.",
-    "keywords": [
-      "Lee-Yang zeros",
-      "Ising model",
-      "inverse problems",
-      "susceptibility",
-      "spectral graph theory"
-    ],
-    "versions": [
-      {
-        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
-        "doi": "10.5281/zenodo.25628829",
-        "date": "2026-12-25",
-        "version": "1.1",
-        "url": "https://zenodo.org/records/25628829"
-      },
-      {
-        "title": "Can the Linear Response Spectrum Hear the Lee–Yang Edge?",
-        "doi": "10.5281/zenodo.25609515",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609515"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ising-response-spectrum-source.zip",
-        "url": "https://zenodo.org/records/25628829/files/ising-response-spectrum-source.zip"
-      },
-      {
-        "name": "ising-response-spectrum-checks.zip",
-        "url": "https://zenodo.org/records/25628829/files/ising-response-spectrum-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1103/PhysRev.87.410"
-      }
-    ],
-    "pages": 12,
-    "html": true
-  },
-  {
     "id": "25609517",
     "topic": "probability",
     "date": "2026-12-25",
@@ -3650,65 +4220,6 @@
     ],
     "relations": [],
     "pages": 7,
-    "html": true
-  },
-  {
-    "id": "25609413",
-    "topic": "fk",
-    "date": "2026-12-25",
-    "original": "The One-Arm Probability for Five-Dimensional FK–Ising",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25609413",
-    "family": "10.5281/zenodo.25609412",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25609413",
-    "license": "cc-by-4.0",
-    "abstract": "At criticality on ℤ⁵ the free FK–Ising cluster of the origin reaches distance n with probability comparable to n^(−3/2). Its volume exceeds m with probability comparable to m^(−3/7). We bound the Fisher information of a single observed cluster as the temperature varies inside a box. At each parameter the loss of a two-point function after deletion of that cluster is exactly a three-site connectivity probability in expectation. A local third moment then supplies the gain in the upper bound.",
-    "keywords": [
-      "FK-Ising model",
-      "critical phenomena",
-      "one-arm probability",
-      "Fisher information",
-      "random clusters"
-    ],
-    "versions": [
-      {
-        "title": "The One-Arm Probability for Five-Dimensional FK–Ising",
-        "doi": "10.5281/zenodo.25609413",
-        "date": "2026-12-25",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25609413"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-five-arm-checks.zip",
-        "url": "https://zenodo.org/records/25609413/files/fk-five-arm-checks.zip"
-      },
-      {
-        "name": "fk-five-arm-source.zip",
-        "url": "https://zenodo.org/records/25609413/files/fk-five-arm-source.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 5,
     "html": true
   },
   {
@@ -7894,66 +8405,6 @@
       }
     ],
     "pages": 15,
-    "html": true
-  },
-  {
-    "id": "25332540",
-    "topic": "graphs",
-    "date": "2026-12-17",
-    "original": "Log-Concavity of Maximum Flows in Random Networks",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25332540",
-    "family": "10.5281/zenodo.25332539",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25332540",
-    "license": "cc-by-4.0",
-    "abstract": "Let F be the maximum flow between two vertices of a network with independent nonnegative integer capacities. We prove that Pr(F ≥ k) is log-concave in k whenever the same holds for the tail of each capacity. This condition on the individual laws is necessary for a theorem valid on every network. For Bernoulli edges the result proves Gladkov's conjecture on edge-disjoint open paths. The proof works with all integral net demands at once. We decouple the two directions of an undirected edge, encode transport by orientation reversal, and obtain the feasibility probabilities as coefficients of a Lorentzian polynomial. A series representation extends the argument from log-concave masses to log-concave tails.",
-    "keywords": [
-      "Maximum flow",
-      "Network reliability",
-      "Percolation",
-      "Log-concavity",
-      "Lorentzian polynomials",
-      "Edge-disjoint paths"
-    ],
-    "versions": [
-      {
-        "title": "Log-Concavity of Maximum Flows in Random Networks",
-        "doi": "10.5281/zenodo.25332540",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25332540"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "random-network-flows-source.zip",
-        "url": "https://zenodo.org/records/25332540/files/random-network-flows-source.zip"
-      },
-      {
-        "name": "random-network-flows-checks.zip",
-        "url": "https://zenodo.org/records/25332540/files/random-network-flows-checks.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 7,
     "html": true
   },
   {

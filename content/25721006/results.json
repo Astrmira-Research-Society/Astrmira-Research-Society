@@ -1,0 +1,67 @@
+[
+  {
+    "id": "one-galaxy",
+    "group": "The limits of finite spectroscopy",
+    "title": "One stable reference galaxy for countably many experiments",
+    "statement": "With one source plane and finitely many luminous populations, a single spherical equilibrium admits a continuous internal mass-sheet ambiguity for each experiment in a countable list. The Hubble constant scales by λ while the exterior deflection and shear beyond C stay unchanged. The interval can depend on the experiment.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "whole-profiles",
+    "title": "Matching entire radial profiles",
+    "statement": "For every finite moment order the construction preserves luminosities and the prescribed even velocity moments at every projected radius. Scaling the source and Hubble constant together preserves relative imaging data on the disk and delays in seconds while the force changes at occupied radii.",
+    "source": "§2, moment lemma",
+    "page": 2
+  },
+  {
+    "id": "spectral-controls",
+    "title": "Adding localized spectral measurements",
+    "statement": "Smooth signed changes to the stellar distribution can control a finite family of the specified independent spectral measurements while leaving the required radial moments fixed. The rank argument passes from a logarithmic field to finite self-gravitating spheres.",
+    "source": "§3, Claims A and B",
+    "page": 6
+  },
+  {
+    "id": "velocity-endpoint",
+    "title": "How the infinite experiment recovers the force",
+    "statement": "For tracers filling the interior to the tidal binding cutoff, the endpoint of the intrinsic velocity law determines the relative potential. All even moments at each radius recover this endpoint by a root limit.",
+    "source": "§4.6",
+    "page": 14
+  },
+  {
+    "id": "two-force-scales",
+    "group": "Tests on SDSS J0029−0055",
+    "title": "A ten per cent force difference in the same six rings",
+    "statement": "Two logarithmic potentials with a 10% force difference admit positive orbit populations with the same angular light profile. They fit the six KCWI RMS speeds at χ² = 7.35 each and agree in the second, fourth, sixth and eighth moments in those rings.",
+    "source": "§5 and Figure 1",
+    "page": 14
+  },
+  {
+    "id": "profile-distance",
+    "title": "How close are the smoothed line profiles?",
+    "statement": "At Gaussian smoothing of 38 km/s the largest numerical total variation bound is 8.26 × 10⁻⁵. The empirical stellar mix gives an RMS spectral difference at most 1.21 × 10⁻⁶ of the median continuum. These are pairwise comparisons.",
+    "source": "§5, §5.3",
+    "page": 14
+  },
+  {
+    "id": "external-sheet",
+    "title": "Translating the force ratio into a distance ambiguity",
+    "statement": "In the illustrative external-sheet model the ratio of squared circular speeds is also the Hubble-constant ratio preserving the time delays. The observed J0029 rings provide a kinematic test, not a time-delay estimate of the Hubble constant.",
+    "source": "§5.4",
+    "page": 18
+  },
+  {
+    "id": "steep-field",
+    "title": "Sharper photometry excludes a whole trial field",
+    "statement": "A global density law proportional to r^(−2.68747) fits the six RMS speeds at χ² = 3.95 and the coarser Keck light constraints. Under the stated spherical and observational assumptions, HST light excludes all bound stellar populations in that field across mass normalizations.",
+    "source": "§6 and Figure 2",
+    "page": 18
+  },
+  {
+    "id": "orbit-certificate",
+    "title": "An exclusion independent of the sampled orbit library",
+    "statement": "Linear combinations of the light and velocity constraints give inequalities checked orbit by orbit. Overlapping forbidden intervals cover the possible mass normalizations, with a continuum check on the shells.",
+    "source": "§§6.2–6.4",
+    "page": 19
+  }
+]

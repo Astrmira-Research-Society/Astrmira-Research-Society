@@ -1,0 +1,81 @@
+[
+  {
+    "id": "edge-clock",
+    "group": "From traversals to Brownian time",
+    "title": "Brownian motion in the original microscopic clock",
+    "statement": "For critical nearest-neighbour Ising in integer dimension d > 4, the ordered path through odd bonds of the point-to-infinity current converges diffusively with one time unit per traversal, including revisits. Its variance rate is 1/(A₀ k), using the two-point amplitude and the limiting distant-site occupation ratio.",
+    "source": "Theorem 1, (1)–(2)",
+    "page": 1
+  },
+  {
+    "id": "occupation-clock",
+    "title": "The joint occupation limit fixes the time change",
+    "statement": "The rescaled occupation measure converges jointly to Brownian occupation multiplied by A₀ k. The chronological time change is deterministic and linear, including in dimension five. Fixed absolutely continuous reweightings preserve convergence.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "finite-edits",
+    "title": "A finite change can delay the path without changing its tail",
+    "statement": "The odd graph almost surely has one infinite component with one end and infinitely many separating bridges. The bridge argument gives eventual agreement up to a time shift after an admissible finite parity change.",
+    "source": "§3",
+    "page": 4
+  },
+  {
+    "id": "stationary-edge",
+    "title": "The microscopic future seen from a typical traversal",
+    "statement": "The Cesàro averages of shifts converge in total variation on entire future increment sequences to a stationary ergodic law absolutely continuous with respect to the original law. Bounded future observables satisfy an almost sure time-average theorem.",
+    "source": "§5, (15)",
+    "page": 7
+  },
+  {
+    "id": "spatial-pin",
+    "title": "A local representation of the occupation constant",
+    "statement": "Two independent one-source fields and a vacuum law give a second representation of the distant-site conversion factor. At memory radius h the truncation error is O(h^(4−d)).",
+    "source": "§6",
+    "page": 8
+  },
+  {
+    "id": "decorated-bridges",
+    "group": "Geometry and speed",
+    "title": "Distance and resistance per traversal",
+    "statement": "Under the vacuum connectivity estimate (G1), the decorated network has positive bridge density. Along the path, graph distance and effective resistance have deterministic positive linear rates uniformly on bounded rescaled time intervals. The estimate covers the odd support and the positive support of one current.",
+    "source": "§8.1, (G1)–(G2)",
+    "page": 10
+  },
+  {
+    "id": "repeated-hits",
+    "title": "Counting visits and counting different sites disagree",
+    "statement": "Four-step returns have positive stationary probability. The distinct-site rate is strictly below one, so counting a distant site only once changes the conversion from spatial observations to elapsed time.",
+    "source": "§9.5",
+    "page": 20
+  },
+  {
+    "id": "variance-comparison",
+    "title": "Faster diffusion than nonbacktracking walk",
+    "statement": "For every fixed direction priority in every d ≥ 5 the per-coordinate variance per traversed odd edge is strictly greater than 1/(d − 1) for nonbacktracking walk, itself above 1/d for simple random walk.",
+    "source": "§9, (F1)",
+    "page": 16
+  },
+  {
+    "id": "order-effect",
+    "title": "The first speed correction from direction priority",
+    "statement": "For paired opposite directions P and positive directions first S, the variance ratio D_P/D_S is 1 − 1/(2(2d)³) + O(d⁻⁴). This proves distinct speeds in sufficiently high dimension and leaves the comparison in dimension five open.",
+    "source": "§10.1, (J1)",
+    "page": 22
+  },
+  {
+    "id": "square-detour",
+    "title": "A four-edge detour records the priority",
+    "statement": "The first order-sensitive term comes from how the two priorities treat a square attached to the path. The example uses the same occupied bonds and changes the traversal count by four.",
+    "source": "§§10.6–10.7, Figure 1",
+    "page": 26
+  },
+  {
+    "id": "block-mass",
+    "title": "Recovering elapsed time from bridge blocks",
+    "statement": "In networks satisfying (G1) the vertex mass indexed by bridge blocks and the traversal count have proportional limits on fixed macroscopic time intervals. A spatial localization claim would also require control of the spread of each block.",
+    "source": "Time recovered from a spatial observation",
+    "page": 27
+  }
+]

@@ -1,44 +1,96 @@
 [
   {
+    "id": "typical-trees",
+    "group": "What passive measurements cannot distinguish",
+    "title": "A linear number of possible first-zero curves on almost every tree",
+    "statement": "For a uniform labelled or unlabelled tree with a common positive coupling, with probability tending to one at least cn trees including the sampled one share its degree sequence, all-temperature response spectra, any fixed moment cutoff and fixed anonymous probe budget. Their first-zero curves are strictly ordered for every positive inverse temperature.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
     "id": "identical-response-spectra-with-different-lee-yang-edges",
-    "title": "Identical response spectra with different Lee–Yang edges",
-    "statement": "Two sequences of trees of maximum degree three with a common positive bond strength have identical zero-field covariance spectra and uniform susceptibilities at every positive temperature. Their limiting first zeros differ. A positive fraction of one sequence’s zeros lie below the other edge.",
-    "page": 1,
-    "source": "Theorem 1, §§2–4"
+    "title": "Equal spectra with macroscopically different edges",
+    "statement": "Two sequences of trees of maximum degree three with one common coupling have identical response spectra and susceptibilities at every temperature. Their limiting first zeros differ, with a positive fraction of the zeros of one sequence below the other edge.",
+    "source": "Theorem 2 and §6",
+    "page": 1
   },
   {
     "id": "changing-only-the-attachment-site",
     "title": "Changing only the attachment site",
     "statement": "Attaching the same sixteen-vertex tree to a path through either of two marked vertices changes the nonlinear field transmitted to the host. The cubic difference has a definite sign that persists up to the first singularity.",
-    "page": 2,
-    "source": "§2, Figure 1"
+    "source": "§2.1 and Figure 1",
+    "page": 3
   },
   {
     "id": "matching-anonymous-probes-across-a-temperature-sweep",
     "title": "Matching anonymous probes across a temperature sweep",
     "statement": "At grouping level j let k = 2^j. The joint law of the restricted resolvent agrees on fewer than k uniformly sampled distinct sites. Covariance restrictions and the corresponding spin marginals agree on fewer than 2k sites, keeping the probes matched across temperatures.",
-    "page": 5,
-    "source": "§3.1"
+    "source": "§§3.1–3.3",
+    "page": 6
   },
   {
     "id": "finitely-many-magnetization-moments-still-leave-a-gap",
     "title": "Finitely many magnetization moments still leave a gap",
     "statement": "Repeated grouping can match any prescribed finite number of magnetization moments. The path construction retains a strict interval between limiting edges with linearly many zeros of one sequence in that interval.",
-    "page": 7,
-    "source": "§§3.3–4"
+    "source": "§6",
+    "page": 11
+  },
+  {
+    "id": "growing-budget",
+    "title": "Ambiguity survives a growing observation budget",
+    "statement": "When both cutoffs grow as a sufficiently small multiple of √(log n), a typical tree still admits at least a positive power of n distinct first-zero curves with the prescribed observations.",
+    "source": "§4.3 and Theorem 1",
+    "page": 10
+  },
+  {
+    "id": "cumulant-order",
+    "title": "Strict separation after the matched cumulants",
+    "statement": "For the grouped attachment construction the model with the earlier first zero has strictly larger absolute magnetization cumulants at every subsequent even order after the matched range. The corresponding later power sums of inverse squared tangent zeros are ordered as well.",
+    "source": "§2.3",
+    "page": 5
+  },
+  {
+    "id": "probe-threshold",
+    "title": "The first anonymous probe that works",
+    "statement": "At level j with k = 2ʲ, the first distinguishing sample has size 2k for physical covariance and k for restrictions of all matrix powers. Adding one leaf indicator per sampled site to the covariance experiment suffices for the smaller threshold under the stated temperature access.",
+    "source": "§5",
+    "page": 10
+  },
+  {
+    "id": "moment-ceiling",
+    "group": "Quantitative separation",
+    "title": "An upper bound from magnetization moments alone",
+    "statement": "For n spins with moments matched through degree 2k and first angles in a compact interior range, the angular gap is O((log n)²/k²).",
+    "source": "§7, Theorem 4",
+    "page": 13
+  },
+  {
+    "id": "polynomial-gap",
+    "title": "Polynomial-size trees attain the logarithmic factor",
+    "statement": "Decorated paths of polynomial size in k achieve first-angle separation of order (log k)²/k² with the same all-temperature spectra, matched moments through degree 2k and agreement of anonymous probes up to order proportional to k.",
+    "source": "§9, Theorem 4",
+    "page": 17
+  },
+  {
+    "id": "bounded-gap",
+    "title": "Approaching exponent two with bounded degree",
+    "statement": "For each ε > 0, a degree bound depending only on ε and at most seven fixed positive interaction strengths permit gaps at least c(ε) k^(−2−ε) at inverse temperature one.",
+    "source": "§10, Theorem 4",
+    "page": 20
   },
   {
     "id": "the-optimal-number-of-first-zero-measurements",
+    "group": "Active measurements",
     "title": "The optimal number of first-zero measurements",
     "statement": "For a zero-field n-spin ferromagnet with finite couplings, suitable positive uniform pair-feedback settings recover the full magnetization law from ⌊n/2⌋ exact first angular zeros. Even a deterministic adaptive design cannot generally use fewer readings.",
-    "page": 9,
-    "source": "Theorem 2 and §5"
+    "source": "Theorem 3 and §11",
+    "page": 23
   },
   {
     "id": "ten-spins-are-the-first-obstruction-to-arbitrary-settings",
     "title": "Ten spins are the first obstruction to arbitrary settings",
     "statement": "For two through nine spins every set of ⌊n/2⌋ distinct positive feedback settings works for every system. Starting at ten spins, open sets of failing designs occur arbitrarily close to zero feedback.",
-    "page": 10,
-    "source": "§6"
+    "source": "Theorem 3 and §12",
+    "page": 24
   }
 ]

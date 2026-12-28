@@ -1,37 +1,95 @@
 [
   {
     "id": "the-five-dimensional-one-arm-probability",
+    "group": "Radius and mass",
     "title": "The five-dimensional one-arm probability",
     "statement": "At criticality for the free nearest-neighbor FK–Ising model on ℤ⁵, the probability that the origin reaches the boundary of a box of radius n has order n^(−3/2). The upper bound matches the earlier lower bound of van Engelenburg, Garban, Panis and Severo.",
-    "page": 1,
-    "source": "Theorem 1 and §4"
+    "source": "Theorem 1, (1.1)",
+    "page": 1
+  },
+  {
+    "id": "near-critical-arm",
+    "title": "The crossover at the correlation length",
+    "statement": "At inverse temperature βc − t the one-arm probability lies between c n^(−3/2) exp(−C n√t) and C n^(−3/2) exp(−c n√t), uniformly for small t ≥ 0. The powers have no logarithmic loss.",
+    "source": "Theorem 1 and §3.2",
+    "page": 1
   },
   {
     "id": "the-root-cluster-volume-tail",
-    "title": "The root cluster volume tail",
-    "statement": "The probability that the critical cluster contains at least m vertices has order m^(−3/7). Conditional on reaching a distant annulus at scale n, the cluster has a probability bounded away from zero of placing order n^(7/2) vertices there.",
-    "page": 5,
-    "source": "Theorem 1 and §5"
+    "title": "The volume tail in a near-critical window",
+    "statement": "The probability of at least m vertices in the origin cluster is of order m^(−3/7) whenever t m^(4/7) stays bounded, including at criticality. Constants may depend on the window bound.",
+    "source": "Theorem 1, (1.2)",
+    "page": 1
+  },
+  {
+    "id": "correlation-lower",
+    "title": "A pointwise lower bound beyond the correlation length",
+    "statement": "At distance r ≥ 1 the two-point function is bounded below by c r⁻³ exp(−C r√t). This keeps the polynomial prefactor in the subcritical range.",
+    "source": "Lemma 4",
+    "page": 6
+  },
+  {
+    "id": "annulus-mass",
+    "title": "The amount of mass carried into an annulus",
+    "statement": "For n√t bounded, the probability of placing between two fixed positive multiples of n^(7/2) vertices in the specified annulus has order n^(−3/2). The multiples can depend on the bound for n√t.",
+    "source": "§3.3, (3.6)",
+    "page": 7
+  },
+  {
+    "id": "thin-crossing",
+    "title": "A long crossing with little mass is exponentially suppressed",
+    "statement": "The probability of reaching 2n with at most m vertices in the specified shell is bounded by C times the one-arm probability to n times exp(−c(n^(7/2)/m)^(2/5)). The volume tail is at least c m^(−3/7) exp(−C m t^(7/4)).",
+    "source": "Proposition 5",
+    "page": 7
+  },
+  {
+    "id": "box-hit",
+    "title": "A box hit costs order r^(7/2) in expected visits",
+    "statement": "For a source outside the doubled box the probability of reaching the inner box is at most C r^(−7/2) times the expected cluster mass in the doubled box.",
+    "source": "Lemma 6",
+    "page": 8
   },
   {
     "id": "an-information-bound-for-one-observed-cluster",
-    "title": "An information bound for one observed cluster",
-    "statement": "When couplings vary locally, the Fisher information of the observed root cluster can be bounded using pair and triple connections. The expected loss of a pair correlation when the root cluster is deleted equals the probability that the root and the two sites connect, with both laws evaluated at the same parameters.",
-    "page": 2,
-    "source": "§2, Lemma 2 and equation (5)"
+    "group": "Information in a single cluster",
+    "title": "Cluster deletion and a susceptibility bound",
+    "statement": "The expected loss of a two-point correlation after deleting the root cluster equals the three-site connection probability. Summing the resulting local bounds in five dimensions gives an upper bound C χ^(5/4) on the Fisher information in one root cluster.",
+    "source": "Proposition 3 and §2.1",
+    "page": 3
   },
   {
     "id": "a-local-moment-estimate-across-dimensions",
-    "title": "A local moment estimate across dimensions",
-    "statement": "For a finite set Q, the second moment of the cluster mass in Q is at most its mean times the square root of three times the sum of pair correlations in Q. Summing local bounds over dyadic scales gives information bounds of order at most n^(5/2) in dimension five, n² log n in six and n² above six, uniformly in the exterior volume.",
-    "page": 3,
-    "source": "§3, equations (6)–(7)"
+    "title": "Local second and third moments from spin correlations",
+    "statement": "If M is the mean cluster mass in a finite set and V is the variance of its spin sum, the third moment of the mass is at most 3MV and the second is at most M√(3V).",
+    "source": "§2.2",
+    "page": 4
   },
   {
     "id": "varying-the-temperature-only-inside-the-box",
-    "title": "Varying the temperature only inside the box",
-    "statement": "Lowering the internal coupling by A/n² while keeping the exterior critical costs at most a constant times n^(−3/4) in the upper comparison of square-root arm probabilities. An edge-weighted Simon–Lieb bound controls the lower-temperature endpoint.",
-    "page": 4,
-    "source": "§4, equations (8)–(9)"
+    "title": "Comparing the critical arm with a lower temperature",
+    "statement": "Taking t = A/n² costs O(n^(−3/4)) in square-root event probability. Together with a subcritical exit contraction on dyadic scales, this yields the critical upper bound.",
+    "source": "§§2.4–3.1",
+    "page": 5
+  },
+  {
+    "id": "one-bit",
+    "title": "A positive fraction of volume thresholds preserve the full order",
+    "statement": "For 0 ≤ s < t small, the Hellinger distance between the two cluster laws at βc − s and βc − t has order t^(3/8) − s^(3/8). Volume alone and a positive fraction of single threshold bits at scale t^(−7/4) retain that order. The good set can depend on s and t.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "randomized-bit",
+    "title": "One randomized bit needs only the temperature scale",
+    "statement": "For fixed t, draw a threshold uniformly from the specified interval around t^(−7/4) and report only the threshold bit. Even with the threshold hidden, the same rule retains the Hellinger order simultaneously for every 0 ≤ s < t.",
+    "source": "§5.2",
+    "page": 12
+  },
+  {
+    "id": "conditioned-bit",
+    "title": "The same bits work after conditioning on an arm",
+    "statement": "For every good threshold the conditional distance has order n^(3/4)(t^(3/8) − s^(3/8)), both for the bit and for the full cluster, simultaneously for all radii with n√t sufficiently small.",
+    "source": "Corollary 7",
+    "page": 12
   }
 ]

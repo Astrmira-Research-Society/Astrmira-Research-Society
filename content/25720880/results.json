@@ -1,0 +1,51 @@
+[
+  {
+    "id": "rank-threshold",
+    "title": "Where the uniform coefficient bound first fails",
+    "statement": "Every coefficient of the Ehrhart polynomial of a connected matroid of rank at most three is bounded above by its uniform counterpart. At rank four even the quadratic excess is unbounded for simple connected rational matroids.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "scaled-excess",
+    "title": "An asymptotic for every fixed degree from two onward",
+    "statement": "On 12m + 10 elements the rational family has excess in each fixed degree j ≥ 2 asymptotic to m²(log m)^(j−2) divided by 180(j − 2)!. Rescaling the argument by 1/log m and the polynomial by (log m)²/m² gives the locally uniform limit w² exp(w)/180.",
+    "source": "Theorem 2",
+    "page": 1
+  },
+  {
+    "id": "weighted-relaxation",
+    "title": "Relaxation with individual coordinate weights",
+    "statement": "For weights in the binomial cone C, relaxing a stressed hyperplane increases the weighted lattice count coefficientwise. The comparison survives common sequences of series and parallel extensions.",
+    "source": "Theorem 3",
+    "page": 2
+  },
+  {
+    "id": "paving-extensions",
+    "title": "Beyond paving matroids",
+    "statement": "The uniform upper bound holds for all series-parallel extensions of paving matroids and for their duals.",
+    "source": "Corollary 4",
+    "page": 4
+  },
+  {
+    "id": "star-incidence",
+    "title": "Counting excess by incidences",
+    "statement": "In a simple rank-four matroid the simultaneous flat violations form stars of line-plane incidences. Their contributions reduce the excess to counts for individual lines, planes and incident pairs.",
+    "source": "§4",
+    "page": 7
+  },
+  {
+    "id": "projective-example",
+    "title": "A finite violation on 156 points",
+    "statement": "For the projective geometry PG(3,5), exact finite differences put the excess of the quadratic coefficient over the uniform value between 15.986 and 15.987. This example is separate from the rational family.",
+    "source": "§4.1",
+    "page": 8
+  },
+  {
+    "id": "late-sign",
+    "title": "The first later negative coefficient escapes to infinity",
+    "statement": "The value at one counts the loss of bases. It forces a negative coefficient above degree two for all large m, although the first such degree tends to infinity.",
+    "source": "§9",
+    "page": 14
+  }
+]

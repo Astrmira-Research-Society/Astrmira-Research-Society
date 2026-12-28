@@ -1,0 +1,96 @@
+[
+  {
+    "id": "dimensional-tail",
+    "group": "One star and one tidal sector",
+    "title": "Recovering mass without a separate mass measurement",
+    "statement": "For the stated spherical perfect fluids, all sufficiently high dimensional responses in just one sector determine the gravitational mass, radius, density and pressure profiles. The electric equilibrium sequence or either specified magnetic prescription suffices.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "mass-singularity",
+    "title": "Identifying the exterior scale",
+    "statement": "A singularity of the interpolated exterior reference fixes the mass. With that scale known, the half-line inverse problem recovers the interior through density discontinuities.",
+    "source": "§3.4",
+    "page": 10
+  },
+  {
+    "id": "first-depth",
+    "title": "Where two radial profiles first differ",
+    "statement": "The exponential rate of the moment difference identifies the outermost depth at which the models disagree. The same root law holds along any arithmetic progression of degrees.",
+    "source": "§2.5",
+    "page": 6
+  },
+  {
+    "id": "interface-signature",
+    "title": "A discontinuity and a steep continuous layer leave different traces",
+    "statement": "At a density step the electric delay measure acquires a negative atom. The magnetic delay density instead has a jump. A steep continuous profile in the class cannot produce the electric atom.",
+    "source": "§2.6, (I10)",
+    "page": 6
+  },
+  {
+    "id": "magnetic-moments",
+    "title": "A positive moment representation",
+    "statement": "The irrotational magnetic sequence, after the specified normalization, is represented by a positive measure on the unit interval. An auxiliary dipole solution fixes its total mass.",
+    "source": "§2.7",
+    "page": 7
+  },
+  {
+    "id": "two-scales",
+    "group": "Resolution with finitely many observations",
+    "title": "Height and position have different resolution limits",
+    "statement": "With N consecutive normalized coefficients at absolute error ε, set m = min(N, log(1/ε)). For separated interfaces on fixed interior shells with bounded phase slopes, an unmatched jump has height O(1/m), while a jump of fixed positive strength can move by O(1/m²).",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "mass-resolution",
+    "title": "Different mass resolutions for calibrated sectors",
+    "statement": "In the separated class, calibrated responses bound gravitational mass ambiguity by O(m⁻³) for electric data and O(m⁻⁴) for either magnetic prescription. The interior shell and class bounds stay fixed as m grows.",
+    "source": "§4.1, §4.5",
+    "page": 12
+  },
+  {
+    "id": "weak-step",
+    "title": "What happens as a jump weakens",
+    "statement": "Above the detection scale C/m, a jump of height H must have a counterpart within C/(Hm²) in the depth coordinate. Weakening the jump degrades its location precision before it disappears.",
+    "source": "§1.3",
+    "page": 2
+  },
+  {
+    "id": "equilibrium-eos",
+    "title": "Recovering the equilibrium equation of state",
+    "statement": "On compact pressure intervals with the required pressure-gradient bound, changing coordinates to pressure preserves the O(1/m) integral density estimate. The interface bounds also apply in pressure coordinates, without recovering local sound speeds in unresolved layers.",
+    "source": "§4.6",
+    "page": 17
+  },
+  {
+    "id": "smooth-floor",
+    "title": "A lower bound even on smooth shells",
+    "statement": "With the stated slack in a stable reference star, k continuous scalar measurements can agree exactly on two profiles still separated by order at least 1/k in weighted integral density and 1/k² in uniform enclosed mass.",
+    "source": "§5.2, (B2)",
+    "page": 18
+  },
+  {
+    "id": "electric-sharpness",
+    "title": "Both jump scales are attained by stellar equilibria",
+    "statement": "The electric-sector lower constructions solve the nonlinear stellar equations while matching the finite data or respecting their error tolerance. They attain the hidden-height and displacement orders separately.",
+    "source": "§6",
+    "page": 19
+  },
+  {
+    "id": "fitted-pair",
+    "group": "A numerical comparison",
+    "title": "A large step hidden from a selected spectrum",
+    "statement": "In a fitted example, a star with a 23.24% density jump and a continuous star agree closely on eleven static tides, slow rotation and six selected mode frequencies. This compares two particular models.",
+    "source": "§7.2 and Figure 1",
+    "page": 23
+  },
+  {
+    "id": "radial-overtone",
+    "title": "A mode outside the fit separates the pair",
+    "statement": "The first radial overtone distinguishes these two models. This pairwise distinction gives no uniform resolution guarantee over all material profiles.",
+    "source": "§8",
+    "page": 24
+  }
+]

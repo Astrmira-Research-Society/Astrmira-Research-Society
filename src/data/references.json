@@ -167,24 +167,40 @@
   ],
   "25332540": [
     {
-      "page": 7,
-      "text": "N. Gladkov. Percolation inequalities and decision trees. arXiv:2408.08457, Conjectures 1.4 and 10.2."
+      "page": 9,
+      "text": "J. van den Berg, H. Kesten, doi:10.2307/3213860Inequalities with applications to percolation and reliability, J. Appl. Probab. 22 (1985) 556–569."
     },
     {
-      "page": 7,
-      "text": "J. van den Berg and H. Kesten. Inequalities with applications to percolation and reliability. J. Appl. Probab. 22 (1985), 556–569."
+      "page": 9,
+      "text": "P. Brändén, J. Huh, doi:10.4007/annals.2020.192.3.4Lorentzian polynomials, Ann. of Math. 192 (2020) 821–891."
     },
     {
-      "page": 7,
-      "text": "P. Brändén and J. Huh. Lorentzian polynomials. Ann. of Math. 192 (2020), 821–891. arXiv:1902.03719."
+      "page": 9,
+      "text": "L.R. Ford, Jr., D.R. Fulkerson, doi:10.1515/9781400875184Flows in Networks, Princeton University Press, Princeton, NJ, 1962."
     },
     {
-      "page": 7,
-      "text": "J. Ross, H. Süß and T. Wannerer. Dually Lorentzian polynomials. arXiv:2304.08399."
+      "page": 9,
+      "text": "N. Gladkov, Percolation inequalities and decision trees, arXiv:2408.08457v2, 2024."
     },
     {
-      "page": 7,
-      "text": "L. R. Ford, Jr. and D. R. Fulkerson. Flows in Networks. Princeton University Press, 1962."
+      "page": 9,
+      "text": "J. Leake, M. Mohammadi Yekta, New bounds for integer flows and Verma modules, via denormalized Lorentzian Laurent series, arXiv:2605.15136, 2026."
+    },
+    {
+      "page": 9,
+      "text": "S. Linusson, A note on correlations in randomly oriented graphs, arXiv:0905.2881v2, 2009."
+    },
+    {
+      "page": 9,
+      "text": "C. McDiarmid, doi:10.2307/1426466General percolation and random graphs, Adv. Appl. Probab. 13 (1981) 40–60."
+    },
+    {
+      "page": 9,
+      "text": "K. Mészáros, L. Setiabrata, doi:10.5802/alco.179Lorentzian polynomials from polytope projections, Algebr. Comb. 4 (2021) 723–739."
+    },
+    {
+      "page": 9,
+      "text": "J. Ross, H. Süß, T. Wannerer, doi:10.1007/s00605-025-02134-6Dually Lorentzian polynomials, Monatsh. Math. 208 (2025) 495–524. See also arXiv:2304.08399v3."
     }
   ],
   "25332488": [
@@ -7479,28 +7495,56 @@
   ],
   "25609413": [
     {
-      "page": 5,
-      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+      "page": 13,
+      "text": "F. Camia, J. Jiang and C. M. Newman (2026). Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
     },
     {
-      "page": 5,
-      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+      "page": 13,
+      "text": "V. Dewan and S. Muirhead (2023). Upper bounds on the one-arm exponent for dependent percolation models. Probab. Theory Related Fields 185, 41–88."
     },
     {
-      "page": 5,
-      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+      "page": 13,
+      "text": "H. Duminil-Copin and R. Panis (2025). New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700v2."
     },
     {
-      "page": 5,
-      "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
+      "page": 13,
+      "text": "R. G. Edwards and A. D. Sokal (1988). Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38, 2009–2012."
     },
     {
-      "page": 5,
-      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+      "page": 13,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo (2025). One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423v2."
     },
     {
-      "page": 5,
-      "text": "R. B. Griffiths. Correlations in Ising ferromagnets. I. J. Math. Phys. 8 (1967), 478–483."
+      "page": 13,
+      "text": "S. Fang, Z. Zhou and Y. Deng (2023). Geometric scaling behaviors of the Fortuin–Kasteleyn Ising model in high dimensions. Phys. Rev. E 107, 044103."
+    },
+    {
+      "page": 13,
+      "text": "T. Hutchcroft, E. Michta and G. Slade (2023). High-dimensional near-critical percolation and the torus plateau. Ann. Probab. 51, 580–625."
+    },
+    {
+      "page": 13,
+      "text": "D. G. Kelly and S. Sherman (1968). General Griffiths’ inequalities on correlations in Ising ferromagnets. J. Math. Phys. 9, 466–484."
+    },
+    {
+      "page": 13,
+      "text": "J. L. Lebowitz (1974). GHS and other inequalities. Comm. Math. Phys. 35, 87–92."
+    },
+    {
+      "page": 13,
+      "text": "X. Li, W. Mei and A. Xia (2026). Scaling relations for the three-dimensional Ising model. arXiv:2612.27027v2."
+    },
+    {
+      "page": 13,
+      "text": "E. H. Lieb (1980). A refinement of Simon’s correlation inequality. Comm. Math. Phys. 77, 127–135."
+    },
+    {
+      "page": 13,
+      "text": "R. Panis (2025). The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243v2."
+    },
+    {
+      "page": 13,
+      "text": "R. Panis (2026). Mass scaling of the near-critical Ising model in dimensions d\\ge4. arXiv:2608.24868."
     }
   ],
   "25609487": [
@@ -7531,19 +7575,23 @@
   ],
   "25609515": [
     {
-      "page": 12,
+      "page": 26,
       "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Phys. Rev. 87 (1952), 410–419. doi:10.1103/PhysRev.87.410."
     },
     {
-      "page": 12,
+      "page": 26,
       "text": "A. Deger, F. Brange and C. Flindt. Lee–Yang theory, high cumulants, and large-deviation statistics of the magnetization in the Ising model. arXiv:2006.15125."
     },
     {
-      "page": 12,
+      "page": 26,
+      "text": "A. J. Schwenk. Almost all trees are cospectral. In New Directions in the Theory of Graphs, Academic Press, 1973, 275–307."
+    },
+    {
+      "page": 26,
       "text": "B. D. McKay. On the spectral characterisation of trees. Ars Combinatoria 3 (1977), 219–232. Figure 1."
     },
     {
-      "page": 12,
+      "page": 26,
       "text": "J. Bochnak, M. Coste and M.-F. Roy. Real Algebraic Geometry. Springer, 1998."
     }
   ],
@@ -7709,24 +7757,28 @@
   ],
   "25628962": [
     {
-      "page": 21,
+      "page": 24,
       "text": "A. Schrijver. Bounds on the number of Eulerian orientations. Combinatorica 3 (1983), 375–380."
     },
     {
-      "page": 21,
+      "page": 24,
       "text": "S. Srimani, J. Verstraëte and J. Yang. Counting Eulerian orientations in regular graphs. arXiv:2611.29726."
     },
     {
-      "page": 21,
+      "page": 24,
       "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Cumulant expansion for counting Eulerian orientations. arXiv:2309.15473."
     },
     {
-      "page": 21,
+      "page": 24,
       "text": "M. Hasheminezhad, M. Isaev, B. D. McKay and R.-R. Zhang. On Pauling’s residual entropy estimate for regular graphs with growing degree. arXiv:2509.20671."
     },
     {
-      "page": 21,
-      "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate, version 2. doi:10.5281/zenodo.25609715."
+      "page": 24,
+      "text": "M. Isaev, B. D. McKay and R.-R. Zhang. Correlation between residual entropy and spanning tree entropy of ice-type models on graphs. Conjecture 2.1, arXiv:2409.04989."
+    },
+    {
+      "page": 24,
+      "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate, version 2.1. doi:10.5281/zenodo.25628520."
     }
   ],
   "25629005": [
@@ -8045,55 +8097,63 @@
   ],
   "25689571": [
     {
-      "page": 14,
+      "page": 17,
       "text": "A. Vaswani et al. Attention is all you need. NeurIPS, 2017."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "J. Su et al. RoFormer: Enhanced transformer with rotary position embedding. Neurocomputing, 568:127063, 2024."
     },
     {
-      "page": 14,
+      "page": 17,
+      "text": "Z. Zhong, Z. Wu, C. D. Manning, C. Potts and D. Chen. MQuAKE: Assessing knowledge editing in language models via multi-hop questions. arXiv:2305.14795."
+    },
+    {
+      "page": 17,
+      "text": "B. Hui et al. Qwen2.5-Coder technical report. arXiv:2409.12186."
+    },
+    {
+      "page": 17,
       "text": "Qwen Team. Qwen2.5 Technical Report. arXiv:2412.15115. Checkpoints Qwen2.5-0.5B-Instruct and Qwen2.5-3B-Instruct."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "V. Barres et al. \\tau^2-Bench: Evaluating conversational agents in a dual-control environment. arXiv:2506.07982. Retail data revision."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "T. Schuster, A. Fisch and R. Barzilay. Get your vitamin C! Robust fact verification with contrastive evidence. NAACL, 2021."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "P. Rajpurkar et al. SQuAD: 100,000+ questions for machine comprehension of text. EMNLP, 2016."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "U. A. Acar, G. E. Blelloch and R. Harper. Adaptive functional programming. ACM TOPLAS 28, 2006."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "W. Kwon et al. Efficient memory management for large language model serving with PagedAttention. SOSP, 2023."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "J. Juravsky et al. Hydragen: High-throughput LLM inference with shared prefixes. arXiv:2402.05099."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "M. Mao, W. Mackey and X. Lin. Contiguity, Not Importance: Budgeted Repair of Stale KV Caches After Document Edits. arXiv:2609.17983."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "H. Tian et al. Edit-Path Cache Repair for Long-Context Editing. arXiv:2612.38268."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "G. Yang et al. PatchKV. Efficient KV cache recovery for dynamically edited LLM contexts. arXiv:2609.26219."
     },
     {
-      "page": 14,
+      "page": 17,
       "text": "H. Kang and C. D. Yoo. Budgeted Cache Repair for Cross-Context KV-Cache Reuse. arXiv:2610.02233."
     }
   ],
@@ -8241,6 +8301,206 @@
     {
       "page": 18,
       "text": "A. Winter, Tight uniform continuity bounds for quantum entropies. Conditional entropy, relative entropy distance and energy constraints, arXiv:1507.07775."
+    }
+  ],
+  "25720880": [
+    {
+      "page": 14,
+      "text": "L. Ferroni. On the Ehrhart polynomial of minimal matroids. arXiv:2003.02679."
+    },
+    {
+      "page": 14,
+      "text": "L. Ferroni. Ehrhart positivity for polypositroids. Hexagon 2611.00653v1, Appendix A."
+    },
+    {
+      "page": 14,
+      "text": "L. Ferroni, K. Jochemko and B. Schröter. Ehrhart polynomials of rank two matroids. arXiv:2106.08183."
+    },
+    {
+      "page": 14,
+      "text": "L. Ferroni, A. H. Morales and G. Panova. Ehrhart positivity for lattice path matroids. arXiv:2605.22673."
+    },
+    {
+      "page": 15,
+      "text": "L. Ferroni, G. D. Nasr and L. Vecchi. Stressed hyperplanes and Kazhdan–Lusztig gamma-positivity for matroids. arXiv:2110.08869."
+    },
+    {
+      "page": 15,
+      "text": "D. Hanely et al. Ehrhart theory of paving and panhandle matroids. doi:10.1515/advgeom-2023-0020."
+    },
+    {
+      "page": 15,
+      "text": "Y. Li and S. Shao. Series-parallel extensions and Ehrhart positivity. arXiv:2610.03122v1."
+    },
+    {
+      "page": 15,
+      "text": "E. Panzer. The Tutte polynomial determines the linear coefficient of the Ehrhart polynomial. arXiv:2608.28585."
+    }
+  ],
+  "25720944": [
+    {
+      "page": 25,
+      "text": "X. Cao and W. Xiao. Hiding Strong Phase Transitions in Neutron Stars, version 2. doi:10.5281/zenodo.25689562."
+    },
+    {
+      "page": 25,
+      "text": "T. Damour and A. Nagar. Relativistic tidal properties of neutron stars. arXiv:0906.0096."
+    },
+    {
+      "page": 25,
+      "text": "P. Landry and E. Poisson. Gravitomagnetic response of an irrotational body to an applied tidal field. arXiv:1504.06606."
+    },
+    {
+      "page": 25,
+      "text": "P. Pani et al. Magnetic tidal Love numbers clarified. arXiv:1810.01094."
+    },
+    {
+      "page": 25,
+      "text": "B. Simon. A new approach to inverse spectral theory, I. arXiv:math/9906118."
+    },
+    {
+      "page": 25,
+      "text": "F. Gesztesy and B. Simon. On local Borg–Marchenko uniqueness results. arXiv:math/9910089."
+    },
+    {
+      "page": 25,
+      "text": "T. Daudé, F. Macià, C. Meroño and F. Nicoleau. Stable factorization of the Calderón problem via the Born approximation. arXiv:2402.06321."
+    },
+    {
+      "page": 25,
+      "text": "T. Daudé, D. Gobin and F. Nicoleau. Local inverse scattering at fixed energy in spherically symmetric asymptotically hyperbolic manifolds. arXiv:1310.0733."
+    },
+    {
+      "page": 25,
+      "text": "D. Batenkov and Y. Yomdin. Algebraic Fourier reconstruction of piecewise smooth functions. arXiv:1005.1884."
+    },
+    {
+      "page": 25,
+      "text": "A. R. Counsell, F. Gittins, N. Andersson and I. Tews. Interface modes in inspiralling neutron stars. A gravitational-wave probe of first-order phase transitions. arXiv:2504.06181."
+    },
+    {
+      "page": 25,
+      "text": "NIST Digital Library of Mathematical Functions. Sections 5.5, 5.11 and 15.8. https://dlmf.nist.gov/."
+    }
+  ],
+  "25721006": [
+    {
+      "page": 22,
+      "text": "J. Liesenborgs and S. De Rijcke. Lensing degeneracies and mass substructure. arXiv:1207.4692."
+    },
+    {
+      "page": 22,
+      "text": "G. C.-F. Chen et al. TDCOSMO VI. Distance measurements in time-delay cosmography under the mass-sheet transformation. arXiv:2011.06002."
+    },
+    {
+      "page": 22,
+      "text": "TDCOSMO Collaboration. TDCOSMO 2025. Cosmological constraints from strong lensing time delays. arXiv:2506.03023."
+    },
+    {
+      "page": 22,
+      "text": "S. Knabel et al. Spatially resolved kinematics of SLACS lens galaxies. I. Data and kinematic classification. arXiv:2409.10631."
+    },
+    {
+      "page": 22,
+      "text": "S. Knabel et al. Spatially resolved kinematics of SLACS lens galaxies. II. Breaking degeneracies with lensing and dynamical models. arXiv:2604.12155."
+    },
+    {
+      "page": 22,
+      "text": "H. Dejonghe and D. Merritt. Inferring the mass of spherical stellar systems from velocity moments. Astrophys. J. 391 (1992), 531."
+    },
+    {
+      "page": 22,
+      "text": "J. An. Constraints on velocity anisotropy of spherical systems with separable augmented densities. arXiv:1104.0014."
+    },
+    {
+      "page": 23,
+      "text": "T. Richardson and M. Fairbairn. Analytical solutions to the mass-anisotropy degeneracy with higher order Jeans analysis. MNRAS 432 (2013), 3361."
+    },
+    {
+      "page": 23,
+      "text": "M. Lemou, F. Méhats and P. Raphaël. Orbital stability of spherical galactic models. arXiv:1007.4095."
+    },
+    {
+      "page": 23,
+      "text": "X. Cao and W. Xiao. Which time delays identify the Hubble constant?. doi:10.5281/zenodo.25665360."
+    }
+  ],
+  "25721008": [
+    {
+      "page": 27,
+      "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
+    },
+    {
+      "page": 27,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 27,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\varphi^4_4 models. arXiv:1912.07973."
+    },
+    {
+      "page": 27,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 27,
+      "text": "Z. Qiu. Upper and lower bounds for the critical point of the three-dimensional Ising model. arXiv:2611.31872, Section 6."
+    },
+    {
+      "page": 27,
+      "text": "M. E. Fisher. Critical temperatures of anisotropic Ising lattices. II. General upper bounds. doi:10.1103/PhysRev.162.480."
+    }
+  ],
+  "25721010": [
+    {
+      "page": 10,
+      "text": "R. P. Stanley. Ehrhart polynomials, lecture slides, p. 37. https://math.mit.edu/~rstan/transparencies/ehrhart.pdf."
+    },
+    {
+      "page": 10,
+      "text": "M. Beck, J. A. De Loera, M. Develin, J. Pfeifle and R. P. Stanley. Coefficients and roots of Ehrhart polynomials. https://math.mit.edu/~rstan/papers/ehrhart.pdf."
+    },
+    {
+      "page": 10,
+      "text": "R. P. Stanley. Two poset polytopes. Discrete Comput. Geom. 1 (1986), 9–23."
+    },
+    {
+      "page": 10,
+      "text": "A. Higashitani. Counterexamples of the conjecture on roots of Ehrhart polynomials. arXiv:1106.4633."
+    },
+    {
+      "page": 10,
+      "text": "M. Beck and S. Robins. Computing the Continuous Discretely. 2nd ed., Springer, 2015."
+    }
+  ],
+  "25721012": [
+    {
+      "page": 10,
+      "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
+    },
+    {
+      "page": 10,
+      "text": "A. Schrijver. Counting 1-factors in regular bipartite graphs. J. Combin. Theory Ser. B 72 (1998), 122–135."
+    },
+    {
+      "page": 10,
+      "text": "E. R. Canfield and B. D. McKay. Asymptotic enumeration of dense 0-1 matrices with equal row sums and equal column sums. Electron. J. Combin. 12 (2005), (R29). Theorem 1."
+    },
+    {
+      "page": 10,
+      "text": "W. Hoeffding. On the distribution of the number of successes in independent trials. Ann. Math. Statist. 27 (1956), 713–721."
+    },
+    {
+      "page": 10,
+      "text": "L. Gurvits and J. Leake. Counting matchings via capacity preserving operators. arXiv:1804.04351."
+    },
+    {
+      "page": 10,
+      "text": "M. Hasheminezhad, M. Isaev, B. D. McKay and R.-R. Zhang. On Pauling’s residual entropy estimate for regular graphs with growing degree. arXiv:2509.20671."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate. doi:10.5281/zenodo.25628520."
     }
   ]
 }
