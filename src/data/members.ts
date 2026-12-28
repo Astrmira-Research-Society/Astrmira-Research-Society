@@ -4,7 +4,6 @@ export interface Member {
   name: string;
   role?: string;
   affiliation?: string;
-  schoolUndisclosed?: boolean;
   orcid?: string;
   website?: string;
   email?: string;
@@ -46,6 +45,6 @@ export const members: Member[] = [
     slug: 'flynn-a-hayes',
     name: 'Flynn A. Hayes',
     motif: 'lighthouse',
-    schoolUndisclosed: true,
+    role: 'independent',
   },
 ];
