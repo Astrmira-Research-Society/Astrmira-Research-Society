@@ -112,6 +112,6 @@ Publish only information the researcher approves for public release. A member ne
 
 Set `role` to `'independent'` for the localized independent researcher label. Author credits link to profiles by ORCID or an explicit `member` slug. Names alone never link a paper to a researcher.
 
-The engraved mark defaults to a pattern derived from the slug. To art-direct it, set `motif` on the member record. `points` sets the number of tips, `depth` is the fractional shortening of alternating tips, and `twist` is the phase shift in radians across the engraved lines. An optional `constellation` traces a personal signature through a list of SVG coordinates. The profile, directory and paper byline share the same design at different levels of detail.
+Choose a member seal with `motif` (`peaks`, `swallow`, `sail` or `wave`). Omit it to use the society star. [Bookplate.astro](src/components/Bookplate.astro) renders the same motif across languages with finer engraving on large profiles and a simplified silhouette in paper bylines.
 
 The repository is public. Keep membership correspondence and unpublished material outside it.

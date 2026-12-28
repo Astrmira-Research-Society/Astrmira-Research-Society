@@ -1,83 +1,153 @@
 ---
 import type { Member } from '../data/members';
-import { engraving, memberMotif } from '../data/bookplate';
+
 interface Props { member: Member; size?: 'profile' | 'directory' | 'byline' }
 const { member, size = 'directory' } = Astro.props;
-const motif = memberMotif(member);
-const stars = motif.constellation;
-const small = size === 'byline';
+const motif = member.motif ?? 'star';
+const compact = size === 'byline';
 const full = size === 'profile';
-const count = full ? 6 : small ? 1 : 4;
-const id = 'petals-' + member.slug;
-const ticks = full ? 96 : 48;
 ---
-<svg class:list={['bookplate', 'engraving-' + size]} style={'--study: member-'+member.slug}
-  viewBox={small ? '-102 -102 204 204' : '-122 -122 244 244'}
-  fill="none" stroke="currentColor" aria-hidden="true">
-  {!small && <g class="dial" stroke-width={full ? 1.15 : 1.9}>
-    <path d="M109.58 9.59A110 110 0 1 1 91.19 -61.51" opacity=".8"/>
-    <path d="M101.73 -21.62A104 104 0 1 1 64.03 -81.96" opacity=".52"/>
-    {full && <path d="M-110.55 31.7A115 115 0 0 1 -25.87 -112.05" opacity=".48"/>}
-    <path opacity=".7" d={Array.from({length:ticks},(_,i)=>{
-      const a = i * 2 * Math.PI / ticks;
-      if (a < .08 || a > 5.69) return '';
-      const long = i % (ticks / 24) === 0;
-      const pos = (r:number) => [r * Math.cos(a),r * Math.sin(a)].map(n=>+n.toFixed(1)).join(' ');
-      return 'M'+pos(110)+'L'+pos(long ? 116 : 112.5);
-    }).join('')} />
-    {[0,90,180,270].map(turn => <circle cx="104" r={full ? 2.5 : 3.5} transform={'rotate('+turn+')'} fill="currentColor" stroke="none" />)}
-    <path class="spark" transform="translate(104 -36)" d="M0 -14Q1 -1 11 0Q1 1 0 14Q-1 1 -11 0Q-1 -1 0 -14Z"/>
-  </g>}
-  <g class="lattice" stroke-linecap="round">
-    <g id={id}>
-      {Array.from({length:count},(_,i) => <path
-        d={engraving(motif, small ? .52 : i / (count - 1))}
-        opacity={i && i < count - 1 ? .78 : 1}
-        stroke-width={small ? 10 : (i === 0 || i === count - 1 ? 1.9 : 1.15) * (full ? 1 : 1.65)}
-      />)}
-    </g>
-    {Array.from({length:motif.points / 2 - 1},(_,i) =>
-      <use href={'#'+id} transform={'rotate('+720*(i+1)/motif.points+')'} />)}
-    {!small && stars && <g class="constellation">
-      <polyline points={stars.map(pair=>pair.join(',')).join(' ')} stroke-width={full ? 1.1 : 1.8} opacity=".72"/>
-      {stars.map(([x,y],i) => <circle cx={x} cy={y} r={full ? 2.25 : 3}
-        fill={i === Math.floor(stars.length / 2) ? 'var(--brass)' : 'currentColor'} stroke="none"/>)}
+<svg class:list={['bookplate', 'engraving-' + size]} style={'--study: member-' + member.slug}
+  viewBox="0 0 200 200" fill="currentColor" aria-hidden="true" focusable="false">
+  {motif !== 'swallow' && <circle class="rim" cx="100" cy="100" r="91" />}
+
+  {motif === 'peaks' && <>
+    {full && <path class="etch" d="M21 93A80 80 0 0 1 179 93" opacity=".45"/>}
+    <path class="star" d="M99 27Q101 39 114 41Q101 43 99 55Q97 43 84 41Q97 39 99 27"/>
+    {!compact && <g><circle cx="60" cy="57" r="2.2"/><circle cx="142" cy="63" r="2"/><circle cx="128" cy="43" r="1.6"/></g>}
+    <path d="M10.8 118L52 73 68 90 98 59 125 91 140 76 189.2 118A91 91 0 0 1 100 191A91 91 0 0 1 10.8 118Z"/>
+    {compact ? <>
+      <path class="cut" d="M20 119L52 82 41 115ZM47 128L98 67 81 112 82 94ZM110 121L141 83 131 111Z"/>
+      <path class="cut" d="M20 136Q60 121 101 132T180 134Q142 161 96 145T20 139Z"/>
+    </> : <>
+      <path class="cut" d="M15 118L52 78 45 99 51 96 40 114 36 109 26 122ZM40 130L98 64 85 93 92 89 75 115 80 100 62 122 65 113ZM100 70L121 94 119 99 110 89 111 99ZM99 128L140 81 135 98 140 94 126 115 128 107 112 123 114 116Z"/>
+      <path class="cut" d="M20 136Q60 121 101 132T180 134Q149 153 96 140T20 139Z"/>
+      <path class="water" d="M25 148Q59 134 96 147T172 147M39 157Q56 145 103 158T157 159M50 168Q68 158 100 167T140 172"/>
+      <path class="brass reflection" d="M49 124Q89 117 110 124Q138 131 158 125Q138 136 106 128Q81 121 49 124"/>
+      {full && <path class="etch snow" d="M94 120L98 77 106 111M78 122L95 88M102 113L101 95M142 112L144 91 160 111M142 121L144 100 154 115M55 97L55 87 62 94"/>}
+    </>}
+  </>}
+
+  {motif === 'swallow' && <>
+    <path class="rim" d="M12 76A91 91 0 0 1 169 41M185 68A91 91 0 0 1 14 130"/>
+    {!compact && <g class="etch">
+      <path opacity=".6" d="M23 64A85 85 0 0 1 119 17M168 151A85 85 0 0 1 46 166"/>
+      <circle cx="50" cy="69" r="2"/><circle cx="158" cy="128" r="2"/>
     </g>}
-  </g>
-  <g class="heart">
-    {full && <circle r="21" opacity=".48" />}
-    {full && <path d="M6 6l5 5M6 -6l5 -5M-6 6l-5 5M-6 -6l-5 -5" stroke="var(--brass)" stroke-width="1.25" />}
-    <path class="spark" transform={small ? 'scale(1.9)' : full ? undefined : 'scale(1.17)'} d="M0 -20C1 -4 3 -2 16 0C3 2 1 4 0 20C-1 4 -3 2 -16 0C-3 -2 -1 -4 0 -20Z"/>
-  </g>
+    <path class="star" d="M178 33Q181 51 194 53Q180 55 178 72Q175 55 160 53Q175 51 178 33"/>
+    <g class="bird">
+      <path d="M9 151Q42 142 75 112C72 79 89 40 131 18Q110 56 112 84Q122 82 142 69Q150 61 164 64L151 71Q140 94 115 106Q125 126 138 167Q104 148 87 122Q61 133 32 168L49 143Z"/>
+      {compact ? <path class="brass" d="M13 120Q90 115 149 73Q111 126 13 120"/> : <>
+        <path d="M122 26Q75 50 69 104Q57 58 122 26M136 153Q123 113 119 108Q146 125 136 153"/>
+        <path class="cut" d="M119 33Q92 61 83 98Q108 70 110 57Q101 73 95 74ZM117 113L130 154Q114 132 108 115L122 137ZM68 125Q115 103 139 83Q122 107 90 114Z"/>
+        <path class="brass" d="M13 117Q89 116 150 71Q102 120 13 117"/>
+        <circle cx="146" cy="70" r="1.8" class="cut"/>
+      </>}
+    </g>
+    {full && <path class="etch" d="M23 137Q78 128 157 59M6 108Q36 108 56 102M19 98Q46 96 56 91M40 87L53 83M139 88Q157 86 168 79"/>}
+  </>}
+
+  {motif === 'sail' && <>
+    <path class="brass" d="M70 30A40 40 0 0 0 92 104A45 45 0 0 1 70 30"/>
+    <path class="star" d="M133 24Q136 42 149 43Q136 45 133 62Q131 45 117 43Q131 42 133 24"/>
+    {!compact && <g><circle cx="41" cy="98" r="2"/><circle cx="157" cy="66" r="1.8"/><circle cx="84" cy="39" r="1.8"/></g>}
+    <g class="boat">
+      {compact ? <path d="M98 34V113H40Q84 77 98 34M110 48Q129 94 166 110L110 114Q122 91 110 48M32 128L172 120 147 143H62Z"/> : <>
+        <path d="M102 36L102 121L44 121Q86 90 102 36M108 52Q129 101 161 114L108 119Q123 93 108 52M38 127L168 120L148 139H64Z"/>
+        <path class="cut" d="M96 67Q86 93 60 116L72 115Q90 95 96 67M118 81L119 114L129 113Q128 100 118 81M47 129L159 124 153 128Z"/>
+        <path class="line" d="M105 31V125"/>
+        {full && <path class="etch" d="M102 35H87L93 40 89 43H102M158 96Q139 89 134 80Q144 88 158 96"/>}
+      </>}
+    </g>
+    {!compact && <path class="line" d="M24 138H177M39 146H159M59 154H142M70 162H130M87 170H113"/>}
+    <path class="brass reflection" d="M30 142H129L84 148H116L73 154H101L69 160 78 156H59L88 150H49L66 146Z"/>
+  </>}
+
+  {motif === 'wave' && <>
+    {full && <path class="etch" d="M24 60A86 86 0 0 1 169 49" opacity=".52"/>}
+    <g class="sun">
+      <circle class="brass" cx="141" cy="75" r="30"/>
+      {full && <path class="etch snow" d="M132 90H169M137 94H166M144 98H162M149 102H157" opacity=".8"/>}
+    </g>
+    <path class="star starlight" d="M94 21Q96 37 108 38Q96 40 94 54Q92 40 80 38Q92 37 94 21"/>
+    {compact ? <>
+      <path d="M9 100C45 100 65 22 113 84C70 72 74 158 190.65 108A91 91 0 0 1 100 191A91 91 0 0 1 9 100Z"/>
+      <path class="cut" d="M14 121Q33 121 59 85Q38 131 20 132ZM28 143Q50 133 73 84Q58 143 37 154ZM52 164Q79 135 111 149Q142 163 172 136Q146 172 104 160Q74 152 52 164Z"/>
+    </> : <>
+      <g><circle cx="61" cy="42" r="2"/><circle cx="125" cy="30" r="1.6"/><circle cx="172" cy="106" r="2.3"/></g>
+      <path stroke="var(--page)" stroke-width="4" fill="none" d="M99 68Q120 67 122 88L117 97"/>
+      <path d="M9 100C34 103 37 66 71 62Q92 56 106 66Q95 63 92 68C109 65 121 74 122 88Q117 81 112 82Q120 87 117 97C112 86 100 87 98 97Q93 121 129 121Q144 121 169 113Q181 108 190.65 108A91 91 0 0 1 100 191A91 91 0 0 1 9 100Z"/>
+      <path d="M11 94C35 86 33 66 69 57Q40 60 27 79L13 88ZM39 60Q58 48 78 55Q58 54 39 60"/>
+      <path class="cut" d="M10 108C47 104 37 68 83 67C46 71 43 113 13 116ZM15 124C55 110 46 74 90 72C58 75 55 124 20 133ZM24 139C68 127 54 76 104 77C62 83 77 128 31 148ZM37 155C80 140 59 99 97 83C82 94 75 113 86 127C78 124 75 120 75 117Q73 142 44 161Z"/>
+      <path class="cut" d="M89 100C84 143 141 117 186 115C151 121 88 159 89 100ZM69 143Q96 133 117 141T181 125Q158 151 128 149T69 143ZM54 161Q81 143 112 155T166 148Q141 173 103 162T54 161Z"/>
+      <path class="water" d="M61 174Q80 159 104 168T143 171"/>
+      {full && <path class="etch snow" d="M72 179Q83 171 100 176T125 180M81 131Q90 139 102 137M134 137Q152 136 167 129"/>}
+      <g class="foam"><circle cx="81" cy="55" r="2.3"/><circle cx="121" cy="103" r="2.2"/><circle cx="131" cy="110" r="1.7"/><circle cx="110" cy="108" r="2.2"/></g>
+    </>}
+  </>}
+
+  {motif === 'star' && <>
+    <path class="star" d="M100 30C104 87 113 94 164 100C113 106 104 113 100 170C96 113 87 106 36 100C87 94 96 87 100 30Z"/>
+    {!compact && <path class="line" d="M44 44L73 73M127 127L156 156M44 156L73 127M127 73L156 44"/>}
+  </>}
 </svg>
 <style>
   .bookplate {
-    --brass: #976325;
+    --brass: #975924;
     width: 100%;
     aspect-ratio: 1;
-    color: var(--blue);
+    color: #23445e;
   }
-  :global([data-theme='dark']) .bookplate { --brass: #e3bd90; color: #c3d7e9; }
-  .spark { fill: var(--brass); stroke: none; }
-  .engraving-byline { width: 1.4em; display: inline-block; vertical-align: -.32em; margin-right: .35em; font-size: inherit; }
-  @container (max-width: 145px) {
-    .engraving-profile .lattice path:nth-child(2),
-    .engraving-profile .lattice path:nth-child(5),
-    .engraving-profile .heart circle { display: none; }
-    .engraving-profile .lattice path { stroke-width: 2; }
-    .engraving-profile .dial { stroke-width: 1.8; }
+  :global([data-theme='dark']) .bookplate {
+    --brass: #e6bd84;
+    color: #c0d5e6;
   }
-  @container (max-width: 85px) {
-    .constellation { display: none; }
-    .engraving-directory .lattice path:not(:first-child,:last-child) { display: none; }
-    .engraving-directory .lattice path { stroke-width: 4; }
-    .engraving-directory .dial { stroke-width: 2.5; }
+  .brass, .star { fill: var(--brass); }
+  .starlight { fill: currentColor; }
+  .cut { fill: var(--page); }
+  .rim, .line, .etch, .water {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+  .water, .snow { stroke: var(--page); }
+  .etch { stroke-width: 1.3; }
+  .engraving-profile .rim { stroke-width: 1.7; }
+  .engraving-directory .water { stroke-width: 2.6; }
+  .engraving-byline {
+    display: inline-block;
+    width: 1.5em;
+    vertical-align: -.37em;
+    margin-inline-end: .32em;
+    font-size: inherit;
+  }
+  .engraving-byline .rim { stroke-width: 7; }
+  .engraving-byline .star { transform-box: fill-box; transform-origin: center; scale: 1.16; }
+  @container (max-width: 96px) {
+    .etch { display: none; }
+    .bookplate:not(.engraving-byline) :is(.rim, .water, .line) { stroke-width: 3; }
   }
   @media (prefers-reduced-motion: no-preference) {
-    /* All three layers are drawn around the SVG user-space origin. */
-    .dial, .lattice, .heart { transform-origin: 0 0; transition: transform 850ms var(--glide); }
-    :global(.person-row:is(:hover,:focus-visible)) .dial, .engraving-profile:hover .dial { transform: rotate(18deg); }
-    :global(.person-row:is(:hover,:focus-visible)) .lattice, .engraving-profile:hover .lattice { transform: rotate(-7deg); }
-    :global(.person-row:is(:hover,:focus-visible)) .heart, .engraving-profile:hover .heart { transform: scale(1.15); }
+    .star, .bird, .reflection, .sun, .boat, .foam {
+      transform-box: fill-box;
+      transform-origin: center;
+      transition: transform 750ms var(--glide);
+    }
+    .boat { transform-origin: 50% 95%; }
+    :global(.member-entry:is(:hover,:focus-visible)) .bookplate,
+    :global(.member-author:is(:hover,:focus-visible)) .bookplate,
+    .engraving-profile:hover {
+      --glint: rotate(180deg);
+      --flight: translate(3px,-3px) rotate(-2deg);
+      --drift: translateX(7px);
+      --swell: rotate(-3deg);
+      --rise: translateY(-5px);
+    }
+    .star { transform: var(--glint, none); }
+    .bird { transform: var(--flight, none); }
+    .reflection { transform: var(--drift, none); }
+    .boat { transform: var(--swell, none); }
+    .sun { transform: var(--rise, none); }
+    .foam { transform: var(--drift, none); }
   }
 </style>
