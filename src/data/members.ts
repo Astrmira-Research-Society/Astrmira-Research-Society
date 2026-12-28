@@ -2,6 +2,7 @@
 export interface Member {
   slug: string;
   name: string;
+  hidden?: boolean;
   role?: string;
   affiliation?: string;
   orcid?: string;
@@ -12,7 +13,7 @@ export interface Member {
   motif?: 'peaks' | 'swallow' | 'sail' | 'wave' | 'lighthouse' | 'pines' | 'iris';
 }
 
-export const members: Member[] = [
+const memberRecords: Member[] = [
   {
     slug: 'xu-cao',
     name: 'Xu Cao',
@@ -32,6 +33,7 @@ export const members: Member[] = [
   {
     slug: 'miura-iori',
     name: 'Miura Iori',
+    hidden: true,
     motif: 'wave',
     role: 'independent',
   },
@@ -44,19 +46,24 @@ export const members: Member[] = [
   {
     slug: 'flynn-a-hayes',
     name: 'Flynn A. Hayes',
+    hidden: true,
     motif: 'lighthouse',
     role: 'independent',
   },
   {
     slug: 'silas-adrian-keller',
     name: 'Silas Adrian Keller',
+    hidden: true,
     motif: 'pines',
     role: 'independent',
   },
   {
     slug: 'paige-sullivan',
     name: 'Paige Sullivan',
+    hidden: true,
     motif: 'iris',
     role: 'independent',
   },
 ];
+
+export const members = memberRecords.filter(member => !member.hidden);
