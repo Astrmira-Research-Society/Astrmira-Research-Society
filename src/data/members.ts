@@ -42,4 +42,9 @@ export const members: Member[] = [
     name: 'Wenrui Zhao',
     role: 'independent',
   },
+  {
+    slug: 'miura-iori',
+    name: 'Miura Iori',
+    role: 'independent',
+  },
 ];

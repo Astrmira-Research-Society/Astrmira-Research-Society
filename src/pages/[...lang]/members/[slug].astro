@@ -5,14 +5,14 @@ import Works from '../../../components/Works.astro';
 import ResearchFilter from '../../../components/ResearchFilter.astro';
 import Link from '../../../components/Link.astro';
 import { languagePaths, profileText, text, url, dateLabel, type Language } from '../../../data/site';
-import { members, type Member } from '../../../data/members';
+import type { Member } from '../../../data/members';
 import ui from '../../../i18n/reader.json';
 import { memberProfile } from '../../../data/discovery';
 import { societyNames } from '../../../data/identity';
 import { searchText } from '../../../data/searchText';
-import { fields, selectPapers } from '../../../data/research';
+import { fields, profileMembers, selectPapers } from '../../../data/research';
 export function getStaticPaths() {
-  return languagePaths().flatMap(({params,props})=>members.map(member=>({
+  return languagePaths().flatMap(({params,props})=>profileMembers.map(member=>({
     params:{...params,slug:member.slug},props:{...props,member}
   })));
 }

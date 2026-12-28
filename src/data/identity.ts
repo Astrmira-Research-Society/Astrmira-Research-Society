@@ -1,5 +1,6 @@
-import { contact, society, languages, text, type Language } from './site';
+import { contact, society, languages, text, url, type Language } from './site';
 import { members } from './members';
+import { profileMembers } from './research';
 
 export const origin = 'https://astrmira.org';
 export const societyId = origin + '/#society';
@@ -26,7 +27,9 @@ export function organization(lang: Language) {
   };
 }
 
-export const memberUrl = (slug: string) => origin + '/en/members/' + slug + '/';
+export const memberPath = (lang: Language, slug: string) =>
+  profileMembers.some(m => m.slug === slug) ? url(lang, 'members/' + slug) : url(lang, 'members') + '#' + slug;
+export const memberUrl = (slug: string) => origin + memberPath('en', slug);
 export function personRef(a: { name: string; orcid?: string; member?: string }) {
   const profile = a.member && members.find(m => m.slug === a.member);
   const page = profile ? memberUrl(profile.slug) : undefined;

@@ -9,7 +9,7 @@ import {
   type Language,
 } from './site';
 import { members } from './members';
-import { categories, featuredBooks, homeSelection, papers, sharedByline, topics, worksOf, type Paper } from './research';
+import { categories, featuredBooks, homeSelection, papers, profileMembers, sharedByline, topics, worksOf, type Paper } from './research';
 import library from '../i18n/library.json';
 import { metadata, origin, workPath } from './bibliography';
 import { github, techAbout } from './identity';
@@ -112,7 +112,7 @@ export function markdownViews() {
         .map((m) => {
           const { name, role, affiliation } = profileText(lang, m);
           return (
-            '- ' + [link(name, address('members/' + m.slug)), role, affiliation].filter(Boolean).join(' · ')
+            '- ' + [profileMembers.includes(m) ? link(name, address('members/' + m.slug)) : name, role, affiliation].filter(Boolean).join(' · ')
           );
         })
         .join('\n');
@@ -167,7 +167,7 @@ export function markdownViews() {
     add(path('members'), () =>
       doc('# ' + t.nav.members, people(), t.members.note, link(t.nav.join, address('join'))),
     );
-    for (const m of members) {
+    for (const m of profileMembers) {
       add(path('members/' + m.slug), () => {
         const { name, role, affiliation } = profileText(lang, m);
         return doc(

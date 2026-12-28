@@ -83,4 +83,8 @@ export function selectPapers(ids: string[], from = papers) {
 export const homeSelection = selectPapers(['25297734', '25332340', '25458504']);
 export const featuredBooks = papers.filter(p => p.form === 'monograph');
 export const worksOf = (slug: string) => papers.filter((p) => p.authors.some((a) => a.member === slug));
+// A name and role are enough for the directory. Publish a profile when it has content.
+export const profileMembers = members.filter(m =>
+  m.orcid || m.website || m.email || m.projects?.length || worksOf(m.slug).length,
+);
 export const doiLink = (paper: Paper) => 'https://doi.org/' + paper.doi;
