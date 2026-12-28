@@ -68,7 +68,8 @@ export function membership(lang: Language) {
 
 export function profileText(lang: Language, member: Member) {
   const { name, role, affiliation } = member;
-  return { name, role: role === 'independent' ? text(lang).members.independent : role, affiliation };
+  const label = role === 'independent' || role === 'undisclosed' ? text(lang).members[role] : role;
+  return { name, role: label, affiliation };
 }
 
 export const dateLabel = (lang: Language, date: string) =>

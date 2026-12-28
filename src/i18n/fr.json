@@ -50,6 +50,7 @@
   },
   "members": {
     "independent": "Chercheur indépendant",
+    "undisclosed": "Non communiqué",
     "note": "Seuls les membres qui le souhaitent figurent dans cet annuaire.",
     "website": "Site personnel",
     "projects": "Projets en cours",

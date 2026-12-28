@@ -86,7 +86,7 @@ export function collectionSchema(name: string, description: string, works: Paper
 export function memberIdentity(m: Member, lang: Language) {
   const { role } = profileText(lang, m);
   return {
-    ...personRef({ ...m, member: m.slug }), jobTitle: role,
+    ...personRef({ ...m, member: m.slug }), jobTitle: m.role === 'undisclosed' ? undefined : role,
     sameAs: [m.orcid && 'https://orcid.org/' + m.orcid, m.website].filter(Boolean),
   };
 }

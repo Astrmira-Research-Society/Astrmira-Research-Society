@@ -45,6 +45,6 @@ export const members: Member[] = [
     slug: 'flynn-a-hayes',
     name: 'Flynn A. Hayes',
     motif: 'lighthouse',
-    role: 'independent',
+    role: 'undisclosed',
   },
 ];

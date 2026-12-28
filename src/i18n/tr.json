@@ -50,6 +50,7 @@
   },
   "members": {
     "independent": "Bağımsız araştırmacı",
+    "undisclosed": "Açıklanmadı",
     "note": "Yalnızca bilgilerini paylaşmayı seçen üyeler listelenir.",
     "website": "Kişisel site",
     "projects": "Güncel projeler",

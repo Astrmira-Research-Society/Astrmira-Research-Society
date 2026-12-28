@@ -50,6 +50,7 @@
   },
   "members": {
     "independent": "Ricercatore indipendente",
+    "undisclosed": "Non divulgato",
     "note": "Compaiono solo i soci che lo desiderano.",
     "website": "Sito personale",
     "projects": "Progetti in corso",
