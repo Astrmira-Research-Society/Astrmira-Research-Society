@@ -41,6 +41,7 @@ const anchors=book && original?.toc.map((entry,i)=>{
 });
 if(outline?.length)throw new Error('Incomplete PDF contents for '+p.id);
 const volume=book && anchors && {
+  progressSplits:book.progressSplits,
   edition, last:book[edition], revision: p.versions.length > 1 ? p.doi : undefined,
   alternate:book.expanded ? {other,href:editionPath(p,other),last:book[other]} : undefined,
   anchors, questions:book.questions.map(q=>({key:q.key,page:q[edition],at:q.at})),

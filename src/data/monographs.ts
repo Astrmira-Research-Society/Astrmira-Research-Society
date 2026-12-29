@@ -11,8 +11,16 @@ export interface Division extends Pagination {
   progressKey?: string;
   title: string;
 }
+export interface ProgressSplit {
+  previous: string;
+  first: string;
+  second: string;
+  // Percentage of the former chapter at which the second chapter starts.
+  at: number;
+}
 export interface Volume extends Pagination {
   outline: Division[];
+  progressSplits?: ProgressSplit[];
   questions: (Division & { question: string; at: number })[];
 }
 const volumes = import.meta.glob<Volume>('../../content/*/volume.json', {

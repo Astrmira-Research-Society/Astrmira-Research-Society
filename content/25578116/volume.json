@@ -1,5 +1,5 @@
 {
-  "main": 260,
+  "main": 303,
   "outline": [
     {
       "key": "cover",
@@ -17,169 +17,224 @@
       "main": 4
     },
     {
+      "key": "results-contrast",
+      "title": "What disappears when we keep only the answers?",
+      "main": 5
+    },
+    {
       "key": "results-paths",
       "title": "Infinite paths and finite proofs",
-      "main": 5
+      "main": 6
     },
     {
       "key": "results-groups",
       "title": "When inverse letters are allowed",
-      "main": 6
+      "main": 7
     },
     {
       "key": "preface",
       "title": "To the reader",
-      "main": 7
+      "main": 8
     },
     {
       "key": "prologue",
       "title": "First returns",
-      "main": 9
+      "main": 11
     },
     {
       "key": "part-I",
       "title": "When do the rows meet?",
-      "main": 13
+      "main": 15
     },
     {
       "key": "chapter-1",
       "title": "Cuts and the last new length",
-      "main": 14
+      "main": 16
     },
     {
       "key": "chapter-2",
       "title": "A shortest match with two tiles",
-      "main": 18
+      "main": 20
     },
     {
       "key": "chapter-3",
       "title": "The third tile",
-      "main": 34
+      "main": 36
     },
     {
       "key": "chapter-4",
       "title": "A ray from a common origin",
-      "main": 57
+      "main": 59
     },
     {
       "key": "chapter-5",
       "title": "Sliding two infinite lines",
-      "main": 73
+      "main": 75
     },
     {
       "key": "part-II",
       "title": "Reading a match",
-      "main": 97
+      "main": 99
     },
     {
       "key": "chapter-6",
       "title": "Four smallest generators",
-      "main": 98
+      "main": 100
     },
     {
       "key": "chapter-7",
       "title": "Who printed this word?",
-      "main": 105
+      "main": 107
     },
     {
       "key": "chapter-8",
       "title": "What counting remembers",
-      "main": 108
+      "main": 110
     },
     {
       "key": "part-III",
-      "title": "Infinite paths",
-      "main": 125
+      "title": "The language of all matches",
+      "main": 127
     },
     {
       "key": "chapter-9",
-      "title": "Choosing an infinite path",
-      "main": 126
+      "title": "The words left at a cut",
+      "main": 128,
+      "progressKey": "chapter-grammar"
     },
     {
       "key": "chapter-10",
-      "title": "Discovery time",
-      "main": 136
+      "title": "Recognizing a simple language",
+      "main": 137,
+      "progressKey": "chapter-recognition"
     },
     {
       "key": "part-IV",
-      "title": "Algorithms and proofs",
+      "title": "Infinite paths",
       "main": 149
     },
     {
       "key": "chapter-11",
-      "title": "When the first letter gives the tile",
-      "main": 150
+      "title": "Choosing an infinite path",
+      "main": 150,
+      "progressKey": "chapter-9"
     },
     {
       "key": "chapter-12",
-      "title": "Describing, deciding and certifying",
-      "main": 162
-    },
-    {
-      "key": "part-V",
-      "title": "From words to groups",
-      "main": 183
+      "title": "Discovery time",
+      "main": 160,
+      "progressKey": "chapter-10"
     },
     {
       "key": "chapter-13",
-      "title": "Eight, ten and eight again",
-      "main": 184
+      "title": "Recovering the missing origin",
+      "main": 173,
+      "progressKey": "chapter-alignment"
+    },
+    {
+      "key": "part-V",
+      "title": "Restrictions and certificates",
+      "main": 180
     },
     {
       "key": "chapter-14",
-      "title": "The exceptional twists of an equalizer",
-      "main": 199,
-      "progressKey": "chapter-twists"
+      "title": "When the first letter gives the tile",
+      "main": 181,
+      "progressKey": "chapter-11"
     },
     {
       "key": "chapter-15",
-      "title": "A return with a private letter",
-      "main": 207,
-      "progressKey": "chapter-14"
+      "title": "Certifying that no path returns",
+      "main": 193,
+      "progressKey": "chapter-certificates"
     },
     {
       "key": "chapter-16",
-      "title": "A word without its starting point",
-      "main": 223,
-      "progressKey": "chapter-orbits"
+      "title": "A computation without a return",
+      "main": 206,
+      "progressKey": "chapter-autonomous"
+    },
+    {
+      "key": "part-VI",
+      "title": "From words to groups",
+      "main": 215
     },
     {
       "key": "chapter-17",
-      "title": "The last edge of the graph",
-      "main": 230,
-      "progressKey": "chapter-15"
+      "title": "Eight, ten and eight again",
+      "main": 216,
+      "progressKey": "chapter-13"
     },
     {
       "key": "chapter-18",
+      "title": "The exceptional twists of an equalizer",
+      "main": 231,
+      "progressKey": "chapter-twists"
+    },
+    {
+      "key": "chapter-19",
+      "title": "A return with a private letter",
+      "main": 239,
+      "progressKey": "chapter-14"
+    },
+    {
+      "key": "chapter-20",
+      "title": "Two fixed images, many ranks",
+      "main": 255,
+      "progressKey": "chapter-markings"
+    },
+    {
+      "key": "chapter-21",
+      "title": "A word without its starting point",
+      "main": 260,
+      "progressKey": "chapter-orbits"
+    },
+    {
+      "key": "part-VII",
+      "title": "How much information?",
+      "main": 267
+    },
+    {
+      "key": "chapter-22",
+      "title": "The last edge of the graph",
+      "main": 268,
+      "progressKey": "chapter-15"
+    },
+    {
+      "key": "chapter-23",
       "title": "A period and a proportion",
-      "main": 234,
+      "main": 272,
       "progressKey": "chapter-16"
     },
     {
       "key": "open-questions",
       "title": "Three questions to take away",
-      "main": 249
+      "main": 287
     },
     {
       "key": "proof-notes",
       "title": "Sources and proof status",
-      "main": 250
+      "main": 288
     },
     {
       "key": "sources",
-      "title": "Editions used in the text",
-      "main": 251
+      "title": "Source papers",
+      "main": 291
     },
     {
       "key": "result-index",
       "title": "Finding a result",
-      "main": 255
+      "main": 295
+    },
+    {
+      "key": "declarations",
+      "title": "Declarations",
+      "main": 299
     },
     {
       "key": "references",
       "title": "Bibliography",
-      "main": 258
+      "main": 300
     }
   ],
   "questions": [
@@ -187,22 +242,30 @@
       "key": "question-three",
       "title": "Can three tiles still do it?",
       "question": "Given two triples of positive binary words, each inducing an embedding of F₃ into F₂, is it decidable whether the same nonempty positive word on the three tile names gives equal readings?",
-      "main": 249,
+      "main": 287,
       "at": 0.2296
     },
     {
       "key": "question-factor",
       "title": "Can the reader be removed on table 10?",
       "question": "For the fixed table (1, 10), (0, 1), (10, 0), can one decide whether there is a nonempty match avoiding a given finite list of forbidden factors on the tile names, with no other boundary or acceptance conditions?",
-      "main": 249,
-      "at": 0.4758
+      "main": 287,
+      "at": 0.5154
     },
     {
       "key": "question-rank",
       "title": "How large can an equalizer be at fixed rank?",
       "question": "For fixed n ≥ 3, is the rank of the equalizer of two embeddings Fₙ → F₂ bounded by a function of n alone?",
-      "main": 249,
-      "at": 0.6625
+      "main": 287,
+      "at": 0.7022
+    }
+  ],
+  "progressSplits": [
+    {
+      "previous": "chapter-12",
+      "first": "chapter-grammar",
+      "second": "chapter-certificates",
+      "at": 42
     }
   ]
 }

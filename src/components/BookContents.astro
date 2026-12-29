@@ -23,7 +23,8 @@ const main = chaptersOf(book, 'main');
 const href = (ed: (typeof editions)[number], key: string) =>
   editionPath(paper, ed) + '?lang=' + lang + '#' + key;
 ---
-<section id="contents" class="contents" data-work={paper.id} data-revision={paper.versions.length > 1 ? paper.doi : undefined} data-copied={u.copied}>
+<section id="contents" class="contents" data-work={paper.id} data-revision={paper.versions.length > 1 ? paper.doi : undefined} data-copied={u.copied}
+  data-progress-splits={book.progressSplits && JSON.stringify(book.progressSplits)}>
   <header><h2>{u.contents}</h2><span>{structure(book,l.structure)}</span></header>
   {editions.length>1 && <div class="editions" role="group" aria-label={u.contents}>
     {editions.map(ed=><button data-ed={ed} aria-pressed={ed==='main'}>{l[ed]} <bdi>{book[ed]+' '+l.pages}</bdi></button>)}
@@ -235,7 +236,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
   }
 </style>
 <script>
-  import { chapterPosition } from '../scripts/chapterProgress';
+  import { chapterHistory, chapterPosition } from '../scripts/chapterProgress';
   const root = document.querySelector<HTMLElement>('#contents')!;
   const switches = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-ed]'));
   const indexes = Array.from(root.querySelectorAll<HTMLElement>('[data-index]'));
@@ -282,7 +283,7 @@ const href = (ed: (typeof editions)[number], key: string) =>
     for (const el of indexes) {
       try {
         const key = 'ars-chapters-' + root.dataset.work + '-' + el.dataset.index;
-        const saved = JSON.parse(localStorage.getItem(key) || '{}');
+        const saved = chapterHistory(key, JSON.parse(root.dataset.progressSplits ?? '[]'));
         for (const row of el.querySelectorAll<HTMLElement>('[data-chapter]')) {
           const progressKey = row.dataset.progressKey ?? row.dataset.chapter!;
           const p = saved[progressKey];

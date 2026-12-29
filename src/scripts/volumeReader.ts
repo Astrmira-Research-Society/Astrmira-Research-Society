@@ -1,13 +1,14 @@
-import type { Edition } from '../data/monographs';
+import type { Edition, ProgressSplit } from '../data/monographs';
 import type { Language } from '../data/site';
 import labels from '../i18n/library.json';
-import { chapterPosition } from './chapterProgress';
+import { chapterHistory, chapterPosition } from './chapterProgress';
 
 type Point = { page: number; at: number; key: string };
 type VolumeData = {
   edition: Edition;
   last: number;
   revision?: string;
+  progressSplits?: ProgressSplit[];
   alternate?: { other: Edition; href: string; last: number };
   anchors: (Point & { other?: number })[];
   questions: Point[];
@@ -87,7 +88,7 @@ export function volumeReader(
   }
   function resumeChapter() {
     try {
-      const progress = JSON.parse(localStorage.getItem(key) || '{}');
+      const progress = chapterHistory(key, data.progressSplits);
       const chapter = data.chapters.find(c => c.progressKey === progress.last);
       if (chapter && progress[chapter.progressKey])
         return chapterPosition(progress[chapter.progressKey], data.revision, chapter.page, chapter.last);
@@ -98,7 +99,7 @@ export function volumeReader(
       c = chapterAt(page);
     if (!c) return;
     try {
-      const progress = JSON.parse(localStorage.getItem(key) || '{}');
+      const progress = chapterHistory(key, data.progressSplits);
       const percent = Math.min(
         100,
         Math.max(1, Math.round((100 * (page + y - c.page)) / (c.last - c.page + 1))),
