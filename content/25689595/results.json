@@ -1,86 +1,131 @@
 [
   {
     "id": "faster-online-training-can-accompany-slower-adaptation",
+    "group": "What changes when the predictor stays fixed?",
     "title": "Faster online training can accompany slower adaptation",
     "statement": "The permuted-task experiment measures online accuracy on the parent trajectory and later adaptation on independent copies. It separates acquisition on a new task from the cost to the prior one, including a case where clearing the hidden second moment severely lowers both scores.",
-    "page": 4,
-    "source": "§3, Continuation probes"
+    "source": "§3, Continuation probes",
+    "page": 4
   },
   {
     "id": "an-exact-coordinate-change-for-adamw",
     "title": "An exact coordinate change for AdamW",
     "statement": "For positive function-preserving rescalings of the ReLU network, transforming both raw moments, step sizes, stabilizers and decay coefficients transports the optimizer trajectory. Global clipping requires evaluating its factor in the original gradient norm.",
-    "page": 5,
-    "source": "§4.1, Proposition 4.1"
+    "source": "§4.1, Proposition 4.1",
+    "page": 5
   },
   {
     "id": "exchanging-scales-reverses-a-measured-plasticity-gap",
     "title": "Exchanging scales reverses a measured plasticity gap",
     "statement": "After 64 tasks the fresh-optimizer difference at 16 updates changes from −15.29 to +5.02 percentage points when exchanging hidden matrix scales while preserving initial predictions. Seven of eight paired seeds reverse. A disadvantage persists at either common scale.",
-    "page": 6,
-    "source": "§4.2, Figure 2"
+    "source": "§4.2, Figure 2",
+    "page": 6
   },
   {
     "id": "separating-history-from-parameter-scale",
     "title": "Separating history from parameter scale",
     "statement": "A symmetric decomposition of the crossed experiment assigns −10.16 points to scale and −5.13 to history at 16 updates. The two contributions shrink to −3.42 and −1.23 at 128 updates.",
-    "page": 7,
-    "source": "§4.3"
+    "source": "§4.3",
+    "page": 7
   },
   {
     "id": "equal-calibration-budgets-change-the-comparison",
     "title": "Equal calibration budgets change the comparison",
     "statement": "On new seeds the 16-update acquisition gap falls from 17.95 to 1.10 percentage points when each history selects a rule with equal weight on new and prior accuracy. Increasing the prior-task weight changes the chosen tradeoff.",
-    "page": 9,
-    "source": "§6, Equal opportunities to recalibrate"
+    "source": "§6, Equal opportunities to recalibrate",
+    "page": 9
   },
   {
     "id": "recent-replay-shifts-the-retention-cost",
     "title": "Recent replay shifts the retention cost",
     "statement": "With a fixed replay allowance, preferentially replaying recent examples changes the loss on the immediately preceding task. Reporting scores by lag exposes costs that remain on older tasks.",
-    "page": 10,
-    "source": "§7.2"
+    "source": "§7.2",
+    "page": 10
   },
   {
     "id": "exactly-which-adamw-moments-can-coexist",
+    "group": "Optimizer state, age and evaluation",
     "title": "Exactly which AdamW moments can coexist?",
     "statement": "For fixed age and raw first moment m, a weighted projection gives the least attainable second moment m²/Cₜ. Equality is compulsory after one update. From the second update on every larger value is attainable by some coordinatewise gradient history.",
-    "page": 11,
-    "source": "§8.1"
+    "source": "§8.1",
+    "page": 11
   },
   {
     "id": "a-clock-change-can-be-absorbed-into-the-update-rule",
     "title": "A clock change can be absorbed into the update rule",
     "statement": "With the same raw moments, jointly adjusting the learning rate, epsilon and weight decay reproduces another bias-correction clock. This distinguishes a counter reset from erasing gradient information.",
-    "page": 12,
-    "source": "§8.3"
+    "source": "§8.3",
+    "page": 12
   },
   {
     "id": "small-gradients-determine-the-cost-of-retaining-momentum",
     "title": "Small gradients determine the cost of retaining momentum",
     "statement": "A weighted small-gradient mass with exponent α gives power growth below two, logarithmic growth at two and a finite inverse-square moment above two as epsilon vanishes. The criterion allows dependence between old momentum and new gradients.",
-    "page": 13,
-    "source": "§8.5"
+    "source": "§8.5",
+    "page": 12
   },
   {
     "id": "a-restart-effect-changes-with-checkpoint-age",
     "title": "A restart effect changes with checkpoint age",
     "statement": "On both text corpora, the early same-domain effect of clearing the second moment reverses by age 1,024 in DistilGPT2. A comparison at one training age cannot determine the sign at later checkpoints.",
-    "page": 14,
-    "source": "§9.1, DistilGPT2"
+    "source": "§§9.1–9.2, DistilGPT2",
+    "page": 14
   },
   {
     "id": "an-early-advantage-reverses-on-both-domain-switches",
     "title": "An early advantage reverses on both domain switches",
     "statement": "At age 1,024 the transient step-size intervention lowers target loss relative to continuation at one and eight updates in both Wiki–IMDb directions. It raises target loss at 32 and 128 updates, with additional source loss at the final horizon.",
-    "page": 17,
-    "source": "§9.7, Qwen2.5-0.5B-Instruct"
+    "source": "§9.7, Qwen2.5-0.5B-Instruct",
+    "page": 17
   },
   {
     "id": "a-ceiling-on-agreement-across-evaluations",
     "title": "A ceiling on agreement across evaluations",
     "statement": "A subset recurrence computes the greatest number of pairwise preferences that any one ranking can satisfy, with a declared indifference band. The held-out comparisons distinguish disagreement below the winner from a change in the best decision.",
-    "page": 18,
-    "source": "§10.2"
+    "source": "§10.2",
+    "page": 18
+  },
+  {
+    "id": "decay-placement",
+    "group": "Learning after 1,024 environments",
+    "title": "Two decay rules give the same one-step predictor",
+    "statement": "For a bias-free three-layer ReLU branch, moving shrinkage to the readout with compensating layerwise step sizes leaves every logit unchanged after one common-start update. Iterating the rules produces different training histories.",
+    "source": "§11.1",
+    "page": 20
+  },
+  {
+    "id": "long-run-acquisition",
+    "title": "An acquisition advantage depends on when it is measured",
+    "statement": "After 1,024 environments on CIFAR-100 features the output-only decay history beats its initial state by 29.023 ± 2.591 accuracy points after 16 updates on held-out classes. At 128 updates the difference is 0.313 ± 0.475 points. Fashion-MNIST shows a different response to decay placement.",
+    "source": "§11.2, Figure 4 and Table 1",
+    "page": 20
+  },
+  {
+    "id": "historical-ceiling",
+    "title": "Fast adaptation and poor retention can coexist",
+    "statement": "On the recurring CIFAR panel conflicting past labels cap mean historical accuracy of a static prediction per image at 14.577% on average. Output-only training scores 93.33% on the latest environment and 10.05% across the history.",
+    "source": "§11.2",
+    "page": 21
+  },
+  {
+    "id": "gate-average",
+    "title": "An exact finite-step average over equivalent gate orientations",
+    "statement": "A compensating linear path preserves the starting predictor under hidden gate flips. Averaging the updated coordinates over all sign choices yields a closed update with a correction in the shared linear path.",
+    "source": "Proposition 12.1",
+    "page": 22
+  },
+  {
+    "id": "repair-versus-maintenance",
+    "title": "Recovering a checkpoint and sustaining plasticity give different rankings",
+    "statement": "At the no-decay checkpoint the averaged update gains 41.615 ± 4.747 points after 16 steps. Trained from the start with output-only decay, averaging scores 71.69% on fresh 16-step probes against 75.30% for the simpler rule, despite fewer inactive units.",
+    "source": "§12 and Table 2",
+    "page": 22
+  },
+  {
+    "id": "risk-paths",
+    "title": "Identical update measurements can conceal opposite risk trends",
+    "statement": "For any finite horizon two paths can share their initial linear predictor, gradients, Adam moments, proposals, deployed lengths and current-example loss reductions while mean risk rises at every step on one path and falls at every step on the other.",
+    "source": "Proposition 13.1",
+    "page": 23
   }
 ]

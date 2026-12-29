@@ -1,5 +1,583 @@
 [
   {
+    "id": "25759031",
+    "topic": "fk",
+    "date": "2026-12-29",
+    "original": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759031",
+    "family": "10.5281/zenodo.25759030",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759031",
+    "license": "cc-by-4.0",
+    "abstract": "A walk on a critical cluster spends time on branches that a path to infinity can avoid. We show that on the point incipient infinite cluster of nearest-neighbour FK–Ising on ℤᵈ, d > 6, the quenched spectral dimension is 4/3. The mean exit time from the Euclidean ball of radius R is R^(6+o(1)). The maximal Euclidean and intrinsic displacements by time t have exponents 1/6 and 1/3. A short-path volume estimate is central to the argument. We obtain it by attaching large finite clusters to a source path in disjoint boxes, with a second moment that charges contacts rather than boxes. At d = 6 a logarithmic test function proves recurrence.",
+    "keywords": [
+      "FK–Ising",
+      "Alexander–Orbach conjecture",
+      "random walks",
+      "spectral dimension",
+      "incipient infinite cluster"
+    ],
+    "versions": [
+      {
+        "title": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
+        "doi": "10.5281/zenodo.25759031",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759031"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-iic-walk-source.zip",
+        "url": "https://zenodo.org/records/25759031/files/fk-iic-walk-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25721008"
+      }
+    ],
+    "pages": 8,
+    "html": true
+  },
+  {
+    "id": "25759400",
+    "topic": "ising",
+    "date": "2026-12-29",
+    "original": "An entanglement area law without a uniform spectral gap in random-field quantum Ising models",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759400",
+    "family": "10.5281/zenodo.25759399",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759400",
+    "license": "cc-by-4.0",
+    "abstract": "We prove an area law for the disorder-averaged ground-state entropy of a ferromagnetic quantum Ising model in any fixed lattice dimension. The disorder is in the longitudinal field. The transverse rates can be arbitrarily small. For an arbitrary cut, the bound counts its crossing edges and has no logarithmic correction. The same hypotheses give trace-norm decoupling of a region from its entire distant exterior. The proof converts a spatial influence estimate into a sequence of local rotations. Each rotation is charged according to its action on the state being prepared. In one dimension a direct buffer argument also gives polynomial decay of the mean Schmidt tail.",
+    "keywords": [
+      "quantum Ising model",
+      "entanglement entropy",
+      "area law",
+      "random longitudinal fields",
+      "quantum correlations"
+    ],
+    "versions": [
+      {
+        "title": "An entanglement area law without a uniform spectral gap in random-field quantum Ising models",
+        "doi": "10.5281/zenodo.25759400",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759400"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s00220-025-05324-3"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25721012",
+    "topic": "graphs",
+    "date": "2026-12-29",
+    "original": "Extremal counts of regular factors in regular graphs",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759945",
+    "family": "10.5281/zenodo.25721011",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759945",
+    "license": "cc-by-4.0",
+    "abstract": "Which d-regular graphs have the most spanning k-regular subgraphs? For all sufficiently large d and 1 ≤ min(k,d−k) ≤ d^(1/200) we prove that the number per vertex, on the geometric scale, is maximised precisely by unions of K_{d,d}. In particular this answers the upper-bound question for two-factors in all sufficiently large even degrees. A Fourier argument gives the sharp bound at k = d/2 for every even degree. For all densities bounded away from zero and one we identify the sharp leading entropy correction in bipartite graphs. The sparse proof compares almost complete rectangles to the price of balancing their boundaries, retaining terms that disappear in the entropy limit.",
+    "keywords": [
+      "regular factors",
+      "bipartite graphs",
+      "entropy bounds",
+      "Bethe approximation",
+      "asymptotic enumeration",
+      "extremal graph theory",
+      "two-factors",
+      "regular graphs",
+      "entropy"
+    ],
+    "versions": [
+      {
+        "title": "Extremal counts of regular factors in regular graphs",
+        "doi": "10.5281/zenodo.25759945",
+        "date": "2026-12-29",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25759945"
+      },
+      {
+        "title": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
+        "doi": "10.5281/zenodo.25721012",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721012"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "regular-factor-entropy-v2-checks.zip",
+        "url": "https://zenodo.org/records/25759945/files/regular-factor-entropy-v2-checks.zip"
+      },
+      {
+        "name": "regular-factor-entropy-v2-source.zip",
+        "url": "https://zenodo.org/records/25759945/files/regular-factor-entropy-v2-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628520"
+      }
+    ],
+    "pages": 22,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25759402",
+    "topic": "kinetics",
+    "date": "2026-12-29",
+    "original": "Coulomb collisions can increase Gardner available energy",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759402",
+    "family": "10.5281/zenodo.25759401",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759402",
+    "license": "cc-by-4.0",
+    "abstract": "Does collisional relaxation always decrease the energy available by restacking a velocity distribution? For the homogeneous Coulomb Landau equation the answer changes with the drift, even for two isotropic populations of a single species. For a common power-law exponent and unequal peak densities we prove that the initial rate is positive at all sufficiently large finite relative speeds. At small speeds it is negative, to second order for different widths and to fourth order for identical widths. The positive term survives the loss of cross collisions in the separation limit because the two populations still compete for the same low-energy states.",
+    "keywords": [
+      "Gardner available energy",
+      "Landau equation",
+      "Coulomb collisions",
+      "kinetic theory",
+      "kappa distributions"
+    ],
+    "versions": [
+      {
+        "title": "Coulomb collisions can increase Gardner available energy",
+        "doi": "10.5281/zenodo.25759402",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759402"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1017/S0022377824000746"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.anihpc.2020.04.004"
+      },
+      {
+        "kind": "cites",
+        "id": "10.3847/1538-4365/ab22bd"
+      }
+    ],
+    "pages": 4,
+    "html": true
+  },
+  {
+    "id": "25759442",
+    "topic": "neutrinos",
+    "date": "2026-12-29",
+    "original": "When a proton certifies a neutrino energy underestimate",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759442",
+    "family": "10.5281/zenodo.25759441",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759442",
+    "license": "cc-by-4.0",
+    "abstract": "A signed proton imbalance can certify that a muon-only estimate of the incident neutrino energy is too low, even when the incident energy is unknown. We derive a lower endpoint on the error and apply it to the 49 bins of the T2K inferred-proton measurement. A fraction (18.96 ± 1.56)% of the unfolded cross section in the published range lies in a tail where the underestimate is at least 44.595 MeV. A correction using only signed bins reduces mean absolute error on this surface by 14.08 ± 1.21 MeV. We give stronger bounds from recoil and muon information, and a minimax shrinkage rule for reconstructed inputs with a calibrated one-sided error budget.",
+    "keywords": [
+      "neutrino energy reconstruction",
+      "T2K",
+      "proton kinematics",
+      "quasielastic scattering",
+      "neutrino interactions"
+    ],
+    "versions": [
+      {
+        "title": "When a proton certifies a neutrino energy underestimate",
+        "doi": "10.5281/zenodo.25759442",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759442"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevD.98.032003"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/JHEP04(2021)004"
+      }
+    ],
+    "pages": 4,
+    "html": true
+  },
+  {
+    "id": "25759500",
+    "topic": "graphs",
+    "date": "2026-12-29",
+    "original": "Zeros of hypersimplex Ehrhart polynomials: two fixed ranks and the central family",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759500",
+    "family": "10.5281/zenodo.25759499",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759500",
+    "license": "cc-by-4.0",
+    "abstract": "Ohsugi and Shibata conjectured that the zeros of the Ehrhart polynomial of the hypersimplex of rank r on n ≥ 2r coordinates have real parts strictly between −n/r and zero. We establish the conjecture for ranks four and five at every size, and for all sufficiently large central hypersimplices. For fixed rank we certify a family of low-degree polynomials on the disk. At the center a different mechanism appears. The shifted coefficients converge after rescaling to the law of A cot A for A uniform on (0, π/2). All zeros other than the forced one approach the circle of radius one about −1, with uniform limiting angle. A uniform coefficient estimate resolves the intermediate distances at which circle convergence alone cannot decide the strict strip.",
+    "keywords": [
+      "Ehrhart polynomials",
+      "hypersimplices",
+      "Ohsugi–Shibata conjecture",
+      "zeros of polynomials",
+      "asymptotic enumeration"
+    ],
+    "versions": [
+      {
+        "title": "Zeros of hypersimplex Ehrhart polynomials: two fixed ranks and the central family",
+        "doi": "10.5281/zenodo.25759500",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759500"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 32,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25689593",
+    "topic": "neutrinos",
+    "date": "2026-12-29",
+    "original": "Physical support in neutrino event generation: From the lepton response to the escaping proton",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25759061",
+    "family": "10.5281/zenodo.25689592",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759061",
+    "license": "cc-by-4.0",
+    "abstract": "How much of a simulated neutrino event can be kept when the unobserved nucleus must have an allowed mass? We minimize the cost of completing partially observed final states, from joint labels in public simulation files to an entire proton acceptance window. Two MicroBooNE simulation releases contain at least 2,147 jointly excluded records even with an extra 10 MeV. In a GENIE flux experiment with T2K cuts, (6.938 ± 0.048)% of the selected cross section cannot retain any passing proton at fixed beam and muon. Two ways of restoring support change a transverse tail in opposite directions. We also isolate two earlier choices in the simulation chain. A four-energy test detects a lepton contraction inconsistent with a common response. The same angular coefficient occurs in three NuWro paths. Paired cascade replays isolate a separate dependence on a quasielastic setting. Finally we construct exclusive proton laws with the same inclusive tensor and opposite angular moments.",
+    "keywords": [
+      "neutrino interactions",
+      "event generators",
+      "GENIE",
+      "nuclear kinematics",
+      "MicroBooNE",
+      "intranuclear transport",
+      "NuWro",
+      "T2K"
+    ],
+    "versions": [
+      {
+        "title": "Physical support in neutrino event generation: From the lepton response to the escaping proton",
+        "doi": "10.5281/zenodo.25759061",
+        "date": "2026-12-29",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25759061"
+      },
+      {
+        "title": "When Energy Conservation Is Not Enough in Neutrino Event Generation",
+        "doi": "10.5281/zenodo.25689593",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689593"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.8370883"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.7261921"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1088/1748-0221/12/02/P02017"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevD.98.032003"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevC.72.019902"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevD.111.036032"
+      }
+    ],
+    "pages": 28,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25759513",
+    "topic": "learning",
+    "date": "2026-12-29",
+    "original": "Same Tree, Different Tokens: Preserving Single-Row Decoding in Speculative Verification",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25759513",
+    "family": "10.5281/zenodo.25759512",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759513",
+    "license": "cc-by-4.0",
+    "abstract": "A verifier for speculative decoding can accept the same path through the same proposal tree and still write a different state for the next step. We test that dependency by changing only the physical order of nodes. In 1,539 code completions with a 7B model, two orders change 508 requests' logits and 13 token sequences. In one replay, exchanging adjacent nodes with the same token ID changes a decision 28 positions later. Replacing one cached key component by its neighboring BF16 value suffices to switch that decision. We implement path-ordered attention with row-compatible projections and normalization. Both orders reproduce every compared logit and committed key and value of a specified single-row decoder. Including prefill and indexing, elapsed time falls from 416.69 to 332.13 seconds. A separate 0.5B check against dynamic Transformers decoding demonstrates why the reference implementation matters.",
+    "keywords": [
+      "speculative decoding",
+      "tree verification",
+      "deterministic inference",
+      "KV cache",
+      "code completion"
+    ],
+    "versions": [
+      {
+        "title": "Same Tree, Different Tokens: Preserving Single-Row Decoding in Speculative Verification",
+        "doi": "10.5281/zenodo.25759513",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759513"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
+    "id": "25689595",
+    "topic": "learning",
+    "date": "2026-12-29",
+    "original": "Has the Network Lost Its Ability to Learn? Measuring Plasticity from One Update to 1,024 Environments",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25759219",
+    "family": "10.5281/zenodo.25689594",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25759219",
+    "license": "cc-by-4.0",
+    "abstract": "A network trained through 1,024 environments can learn held-out classes 29.02 percentage points faster at a 16-update checkpoint than it did at initialization. The advantage falls to 0.31 points after 128 updates. A different placement of weight decay changes the conclusion even though, from a common starting state, the two rules give identical predictions after one update. We study when a measured loss of plasticity belongs to a trained predictor and when it belongs to the procedure used to update it. In a 64-task experiment a function-preserving exchange of hidden-layer scales turns a 15.29-point disadvantage into a 5.02-point lead. We derive an AdamW transport identity and an exact average over equivalent gate orientations. The latter recovers 41.62 points at one damaged checkpoint yet fails to improve on a simpler long-run training rule. Acquisition, recovery and retention call for separate measurements.",
+    "keywords": [
+      "continual learning",
+      "loss of plasticity",
+      "AdamW",
+      "optimizer state",
+      "representation learning",
+      "catastrophic forgetting",
+      "weight decay",
+      "function-preserving transformations"
+    ],
+    "versions": [
+      {
+        "title": "Has the Network Lost Its Ability to Learn? Measuring Plasticity from One Update to 1,024 Environments",
+        "doi": "10.5281/zenodo.25759219",
+        "date": "2026-12-29",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25759219"
+      },
+      {
+        "title": "Has the Network Lost Its Ability to Learn? Measuring Plasticity Across Optimizers, Parameterizations, and Time",
+        "doi": "10.5281/zenodo.25689595",
+        "date": "2026-12-27",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25689595"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1038/s41586-024-07711-7"
+      }
+    ],
+    "pages": 25,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25720880",
     "topic": "graphs",
     "date": "2026-12-28",
@@ -467,70 +1045,6 @@
       }
     ],
     "relations": [],
-    "pages": 10,
-    "html": true
-  },
-  {
-    "id": "25721012",
-    "topic": "graphs",
-    "date": "2026-12-28",
-    "original": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25721012",
-    "family": "10.5281/zenodo.25721011",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25721012",
-    "license": "cc-by-4.0",
-    "abstract": "In a simple d-regular bipartite graph, prescribe k of the d edges at every vertex. The logarithm of the number of feasible subgraphs per vertex exceeds the Bethe estimate by at most (1/2 + o(1))(log d)/d, uniformly in the graph and in k/d on compact subintervals of (0,1). Complete bipartite graphs attain the leading constant at every such density. We reveal one side of the graph in random order. Conditioning a product predictor on its required sum reduces the question to estimating a single lattice probability. An entropy bound controls late exposures, and an exponential tilt recovers the sharp constant away from the end of the order.",
-    "keywords": [
-      "regular factors",
-      "bipartite graphs",
-      "entropy bounds",
-      "Bethe approximation",
-      "asymptotic enumeration"
-    ],
-    "versions": [
-      {
-        "title": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
-        "doi": "10.5281/zenodo.25721012",
-        "date": "2026-12-28",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25721012"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "regular-factor-entropy-checks.zip",
-        "url": "https://zenodo.org/records/25721012/files/regular-factor-entropy-checks.zip"
-      },
-      {
-        "name": "regular-factor-entropy-source.zip",
-        "url": "https://zenodo.org/records/25721012/files/regular-factor-entropy-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25628520"
-      }
-    ],
     "pages": 10,
     "html": true
   },
@@ -1289,80 +1803,6 @@
     "form": "study"
   },
   {
-    "id": "25689593",
-    "topic": "neutrinos",
-    "date": "2026-12-27",
-    "original": "When Energy Conservation Is Not Enough in Neutrino Event Generation",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25689593",
-    "family": "10.5281/zenodo.25689592",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25689593",
-    "license": "cc-by-4.0",
-    "abstract": "Can a list of simulated particles come from one nucleus? We minimize the energy of the unobserved system over its recoil, isotope and breakup channels. The resulting support test can reject two jointly assigned labels even if each has a physical completion on its own. We find at least 2,147 such records in two public MicroBooNE simulation releases, allowing an extra 10 MeV in the joint test. In a dedicated 235.5 MeV carbon sample, all 50,000 GENIE SuSAv2 quasielastic records close the four-momentum ledger to 1 keV. None admits the listed free-nucleon counts and kinetic sum together with the lepton. For a separate Valencia two-nucleon prescription, at every feasible lepton point the probability of an inadmissible primary recoil is at least 48% on carbon, 23% on oxygen and 15% on argon. Controlled changes to the production step isolate a second loss of support during transport. These tests concern the specified simulated outputs and permit direct checks without reconstructing a residual excitation spectrum.",
-    "keywords": [
-      "neutrino interactions",
-      "event generators",
-      "GENIE",
-      "nuclear kinematics",
-      "MicroBooNE",
-      "intranuclear transport"
-    ],
-    "versions": [
-      {
-        "title": "When Energy Conservation Is Not Enough in Neutrino Event Generation",
-        "doi": "10.5281/zenodo.25689593",
-        "date": "2026-12-27",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25689593"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "nuclear-event-support-checks.zip",
-        "url": "https://zenodo.org/records/25689593/files/nuclear-event-support-checks.zip"
-      },
-      {
-        "name": "nuclear-event-support-source.zip",
-        "url": "https://zenodo.org/records/25689593/files/nuclear-event-support-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.8370883"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.7261921"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1088/1748-0221/12/02/P02017"
-      }
-    ],
-    "pages": 24,
-    "html": true,
-    "form": "study"
-  },
-  {
     "id": "25327411",
     "topic": "astro",
     "date": "2026-12-27",
@@ -1578,78 +2018,6 @@
     ],
     "pages": 18,
     "html": true
-  },
-  {
-    "id": "25689595",
-    "topic": "learning",
-    "date": "2026-12-27",
-    "original": "Has the Network Lost Its Ability to Learn? Measuring Plasticity Across Optimizers, Parameterizations, and Time",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": [
-          "Astrmira Research Society",
-          "Astrmira Tech."
-        ]
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": [
-          "Astrmira Research Society",
-          "Astrmira Tech."
-        ]
-      }
-    ],
-    "doi": "10.5281/zenodo.25689595",
-    "family": "10.5281/zenodo.25689594",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25689595",
-    "license": "cc-by-4.0",
-    "abstract": "Two networks finish the same sequence of 64 tasks. After 16 updates on a new permutation, one trails by 15.29 percentage points. We exchange just the scales of two hidden matrices, compensating adjacent layers so that every initial prediction is preserved. The slower history now leads by 5.02 points under the same numerical optimizer. The ordering reverses in seven of eight paired seeds. At either common scale a disadvantage remains. We separate the effects of parameterization, assistance from the optimizer, and the value assigned to retaining the previous task. In a separate test, giving each history the same calibration budget shrinks a 17.95-point deficit to 1.10 points under equal weighting of acquisition and retention. In two language models the sign of a restart benefit depends on age or evaluation horizon. We give an exact change of coordinates for AdamW, characterize the minimum second moment consistent with its first, and quantify how often a single ranking can agree with several evaluations. The useful unit of comparison is a trained state paired with an admissible update rule, a time horizon and a prediction objective.",
-    "keywords": [
-      "continual learning",
-      "loss of plasticity",
-      "AdamW",
-      "optimizer state",
-      "representation learning",
-      "catastrophic forgetting"
-    ],
-    "versions": [
-      {
-        "title": "Has the Network Lost Its Ability to Learn? Measuring Plasticity Across Optimizers, Parameterizations, and Time",
-        "doi": "10.5281/zenodo.25689595",
-        "date": "2026-12-27",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25689595"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "measuring-plasticity-checks.zip",
-        "url": "https://zenodo.org/records/25689595/files/measuring-plasticity-checks.zip"
-      },
-      {
-        "name": "measuring-plasticity-source.zip",
-        "url": "https://zenodo.org/records/25689595/files/measuring-plasticity-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1038/s41586-024-07711-7"
-      }
-    ],
-    "pages": 20,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25689591",

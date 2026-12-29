@@ -1,0 +1,740 @@
+<h2 data-at="0.3868" data-num="1" data-page="1" id="sec-1">A strip touched by a limiting circle</h2>
+<p id="para-1">Let <span class="math inline">\Delta(r,n)</span> be the slice of <span class="math inline">[0,1]^n</span> on which the coordinates sum to <span class="math inline">r</span>. Its Ehrhart polynomial <span class="math inline">H_{r,n}</span> counts lattice points in the integer dilates. Coordinate complementation leaves us with <span class="math inline">2\le r\le n/2</span>. By inclusion and exclusion [<a href="#cite.katz">2</a>, <a href="#cite.os">1</a>], <span class="math display">H_{r,n}(z)=\frac1{(n-1)!}\sum_{s=0}^{r-1}(-1)^s\binom ns
+                       \prod_{j=1}^{n-1}((r-s)z+j-s).</span> The alternating summands each have transparent real roots. The sum may have many nonreal roots, and locating these is the issue in Conjecture 0.1 of Ohsugi and Shibata [<a href="#cite.os">1</a>]. Their work treats rank three after the known rank-two case. We obtain the following two extensions.</p>
+<div class="statement" data-at="0.6063" data-page="1" id="theorem-1.1"><p id="para-2"><strong>Theorem 1.1</strong>. All roots of <span class="math inline">H_{r,n}</span> satisfy <span class="math inline">-n/r&lt;\Re z&lt;0</span> when <span class="math inline">r=4</span>, <span class="math inline">n\ge8</span> (HF1), or <span class="math inline">r=5</span>, <span class="math inline">n\ge10</span> (H5-1).</p></div>
+
+<div class="statement" data-at="0.6491" data-page="1" id="theorem-1.2"><p id="para-3"><strong>Theorem 1.2</strong>. For all sufficiently large <span class="math inline">r</span>, every zero of <span class="math inline">H_r=H_{r,2r}</span> satisfies <span class="math inline">-2&lt;\Re z&lt;0</span> (CM1). Moreover <span class="math display">\max_{H_r(z)=0,\ z\ne-1}\big||z+1|-1\big|\longrightarrow0.</span> The empirical measure of the noncentral zeros, counted with multiplicity, converges to normalized arclength on that circle.</p></div>
+
+<figure data-at="0.0963" data-page="2" id="figure-1"><img alt="Ehrhart zeros concentrate near the circle centered at −1, with the forced root marked by a square." height="609" loading="lazy" src="/papers/25759500/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>Central hypersimplices in the original <span class="math inline">z</span> coordinate. Dots are numerical zeros from exact shifted coefficients; the square marks the forced zero. The limiting circle touches both conjectured boundaries. Numerical zeros play no role in the certificates.</figcaption></figure>
+<p id="para-4"><strong>Why two arguments?</strong> For fixed rank the alternating sum is short. At an imaginary argument multiply its <span class="math inline">s</span>th term by <span class="math inline">u^s</span> and divide by the first term. The degree in <span class="math inline">u</span> is now independent of <span class="math inline">n</span>. Keeping this auxiliary polynomial zero-free throughout the closed disk lets us continuously turn on the oscillatory terms without a crossing. At rank four relative phases give a direct proof. At rank five we align the phases before transporting a finite disk margin to an unbounded range of sizes. The left boundary uses a coefficient comparison after reflection in each case.</p>
+<p id="para-5">At <span class="math inline">n=2r</span> the auxiliary degree grows. We shift instead to the symmetry center. The positive coefficients of <span class="math inline">H_r(w-1)/w</span> in <span class="math inline">w^2</span> sum to one, and two saddle points give their limiting law. Interior and exterior limits then locate all zeros up to <span class="math inline">o(1)</span>. We use the deterministic angular estimate of Hughes and Nikeghbali [<a href="#cite.hn">3</a>]. The hardest part of the strip is precisely where this macroscopic information loses its force. A zero can approach <span class="math inline">w=1</span> from either side of the tangent. We treat bounded <span class="math inline">r|w-1|</span> by a Laplace transform and diverging <span class="math inline">r|w-1|</span> by a uniform matched estimate followed by Abel summation.</p>
+<p id="para-6"><strong>Reading the certificates.</strong> Each section numbers its steps locally. Equation prefixes HF, H5, CC and CM distinguish the four arguments. For Theorem <a href="#theorem-1.1">1.1</a> the exact computations are part of the proof. Theorem <a href="#theorem-1.2">1.2</a> has an analytic proof with an existential threshold.</p>
+<div class="data-table" id="table-1"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Rank</th>
+<th style="text-align: right;">Finite range</th>
+<th style="text-align: right;">Half-plane tests</th>
+<th style="text-align: right;">Uniform argument</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: right;"><span class="math inline">8\le n\le99</span></td>
+<td style="text-align: right;">184</td>
+<td style="text-align: right;"><span class="math inline">n\ge100</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;"><span class="math inline">10\le n\le39</span></td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;"><span class="math inline">n\ge40</span></td>
+</tr>
+</tbody>
+</table></div>
+<h2 data-at="0.6261" data-num="2" data-page="2" id="sec-2">Rank four. Relative phases in a cubic</h2>
+<h3 data-at="0.6518" data-page="2" id="exact-finite-polynomial-and-its-imaginary-axis-auxiliary-cubic">1. Exact finite polynomial and its imaginary-axis auxiliary cubic</h3>
+<p id="para-7">By the Katzman inclusion–exclusion formula (also (2) in Ohsugi and Shibata), the root set is that of the degree <span class="math inline">n-1</span> polynomial</p>
+<p id="para-8"><span class="math display" data-at="0.7324" data-eq="HF2" data-page="2" id="eq-HF2">P_n(z)=\sum_{s=0}^3(-1)^s f_{n,s}(z),\qquad
+f_{n,s}(z)=\binom ns\prod_{j=1}^{n-1}((4-s)z+j-s).</span></p>
+<p id="para-9">Its normalization to the Ehrhart polynomial is division by (<span class="math inline">n-1</span>)!. Its constant term is (<span class="math inline">n-1</span>)!, and its leading coefficient is positive because the hypersimplex has dimension <span class="math inline">n-1</span>; we will verify a stronger leading statement for our homotopy when <span class="math inline">n\ge 100</span>.</p>
+<p id="para-10">For <span class="math inline">t\ge 0</span> put</p>
+<p id="para-11"><span class="math display" data-at="0.8656" data-eq="HF3" data-page="2" id="eq-HF3">a_s(n,t)=\frac{(-1)^s f_{n,s}(it)}{f_{n,0}(it)},\qquad
+C_{n,t}(u)=1+a_1(n,t)u+a_2(n,t)u^2+a_3(n,t)u^3.</span></p>
+<p id="para-12">The denominator is never zero on the imaginary axis. At <span class="math inline">t=0</span> all three nonconstant coefficients vanish. At <span class="math inline">t&gt;0</span> all are nonzero. Negative <span class="math inline">t</span> is handled by complex conjugation. We shall prove for <span class="math inline">n\ge 100</span> that this finite-size cubic has no zero on the closed unit disk, for every real <span class="math inline">t</span>. This statement is stronger than the absence of an imaginary-axis root of <span class="math inline">P_n</span> itself (which only corresponds to <span class="math inline">u=1</span>).</p>
+<p id="para-13">Write <span class="math inline">p_n=|a_1(n,t)|</span>, <span class="math inline">q_n=|a_2(n,t)|</span> and <span class="math inline">b_n=|a_3(n,t)|</span>. The respective limiting magnitudes <span class="math inline">p</span>,<span class="math inline">q</span>,<span class="math inline">b</span> at fixed <span class="math inline">t&gt;0</span> are obtained by the Gamma ratio formula</p>
+<p id="para-14"><span class="math display">a_s(n,t)=(-1)^s\binom ns
+  \frac{\Gamma(n+(4-s)it-s)}{\Gamma(n+4it)}
+  \frac{\Gamma(1+4it)}{\Gamma(1-s+(4-s)it)} .</span></p>
+<p id="para-15">For fixed <span class="math inline">t</span>, Stirling’s formula gives convergence of the magnitude to</p>
+<p id="para-16"><span class="math display">\phi_{\infty,s}(t)=
+ \left|\frac{\Gamma(1+4it)}{s!\,\Gamma(1-s+(4-s)it)}\right|.</span></p>
+<p id="para-17">The oscillatory factor <span class="math inline">n^{-sit}</span> has magnitude one; no convergence of the unmodified complex coefficients is claimed. The exact Gamma reflection identity and recurrence give</p>
+<p id="para-18"><span class="math display" data-at="0.424" data-eq="HF4" data-page="3" id="eq-HF4">\begin{aligned}
+p^2&amp;=12t^2\,\frac{\sinh(3\pi t)}{\sinh(4\pi t)},\\
+q^2&amp;=2t^2(4t^2+1)\,\frac{\sinh(2\pi t)}{\sinh(4\pi t)},\\
+b^2&amp;=\frac{t^2(t^2+1)(t^2+4)}9\,\frac{\sinh(\pi t)}{\sinh(4\pi t)}.
+\end{aligned}</span></p>
+<p id="para-19">These are exact magnitudes and not numerical limit approximations.</p>
+<h3 data-at="0.524" data-page="3" id="uniform-explicit-finite-size-correction">2. Uniform explicit finite-size correction</h3>
+<p id="para-20">Put <span class="math inline">\phi _{n,s}</span><span class="math inline">=|a_s</span>(<span class="math inline">n</span>,<span class="math inline">t</span>)<span class="math inline">|</span>. The elementary product recurrence is</p>
+<p id="para-21"><span class="math display" data-at="0.5899" data-eq="HF5" data-page="3" id="eq-HF5">\frac{\phi_{m+1,s}}{\phi_{m,s}}
+ =\frac{m+1}{m+1-s}
+ \sqrt{\frac{(m-s)^2+(4-s)^2t^2}{m^2+16t^2}}&lt;1
+\quad(t&gt;0,\ m\ge8).</span></p>
+<p id="para-22">The inequality is Ohsugi–Shibata’s Lemma 1.3 and also follows directly by comparing positive squared numerator and denominator; at <span class="math inline">t=0</span> the magnitudes are simply zero, so no zero ratio is used. The constant part satisfies (<span class="math inline">m+1</span>)(<span class="math inline">m-s</span>)<span class="math inline">&lt;m</span>(<span class="math inline">m+1-s</span>) and the <span class="math inline">t^2</span> part satisfies (<span class="math inline">m+1</span>)(<span class="math inline">4-s</span>)<span class="math inline">&lt;4</span>(<span class="math inline">m+1-s</span>) for <span class="math inline">m\ge 8</span>. Thus <span class="math inline">\phi_{n,s}\ge\phi_{\infty,s}</span>.</p>
+<p id="para-23">For the reverse quantitative bound, take the negative logarithm of (HF5), which is exactly</p>
+<p id="para-24"><span class="math display">\log(1-s/(m+1))-\log(1-s/m)
+ +\tfrac12\log(1+16t^2/m^2)
+ -\tfrac12\log(1+(4-s)^2t^2/(m-s)^2).</span></p>
+<p id="para-25">The first difference is at most <span class="math inline">s/[(m+1)(m-s)]</span> by integration of the derivative of the logarithm, or the inequality log(<span class="math inline">1+x</span>)<span class="math inline">\le x</span>. The second difference is at most <span class="math inline">[16-(4-s)^2]t^2/(2m^2)</span>: replace the second term’s inner denominator (<span class="math inline">m-s</span>)<span class="math inline">{}^2</span> by <span class="math inline">m^2</span> and use the unit upper bound on the derivative of log(<span class="math inline">1+x</span>) for <span class="math inline">x\ge 0</span>. Define rational constants</p>
+<p id="para-26"><span class="math display">(A_1,A_2,A_3)=(1.02,2.05,3.1),\qquad
+(B_1,B_2,B_3)=(3.5,6,7.5).</span></p>
+<p id="para-27">For <span class="math inline">m\ge 100</span> we have <span class="math inline">s/[(m+1)(m-s)]\le A_s/m^2</span>, since <span class="math inline">A_s&gt;s/(1-s/100)</span>. Summing the convergent logarithmic recurrence over <span class="math inline">m\ge n</span> and using <span class="math inline">\sum_{m=n}^\infty m^{-2}\le1/(n-1)</span> proves the following pointwise estimate at every <span class="math inline">t&gt;0</span>, uniformly over <span class="math inline">n\ge 100</span>:</p>
+<p id="para-28"><span class="math display" data-at="0.1718" data-eq="HF6" data-page="4" id="eq-HF6">1\le\frac{\phi_{n,s}}{\phi_{\infty,s}}
+ \le\exp\!\left(\frac{A_s+B_st^2}{n-1}\right).</span></p>
+<p id="para-29">Its shape is important: we will use it only at bounded <span class="math inline">t</span> and use the original factor recurrence for large <span class="math inline">t</span>, not pretend the correction remains small at unbounded <span class="math inline">t</span>.</p>
+<h3 data-at="0.2544" data-page="4" id="quantitative-magnitude-bounds-on-0tle-1.3">3. Quantitative magnitude bounds on <span class="math inline">0&lt;t\le 1.3</span></h3>
+<p id="para-30">Set <span class="math inline">T=13/10</span>. From <span class="math inline">\sinh(ax)/\sinh(bx)&lt;e^{-(b-a)x}</span> for <span class="math inline">0&lt;a&lt;b</span> and <span class="math inline">x&gt;0</span>, (HF4) yields</p>
+<p id="para-31"><span class="math display" data-at="0.3245" data-eq="HF7" data-page="4" id="eq-HF7">p^2&lt;12t^2e^{-\pi t},\quad
+q^2&lt;2t^2(4t^2+1)e^{-2\pi t},\quad
+b^2&lt;t^2(t^2+1)(t^2+4)e^{-3\pi t}/9.</span></p>
+<p id="para-32">Combine with (HF6). Use <span class="math inline">\pi &gt;3.14</span>, <span class="math inline">e&gt;2.718</span>, <span class="math inline">t^2\le Tt</span> for <span class="math inline">t\le T</span>, and <span class="math inline">\exp(2A_s/99)\le(1-2A_s/99)^{-1}</span>. Define</p>
+<p id="para-33"><span class="math display">\lambda_s=3.14s-2B_sT/99&gt;0,\qquad
+\kappa_s=(1-2A_s/99)^{-1}.</span></p>
+<p id="para-34">Using <span class="math inline">\sup_{t&gt;0}t^j e^{-\lambda t}=(j/(\lambda e))^j</span>, put <span class="math inline">U(j,\lambda)=(j/(2.718\lambda))^j</span>. Thus the following are purely rational upper bounds:</p>
+<p id="para-35"><span class="math display" data-at="0.4949" data-eq="HF8" data-page="4" id="eq-HF8">\begin{aligned}
+p_n^2&amp;&lt;12\kappa_1 U(2,\lambda_1),\\
+q_n^2&amp;&lt;\kappa_2[2U(2,\lambda_2)+8U(4,\lambda_2)],\\
+b_n^2&amp;&lt;\frac{\kappa_3}9[U(6,\lambda_3)+5U(4,\lambda_3)+4U(2,\lambda_3)].
+\end{aligned}</span></p>
+<p id="para-36">The exact rational comparisons in the companion certificate give, for every <span class="math inline">0&lt;t\le 1.3</span> and <span class="math inline">n\ge 100</span>,</p>
+<p id="para-37"><span class="math display" data-at="0.5904" data-eq="HF9" data-page="4" id="eq-HF9">p_n&lt;0.846,\qquad q_n&lt;0.241,\qquad b_n&lt;0.059.</span></p>
+<p id="para-38">For <span class="math inline">0&lt;t&lt;3/10</span> we can improve <span class="math inline">p_n</span> alone: the function <span class="math inline">t^2e^{-3.14t}</span> is increasing until <span class="math inline">2/3.14&gt;3/10</span>, and the correction in (HF6) is increasing. Applying (HF7) at <span class="math inline">t=3/10</span> gives the bound</p>
+<p id="para-39"><span class="math display" data-at="0.6847" data-eq="HF10" data-page="4" id="eq-HF10">p_n^2&lt;
+12(3/10)^2
+ \exp\!\left[\frac{2(A_1+B_1(3/10)^2)}{99}-3.14(3/10)\right]
+ &lt;0.66^2 .</span></p>
+<p id="para-40">Consequently <span class="math inline">p_n+q_n+b_n&lt;0.66+0.241+0.059&lt;1</span>. The triangle inequality implies zero-freeness of (HF3) in the closed disk in this small-<span class="math inline">t</span> range.</p>
+<p id="para-41">For the exact comparisons involving exponentials, the certificate uses rational truncations, not a computer library’s arithmetic. For a nonnegative rational <span class="math inline">x</span> use <span class="math inline">S_{24}(x)=\sum_{j=0}^{24}x^j/j!</span> as a lower bound and <span class="math inline">S_{24}(x)+[x^{24}/24!](x/25)/(1-x/25)</span> as an upper bound when <span class="math inline">x&lt;25</span>. These follow by bounding the ratios in the remaining positive series. Every application satisfies those hypotheses.</p>
+<h3 data-at="0.1008" data-page="5" id="the-unbounded-t-range">4. The unbounded <span class="math inline">t</span>-range</h3>
+<p id="para-42">We next treat <strong>all</strong> <span class="math inline">t\ge T</span>, with <span class="math inline">T=1.3</span>, without using (HF6) at those large <span class="math inline">t</span>. By (HF5) it suffices to consider <span class="math inline">n=100</span>. Each squared factor of the product expression for <span class="math inline">\phi_{100,s}^2</span>, as a function of <span class="math inline">y=t^2</span>, is</p>
+<p id="para-43"><span class="math display">r_{j,s}(y)=\frac{(j-s)^2+(4-s)^2 y}{j^2+16y}.</span></p>
+<p id="para-44">For <span class="math inline">j\ge 4</span> this positive function is nonincreasing: its derivative has the sign of <span class="math inline">(4-s)^2j^2-16(j-s)^2\le0</span>. For <span class="math inline">j\le 3</span> and <span class="math inline">y\ge T^2</span>, its ratio to its value at <span class="math inline">T^2</span> is at most</p>
+<p id="para-45"><span class="math display">\frac y{T^2}\frac{j^2+16T^2}{j^2+16y}
+\le 1+\frac{j^2}{16T^2}.</span></p>
+<p id="para-46">Indeed the numerator ratio is at most <span class="math inline">y/T^2</span> because its constant term is nonnegative. Therefore, with <span class="math inline">M^2=\prod_{j=1}^3(1+j^2/(16T^2))</span>,</p>
+<p id="para-47"><span class="math display" data-at="0.3571" data-eq="HF11" data-page="5" id="eq-HF11">\phi_{n,s}(t)\le M\phi_{100,s}(T)
+\quad(n\ge100,\ t\ge T).</span></p>
+<p id="para-48">Exactly <span class="math inline">M&lt;1.26</span>. At the fixed finite point <span class="math inline">T</span> the estimate (HF6) and (HF7) give the three rational-certified bounds</p>
+<p id="para-49"><span class="math display">\phi_{100,1}(T)&lt;0.63,\quad
+\phi_{100,2}(T)&lt;0.098,\quad
+\phi_{100,3}(T)&lt;0.0044.</span></p>
+<p id="para-50">For example the squared first upper bound prior to comparison is <span class="math inline">12T^2\exp(2(A_1+B_1T^2)/99-3.14T)</span>, and the other two are the corresponding expressions from (HF7). The certificate uses the same exact exponential truncations. It verifies <span class="math inline">1.26(0.63+0.098+0.0044)&lt;1</span>. Hence the sum of the three magnitudes is less than one throughout the entire unbounded range, proving zero-freeness by the triangle inequality again.</p>
+<h3 data-at="0.5516" data-page="5" id="uniform-finite-sample-phase-control-on-0.3le-tle-1.3">5. Uniform finite-sample phase control on <span class="math inline">0.3\le t\le 1.3</span></h3>
+<p id="para-51">In this range the magnitude sum need not be below one. We use a phase-sensitive Schur step. Let <span class="math inline">a_s=a_s</span>(<span class="math inline">n</span>,<span class="math inline">t</span>), and select a continuous argument of <span class="math inline">a_2/a_1^2</span> using the explicit finite product. Directly reindexing (HF2) gives</p>
+<p id="para-52"><span class="math display" data-at="0.683" data-eq="HF12" data-page="5" id="eq-HF12">\begin{aligned}
+\Phi_n(t)
+ &amp;=\arctan(1/(2t))\\
+ &amp;\quad+\sum_{j=1}^{n-3}
+ \left[\arctan(2t/j)+\arctan(4t/j)-2\arctan(3t/j)\right]\\
+ &amp;\quad+\arctan(4t/(n-2))+\arctan(4t/(n-1))
+        -2\arctan(3t/(n-2)).
+\end{aligned}</span></p>
+<p id="para-53">The exceptional <span class="math inline">s=1</span> factor <span class="math inline">3it</span> gives the argument <span class="math inline">\pi /2</span> and the <span class="math inline">s=2</span> factors <span class="math inline">-1+2it</span> and <span class="math inline">2it</span> give <span class="math inline">\pi-\arctan(2t)</span> and <span class="math inline">\pi /2</span>, respectively. Their total combined argument is <span class="math inline">\pi/2-\arctan(2t)=\arctan(1/(2t))</span>. The other factors are positive-real-part factors and lead exactly to the displayed sum and endpoint correction. The factor <span class="math inline">(-1)^s</span> cancels in the ratio and all binomial factors are positive.</p>
+<p id="para-54">Every summand in brackets is nonpositive by concavity of arctan on positive arguments. Write <span class="math inline">h(x)=\arg\Gamma(1+ix)</span> continuously with <span class="math inline">h</span>(0)<span class="math inline">=0</span>. The Weierstrass product for Gamma gives</p>
+<p id="para-55"><span class="math display" data-at="0.1198" data-eq="HF13" data-page="6" id="eq-HF13">h(x)=-\gamma_{\rm E}x+\sum_{j\ge1}(x/j-\arctan(x/j)),
+ \qquad h''(x)=\sum_{j\ge1}\frac{2jx}{(j^2+x^2)^2}.</span></p>
+<p id="para-56">Termwise differentiations are valid locally by uniform convergence of the appropriate tails. For <span class="math inline">x&gt;0</span> the summand as a function of <span class="math inline">j\ge 0</span> is nonnegative and unimodal, with integral <span class="math inline">1/x</span> and maximum <span class="math inline">9/(8\sqrt3 x^2)&lt;2/(3x^2)</span>. Comparison to the integral on the increasing and decreasing sides, losing at most the maximum, yields <span class="math inline">0\le h''(x)\le1/x+2/(3x^2)</span>. Integrating the second derivative with the triangular weight over [2t,4t] thus shows</p>
+<p id="para-57"><span class="math display">0\le h(2t)+h(4t)-2h(3t)\le t/2+1/6.</span></p>
+<p id="para-58">The infinite bracket sum in (HF12) equals <span class="math inline">2h(3t)-h(2t)-h(4t)</span> and therefore is bounded below by <span class="math inline">-t/2-1/6</span>. Its finite initial sum is between that value and zero. The last-line endpoint correction of (HF12) is nonnegative (since <span class="math inline">n\ge 5</span> gives <span class="math inline">4/(n-1)\ge3/(n-2)</span>) and is at most <span class="math inline">2t/(n-2)</span>, by replacing <span class="math inline">4t/</span>(<span class="math inline">n-1</span>) by <span class="math inline">4t/</span>(<span class="math inline">n-2</span>) and using the unit Lipschitz bound for arctan.</p>
+<p id="para-59">For <span class="math inline">3/10\le t\le1.3</span>, we have <span class="math inline">\arctan(1/(2t))\le\arctan(5/3)&lt;1.05</span>. The latter follows, for example, from <span class="math inline">\pi&lt;22/7</span> and the first two alternating arctan terms at <span class="math inline">3/5</span>: <span class="math inline">\arctan(5/3)=\pi/2-\arctan(3/5)&lt;11/7-(3/5-(3/5)^3/3)&lt;1.05</span>. Since <span class="math inline">n\ge 100</span>, (HF12) gives</p>
+<p id="para-60"><span class="math display" data-at="0.4201" data-eq="HF14" data-page="6" id="eq-HF14">|\Phi_n(t)|&lt;1.077,</span></p>
+<p id="para-61">using <span class="math inline">1.05+2(1.3)/98&lt;1.077</span> and <span class="math inline">1.3/2+1/6&lt;1.077</span>. The phase error is derived at the finite size; no convergence of the full complex Gamma coefficients is needed.</p>
+<h3 data-at="0.494" data-page="6" id="the-cubic-schur-argument">6. The cubic Schur argument</h3>
+<p id="para-62">The ratios governing the first coefficient subtraction will also be controlled quantitatively. By (HF4),</p>
+<p id="para-63"><span class="math display">\begin{aligned}
+(bp/q)^2
+&amp;=\frac23 \frac{t^2(t^2+1)(t^2+4)}{4t^2+1}
+   \frac{\sinh(\pi t)\sinh(3\pi t)}
+        {\sinh(2\pi t)\sinh(4\pi t)},\\
+(bq/p)^2
+&amp;=\frac{t^2(t^2+1)(t^2+4)(4t^2+1)}{54}
+   \frac{\sinh(\pi t)\sinh(2\pi t)}
+        {\sinh(3\pi t)\sinh(4\pi t)}.
+\end{aligned}</span></p>
+<p id="para-64">For <span class="math inline">t\le T=1.3</span> use <span class="math inline">(t^2+1)(t^2+4)/(4t^2+1)\le4</span>, since <span class="math inline">t^4\le11t^2</span>. The hyperbolic ratios imply the respective bounds</p>
+<p id="para-65"><span class="math display">(bp/q)^2\le \tfrac83 t^2 e^{-2\pi t},\qquad
+(bq/p)^2\le \tfrac{(T^2+1)(T^2+4)(4T^2+1)}{54}\,t^2e^{-4\pi t}.</span></p>
+<p id="para-66">Use the lower bound <span class="math inline">\phi _{n,s}</span><span class="math inline">\ge \phi _{\infty ,s}</span> from (HF5) on the denominator, and the (HF6) upper bound on the numerator in each case. Maximizing the two <span class="math inline">t^2</span> exponential expressions separately gives</p>
+<p id="para-67"><span class="math display" data-at="0.794" data-eq="HF15" data-page="6" id="eq-HF15">\begin{aligned}
+(b_np_n/q_n)^2&amp;\le \tfrac83 U(2,2\cdot3.14)
+ \exp\big(2[A_1+A_3+(B_1+B_3)T^2]/99\big)
+ &lt;0.241^2,\\
+(b_nq_n/p_n)^2&amp;\le \tfrac{(T^2+1)(T^2+4)(4T^2+1)}{54} U(2,4\cdot3.14)
+ \exp\big(2[A_2+A_3+(B_2+B_3)T^2]/99\big)
+ &lt;0.116^2.
+\end{aligned}</span></p>
+<p id="para-68">These are exact rational-certified bounds using the same exponential truncations.</p>
+<p id="para-69">For a degree-<span class="math inline">m</span> polynomial <span class="math inline">F</span>, write <span class="math inline">F^\#(u)=u^m\overline{F(1/\bar u)}</span>. It satisfies <span class="math inline">|F^\#|=|F|</span> on the unit circle, and any boundary zero of <span class="math inline">F</span> is also one of <span class="math inline">F</span>#. Apply this to <span class="math inline">F=C_{n,t}</span>. The cubic term of <span class="math inline">F-a_3 F^\#</span> cancels and the resulting quadratic has coefficients</p>
+<p id="para-70"><span class="math display" data-at="0.1174" data-eq="HF16" data-page="7" id="eq-HF16">c_0=1-|a_3|^2,\quad
+c_1=a_1-a_3\overline{a_2},\quad
+c_2=a_2-a_3\overline{a_1}.</span></p>
+<p id="para-71">By (HF9), c0 is positive real and <span class="math inline">c0\le 1</span>, and</p>
+<p id="para-72"><span class="math display" data-at="0.1842" data-eq="HF17" data-page="7" id="eq-HF17">c_0&gt;1-.059^2=:C_0,\quad
+|c_1|&lt;.846+.059\cdot.241=:C_1,\quad
+|c_2|&lt;.241+.059\cdot.846=:C_2.</span></p>
+<p id="para-73">Equation (HF15) guarantees that both <span class="math inline">c1/a1</span> and <span class="math inline">c2/a2</span> are nonzero. The shifts of arguments have magnitude at most <span class="math inline">\arcsin(0.116)</span> and <span class="math inline">\arcsin(0.241)</span>, respectively, by the angular cone of the disk centered at 1 with the corresponding radius. These bounds are strictly less than .117 and .249 because <span class="math inline">\arcsin x\le x/\sqrt{1-x^2}</span>, with the rational squared comparisons given in the certificate. Hence</p>
+<p id="para-74"><span class="math display" data-at="0.3085" data-eq="HF18" data-page="7" id="eq-HF18">|\arg(c_2/c_1^2)|&lt;
+1.077+.249+2(.117)=1.560&lt;\pi/2.</span></p>
+<p id="para-75">We are choosing an argument consistent with (HF12) and with the two small perturbation arguments, so there is no modulo-<span class="math inline">2\pi</span> ambiguity. It follows that <span class="math inline">\Re(c_2\overline{c_1}^{\,2})&gt;0</span>.</p>
+<p id="para-76">The exact rational comparisons now give</p>
+<p id="para-77"><span class="math display" data-at="0.3959" data-eq="HF19" data-page="7" id="eq-HF19">C_2&lt;C_0,\qquad C_1^2(1+C_2^2)&lt;(C_0^2-C_2^2)^2 .</span></p>
+<p id="para-78">The second transformed polynomial</p>
+<p id="para-79"><span class="math display">c_0(c_0+c_1u+c_2u^2)-c_2(c_0+c_1u+c_2u^2)^\#</span></p>
+<p id="para-80">has constant coefficient <span class="math inline">c_0^2-|c_2|^2&gt;0</span>, zero quadratic coefficient, and linear coefficient <span class="math inline">c_0c_1-c_2\overline{c_1}</span>. Its linear squared magnitude is</p>
+<p id="para-81"><span class="math display">|c_1|^2(c_0^2+|c_2|^2)-2c_0\Re(c_2\overline{c_1}^{\,2})
+ &lt; C_1^2(1+C_2^2)&lt;(c_0^2-|c_2|^2)^2.</span></p>
+<p id="para-82">Consequently the linear polynomial is zero-free in the closed unit disk. The quadratic in (HF16) has no circular boundary zero, since any such zero would also be one of the second transformed polynomial. Rouché’s theorem on the circle (using <span class="math inline">|c_2|&lt;c_0</span>) implies it has no interior zero either. The original cubic likewise has no boundary zero, since (HF16) would then have that zero, and Rouché applied using <span class="math inline">|a_3|&lt;1</span> shows it has no interior zero. This proves (HF3) zero-free in the closed disk on the middle interval, completing the result for all real <span class="math inline">t</span> and <span class="math inline">n\ge 100</span>. We have not invoked Rouché in the presence of an unexcluded boundary zero.</p>
+<h3 data-at="0.6922" data-page="7" id="right-half-plane-via-a-finite-size-homotopy">7. Right half-plane via a finite-size homotopy</h3>
+<p id="para-83">For fixed <span class="math inline">n\ge 100</span> and real <span class="math inline">0\le u\le1</span>, consider the degree <span class="math inline">n-1</span> real polynomial</p>
+<p id="para-84"><span class="math display">P_{n,u}(z)=\sum_{s=0}^3(-1)^s u^s f_{n,s}(z).</span></p>
+<p id="para-85">Its leading coefficient relative to the positive leading coefficient <span class="math inline">4^{n-1}</span> of <span class="math inline">f_{n,0}</span> is</p>
+<p id="para-86"><span class="math display">1+\sum_{s=1}^3(-1)^s\binom ns[(4-s)/4]^{n-1}u^s.</span></p>
+<p id="para-87">For each <span class="math inline">s\ge 1</span>, the absolute term at <span class="math inline">u=1</span> is decreasing in <span class="math inline">n\ge 100</span> because its successive ratio is <span class="math inline">[(n+1)/(n+1-s)][(4-s)/4]&lt;1</span>. At <span class="math inline">n=100</span> each magnitude is <span class="math inline">&lt;1/10</span> by the exact companion integer comparisons. Therefore the leading coefficient is positive uniformly in <span class="math inline">u</span><span class="math inline">\in</span>[0,1], indeed at least .7 times the <span class="math inline">f_{n,0}</span> leading coefficient. Standard root bounds for fixed-degree polynomials then give a common finite disk containing all roots along this continuous coefficient path.</p>
+<p id="para-88">On the imaginary axis the ratio <span class="math inline">P_{n,u}(it)/f_{n,0}(it)</span> is exactly <span class="math inline">C_{n,t}(u)</span>, nonzero by parts 3–6. Along the entire <span class="math inline">u</span> path no root crosses the imaginary axis, and none can enter from infinity because of the common disk bound. Equivalently the number of right-half-plane roots is constant by the argument principle on a sufficiently large right semicircle. At <span class="math inline">u=0</span> the polynomial is <span class="math inline">f_{n,0}</span> and all its roots are strictly negative real. At <span class="math inline">u=1</span> it is <span class="math inline">P_n</span>. This proves <span class="math inline">\Re z&lt;0</span> for every root of <span class="math inline">P_n</span> when <span class="math inline">n\ge 100</span>. The homotopy is essential here: nonvanishing of <span class="math inline">P_n</span> on the imaginary axis alone would not decide the side of its roots.</p>
+<h3 data-at="0.2965" data-page="8" id="left-half-plane-for-nge-100-exact-positive-coefficient-seeds">8. Left half-plane for <span class="math inline">n\ge 100</span>: exact positive-coefficient seeds</h3>
+<p id="para-89">We use the exact prior Lemma 1.4 of Ohsugi–Shibata (with their <span class="math inline">d=4</span>). With</p>
+<p id="para-90"><span class="math display">\psi_{n,s}(t)=\left|\frac{f_{n,s}(-n/4+it)}{f_{n,0}(-n/4+it)}\right|,</span></p>
+<p id="para-91">it states <span class="math inline">\psi_{n+4,s}(t)&lt;\psi_{n,s}(t)</span> for all real <span class="math inline">t</span> and <span class="math inline">n\ge d^2-2=14</span>, <span class="math inline">s=1</span>,2,3. This is a finite inequality proved by the product recurrence in the cited paper, not an appeal to its ineffective eventual theorem. We verify four finite seed values <span class="math inline">n=100</span>,101,102,103 by the following exact polynomial coefficient certificate, eliminating the need to check a continuum of <span class="math inline">t</span> numerically.</p>
+<p id="para-92">For <span class="math inline">y\ge 0</span> and <span class="math inline">s=0</span>,1,2,3 define positive-coefficient (nonnegative when a constant term vanishes) polynomials</p>
+<p id="para-93"><span class="math display" data-at="0.5301" data-eq="HF20" data-page="8" id="eq-HF20">D_{n,s}(y)=\prod_{j=1}^{n-1}
+ \big([4(j-s)-(4-s)n]^2+[4(4-s)]^2 y\big).</span></p>
+<p id="para-94">Then with <span class="math inline">y=t^2</span> the squared ratio is exactly <span class="math inline">\binom ns^2 D_{n,s}(y)/D_{n,0}(y)</span>. The denominator is strictly positive for all <span class="math inline">y\ge 0</span>, since <span class="math inline">j&lt;n</span>; all its coefficients are positive. At the four seed sizes the certificate checks, for every <span class="math inline">s\ge 1</span> and every power <span class="math inline">y^i</span> (<span class="math inline">0\le i\le n-1</span>),</p>
+<p id="para-95"><span class="math display" data-at="0.6419" data-eq="HF21" data-page="8" id="eq-HF21">100\binom ns^2 [y^i]D_{n,s}(y)&lt;[y^i]D_{n,0}(y).</span></p>
+<p id="para-96">This is a finite list of 1,218 strict integer comparisons. It implies <span class="math inline">\psi _{n,s}</span>(<span class="math inline">t</span>)<span class="math inline">&lt;1/10</span> simultaneously for every real <span class="math inline">t</span> at the four seeds. The monotonicity by steps of four now implies this for every <span class="math inline">n\ge 100</span>.</p>
+<p id="para-97">For fixed <span class="math inline">n</span>, each rational function <span class="math inline">f_{n,s}</span><span class="math inline">/f_{n,0}</span> is holomorphic on <span class="math inline">\Re z\le-n/4</span> including that boundary, since all denominator roots are <span class="math inline">-j/4</span> for <span class="math inline">1\le j&lt;n</span>. The function has a finite limit at infinity of magnitude <span class="math inline">\binom ns[(4-s)/4]^{n-1}&lt;1/10</span>, as verified and extended in part 7. By the maximum modulus principle on truncated half-planes of growing radius, the modulus is at most <span class="math inline">1/10</span> throughout the left half-plane. The sum of the three magnitudes is at most .<span class="math inline">3&lt;1</span>. Equation (HF2) then excludes every root there, proving <span class="math inline">\Re z&gt;-n/4</span> for <span class="math inline">n\ge 100</span>.</p>
+<h3 data-at="0.838" data-page="8" id="exact-finite-certificate-for-8le-nle-99">9. Exact finite certificate for <span class="math inline">8\le n\le 99</span></h3>
+<p id="para-98">For every <span class="math inline">n</span> in this remaining finite range check the following two real polynomials:</p>
+<p id="para-99"><span class="math display">P_n(z),\qquad \widetilde P_n(z)=(-1)^{n-1}4^{n-1}P_n(-z-n/4).</span></p>
+<p id="para-100">They have integer coefficients. For the second, expand each product in (HF2) with the factor <span class="math inline">-4(4-s)z+4(j-s)-(4-s)n</span>, followed by the sign <span class="math inline">(-1)^{n-1}</span>. Thus the second polynomial has no denominator from a rational translation. Strict left-half-plane stability of both is exactly (HF1): a root <span class="math inline">w</span> of <span class="math inline">P_n</span> corresponds to a root <span class="math inline">-w-n/4</span> of the second. Positive scalar factors do not alter root sets.</p>
+<p id="para-101">We use the classical strict Routh–Hurwitz criterion: when the first column of the real Routh table of a real degree-<span class="math inline">D</span> polynomial consists entirely of strictly positive entries, there are no roots in the closed right half-plane. In particular, strict pivots avoid the singular zero-leading-entry and zero-row cases. The table is formed from descending coefficients with alternating entries in the first two rows, padding with zeros. Each successive row is obtained from the previous two by the usual determinant step divided by the first entry of the preceding row.</p>
+<p id="para-102">For implementation, because only pivot signs matter, each row may be independently multiplied by any positive scalar. We use the fraction-free integer recurrence: start with rows <span class="math inline">A_0</span>,<span class="math inline">A_1</span> consisting of the alternating descending coefficients padded to the same length, and for <span class="math inline">i=2</span>,…,<span class="math inline">D</span> define</p>
+<p id="para-103"><span class="math display" data-at="0.4206" data-eq="HF22" data-page="9" id="eq-HF22">A_{i,j}=
+ \frac{A_{i-1,0}A_{i-2,j+1}-A_{i-2,0}A_{i-1,j+1}}
+ {e_i},\qquad
+ e_2=e_3=1,\quad e_i=A_{i-3,0}\ (i\ge4).</span></p>
+<p id="para-104">Out-of-range entries are zero. The checker requires all first entries strictly positive and all indicated divisions exact. This recurrence computes positive scalar multiples of the conventional Routh rows: if the preceding two rows have positive rescaling factors, their determinant combination is scaled by the positive product, and the divisor <span class="math inline">e_i&gt;0</span> preserves the sign. Thus the criterion applies directly (we need not assume a priori the division exactness theorem of fraction-free algorithms; it is verified on each division). We do not round or use numerical roots even in ambiguous cases.</p>
+<p id="para-105">The included standalone JavaScript certificate expands the polynomial products by signed BigInt convolution, checks all first entries and divisibilities, and also checks the rational inequalities of parts 2–8 using exact reduced BigInt fractions. Its deterministic run gave:</p>
+<ul>
+<li id="item-1"><p id="para-106">22 strict rational comparisons for the analytic constants and leading terms;</p></li>
+<li id="item-2"><p id="para-107">1,218 strict coefficient comparisons (HF21);</p></li>
+<li id="item-3"><p id="para-108">184 real integer polynomials with all tests passed;</p></li>
+<li id="item-4"><p id="para-109">9,844 strictly positive first-column entries in their Routh arrays;</p></li>
+<li id="item-5"><p id="para-110">320,758 exact integer divisions in (HF22);</p></li>
+<li id="item-6"><p id="para-111">largest recorded pivot length 18,060 decimal digits.</p></li>
+</ul>
+<p id="para-112">There are exactly 92 integers <span class="math inline">n=8</span>,…,99, so the 184 tests cover both required half-planes for every finite remaining <span class="math inline">n</span>. No scanning of root locations is involved. The computations are finite and independently replayable; the proof of the unbounded range is analytic. Combining parts 7–9 proves (HF1).</p>
+<h2 data-at="0.8076" data-num="3" data-page="9" id="sec-3">Rank five. Transporting an exact disk margin</h2>
+<h3 data-at="0.8385" data-page="9" id="exact-polynomial-and-disk-reduction">1. Exact polynomial and disk reduction</h3>
+<p id="para-113">Write <span class="math inline">r=5</span> in what follows. The general fixed-rank identities will be displayed retaining the letter <span class="math inline">r</span> where that makes their structure clear. For every <span class="math inline">n\ge 2r</span>, use the exact Ehrhart polynomial</p>
+<p id="para-114"><span class="math display" data-at="0.1496" data-eq="H5-2" data-page="10" id="eq-H5-2">P_n(z)=(n-1)!\operatorname{ehr}(\Delta(r,n),z)
+ =\sum_{s=0}^{r-1}(-1)^s f_{n,s}(z),\quad
+ f_{n,s}(z)=\binom ns\prod_{j=1}^{n-1}((r-s)z+j-s).</span></p>
+<p id="para-115">The positive denominator normalization does not affect roots.</p>
+<p id="para-116">For <span class="math inline">t&gt;0</span> define</p>
+<p id="para-117"><span class="math display" data-at="0.2536" data-eq="H5-3" data-page="10" id="eq-H5-3">a_s(n,t)=(-1)^s f_{n,s}(it)/f_{n,0}(it),\qquad
+C_{n,t}(u)=\sum_{s=0}^{r-1}a_s(n,t)u^s,\quad a_0=1 .</span></p>
+<p id="para-118">The denominator is never zero on the imaginary axis and all the coefficients are nonzero at <span class="math inline">t&gt;0</span>. At <span class="math inline">t=0</span> all nonconstant coefficients vanish, hence <span class="math inline">C=1</span>. Negative <span class="math inline">t</span> is complex conjugation. We will prove by exact analytic and finite interval certificates that for <span class="math inline">n\ge 40</span> all <span class="math inline">C_{n,t}</span> are zero-free on the *closed* disk <span class="math inline">|u|\le1</span>.</p>
+<p id="para-119">Write <span class="math inline">\phi_{n,s}=|a_s(n,t)|</span>. The exact successive coefficient ratio is</p>
+<p id="para-120"><span class="math display" data-at="0.3908" data-eq="H5-4" data-page="10" id="eq-H5-4">\frac{a_s(m+1,t)}{a_s(m,t)}
+=\frac{m+1}{m+1-s}\frac{m-s+i(r-s)t}{m+irt}.</span></p>
+<p id="para-121">For <span class="math inline">m\ge r</span>, its modulus is strictly smaller than one, either by the primary Lemma 1.3 or simply comparing the squared real and imaginary parts separately: <span class="math inline">(m+1)(m-s)&lt;m(m+1-s)</span> and <span class="math inline">(m+1)(r-s)&lt;r(m+1-s)</span>. We use this monotonicity repeatedly, without inferring monotonicity of the full complex coefficients.</p>
+<h3 data-at="0.5022" data-page="10" id="uniform-quantitative-recurrence-after-a-common-phase-rotation">2. Uniform quantitative recurrence after a common phase rotation</h3>
+<p id="para-122">Fix an integer <span class="math inline">n</span>-block with lower endpoint <span class="math inline">N\ge 40</span>, upper endpoint <span class="math inline">M\ge N</span> an integer or infinity. Let <span class="math inline">N\le n\le M</span>. For a finite upper endpoint define</p>
+<p id="para-123"><span class="math display">S(N,M)=\frac1{N-1}-\frac1{M-1},
+\qquad S(N,\infty)=\frac1{N-1}.</span></p>
+<p id="para-124">Then <span class="math inline">\sum_{m=N}^{n-1}m^{-2}\le S(N,M)</span>, by integrating the decreasing function <span class="math inline">x^{-2}</span> from <span class="math inline">N-1</span> to <span class="math inline">n-1</span> (including the equality case of the empty sum).</p>
+<p id="para-125">For the magnitudes, the negative logarithm of the modulus of (H5-4) is exactly</p>
+<p id="para-126"><span class="math display">\log(1-s/(m+1))-\log(1-s/m)
+ +\tfrac12\log(1+r^2t^2/m^2)
+ -\tfrac12\log(1+(r-s)^2t^2/(m-s)^2).</span></p>
+<p id="para-127">The first difference is at most <span class="math inline">s/((m+1)(m-s))</span>. In the second difference replace (<span class="math inline">m-s</span>)<span class="math inline">{}^2</span> by <span class="math inline">m^2</span> to bound it above, and then use the unit Lipschitz bound for <span class="math inline">\log(1+x)</span> on [0,<span class="math inline">\infty</span>). Thus, with</p>
+<p id="para-128"><span class="math display">A_s(N)=\frac{sN}{N-s},\qquad
+ B_s=\frac{r^2-(r-s)^2}{2},</span></p>
+<p id="para-129">the entire expression is nonnegative and at most <span class="math inline">(A_s(N)+B_s t^2)/m^2</span>. Summing gives</p>
+<p id="para-130"><span class="math display" data-at="0.8404" data-eq="H5-5" data-page="10" id="eq-H5-5">0\le-\log(\phi_{n,s}/\phi_{N,s})
+ \le L_s:=(A_s(N)+B_s t^2)S(N,M).</span></p>
+<p id="para-131">The argument changes in (H5-4) are more useful after their common approximately linear part is removed. For real <span class="math inline">x\in[0,r-1]</span> put <span class="math inline">\alpha_m(x)=\arctan((r-x)t/(m-x))</span>. At each increment <span class="math inline">m</span> the phase of <span class="math inline">a_s</span> changes by <span class="math inline">\alpha_m(s)-\alpha_m(0)</span> on an unambiguous branch since both numerator and denominator have positive real parts. Hence, subtracting <span class="math inline">s</span> times the phase change of a1, the residual is</p>
+<p id="para-132"><span class="math display">\delta_{m,s}=\alpha_m(s)-\alpha_m(0)
+                -s[\alpha_m(1)-\alpha_m(0)] .</span></p>
+<p id="para-133">All arguments here follow the exact finite recurrence and the phase of the initial coefficient is not altered. By integrating derivatives on the unit subintervals or by discrete Taylor differences, <span class="math inline">|\delta_{m,s}|\le s(s-1)\sup_{x\in[0,s]}|\alpha_m''(x)|/2</span>. Indeed it is the sum of <span class="math inline">s-1</span> differences between an increment at index <span class="math inline">i</span> and the increment at index zero; the ith such difference is at most <span class="math inline">i</span> times the second derivative bound.</p>
+<p id="para-134">With <span class="math inline">q=(r-x)t/(m-x)</span>, <span class="math inline">q'=(r-m)t/(m-x)^2,\ q''=2(r-m)t/(m-x)^3</span>, both negative for <span class="math inline">m&gt;r</span>, and</p>
+<p id="para-135"><span class="math display">\alpha_m''(x)=\frac{q''}{1+q^2}-\frac{2q(q')^2}{(1+q^2)^2}.</span></p>
+<p id="para-136">We bound its magnitude by</p>
+<p id="para-137"><span class="math display">\frac{2t}{(m-r)^2}+\frac{2r t^3}{(m-r)^3}.</span></p>
+<p id="para-138">Here we use <span class="math inline">|q'|\le t/(m-r)</span>, <span class="math inline">|q''|\le2t/(m-r)^2</span>, <span class="math inline">q\le rt/(m-r)</span>. Summing and replacing one factor <span class="math inline">1/(m-r)</span> by <span class="math inline">1/(N-r)</span> gives the uniform phase residual bound</p>
+<p id="para-139"><span class="math display" data-at="0.4762" data-eq="H5-6" data-page="11" id="eq-H5-6">\left|\sum_{m=N}^{n-1}\delta_{m,s}\right|
+ \le P_s:=s(s-1)\left(t+\frac{r t^3}{N-r}\right)S(N-r,M-r),</span></p>
+<p id="para-140">with infinity understood in the same way. The shift by <span class="math inline">r</span> is legitimate since <span class="math inline">N\ge 40&gt;r+1</span>.</p>
+<p id="para-141">Let <span class="math inline">\vartheta=\sum_{m=N}^{n-1}[\alpha_m(1)-\alpha_m(0)]</span>, and rotate the coefficient by replacing <span class="math inline">a_s</span>(<span class="math inline">n</span>,<span class="math inline">t</span>) with <span class="math inline">b_s(n,t)=e^{-is\vartheta}a_s(n,t)</span>. This corresponds to replacing <span class="math inline">u</span> by <span class="math inline">e^{-i\vartheta}u</span> in <span class="math inline">C_{n,t}</span>, so it does not affect disk zero-freeness. In the aligned polynomial the relative magnitude is at most one, its negative log is bounded by <span class="math inline">L_s</span>, and its relative phase (against <span class="math inline">a_s</span>(<span class="math inline">N</span>,<span class="math inline">t</span>)) has magnitude at most <span class="math inline">P_s</span>. Since <span class="math inline">1-e^{-L}\le L</span> and <span class="math inline">|e^{i\delta}-1|\le|\delta|</span> for real parameters, we obtain the exact complex comparison</p>
+<p id="para-142"><span class="math display" data-at="0.6383" data-eq="H5-7" data-page="11" id="eq-H5-7">|b_s(n,t)-a_s(N,t)|\le |a_s(N,t)|\,(L_s+P_s).</span></p>
+<p id="para-143">This is the key uniform-in-<span class="math inline">n</span> control. In particular it avoids the divergent unaligned phase growth as <span class="math inline">n\to \infty</span>. It holds on every indicated <span class="math inline">n</span>-block, including the final infinite block, and does not presume stability of either polynomial.</p>
+<h3 data-at="0.7281" data-page="11" id="small-and-large-imaginary-parts">3. Small and large imaginary parts</h3>
+<p id="para-144">Only <span class="math inline">t</span><span class="math inline">\in</span>[<span class="math inline">1/10</span>,2] will require the finite interval certificate. Outside, we can bound the coefficient sum directly by one.</p>
+<p id="para-145">For fixed <span class="math inline">t&gt;0</span> the magnitude limit at <span class="math inline">n\to \infty</span>, from the Gamma representation of the product (or the usual fixed-<span class="math inline">t</span> Stirling ratio), is</p>
+<p id="para-146"><span class="math display">\phi_{\infty,s}(t)=
+ \frac{|\Gamma(1+irt)/\Gamma(1-s+i(r-s)t)|}{s!}.</span></p>
+<p id="para-147">The coefficient’s complex factor can oscillate as <span class="math inline">n</span> varies; only the magnitude limit is used. The exact reflection identity and finite recurrence give</p>
+<p id="para-148"><span class="math display" data-at="0.137" data-eq="H5-8" data-page="12" id="eq-H5-8">\phi_{\infty,s}(t)^2
+ =\frac{r}{r-s}
+  \frac{\sinh((r-s)\pi t)}{\sinh(r\pi t)}
+  \frac{\prod_{j=0}^{s-1}(j^2+(r-s)^2t^2)}{(s!)^2}
+ \le\frac{\prod_{j=0}^{s-1}(j^2+(r-s)^2t^2)}{(s!)^2}.</span></p>
+<p id="para-149">The last inequality uses increasing <span class="math inline">\sinh(x)/x</span> for <span class="math inline">x&gt;0</span>. From (H5-5) summed to infinity and the existence of the magnitude limit, at <span class="math inline">n\ge 40</span> we have <span class="math inline">\phi_{n,s}\le\phi_{\infty,s}\exp((A_s(40)+B_s t^2)/39)</span>. For <span class="math inline">0&lt;t\le1/10</span>, evaluate all the monotone positive squared factors and the exponential upper bound at <span class="math inline">t=1/10</span>, bounding <span class="math inline">e^x\le(1-x)^{-1}</span> for <span class="math inline">0\le x&lt;1</span>. The latter follows termwise from the two power series. The exact rational checker verifies the resulting bounds</p>
+<p id="para-150"><span class="math display" data-at="0.2854" data-eq="H5-9" data-page="12" id="eq-H5-9">\phi_{n,1}&lt;.42,\quad \phi_{n,2}&lt;.17,\quad
+ \phi_{n,3}&lt;.08,\quad \phi_{n,4}&lt;.035 .</span></p>
+<p id="para-151">Their sum is less than one. Thus the triangle inequality on the unit disk gives the required zero-freeness at these small <span class="math inline">t</span>.</p>
+<p id="para-152">For <span class="math inline">t\ge 2</span> use the finite product formula rather than the growing exponential correction. By the modulus recurrence, it suffices to upper bound <span class="math inline">\phi_{40,s}(t)</span>. For <span class="math inline">y=t^2</span>, each squared product factor is</p>
+<p id="para-153"><span class="math display">Q_{j,s}(y)=\frac{(j-s)^2+(r-s)^2y}{j^2+r^2y}.</span></p>
+<p id="para-154">For <span class="math inline">j\ge r</span> its derivative is nonpositive, because <span class="math inline">(r-s)^2j^2\le r^2(j-s)^2</span>. For each <span class="math inline">j&lt;r</span> and <span class="math inline">y\ge 4</span> its ratio to its value at 4 is at most</p>
+<p id="para-155"><span class="math display">\frac y4\frac{j^2+4r^2}{j^2+r^2 y}\le1+\frac{j^2}{4r^2},</span></p>
+<p id="para-156">using the nonnegative numerator constant term for the first inequality. Thus <span class="math inline">\phi_{n,s}(t)\le M_0\phi_{40,s}(2)</span>, where <span class="math inline">M_0^2=\prod_{j=1}^{r-1}(1+j^2/(4r^2))</span>. The four exact squared magnitudes at this seed, computed via integer products of numerator and denominator, are strictly bounded by the squares of .61, .101, .005, .00006, respectively. We also verify <span class="math inline">M_0&lt;1.16</span> and <span class="math inline">1.16(.61+.101+.005+.00006)&lt;1</span>. Hence the triangle inequality excludes every disk root for all <span class="math inline">t\ge 2</span>, uniformly <span class="math inline">n\ge 40</span>. This includes arbitrarily large <span class="math inline">t</span> without a truncated-height argument.</p>
+<h3 data-at="0.6553" data-page="12" id="the-finite-exact-continuum-cover">4. The finite, exact continuum cover</h3>
+<p id="para-157">For all remaining <span class="math inline">t</span><span class="math inline">\in</span>[.1,2], use these nine <span class="math inline">n</span>-blocks:</p>
+<p id="para-158"><span class="math display">[40,44],\ [45,54],\ [55,69],\ [70,89],\ [90,119],\
+[120,169],\ [170,259],\ [260,499],\ [500,\infty].</span></p>
+<p id="para-159">They are disjoint on integers and cover <span class="math inline">n\ge 40</span>. The closed <span class="math inline">t</span>-cells are</p>
+<p id="para-160"><span class="math display">[i/D,(i+1)/D],\quad D=2500,\qquad i=250,\ldots,4999 ,</span></p>
+<p id="para-161">so there are 4750 cells covering the full interval with no gaps. For a cell let <span class="math inline">t_0=(2i+1)/(2D)</span> be its midpoint and <span class="math inline">T=(i+1)/D</span> its upper endpoint. The exact bounds (H5-5)–(H5-7) hold for every <span class="math inline">t</span> in the cell using <span class="math inline">t=T</span> in their nonnegative expressions. This produces a fully rational upper <span class="math inline">\eta_{N,s}=L_s(T)+P_s(T)</span> for the relative recurrence error after phase alignment over the entire <span class="math inline">n</span>-block and <span class="math inline">t</span>-cell.</p>
+<p id="para-162">At the finite lower endpoint <span class="math inline">N</span>, bound the <span class="math inline">t</span> variation by the exact finite product logarithmic derivative. Since all coefficients are nonzero for <span class="math inline">t&gt;0</span>, they have continuous logarithms along a positive real cell. Direct differentiation of the numerator and denominator factors gives, for <span class="math inline">s\ge 1</span>,</p>
+<p id="para-163"><span class="math display" data-at="0.1846" data-eq="H5-10" data-page="13" id="eq-H5-10">\left|\frac{d}{dt}\log a_s(N,t)\right|
+ \le \frac1t+(r-s)(H_{s-1}+H_{N-1-s})+rH_{N-1},</span></p>
+<p id="para-164">where <span class="math inline">H_j=\sum_{\ell=1}^j1/\ell</span>, <span class="math inline">H_0=0</span>. The numerator factor at <span class="math inline">j=s</span> gives exactly <span class="math inline">1/t</span> and the other terms are bounded by the reciprocal nonzero integer real parts; the denominator terms are bounded by <span class="math inline">r/j</span>. There is no hidden derivative of the binomial factor, which is constant in <span class="math inline">t</span>. For all finite block anchors <span class="math inline">N\le 500</span> and <span class="math inline">r=5</span>, throughout <span class="math inline">t\ge .1</span> the right side is <span class="math inline">\le 120</span>. For example <span class="math inline">H_{499}\le10</span> by dyadic grouping and <span class="math inline">H_{s-1}\le2</span>; then the right side is at most <span class="math inline">10+4(2+10)+5\cdot10=108&lt;120</span>. The larger bound 120 is convenient.</p>
+<p id="para-165">Set <span class="math inline">\eta_t=120/(2D-120)=120/4880</span>. Integrating (H5-10) over at most the half-cell width <span class="math inline">1/(2D)</span>, and using <span class="math inline">|e^z-1|\le e^{|z|}-1\le|z|/(1-|z|)</span> for <span class="math inline">|z|&lt;1</span>, gives</p>
+<p id="para-166"><span class="math display">|a_s(N,t)-a_s(N,t_0)|\le |a_s(N,t_0)|\,\eta_t .</span></p>
+<p id="para-167">Combining this with (H5-7) at the same <span class="math inline">t</span> yields the following exact perturbation inequality to the midpoint polynomial, with the common rotation applied only to the polynomial:</p>
+<p id="para-168"><span class="math display" data-at="0.4493" data-eq="H5-11" data-page="13" id="eq-H5-11">|b_s(n,t)-a_s(N,t_0)|
+ \le |a_s(N,t_0)|\,\big[\eta_t+(1+\eta_t)\eta_{N,s}\big].</span></p>
+<p id="para-169">This finite continuum certificate is not merely root sampling on a grid: every point of every <span class="math inline">t</span>-cell and every integer of its entire <span class="math inline">n</span>-block, including the infinite block, is covered by (H5-11).</p>
+<h3 data-at="0.539" data-page="13" id="a-certified-positive-circle-margin-from-schur-transforms">5. A certified positive circle margin from Schur transforms</h3>
+<p id="para-170">We show how to convert the finite midpoint coefficient calculations into a rigorous circle bound without any floating-point arithmetic.</p>
+<p id="para-171">For a real/complex polynomial <span class="math inline">F</span> with nonzero constant c0, leading coefficient <span class="math inline">c_m</span>, define its reciprocal conjugate <span class="math inline">F^\#(u)=u^m\overline{F(1/\overline u)}</span>. On the unit circle it has the same modulus as <span class="math inline">F</span>, and both share every boundary zero of <span class="math inline">F</span>. If <span class="math inline">|c_m|&lt;|c_0|</span>, define the reduced polynomial with constant one</p>
+<p id="para-172"><span class="math display" data-at="0.6817" data-eq="H5-12" data-page="13" id="eq-H5-12">F_1(u)=\frac{\overline{c_0}F(u)-c_mF^\#(u)}
+                   {|c_0|^2-|c_m|^2}.</span></p>
+<p id="para-173">Its highest-degree coefficient cancels exactly. If <span class="math inline">F</span> is normalized with <span class="math inline">c0=1</span> and <span class="math inline">\rho=|c_m|&lt;1</span>, then on the circle</p>
+<p id="para-174"><span class="math display">|F_1(u)|\le(1-\rho)^{-1}|F(u)|.</span></p>
+<p id="para-175">Thus if all successive leading-to-constant magnitude ratios <span class="math inline">\rho_1,\ldots,\rho_m</span> are strictly below one, iteration to a constant polynomial of value one gives both (<span class="math inline">i</span>) zero-freeness of the original normalized <span class="math inline">F</span> in the closed disk, and (ii) the quantitative circle minimum bound <span class="math inline">\min_{|u|=1}|F(u)|\ge\prod_h(1-\rho_h)</span>. To justify (<span class="math inline">i</span>), work from the final nonzero constant backwards: a boundary zero of the parent would be a boundary zero of the reduced polynomial, so there is none. Rouché transferring the two terms in (H5-12) (the second smaller on the circle) then gives zero interior roots of the parent. If at any step the nominal degree drops more than one, one may retain zero padding and form the reciprocal at the nominal degree; the identity on the unit circle is still valid, and the same argument applies. In the unnormalized integer implementation, each ratio is simply <span class="math inline">|c_m|/|c_0|</span> and successive integer determinant combinations are positive scalar multiples of the normalized transform, so the same conclusions hold for <span class="math inline">F</span> divided by its initial constant.</p>
+<p id="para-176">Here is the exact midpoint implementation of this bound. Put <span class="math inline">Q=10^{12}</span>. At a rational midpoint <span class="math inline">p/q=(2i+1)/(2D)</span>, the coefficients are</p>
+<p id="para-177"><span class="math display">a_s(N,t_0)=(-1)^s\binom Ns\,
+   \frac{\prod_{j=1}^{N-1}(q(j-s)+i(r-s)p)}
+        {\prod_{j=1}^{N-1}(qj+irp)} .</span></p>
+<p id="para-178">The use of <span class="math inline">i</span> in this formula denotes the imaginary unit; the cell index is the preceding integer. The products are Gaussian integers. Multiply the numerator by the conjugate of the denominator and divide each of its real and imaginary integer components by the positive squared denominator to obtain the exact rational components of <span class="math inline">a_s</span>. Multiply by <span class="math inline">Q</span> and truncate toward zero; denote the resulting Gaussian integers by <span class="math inline">A_s</span> and let <span class="math inline">A_0=Q</span>. The midpoint approximation <span class="math inline">T(u)=\sum_s (A_s/Q)u^s</span> satisfies</p>
+<p id="para-179"><span class="math display" data-at="0.3838" data-eq="H5-13" data-page="14" id="eq-H5-13">|a_s(N,t_0)-A_s/Q|&lt;2/Q,\qquad
+ |a_s(N,t_0)|\le (\lceil|A_s|\rceil+2)/Q .</span></p>
+<p id="para-180">All ceilings of Gaussian integer magnitudes are computed by exact integer square-root rounding; no square-root floating approximation is used.</p>
+<p id="para-181">The successive integer Schur rows of this approximation have entries <span class="math inline">B_j=\overline{A_0}A_j-A_m\overline{A_{m-j}}</span> for <span class="math inline">j=0</span>,…,<span class="math inline">m-1</span>, with positive real constant B0 when the ratio is below one. At each step we compute the ratio upper bound integer</p>
+<p id="para-182"><span class="math display">R_h=\left\lceil\sqrt{\left\lceil
+                   \frac{Q^2|A_m|^2}{|A_0|^2}\right\rceil}\right\rceil</span></p>
+<p id="para-183">and require <span class="math inline">R_h&lt;Q</span>. It follows that <span class="math inline">R_h/Q\ge|A_m|/|A_0|</span> exactly. Starting from integer <span class="math inline">L=Q</span>, replace <span class="math inline">L</span> by <span class="math inline">\lfloor L(Q-R_h)/Q\rfloor</span> after each reduction. This gives an integer <span class="math inline">L</span> with</p>
+<p id="para-184"><span class="math display" data-at="0.5933" data-eq="H5-14" data-page="14" id="eq-H5-14">0&lt;L/Q\le\min_{|u|=1}|T(u)| ,</span></p>
+<p id="para-185">and certifies that <span class="math inline">T</span> is zero-free in the closed disk.</p>
+<p id="para-186">Using (H5-11)–(H5-13), the uniform circle perturbation of the true rotated polynomial against <span class="math inline">T</span> is bounded above by <span class="math inline">E/Q</span>, with the following explicitly computed integer:</p>
+<p id="para-187"><span class="math display" data-at="0.6955" data-eq="H5-15" data-page="14" id="eq-H5-15">E=\sum_{s=1}^{r-1}
+ \left[2+\left\lceil
+       (\lceil|A_s|\rceil+2)\,[\,\eta_t+(1+\eta_t)\eta_{N,s}\,]
+             \right\rceil\right].</span></p>
+<p id="para-188">Every input is rational or integer, and the ceilings are exact. The 2 units pay the two-component approximation error (H5-13). The other term pays the uniform recurrence and cell variation error with the upper bound on the midpoint magnitude, not the approximate magnitude alone. The test <span class="math inline">L&gt;E</span> then implies <span class="math inline">|C_{n,t}(e^{-i\vartheta}u)-T(u)|&lt;|T(u)|</span> on the entire unit circle, for every <span class="math inline">t</span> and <span class="math inline">n</span> in the indicated cell and block. Rouché gives zero-freeness of the rotated polynomial in the open disk, and the strict inequality excludes boundary zeros as well. The rotation does not affect the result for the original polynomial.</p>
+<h3 data-at="0.1008" data-page="15" id="exact-middle-certificate-outcome">6. Exact middle certificate outcome</h3>
+<p id="para-189">The accompanying standalone dependency-free JavaScript program implements the preceding Gaussian-integer and rational arithmetic with BigInt throughout. For efficiency it computes the products along <span class="math inline">n</span> up to 500 once for every rational midpoint, extracting the nine finite anchors; this is just the exact finite product formula with reordered multiplication.</p>
+<p id="para-190">The complete run certified all <span class="math inline">9\cdot4750=42,750</span> block/cell pairs. There were no failing or undecided cases. The smallest exact <span class="math inline">L-E</span> margin occurred at <span class="math inline">N=45</span> and cell <span class="math inline">i=1772</span>, with</p>
+<p id="para-191"><span class="math display">L=102800197247,\qquad E=70655337886,\qquad
+L-E=32144859361&gt;0</span></p>
+<p id="para-192">in units of <span class="math inline">1/Q</span>. The minimum reported normalized decimal margin is .032144859361. The positive integer comparison, not its decimal rendering, certifies every cell. All these margins come from lower bounds on the circle of a finite rational approximation and explicit upper bounds valid over the full cells and <span class="math inline">n</span>-blocks; hence every real <span class="math inline">t</span><span class="math inline">\in</span>[.1,2] and integer <span class="math inline">n\ge 40</span> is covered. With part 3 and t=0/conjugation this proves (H5-3) zero-free in the closed disk throughout the entire imaginary axis for every <span class="math inline">n\ge 40</span>.</p>
+<p id="para-193">The supplied certificate is a proof component consisting solely of exact finite inequalities whose continuum scope is established in parts 2–5. It neither plots numerical zeros nor treats an absence of sampled failures as evidence for an untested continuum.</p>
+<h3 data-at="0.441" data-page="15" id="right-half-plane-by-a-fixed-degree-homotopy">7. right half-plane by a fixed-degree homotopy</h3>
+<p id="para-194">For <span class="math inline">0\le u\le1</span> consider <span class="math inline">P_{n,u}(z)=\sum_s(-1)^s u^s f_{n,s}(z)</span> at each fixed <span class="math inline">n\ge 40</span>. Its leading coefficient relative to <span class="math inline">r^{n-1}</span> is</p>
+<p id="para-195"><span class="math display">1+\sum_{s=1}^{r-1}(-1)^s\binom ns[(r-s)/r]^{n-1}u^s.</span></p>
+<p id="para-196">At <span class="math inline">n=40</span> all four absolute leading correction terms are less than <span class="math inline">1/10</span>, by the exact integer comparisons in the certificate. They decrease in <span class="math inline">n</span> thereafter, because each successive ratio <span class="math inline">(n+1)(r-s)/((n+1-s)r)&lt;1</span>. Thus the leading coefficient is positive along the entire path (at least .6 times <span class="math inline">r^{n-1}</span>). The degree is fixed and all coefficients are continuous in <span class="math inline">u</span>, hence a common finite disk contains all roots along this homotopy.</p>
+<p id="para-197">At <span class="math inline">z=it</span> its normalized value is precisely <span class="math inline">C_{n,t}(u)</span>, which never vanishes for the indicated <span class="math inline">u</span>. Therefore root counts in the open right half-plane remain constant along the homotopy, and no roots lie on its boundary. For <span class="math inline">u=0</span> this polynomial is <span class="math inline">f_{n,0}</span>, whose roots are negative real numbers <span class="math inline">-j/r</span>, <span class="math inline">j=1</span>,…,<span class="math inline">n-1</span>. It follows that the <span class="math inline">u=1</span> Ehrhart polynomial has every root with <span class="math inline">\Re z&lt;0</span>. This argument avoids the logical gap of inferring a root side from imaginary-axis nonvanishing alone.</p>
+<h3 data-at="0.7506" data-page="15" id="left-half-plane-via-the-coefficient-recurrence-and-five-finite-seeds">8. Left half-plane via the coefficient recurrence and five finite seeds</h3>
+<p id="para-198">For</p>
+<p id="para-199"><span class="math display">\psi_{n,s}(t)=
+ |f_{n,s}(-n/r+it)/f_{n,0}(-n/r+it)|,</span></p>
+<p id="para-200">Ohsugi and Shibata [<a href="#cite.os">1</a>, Lemma 1.4] prove <span class="math inline">\psi_{n+r,s}(t)&lt;\psi_{n,s}(t)</span> for every real <span class="math inline">t</span>, <span class="math inline">s=1</span>,…,<span class="math inline">r-1</span> and <span class="math inline">n\ge r^2-2</span>. For <span class="math inline">r=5</span> this threshold is 23. We use that finite monotonicity theorem, not its less specific eventual consequence. To start it, check <span class="math inline">n=40</span>,41,42,43,44 by the same finite coefficientwise argument as in the separate rank-four proof.</p>
+<p id="para-201">For <span class="math inline">y\ge 0</span> put</p>
+<p id="para-202"><span class="math display">D_{n,s}(y)=\prod_{j=1}^{n-1}
+   \big([\,r(j-s)-(r-s)n\,]^2+[\,r(r-s)\,]^2 y\big).</span></p>
+<p id="para-203">Then <span class="math inline">\psi_{n,s}(t)^2=\binom ns^2 D_{n,s}(t^2)/D_{n,0}(t^2)</span>. The denominator has all strictly positive coefficients (<span class="math inline">j&lt;n</span>), the others nonnegative. For the five seed <span class="math inline">n</span> and each <span class="math inline">s=1</span>,…,4 the checker verifies the strict integer inequalities</p>
+<p id="para-204"><span class="math display">100\binom ns^2[y^j]D_{n,s}(y)
+                       &lt; [y^j]D_{n,0}(y),\quad 0\le j&lt;n.</span></p>
+<p id="para-205">There are exactly <span class="math inline">4\sum_{n=40}^{44}n=840</span> comparisons. Hence <span class="math inline">\psi_{n,s}(t)&lt;1/10</span> on the entire imaginary boundary for these seeds and, by the prior step-five recurrence, for every <span class="math inline">n\ge 40</span>.</p>
+<p id="para-206">Each rational function <span class="math inline">f_{n,s}/f_{n,0}</span> has no pole in <span class="math inline">\Re z\le-n/r</span> (denominator roots lie strictly to its right). Its value at infinity has magnitude <span class="math inline">\binom ns[(r-s)/r]^{n-1}&lt;1/10</span> as in part 7. The maximum modulus principle on growing truncated left half-planes gives a uniform modulus bound <span class="math inline">1/10</span> there. The sum of the four ratios is less than one, so the <span class="math inline">P_n/f_{n,0}</span> cannot vanish anywhere in that closed half-plane. This proves <span class="math inline">\Re z&gt;-n/r</span> for all <span class="math inline">n\ge 40</span>.</p>
+<h3 data-at="0.4185" data-page="16" id="the-remaining-exact-finite-range-and-reproducibility">9. The remaining exact finite range and reproducibility</h3>
+<p id="para-207">It remains to prove both strict half-plane bounds for integers <span class="math inline">n=10</span>,…,39. Exactly as in the rank-four proof, evaluate the two integer polynomials</p>
+<p id="para-208"><span class="math display">P_n(z),\qquad (-1)^{n-1}r^{n-1}P_n(-z-n/r)</span></p>
+<p id="para-209">by exact signed BigInt convolution of their linear factors. For the second, each factor is <span class="math inline">-r(r-s)z+r(j-s)-(r-s)n</span>, then include the common sign <span class="math inline">(-1)^{n-1}</span>. Strict left-half-plane stability of both polynomials is exactly the desired strip.</p>
+<p id="para-210">The classical Routh–Hurwitz criterion applies with strictly positive first-column pivots. With the descending coefficient rows of even/odd index as the first two rows <span class="math inline">A_0,A_1</span> and equal zero padding, we use the exact integer recurrence</p>
+<p id="para-211"><span class="math display">A_{i,j}=\frac{A_{i-1,0}A_{i-2,j+1}
+                -A_{i-2,0}A_{i-1,j+1}}{e_i},
+\quad e_2=e_3=1,\quad e_i=A_{i-3,0}\ (i\ge4).</span></p>
+<p id="para-212">Every divisor is positive if all preceding pivots are positive. These rows are positive scalar multiples of the conventional Routh rows, since a determinant of the preceding rows is scaled by their positive product and division by a positive number preserves that relation. Hence the criterion applies directly. The program verifies exact divisibility at every entry and positivity of every pivot; zero rows/singular cases do not occur. This avoids making any assumption about approximate positivity in a potentially ill-conditioned high-degree computation.</p>
+<p id="para-213">The exact checks give the following counts.</p>
+<ul>
+<li id="item-7"><p id="para-214">all 42,750 exact continuum-cover midpoint certificates passed, with the strict minimum margin above;</p></li>
+<li id="item-8"><p id="para-215">15 exact rational comparisons cover the small/large <span class="math inline">t</span> bounds, the triangle sums, and leading coefficients;</p></li>
+<li id="item-9"><p id="para-216">840 exact left-boundary coefficient comparisons passed;</p></li>
+<li id="item-10"><p id="para-217">60 finite integer polynomials (30 sizes, both required half-plane transforms), with 1,470 positive first-column entries and 19,130 exact divisions;</p></li>
+<li id="item-11"><p id="para-218">the largest recorded finite-table integer pivot length is 2,634 decimal digits.</p></li>
+</ul>
+<h2 data-at="0.1716" data-num="4" data-page="17" id="sec-4">Central sections. From positive coefficients to the zero circle</h2>
+<h3 data-at="0.2245" data-page="17" id="results">1. Results</h3>
+<p id="para-219">Write <span class="math inline">H_r(z)=\operatorname{ehr}(\Delta(r,2r),z)</span> and</p>
+<p id="para-220"><span class="math display" data-at="0.2891" data-eq="CC1" data-page="17" id="eq-CC1">H_r(w-1)=wG_r(w^2),\qquad G_r(y)=\sum_{k=0}^{r-1}c_{r,k}y^k.</span></p>
+<p id="para-221">The shift gives strictly positive coefficients <span class="math inline">c_{r,k}&gt;0</span> and <span class="math inline">\sum_k c_{r,k}=1</span>. Hence they define a probability law for a random integer <span class="math inline">K_r\in\{0,\ldots,r-1\}</span>.</p>
+<p id="para-222">The main coefficient theorem is</p>
+<p id="para-223"><span class="math display" data-at="0.3902" data-eq="CC2" data-page="17" id="eq-CC2">\frac{K_r}{r}\ \Longrightarrow\ \Theta=A\cot A,\qquad
+A\sim\operatorname{Uniform}(0,\pi/2).</span></p>
+<p id="para-224">At the two endpoints the continuous convention gives <span class="math inline">\Theta =1</span>,0, respectively. More precisely, uniformly on any fixed compact interval <span class="math inline">0&lt;\epsilon\le k/r\le1-\epsilon</span>, writing <span class="math inline">\theta=k/r</span> and <span class="math inline">a=a(\theta)\in(0,\pi/2)</span> for the unique solution <span class="math inline">\theta=a\cot a</span>,</p>
+<p id="para-225"><span class="math display" data-at="0.4859" data-eq="CC3" data-page="17" id="eq-CC3">r c_{r,k} = f(\theta)(1+o(1)),\qquad
+ f(\theta)=\frac{2\sin^2 a}{\pi(a-\sin a\cos a)}
+          =\frac2\pi\left|\frac{da}{d\theta}\right|.</span></p>
+<p id="para-226">There are three distinct analytic limits:</p>
+<p id="para-227"><span class="math display" data-at="0.5836" data-eq="CC4" data-page="17" id="eq-CC4">\begin{aligned}
+r H_r(w-1)&amp;\longrightarrow \frac1\pi\tan(\pi w/2)
+                   &amp;&amp; (|w|&lt;1),\\
+\sqrt r\,\frac{H_r(w-1)}{w^{2r-1}}
+        &amp;\longrightarrow \sqrt{\frac3\pi}(1-w^{-2})^{-1/2}
+                   &amp;&amp;(|w|&gt;1),\\
+H_r(s/r)&amp;\longrightarrow F(s):=\frac2\pi\int_0^{\pi/2}
+                       \exp(2s a\cot a)\,da &amp;&amp;(s\in\mathbb C).
+\end{aligned}</span></p>
+<p id="para-228">The first and third are locally uniform; the second is uniform on each entire exterior region <span class="math inline">|w|\ge1+\epsilon</span> for fixed <span class="math inline">\epsilon&gt;0</span>, with the analytic square-root branch having value 1 at infinity. More exactly the interior polynomial <span class="math inline">rG_r(y)</span> converges uniformly on each disk <span class="math inline">|y|\le1-\epsilon</span> to</p>
+<p id="para-229"><span class="math display" data-at="0.7312" data-eq="CC5" data-page="17" id="eq-CC5">\frac4{\pi^2}\sum_{\ell=0}^\infty \frac1{(2\ell+1)^2-y},</span></p>
+<p id="para-230">whose real part is strictly positive there.</p>
+<p id="para-231">In particular <span class="math inline">w=0</span> (<span class="math inline">z=-1</span>) is a simple exact root for all <span class="math inline">r</span>. For every <span class="math inline">\epsilon&gt;0</span>, <strong>all</strong> other roots lie in <span class="math inline">1-\epsilon&lt;|w|&lt;1+\epsilon</span> for all sufficiently large <span class="math inline">r</span>. Their empirical arguments converge to the uniform law on the circle; a normalized angular discrepancy bound is <span class="math inline">O(\sqrt{\log r/r})</span>. Moreover <span class="math inline">F(s)</span> is zero-free in the closed right half-plane. Thus for each fixed <span class="math inline">M</span>, for sufficiently large <span class="math inline">r</span> there are no roots with <span class="math inline">\Re z\ge0,\ |z|\le M/r</span>, and by the exact symmetry none with <span class="math inline">\Re z\le-2,\ |z+2|\le M/r</span>. Any putative central-strip counterexamples along unbounded <span class="math inline">r</span> must therefore approach one of the two real endpoints and lie on an intermediate scale: <span class="math inline">z\to0</span> but <span class="math inline">r|z|\to\infty</span>, or <span class="math inline">z+2\to0</span> but <span class="math inline">r|z+2|\to\infty</span>. The determinant/rank-four arguments are not used in these growing-rank results.</p>
+<h3 data-at="0.1516" data-page="18" id="exact-shifted-coefficient-formula-and-positivity">2. Exact shifted-coefficient formula and positivity</h3>
+<p id="para-232">The Katzman inclusion–exclusion formula, in the normalization of Ohsugi–Shibata, is</p>
+<p id="para-233"><span class="math display">H_r(w-1)=\frac1{(2r-1)!}\sum_{h=0}^{r-1}(-1)^h\binom{2r}h
+ \prod_{j=1}^{2r-1}[(r-h)w+j-r].</span></p>
+<p id="para-234">The important simplification for exactly 2r coordinates is that every shifted constant <span class="math inline">j-r</span> is independent of <span class="math inline">h</span>. Hence each product equals</p>
+<p id="para-235"><span class="math display">(r-h)w\prod_{\ell=1}^{r-1}\big((r-h)^2w^2-\ell^2\big).</span></p>
+<p id="para-236">Let <span class="math inline">e_j</span> denote the elementary symmetric polynomial of degree <span class="math inline">j</span>, and put <span class="math inline">j=r-1-k</span> when referring to <span class="math inline">c_{r,k}</span>. Expanding gives</p>
+<p id="para-237"><span class="math display" data-at="0.3968" data-eq="CC6" data-page="18" id="eq-CC6">c_{r,k}=
+ \frac{(-1)^j e_j(1^2,2^2,\ldots,(r-1)^2)}{(2r-1)!}
+ \sum_{h=0}^{r-1}(-1)^h\binom{2r}{h}(r-h)^{2k+1}.</span></p>
+<p id="para-238">There is an exact positive integral for the signed finite difference. Let <span class="math inline">\rho_{2r}(x)</span> be the density of the sum of 2r independent uniform random variables on <span class="math inline">[-1/2,1/2]</span>. The classical truncated-power spline formula, obtained by repeated convolution of interval densities, is</p>
+<p id="para-239"><span class="math display">\rho_{2r}(x)=\frac1{(2r-1)!}\sum_{h=0}^{2r}(-1)^h\binom{2r}{h}
+                      (x+r-h)_+^{2r-1}.</span></p>
+<p id="para-240">Its derivative of even order <span class="math inline">2j\le 2r-2</span> at <span class="math inline">x=0</span> is well-defined, including at the knot <span class="math inline">x=0</span>; the remaining exponent is <span class="math inline">2k+1\ge 1</span> so the <span class="math inline">h=r</span> term vanishes there. From this formula and Fourier inversion,</p>
+<p id="para-241"><span class="math display" data-at="0.6276" data-eq="CC7" data-page="18" id="eq-CC7">\begin{aligned}
+\frac1{(2k+1)!}\sum_{h=0}^{r-1}(-1)^h\binom{2r}{h}(r-h)^{2k+1}
+&amp;=\rho_{2r}^{(2j)}(0)=(-1)^j I_{r,j},\\
+I_{r,j}&amp;=\frac1{2\pi}\int_{\mathbb R}
+                 t^{2j}\left(\frac{\sin(t/2)}{t/2}\right)^{2r}dt .
+\end{aligned}</span></p>
+<p id="para-242">The differentiated Fourier integrals are absolutely integrable: for large <span class="math inline">t</span> the integrand is <span class="math inline">O_r(|t|^{2j-2r})</span>, with exponent at most <span class="math inline">-2</span>, and is continuous at zero. The even integrand is nonnegative and not identically zero. Thus</p>
+<p id="para-243"><span class="math display" data-at="0.7521" data-eq="CC8" data-page="18" id="eq-CC8">\boxed{
+c_{r,k}=
+ e_{r-1-k}(1^2,\ldots,(r-1)^2)\,
+ \frac{(2k+1)!}{(2r-1)!}\,I_{r,r-1-k}&gt;0 .
+}</span></p>
+<p id="para-244">This establishes positivity in the shifted variable, not simply the already-known ordinary Ehrhart coefficient positivity of uniform matroids. Since <span class="math inline">H_r(0)=1</span>, evaluating at <span class="math inline">w=1</span> gives <span class="math inline">\sum c=1</span>. Formula (CC1) also shows the exact symmetry <span class="math inline">H_r(-2-z)=-H_r(z)</span>.</p>
+<p id="para-245">It will be useful to set</p>
+<p id="para-246"><span class="math display">J_{r,k}=\int_0^\infty |\sin b|^{2r} b^{-2k-2}\,db .</span></p>
+<p id="para-247">Changing <span class="math inline">t=2b</span> in (CC7) gives the exact identity</p>
+<p id="para-248"><span class="math display" data-at="0.1386" data-eq="CC9" data-page="19" id="eq-CC9">I_{r,r-1-k}=\frac{2^{2r-2k-1}}\pi\,J_{r,k}.</span></p>
+<h3 data-at="0.1761" data-page="19" id="interior-coefficient-asymptotic-elementary-symmetric-saddle">3. Interior coefficient asymptotic: elementary symmetric saddle</h3>
+<p id="para-249">Fix a compact set <span class="math inline">\epsilon\le\theta=k/r\le1-\epsilon</span>. All little-oh estimates in parts 3–4 will be uniform there. Put <span class="math inline">j=r-1-k</span>, <span class="math inline">a\in(0,\pi/2)</span> with <span class="math inline">\theta=a\cot a</span>, and <span class="math inline">x=\tan a</span>. The mapping <span class="math inline">a\to a</span> cot a is strictly decreasing from one to zero: its derivative is <span class="math inline">(\sin a\cos a-a)/\sin^2 a&lt;0</span>. Hence a and <span class="math inline">x</span> remain in fixed compact positive ranges away from endpoints.</p>
+<p id="para-250">Use the elementary symmetric generating product with normalized weights:</p>
+<p id="para-251"><span class="math display" data-at="0.305" data-eq="CC10" data-page="19" id="eq-CC10">e_j(1^2,\ldots,(r-1)^2)
+ =r^{2j}x^{-2j}
+ \prod_{\ell=1}^{r-1}(1+x^2\ell^2/r^2)\,
+ \mathbb P\Big(\sum_{\ell=1}^{r-1}B_\ell=j\Big),</span></p>
+<p id="para-252">where the <span class="math inline">B_\ell</span> are independent Bernoulli variables with <span class="math inline">p_\ell=x^2(\ell/r)^2/(1+x^2(\ell/r)^2)</span>. This is an exact coefficient tilting identity, not an approximation.</p>
+<p id="para-253">For any uniformly smooth function on [0,1], the ordinary trapezoid/Euler–Maclaurin estimate on the interior grid gives <span class="math inline">\sum_{\ell=1}^{r-1}g(\ell/r)=r\int_0^1g(v)dv-[g(0)+g(1)]/2+O(1/r)</span>. Here the estimates are uniform in <span class="math inline">x</span> on the fixed compact range. Direct integration gives</p>
+<p id="para-254"><span class="math display">\int_0^1\frac{dv}{1+x^2v^2}=\frac{\arctan x}{x}=\theta,\qquad
+\int_0^1\log(1+x^2v^2)\,dv=\log(1+x^2)-2+2\theta .</span></p>
+<p id="para-255">Thus the product in (CC10) equals</p>
+<p id="para-256"><span class="math display" data-at="0.5207" data-eq="CC11" data-page="19" id="eq-CC11">\cos a\,\exp\{r[\log(1+x^2)-2+2\theta]\}\,(1+O(1/r)).</span></p>
+<p id="para-257">The Bernoulli mean is <span class="math inline">r(1-\theta)+O(1)</span>, differing from <span class="math inline">j</span> by only a bounded amount. The variance is <span class="math inline">r V+O(1)</span>, where</p>
+<p id="para-258"><span class="math display" data-at="0.5974" data-eq="CC12" data-page="19" id="eq-CC12">V=\int_0^1\frac{x^2v^2}{(1+x^2v^2)^2}\,dv
+  =\frac{\theta-\cos^2 a}{2}&gt;0.</span></p>
+<p id="para-259">For this integration, <span class="math inline">\int_0^1 (1+x^2v^2)^{-2}dv=(\theta+\cos^2 a)/2</span>, and subtract from <span class="math inline">\theta</span>.</p>
+<p id="para-260">The Bernoulli local central limit estimate needed here is</p>
+<p id="para-261"><span class="math display" data-at="0.6788" data-eq="CC13" data-page="19" id="eq-CC13">\mathbb P\Big(\sum_\ell B_\ell=j\Big)=
+           (2\pi r V)^{-1/2}(1+o(1)).</span></p>
+<p id="para-262">For completeness, its uniformity follows directly by characteristic-function inversion. The modulus of each factor is <span class="math inline">\sqrt{1-4p_\ell(1-p_\ell)\sin^2(u/2)}</span>; the entire product is at most <span class="math inline">\exp[-2\operatorname{Var}(\sum B_\ell)\sin^2(u/2)]</span>. The variance is uniformly at least cr. For the centered product and <span class="math inline">|u|</span> sufficiently small, the logarithm is <span class="math inline">-\tfrac12 u^2\operatorname{Var}(\sum B_\ell)+O(r|u|^3)</span>, by a uniform Taylor bound for the individual Bernoulli factors on a small disk about zero. With <span class="math inline">u=v/\sqrt r</span>, this gives the centered Gaussian integrand locally uniformly. The extra phase from the bounded difference of <span class="math inline">j</span> and the mean tends to one. The displayed modulus estimate, using <span class="math inline">|\sin(u/2)|\ge |u|/\pi</span> on <span class="math inline">[-\pi,\pi]</span>, supplies an integrable Gaussian envelope after scaling. Dominated convergence, uniformly over the compact parameter a (or the sequential compactness argument), yields (CC13). No independent approximation to the original lattice-polytope coefficients is assumed.</p>
+<p id="para-263">Combining (CC10)–(CC13),</p>
+<p id="para-264"><span class="math display" data-at="0.1335" data-eq="CC14" data-page="20" id="eq-CC14">e_j=
+r^{2j}x^{-2j}\,
+\frac{\cos a}{\sqrt{2\pi r V}}\,
+\exp\{r[\log(1+x^2)-2+2\theta]\}(1+o(1)).</span></p>
+<h3 data-at="0.1739" data-page="20" id="the-matching-fourier-saddle-and-exact-leading-cancellation">4. The matching Fourier saddle and exact leading cancellation</h3>
+<p id="para-265">From (CC9), write the positive integral in the first lobe as</p>
+<p id="para-266"><span class="math display">J_{r,k}=\int_0^\infty b^{-2}
+            \exp\{2r[\log|\sin b|-\theta\log b]\}\,db .</span></p>
+<p id="para-267">In <span class="math inline">(0,\pi)</span> the exponent function <span class="math inline">g_\theta(b)=\log(\sin b)-\theta\log b</span> has its unique maximum at <span class="math inline">b=a</span>: its derivative is <span class="math inline">\cot b-\theta/b</span> and <span class="math inline">b\cot b</span> decreases strictly from 1 to <span class="math inline">-\infty</span>. There is a strictly negative second derivative at the maximum with magnitude</p>
+<p id="para-268"><span class="math display" data-at="0.3283" data-eq="CC15" data-page="20" id="eq-CC15">D=\csc^2 a-\theta/a^2
+ =\frac{a-\sin a\cos a}{a\sin^2 a}&gt;0 .</span></p>
+<p id="para-269">The first lobe supplies the whole asymptotic, uniformly on the fixed interior <span class="math inline">\theta</span> range. Indeed the tail <span class="math inline">b\ge\pi</span> is bounded by <span class="math inline">\int_\pi^\infty b^{-2r\theta-2}db=\pi^{-2r\theta-1}/(2r\theta+1)</span>, which is exponentially smaller than the first-lobe maximum because <span class="math inline">g_\theta(a)\ge g_\theta(\pi/2)=-\theta\log(\pi/2)</span>. Near <span class="math inline">b=0</span> use <span class="math inline">\sin b\le b</span> and choose a fixed sufficiently small cutoff to bound the integral by the decaying power <span class="math inline">b^{2r(1-\theta)-2}</span>, uniformly exponentially smaller than the maximum. On the remaining first-lobe portion outside a fixed neighborhood of the maximizer there is a uniform strict exponent gap, by uniqueness and compactness, including near <span class="math inline">b=\pi</span> where sin <span class="math inline">b</span> vanishes. In a small neighborhood of a the exponent has a uniform quadratic Taylor expansion and a negative quadratic upper bound. Changing variables <span class="math inline">b=a+u/\sqrt r</span> and applying dominated convergence gives</p>
+<p id="para-270"><span class="math display" data-at="0.5358" data-eq="CC16" data-page="20" id="eq-CC16">J_{r,k}=
+ a^{-2}\exp\{2r(\log\sin a-\theta\log a)\}
+ \sqrt{\frac{\pi}{rD}}\,(1+o(1)).</span></p>
+<p id="para-271">This is an ordinary real saddle on a nonnegative integrand; complex cancellation and high-lobe contributions do not need assumptions.</p>
+<p id="para-272">Stirling’s formula for the factorial ratio in (CC8), with <span class="math inline">k=r\theta</span>, gives</p>
+<p id="para-273"><span class="math display" data-at="0.6319" data-eq="CC17" data-page="20" id="eq-CC17">\frac{(2k+1)!}{(2r-1)!}
+=(2r)^{2r(\theta-1)+2}\theta^{2r\theta+3/2}
+  e^{2r(1-\theta)}(1+o(1)).</span></p>
+<p id="para-274">The endpoint shifts of <span class="math inline">+1</span> and <span class="math inline">-1</span> in these factorials are included. Combine (CC8), (CC9), (CC14), (CC16), (CC17). All exponential factors cancel exactly: <span class="math inline">x=\tan a</span>, <span class="math inline">1+x^2=\cos^{-2}a</span>, and <span class="math inline">\theta/a=\cot a</span>. The powers of <span class="math inline">r</span> and 2 from <span class="math inline">r^{2j}</span>, <span class="math inline">2^{2j+1}</span> and (CC17), with <span class="math inline">j=r</span>(<span class="math inline">1-\theta</span>)<span class="math inline">-1</span>, yield a factor 2. The remaining expression is</p>
+<p id="para-275"><span class="math display">c_{r,k}=
+ \frac1r\frac{2\theta^{3/2}x^2\cos a\,a^{-2}}{\pi\sqrt{2VD}}\,(1+o(1)).</span></p>
+<p id="para-276">Since <span class="math inline">2V=\theta-\cos^2 a=a\sin a\cos a\,D</span>, the numerator divided by <span class="math inline">\sqrt{2VD}</span> simplifies to <span class="math inline">2/(aD)</span> including the factor 2. Hence</p>
+<p id="para-277"><span class="math display">r c_{r,k}=
+ \frac{2}{\pi aD}(1+o(1))
+ =\frac{2\sin^2a}{\pi(a-\sin a\cos a)}(1+o(1)),</span></p>
+<p id="para-278">which proves (CC3).</p>
+<p id="para-279">By <span class="math inline">\theta'(a)=-aD</span>, the resulting density integrates to one on (0,1). The uniform coefficient asymptotic on compact interior intervals yields convergence of the corresponding Riemann sums. Because <span class="math inline">\sum c=1</span> exactly and the density integrates to one, neither endpoint can carry any missing limiting mass. Thus the laws of <span class="math inline">K_r/r</span> converge weakly to the push-forward of uniform A by a cot a, proving (CC2).</p>
+<h3 data-at="0.1999" data-page="21" id="lower-index-coefficients-and-the-analytic-interior-limit">5. Lower-index coefficients and the analytic interior limit</h3>
+<p id="para-280">The exact coefficient formula also handles the endpoint <span class="math inline">k</span> fixed or moderately growing. The reciprocal elementary symmetric identity is</p>
+<p id="para-281"><span class="math display">e_{r-1-k}(1^2,\ldots,(r-1)^2)
+   =[(r-1)!]^2 e_k(1,1/2^2,\ldots,1/(r-1)^2).</span></p>
+<p id="para-282">Write <span class="math inline">E_{r,k}=e_k(1,1/2^2,\ldots,1/(r-1)^2)</span>. Euler’s product for sinh gives</p>
+<p id="para-283"><span class="math display" data-at="0.3342" data-eq="CC18" data-page="21" id="eq-CC18">E_{r,k}\le E_{\infty,k}
+      =\frac{\pi^{2k}}{(2k+1)!},\qquad
+ E_{r,k}\to E_{\infty,k}\quad (k\text{ fixed}).</span></p>
+<p id="para-284">Indeed <span class="math inline">\prod_{\ell\ge1}(1+z/\ell^2)=\sinh(\pi\sqrt z)/(\pi\sqrt z)</span>; the coefficientwise equality and convergence follow from locally uniform convergence of the positive product (or monotone summation of elementary symmetric terms). From (CC8)–(CC9) we now have exactly</p>
+<p id="para-285"><span class="math display" data-at="0.4355" data-eq="CC19" data-page="21" id="eq-CC19">c_{r,k}=\frac{\Gamma(r)^2}{\Gamma(2r)}
+     E_{r,k}(2k+1)!\frac{2^{2r-2k-1}}\pi\,J_{r,k}.</span></p>
+<p id="para-286">For fixed <span class="math inline">k</span>, every sine lobe now contributes on equal exponential scale. Its center is <span class="math inline">b_\ell=(\ell+1/2)\pi</span> for <span class="math inline">\ell\ge0</span>. We prove</p>
+<p id="para-287"><span class="math display" data-at="0.5192" data-eq="CC20" data-page="21" id="eq-CC20">\sqrt r\, J_{r,k}\to
+        \sqrt\pi\sum_{\ell=0}^\infty b_\ell^{-2k-2}
+ \quad(k\text{ fixed}),</span></p>
+<p id="para-288">and also for any fixed <span class="math inline">C&lt;\infty</span>,</p>
+<p id="para-289"><span class="math display" data-at="0.5852" data-eq="CC21" data-page="21" id="eq-CC21">J_{r,k}\le C'\,r^{-1/2}(\pi/2)^{-2k-2}
+                 \qquad(0\le k\le C\log r)</span></p>
+<p id="para-290">for sufficiently large <span class="math inline">r</span> (<span class="math inline">C</span>’ may depend on <span class="math inline">C</span>).</p>
+<p id="para-291">To prove these carefully, first separate <span class="math inline">0&lt;b&lt;\pi/4</span> from the lobe decomposition. On <span class="math inline">0&lt;b\le1/2</span>, use <span class="math inline">\sin b\le b</span> to bound by the integral of <span class="math inline">b^{2r-2k-2}</span>. On <span class="math inline">1/2\le b\le\pi/4</span>, use <span class="math inline">\sin b\le1/\sqrt2</span> and <span class="math inline">b^{-2k-2}\le 2^{2k+2}</span>. Both contributions are exponentially small compared with <span class="math inline">r^{-1/2}(\pi/2)^{-2k-2}</span> uniformly for <span class="math inline">k\le C</span> log <span class="math inline">r</span>. In each remaining lobe put <span class="math inline">b=b_\ell+u</span>, so <span class="math inline">|u|\le\pi/2</span>, with <span class="math inline">u\ge-\pi/4</span> in the first clipped lobe. We have <span class="math inline">\cos^{2r}u\le e^{-r u^2}</span> from <span class="math inline">\log\cos u\le-u^2/2</span> inside that interval. Also <span class="math inline">u/b_\ell\ge-1/2</span>, so</p>
+<p id="para-292"><span class="math display">b^{-2k-2}\le b_\ell^{-2k-2}
+               \exp[C_1(k+1)|u|]</span></p>
+<p id="para-293">with a numerical <span class="math inline">C_1</span> independent of the lobe, since <span class="math inline">b_\ell\ge\pi/2</span> and <span class="math inline">\log(1+y)\ge-2|y|</span> for <span class="math inline">y\ge -1/2</span>. Completing the square bounds the lobe integral by <span class="math inline">C_2 b_\ell^{-2k-2} r^{-1/2} \exp(C_3(k+1)^2/r)</span>. For <span class="math inline">k\le C</span> log <span class="math inline">r</span>, the last exponential is bounded; summing <span class="math inline">\sum b_\ell^{-2k-2}\le C_4(\pi/2)^{-2k-2}</span> proves (CC21). For fixed <span class="math inline">k</span> and any particular lobe, use <span class="math inline">u=v/\sqrt r</span> to obtain the limiting integrand <span class="math inline">b_\ell^{-2k-2}e^{-v^2}</span>. The same bound dominates the scaled integral of every lobe by a constant times <span class="math inline">b_\ell^{-2k-2}</span>, summable for fixed <span class="math inline">k</span>. Dominated convergence first in the lobe and then over all lobes proves (CC20). This calculation intentionally does not discard the distant lobes in the lower-index range.</p>
+<p id="para-294">Using <span class="math inline">\Gamma(r)^2/\Gamma(2r)\sim 2^{1-2r}\sqrt{\pi/r}</span>, equations (CC18)–(CC21) imply</p>
+<p id="para-295"><span class="math display" data-at="0.1493" data-eq="CC22" data-page="22" id="eq-CC22">r c_{r,k}\longrightarrow d_k:=\frac4{\pi^2}
+                      \sum_{\ell=0}^\infty(2\ell+1)^{-2k-2}
+ \quad(k\text{ fixed}),\qquad
+ r c_{r,k}\le C'\ \ (k\le C\log r).</span></p>
+<p id="para-296">In particular <span class="math inline">c_{r,0}\sim1/(2r)</span>, because the sum of odd reciprocal squares is <span class="math inline">\pi^2/8</span>. Notice that the limit at <span class="math inline">k=0</span> is different from merely extrapolating the interior coefficient density to <span class="math inline">\theta =0</span>. The small-index sine-lobe contribution is real and essential.</p>
+<p id="para-297">To pass to power series, fix <span class="math inline">R&lt;1</span> and take <span class="math inline">L_r=\lceil C\log r\rceil</span> with <span class="math inline">C</span> so large that <span class="math inline">r R^{L_r}\to0</span>. The tail of <span class="math inline">rG_r(y)</span> beyond <span class="math inline">L_r</span> is at most <span class="math inline">r R^{L_r}\sum c_{r,k}\le rR^{L_r}</span>, since the sum of coefficients is one. For <span class="math inline">k\le L_r</span> the bound (CC22) applies and for fixed <span class="math inline">k</span> the coefficients converge. Hence geometric summation and dominated convergence give uniform convergence on <span class="math inline">|y|\le R</span> to <span class="math inline">\sum d_k y^k</span>. Absolute convergence justifies interchanging the two positive-magnitude summations and gives exactly (CC5). For every <span class="math inline">|y|&lt;1</span> the real part of each reciprocal denominator in (CC5) is positive, so the sum has positive real part. The cosine product identity, differentiated logarithmically, gives</p>
+<p id="para-298"><span class="math display">\sum_{\ell=0}^\infty\frac1{(2\ell+1)^2-w^2}
+ =\frac{\pi}{4w}\tan(\pi w/2),</span></p>
+<p id="para-299">with the removable singularity at <span class="math inline">w=0</span> interpreted by continuity. Multiplication by <span class="math inline">w</span> proves the first line of (CC4), and the stronger uniform convergence of <span class="math inline">rG_r</span> immediately excludes any nonzero root with <span class="math inline">|w|\le1-\epsilon</span> for large <span class="math inline">r</span>. It also verifies directly that the exact central root <span class="math inline">w=0</span> is simple, since its coefficient <span class="math inline">c_{r,0}</span> is positive.</p>
+<h3 data-at="0.5006" data-page="22" id="upper-index-coefficients-and-the-analytic-exterior-limit">6. Upper-index coefficients and the analytic exterior limit</h3>
+<p id="para-300">Now set <span class="math inline">j=r-1-k</span> and consider <span class="math inline">j</span> fixed or moderately growing. Let <span class="math inline">S_r=\sum_{\ell=1}^{r-1}\ell^2\sim r^3/3</span>. For all <span class="math inline">j</span>, <span class="math inline">e_j(1^2,\ldots,(r-1)^2)\le S_r^j/j!</span>. For fixed <span class="math inline">j</span> this is asymptotic to equality: choosing <span class="math inline">j</span> independently with probabilities proportional to <span class="math inline">\ell^2</span>, the probability of a repeated label is at most <span class="math inline">\binom j2\max_\ell \ell^2/S_r=O_j(1/r)</span>. The no-repeat contribution is exactly <span class="math inline">j!e_j/S_r^j</span>.</p>
+<p id="para-301">The exact integral <span class="math inline">I_{r,0}</span> satisfies</p>
+<p id="para-302"><span class="math display" data-at="0.6271" data-eq="CC23" data-page="22" id="eq-CC23">I_{r,0}\sim\sqrt{\frac3{\pi r}},
+ \qquad
+ \frac{I_{r,j}}{I_{r,0}}
+       \sim (6/r)^j(2j-1)!!\quad(j\text{ fixed}).</span></p>
+<p id="para-303">Here (<span class="math inline">-1</span>)!!<span class="math inline">=1</span> for <span class="math inline">j=0</span>, and the ratio is obtained by Gaussian scaling <span class="math inline">t=v/\sqrt r</span> in (CC7). For detail, on <span class="math inline">|t|&lt;2\pi</span>, Euler’s sine product gives <span class="math inline">0\le|\sin(t/2)/(t/2)|\le\exp(-t^2/24)</span>. In fact it follows by taking logs in the product and using <span class="math inline">\sum_{\ell\ge1}\ell^{-2}=\pi^2/6</span>. Consequently the power 2r is at most <span class="math inline">e^{-rt^2/12}</span> in that interval and tends to <span class="math inline">e^{-v^2/12}</span> after scaling. Outside it, the bound <span class="math inline">|\sin(t/2)/(t/2)|\le2/|t|</span> gives</p>
+<p id="para-304"><span class="math display" data-at="0.7616" data-eq="CC24" data-page="22" id="eq-CC24">\frac1\pi\int_{2\pi}^\infty t^{2j}(2/t)^{2r}\,dt
+ \le \frac{2^{2r}(2\pi)^{2j-2r+1}}
+           {\pi(2r-2j-1)} .</span></p>
+<p id="para-305">This is exponentially small for <span class="math inline">j\le C</span> log <span class="math inline">r</span>, even relative to the Gaussian moment <span class="math inline">\asymp r^{-j-1/2}6^j(2j-1)!!</span>, which in this range can be as small as <span class="math inline">e^{-O_C(\log^2r)}</span> but not exponentially small in <span class="math inline">r</span>. These estimates prove (CC23) by dominated convergence for fixed <span class="math inline">j</span>, and also the uniform upper bound</p>
+<p id="para-306"><span class="math display" data-at="0.8734" data-eq="CC25" data-page="22" id="eq-CC25">\frac{I_{r,j}}{I_{r,0}}\le(1+o(1))(6/r)^j(2j-1)!!,
+                       \qquad 0\le j\le C\log r .</span></p>
+<p id="para-307">For the latter use the entire Gaussian moment as an upper bound on the first interval, (CC24) for the tail, and (CC23) for the denominator. No uniform asymptotic lower bound on all growing <span class="math inline">j</span> is needed.</p>
+<p id="para-308">Since the top coefficient is <span class="math inline">c_{r,r-1}=I_{r,0}</span>, (CC8) shows</p>
+<p id="para-309"><span class="math display" data-at="0.1853" data-eq="CC26" data-page="23" id="eq-CC26">\frac{c_{r,r-1-j}}{c_{r,r-1}}
+=e_j(1^2,\ldots,(r-1)^2)
+ \frac{(2r-1-2j)!}{(2r-1)!}\,\frac{I_{r,j}}{I_{r,0}} .</span></p>
+<p id="para-310">For fixed <span class="math inline">j</span> this tends to</p>
+<p id="para-311"><span class="math display">\frac{(r^3/3)^j}{j!}(2r)^{-2j}(6/r)^j(2j-1)!!
+ =\frac{\binom{2j}{j}}{4^j}</span></p>
+<p id="para-312">in the asymptotic sense, with all <span class="math inline">r</span> powers canceling. For <span class="math inline">j\le C\log r</span> the factorial ratio is bounded by <span class="math inline">(2r)^{-2j}\exp(O_C(j^2/r+j/r))</span>, by writing the denominator as the product of the 2j successive factors <span class="math inline">2r-u</span>, <span class="math inline">1\le u\le 2j</span>. The exact bound <span class="math inline">S_r\le r^3/3</span> and (CC25) therefore give</p>
+<p id="para-313"><span class="math display" data-at="0.3742" data-eq="CC27" data-page="23" id="eq-CC27">\frac{c_{r,r-1-j}}{c_{r,r-1}}\le
+ (1+o(1))\frac{\binom{2j}j}{4^j}\le 2
+               \quad(0\le j\le C\log r,\ r\text{ large}).</span></p>
+<p id="para-314">Here the little-oh is uniform over the specified range.</p>
+<p id="para-315">Define the reversed polynomial</p>
+<p id="para-316"><span class="math display">R_r(v)=\sum_{j=0}^{r-1}\frac{c_{r,r-1-j}}{c_{r,r-1}}v^j .</span></p>
+<p id="para-317">For <span class="math inline">|v|\le R&lt;1</span>, choose log cutoff <span class="math inline">L_r=\lceil C\log r\rceil</span> so that <span class="math inline">\sqrt r\,R^{L_r}\to0</span>. The far tail is bounded by <span class="math inline">R^{L_r}/c_{r,r-1}=O(\sqrt r\,R^{L_r})</span>, using the exact coefficient sum one and (CC23). The remaining coefficients are uniformly bounded by (CC27) and converge pointwise to the central binomial coefficients divided by <span class="math inline">4^j</span>. Thus uniformly on <span class="math inline">|v|\le R</span>,</p>
+<p id="para-318"><span class="math display" data-at="0.5843" data-eq="CC28" data-page="23" id="eq-CC28">R_r(v)\to \sum_{j\ge0}\binom{2j}j(v/4)^j=(1-v)^{-1/2}.</span></p>
+<p id="para-319">This analytic limit is nonzero on every fixed disk strictly inside the unit disk. Since <span class="math inline">H_r(w-1)=c_{r,r-1}w^{2r-1}R_r(w^{-2})</span> for <span class="math inline">w\ne 0</span>, (CC23), (CC28) prove the exterior limit (CC4), including uniformity on the entire exterior region as <span class="math inline">w</span> may tend to infinity. They exclude every exterior root with <span class="math inline">|w|\ge1+\epsilon</span> for large <span class="math inline">r</span>.</p>
+<h3 data-at="0.7021" data-page="23" id="all-root-circle-and-angular-distribution">7. All-root circle and angular distribution</h3>
+<p id="para-320">Steps 5–6 establish the uniform annulus statement for the entire nonforced root set, not merely a large fraction of it. For the angular statement, apply the deterministic Erdős–Turán bound (as stated in Hughes–Nikeghbali, Theorem 2) to the degree <span class="math inline">N=2r-2</span> polynomial <span class="math inline">H_r(w-1)/w=G_r(w^2)</span>. Its nonzero constant and leading coefficients are <span class="math inline">c_{r,0}\sim 1/(2r)</span> and <span class="math inline">c_{r,r-1}\sim\sqrt{3/(\pi r)}</span>. All coefficient magnitudes sum to one. Thus their controlling logarithm is exactly</p>
+<p id="para-321"><span class="math display">\log\sum |a_j|-\tfrac12\log|a_0|-\tfrac12\log|a_N|
+   =\tfrac34\log r+O(1).</span></p>
+<p id="para-322">Theorem 2 bounds the squared normalized angular discrepancy by a universal constant times this logarithm divided by <span class="math inline">N</span>. This gives the asserted <span class="math inline">O(\sqrt{\log r/r})</span> discrepancy. Hughes–Nikeghbali’s Theorem 3 alone would also give the weaker empirical radial clustering; parts 5–6 establish the stronger all-root radial exclusion using the exact coefficients. The resulting weak root measure, in the original <span class="math inline">z</span> coordinates, is the uniform measure on the circle centered at <span class="math inline">-1</span> of radius one (the single forced root at <span class="math inline">-1</span> has disappearing weight, if included).</p>
+<p id="para-323">As always, angular/radial limiting laws do not imply a one-sided finite strip for every root; the two real endpoints of the circle lie on the conjectured boundaries, where the present all-root annulus bound alone cannot decide a sign.</p>
+<h3 data-at="0.2476" data-page="24" id="transition-at-the-real-endpoints-including-a-sharp-nonvanishing-mechanism">8. Transition at the real endpoints, including a sharp nonvanishing mechanism</h3>
+<p id="para-324">From (CC1) and (CC2),</p>
+<p id="para-325"><span class="math display">H_r(s/r)= \sum_{k=0}^{r-1}c_{r,k}(1+s/r)^{2k+1}
+          \longrightarrow \mathbb E[e^{2s\Theta}]=F(s).</span></p>
+<p id="para-326">For <span class="math inline">s</span> in any fixed compact complex set, the approximation of <span class="math inline">(1+s/r)^{2k+1}</span> by <span class="math inline">e^{2sk/r}</span> is uniform in <span class="math inline">k\le r-1</span> with error <span class="math inline">O(1/r)</span>, by the Taylor expansion of log(<span class="math inline">1+s/r</span>) near one. Weak convergence of <span class="math inline">K_r/r</span> and uniform equicontinuity of <span class="math inline">e^{2s\theta}</span> on the compact <span class="math inline">\theta</span> interval give local uniform convergence, for example by a finite-net argument. Thus this is a boundary-layer holomorphic limit with both real and imaginary directions allowed.</p>
+<p id="para-327">We prove the stated strict right-half-plane nonvanishing of <span class="math inline">F</span>. From (CC3), <span class="math inline">f(\theta)=2/(\pi|\theta'(a)|)</span>. The quantity <span class="math inline">a\csc^2a-\cot a=|\theta'(a)|</span> is strictly increasing as a increases, since its derivative is <span class="math inline">2\csc^2a(1-a\cot a)&gt;0</span>. Thus <span class="math inline">f</span> increases strictly with <span class="math inline">\theta</span> in (0,1). Its reflection <span class="math inline">g</span>(<span class="math inline">t</span>)<span class="math inline">=f</span>(<span class="math inline">1-t</span>) on (0,1) is strictly decreasing, positive and integrable; it has a finite value at <span class="math inline">t=1</span> and an integrable singularity at zero. (These also follow from the explicit density and its integral one.) Let <span class="math inline">\mu(dt)=-g'(t)dt+g(1)\delta_1(dt)</span>, a positive measure on (0,1], possibly of infinite total mass. It satisfies <span class="math inline">g(t)=\mu([t,1])</span> for a.<span class="math inline">e</span>. <span class="math inline">t</span> and <span class="math inline">\int t\,\mu(dt)=\int_0^1 g(t)dt=1</span>. The absolutely convergent representation for any <span class="math inline">s</span> with <span class="math inline">\Re s\ge0,\ s\ne0</span> is</p>
+<p id="para-328"><span class="math display" data-at="0.5901" data-eq="CC29" data-page="24" id="eq-CC29">2s e^{-2s}F(s)=\int_{(0,1]}(1-e^{-2st})\,\mu(dt).</span></p>
+<p id="para-329">Indeed reflect the original integral to get <span class="math inline">e^{-2s}F(s)=\int_0^1 g(t)e^{-2st}dt</span>, insert the tail representation and integrate on [0,<span class="math inline">u</span>], justified by the integrability of <span class="math inline">u\mu(du)</span>. Equivalently the integrand of (CC29) is bounded in absolute value by <span class="math inline">2|s|t</span> when <span class="math inline">\Re s\ge0</span>.</p>
+<p id="para-330">If <span class="math inline">\Re s&gt;0</span>, its real part is strictly positive for all <span class="math inline">t&gt;0</span>; if <span class="math inline">\Re s=0</span> and <span class="math inline">s\ne 0</span>, its real part is <span class="math inline">1-\cos(2\Im(s)t)</span>, nonnegative and positive on an open subset of (0,1). The measure has a strictly positive continuous density on that interval from the monotonic derivative above, so the integral is strictly positive in this case too. Therefore <span class="math inline">F(s)\ne0</span> throughout the closed right half-plane (including <span class="math inline">F</span>(0)<span class="math inline">=1</span>). This is a sector-sign argument, not a real-rootedness claim for the limiting entire function.</p>
+<p id="para-331">On each compact right-half-plane half-disk <span class="math inline">|s|\le M,\ \Re s\ge0</span>, the continuous nonzero <span class="math inline">F</span> has a strictly positive minimum modulus. Local uniform convergence implies no roots of <span class="math inline">H_r(s/r)</span> there for all large <span class="math inline">r</span>. This proves the endpoint exclusion asserted in part 1, and the second endpoint follows by exact oddness (CC1). Conversely, any zero of <span class="math inline">F</span> in its left half-plane, with multiplicity, produces nearby scaled zeros by Rouché on a small surrounding disk. The point is not to substitute the limit for a finite polynomial at unbounded <span class="math inline">s</span>.</p>
+<p id="para-332">The law also gives exact limits for fixed Taylor derivatives of <span class="math inline">H_r</span> at <span class="math inline">z=0</span>, by holomorphic convergence or direct coefficient moments. For example</p>
+<p id="para-333"><span class="math display">\frac{[z]H_r(z)}r\to2\mathbb E\Theta=2\log2,
+\qquad
+ \frac{[z^2]H_r(z)}{r^2}
+    \to 2\mathbb E\Theta^2 =4\log2-\pi^2/6.</span></p>
+<p id="para-334">Indeed integration by parts with <span class="math inline">(\log\sin a)'=\cot a</span> gives <span class="math inline">\int_0^{\pi/2} a\cot a\,da=(\pi/2)\log2</span>; a second integration using <span class="math inline">\cot^2 a=\csc^2a-1</span> gives <span class="math inline">\int_0^{\pi/2} a^2\cot^2a\,da=\pi\log2-\pi^3/24</span>. Multiplying by <span class="math inline">2/\pi</span> gives the displayed moments. These consequences refer to the exact Ehrhart polynomial of the central family.</p>
+<p id="para-335">Finally, from the all-root annulus, if a sequence of roots has <span class="math inline">\Re z\ge0</span>, then <span class="math inline">\Re w\ge1</span> and <span class="math inline">|w|\to1</span>, forcing <span class="math inline">w\to1</span>. The just-proved compact endpoint exclusion then forces <span class="math inline">r|w-1|\to\infty</span>. The analogous statement at the left endpoint follows by symmetry. This precisely isolates the still-missing intermediate-scale mechanism without conflating weak empirical asymptotics with an exact finite bound.</p>
+<h2 data-at="0.3232" data-num="5" data-page="25" id="sec-5">The tangent points. Uniform estimates and the strict strip</h2>
+<h3 data-at="0.3548" data-page="25" id="exact-input-from-the-central-coefficient-identity">1. Exact input from the central coefficient identity</h3>
+<p id="para-336">Write as in the preceding section</p>
+<p id="para-337"><span class="math display" data-at="0.4194" data-eq="CM2" data-page="25" id="eq-CM2">H_r(w-1)=w\sum_{k=0}^{r-1}c_{r,k}w^{2k},
+\qquad c_{r,k}&gt;0,\qquad\sum_k c_{r,k}=1.</span></p>
+<p id="para-338">For <span class="math inline">j=r-1-k</span>,</p>
+<p id="para-339"><span class="math display" data-at="0.5032" data-eq="CM3" data-page="25" id="eq-CM3">c_{r,k}= e_j(1^2,\ldots,(r-1)^2)\,
+ \frac{(2k+1)!}{(2r-1)!}\,
+ \frac{2^{2j+1}}\pi J_{r,k},
+\quad J_{r,k}=\int_0^\infty|\sin b|^{2r} b^{-2k-2}db .</span></p>
+<p id="para-340">This identity follows by the normalized Katzman expansion at <span class="math inline">w=z+1</span> and positive Fourier derivative of the centered uniform sum density; it was proved in CC part 2. We require also the following CC conclusions, derived from (CM3):</p>
+<p id="para-341"><span class="math inline">\bullet</span> <span class="math inline">c_{r,r-1}\sim \sqrt{3/(\pi r)}</span>.</p>
+<p id="para-342"><span class="math inline">\bullet</span> For every fixed <span class="math inline">K</span>, <span class="math inline">c_{r,k}=O_K(1/r)</span> for <span class="math inline">0\le k\le K</span>, and <span class="math inline">c_{r,r-1-j}/c_{r,r-1}=O_K(1)</span> for <span class="math inline">0\le j\le K</span>. These are the fixed endpoint limits and may be used without bounds on a growing index.</p>
+<p id="para-343"><span class="math inline">\bullet</span> All zeros except <span class="math inline">w=0</span> approach <span class="math inline">|w|=1</span> uniformly in radial distance.</p>
+<p id="para-344"><span class="math inline">\bullet</span> For any fixed <span class="math inline">M</span>, <span class="math inline">H_r(s/r)\ne0</span> when <span class="math inline">\Re s\ge0,\ |s|\le M</span> for all sufficiently large <span class="math inline">r</span>. This follows from the locally uniform limit <span class="math inline">F(s)=(2/\pi)\int_0^{\pi/2}e^{2s a\cot a}da</span>, proved zero-free in the closed right half-plane in CC part 8.</p>
+<p id="para-345"><span class="math inline">\bullet</span> Exact oddness <span class="math inline">H_r(-2-z)=-H_r(z)</span>.</p>
+<p id="para-346">We make no stronger root-positivity input than these proved statements. In particular the CC empirical angular equidistribution is not used for the finite-strip conclusion.</p>
+<p id="para-347">For <span class="math inline">0&lt;\theta&lt;1</span>, write <span class="math inline">a=a(\theta)\in(0,\pi/2)</span> for the unique solution <span class="math inline">\theta=a\cot a</span>, and define the same density as in the preceding section:</p>
+<p id="para-348"><span class="math display">f(\theta)=\frac{2\sin^2 a}{\pi(a-\sin a\cos a)}.</span></p>
+<p id="para-349">Its endpoint value at <span class="math inline">\theta =0</span> is <span class="math inline">f(0)=4/\pi^2</span>. Our new uniform estimate is</p>
+<p id="para-350"><span class="math display" data-at="0.138" data-eq="CM4" data-page="26" id="eq-CM4">\boxed{
+ c_{r,k}=\frac{f(k/r)}r
+       \left(1+O\!\left(\frac1k+\frac1{j+1}\right)\right),
+ \qquad j=r-1-k,\quad k,j\ge K ,
+ }</span></p>
+<p id="para-351">where <span class="math inline">K</span> and the implied constant are absolute and independent of <span class="math inline">r</span>,<span class="math inline">k</span>,<span class="math inline">j</span>. Taking <span class="math inline">K</span> sufficiently large is harmless; the fixed endpoints outside (CM4) are covered by the separate exact CC estimates. Unlike the earlier compact-interior asymptotic, (CM4) provides both a uniform range and a summable absolute error when converted to the reversed coefficient profile.</p>
+<h3 data-at="0.2752" data-page="26" id="preparatory-uniform-comparisons-and-trapezoid-estimates">2. Preparatory uniform comparisons and trapezoid estimates</h3>
+<p id="para-352">Let <span class="math inline">\theta=k/r</span>, <span class="math inline">a=a(\theta)</span>, <span class="math inline">x=\tan a=a/\theta</span>. Put</p>
+<p id="para-353"><span class="math display">V=\frac{\theta-\cos^2 a}{2},\qquad
+D=\frac{a-\sin a\cos a}{a\sin^2 a}.</span></p>
+<p id="para-354">The following estimates hold with absolute constants throughout <span class="math inline">a\in(0,\pi/2)</span>:</p>
+<p id="para-355"><span class="math display" data-at="0.3967" data-eq="CM5" data-page="26" id="eq-CM5">a^2\asymp1-\theta,\qquad
+ V\asymp\min(\theta,1-\theta),\qquad
+ D\asymp1,\qquad x\le\frac{\pi}{2\theta}.</span></p>
+<p id="para-356">For the first three comparisons, the relevant ratios are positive and continuous on the open interval with strictly positive finite endpoint limits. At <span class="math inline">a\to 0</span>, use <span class="math inline">a\cot a=1-a^2/3+O(a^4)</span>, <span class="math inline">\cos^2a=1-a^2+O(a^4)</span> and <span class="math inline">a-\sin a\cos a=(2/3)a^3+O(a^5)</span>, giving <span class="math inline">V\sim a^2/3</span>, <span class="math inline">D\to2/3</span>. At <span class="math inline">a\to \pi /2</span> we have <span class="math inline">\theta \sim</span>(<span class="math inline">\pi /2</span>)(<span class="math inline">\pi /2-a</span>), <span class="math inline">\cos^2 a=o(\theta)</span>, <span class="math inline">D\to1</span>, giving <span class="math inline">V\sim \theta /2</span>. These expansions and compactness give (CM5); no degree comparability assumption is made. In particular <span class="math inline">r a^2\asymp j+1</span>, since <span class="math inline">r(1-\theta)=j+1</span>.</p>
+<p id="para-357">For a twice continuously differentiable <span class="math inline">g</span> on [0,1], the trapezoid integration estimate on intervals of length <span class="math inline">1/r</span> gives</p>
+<p id="para-358"><span class="math display" data-at="0.5757" data-eq="CM6" data-page="26" id="eq-CM6">\left|\sum_{\ell=1}^{r-1}g(\ell/r)-r\int_0^1g(v)dv
+       +\frac{g(0)+g(1)}2\right|
+\le \frac C r\int_0^1 |g''(v)|dv .</span></p>
+<p id="para-359">One derivation is integration by parts twice on each mesh cell with the quadratic kernel that vanishes at both endpoints; its maximum absolute value is at most a constant times <span class="math inline">r^{-2}</span>. Summing the cell errors and multiplying by <span class="math inline">r</span> proves the stated bound. For a bounded-variation function <span class="math inline">g</span> the simpler Riemann-sum bound with error <span class="math inline">O(\|g\|_\infty+\operatorname{TV}(g))</span> follows by comparing cell values to integrals. These versions will be used when <span class="math inline">x</span> grows or degenerates, rather than a compact-parameter derivative bound.</p>
+<h3 data-at="0.7242" data-page="26" id="uniform-elementary-symmetric-saddle-with-relative-precision">3. Uniform elementary symmetric saddle with relative precision</h3>
+<p id="para-360">The exact Bernoulli tilting identity is</p>
+<p id="para-361"><span class="math display" data-at="0.7887" data-eq="CM7" data-page="26" id="eq-CM7">e_j(1^2,\ldots,(r-1)^2)
+=r^{2j}x^{-2j}
+ \prod_{\ell=1}^{r-1}\big(1+x^2\ell^2/r^2\big)\,
+ \mathbb P\left(\sum_{\ell=1}^{r-1} B_\ell=j\right),</span></p>
+<p id="para-362">where <span class="math inline">B_\ell</span> are independent Bernoulli variables with probability <span class="math inline">p_\ell=x^2(\ell/r)^2/(1+x^2(\ell/r)^2)</span>. The same tilt as the compact-interior proof is used; the difference now is fully uniform control.</p>
+<p id="para-363">For <span class="math inline">g(v)=\log(1+x^2v^2)</span> one has</p>
+<p id="para-364"><span class="math display">g''(v)=2x^2(1-x^2 v^2)/(1+x^2 v^2)^2,\qquad
+ \int_0^1|g''(v)|\,dv\le Cx .</span></p>
+<p id="para-365">The last inequality follows on substituting <span class="math inline">u=xv</span> and integrating the absolutely integrable rational function on [0,<span class="math inline">\infty</span>). Using (CM6), the exact integral <span class="math inline">\int_0^1g(v)dv=\log(1+x^2)-2+2\theta</span>, and <span class="math inline">x/r\le \pi/(2k)</span>, we get</p>
+<p id="para-366"><span class="math display" data-at="0.221" data-eq="CM8" data-page="27" id="eq-CM8">\prod_{\ell=1}^{r-1}(1+x^2\ell^2/r^2)
+ =\cos a\,
+   \exp\{r[\log(1+x^2)-2+2\theta]\}\,(1+O(1/k)).</span></p>
+<p id="para-367">The endpoint factor cos a is kept exactly, even if a approaches <span class="math inline">\pi /2</span>. Exponentiating the error is valid with the displayed relative error for <span class="math inline">k\ge K</span>.</p>
+<p id="para-368">The mean and variance of the Bernoulli sum are <span class="math inline">M=r(1-\theta)+O(1)</span> and <span class="math inline">W=rV+O(1)</span>. Indeed <span class="math inline">p(v)=x^2v^2/(1+x^2v^2)</span> is monotone with bounded total variation, while <span class="math inline">p(v)(1-p(v))</span> is unimodal with bounded variation. Their integrals are <span class="math inline">1-\theta</span> and <span class="math inline">V</span>, respectively, as calculated in CC. Thus the bounded-variation Riemann-sum estimate proves both approximations uniformly in <span class="math inline">x</span>, including growing <span class="math inline">x</span>. Since <span class="math inline">j=r(1-\theta)-1</span>, <span class="math inline">|j-M|\le C</span>; by (CM5), <span class="math inline">rV\asymp\min(k,j+1)</span>. For <span class="math inline">k,j\ge K</span> sufficiently large, <span class="math inline">W\asymp rV</span> and <span class="math inline">W\ge cK</span>.</p>
+<p id="para-369">We justify the slightly stronger local central limit estimate than in CC:</p>
+<p id="para-370"><span class="math display" data-at="0.4322" data-eq="CM9" data-page="27" id="eq-CM9">\mathbb P(\sum B_\ell=j)
+  =(2\pi W)^{-1/2}(1+O(1/W)).</span></p>
+<p id="para-371">It is uniform over all such Bernoulli arrays with the target at bounded distance from the mean. For a single Bernoulli variable with success probability <span class="math inline">p</span>, take the logarithm of the centered characteristic factor <span class="math inline">L_p(u)=\log(1-p+p e^{iu})-ipu</span> on the branch near zero. For real <span class="math inline">|u|\le1/4</span>, the denominator <span class="math inline">1-p+p e^{iu}</span> has real part at least <span class="math inline">\cos(1/4)&gt;0</span>. Direct differentiation gives second derivative <span class="math inline">-p(1-p)e^{iu}/(1-p+p e^{iu})^2</span>, and the third and fourth derivatives are bounded in modulus by universal constants times <span class="math inline">p(1-p)</span>, because the additional factors are bounded rational functions with that same denominator. Consequently</p>
+<p id="para-372"><span class="math display">L_p(u)=-p(1-p)u^2/2-i p(1-p)(1-2p)u^3/6+O(p(1-p)|u|^4).</span></p>
+<p id="para-373">The sum over <span class="math inline">\ell</span> has quadratic coefficient <span class="math inline">-W/2</span>, cubic coefficient <span class="math inline">-i\kappa_3/6</span> with <span class="math inline">|\kappa_3|\le W</span>, and remainder bounded by <span class="math inline">CW|u|^4</span>.</p>
+<p id="para-374">Use Fourier inversion on <span class="math inline">[-\pi,\pi]</span> and change variables <span class="math inline">u=v/\sqrt W</span>. The extra phase from the bounded mean-target difference is linear and purely imaginary. On <span class="math inline">|v|\le W^{1/12}</span>, the integrand after removing the centered Gaussian <span class="math inline">e^{-v^2/2}</span> is</p>
+<p id="para-375"><span class="math display">1+iP(v)+ O\!\left(\frac{v^2+v^4+v^6}{W}\right),</span></p>
+<p id="para-376">where <span class="math inline">P</span>(<span class="math inline">v</span>) is real odd with <span class="math inline">|P(v)|\le C(|v|+|v|^3)/\sqrt W</span>. This follows by exponentiating the cubic and linear imaginary terms and the fourth-order remainder; on the chosen cutoff their magnitudes are uniformly small. The odd correction integrates to zero on the symmetric interval. For the tails, the exact modulus of a Bernoulli factor is <span class="math inline">\sqrt{1-4p(1-p)\sin^2(u/2)}</span>, so the product modulus is bounded by <span class="math inline">\exp[-2W\sin^2(u/2)]\le\exp[-2v^2/\pi^2]</span>. The integrated tails beyond <span class="math inline">W^{1/12}</span> are <span class="math inline">O(1/W)</span> uniformly after rescaling (increase the absolute constant for bounded <span class="math inline">W</span>). Thus the normalized inversion integral differs from its Gaussian value by <span class="math inline">O(1/W)</span>. This proves (CM9), including the odd-order cancellation needed for a relative <span class="math inline">1/W</span> rather than <span class="math inline">1/\sqrt W</span> error.</p>
+<p id="para-377">Replacing <span class="math inline">W</span> by rV using their <span class="math inline">O(1)</span> difference and (CM5), and combining (CM7)–(CM9), proves</p>
+<p id="para-378"><span class="math display" data-at="0.1626" data-eq="CM10" data-page="28" id="eq-CM10">e_j=
+ r^{2j}x^{-2j}\,
+ \frac{\cos a}{\sqrt{2\pi rV}}\,
+ \exp\{r[\log(1+x^2)-2+2\theta]\}
+ \left(1+O(1/k+1/(j+1))\right).</span></p>
+<h3 data-at="0.203" data-page="28" id="uniform-fourier-saddle-at-both-degenerating-ends">4. Uniform Fourier saddle at both degenerating ends</h3>
+<p id="para-379">We prove the corresponding relative estimate</p>
+<p id="para-380"><span class="math display" data-at="0.2768" data-eq="CM11" data-page="28" id="eq-CM11">J_{r,k}=
+ a^{-2}\exp\{2r(\log\sin a-\theta\log a)\}
+ \sqrt{\frac{\pi}{rD}}\,
+ \left(1+O(1/k+1/(j+1))\right)</span></p>
+<p id="para-381">throughout <span class="math inline">k,j\ge K</span>. There are two issues that are absent from a proof restricted to compact <span class="math inline">\theta</span>: the saddle near <span class="math inline">a=0</span> when <span class="math inline">j/r\to 0</span>, and the possibility of higher sine lobes of nearly equal exponential height when <span class="math inline">k/r\to 0</span>. Both are addressed explicitly.</p>
+<h4 data-at="0.3768" data-page="28" id="higher-lobes">4.1 Higher lobes</h4>
+<p id="para-382">Write <span class="math inline">m=2k+2</span>. For each positive integer <span class="math inline">\ell</span>, the integral on the lobe <span class="math inline">[\ell\pi,(\ell+1)\pi]</span> is bounded by <span class="math inline">(\ell+1)^{-m}</span> times the integral on the first lobe. Indeed with <span class="math inline">b=</span><span class="math inline">\ell\pi+u,\ 0&lt;u&lt;\pi</span>, the sine power is the same and <span class="math inline">(\ell\pi+u)^{-m}\le(\ell+1)^{-m}u^{-m}</span>. Thus the total higher-lobe relative contribution is at most</p>
+<p id="para-383"><span class="math display" data-at="0.4871" data-eq="CM12" data-page="28" id="eq-CM12">\sum_{\ell=1}^\infty(\ell+1)^{-m}
+ \le 2^{-m}\left(1+\frac2{m-1}\right)=O(4^{-k}).</span></p>
+<p id="para-384">This is a uniform relative estimate, with no missing factor <span class="math inline">\sqrt r</span>, even when <span class="math inline">k</span> grows arbitrarily slowly. It is <span class="math inline">O(1/k)</span> once <span class="math inline">k\ge K</span>; we need not use it for fixed <span class="math inline">k</span> near zero.</p>
+<h4 data-at="0.5726" data-page="28" id="strong-first-lobe-concavity-and-the-neighborhood-at-zero">4.2 Strong first-lobe concavity and the neighborhood at zero</h4>
+<p id="para-385">On <span class="math inline">b</span><span class="math inline">\in</span>(0,<span class="math inline">\pi</span>) put</p>
+<p id="para-386"><span class="math display">g_\theta(b)=\log(\sin b)-\theta\log b
+            =(1-\theta)\log b+h(b),\qquad
+ h(b)=\log(\sin b/b).</span></p>
+<p id="para-387">The unique maximizer is <span class="math inline">b=a</span> with <span class="math inline">g_\theta'(a)=0</span>, and <span class="math inline">g_\theta''(a)=-D</span>. Euler’s sine product and the convergent logarithmic power series on compact subintervals of <span class="math inline">(-\pi,\pi)</span> give <span class="math inline">h(b)=-\sum_{m\ge1}(\sum_{\ell\ge1}(\ell\pi)^{-2m})b^{2m}/m</span>. All coefficients are nonpositive, with coefficient <span class="math inline">-1/6</span> at <span class="math inline">b^2</span>. Hence <span class="math inline">h''(b)\le-1/3</span> for <span class="math inline">0&lt;b&lt;\pi</span>, and</p>
+<p id="para-388"><span class="math display" data-at="0.7335" data-eq="CM13" data-page="28" id="eq-CM13">g_\theta''(b)\le-1/3,\qquad
+ g_\theta(b)\le g_\theta(a)-(b-a)^2/6 .</span></p>
+<p id="para-389">This bound is global on the first lobe, even for the small-saddle regime.</p>
+<p id="para-390">The amplitude factor <span class="math inline">b^{-2}</span> requires separate treatment arbitrarily near <span class="math inline">b=0</span>. Smoothness of <span class="math inline">h</span> on <span class="math inline">[0,\pi/4]</span> with <span class="math inline">h</span>’(0)<span class="math inline">=0</span> gives <span class="math inline">|h'(b)|\le Cb</span>. By (CM5), <span class="math inline">1-\theta\ge c a^2</span>. Choose a fixed small <span class="math inline">\eta\in(0,1/2)</span> such that for all <span class="math inline">0&lt;b\le \eta a</span> one has <span class="math inline">b\le \pi /4</span> and <span class="math inline">Cb^2\le(1-\theta)/2</span>. Then</p>
+<p id="para-391"><span class="math display">g_\theta'(b)=(1-\theta)/b+h'(b)\ge(1-\theta)/(2b).</span></p>
+<p id="para-392">Integrating from <span class="math inline">b</span> to <span class="math inline">\eta a</span>, and setting <span class="math inline">T=r(1-\theta)=j+1</span>, gives</p>
+<p id="para-393"><span class="math display" data-at="0.138" data-eq="CM14" data-page="29" id="eq-CM14">\begin{aligned}
+\int_0^{\eta a}b^{-2}e^{2r g_\theta(b)}db
+ &amp;\le e^{2r g_\theta(\eta a)}
+       \int_0^{\eta a}b^{-2}(b/(\eta a))^T db\\
+ &amp;=\frac{e^{2r g_\theta(\eta a)}}{\eta a(T-1)} .
+\end{aligned}</span></p>
+<p id="para-394">This is finite since <span class="math inline">j\ge K</span>. In the scale of the desired Gaussian integral <span class="math inline">a^{-2}e^{2r g_\theta(a)}r^{-1/2}</span>, its relative size is bounded by <span class="math inline">C (a\sqrt r)/(T-1)\,\exp(-c r a^2)</span>, from (CM13). As <span class="math inline">ra^2\asymp T</span>, this is <span class="math inline">O(1/T)</span> (indeed exponentially small for large <span class="math inline">T</span>). This explicitly handles the singular amplitude, rather than applying an invalid global bounded-amplitude Laplace theorem.</p>
+<h4 data-at="0.2703" data-page="29" id="uniform-quantitative-local-laplace-approximation">4.3 Uniform quantitative local Laplace approximation</h4>
+<p id="para-395">Let <span class="math inline">L=ra^2\asymp T=j+1</span>. In the neighborhood <span class="math inline">|b-a|\le a/4</span>, the function <span class="math inline">h</span> is smooth with derivatives through order four bounded absolutely: <span class="math inline">b\le5\pi/8&lt;\pi</span>, and <span class="math inline">h</span> extends analytically at zero. From <span class="math inline">1-\theta\asymp a^2</span>, it follows that</p>
+<p id="para-396"><span class="math display">|g_\theta'''(b)|\le C/a,\qquad
+ |g_\theta^{(4)}(b)|\le C/a^2</span></p>
+<p id="para-397">there. Set <span class="math inline">b=a+u/\sqrt r</span>. On the symmetric interval <span class="math inline">|u|\le L^{1/12}</span> (contained in the given neighborhood for all sufficiently large <span class="math inline">L</span>), Taylor’s formula gives</p>
+<p id="para-398"><span class="math display" data-at="0.4482" data-eq="CM15" data-page="29" id="eq-CM15">2r(g_\theta(b)-g_\theta(a))
+ =-D u^2+\frac{g_\theta'''(a) u^3}{3\sqrt r}
+       +O(u^4/L),\qquad
+\frac{a^2}{b^2}=1-\frac{2u}{a\sqrt r}+O(u^2/L).</span></p>
+<p id="para-399">The cubic and linear corrections are odd and of size <span class="math inline">O((|u|+|u|^3)/\sqrt L)</span>. Exponentiating and multiplying (CM15) therefore gives the Gaussian <span class="math inline">e^{-D u^2}</span> times <span class="math inline">1+</span> an odd linear-plus-cubic term <span class="math inline">+O((u^2+u^4+u^6)/L)</span>. The odd term integrates to zero on the symmetric interval; the remaining error contributes <span class="math inline">O(1/L)</span> relative to the Gaussian integral because <span class="math inline">D</span> is bounded away from zero and infinity. The expansion is valid uniformly on the cutoff, where the nonquadratic terms have magnitude tending to zero.</p>
+<p id="para-400">On the rest of the first lobe with <span class="math inline">b\ge\eta a</span> and <span class="math inline">|u|&gt;L^{1/12}</span>, use the global bound (CM13) and <span class="math inline">a^2/b^2\le\eta^{-2}</span>. The scaled integral of this portion is <span class="math inline">O(\int_{|u|&gt;L^{1/12}} e^{-u^2/3}du)=O(1/L)</span>, again relative to the Gaussian scale. The portion <span class="math inline">b&lt;\eta a</span> was already bounded in (CM14). We have proved that the first lobe equals</p>
+<p id="para-401"><span class="math display">a^{-2}e^{2r g_\theta(a)}
+       \sqrt{\frac{\pi}{rD}}\,(1+O(1/(j+1))).</span></p>
+<p id="para-402">The higher-lobe estimate (CM12) now proves (CM11). This establishes explicitly the two-scale uniformity rather than claiming it from the earlier compact-interior saddle.</p>
+<h3 data-at="0.7459" data-page="29" id="exact-leading-cancellation-with-a-globally-summable-error">5. Exact leading cancellation with a globally summable error</h3>
+<p id="para-403">Stirling’s formula gives uniformly for <span class="math inline">k\ge K</span></p>
+<p id="para-404"><span class="math display">\frac{(2k+1)!}{(2r-1)!}
+ =(2r)^{2r(\theta-1)+2}
+  \theta^{2r\theta+3/2}e^{2r(1-\theta)}(1+O(1/k)).</span></p>
+<p id="para-405">The shifts in the factorials are included exactly in the leading prefactor; the remainder follows from the usual <span class="math inline">O(1/k)</span> and <span class="math inline">O(1/r)</span> Stirling bounds (or expanding the shifted Gamma forms at 2k and 2r). Combine with (CM3), (CM10) and (CM11). All exponential factors cancel identically, exactly as in the preceding section: <span class="math inline">x=\tan a</span>, <span class="math inline">\theta/a=\cot a</span> and <span class="math inline">j=r(1-\theta)-1</span>. The prefactor is</p>
+<p id="para-406"><span class="math display">c_{r,k}=\frac1r\,
+ \frac{2\theta^{3/2}x^2\cos a\,a^{-2}}{\pi\sqrt{2VD}}\,
+ \left(1+O(1/k+1/(j+1))\right).</span></p>
+<p id="para-407">Using <span class="math inline">2V=a\sin a\cos a\,D</span>, the rational trigonometric expression simplifies exactly to <span class="math inline">2/(\pi aD)=f(\theta)</span>. This proves (CM4). All estimates here are numerical-constant bounds valid uniformly whenever the two indices <span class="math inline">k</span>,<span class="math inline">j</span> exceed the same fixed absolute cutoff.</p>
+<p id="para-408">Write <span class="math inline">c_{\mathrm{top}}=c_{r,r-1}</span>, and define the reversed polynomial and its profile by</p>
+<p id="para-409"><span class="math display" data-at="0.2729" data-eq="CM16" data-page="30" id="eq-CM16">R_r(v)=\sum_{j=0}^{r-1}d_{r,j}v^j,\quad
+ d_{r,j}=\frac{c_{r,r-1-j}}{c_{\mathrm{top}}},\qquad
+ \widehat d_{r,j}=\frac{f(1-(j+1)/r)}{r c_{\mathrm{top}}}.</span></p>
+<p id="para-410">We use the <strong>exact same</strong> normalization <span class="math inline">c_{\mathrm{top}}</span> in the profile, not an asymptotically substituted denominator in a sum with a growing number of terms.</p>
+<p id="para-411">The explicit density <span class="math inline">f</span> is increasing in <span class="math inline">\theta</span>: <span class="math inline">f(\theta)=2/(\pi|\theta'(a)|)</span> and the derivative of <span class="math inline">|\theta'(a)|=a\csc^2a-\cot a</span> is <span class="math inline">2\csc^2a(1-a\cot a)&gt;0</span>; a decreases with <span class="math inline">\theta</span>. Thus <span class="math inline">\widehat d_{r,j}</span> is positive nonincreasing in <span class="math inline">j</span>. From the expansion at <span class="math inline">a=0</span> in part 2,</p>
+<p id="para-412"><span class="math display" data-at="0.4102" data-eq="CM17" data-page="30" id="eq-CM17">f(1-u)\sim\frac{\sqrt3}{\pi\sqrt u}\quad(u\downarrow0),\qquad
+ f(1-u)\le C/\sqrt u\quad(0&lt;u\le1).</span></p>
+<p id="para-413">At <span class="math inline">u=1</span> use <span class="math inline">f</span>(0)<span class="math inline">&gt;0</span> and bounded continuity there. Consequently, since <span class="math inline">c_{\mathrm{top}}\asymp r^{-1/2}</span>, <span class="math inline">\widehat d_{r,j}\le C/\sqrt{j+1}</span> for all <span class="math inline">j</span>.</p>
+<p id="para-414">For <span class="math inline">k</span>,<span class="math inline">j\ge K</span> the relative estimate (CM4) now yields</p>
+<p id="para-415"><span class="math display">|d_{r,j}-\widehat d_{r,j}|
+  \le \frac C{\sqrt{j+1}}\left(\frac1k+\frac1{j+1}\right),
+ \quad k=r-1-j .</span></p>
+<p id="para-416">The sum of the second terms is bounded by a convergent series. For the first terms, split the indices at <span class="math inline">j=r/2</span>: those below it have <span class="math inline">k\ge cr</span> and contribute <span class="math inline">O(r^{-1/2})</span>; those above it have <span class="math inline">(j+1)^{-1/2}\le C r^{-1/2}</span> and contribute <span class="math inline">O(\log r/\sqrt r)</span> by summing <span class="math inline">1/k</span>. For the omitted fixed-endpoint indices, the CC bounds give <span class="math inline">d_{r,j}=O_K(1)</span> uniformly when <span class="math inline">j&lt;K</span> and <span class="math inline">d_{r,j}=O_K(r^{-1/2})</span> uniformly when <span class="math inline">k&lt;K</span>. The same bounds hold for the profile by (CM17). Since <span class="math inline">K</span> is fixed, they contribute a bounded amount too. We conclude the desired strong comparison</p>
+<p id="para-417"><span class="math display" data-at="0.6812" data-eq="CM18" data-page="30" id="eq-CM18">\boxed{
+ \sum_{j=0}^{r-1}|d_{r,j}-\widehat d_{r,j}|\le C
+ }</span></p>
+<p id="para-418">for all sufficiently large <span class="math inline">r</span>. In particular <span class="math inline">R_r(v)-\sum_j\widehat d_{r,j}v^j=O(1)</span> <strong>uniformly on the entire closed unit disk</strong>. This is the main reason a relative pointwise expansion was needed at both degenerating endpoints: an uncontrolled qualitative little-oh in (CM4) would not yield (CM18), and would not control the potentially oscillatory intermediate-scale transition.</p>
+<h3 data-at="0.8065" data-page="30" id="intermediate-scale-exterior-limit-by-abel-summation">6. Intermediate-scale exterior limit by Abel summation</h3>
+<p id="para-419">We now show that for <strong>any</strong> sequence of complex <span class="math inline">v</span> with</p>
+<p id="para-420"><span class="math display">|v|&lt;1,\qquad v\to1,\qquad r|1-v|\to\infty ,</span></p>
+<p id="para-421">one has the sharper moving-point limit</p>
+<p id="para-422"><span class="math display" data-at="0.1351" data-eq="CM19" data-page="31" id="eq-CM19">\boxed{ R_r(v)\,(1-v)^{1/2}\longrightarrow 1 . }</span></p>
+<p id="para-423">Here the analytic branch of the square root is the one positive on real <span class="math inline">v&lt;1</span>. This includes sequences arbitrarily close to the unit circle; no relation between radial deficit and angular displacement is imposed. It is stronger than the fixed interior disk convergence of the reversed polynomial proved in CC.</p>
+<p id="para-424">Put <span class="math inline">\delta=1-v</span> and <span class="math inline">b_j=\binom{2j}j/4^j</span>, the positive nonincreasing coefficients of <span class="math inline">(1-v)^{-1/2}</span>. For fixed <span class="math inline">M&gt;0</span> let <span class="math inline">L=\lfloor M/|\delta|\rfloor</span>. Along the prescribed sequences, <span class="math inline">L\to\infty</span> and <span class="math inline">L/r\to0</span>, so <span class="math inline">L&lt;r-1</span> eventually. Using (CM17) and the asymptotic <span class="math inline">c_{\mathrm{top}}\sim\sqrt{3/(\pi r)}</span>, uniformly for <span class="math inline">j\le L</span> we have</p>
+<p id="para-425"><span class="math display">\widehat d_{r,j}=(1+o(1))(\pi(j+1))^{-1/2}.</span></p>
+<p id="para-426">The error little-oh is uniform because <span class="math inline">(j+1)/r\le(L+1)/r\to0</span>. The difference between <span class="math inline">b_j</span> and <span class="math inline">(\pi(j+1))^{-1/2}</span> is absolutely summable over <span class="math inline">j\ge 0</span>, from Stirling’s <span class="math inline">O(j^{-3/2})</span> difference for large <span class="math inline">j</span>. Thus the total absolute error on <span class="math inline">j\le L</span>, after multiplication by <span class="math inline">|\delta|^{1/2}</span>, tends to zero for each fixed <span class="math inline">M</span>: the uniform little-oh contributes <span class="math inline">o(1)\sqrt{L}|\delta|^{1/2}=o(1)</span>, and the summable difference contributes <span class="math inline">O(|\delta|^{1/2})</span>.</p>
+<p id="para-427">For the tails we use monotonicity of *the profile* and of <span class="math inline">b_j</span>, not an unproved monotonicity of the coefficients. For a nonnegative nonincreasing finite sequence <span class="math inline">a_j</span>, the exact summation-by-parts identity gives</p>
+<p id="para-428"><span class="math display">\left|\sum_{j&gt;L} a_j v^j\right|
+ \le \frac{2a_{L+1}}{|1-v|}
+ \qquad(|v|\le1,\ v\ne1),</span></p>
+<p id="para-429">where the sum stops at its last index. Indeed multiply the sum by <span class="math inline">1-v</span> and combine the initial term, successive differences, and final term; their absolute coefficient sum is exactly <span class="math inline">2a_{L+1}</span>. The same inequality holds for the infinite sequence <span class="math inline">b_j</span> when <span class="math inline">|v|&lt;1</span> by taking limits, since its terms tend to zero. For both sequences <span class="math inline">a_{L+1}\le C/\sqrt{L+2}</span>. Hence each tail contributes at most <span class="math inline">C/\sqrt M</span> after multiplication by <span class="math inline">|\delta|^{1/2}</span>.</p>
+<p id="para-430">The global absolute error (CM18) between the and profile reversed polynomials contributes <span class="math inline">O(1)|\delta|^{1/2}=o(1)</span>. Comparing the profile to the entire binomial series, the limit superior of</p>
+<p id="para-431"><span class="math display">|\delta|^{1/2}\big|R_r(v)-(1-v)^{-1/2}\big|</span></p>
+<p id="para-432">is therefore at most <span class="math inline">C/\sqrt M</span> for every fixed <span class="math inline">M</span>. Let <span class="math inline">M\to \infty</span>. Since the modulus of the analytic square root of <span class="math inline">1-v</span> is precisely <span class="math inline">|\delta|^{1/2}</span>, this proves the complex limit (CM19). No sign assumptions on the oscillatory factors <span class="math inline">v^j</span> were used, and the order of limits (first <span class="math inline">r</span> along a sequence with <span class="math inline">M</span> fixed, then <span class="math inline">M</span> growing) is explicit.</p>
+<h3 data-at="0.7718" data-page="31" id="closure-of-the-eventual-central-strip">7. Closure of the eventual central strip</h3>
+<p id="para-433">Suppose infinitely many integers <span class="math inline">r</span> admit some root <span class="math inline">z</span> with <span class="math inline">\Re z\ge0</span>. Select one along an unbounded sequence. Set <span class="math inline">w=z+1</span>. Then <span class="math inline">\Re w\ge1</span>, so <span class="math inline">|w|\ge1</span>; equality would imply <span class="math inline">w=1</span>, <span class="math inline">i</span>.<span class="math inline">e</span>. <span class="math inline">z=0</span>, which is impossible since <span class="math inline">H_r(0)=1</span>. Thus <span class="math inline">|w|&gt;1</span>. The CC uniform all-root annulus (excluding the forced root <span class="math inline">w=0</span>, which is not in this range) implies <span class="math inline">|w|\to1</span>. Combined with <span class="math inline">\Re w\ge1</span>, this forces <span class="math inline">w\to 1</span>. The CC compact microscopic zero-free statement implies <span class="math inline">r|w-1|\to\infty</span>; if not, a bounded subsequence would contradict that statement for a fixed <span class="math inline">M</span>. This is precisely the intermediate regime left open by CC.</p>
+<p id="para-434">Set <span class="math inline">v=w^{-2}</span>. We have <span class="math inline">|v|&lt;1,\ v\to1</span>, and <span class="math inline">1-v=(w-1)(w+1)/w^2</span>, so <span class="math inline">r|1-v|\to\infty</span>. Equation (CM19) shows <span class="math inline">R_r(v)\ne0</span> eventually along this sequence. But from the exact reversed polynomial identity in (CM16),</p>
+<p id="para-435"><span class="math display">H_r(w-1)=c_{\mathrm{top}} w^{2r-1} R_r(w^{-2}),</span></p>
+<p id="para-436">a contradiction to the root. Therefore all sufficiently large <span class="math inline">r</span> have no root in the closed right half-plane. The exact symmetry <span class="math inline">H_r(-2-z)=-H_r(z)</span>, from (CM2), immediately excludes any root with <span class="math inline">\Re z\le-2</span>. This proves (CM1) with an absolute existential threshold, not a quantitative finite cutoff. The endpoint cases <span class="math inline">z=0</span>,<span class="math inline">-2</span> also separately have nonzero values 1,<span class="math inline">-1</span>.</p>
+<h2 data-at="0.3242" data-num="6" data-page="32" id="sec-6">Further questions</h2>
+<p id="para-437">The central proof leaves the effective threshold open. A calculation over any finite range alone cannot remove that qualification. The next analytic question is how the two tangent neighborhoods deform when <span class="math inline">n-2r</span> grows. At fixed rank, a separate question is whether disk stability survives beyond the quartic auxiliary polynomial. Failure of that stronger property would still allow the original strip at <span class="math inline">u=1</span>.</p>
+<h2 data-at="0.4638" data-page="32" id="research-materials-and-disclosures">Research materials and disclosures</h2>
+<p id="para-438">The HF and H5 programs use integer arithmetic in Node.js. The CC program checks sample coefficient identities. The plotting program uses Python and NumPy. Both authors are co-founders of Astrmira Tech. The research affiliation is Astrmira Research Society. Generative AI assisted with derivations, literature searches, data analysis, figures, verification and manuscript preparation. The authors take responsibility for the text and results.</p>
+<h2 data-at="0.6187" data-page="32" id="references">References</h2>
+<p class="bib" data-at="0.6187" data-page="32" id="cite.os"><strong>[1] </strong>H. Ohsugi and K. Shibata, Roots of the Ehrhart polynomial of hypersimplices, <a href="https://arxiv.org/abs/1304.7587" rel="noopener" target="_blank">arXiv:1304.7587</a>.</p>
+<p class="bib" data-at="0.6436" data-page="32" id="cite.katz"><strong>[2] </strong>M. Katzman, The Hilbert series of algebras of the Veronese type, Comm. Algebra 33 (2005), 1141–1146.</p>
+<p class="bib" data-at="0.6767" data-page="32" id="cite.hn"><strong>[3] </strong>C. P. Hughes and A. Nikeghbali, The zeros of random polynomials cluster uniformly near the unit circle, <a href="https://arxiv.org/abs/math/0406376" rel="noopener" target="_blank">arXiv:math/0406376</a>.</p>

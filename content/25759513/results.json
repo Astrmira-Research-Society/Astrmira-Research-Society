@@ -1,0 +1,58 @@
+[
+  {
+    "id": "order-sensitivity",
+    "title": "The same proposals can produce different code",
+    "statement": "Changing only the physical order of a masked proposal tree in 1,539 code completions with a 7B model changes logits on 508 requests, committed KV entries on 500, token sequences on 13 and decoded text on 12.",
+    "source": "§3, Table 1",
+    "page": 3
+  },
+  {
+    "id": "path-condition",
+    "title": "When off-path nodes cannot affect a decision",
+    "statement": "If every selected row matches the single-row logits and new key and value bits at each reachable prefix, and commits preserve all older entries, the sequence and committed state are independent of sibling proposals and their order.",
+    "source": "Proposition 2.1",
+    "page": 2
+  },
+  {
+    "id": "page-writes",
+    "title": "The exact cost of retaining pages across rounds",
+    "statement": "For a reader with page tables and no within-page mask, maximal incompatible strings determine the base write cost. Each committed position adds the positive part of peak later copy demand minus copies created at birth. Even knowing future accepted paths cannot lower this cost.",
+    "source": "Theorem 2.2",
+    "page": 3
+  },
+  {
+    "id": "aligned-replay",
+    "title": "Matching a specified single-row decoder",
+    "statement": "Path-ordered attention with row-compatible projections and normalization matches all 12,279 compared logit rows and the new committed keys and values in both orders. Path ordering alone still changes 46 token sequences relative to the reference.",
+    "source": "§§2.1 and 3, Table 1",
+    "page": 3
+  },
+  {
+    "id": "late-repair",
+    "title": "Recomputing only the first divergent decision often fails",
+    "statement": "Across the two masked layouts compared separately with the 7B single-row decoder, replaying the first changed decision with single-row arithmetic on the existing cache recovers only five of 25 choices.",
+    "source": "§4",
+    "page": 4
+  },
+  {
+    "id": "one-component",
+    "title": "One BF16 spacing changes a decision 28 positions later",
+    "statement": "In one Pydantic replay two adjacent nodes with identical token IDs exchange positions. Moving a single cached key from 2.59375 to 2.609375 suffices to switch the later token. Restoring the full affected row recovers all 33 remaining reference rows.",
+    "source": "§4, A state intervention",
+    "page": 4
+  },
+  {
+    "id": "reference-choice",
+    "title": "Which single-row decoder is being reproduced?",
+    "statement": "On the 0.5B setup a length-aware static adapter reproduces dynamic Transformers decoding for all 1,539 sequences. Comparing against an earlier single-row implementation instead changes 74 sequences on the same prompts.",
+    "source": "§5",
+    "page": 5
+  },
+  {
+    "id": "timing",
+    "title": "Time saved after charging for indexing and prefill",
+    "statement": "For the measured 7B workload on one GPU the aligned verifier reduces body calls from 12,279 to 6,730 while processing more body rows. Total time falls from 416.69 seconds to 332.13 or 332.46 seconds depending on layout.",
+    "source": "Table 2",
+    "page": 5
+  }
+]

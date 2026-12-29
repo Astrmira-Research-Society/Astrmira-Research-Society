@@ -1,0 +1,37 @@
+[
+  {
+    "id": "signed-endpoint",
+    "title": "A proton can certify the direction of an energy error",
+    "statement": "Within the specified T2K selection a sufficiently large positive difference between measured and inferred proton momentum puts a positive lower bound on true neutrino energy minus the muon-only estimate. The bound holds throughout each of four nested tails without an incident-energy label.",
+    "source": "Proposition 2.1",
+    "page": 2
+  },
+  {
+    "id": "unfolded-tail",
+    "title": "A tail of the unfolded T2K cross section",
+    "statement": "In the published range, 18.96 ± 1.56% of the unfolded cross section lies at least 200 MeV/c above the inferred momentum, implying an underestimate of at least 44.595 MeV. At 500 MeV/c the lower bound rises to 111.104 MeV.",
+    "source": "§4, Table 1",
+    "page": 3
+  },
+  {
+    "id": "loss-reduction",
+    "title": "What can be corrected using released bins?",
+    "statement": "Across the 49 published bins, signed-bin corrections reduce mean absolute loss by 14.08 ± 1.21 MeV. Retaining the muon bins raises the reduction to 16.17 ± 1.47 MeV. The estimates use the covariance of the unfolded distribution.",
+    "source": "Table 2",
+    "page": 3
+  },
+  {
+    "id": "recoil",
+    "title": "Additional information strengthens the bound",
+    "statement": "At the 200 MeV/c edge, including recoil and limiting targets to hydrogen and carbon-12 raises the minimum to 64.22 MeV. Allowing carbon-13 lowers that strengthened endpoint to 50.54 MeV.",
+    "source": "§3",
+    "page": 2
+  },
+  {
+    "id": "shrunk-step",
+    "title": "A minimax correction for reconstructed inputs",
+    "statement": "For a proposed nonnegative step of root mean square D and a calibrated one-sided RMS error budget ε, multiplying by max(0,1−ε/D) guarantees a squared-loss reduction of at least max(0,D−ε)². The zero step applies when D vanishes. The released histograms do not supply the detector calibration.",
+    "source": "Proposition 5.1",
+    "page": 4
+  }
+]

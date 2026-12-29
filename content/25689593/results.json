@@ -1,86 +1,152 @@
 [
   {
     "id": "a-kinematic-test-for-incomplete-particle-records",
+    "group": "What can be kept in an event record?",
     "title": "A kinematic test for incomplete particle records",
     "statement": "Minimizing the unobserved energy over allowed isotope, breakup and recoil choices gives a support test with missing particles. A one-sided version bounds the number of affordable free tracks even when their momenta have been discarded.",
-    "page": 2,
-    "source": "§2.1"
+    "source": "§§2.1–2.2",
+    "page": 2
   },
   {
     "id": "two-individually-possible-labels-can-be-impossible-together",
     "title": "Two individually possible labels can be impossible together",
     "statement": "In a MicroBooNE simulation record, the muon with the leading proton and the muon with four nucleon counts separately admit completions. Combining these constraints requires at least 26.37 MeV beyond the recorded incident energy even with directions free.",
-    "page": 5,
-    "source": "§3, Opening example"
+    "source": "§3, Opening example",
+    "page": 5
   },
   {
     "id": "joint-exclusions-in-two-public-simulation-samples",
     "title": "Joint exclusions in two public simulation samples",
     "statement": "The electron and muon samples contain at least 581 and 1,566 records respectively with separate argon-40 witnesses at the recorded energy and no joint completion even allowing an extra 10 MeV and the tested isotope choices.",
-    "page": 7,
-    "source": "§3.2, Release comparison"
+    "source": "§3.2, All 38 files",
+    "page": 7
+  },
+  {
+    "id": "beam-reassignment",
+    "title": "How many beam labels must change?",
+    "statement": "For the leading-proton test an interval covering argument bounds the minimum number of changed energy labels at 627–631 and 1,468–1,476 in the two cohorts. In the high-multiplicity samples even the best within-sample permutation leaves exactly 16 of 1,918 and 30 of 4,948 incompatible.",
+    "source": "§3.3",
+    "page": 8
   },
   {
     "id": "a-closed-four-momentum-ledger-can-miss-a-forbidden-exit",
+    "group": "Primary production and transport",
     "title": "A closed four-momentum ledger can miss a forbidden exit",
     "statement": "In the 235.5 MeV carbon SuSAv2 sample all 50,000 records balance to 1 keV. None admits the outgoing lepton, free-nucleon multiplicities and combined nucleon kinetic energy together. The lepton alone excludes 1,543 records.",
-    "page": 8,
-    "source": "§4 and Figure 1"
+    "source": "§4 and Figure 1",
+    "page": 8
   },
   {
     "id": "a-forbidden-part-of-the-lepton-spectrum",
     "title": "A forbidden part of the lepton spectrum",
     "statement": "Outward-rounded integration bounds the inclusive impossible fraction between 3.1063% and 3.1301% in the specified carbon calculation. Changing only the subsequent hadronic final state cannot restore these events.",
-    "page": 9,
-    "source": "§4.1, Enclosing the integral"
+    "source": "§4.1.1",
+    "page": 9
   },
   {
     "id": "reassigning-protons-cannot-repair-the-sample",
     "title": "Reassigning protons cannot repair the sample",
     "statement": "A tail-count comparison bounds how many leptons must remain unmatched under any reassignment of primary proton energies. At least 21,476 of 50,000 are missed with recoil included even at permissive masses.",
-    "page": 10,
-    "source": "§4.2.1"
+    "source": "§4.2.1",
+    "page": 10
   },
   {
     "id": "separating-production-from-transport",
     "title": "Separating production from transport",
     "statement": "Projecting primary proton kinematics removes the tested primary obstruction for accepted carbon events. The exit multiplicities and total kinetic energy still fail the support test for 52.466% of the projected sample, exposing a separate transport problem.",
-    "page": 11,
-    "source": "§4.4 and Figure 2"
+    "source": "§4.4 and Figure 2",
+    "page": 11
   },
   {
     "id": "an-onset-boundary-for-the-unmodified-primary-prescription",
     "title": "An onset boundary for the unmodified primary prescription",
     "statement": "Global exclusions and strict admissible witnesses bracket consistency thresholds for four beam species on carbon, oxygen and argon. The muon-neutrino carbon threshold lies between 417.718 and 417.76 MeV for this generator rule.",
-    "page": 13,
-    "source": "§5.1, Threshold table"
+    "source": "§5.1, Threshold table",
+    "page": 13
   },
   {
     "id": "a-lower-bound-uniform-over-feasible-lepton-points",
     "title": "A lower bound uniform over feasible lepton points",
     "statement": "For the specified Valencia pair prescription, a primary recoil is inadmissible with probability at least 48% on carbon, 23% on oxygen and 15% on argon. The bounds hold before transport without assuming a particular mixture of feasible lepton points.",
-    "page": 15,
-    "source": "§6, Recoil obstruction"
+    "source": "§6, Recoil obstruction",
+    "page": 15
   },
   {
     "id": "a-recoil-sampler-with-uniform-proposal-cost",
     "title": "A recoil sampler with uniform proposal cost",
     "statement": "For the modified carbon experiment a geometric proposal needs fewer than 50 candidate pairs in expectation everywhere above threshold. The intervention excludes a part of the original lepton population and changes the sampling law.",
-    "page": 18,
-    "source": "§6.3.1"
+    "source": "§6.3.1",
+    "page": 18
   },
   {
     "id": "a-second-obstruction-after-two-body-production",
     "title": "A second obstruction after two-body production",
     "statement": "After primary recoil correction, all 5,591 events with two direct escapes pass the exit test. The other 24,409 fail it, with a gap of at least 4.13 MeV among cases with valid residual charge.",
-    "page": 19,
-    "source": "§6.3.2"
+    "source": "§6.3.2",
+    "page": 19
+  },
+  {
+    "id": "acceptance-floor",
+    "group": "Proton selection and the inclusive response",
+    "title": "A minimum over the full proton acceptance cone",
+    "statement": "At fixed beam and muon, optimizing the proton direction and clipping the equal-velocity momentum to the accepted interval gives a lower energy endpoint. A strict deficit rules out every passing proton even if the entire hadronic state can change.",
+    "source": "§7.1",
+    "page": 21
+  },
+  {
+    "id": "forced-departures",
+    "title": "How much selected cross section must leave?",
+    "statement": "In a GENIE flux experiment on carbon and hydrogen with T2K cuts, 20,012 of 268,334 selected records admit no passing proton at fixed beam and muon. Their weighted share is 6.938 ± 0.048%. Migration into the selection is unconstrained.",
+    "source": "§7.2 and Table 1",
+    "page": 22
+  },
+  {
+    "id": "opposite-tail-shifts",
+    "title": "Two repairs move the transverse tail in opposite directions",
+    "statement": "Contracting momenta jointly or preferentially retaining the leading proton changes the fraction with transverse imbalance at least 0.36 GeV by −0.441 and +0.713 percentage points respectively. Kinematic support alone does not fix the sign of this change.",
+    "source": "§7.3",
+    "page": 22
+  },
+  {
+    "id": "four-energy",
+    "title": "A sharp test of a common lepton response",
+    "statement": "At fixed transfer, a normalized third divided difference gives the least maximum relative change needed to fit four positive rates by a quadratic in incident energy. Signed perturbations attain the bound.",
+    "source": "Proposition 8.1",
+    "page": 22
+  },
+  {
+    "id": "angular-coefficient",
+    "title": "Tracing a known angular correction through three NuWro paths",
+    "statement": "The same angular coefficient occurs in the Nieves, SuSA and Valencia 2020 paths of NuWro 25.11. At the tested carbon Nieves point, changing that coefficient alone brings the four-energy discrepancy from 0.6540% to at most 5.1 × 10⁻¹⁷.",
+    "source": "§8.2 and Table 2",
+    "page": 23
+  },
+  {
+    "id": "paired-cascades",
+    "title": "A quasielastic setting changes multinucleon exits",
+    "statement": "Paired replays holding the primary state and seed fixed isolate a change in the escape debit of 7 MeV per nucleon. Restoring it reduces the fraction with a proton above 250 MeV/c in all three tested paths.",
+    "source": "§9",
+    "page": 24
+  },
+  {
+    "id": "exclusive-laws",
+    "title": "Opposite angular moments at identical lepton rates",
+    "statement": "Two exclusive proton laws integrate to the same inclusive tensor but give opposite polar moments. The construction varies transverse amplitudes while keeping the longitudinal response and both integrated helicity strengths fixed.",
+    "source": "§10",
+    "page": 24
+  },
+  {
+    "id": "projection-bound",
+    "title": "A lower bound on how much any correction must change",
+    "statement": "The mass assigned to excluded projected events lower-bounds total variation from every admissible projection and the fraction of records whose retained quantities must change under any coupling.",
+    "source": "§11",
+    "page": 25
   },
   {
     "id": "sharp-linear-mass-credits-for-argon",
     "title": "Sharp linear mass credits for argon",
     "statement": "Breakup witnesses and lower bounds on all remaining channels characterize admissible linear credits for incomplete exit records. In the no-pion case the best common per-nucleon credit lies between 7.58461 and 7.58977 MeV.",
-    "page": 22,
-    "source": "Appendix A, Linear corrections"
+    "source": "Appendix A, Linear corrections",
+    "page": 26
   }
 ]

@@ -1,0 +1,100 @@
+<h2 data-at="0.3356" data-num="1" data-page="1" id="sec-1">An error observable without a beam-energy label</h2>
+<p id="para-1">A wide-band neutrino experiment measures the outgoing lepton but does not label its parent energy. The quasielastic (QE) formula supplies one answer by assuming a stationary struck nucleon with fixed removal energy. Different reaction mechanisms populate different parts of the migration matrix [<a href="#cite.energy">1</a>]. Can an experiment already tell us where the estimate is too low without supplying that matrix?</p>
+<p id="para-2">T2K measured the difference between the leading proton momentum and the momentum inferred from the muon [<a href="#cite.t2k">2</a>, <a href="#cite.release">3</a>]. It is the <em>sign</em> of this difference that will matter. If the proton is sufficiently fast, the energy required for the visible particles alone rules out the QE value. We turn this observation into a lower bound throughout each published bin, including its least favorable corner. Figure <a href="#figure-1">1</a> summarizes the resulting trade-off.</p>
+<figure data-at="0.5189" data-page="1" id="figure-1"><img alt="Nested tails of the proton imbalance distribution and guaranteed reductions in mean absolute error." height="616" loading="lazy" src="/papers/25759442/figure-1.png" width="1580"/><figcaption><strong>Figure 1. </strong>Nested tails (left, linearized covariance errors) and a disjoint-bin correction (right). A larger excess certifies a larger error on a smaller portion of the released cross section. The last bin continues to 5 GeV/<span class="math inline">c</span>.</figcaption></figure>
+<h2 data-at="0.776" data-num="2" data-page="1" id="sec-2">A lower endpoint valid throughout the bin</h2>
+<p id="para-3">Use GeV, <span class="math inline">c=1</span>, and beam axis <span class="math inline">\hat z</span>. Let <span class="math inline">E</span> be the incident energy, <span class="math inline">e=E_\mu</span>, <span class="math inline">\mathbf u</span> the muon momentum, <span class="math inline">p=|\mathbf p|</span> the outgoing proton momentum and <span class="math inline">d=m_n-0.025</span>. Define <span class="math display" data-at="0.8651" data-eq="1" data-page="1" id="eq-1">Q=\frac{m_p^2-m_\mu^2-d^2+2de}{2(d-e+u_z)},\qquad
+ \mathbf k=Q\hat z-\mathbf u,\qquad s=p-k,\quad k=|\mathbf k|.</span> We follow the measured-minus-inferred sign of Eq. (8) of [<a href="#cite.t2k">2</a>]. The pole of <span class="math inline">Q</span> is excluded. The selection requires no pion, <span class="math inline">p&gt;0.45</span>, <span class="math inline">\cos\theta_p&gt;0.4</span>. We use the inferred-proton bins, not the more restricted single-transverse selection in the same publication.</p>
+<p id="para-4">For a stationary target of mass <span class="math inline">M</span>, include all untagged particles in a single future recoil of invariant mass at least <span class="math inline">R</span>. For the ordinary nuclear sector after a charged-current neutrino interaction the recoil has composition <span class="math inline">(A-1,Z)</span> after tagging one proton. Neutron stability gives <span class="math inline">R+m_n\ge M</span>. On hydrogen take <span class="math inline">R=0</span>. This accounting allows rescattering and additional particles on the same target before weak decays. With <span class="math inline">h(x)=\sqrt{m_p^2+x^2}</span> it follows that <span class="math display">E\ge e+h(p)+R-M\ge S:=e+h(p)-m_n .</span> This inequality contains no assumption about the initial motion of an individual nucleon.</p>
+<div class="statement" data-at="0.2859" data-page="2" id="theorem-2.1"><p id="para-5"><strong>Proposition 2.1</strong>. For an edge <span class="math inline">a\in\{0.1,0.2,0.3,0.5\}</span> define <span class="math display">x=\max\{0.45-a,(m_p^2-d^2)/(2d)\},\qquad L_a=h(x+a)-h(x)-0.025.</span> Throughout the tail <span class="math inline">s\ge a</span>, <span class="math inline">\Delta=E-Q\ge L_a&gt;0</span>.</p></div>
+
+<p id="para-6"><em>Proof.</em> The shell equation <span class="math inline">(Q-e+d)^2=h(k)^2</span> follows by substitution, with the sign of <span class="math inline">Q-e+d</span> equal to that of <span class="math inline">D=d-e+u_z</span> because <span class="math inline">Q-e+d-k_z=D</span>. On the negative branch <span class="math inline">\Delta\ge 2m_p-0.025</span>. On the positive branch <span class="math inline">\Delta\ge h(p)-h(k)-0.025</span> and <span class="math inline">h(k)-k\le D\le d</span>. This last constraint implies <span class="math inline">k\ge(m_p^2-d^2)/(2d)</span>. The least allowed <span class="math inline">p</span> in the relaxed problem is <span class="math inline">\max(0.45,k+a)</span>. The resulting energy difference decreases until the two constraints meet and increases thereafter by strict convexity of <span class="math inline">h</span>. This gives the stated endpoint, positive at the four edges. <span class="math inline">\square</span></p>
+<p id="para-7"><strong>Two readings of inferred momentum.</strong> The printed proton energy in Eq. (7) of [<a href="#cite.t2k">2</a>] is <span class="math inline">Q-e+m_p</span>. If it is put on shell one obtains <span class="math inline">k_E=\sqrt{(Q-e+m_p)^2-m_p^2}</span>, as in the scalar calculation in [<a href="#cite.nuisance">5</a>]. On the positive branch <span class="math inline">h(k_E)=h(k)+m_p-d&gt;h(k)</span>. Thus <span class="math inline">p-k_E\ge a</span> implies <span class="math inline">p-k\ge a</span>. The negative branch already has a larger bound whenever the scalar is real. Consequently the conservative steps work under either interpretation. Taking the energy definition alone raises the 200 MeV/<span class="math inline">c</span> bound to 68.30 MeV. An opposite sign convention for the imbalance [<a href="#cite.comparison">4</a>] requires reversing the tail.</p>
+<h2 data-at="0.6032" data-num="3" data-page="2" id="sec-3">Recovering information from the bin labels</h2>
+<p id="para-8">Write <span class="math inline">b=e-|\mathbf u|\cos\theta_\mu</span>. On <span class="math inline">0&lt;b&lt;d</span>, <span class="math display">Q-e=\frac{m_p^2-d^2-m_\mu^2+2eb}{2(d-b)}</span> increases with <span class="math inline">e,b</span>. For a backward muon take the smallest momentum and largest cosine in the bin. This also works through cosine <span class="math inline">0.8</span> above momentum <span class="math inline">0.25</span>, where <span class="math inline">|\mathbf u|/e&gt;0.8</span>. In the forward bins use cosine one and the largest momentum, since <span class="math inline">(m_p^2-D^2)/(2D)</span> then decreases with momentum. In release order the seven infima of <span class="math inline">k</span> in MeV/<span class="math inline">c</span> are <span class="math display">139.709,\quad139.709,\quad481.416,\quad46.257,\quad188.298,\quad31.646,\quad24.014 .</span> We use unrounded values in place of the second term in <span class="math inline">x</span>. The low-momentum forward cell includes the full positive cosine range in the paper, covering the narrower histogram title.</p>
+<p id="para-9">For specified masses put <span class="math inline">t=h(x+a)-h(x)+R+d-M</span>. The recoil three-vector is <span class="math inline">\Delta\hat z-(\mathbf p-\mathbf k)</span>. When <span class="math inline">0&lt;t&lt;a</span> and <span class="math inline">\Delta&lt;a</span>, the recoil momentum is at least <span class="math inline">a-\Delta</span>, whence <span class="math display">\Delta\ge t+\sqrt{R^2+(a-\Delta)^2}-R
+ \quad\Longrightarrow\quad
+ \Delta\ge t+\frac{(a-t)^2}{2(R+a-t)} .</span> The conclusion also holds for <span class="math inline">\Delta\ge a</span>. Keep <span class="math inline">t</span> when <span class="math inline">t\ge a</span>. At <span class="math inline">a=0.2</span> the minimum over hydrogen and carbon-12 is 64.22 MeV. Adding carbon-13 lowers it to 50.54 MeV. We use bare carbon masses and residual carbon-11 or carbon-12 [<a href="#cite.ame">6</a>]. Unknown admixtures need only the stability result.</p>
+<h2 data-at="0.1621" data-num="4" data-page="3" id="sec-4">A covariance calculation with no incident energies</h2>
+<p id="para-10">From release v1p3, file <code>infkResults.root</code>, take <code>result_p</code> and <code>cov_p</code>. For each of the seven muon bins the momentum edges are <span class="math inline">-5,-0.3,0,0.1,0.2,0.3,0.5,5</span>. Let <span class="math inline">W</span> be diagonal with their widths repeated across the muon bins; no further widths enter. For reported heights <span class="math inline">x_0</span> and covariance <span class="math inline">C</span>, use <span class="math inline">y=W x_0</span>, <span class="math inline">V=WCW</span>. For any vector <span class="math inline">a</span> of indicators or corrections the contrast and linearized variance are <span class="math display" data-at="0.2761" data-eq="2" data-page="3" id="eq-2">r=\frac{y^\top a}{\mathbf1^\top y},\qquad
+ \sigma_r^2=\frac{(a-r\mathbf1)^\top V(a-r\mathbf1)}{(\mathbf1^\top y)^2}.</span></p>
+<figure data-at="0.323" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>What the signed distribution certifies. Tail areas overlap. The lower bounds on errors are rounded down.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Edge (MeV/<span class="math inline">c</span>)</th>
+<th style="text-align: right;">Unfolded fraction (%)</th>
+<th style="text-align: right;">Minimum <span class="math inline">E-Q</span> (MeV)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;"><span class="math inline">31.73\pm1.64</span></td>
+<td style="text-align: right;">14.176</td>
+</tr>
+<tr>
+<td style="text-align: right;">200</td>
+<td style="text-align: right;"><span class="math inline">18.96\pm1.56</span></td>
+<td style="text-align: right;">44.595</td>
+</tr>
+<tr>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;"><span class="math inline">10.94\pm1.29</span></td>
+<td style="text-align: right;">65.416</td>
+</tr>
+<tr>
+<td style="text-align: right;">500</td>
+<td style="text-align: right;"><span class="math inline">3.35\pm0.65</span></td>
+<td style="text-align: right;">111.104</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-11">To turn these overlapping tails into an estimator, add the step of the largest eligible edge once, and add zero elsewhere. A zero step makes no assertion about the error. Where the step <span class="math inline">L</span> is positive, the absolute loss reduction is exactly <span class="math inline">L</span> and the squared loss reduction <span class="math inline">L(2\Delta-L)</span> is at least <span class="math inline">L^2</span>. Use the vectors of steps and their squares in the contrast above.</p>
+<figure data-at="0.5278" data-page="3" id="table-2"><figcaption><strong>Table 2. </strong>Reductions in mean loss on the published surface. The last column bounds a difference of mean squares, not a squared change in RMS.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Information</th>
+<th style="text-align: right;">Absolute (MeV)</th>
+<th style="text-align: right;">Squared, lower bound (MeV<span class="math inline">^2</span>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Signed bin</td>
+<td style="text-align: right;"><span class="math inline">14.08\pm1.21</span></td>
+<td style="text-align: right;"><span class="math inline">924\pm108</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Signed and muon bins</td>
+<td style="text-align: right;"><span class="math inline">16.17\pm1.47</span></td>
+<td style="text-align: right;"><span class="math inline">1430\pm188</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Also restrict to H, <span class="math inline">^{12}</span>C, <span class="math inline">^{13}</span>C</td>
+<td style="text-align: right;"><span class="math inline">18.19\pm1.59</span></td>
+<td style="text-align: right;"><span class="math inline">1684\pm214</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-12">These are conditional cross-section averages over the finite published range, with the unfolding and acceptance assumptions of the measurement. There is no inference of the net signed bias or of the event fraction in an oscillation sample. Python and native ROOT contractions give a width sum of <span class="math inline">0.21685751\pm0.02367918</span> in file units. The stated units leave a factor of ten relative to 2.169 in Table VIII of [<a href="#cite.t2k">2</a>]. We report only ratios invariant to this common factor. Keeping the three zero-yield bins changes the 200 MeV/<span class="math inline">c</span> error from 1.561 to 1.563 percentage points.</p>
+<p id="para-13">For a deterministic stability check, minimize a tail fraction over <span class="math inline">y+V^{1/2}u</span> with <span class="math inline">\|u\|\le2</span>. The denominator remains positive. Testing a lower value <span class="math inline">q</span> amounts to checking <span class="math inline">y^\top(a-q\mathbf1)\ge2\|V^{1/2}(a-q\mathbf1)\|</span>. The second tail stays above 15.61%. This is a sensitivity range without a coverage assignment.</p>
+<h2 data-at="0.8255" data-num="5" data-page="3" id="sec-5">What a detector has to calibrate</h2>
+<p id="para-14">Let <span class="math inline">B</span> be a measured baseline, <span class="math inline">S_r</span> a reconstructed lower score and <span class="math inline">S_t\le E</span> its truth counterpart. On the same selected sample let <span class="math inline">d_r=(S_r-B)_+</span>, <span class="math inline">D_r=\|d_r\|_2</span>, with norms taken under normalized weights. Suppose <span class="math inline">\|(S_r-S_t)_+\|_2\le\epsilon</span>.</p>
+<div class="statement" data-at="0.0912" data-page="4" id="theorem-5.1"><p id="para-15"><strong>Proposition 5.1</strong>. For any <span class="math inline">\lambda\ge0</span>, the mean squared loss reduction of <span class="math inline">B+\lambda d_r</span> is at least <span class="math inline">\lambda(2-\lambda)D_r^2-2\lambda D_r\epsilon</span>. Taking <span class="math inline">\lambda=(1-\epsilon/D_r)_+</span>, or zero if <span class="math inline">D_r=0</span>, guarantees <span class="math inline">(D_r-\epsilon)_+^2</span>.</p></div>
+
+<p id="para-16"><em>Proof.</em> On a positive step <span class="math inline">E-B\ge d_r-(S_r-S_t)_+</span>. Expand both squares and apply Cauchy–Schwarz. For tightness under only this budget and a nonnegative baseline, take <span class="math inline">E=S_t=B+\lambda d_r</span> with the optimizing <span class="math inline">\lambda</span>. This law uses at most the budget and even a perfect update could only save the baseline loss <span class="math inline">(D_r-\epsilon)_+^2</span>. <span class="math inline">\square</span></p>
+<p id="para-17">A full correction has a nonnegative guarantee when <span class="math inline">D_r\ge2\epsilon</span>. One can add upward RMS budgets for proton and muon energies. Both must cover tails and particle identification on the actual selection. The released histograms do not supply this calibration.</p>
+<p id="para-18"><strong>A stress test for the truth reference.</strong> In a separate GENIE R-3_08_00 run (G21_11a_00_000), 2,118 of 380,766 records in the signed range violate the bin-only guarantee using the spatial definition. For example carbon run 4, entry 51996, has <span class="math inline">E=219.51</span>, <span class="math inline">Q=227.00</span>, <span class="math inline">S=278.19</span> MeV and <span class="math inline">s=222.89</span> MeV/<span class="math inline">c</span>. It violates the premise <span class="math inline">E\ge S</span> even before the binning step. Such records would penalize a physically justified correction. This diagnostic is separate from the two data tables, which have no simulated beam-energy input.</p>
+<h2 data-at="0.38" data-num="6" data-page="4" id="sec-6">Conclusion</h2>
+<p id="para-19">For a bin wholly above a kinematic endpoint the data determine the gain in absolute loss without identifying the energy of any individual event. Retaining the sign and the muon labels makes that inference possible. A reconstructed analysis could report the RMS of the proposed step together with an upward calibration error, two numbers that directly determine a guaranteed fraction of the step.</p>
+<h2 data-at="0.5049" data-page="4" id="research-materials-and-disclosures">Research materials and disclosures</h2>
+<p id="para-20">The analysis package contains the two release readers, estimator, reference contractions and generator stress summaries. External input files and checksums are identified there. Both authors are co-founders of Astrmira Tech. The research affiliation is Astrmira Research Society. Generative AI assisted with derivations, literature searches, data analysis, figures, verification and manuscript preparation. The authors take responsibility for the text and results.</p>
+<h2 data-at="0.6618" data-page="4" id="references">References</h2>
+<p class="bib" data-at="0.6618" data-page="4" id="cite.energy"><strong>[1] </strong>O. Lalakulich, U. Mosel and K. Gallmeister, Energy reconstruction in quasielastic scattering in the MiniBooNE and T2K experiments, <a href="https://arxiv.org/abs/1208.3678" rel="noopener" target="_blank">arXiv:1208.3678</a>.</p>
+<p class="bib" data-at="0.6965" data-page="4" id="cite.t2k"><strong>[2] </strong>K. Abe et al. (T2K), Phys. Rev. D 98 (2018), 032003, <a href="https://doi.org/10.1103/PhysRevD.98.032003" rel="noopener" target="_blank">doi:10.1103/PhysRevD.98.032003</a>, Eqs. (6)–(8), Table I, Sec. IV G.</p>
+<p class="bib" data-at="0.7268" data-page="4" id="cite.release"><strong>[3] </strong>T2K Collaboration, transverse and inferred kinematics data release, v1p3, <a class="uri" href="https://t2k-experiment.org/results/2018-transverse-cc0pi/" rel="noopener" target="_blank">https://t2k-experiment.org/results/2018-transverse-cc0pi/</a>.</p>
+<p class="bib" data-at="0.7609" data-page="4" id="cite.comparison"><strong>[4] </strong>B. Bourguille, J. Nieves and F. Sanchez, JHEP 04 (2021), 004, Eqs. (4.7)–(4.9), <a href="https://doi.org/10.1007/JHEP04(2021)004" rel="noopener" target="_blank">doi:10.1007/JHEP04(2021)004</a>.</p>
+<p class="bib" data-at="0.7811" data-page="4" id="cite.nuisance"><strong>[5] </strong>NUISANCE collaboration, <a href="https://github.com/NUISANCEMC/nuisance/blob/90d529c12938b0d805eab7cffd2e83c4cba2e67f/src/Utils/FitUtils.cxx" rel="noopener" target="_blank">FitUtils.cxx</a>, revision 90d529c, lines 1192–1251.</p>
+<p class="bib" data-at="0.8" data-page="4" id="cite.ame"><strong>[6] </strong>Atomic Mass Data Center, <a href="https://amdc.impcas.ac.cn/masstables/Ame2026/mass.mas26" rel="noopener" target="_blank">AME 2026 mass table</a>.</p>

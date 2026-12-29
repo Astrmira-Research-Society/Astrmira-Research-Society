@@ -94,6 +94,13 @@ function form(
       return [0.9 * c, 0.47 * s * cos(b), 0.47 * s * sin(b) + 0.16 * cos(2 * a)];
     case 'motion':
       return [0.86 * c, 0.33 * sin(a * 2 + 1.5 * x) + 0.32 * s * x, 0.5 * s + 0.4 * sin(b + 0.7 * c)];
+    case 'kinetics': {
+      const drift = 0.39 + 0.15 * x;
+      const width = 0.16 + 0.09 * x;
+      const left = exp(-(((c + drift) / width) ** 2));
+      const right = exp(-(((c - drift) / (1.3 * width)) ** 2));
+      return [0.88 * c, 0.82 * left + 0.56 * right - 0.31, 0.48 * x + 0.08 * s];
+    }
     case 'ising': {
       const angle = 0.265 + ((TAU - 0.53) * a) / TAU,
         shrink = sin(angle * 0.5);

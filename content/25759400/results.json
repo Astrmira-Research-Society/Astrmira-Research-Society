@@ -1,0 +1,37 @@
+[
+  {
+    "id": "entropy-cut",
+    "title": "An averaged area law for arbitrary cuts",
+    "statement": "For a ferromagnetic quantum Ising model on a finite induced subgraph of ℤᵈ with independent bounded-support longitudinal fields of density at most D and bonds at most J, the condition 4dDJ < 1 bounds mean ground-state entropy by a constant times the number of crossing edges. The bound is uniform in volume and in the smallest positive transverse rate.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "exterior",
+    "title": "Decoupling from the entire distant exterior",
+    "statement": "For a region of m sites and its entire exterior beyond distance R ≥ 8, the expected trace norm of the difference between the joint state and the product of its marginals is at most C√m exp(−cR) under the same assumptions. Both mutual information and its conditional version given the buffer decay exponentially for fixed B.",
+    "source": "Theorem 1.2",
+    "page": 1
+  },
+  {
+    "id": "chain-tail",
+    "title": "Polynomial decay of the Schmidt tail on a chain",
+    "statement": "On a chain the weaker condition q = 2DJ < 1 suffices for a bound Cq^(2r) on the expected total squared Schmidt weight beyond rank 4ʳ at a fixed bond.",
+    "source": "Theorem 1.3",
+    "page": 1
+  },
+  {
+    "id": "field-averaging",
+    "title": "A distance estimate from averaging one field at a time",
+    "statement": "The mean width of the possible magnetizations at a site is bounded by a weighted sum over self-avoiding paths to the conditioning set. Each traversed bond contributes a factor of twice its strength times the density bound.",
+    "source": "Lemma 2.1",
+    "page": 2
+  },
+  {
+    "id": "rotation-cost",
+    "title": "Charging local rotations to the state being prepared",
+    "statement": "An averaged variation estimate controls conditioning on a distant shell. Applied to successive local rotations it bounds their action on the evolving state, allowing the entropy costs across a cut to be summed without a logarithmic volume factor.",
+    "source": "Lemmas 3.1 and 4.1",
+    "page": 3
+  }
+]

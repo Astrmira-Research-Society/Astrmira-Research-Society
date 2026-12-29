@@ -1,0 +1,37 @@
+[
+  {
+    "id": "large-drift",
+    "title": "Coulomb collisions can increase available energy",
+    "statement": "For two isotropic power-law populations of one species with common exponent ν > 15/4 and unequal peak densities, the initial rate of change of Gardner available energy under the homogeneous Coulomb Landau equation is strictly positive at all sufficiently large finite relative speeds.",
+    "source": "Theorem 1.1 and §3",
+    "page": 1
+  },
+  {
+    "id": "weak-drift",
+    "title": "Different powers govern weak drift",
+    "statement": "The rate vanishes at zero drift and is strictly negative for sufficiently small positive drift. The leading loss is quadratic in speed for unequal widths and quartic for equal widths.",
+    "source": "Theorem 1.1 and §4",
+    "page": 1
+  },
+  {
+    "id": "finite-crossing",
+    "title": "A sign change at a finite speed",
+    "statement": "Continuity and the two endpoint signs imply at least one positive finite zero for unequal peaks. The endpoint analysis leaves the location and number of crossings open.",
+    "source": "Theorem 1.1 and §5",
+    "page": 1
+  },
+  {
+    "id": "rank-test",
+    "title": "Differentiating the restacking cost",
+    "statement": "At each finite drift the initial rate is an integral of the collision operator against the difference between the pooled rank energy and the original particle energy, including when a perturbation changes the ordering of levels.",
+    "source": "Lemma 2.1 and equation (4)",
+    "page": 2
+  },
+  {
+    "id": "shared-rank",
+    "title": "A positive term survives separation",
+    "statement": "As cross collisions vanish, the two populations still compete for the same low-energy states. The limiting pooled rank is nonlinear for unequal peaks, giving a strictly positive contribution where ranking the components separately would give zero.",
+    "source": "§3, equations (5)–(7)",
+    "page": 2
+  }
+]

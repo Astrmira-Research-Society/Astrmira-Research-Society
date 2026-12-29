@@ -1,25 +1,25 @@
-<h2 data-at="0.433" data-num="1" data-page="1" id="sec-1">An experiment that leaves every prediction alone</h2>
+<h2 data-at="0.4054" data-num="1" data-page="1" id="sec-1">An experiment that leaves every prediction alone</h2>
 <p id="para-1">Consider a checkpoint that learns slowly on its next task. A practitioner might replace its features, discard the optimizer state, or simply change the learning rate. The diagnosis matters because each intervention changes a different object. Even restarting the optimizer on two networks and training them for the same number of updates need not put them on an equal footing.</p>
 <p id="para-2">Our starting experiment preserves the entire input–output function of each checkpoint. For a two-hidden-layer ReLU classifier, scale the first hidden matrix by <span class="math inline">a</span>, the second by <span class="math inline">b</span> and the readout by <span class="math inline">1/(ab)</span>, with corresponding bias changes. Choose the two factors to transfer the corresponding layer norms from the other history. The images, logits, active units and test labels are untouched. The network that trails by 15.29 points in its native units now wins by 5.02. If the optimizer is transported as well, an exact identity predicts that no such change can occur.</p>
-<p id="para-3">The contrast has two interpretations. A deployment constrained to one learning rate really can learn less from the next batch. A claim that a representation has irreversibly deteriorated requires evidence that survives changing the rule by which that representation is updated. We ask how far ordinary interventions move the measured deficit and which costs they hide.</p>
+<p id="para-3">The contrast has two interpretations. A deployment constrained to one learning rate really can learn less from the next batch. A claim that a representation has irreversibly deteriorated requires evidence that survives changing the rule by which that representation is updated. We ask how far ordinary interventions move the measured deficit and which costs they hide. Section <a href="#s:long">11</a> then turns the intervention into a training rule. One-step equivalence lets us move the decay between layers without changing the very first predictor. After 1,024 environments this choice separates a learner that adapts faster than its younger self from one that has slowed down.</p>
 <p id="para-4"><strong>Relation to continual learning.</strong> Long streams can produce sustained deterioration in learning ability [<a href="#cite.dohare">1</a>]. Work on curvature and other mechanisms [<a href="#cite.lyle">2</a>, <a href="#cite.lyle2">3</a>] motivates examining both activation statistics and actual future updates. The optimizer carries its own state. A change of the clock affects bias correction [<a href="#cite.relative">6</a>], while a change of a moment affects the direction or size of an update. Function-preserving rescalings have long been used to study descriptions of neural networks that depend on their parameters [<a href="#cite.dinh">4</a>]. Here the response variable is the entire later learning curve, with and without a matching change of the optimizer. The language experiments address the additional ambiguity between checkpoint age and model choice highlighted by work on continued pretraining [<a href="#cite.hernandez">8</a>].</p>
 <p id="para-5"><strong>The comparisons.</strong> Predicting future plasticity from checkpoint statistics is an active problem [<a href="#cite.prediction">9</a>, <a href="#cite.dynamics">10</a>]. Such a predictor needs an evaluation target. We will distinguish a failure to predict a fixed target from conflicting targets, for which even access to the realized scores cannot give one perfect order. Evaluation suites for language-model post-training [<a href="#cite.coles">11</a>] provide a broader setting for this distinction.</p>
 <p id="para-6">We start with a crossed experiment on training history and the optimizer used for evaluation. We then modify the units of the same checkpoints, allow an equal search for a useful intervention, and finally restrict the information that can be replayed. Two language models test whether measurements early in adaptation predict later loss. An analysis of moment consistency explains why one commonly considered intervention can have a singular first update. We close by measuring disagreement between rankings directly.</p>
-<h2 data-at="0.2844" data-num="2" data-page="2" id="s:what">What is held fixed?</h2>
+<h2 data-at="0.3399" data-num="2" data-page="2" id="s:what">What is held fixed?</h2>
 <p id="para-7">Let <span class="math inline">s=(\theta,m,v,t)</span> be the state at a task boundary. For a new stream <span class="math inline">U</span> and an update procedure <span class="math inline">p</span>, write <span class="math inline">s_H(p,U)</span> for a copy of <span class="math inline">s</span> after <span class="math inline">H</span> updates. For a higher-is-better evaluation score <span class="math inline">f</span>, one possible operational definition of plasticity is <span class="math display">P_H(s,p)=\mathbb E_U f_{\rm new}(s_H(p,U)).</span> The starting score matters. One could instead compare improvements relative to the fork, or time to a common target. For a finite menu <span class="math inline">\mathcal P</span> of allowed interventions a different question concerns the attainable set <span class="math display">\mathcal A_H(s)=
  \{(\mathbb E f_{\rm old}(s_H(p,U)),P_H(s,p)):p\in\mathcal P\}.</span> Even the ordering of two points of this set need not survive a change of relative value assigned to the two coordinates. Estimating a good procedure on independent calibration tasks is a feasible decision experiment. Maximizing on the test tasks gives an optimistic oracle.</p>
-<p id="para-8">We write H16 and H128 for scores after 16 and 128 updates. A <em>history</em> specifies how the checkpoint was trained. A <em>probe</em> specifies how a copy continues. The same letter in the two roles denotes the same update convention. R retains AdamW [<a href="#cite.adamw">5</a>]. M retains all moments and the clock, multiplying the hidden adaptive step at local update <span class="math inline">k</span> after <span class="math inline">T</span> preceding updates by <span class="math display" data-at="0.6396" data-eq="1" data-page="2" id="eq-1">b_k=\sqrt{\frac{1-\beta_2^{T+k}}{1-\beta_2^k}} .</span> M compensates the change in decoupled decay to preserve shrinkage. Z begins with a fresh optimizer. F contracts the hidden second moment to the smallest value compatible with the first moment for an unrestricted scalar history. We derive F below. Online performance includes the assistance the history itself provides. A fresh probe removes that assistance while keeping the parameters it helped produce.</p>
-<h2 data-at="0.7886" data-num="3" data-page="2" id="sec-3">Training faster and probing slower</h2>
-<figure data-at="0.066" data-page="3" id="figure-1"><img alt="Online task scores and adaptation scores measured on copies of the same training trajectory." height="784" loading="lazy" src="/papers/25689595/figure-1.png" width="1920"/><figcaption><strong>Figure 1. </strong>Online performance and performance of a common continuation procedure answer different questions. The parent trajectory is unaffected by probing its copies.</figcaption></figure>
-<h3 data-at="0.8275" data-num="3.1" data-page="2" id="sec-3.1">Task and measurement</h3>
+<p id="para-8">We write H16 and H128 for scores after 16 and 128 updates. A <em>history</em> specifies how the checkpoint was trained. A <em>probe</em> specifies how a copy continues. The same letter in the two roles denotes the same update convention. R retains AdamW [<a href="#cite.adamw">5</a>]. M retains all moments and the clock, multiplying the hidden adaptive step at local update <span class="math inline">k</span> after <span class="math inline">T</span> preceding updates by <span class="math display" data-at="0.7005" data-eq="1" data-page="2" id="eq-1">b_k=\sqrt{\frac{1-\beta_2^{T+k}}{1-\beta_2^k}} .</span> M compensates the change in decoupled decay to preserve shrinkage. Z begins with a fresh optimizer. F contracts the hidden second moment to the smallest value compatible with the first moment for an unrestricted scalar history. We derive F below. Online performance includes the assistance the history itself provides. A fresh probe removes that assistance while keeping the parameters it helped produce.</p>
+<h2 data-at="0.3715" data-num="3" data-page="3" id="sec-3">Training faster and probing slower</h2>
+<figure data-at="0.066" data-page="3" id="figure-1"><img alt="Online accuracy and common continuation accuracy across tasks." height="784" loading="lazy" src="/papers/25689595/figure-1.png" width="1920"/><figcaption><strong>Figure 1. </strong>Online performance and performance of a common continuation procedure answer different questions. The parent trajectory is unaffected by probing its copies.</figcaption></figure>
+<h3 data-at="0.4025" data-num="3.1" data-page="3" id="sec-3.1">Task and measurement</h3>
 <p id="para-9">Permuted MNIST, two width-128 hidden ReLU layers. Each task is 128 AdamW updates with 64 training images per update, LR .001, betas (.9,.99), gradient clip 1 and decoupled decay .01. A new fixed pixel permutation is used for each task. The same image set is reused. A separate permutation and fixed batches probe copies of the model after tasks 1, 8, 32 and 64. Test accuracies use the first 2,048 test images. The main stream is never trained on the extra permutation. Comparisons are paired by seed, including the full training stream and initialization. No replay here. All differences below use <strong>percentage points</strong>.</p>
 <ul>
 <li id="item-1"><p id="para-10">R keeps AdamW. M keeps its raw moments and counter, multiplying the hidden adaptive step at local step k by the factor in (1) and preserving its decoupled shrinkage. This is a discrete jump then decay, referred to as rewarming here.</p></li>
 <li id="item-2"><p id="para-11">F puts hidden second moments at their minimum consistent value while retaining first moments and steps. A separate hidden restart clears both moments and the counter. Z restarts the entire optimizer.</p></li>
 <li id="item-3"><p id="para-12">Online accuracy is scored on incoming batches before updating. The independent H16 and H128 scores use held-out images. Final mean accuracy re-evaluates all 64 learned permutations at the endpoint.</p></li>
 </ul>
-<h3 data-at="0.6465" data-num="3.2" data-page="3" id="sec-3.2">First six seeds (0–5)</h3>
-<div class="data-table" id="table-1"><table>
+<h3 data-at="0.7415" data-num="3.2" data-page="3" id="sec-3.2">First six seeds (0–5)</h3>
+<div class="data-table" id="table-3"><table>
 <thead>
 <tr>
 <th style="text-align: left;">training history</th>
@@ -87,9 +87,9 @@
 </table></div>
 <p id="para-13">Late values average tasks 57–64. The last two columns use the common unseen permutation after task 64. Under Z probing, all histories still coincide after task 1 at 66.60% H16. The mean drop to task 64 is 18.79 points for R and 36.40 for M. M versus R gains 3.23 (SE .17) in late online accuracy, loses 4.83 (.58) in final mean retention and loses 17.61 (1.92) in fresh H16. All three contrasts have the same respective signs in every seed. This cannot be an immediate effect of stale Adam moments in the fresh probe. H128 is less affected than early speed.</p>
 <p id="para-14">One-time tests on the R checkpoint at task 64 give a cautionary counterexample. Clearing only hidden v gives 15.66% (SE 1.82) H128 accuracy, with just 9.72% on the previous task, down from 87.37%. Keeping state gives 87.27% and 84.69%. F reaches 88.54% but only 57.22% on the prior task. A bound on displacement is no guarantee of retention. Repeated F also increases late hidden silence on the current test inputs (31.87% vs 4.85% for R) and lowers effective rank (35.27 vs 48.51). These descriptors need not be causal, nor do they identify irreversibly dead units.</p>
-<h3 data-at="0.1966" data-num="3.3" data-page="4" id="sec-3.3">Independent cross, six new seeds (60–65)</h3>
+<h3 data-at="0.301" data-num="3.3" data-page="4" id="sec-3.3">Independent cross, six new seeds (60–65)</h3>
 <p id="para-15">H16 on the <em>same</em> unseen task after 64 tasks, percent. Each row shares a training history. Each column shares a probe algorithm.</p>
-<div class="data-table" id="table-2"><table>
+<div class="data-table" id="table-4"><table>
 <thead>
 <tr>
 <th style="text-align: left;">past <span class="math inline">\to</span> probe</th>
@@ -125,27 +125,27 @@
 </table></div>
 <p id="para-16">M wins by <strong>17.35</strong> (paired SE 2.32) when each learner uses its own procedure, 64.46 vs 47.11. But with M applied to both, its history loses <strong>8.82</strong> (1.23) and with Z it loses <strong>13.11</strong> (3.40). All six seeds reverse the comparison. Under M at test, even H128 favors the R history by 1.56 (.28). The assisted H128 difference M,M minus R,R is only +.24 (.21). Late online gain of 3.99 (.16) accompanies a final mean loss of 5.09 (.55).</p>
 <p id="para-17">Decomposing the 17.35-point apparent advantage by the prespecified identity gives <strong>+30.50</strong> (2.95) from the immediate LR intervention, <strong>-.04</strong> (1.46) differential native versus fresh optimizer carryover and <strong>-13.11</strong> (3.40) inherited difference under fresh AdamW. This additive identity uses a specific reference policy. The small middle contrast does not imply that optimizer state is generally irrelevant. An analogous F,M comparison is available from the full cross. Repeated F versus R with each using its own policy gives -.72 (1.33), despite an immediate +9.08 (.94) from the F intervention in the F history.</p>
-<h3 data-at="0.5754" data-num="3.4" data-page="4" id="sec-3.4">Does access to old data remove the reversal?</h3>
+<h3 data-at="0.6798" data-num="3.4" data-page="4" id="sec-3.4">Does access to old data remove the reversal?</h3>
 <p id="para-18">Repeat the cross with 16 extra old images alongside each 64 new images after the first task. Each old batch comes from a uniformly selected previous task. This uses 25% more examples per such update, with identical inputs across methods within the regime. Probes have no replay.</p>
 <p id="para-19">For R, final mean accuracy rises from 29.74% without replay to 77.50%. For M, it rises from 24.65% to 76.45%. Yet on the unseen permutation, the H16 comparison is still <strong>+14.01</strong> points (SE 1.95) with each history using its own procedure, <strong>-11.36</strong> (1.31) under common M and <strong>-14.01</strong> (2.06) under fresh AdamW. Every seed reverses. The fresh H128 difference is -4.32 (.34). Replay greatly improves remembering old tasks here without closing the common-probe deficit.</p>
 <p id="para-20"><strong>Limit.</strong> The common probe identifies learning under an explicit algorithm, data and compute budget. It cannot rank every possible future optimizer. M spends more total LR. It is not evidence for a necessary speed–retention tradeoff. Matched LR exposure, replay, and changes of coordinates at fixed predictions are direct challenges to this account.</p>
-<h2 data-at="0.0745" data-num="4" data-page="5" id="sec-4">Changing coordinates at a fixed function</h2>
-<h3 data-at="0.1055" data-num="4.1" data-page="5" id="sec-4.1">An exact control for AdamW</h3>
+<h2 data-at="0.1289" data-num="4" data-page="5" id="sec-4">Changing coordinates at a fixed function</h2>
+<h3 data-at="0.1678" data-num="4.1" data-page="5" id="sec-4.1">An exact control for AdamW</h3>
 <p id="para-21">A loss of speed in a fixed optimizer probe could be a coordinate effect. Use exact positive rescaling of the two-hidden-layer ReLU network in the permutation experiment. At a boundary rescale the incoming weights of the first two layers by <span class="math inline">a,b&gt;0</span> respectively and the readout by <span class="math inline">1/(ab)</span>. Biases scale by <span class="math inline">a,ab,1</span>. Denote the diagonal action on all parameters by <span class="math inline">D</span>. Every logit is unchanged on <strong>every input</strong>. The network’s predictions and activation signs cannot distinguish the models.</p>
 <p id="para-22">Gradients transform as <span class="math inline">g'=D^{-1}g</span>. Consequently, transporting both raw moments by <span class="math inline">m'=D^{-1}m, v'=D^{-2}v</span> preserves realizability and the ratio <span class="math inline">m^2/v</span>. A global gradient clip complicates this relation. Compute its scalar factor using the original gradient norm <span class="math inline">\|Dg'\|</span>. Then to intertwine the full AdamW dynamics use</p>
 <p id="para-23"><span class="math display">\eta'=D\eta,\quad \epsilon'=D^{-1}\epsilon,\quad
  \lambda'=D^{-1}\lambda .</span></p>
 <p id="para-24">This follows by substituting the transported moments. It is the <em>combination</em> of the coordinate change and optimizer settings that acts as a symmetry. Even an internally consistent state with identical logits can behave differently when that metric is held fixed.</p>
-<div class="statement" data-at="0.388" data-page="5" id="theorem-4.1"><p id="para-25"><strong>Proposition 4.1</strong> (Transported update). For the positive two-layer action above, let each diagonal block use the transformed hyperparameters and the same clock. If the unclipped gradients are paired and clipping is performed in the original metric, then at every update <span class="math inline">\theta'_k=D\theta_k</span>. All paired predictions agree.</p></div>
+<div class="statement" data-at="0.4502" data-page="5" id="theorem-4.1"><p id="para-25"><strong>Proposition 4.1</strong> (Transported update). For the positive two-layer action above, let each diagonal block use the transformed hyperparameters and the same clock. If the unclipped gradients are paired and clipping is performed in the original metric, then at every update <span class="math inline">\theta'_k=D\theta_k</span>. All paired predictions agree.</p></div>
 
 <p id="para-26"><em>Proof.</em> Positive homogeneity multiplies the two hidden activations by <span class="math inline">a</span> and <span class="math inline">ab</span>. The readout cancels the latter. Differentiating the identity of functions gives the inverse gradient action, also valid at ReLU zero with the same zero-subgradient convention. A common clipping scalar preserves this action. The moment recursions then yield <span class="math inline">\hat m'=D^{-1}\hat m</span> and <span class="math inline">\hat v'=D^{-2}\hat v</span> by induction, including bias correction. Write <span class="math inline">\eta,\lambda,\epsilon</span> as coordinate vectors and take products and ratios entrywise. The normalized direction is unchanged, since the denominator and numerator both acquire <span class="math inline">D^{-1}</span>. Therefore <span class="math display">\theta'_{k+1}=(1-\eta\lambda)D\theta_k
    -D\eta\frac{\hat m}{\sqrt{\hat v}+\epsilon}
    =D\theta_{k+1}.</span> The argument applies to any prescribed sequence of batches. For stochastic layers one must couple their random choices in a way that respects the same symmetry. <span class="math inline">\square</span></p>
 <p id="para-27">The experimental contrast deliberately keeps the numerical learning rule fixed after changing coordinates. Its value measures the effect that full transport would remove.</p>
-<figure data-at="0.066" data-page="6" id="figure-2"><img alt="Differences between two training histories at their original and exchanged hidden-layer scales." height="735" loading="lazy" src="/papers/25689595/figure-2.png" width="1560"/><figcaption><strong>Figure 2. </strong>The two choices of hidden-layer norms cross two histories. Bars show seed means with one standard error. Lines connect the two differences for the same seed.</figcaption></figure>
-<h3 data-at="0.7272" data-num="4.2" data-page="5" id="sec-4.2">Two histories crossed with two choices of scale</h3>
+<figure data-at="0.066" data-page="6" id="figure-2"><img alt="Exchange of hidden-layer scales between two training histories." height="735" loading="lazy" src="/papers/25689595/figure-2.png" width="1560"/><figcaption><strong>Figure 2. </strong>The two choices of hidden-layer norms cross two histories. Bars show seed means with one standard error. Lines connect the two differences for the same seed.</figcaption></figure>
+<h3 data-at="0.7895" data-num="4.2" data-page="5" id="sec-4.2">Two histories crossed with two choices of scale</h3>
 <p id="para-28">Eight new seeds 70–77. History R uses ordinary AdamW on every task, M uses the decaying hidden LR multiplier at each new task. No replay. Transfer only the two scalar Frobenius norms of the hidden weight matrices, preserving each recipient’s function. If the ratios donor/recipient are a and b, scale the weight matrices by a, b, 1/(ab) and biases by a, ab, 1. The current logits of each model are unchanged separately. The R and M functions need not coincide with each other. Inherited moments are transformed covariantly with gradients. Compute the clip factor in original coordinates. No test examples determine the scales.</p>
-<div class="data-table" id="table-3"><table>
+<div class="data-table" id="table-5"><table>
 <thead>
 <tr>
 <th style="text-align: left;">past</th>
@@ -199,18 +199,18 @@
 <p id="para-29">Accuracy in percent. At the primary fresh H16 endpoint the M-R difference is <strong>-15.29</strong> points (paired SE 1.25) in the original coordinates and <strong>+5.02</strong> (1.46) after the swap. Seven of eight seeds reverse. At H128 the corresponding differences are -4.65 (.38) and +2.19 (.30), reversing in all eight. Inherited-state H16 changes from -15.64 (1.81) to +5.65 (1.49). The maximum initial logit discrepancy in any swap is 4.77e-6. The separate, fully compensated dyadic control returns exactly to the original final parameters in all 32 history <span class="math inline">\times</span> optimizer <span class="math inline">\times</span> seed cells.</p>
 <p id="para-30">Applying the change to M alone raises fresh H16 by <strong>10.05</strong> (.50) points and H128 by 3.67 (.22), with a previous-task change of +.10 (.64). Its inherited-state H128 gain is 2.95 (.18), accompanied by a previous-task change of -1.03 (.35). The near-zero former estimate is not an equivalence guarantee. Only the last task is tracked in this probe. These numbers do not imply recovery of every previous task.</p>
 <p id="para-31">Using only the first hidden matrix’s ratio (b=1, still compensating biases and readout) gains 9.95 (.53) at fresh H16. The second alone (a=1) gains .36 (.13). This is a comparison of the two <strong>observed</strong> rescalings. They have different amplitudes and both affect effective readout LR. It does not localize plasticity to one layer.</p>
-<h3 data-at="0.7756" data-num="4.3" data-page="6" id="sec-4.3">What remains after matching?</h3>
+<h3 data-at="0.0745" data-num="4.3" data-page="7" id="sec-4.3">What remains after matching?</h3>
 <p id="para-32">For the score <span class="math inline">Y(\text{history},\text{scale})</span> at a fixed optimizer, write the natural difference as the mean response to changing scales at fixed history plus the mean history gap at fixed scale. Let <span class="math inline">Y_{ij}</span> denote the score with history <span class="math inline">i</span> in the units of history <span class="math inline">j</span>, with <span class="math inline">i,j\in\{R,M\}</span>. The two terms are <span class="math display">\begin{aligned}
  \Delta_{\mathrm{scale}}&amp;=\tfrac12[(Y_{RM}-Y_{RR})+(Y_{MM}-Y_{MR})],\\
  \Delta_{\mathrm{history}}&amp;=\tfrac12[(Y_{MR}-Y_{RR})+(Y_{MM}-Y_{RM})].
 \end{aligned}</span> Their sum is the natural contrast <span class="math inline">Y_{MM}-Y_{RR}</span>. Their difference <span class="math inline">\Delta_{\mathrm{history}}-\Delta_{\mathrm{scale}}</span> is the swapped contrast <span class="math inline">Y_{MR}-Y_{RM}</span>. A reversal therefore occurs exactly when the magnitude of the mean scale effect exceeds that of the mean history effect, excluding ties. This comparison is an identity on the four measured cells and does not assume additive causal effects.</p>
 <p id="para-33">At fresh H16 this symmetric two-factor decomposition gives -10.16 (.44) and -5.13 (1.28) points. The M-R gap is still negative in every seed under either common scale. At fresh H128 the terms are -3.42 (.13) and -1.23 (.32). The H128 residual is still detectable in this comparison. A claim that scale fully explains the history gap would be too strong.</p>
 <p id="para-34">Measuring a fresh optimizer in the models’ native coordinates includes differences in parameter scale. A common testing algorithm, a common functional perturbation, and the learners’ own preferred interventions are different estimands. The raw scale dependence is real for a user who actually continues with fixed hyperparameters, even when it can be partly undone by changing those hyperparameters.</p>
-<h2 data-at="0.3445" data-num="5" data-page="7" id="sec-5">Spending the same learning-rate budget</h2>
+<h2 data-at="0.4636" data-num="5" data-page="7" id="sec-5">Spending the same learning-rate budget</h2>
 <p id="para-35">The unnormalized hidden LR schedule M spends more integrated LR than R. For large optimizer age, its multiplier ranges from 10 at k=1 to about 1.175 at k=128. Its RMS is about 2.186. Normalize the 128 multipliers by their RMS, or divide by the mean (area). Reverse the RMS-normalized sequence to test order, and use a constant equal to M’s mean to assess scale alone. All use identical underlying AdamW state updates conditional on the observed gradients and keep decoupled shrinkage fixed. The trajectory and thus future gradients can change. RMS matches the sum of <strong>squared LRs</strong>, not parameter displacement or functional change. Future gradients and evaluation scores are not used.</p>
-<h3 data-at="0.5368" data-num="5.1" data-page="7" id="sec-5.1">Permuted MNIST, seeds 60–65</h3>
+<h3 data-at="0.6567" data-num="5.1" data-page="7" id="sec-5.1">Permuted MNIST, seeds 60–65</h3>
 <p id="para-36">Accuracy in percent. Late values average tasks 57–64. Probe starts with fresh AdamW on the fixed unseen permutation after 64 tasks. Online accuracy uses the incoming examples before each update, excluding replay.</p>
-<div class="data-table" id="table-4"><table>
+<div class="data-table" id="table-6"><table>
 <thead>
 <tr>
 <th style="text-align: left;">schedule</th>
@@ -287,7 +287,7 @@
 </tbody>
 </table></div>
 <p id="para-37">With 16 extra old examples alongside 64 new ones at each update after the first task:</p>
-<div class="data-table" id="table-5"><table>
+<div class="data-table" id="table-7"><table>
 <thead>
 <tr>
 <th style="text-align: left;">schedule</th>
@@ -370,9 +370,9 @@
 <li id="item-5"><p id="para-41">The reversed schedule has the same LR multiset as RMS. It scores well under fresh probes but learns more slowly during deployment. Large early updates are not uniformly harmful. Testing only the fresh probe could recommend a poor online policy.</p></li>
 </ul>
 <p id="para-42">The normalized schedule needs known task durations, and no special optimality of this shape is established. The following experiment compares a cosine on a longer stream.</p>
-<h3 data-at="0.334" data-num="5.2" data-page="8" id="sec-5.2">Transfer to a longer Fashion-MNIST stream</h3>
+<h3 data-at="0.462" data-num="5.2" data-page="8" id="sec-5.2">Transfer to a longer Fashion-MNIST stream</h3>
 <p id="para-43">Six new seeds 120–125, Fashion-MNIST, 128 tasks and 16 additional replayed samples per 64 new images from task two onward. The 16 old images in a batch share a single randomly drawn previous permutation. All arms use identical sample streams. Last eight tasks for late metrics. Probe copies use fresh AdamW on a new permutation without replay. One fixed test subset, 2,048 images.</p>
-<div class="data-table" id="table-6"><table>
+<div class="data-table" id="table-8"><table>
 <thead>
 <tr>
 <th style="text-align: left;">hidden LR</th>
@@ -430,10 +430,10 @@
 </table></div>
 <p id="para-44">In percent. RMS scales the second-moment mass profile by its root mean square over the task. Cosine uses <span class="math inline">1+\cos(\pi(k-.5)/128)</span>, also divided by its RMS. Decoupled shrinkage is constant.</p>
 <p id="para-45">Against unchanged LR, RMS raises online accuracy by 1.83 (paired SE .15) points and early held-out H16 by 5.61 (.79), while <strong>losing</strong> 4.48 (.95) on the previous task, all three signs consistent in 6/6. Final mean falls .47 (.23), and unseen fresh probe H128 rises .95 (.33). Against unnormalized M, RMS raises final mean by 1.65 (.23) and fresh H16 by 12.05 (1.21). Against cosine it improves online by .99 (.17), final mean by 1.87 (.17) and fresh H128 by 1.34 (.35), all in every seed. Prior-task accuracy is still 1.23 points below cosine. These results identify a useful profile to study, not a uniformly superior method. Other domains, random boundaries and different hyperparameters can reverse the tradeoff.</p>
-<h2 data-at="0.7427" data-num="6" data-page="8" id="sec-6">Equal opportunities to recalibrate</h2>
+<h2 data-at="0.0745" data-num="6" data-page="9" id="sec-6">Equal opportunities to recalibrate</h2>
 <p id="para-46">How much of the gap remains if each history can choose its own coordinates and learning rate with no access to another checkpoint? We cross five first-layer scales <span class="math inline">\{1/8,1/4,1/2,1,2\}</span>, five second-layer scales <span class="math inline">\{1/4,1/2,1,2,4\}</span> and five rates <span class="math inline">10^{-3}\{1/2,1,2,4,8\}</span>. Each transformation preserves the initial logits. Selection includes a separate no-update option. For penalty <span class="math inline">\omega\in\{0,1,4\}</span> the criterion is mean new accuracy plus <span class="math inline">\omega</span> times mean prior accuracy. The five-point rule maximizes new accuracy among candidates whose prior accuracy on the calibration fold is at most five percentage points below the corresponding no-update score. Ties favor higher retention, then a smaller log-distance to the default. Thus the cost of finding a useful intervention is the same for the two histories. A menu can demonstrate recoverable performance without identifying the full attainable set.</p>
 <p id="para-47">New seeds 210–217. Randomly separate 4,096 training images for calibration before <strong>any</strong> historical training. For each 64-task checkpoint, calibrate the same 125 scale <span class="math inline">\times</span> LR settings on four new permutations. Select separately within each history. Report on four more permutations, averaging over the <strong>entire 10,000-image test set</strong> and then over seeds. No donor, no replay. Evaluate each procedure against a no-update option as well. Only the last task is protected in this experiment.</p>
-<div class="data-table" id="table-7"><table>
+<div class="data-table" id="table-9"><table>
 <thead>
 <tr>
 <th style="text-align: left;">rule at H16</th>
@@ -502,17 +502,17 @@
 <li id="item-7"><p id="para-51">The early improvement does not certify long-run retention. Under equal weights, M-R on previous accuracy is -1.35 (.60) points at H16 and -7.49 (1.64) by H128. Under the calibrated five-point rule two R and three M seeds violate the bound at H16, and all eight per method violate it at H128. This is a comparison of expectation estimates, not a per-task safety guarantee.</p></li>
 </ol>
 <p id="para-52">These operating points do not establish a global optimum or an irreducible gap. The diagnostic is not a low-cost training method. It needs many probe fits, known boundaries and the ability to cache and restore checkpoints. Its role is to stress-test what a default LR measurement means.</p>
-<h2 data-at="0.662" data-num="7" data-page="9" id="sec-7">A fixed replay allowance</h2>
+<h2 data-at="0.7997" data-num="7" data-page="9" id="sec-7">A fixed replay allowance</h2>
 <p id="para-53">The calibration experiment allowed many forks from each learner. Can a prescribed intervention trade speed for less forgetting on a single trajectory? Here a small fraction of a fixed replay budget is redirected to the most recent task. No optimizer state is deleted.</p>
-<h3 data-at="0.7714" data-num="7.1" data-page="9" id="sec-7.1">Exact changes</h3>
+<h3 data-at="0.0745" data-num="7.1" data-page="10" id="sec-7.1">Exact changes</h3>
 <p id="para-54">Take the original constant-LR, uniform-replay stream as reference. Let T be the number of previous optimizer updates and H=128 the announced task duration. At local step k set</p>
 <p id="para-55"><span class="math display">a_k=b_k\left(H^{-1}\sum_{j=1}^H b_j^2\right)^{-1/2}.</span></p>
 <p id="para-56">Here <span class="math inline">b_k</span> is given by (1). Multiply hidden adaptive LR by <span class="math inline">a_k</span> and divide the AdamW decay coefficient by the same factor. Keep the readout at its nominal LR. At T=0 the multiplier is one. No first/second moment or step is reset.</p>
 <p id="para-57">Each update from task two onward has 64 incoming and 16 replay images. Normally sample an old task uniformly per replay slot and one of its stored examples uniformly. In the recent variant, with probability <span class="math inline">(1-\beta_1^H)/(H(1-\beta_1))\simeq .0781</span> at <span class="math inline">\beta_1=.9</span>, replace the selected task by the immediately previous one. This probability is constant over the task. The profile comes from averaging the first-moment decay law. It is a simple candidate, not a proved optimum or a claim of novelty for recent replay or cyclic learning rates.</p>
 <p id="para-58">Allocate memory equal to one task’s presentations (8,192 images in total), 128 per MNIST task or 64 per Fashion task. After completing each task, sample this quota from its actual training presentations without replacement by position; repeated images may occur. The simulator stores indices and the task permutation, using the dataset only to reconstruct those examples. It keeps the full data for main training and evaluation, so this is a limit on replay access, not on resident process memory. Every method uses the same new and replay counts. Different methods need not have the same movements.</p>
-<h3 data-at="0.3678" data-num="7.2" data-page="10" id="sec-7.2">Results</h3>
+<h3 data-at="0.4957" data-num="7.2" data-page="10" id="sec-7.2">Results</h3>
 <p id="para-59">Accuracy in percent. Tasks 57–64 for late MNIST (seeds 320–325) and 121–128 for late Fashion (330–335). All is final mean over every learned task. Probe uses a fresh optimizer on an extra, previously untouched permutation without replay. The denominator for an error bar is six paired seeds, not the number of tasks.</p>
-<div class="data-table" id="table-8"><table>
+<div class="data-table" id="table-10"><table>
 <thead>
 <tr>
 <th style="text-align: left;">data</th>
@@ -619,9 +619,9 @@
 </table></div>
 <p id="para-60">Against constant + uniform, RMS + recent gains 2.85 (.24 SE) and 1.90 (.17) points online, 12.14 (.85) and 5.82 (.41) at H16, all positive in every seed. The previous-task differences are -.42 (.38) and -.67 (.30), versus -3.65 (.41) and -6.08 (.57) using RMS alone. Final all-task differences are -.29 (.15) and -.37 (.22). Old accuracy is not proven equal. Even comparison with the stronger constant + recent baseline retains the online gain (+2.58 and +1.76) but the previous task now loses 1.35 and 1.88 points.</p>
 <p id="para-61"><strong>The problem has not vanished at larger lag.</strong> Relative to constant + uniform, the final mean at lag 2–7 changes by -.63 and -.57 points, lag 8–31 by -.50 and -.42, lag <span class="math inline">\ge</span>32 by -.02 and -.34. Compared with RMS alone, recent replay improves Fashion lag 2–7 by 2.24 (.41) but reduces fresh H128 by .68 (.21) in all six seeds. The proposed combination is strongest when online adaptation is important and a small measured retention cost is acceptable. Constant LR may be preferable if preserving the immediately preceding task dominates. No benchmark here licenses a hard retention bound.</p>
-<h2 data-at="0.0745" data-num="8" data-page="11" id="sec-8">Which optimizer states are comparable?</h2>
+<h2 data-at="0.2118" data-num="8" data-page="11" id="sec-8">Which optimizer states are comparable?</h2>
 <p id="para-62">In the next experiments we intervene on the feedforward blocks of pretrained language models. Clearing <span class="math inline">v</span> while retaining momentum changes more than the amount of history. It can leave the set of moment pairs that could have been produced by the same gradient stream. We first derive a control for this change. Bias correction and early effective step sizes have also been studied through local clocks [<a href="#cite.relative">6</a>] and the variance of adaptive rates [<a href="#cite.radam">7</a>]. Use AdamW with fixed <span class="math inline">0&lt;\beta_1,\beta_2&lt;1</span>, zero initial moments, epsilon outside the root, and the same input to both moments (here the gradient <em>after</em> global clipping). Work coordinate by coordinate with <strong>raw</strong> moments. Weight decay is decoupled.</p>
-<h3 data-at="0.2626" data-num="8.1" data-page="11" id="sec-8.1">A sharp consistency test and a constructive intervention</h3>
+<h3 data-at="0.4104" data-num="8.1" data-page="11" id="sec-8.1">A sharp consistency test and a constructive intervention</h3>
 <p id="para-63">For age <span class="math inline">t&gt;0</span> use reverse time <span class="math inline">j=0,\ldots,t-1</span> and weights <span class="math inline">a_j=(1-\beta_1)\beta_1^j</span>, <span class="math inline">b_j=(1-\beta_2)\beta_2^j</span>. Then</p>
 <p id="para-64"><span class="math display">m=\sum a_j g_j,\quad v=\sum b_j g_j^2,\quad
  C_t=\sum a_j^2/b_j
@@ -636,24 +636,24 @@
  \frac{AB}{A+B}\left(\frac{\beta_2 m}{\beta_1 C_t}
                    -\frac{(1-\beta_2)g}{1-\beta_1}\right)^2 .</span></p>
 <p id="para-70">The second term measures surprise relative to the minimum-energy history. It can refill a contracted denominator without any special recovery phase. Test <span class="math inline">v\gets m^2/C_t+\rho S_t</span> at selected boundaries, keeping <span class="math inline">m,t</span> and ordinary future AdamW. <span class="math inline">\rho=1</span> is retain, <span class="math inline">\rho=0</span> is called <strong>floor</strong> below. With <span class="math inline">0\le\rho\le1</span> this contracts only the residual and needs no extra persistent state. It still discards potentially valuable protective information. An alternative <span class="math inline">\rho v</span> can be equally small on average while violating the bound.</p>
-<h3 data-at="0.7616" data-num="8.2" data-page="11" id="sec-8.2">Why this particular floor?</h3>
+<h3 data-at="0.0745" data-num="8.2" data-page="12" id="sec-8.2">Why this particular floor?</h3>
 <p id="para-71">At any valid age <span class="math inline">u</span> the magnitude of the adaptive step in units of LR is at most <span class="math inline">\sqrt{C_u(1-\beta_2^u)}/(1-\beta_1^u)</span> for every coordinate, even for adversarial future gradients. At age 33 for (.9,.99) this is 1.28486. An incompatible <span class="math inline">(m,v)</span> can fail that bound on the very next step. For <span class="math inline">v&gt;0</span> the supremum over the next scalar gradient is</p>
 <p id="para-72"><span class="math display">\sup_g \frac{(\beta_1 m+(1-\beta_1)g)^2}
                  {\beta_2 v+(1-\beta_2)g^2}
  = \frac{\beta_1^2m^2}{\beta_2 v}+ B .</span></p>
 <p id="para-73">This follows from two-dimensional Cauchy–Schwarz. For <span class="math inline">m\ne0</span> take <span class="math inline">g=(1-\beta_1)\beta_2 v/[(1-\beta_2)\beta_1 m]</span>. Consequently the floor is also <strong>necessary</strong> for the usual epsilon-free bound to hold uniformly over the next input. This necessity is for unrestricted inputs and zero epsilon. With <span class="math inline">v=0,m\ne0</span> the ratio diverges as <span class="math inline">g\to0</span> and the practical adaptive step at zero gradient is <span class="math inline">\eta \beta_1 |m| /[(1-\beta_1^{t+1})\epsilon]</span>. Clipping the current gradient does not bound that amplification on the scale of a normal Adam step. Mismatching weights alone, while retaining both donor moments, does not break the moment inequality.</p>
-<h3 data-at="0.2561" data-num="8.3" data-page="12" id="sec-8.3">Clock equivalence</h3>
+<h3 data-at="0.367" data-num="8.3" data-page="12" id="sec-8.3">Clock equivalence</h3>
 <p id="para-74">Let <span class="math inline">D_u=1-\beta_2^u</span>, <span class="math inline">F_u=\sqrt{D_u}/(1-\beta_1^u)</span>. The adaptive term uses <span class="math inline">\eta F_u m/(\sqrt v+\epsilon\sqrt{D_u})</span>. For the same raw moments, one can reproduce reference clock <span class="math inline">u</span> with actual clock <span class="math inline">k</span> by setting at <strong>each step</strong></p>
 <p id="para-75"><span class="math display">\eta'=\eta F_u/F_k,\qquad
  \epsilon'=\epsilon\sqrt{D_u/D_k},\qquad
  \lambda'=\lambda F_k/F_u .</span></p>
 <p id="para-76">Here <span class="math inline">\lambda</span> is AdamW decay. All three changes are scoped to the affected parameters. This gives identical updates and hence identical paths in exact arithmetic under paired future randomness. LR alone misses the change in the effective epsilon, even on step one. When comparing two distinct initial second moments, clock equivalence does not remove their difference.</p>
-<h3 data-at="0.466" data-num="8.4" data-page="12" id="sec-8.4">Exact decomposition</h3>
+<h3 data-at="0.5769" data-num="8.4" data-page="12" id="sec-8.4">Exact decomposition</h3>
 <p id="para-77">At age T keep raw <span class="math inline">m_0</span>, clear v and consider the next k gradients. For one coordinate write <span class="math inline">r=\sqrt{v_k/(1-\beta_2^u)}</span>, where u is T+k or k, and let <span class="math inline">\tilde m</span> denote only the contribution of the k new gradients. The adaptive displacement is the sum</p>
 <p id="para-78"><span class="math display">A=-\frac{\eta\beta_1^k m_0}{(1-\beta_1^u)(r+\epsilon)},\qquad
  N=-\frac{\eta\tilde m}{(1-\beta_1^u)(r+\epsilon)} .</span></p>
 <p id="para-79">The moment bound immediately gives <span class="math inline">|N|\le \eta\sqrt{C_k(1-\beta_2^u)}/(1-\beta_1^u)</span>, even when u and k differ. Only A can be singular. This distinction gets lost if one studies the inverse RMS alone. It is also why ordinary Adam at initialization need not have unbounded step energy, even if its preconditioner has divergent variance. The distinction complements the variance analysis in RAdam.</p>
-<h3 data-at="0.7107" data-num="8.5" data-page="12" id="sec-8.5">Small-gradient mass gives a sharp threshold</h3>
+<h3 data-at="0.8216" data-num="8.5" data-page="12" id="sec-8.5">Small-gradient mass gives a sharp threshold</h3>
 <p id="para-80">Condition on a fixed law of input sequences. It may be a distribution of tasks or an empirical distribution over coordinates. Let <span class="math inline">F(s)=
 \mathbb E[m_0^2\,\mathbf 1_{\{r\le s\}}]</span> with finite second moment. By integrating the nonnegative kernel,</p>
 <p id="para-81"><span class="math display">I(\epsilon)=\mathbb E\frac{m_0^2}{(r+\epsilon)^2}
@@ -667,18 +667,18 @@
 </ul>
 <p id="para-87">Split the integral at any fixed small cutoff, bound F between <span class="math inline">(c\pm\delta)s^\alpha</span> on the lower interval and substitute <span class="math inline">s=\epsilon y</span>. For the first case the integral over y converges to the beta integral, for the second its integrand is asymptotic to 1/y. The upper part is bounded. The last case follows by monotone convergence. A mass of exact zeros with nonzero old momentum gives <span class="math inline">\alpha=0</span>. A nonsingular k-dimensional gradient density with positive continuous local conditional second moment gives <span class="math inline">\alpha=k</span> by ellipsoid volume. Thus in that model the first step diverges as <span class="math inline">\epsilon^{-1}</span> in energy, the second only logarithmically, and the third is finite. Correlated, repeated or silent gradients can invalidate the dimension count.</p>
 <p id="para-88">This is a fixed-input statement. Changing epsilon throughout a training run changes later gradients. On a finite coordinate array, below the smallest nonzero r only the atom or a finite limit remains. Do not extrapolate a fitted exponent to zero.</p>
-<h3 data-at="0.4213" data-num="8.6" data-page="13" id="sec-8.6">Clock comparison as a finite-scale measurement</h3>
+<h3 data-at="0.5243" data-num="8.6" data-page="13" id="sec-8.6">Clock comparison as a finite-scale measurement</h3>
 <p id="para-89">For k=1 let <span class="math inline">K=\sqrt{(1-\beta_2^{T+1})/(1-\beta_2)}</span> and <span class="math inline">R=(1-\beta_1^{T+1})/(1-\beta_1)</span>. Use <span class="math inline">r=|g|</span> in I. The ratio of RMS old contributions, restarted to retained clock, is exactly</p>
 <p id="para-90"><span class="math display">\frac R K\sqrt{\frac{I(\epsilon)}{I(K\epsilon)}} .</span></p>
 <p id="para-91">In the divergent power-law regime this tends to <span class="math inline">R/K^{\alpha/2}</span>. A smooth positive scalar density predicts 4.204 for T=32 and (.9,.99), an atom 9.691. At finite epsilon the same identity holds exactly for the <em>total</em> adaptive displacement if the weighting variable in I is changed from <span class="math inline">m_0^2</span> to <span class="math inline">(\beta_1m_0+(1-\beta_1)g)^2</span>. This is not an independent prediction from measured update norms. It specifies which distribution of small gradients to measure before the optimizer step.</p>
-<h2 data-at="0.6551" data-num="9" data-page="13" id="sec-9">Early and late adaptation on two text corpora</h2>
+<h2 data-at="0.7581" data-num="9" data-page="13" id="sec-9">Early and late adaptation on two text corpora</h2>
 <p id="para-92">We now leave the permutation stream. Additional pretraining age is measured in updates after loading a released checkpoint. Each fork inherits its own trained moments. The base learning rate is <span class="math inline">2\times10^{-5}</span>, the second decay is <span class="math inline">.99</span>, and global clipping uses norm one. We compare retention R with clearing just the MLP second moments (clear <span class="math inline">v</span>), contracting those moments (F), retaining them with the temporary multiplier in (1) (M), and a fresh optimizer (Z). The feedforward blocks are the only parameters modified by the partial interventions. The readout and the rest of the trained model continue to update. DistilGPT2 uses all 81,912,576 parameters. For Qwen only the specified top blocks train. Weights and optimizer state are paired at each fork. In the tables a positive contrast in language loss is a deterioration, the reverse of the sign convention for accuracy.</p>
-<h3 data-at="0.0745" data-num="9.1" data-page="14" id="sec-9.1">DistilGPT2</h3>
+<h3 data-at="0.1617" data-num="9.1" data-page="14" id="sec-9.1">DistilGPT2</h3>
 <p id="para-93">On DistilGPT2 the early same-domain effect of clearing v reverses by age 1024 in both independent text corpora. In the two directions of a strong domain switch, older models can benefit from a transiently larger MLP learning rate. It accelerates adaptation at an old-domain cost, even near comparable target loss. Removing v entirely does worse than that schedule in these older switch cells.</p>
 <p id="para-94">Four paired seeds 21–24, three nested checkpoints of the same uninterrupted training run, old optimizer always belongs to its own model. Full FP32, batch 2, 65 ordinary tokens (64 targets), no EOS, no padding. Distinct prefixes for source, continuation and test. WikiText-2 raw and IMDb. The same 128-update future stream is used at each age. Each seed has 128 held-out prefixes per domain. These are language losses on documents long enough to qualify, not IMDb sentiment accuracy. No repeats in training within a trajectory, no replay. Four seeds measure variability under the specified sampling scheme. The ages are lengths of additional training starting from a pretrained checkpoint.</p>
-<h3 data-at="0.3445" data-num="9.2" data-page="14" id="sec-9.2">Staying on the same corpus</h3>
+<h3 data-at="0.4351" data-num="9.2" data-page="14" id="sec-9.2">Staying on the same corpus</h3>
 <p id="para-95">Validation loss in nats/token. The first two numeric columns are absolute. All edits show H128 difference vs retain R. M is the retained-state second-moment mass schedule, F the consistent floor. Z is a fresh optimizer on all parameters.</p>
-<div class="data-table" id="table-9"><table>
+<div class="data-table" id="table-11"><table>
 <thead>
 <tr>
 <th style="text-align: left;">source</th>
@@ -755,9 +755,9 @@
 </tbody>
 </table></div>
 <p id="para-96">The paired SE for v at age 1024 is .0013 on Wiki and .0020 on IMDb, with harm in every seed. The improvement from simply continuing R at this age is about .005–.006. V loses more than that entire gain on average. The sign changes without a weight transplant.</p>
-<h3 data-at="0.627" data-num="9.3" data-page="14" id="sec-9.3">Switching corpus</h3>
+<h3 data-at="0.7205" data-num="9.3" data-page="14" id="sec-9.3">Switching corpus</h3>
 <p id="para-97">Each row switches to the other domain. Parentheses give the <em>source</em> contrast at the same horizon, so a positive parenthesis is additional forgetting. R itself forgets on average in every cell. The values of R’s absolute source loss change, by increasing age, are +.0985, +.1858, +.2379 from Wiki and +.1163, +.1574, +.1494 from IMDb.</p>
-<div class="data-table" id="table-10"><table>
+<div class="data-table" id="table-12"><table>
 <thead>
 <tr>
 <th style="text-align: left;">source</th>
@@ -827,19 +827,19 @@
 </tbody>
 </table></div>
 <p id="para-98">At age 1024, M’s target improvements at H32 are .0753 and .0768, shrinking at H128. Its H128 paired SE is .0008 and .0028 on target, .0026 and .0020 on source. The age-1024 target starts worse and finishes worse than age 32 under R, yet changes <em>more</em> in absolute magnitude. That comparison alone cannot diagnose an intrinsic ability to learn.</p>
-<h3 data-at="0.1274" data-num="9.4" data-page="15" id="sec-9.4">Two stronger controls</h3>
+<h3 data-at="0.2889" data-num="9.4" data-page="15" id="sec-9.4">Two stronger controls</h3>
 <ul>
 <li id="item-11"><p id="para-99"><strong>Actual norm matching.</strong> At every step use the norm of the full MLP displacement along F as an oracle scalar budget for R’s current MLP direction. Maximum observed relative error over 6,144 matched steps is 9.69e-5. At age 1024, this control minus F improves the target by .0016 (.0001 SE) and .0043 (.0003), and the source by .0036 (.0003) and .0017 (.0006). All six age <span class="math inline">\times</span> switch <strong>mean</strong> comparisons favor retaining the geometry on target. A mathematical floor addresses singularity, not optimal geometry. These are path interventions, not matched gradients after the initial fork.</p></li>
 <li id="item-12"><p id="para-100"><strong>Target progress matching.</strong> At age 1024 the first interpolated crossing of R’s H64 target level occurs at 45.6 and 42.7 steps under M. The extra source loss there is +.0664 and +.0327. Under clear v, the means are 58.3 and 53.6 steps and +.1392 and +.0766. For each of those four cells both measured bracketing source losses exceed R’s H64 source loss in every seed. The exact crossings are not observed. Under Z, source differences are +.0059 and -.0021 at 60.6 and 62.9 estimated steps. This check was motivated by looking at seed 21 and uses coarse checkpoints. Treat it as exploratory here.</p></li>
 </ul>
 <p id="para-101">The result argues against a blanket recommendation to delete second moments or repeatedly boost old models. Source progress, domain distance, horizon and the price of forgetting all enter the choice.</p>
-<figure data-at="0.066" data-page="16" id="figure-3"><img alt="Changes in language loss after 128 updates at different checkpoint ages." height="1095" loading="lazy" src="/papers/25689595/figure-3.png" width="1680"/><figcaption><strong>Figure 3. </strong>Language loss differences at 128 updates for a common continuation within each fork. Error bars summarize seed variation. Ages in a trajectory share prefixes.</figcaption></figure>
-<h3 data-at="0.48" data-num="9.5" data-page="15" id="sec-9.5">Qwen2.5-0.5B-Instruct</h3>
+<figure data-at="0.066" data-page="16" id="figure-3"><img alt="Loss differences at checkpoints of different ages." height="1095" loading="lazy" src="/papers/25689595/figure-3.png" width="1680"/><figcaption><strong>Figure 3. </strong>Language loss differences at 128 updates for a common continuation within each fork. Error bars summarize seed variation. Ages in a trajectory share prefixes.</figcaption></figure>
+<h3 data-at="0.6414" data-num="9.5" data-page="15" id="sec-9.5">Qwen2.5-0.5B-Instruct</h3>
 <p id="para-102">In Qwen2.5-0.5B-Instruct, <strong>all 48 paired H128 comparisons</strong> favor keeping AdamW over clearing the MLP second moment. They also favor keeping AdamW over the mass schedule M, a temporary increase of the MLP learning rate with all state intact. The smallest losses added by these interventions were .04544 and .01144 nats/token respectively. There are four seeds, <em>not</em> 48 independent replicates. All three ages share a prefix, and the contexts share checkpoints. The first two seeds were visible during the design of the LR test. Seeds 23 and 24 completed the original experiment.</p>
 <p id="para-103">Only the top six blocks are trained (89,474,304 parameters including 78,446,592 in MLPs). All other parameters, including embeddings and the head, are frozen. Same optimizer settings, batch, number of prediction targets and data protocol as for DistilGPT2. Tokenizer, eligible documents, tuned subset, pretraining and model differ. The training ages below are <em>additional</em> updates after release.</p>
-<h3 data-at="0.7363" data-num="9.6" data-page="15" id="sec-9.6">Continue within the corpus</h3>
+<h3 data-at="0.508" data-num="9.6" data-page="16" id="sec-9.6">Continue within the corpus</h3>
 <p id="para-104">Mean over four seeds. Start and R are absolute language losses. Other columns are H128 contrasts to R. Positive values are worse. F is a minimum coherent moment floor, Z a new optimizer on all trained blocks.</p>
-<div class="data-table" id="table-11"><table>
+<div class="data-table" id="table-13"><table>
 <thead>
 <tr>
 <th style="text-align: left;">corpus</th>
@@ -915,9 +915,9 @@
 </tr>
 </tbody>
 </table></div>
-<h3 data-at="0.6558" data-num="9.7" data-page="16" id="sec-9.7">Switch to the other corpus</h3>
+<h3 data-at="0.7384" data-num="9.7" data-page="16" id="sec-9.7">Switch to the other corpus</h3>
 <p id="para-105">H128 target contrasts, with additional source loss vs R in parentheses. R itself forgets. Its source loss changes by +.1113, +.1340 and +.1408 for Wiki first and +.2660, +.2499 and +.2148 for IMDb first.</p>
-<div class="data-table" id="table-12"><table>
+<div class="data-table" id="table-14"><table>
 <thead>
 <tr>
 <th style="text-align: left;">source</th>
@@ -989,11 +989,11 @@
 <p id="para-106">At age 1024 M initially looks attractive. The target differences to R for Wiki <span class="math inline">\to</span> IMDb are -.0661, -.0464, +.0606, +.0402 at H1, H8, H32 and H128. For IMDb <span class="math inline">\to</span> Wiki they are -.0141, -.0360, +.0312, +.0411. H128 paired SEs are .0019 and .0014. Clear v never reaches R’s H64 target reference at a measured step on any of the 24 switches. M does so on just one of eight age-1024 switches. Z reaches it on all eight. The differences between Z and R at H128 are small relative to those caused by partial resets. A tiny gain in new loss often has a cost on the old corpus.</p>
 <p id="para-107">At matched MLP movement, the retained-direction oracle minus F has H128 target differences +.0047 and +.0037, and source differences -.0074 and -.0320 at age 1024. The sign of the target result differs from DistilGPT2. Maximum relative step matching error was 2.15e-5 or less. Both controls are worse on average than R on the target in each of the twelve age, direction and context combinations.</p>
 <p id="para-108"><strong>Implication.</strong> Speed measured over eight steps would select a policy that sacrifices both target and source by step 128. Comparisons at one common numeric LR also confound how close each regime is to a useful step size. No causal effect of model size has been isolated.</p>
-<h2 data-at="0.3548" data-num="10" data-page="17" id="sec-10">How much of an ordering can a single number explain?</h2>
+<h2 data-at="0.4821" data-num="10" data-page="17" id="sec-10">How much of an ordering can a single number explain?</h2>
 <p id="para-109">A common response to conflicting probes is to look for an intrinsic checkpoint statistic. There are two distinct possible failures. A candidate statistic might predict one test badly. Alternatively, two tests may disagree so that even a retrospective ranking with access to every outcome must miss some of the comparisons. We measure both effects on the same histories. The latter test uses the pairwise disagreement objective of rank aggregation [<a href="#cite.kemeny">12</a>]. <strong>Retrospective finding.</strong> In the same seven MNIST training procedures, a higher effective rank of activations on the last task correctly orders 15.9% of comparisons on the next task at age 8, but 81.0% at age 64. Adding replay gives 34.1% at age 64. Those are matched pairs within seed and age, always probing a copy with fresh AdamW. This is a reason to test what a statistic measures before using it as an alarm. It does not refute spectral mechanisms in other settings.</p>
-<h3 data-at="0.585" data-num="10.1" data-page="17" id="sec-10.1">Retrospective forecast scores</h3>
+<h3 data-at="0.7122" data-num="10.1" data-page="17" id="sec-10.1">Retrospective forecast scores</h3>
 <p id="para-110">Use six seeds 60–65, with the same MNIST permutations and batches. Pair every two of seven histories R, M, floor, area, RMS, reversed RMS and flat. The future test always uses a new optimizer for 16 updates on the same unused permutation within seed. At each age, predict that the model with the larger signal will score higher. Ignore exact ties in outcome, give half credit for ties in the signal. Average first within a seed. Percent correct. Higher means better for all columns, with weight negated. The rows share paths. A coin flip has expected agreement 50%.</p>
-<div class="data-table" id="table-13"><table>
+<div class="data-table" id="table-15"><table>
 <thead>
 <tr>
 <th style="text-align: left;">old samples per step</th>
@@ -1064,13 +1064,13 @@
 </table></div>
 <p id="para-111">The rank here is <span class="math inline">\exp H(w)</span> for singular values of centered hidden activations normalized by their sum. Active counts units positive at least once, weight is the second hidden matrix norm, recent online is mean pre-update training accuracy on the last eight tasks. The old archive computed ranks on unlabeled <strong>test inputs</strong>. New rank sees the future permutation, last rank does not. All signals come from the unmodified parent, including those logged in the probe table. Test labels were used to measure performance. The same 2,048 images recur with different permutations. The two signals have different information available to them.</p>
 <p id="para-112">The early vs late reversal under no replay holds separately in all six seeds. Last-rank agreement ranges from 4.8% to 23.8% at age 8, and 71.4% to 90.5% at age 64. With replay at age 64 it ranges from 19.0% to 42.9%. These are not independent pair trials. Small weight tracks future speed rather well in this collection, but in the last replay row its agreement with <strong>previous-task</strong> accuracy after the fresh H128 probe is 31.7%. That signal is also sensitive to pure changes of units. A single late success is weak evidence of a portable diagnostic.</p>
-<h3 data-at="0.2827" data-num="10.2" data-page="18" id="sec-10.2">A ceiling on any common ranking</h3>
+<h3 data-at="0.4454" data-num="10.2" data-page="18" id="sec-10.2">A ceiling on any common ranking</h3>
 <p id="para-113">Suppose a scalar ordering has to serve several evaluators. For a fixed panel let <span class="math inline">V_{ij}</span> be the number of evaluators whose score for i exceeds j by more than a declared indifference band. Even with access to the realized future results, the best order of a set S satisfies</p>
 <p id="para-114"><span class="math display">F(S)=\max_{i\in S}\left[\sum_{j\in S-\{i\}} V_{ij}
                       +F(S-\{i\})\right],\qquad F(\varnothing)=0 .</span></p>
 <p id="para-115">Choose the top history then recurse. Divide by total votes. This is ordinary optimal rank aggregation. Ties with half credit cannot increase the optimum since breaking them uniformly at random preserves their expected score. Different panels ask different questions. An upper bound on this <strong>finite table</strong> is not a population limit, a lower bound on the cost of choosing a single winner, or a statement that all weightings of the evaluators are meaningful.</p>
 <p id="para-116">At the last age, first average each score over seeds, then find the exact ceiling. Each cell reports zero band and one percentage point band. With the latter, near-tied comparisons are omitted separately in each evaluator. Rows are different menus of histories.</p>
-<div class="data-table" id="table-14"><table>
+<div class="data-table" id="table-16"><table>
 <thead>
 <tr>
 <th style="text-align: left;">training data</th>
@@ -1120,29 +1120,207 @@
 </table></div>
 <p id="para-117">Optimizer-only varies R, Z, M and floor <strong>for everyone</strong> at H16. The bounded experiments logged only R and Z. Horizon uses Z, joint averages the H128 new and previous scores under Z. Three uses adds mean H16 accuracy on the last eight actual tasks, including each history’s own training procedure. This last score is a <em>past</em> deployment score. It is deliberately included to test interpreting it as the same ranking as a future audit. It is not a third independent future task. The Fashion and bounded panels have four histories each and very few pair comparisons. A high ceiling after dropping ties may come from hardly any remaining constraints.</p>
 <p id="para-118">A useful negative check: the no-replay MNIST optimizer panel has six dissenting votes out of 84 but changing the optimizer-specific choice among histories gains <strong>zero</strong> on a leave-one-seed-out test. The single winner can agree despite lower-rank disagreements. When scores are mixed across the three uses, the same procedure gains 3.62 percentage points, averaged over evaluation rules and held-out seeds. Replay reduces that gain to .79 points. In the bounded panels it is negative. Selectors trained on overlapping folds are dependent. The aim is to distinguish ranking conflicts from consequential decision errors.</p>
-<h3 data-at="0.127" data-num="10.3" data-page="19" id="sec-10.3">Mechanistic lead</h3>
+<h3 data-at="0.2998" data-num="10.3" data-page="19" id="sec-10.3">Mechanistic lead</h3>
 <p id="para-119">With <span class="math inline">a</span> active units, put <span class="math inline">r=\exp H(w)</span> and pad <span class="math inline">w</span> with zeros to length <span class="math inline">a</span>. The entropy identity gives</p>
 <p id="para-120"><span class="math display">\log r=\log a-D_{\rm KL}(w\|\operatorname{Uniform}_a).</span></p>
 <p id="para-121">Thus rank can increase through more active channels or through a flatter spectrum of a fixed active set. In the exploratory MNIST tables <em>higher spectral concentration</em> <span class="math inline">a/r</span> on last-task inputs orders the fresh H16 score correctly 83%, 83%, 73% without replay and 80%, 78%, 70% with replay. This candidate was derived after viewing these data. It fails on other panels, including 33% on the last Fashion replay comparison and 42% on bounded MNIST.</p>
-<h3 data-at="0.3331" data-num="10.4" data-page="19" id="sec-10.4">A decision with a specified cost</h3>
+<h3 data-at="0.5059" data-num="10.4" data-page="19" id="sec-10.4">A decision with a specified cost</h3>
 <p id="para-122">There is a useful distinction between a rank error and a deployment loss. Let <span class="math inline">s_{ihe}</span> be the score of history <span class="math inline">h</span> on seed <span class="math inline">i</span> under evaluation <span class="math inline">e</span>, all in accuracy points. For each omitted seed <span class="math inline">i</span> let <span class="math inline">h_{-i}</span> maximize the equally weighted mean over the other seeds and all evaluations, and let <span class="math inline">h_{-i,e}</span> maximize it under <span class="math inline">e</span> alone. The gain we report for allowing the choice to depend on the evaluation is <span class="math display">\frac1{|\mathcal I|\,|\mathcal E|}\sum_{i,e}
  \big(s_{i,h_{-i,e},e}-s_{i,h_{-i},e}\big).</span> Even a pair of evaluators with a common winning history can disagree on every pair of the remaining histories. With seven histories that gives fifteen disputed pairs and six unanimous ones. At most <span class="math inline">(15+12)/42</span> of the votes can be satisfied, even though the gain from knowing which evaluator is active can be exactly zero. Conversely, a disagreement about the top two can matter with few rank errors if their score difference is large. This is why the last-age table reports agreement separately from choice utility.</p>
-<h2 data-at="0.6098" data-num="11" data-page="19" id="sec-11">Interpretation</h2>
-<p id="para-123">Three changes of experiment put numbers on three different statements. In native coordinates, repeated rewarming is expensive on a fresh probe. The scale exchange assigns a substantial share of this cost to units, yet leaves a gap at matched scales. Calibrating both histories narrows the gap again. The result depends on what is protected during selection, and a rule chosen at H16 need not keep the previous task at H128. These are separate cohorts. Their differences cannot be subtracted to form a single causal decomposition.</p>
-<p id="para-124">For an operational comparison we would report the current predictor before any update, the score of the actual continuing learner, and a common fork with its optimizer and horizon specified. When the interpretation depends on an irreversible loss of learning ability, a function-preserving change of coordinates is a cheap challenge in a homogeneous network. Equal-budget calibration is a stronger, more expensive challenge. In text adaptation a later source score can be decisive even if the early target result is favorable. A forecast that chooses one of several checkpoints should also be judged on the gain from its choice. Disagreement in the middle of a ranking may cost nothing at deployment.</p>
-<p id="para-125"><strong>Scope.</strong> The image experiments isolate parameter units using known task boundaries, fixed durations, repeated source images and a small homogeneous network. The text experiments use small batches, short continuations and two pretrained models with different trainable subsets. They test time dependence under actual continued optimization. The exact scale-exchange experiment was conducted on the image networks. Whether comparable exchanges invert rankings in large language models, or on task streams without marked boundaries, remains open.</p>
-<p id="para-126"><strong>Data and code.</strong> The supplement includes individual run tables and configurations, analysis scripts, and training code. Reported standard errors of differences use paired seeds. Repeated measures within a trajectory and votes across pairs share checkpoints. The released models and source corpora are obtained separately.</p>
-<p id="para-127"><strong>Disclosures.</strong> The authors used OpenAI Codex for the derivations, software, numerical analysis, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
-<h2 data-at="0.338" data-page="20" id="references">References</h2>
-<p class="bib" data-at="0.338" data-page="20" id="cite.dohare"><strong>[1] </strong>S. Dohare et al. Loss of plasticity in deep continual learning. <em>Nature</em> 632 (2024), 768–774. <a href="https://doi.org/10.1038/s41586-024-07711-7" rel="noopener" target="_blank">doi:10.1038/s41586-024-07711-7</a>.</p>
-<p class="bib" data-at="0.3795" data-page="20" id="cite.lyle"><strong>[2] </strong>C. Lyle et al. Understanding plasticity in neural networks. <em>ICML</em> (2023). <a href="https://proceedings.mlr.press/v202/lyle23b.html" rel="noopener" target="_blank">PMLR 202</a>.</p>
-<p class="bib" data-at="0.4028" data-page="20" id="cite.lyle2"><strong>[3] </strong>C. Lyle et al. Disentangling the causes of plasticity loss in neural networks. <a href="https://arxiv.org/abs/2402.18762" rel="noopener" target="_blank">arXiv:2402.18762</a>.</p>
-<p class="bib" data-at="0.4261" data-page="20" id="cite.dinh"><strong>[4] </strong>L. Dinh, R. Pascanu, S. Bengio and Y. Bengio. Sharp minima can generalize for deep nets. <em>ICML</em> (2017). <a href="https://arxiv.org/abs/1703.04933" rel="noopener" target="_blank">arXiv:1703.04933</a>.</p>
-<p class="bib" data-at="0.4644" data-page="20" id="cite.adamw"><strong>[5] </strong>I. Loshchilov and F. Hutter. Decoupled weight decay regularization. <em>ICLR</em> (2019). <a href="https://arxiv.org/abs/1711.05101" rel="noopener" target="_blank">arXiv:1711.05101</a>.</p>
-<p class="bib" data-at="0.4877" data-page="20" id="cite.relative"><strong>[6] </strong>B. Ellis et al. Adam on local time. Addressing nonstationarity in RL with relative Adam timesteps. <a href="https://arxiv.org/abs/2412.17113" rel="noopener" target="_blank">arXiv:2412.17113</a>.</p>
-<p class="bib" data-at="0.5229" data-page="20" id="cite.radam"><strong>[7] </strong>L. Liu et al. On the variance of the adaptive learning rate and beyond. <em>ICLR</em> (2020). <a href="https://arxiv.org/abs/1908.03265" rel="noopener" target="_blank">arXiv:1908.03265</a>.</p>
-<p class="bib" data-at="0.5493" data-page="20" id="cite.hernandez"><strong>[8] </strong>J. F. Hernandez-Garcia, T. Figliolia and B. Millidge. Can scale save us from plasticity loss in large language models? <a href="https://arxiv.org/abs/2606.24752" rel="noopener" target="_blank">arXiv:2606.24752</a>.</p>
-<p class="bib" data-at="0.587" data-page="20" id="cite.prediction"><strong>[9] </strong>J. Wang et al. Predicting plasticity in deep continual learning. A theoretical perspective. <a href="https://arxiv.org/abs/2605.09044" rel="noopener" target="_blank">arXiv:2605.09044</a>.</p>
-<p class="bib" data-at="0.6229" data-page="20" id="cite.dynamics"><strong>[10] </strong>Y. Ren et al. Learning dynamics of continual learning. A unified view of data attribution, forgetting, and plasticity loss. <a href="https://arxiv.org/abs/2609.33620" rel="noopener" target="_blank">arXiv:2609.33620</a>.</p>
-<p class="bib" data-at="0.6637" data-page="20" id="cite.coles"><strong>[11] </strong>P. Mi et al. CoLES. A continual learning evaluation suite for forgetting and plasticity in LLM post-training. <a href="https://arxiv.org/abs/2612.40958" rel="noopener" target="_blank">arXiv:2612.40958</a>.</p>
-<p class="bib" data-at="0.7021" data-page="20" id="cite.kemeny"><strong>[12] </strong>J. G. Kemeny. Mathematics without numbers. <em>Daedalus</em> 88 (1959), 577–591.</p>
+<h2 data-at="0.7826" data-num="11" data-page="19" id="s:long">Learning after 1,024 environments</h2>
+<p id="para-123">The scale exchange asks which differences can be moved at test time. Now change one training rule from the first update. Can the learner complete a long stream faster at learning than when it began? We compare each history to its initial state, then challenge both with the same new optimizer.</p>
+<h3 data-at="0.0745" data-num="11.1" data-page="20" id="sec-11.1">Moving the decay to the readout</h3>
+<p id="para-124">For a bias-free three-layer ReLU branch, ordinary SGD gives <span class="math inline">W_i'=\rho W_i-\eta G_i</span> with gradient <span class="math inline">G_i</span>, <span class="math inline">\eta=.08</span> and <span class="math inline">\rho=1-.008\eta</span>. Set <span class="math display">(\widetilde W_1,\widetilde W_2,\widetilde W_3)
+   =(\rho^{-1}W'_1,\rho^{-1}W'_2,\rho^2W'_3).</span> The two updates from a common starting point give identical logits on <em>every</em> input by positive homogeneity. In the second form the old weights have multipliers <span class="math inline">(1,1,\rho^3)</span> and the learning rates are <span class="math inline">(\eta/\rho,\eta/\rho,\eta\rho^2)</span>. Thus the entire scalar decay can be assigned to the readout with a compensating change in step sizes. At the next step gradients are recomputed in each representation. Iterating the recipe does not transport SGD along previous rescalings. The resulting difference in learning is what we measure.</p>
+<h3 data-at="0.3" data-num="11.2" data-page="20" id="sec-11.2">Two streams and the same future</h3>
+<p id="para-125">We sum logits from 24 parallel branches, each with two width-six hidden layers. The model has 76,032 parameters on 512-dimensional frozen ImageNet ResNet18 features of CIFAR-100, and 115,200 on Fashion-MNIST pixels [<a href="#cite.cifar">13</a>, <a href="#cite.fashion">14</a>, <a href="#cite.resnet">15</a>]. Center each example across coordinates and normalize its length to eight. Each environment lasts 128 cross-entropy updates on balanced batches of 100 sampled with replacement. The learner sees no boundary flag. We run 1,024 environments without resetting the state. Across two datasets, six paired orders (5821–5826) and eleven treatments this amounts to 17,301,504 historical updates with repeated images.</p>
+<p id="para-126"><strong>Conflicting labels.</strong> Reserve 20 CIFAR classes. Each environment samples ten of the remaining 80 and assigns them randomly to the same ten outputs. Reserved classes are new relative to the history, not necessarily to the external feature pretraining. On Fashion-MNIST the class meanings stay fixed while each environment draws a new permutation of the 784 pixels.</p>
+<p id="para-127"><strong>Two evaluations.</strong> Measure ongoing performance in the last 64 environments under each training rule. In addition, copy the learner at ages <span class="math inline">0,16,64,256,512,1024</span>. From each copy train independently on two fixed future environments, always using fresh momentum-free SGD at .08 with uniform .008 decay. The two groups of ten held-out classes or two held-out permutations, examples and their order are paired across histories and ages. Average probes <em>within</em> each seed. Evaluation uses 64 held-out examples per class for acquisition and ten per class on historical panels. Standard errors use six paired seeds.</p>
+<figure data-at="0.066" data-page="21" id="figure-4"><img alt="Adaptation to two future environments after up to 1,024 environments." height="571" loading="lazy" src="/papers/25689595/figure-4.png" width="1550"/><figcaption><strong>Figure 4. </strong>Learning the same two future environments from copies of each history. The six sampled ages are equally spaced on the axis. Bars denote standard errors across orders. The middle panel changes only the probe horizon.</figcaption></figure>
+<figure data-at="0.3455" data-page="21" id="table-1"><figcaption><strong>Table 1. </strong>Test accuracy (%) after 16 / 128 steps. Late uses the running learner. Fork uses a fresh common optimizer after 1,024 environments.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">History</th>
+<th style="text-align: center;">CIFAR-100 features Late</th>
+<th style="text-align: center;">CIFAR-100 features Fork</th>
+<th style="text-align: center;">Fashion-MNIST Late</th>
+<th style="text-align: center;">Fashion-MNIST Fork</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Uniform .008</td>
+<td style="text-align: center;">45.12 / 78.88</td>
+<td style="text-align: center;">45.42 / 78.98</td>
+<td style="text-align: center;">66.87 / 77.45</td>
+<td style="text-align: center;">66.64 / 77.24</td>
+</tr>
+<tr>
+<td style="text-align: left;">Initial squared-norm gaps</td>
+<td style="text-align: center;">77.64 / 88.32</td>
+<td style="text-align: center;">73.01 / 86.60</td>
+<td style="text-align: center;">67.75 / 77.67</td>
+<td style="text-align: center;">67.04 / 77.43</td>
+</tr>
+<tr>
+<td style="text-align: left;">No decay</td>
+<td style="text-align: center;">19.83 / 38.64</td>
+<td style="text-align: center;">17.79 / 31.85</td>
+<td style="text-align: center;">65.16 / 77.37</td>
+<td style="text-align: center;">65.07 / 77.58</td>
+</tr>
+<tr>
+<td style="text-align: left;">Uniform .0005</td>
+<td style="text-align: center;">42.78 / 80.34</td>
+<td style="text-align: center;">43.37 / 81.39</td>
+<td style="text-align: center;">71.33 / 80.21</td>
+<td style="text-align: center;">71.30 / 80.35</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fixed hidden norms</td>
+<td style="text-align: center;">77.80 / 88.36</td>
+<td style="text-align: center;">71.91 / 86.59</td>
+<td style="text-align: center;">67.99 / 78.04</td>
+<td style="text-align: center;">67.06 / 77.81</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output only</td>
+<td style="text-align: center;">86.23 / 89.83</td>
+<td style="text-align: center;">76.88 / 86.43</td>
+<td style="text-align: center;">66.41 / 76.98</td>
+<td style="text-align: center;">67.07 / 76.90</td>
+</tr>
+<tr>
+<td style="text-align: left;">AdamW</td>
+<td style="text-align: center;">19.15 / 76.72</td>
+<td style="text-align: center;">46.98 / 72.11</td>
+<td style="text-align: center;">52.38 / 75.50</td>
+<td style="text-align: center;">46.55 / 68.85</td>
+</tr>
+<tr>
+<td style="text-align: left;">Two hidden, dense</td>
+<td style="text-align: center;">50.55 / 81.98</td>
+<td style="text-align: center;">51.58 / 82.10</td>
+<td style="text-align: center;">65.04 / 77.17</td>
+<td style="text-align: center;">67.50 / 77.36</td>
+</tr>
+<tr>
+<td style="text-align: left;">Dense, no decay</td>
+<td style="text-align: center;">53.16 / 80.26</td>
+<td style="text-align: center;">47.37 / 77.10</td>
+<td style="text-align: center;">64.61 / 76.72</td>
+<td style="text-align: center;">64.06 / 76.64</td>
+</tr>
+<tr>
+<td style="text-align: left;">One hidden</td>
+<td style="text-align: center;">45.83 / 85.31</td>
+<td style="text-align: center;">47.46 / 85.85</td>
+<td style="text-align: center;">62.09 / 76.12</td>
+<td style="text-align: center;">59.62 / 76.00</td>
+</tr>
+<tr>
+<td style="text-align: left;">Linear</td>
+<td style="text-align: center;">24.79 / 82.47</td>
+<td style="text-align: center;">27.16 / 82.32</td>
+<td style="text-align: center;">58.47 / 73.75</td>
+<td style="text-align: center;">57.20 / 73.89</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-128">In the first seven rows the architecture is fixed. Every 32 steps the gap rule restores the initial adjacent squared-norm differences by compensating rescalings. The norm rule restores both hidden norms instead. AdamW uses .001 with decay .01. Dense controls take the largest common hidden width within the branch parameter budget. The linear control is smaller. The comparison fixes update count, with no claim of equal wall-clock cost.</p>
+<p id="para-129"><strong>When age helps.</strong> Before historical training the branch network scores 11.71, 47.85 and 86.12 on the CIFAR probes at steps 0, 16 and 128. The output-only history starts lower at 9.23 but gains <span class="math inline">29.023\pm2.591</span> points over its younger self by step 16. It beats uniform decay by <span class="math inline">31.458\pm1.858</span> points. Both signs agree across all six pairs. By step 128 the advantage over its younger self is only <span class="math inline">0.313\pm0.475</span> points. Without decay the step-16 trajectory is 47.9, 59.5, 60.2, 51.3, 39.3, 17.8. Ending the study at 64 environments would correctly report improvement and miss the later collapse.</p>
+<p id="para-130">On Fashion-MNIST weak uniform decay gains <span class="math inline">23.242\pm2.786</span> points over its initial state at step 16 and <span class="math inline">8.893\pm0.199</span> at step 128. Output-only decay differs from ordinary decay by <span class="math inline">+0.430</span> and <span class="math inline">-0.339</span>, respectively, with three of six positive in either comparison. Effective placement depends on the stream.</p>
+<p id="para-131"><strong>What has been retained?</strong> On CIFAR, let <span class="math inline">N_{ij}</span> count how often class <span class="math inline">i</span> required output <span class="math inline">j</span>. Even a perfect class recognizer using one static output per image on the common historical panel can score at most <span class="math inline">\sum_i\max_j N_{ij}/\sum_{ij}N_{ij}</span> since the same examples recur. This ceiling averages 14.577%. After output-only training the latest environment scores 93.33, the first sixteen 9.43 and the entire history 10.05. After the probe the last figure is 10.01. Fashion lacks this forced label conflict, yet weak uniform decay scores only 12.58 on the entire history before the probe and 12.54 after it. Faster acquisition alone cannot establish successful retention.</p>
+<h2 data-at="0.1118" data-num="12" data-page="22" id="sec-12">Can the operation that repairs a checkpoint maintain it?</h2>
+<p id="para-132">A second cohort (6821–6826) separates a one-time intervention from running the same idea throughout training. It uses the same CIFAR design with new orders. Consider a hidden branch with input <span class="math inline">H</span>, activation <span class="math inline">\phi</span>, weights <span class="math inline">B,V</span> and a compensating linear path <span class="math inline">R</span>. Assume <span class="math inline">\phi(z)-\phi(-z)=z</span>, as for ReLU. Let <span class="math inline">e(z)=\phi(z)-z/2</span>, <span class="math inline">P=R+BV/2</span>. Then <span class="math display">HR+\phi(HB)V=HP+e(HB)V.</span> The right-hand side is invariant under any column sign change <span class="math inline">B\mapsto BS</span> with diagonal <span class="math inline">S^2=I</span>. In original coordinates take <span class="math inline">R_s=P-BSV/2</span>. We start with <span class="math inline">R=0</span>; the extension costs 1,440 extra scalars. The paired positive and negative features relate this construction to CReLU [<a href="#cite.crelu">16</a>]. We average parameter updates after returning them to shared coordinates.</p>
+<div class="statement" data-at="0.3419" data-page="22" id="theorem-12.1"><p id="para-133"><strong>Proposition 12.1</strong> (Exact finite-step average). Let <span class="math inline">D</span> be the output derivative, <span class="math inline">A=H^\top D</span>, <span class="math inline">G_B=H^\top[(DV^\top)\odot e'(HB)]</span>, <span class="math inline">G_V=e(HB)^\top D</span>. Use <span class="math inline">e'(0)=0</span> at a kink. For <span class="math inline">i=b,v</span> write <span class="math inline">\eta_i,\rho_i</span> for step size and shrinkage. In each representation update both weights with SGD and multiply <span class="math inline">R_s</span> by <span class="math inline">\rho_b\rho_v</span> without a data gradient. Put <span class="math display">\bar B=\rho_b B-\eta_b G_B,\quad D_b=-\eta_b A V^\top/2,\qquad
+ \bar V=\rho_v V-\eta_v G_V,\quad D_v=-\eta_v B^\top A/2.</span> The mean updated coordinates over all signs equal <span class="math display">B^+=\bar B,\qquad V^+=\bar V,\qquad
+ P^+=\rho_b\rho_v P+(\bar B D_v+D_b\bar V)/2.</span></p></div>
+
+<p id="para-134"><em>Proof.</em> By the chain rule <span class="math inline">B_s^+ S=\bar B+D_b S</span> and <span class="math inline">V_s^+=\bar V+S D_v</span>. The gradient entering <span class="math inline">H</span> does not depend on <span class="math inline">S</span>. Expand <span class="math inline">P_s^+=\rho_b\rho_v R_s+B_s^+ V_s^+/2</span>. Terms with a single unpaired <span class="math inline">S</span> average to zero and consecutive signs cancel. Even the all-positive and all-negative choices suffice for the same average. This identity is exact for one update. It does not commute with taking the next gradient at different parameters. <span class="math inline">\square</span></p>
+<figure data-at="0.6231" data-page="22" id="table-2"><figcaption><strong>Table 2. </strong>Forks from the end of the second cohort. Ordinary and averaged updates start with the same predictor. Entries are accuracy in percent. Previous is measured after the fork.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">History</th>
+<th style="text-align: right;">Ordinary 16</th>
+<th style="text-align: right;">Ordinary 128</th>
+<th style="text-align: right;">Ordinary previous</th>
+<th style="text-align: right;">Averaged 16</th>
+<th style="text-align: right;">Averaged 128</th>
+<th style="text-align: right;">Averaged previous</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">No decay</td>
+<td style="text-align: right;">19.38</td>
+<td style="text-align: right;">39.64</td>
+<td style="text-align: right;">17.45</td>
+<td style="text-align: right;">60.99</td>
+<td style="text-align: right;">82.71</td>
+<td style="text-align: right;">13.07</td>
+</tr>
+<tr>
+<td style="text-align: left;">Periodic random sign</td>
+<td style="text-align: right;">12.84</td>
+<td style="text-align: right;">17.23</td>
+<td style="text-align: right;">12.27</td>
+<td style="text-align: right;">13.33</td>
+<td style="text-align: right;">17.38</td>
+<td style="text-align: right;">13.26</td>
+</tr>
+<tr>
+<td style="text-align: left;">Uniform decay</td>
+<td style="text-align: right;">34.80</td>
+<td style="text-align: right;">59.11</td>
+<td style="text-align: right;">20.26</td>
+<td style="text-align: right;">34.73</td>
+<td style="text-align: right;">58.35</td>
+<td style="text-align: right;">21.32</td>
+</tr>
+<tr>
+<td style="text-align: left;">Output only</td>
+<td style="text-align: right;">75.30</td>
+<td style="text-align: right;">84.77</td>
+<td style="text-align: right;">19.09</td>
+<td style="text-align: right;">73.09</td>
+<td style="text-align: right;">85.34</td>
+<td style="text-align: right;">26.93</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-135">For each history we fork twice onto disjoint held-out classes. Both rules use step .08 and decay .008. Starting scores match on 1,480 checked examples per fork. From the no-decay history the averaged step gains <span class="math inline">41.615\pm4.747</span> points at horizon 16. From the random-sign history it gains less than a point. That history counts closed units on the current batch every 31 steps, flips an equal number of randomly chosen units, and compensates the linear path.</p>
+<p id="para-136">Now apply averaging from the beginning. Without decay it achieves 40.31 / 80.05 in the final 64 environments, above periodic random changes (13.60 / 20.23) but similar to drawing a single orientation afresh each step and returning to shared coordinates (42.10 / 78.75). With output-only decay the averaged method reaches 71.69 / 83.55 on fresh probes, below the simpler output-only rule (75.30 / 84.77). The simpler rule has more inactive intermediate units, 9.35 against 1.34 of 144 on diagnostic inputs. Counting active units would recommend the slower of the two histories.</p>
+<h2 data-at="0.1974" data-num="13" data-page="23" id="sec-13">Why an exact training gain can miss the effect</h2>
+<p id="para-137">The previous comparisons use a new batch to tell the histories apart. Could training progress and the optimizer state suffice? A two-example construction gives an obstruction for this choice of diagnostics.</p>
+<div class="statement" data-at="0.2971" data-page="23" id="theorem-13.1"><p id="para-138"><strong>Proposition 13.1</strong>. For every <span class="math inline">N</span> there are two paths with the same initial linear predictor, training gradients, Adam moments, proposals, deployed lengths and current-example loss reductions for <span class="math inline">N</span> steps, while mean risk strictly increases on one and strictly decreases on the other at every step.</p></div>
+
+<p id="para-139"><em>Proof.</em> Use alternating <span class="math inline">x_j=(1,3s_j)</span>, <span class="math inline">s_j=(-1)^{j-1}</span>, zero labels, unit Huber threshold and initial <span class="math inline">w=(4,0)</span>. Set <span class="math inline">\beta=.9,\gamma=.99,\epsilon=10^{-8},\eta=.5/N</span> with zero initial moments. On the positive linear part the gradient is <span class="math inline">x_j</span>, the corrected second moment is <span class="math inline">(1,9)</span> and the proposal is <span class="math display">D_j=-\eta(h_0,s_j c_j h_1),\quad h_0=(1+\epsilon)^{-1},\quad
+ h_1=3/(3+\epsilon),\quad c_j=\frac{1-\beta}{1+\beta}\frac{1-(-\beta)^j}{1-\beta^j}.</span> Here <span class="math inline">1/19\le c_j\le1</span>. Project onto the line perpendicular to the exponential input mean and restore length <span class="math inline">\|D_j\|</span>. Initialize the mean in its two-cycle. With smoothing weight .02 use the current mean <span class="math inline">(1,s_j/33)</span>, and with weight <span class="math inline">103/245</span> use the previous mean <span class="math inline">(1,-103s_j/129)</span>. These expressions follow by solving the two-period recursion. The normalized projected directions are respectively <span class="math display">u=(1,-33s_j)/\sqrt{1090},\qquad v=(-103,-129s_j)/(5\sqrt{1090}).</span> Their scalar products with the current input both equal <span class="math inline">-98/\sqrt{1090}</span>. Yet mean risk is <span class="math inline">w_1-.5</span>, so it rises by <span class="math inline">\|D_j\|/\sqrt{1090}</span> or falls by <span class="math inline">20.6\|D_j\|/\sqrt{1090}</span>. Each prediction changes cumulatively by at most <span class="math inline">\sqrt{10}\sqrt 2 N\eta=\sqrt5&lt;3</span>. This keeps both examples in the assumed linear region and closes the induction. <span class="math inline">\square</span></p>
+<p id="para-140">The construction matches the reductions, not the pre-update losses or deployed directions. In particular a single additional evaluation on the other example exposes the difference. It motivates retaining a paired independent probe even when optimizer telemetry is unusually complete.</p>
+<h2 data-at="0.7405" data-num="14" data-page="23" id="sec-11">Interpretation</h2>
+<p id="para-141">A single change of scale can reverse a comparison. Repeating a change of scale throughout training has a distinct effect. The long histories separate acquisition speed, late accuracy and retention even under a common future, while the two-example construction explains why the current loss reduction alone cannot summarize all three.</p>
+<p id="para-142">The shorter histories quantify how much the evaluation procedure matters. In native coordinates, repeated rewarming is expensive on a fresh probe. The scale exchange assigns a substantial share of this cost to units, yet leaves a gap at matched scales. Calibrating both histories narrows the gap again. The result depends on what is protected during selection, and a rule chosen at H16 need not keep the previous task at H128. These are separate cohorts. Their differences cannot be subtracted to form a single causal decomposition.</p>
+<p id="para-143">For an operational comparison we would report the current predictor before any update, the score of the actual continuing learner, and a common fork with its optimizer and horizon specified. When the interpretation depends on an irreversible loss of learning ability, a function-preserving change of coordinates is a cheap challenge in a homogeneous network. Equal-budget calibration is a stronger, more expensive challenge. In text adaptation a later source score can be decisive even if the early target result is favorable. A forecast that chooses one of several checkpoints should also be judged on the gain from its choice. Disagreement in the middle of a ranking may cost nothing at deployment.</p>
+<p id="para-144"><strong>Scope.</strong> The image experiments isolate parameter units using known task boundaries, fixed durations, repeated source images and a small homogeneous network. The text experiments use small batches, short continuations and two pretrained models with different trainable subsets. They test time dependence under actual continued optimization. The exact scale-exchange experiment was conducted on the image networks. Whether comparable exchanges invert rankings in large language models, or on task streams without marked boundaries, remains open.</p>
+<p id="para-145"><strong>Data and code.</strong> The supplement includes individual run tables and configurations, analysis scripts, and training code. Reported standard errors of differences use paired seeds. Repeated measures within a trajectory and votes across pairs share checkpoints. The released models and source corpora are obtained separately.</p>
+<p id="para-146"><strong>Disclosures.</strong> The authors used OpenAI Codex for the derivations, software, numerical analysis, figures and manuscript preparation. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.5661" data-page="24" id="references">References</h2>
+<p class="bib" data-at="0.5661" data-page="24" id="cite.dohare"><strong>[1] </strong>S. Dohare et al. Loss of plasticity in deep continual learning. <em>Nature</em> 632 (2024), 768–774. <a href="https://doi.org/10.1038/s41586-024-07711-7" rel="noopener" target="_blank">doi:10.1038/s41586-024-07711-7</a>.</p>
+<p class="bib" data-at="0.6076" data-page="24" id="cite.lyle"><strong>[2] </strong>C. Lyle et al. Understanding plasticity in neural networks. <em>ICML</em> (2023). <a href="https://proceedings.mlr.press/v202/lyle23b.html" rel="noopener" target="_blank">PMLR 202</a>.</p>
+<p class="bib" data-at="0.6309" data-page="24" id="cite.lyle2"><strong>[3] </strong>C. Lyle et al. Disentangling the causes of plasticity loss in neural networks. <a href="https://arxiv.org/abs/2402.18762" rel="noopener" target="_blank">arXiv:2402.18762</a>.</p>
+<p class="bib" data-at="0.6541" data-page="24" id="cite.dinh"><strong>[4] </strong>L. Dinh, R. Pascanu, S. Bengio and Y. Bengio. Sharp minima can generalize for deep nets. <em>ICML</em> (2017). <a href="https://arxiv.org/abs/1703.04933" rel="noopener" target="_blank">arXiv:1703.04933</a>.</p>
+<p class="bib" data-at="0.6925" data-page="24" id="cite.adamw"><strong>[5] </strong>I. Loshchilov and F. Hutter. Decoupled weight decay regularization. <em>ICLR</em> (2019). <a href="https://arxiv.org/abs/1711.05101" rel="noopener" target="_blank">arXiv:1711.05101</a>.</p>
+<p class="bib" data-at="0.7158" data-page="24" id="cite.relative"><strong>[6] </strong>B. Ellis et al. Adam on local time. Addressing nonstationarity in RL with relative Adam timesteps. <a href="https://arxiv.org/abs/2412.17113" rel="noopener" target="_blank">arXiv:2412.17113</a>.</p>
+<p class="bib" data-at="0.751" data-page="24" id="cite.radam"><strong>[7] </strong>L. Liu et al. On the variance of the adaptive learning rate and beyond. <em>ICLR</em> (2020). <a href="https://arxiv.org/abs/1908.03265" rel="noopener" target="_blank">arXiv:1908.03265</a>.</p>
+<p class="bib" data-at="0.7774" data-page="24" id="cite.hernandez"><strong>[8] </strong>J. F. Hernandez-Garcia, T. Figliolia and B. Millidge. Can scale save us from plasticity loss in large language models? <a href="https://arxiv.org/abs/2606.24752" rel="noopener" target="_blank">arXiv:2606.24752</a>.</p>
+<p class="bib" data-at="0.8151" data-page="24" id="cite.prediction"><strong>[9] </strong>J. Wang et al. Predicting plasticity in deep continual learning. A theoretical perspective. <a href="https://arxiv.org/abs/2605.09044" rel="noopener" target="_blank">arXiv:2605.09044</a>.</p>
+<p class="bib" data-at="0.851" data-page="24" id="cite.dynamics"><strong>[10] </strong>Y. Ren et al. Learning dynamics of continual learning. A unified view of data attribution, forgetting, and plasticity loss. <a href="https://arxiv.org/abs/2609.33620" rel="noopener" target="_blank">arXiv:2609.33620</a>.</p>
+<p class="bib" data-at="0.0745" data-page="25" id="cite.coles"><strong>[11] </strong>P. Mi et al. CoLES. A continual learning evaluation suite for forgetting and plasticity in LLM post-training. <a href="https://arxiv.org/abs/2612.40958" rel="noopener" target="_blank">arXiv:2612.40958</a>.</p>
+<p class="bib" data-at="0.1084" data-page="25" id="cite.kemeny"><strong>[12] </strong>J. G. Kemeny. Mathematics without numbers. <em>Daedalus</em> 88 (1959), 577–591.</p>
+<p class="bib" data-at="0.1324" data-page="25" id="cite.cifar"><strong>[13] </strong>A. Krizhevsky. Learning multiple layers of features from tiny images. Technical report (2009).</p>
+<p class="bib" data-at="0.1557" data-page="25" id="cite.fashion"><strong>[14] </strong>H. Xiao, K. Rasul and R. Vollgraf. Fashion-MNIST. <a href="https://arxiv.org/abs/1708.07747" rel="noopener" target="_blank">arXiv:1708.07747</a>.</p>
+<p class="bib" data-at="0.179" data-page="25" id="cite.resnet"><strong>[15] </strong>K. He et al. Deep residual learning for image recognition. CVPR (2016).</p>
+<p class="bib" data-at="0.2022" data-page="25" id="cite.crelu"><strong>[16] </strong>W. Shang et al. Understanding and improving convolutional neural networks via concatenated rectified linear units. <a href="https://proceedings.mlr.press/v48/shang16.html" rel="noopener" target="_blank">ICML (2016)</a>.</p>

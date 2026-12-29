@@ -8159,32 +8159,60 @@
   ],
   "25689593": [
     {
-      "page": 24,
+      "page": 28,
       "text": "C. Andreopoulos et al. The GENIE neutrino Monte Carlo generator. Nucl. Instrum. Methods A 614 (2010), 87–104. arXiv:0905.2517."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "GENIE Collaboration. Generator release R-3_08_00. See the linked source routines in Sections 4–6."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "J. Schwehr, D. Cherdack and R. Gran. GENIE implementation of IFIC Valencia model for QE-like 2p2h neutrino-nucleus cross section. arXiv:1601.02038."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "S. Dolan, G. D. Megias and S. Bolognesi. Implementation of the SuSAv2-MEC 1p1h and 2p2h models in GENIE and analysis of nuclear effects in T2K measurements. arXiv:1905.08556."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "M. Wang et al. The AME 2020 atomic mass evaluation (II). Chinese Phys. C 45 (2021), 030003."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "MicroBooNE Collaboration. Inclusive and electron-neutrino simulation samples. doi:10.5281/zenodo.8370883 and doi:10.5281/zenodo.7261921."
     },
     {
-      "page": 24,
+      "page": 28,
       "text": "MicroBooNE Collaboration. New theory-driven GENIE tune for MicroBooNE. arXiv:2110.14028."
+    },
+    {
+      "page": 28,
+      "text": "T2K Collaboration, Phys. Rev. D 98 (2018), 032003. doi:10.1103/PhysRevD.98.032003. Data release v1p3."
+    },
+    {
+      "page": 28,
+      "text": "NuWro Collaboration, NuWro 25.11, commit b9b1ea9c."
+    },
+    {
+      "page": 28,
+      "text": "J. Nieves, J. E. Amaro and M. Valverde, Phys. Rev. C 70 (2004), 055503. Erratum, doi:10.1103/PhysRevC.72.019902."
+    },
+    {
+      "page": 28,
+      "text": "H. Prasad et al., Phys. Rev. D 111 (2025), 036032, doi:10.1103/PhysRevD.111.036032."
+    },
+    {
+      "page": 28,
+      "text": "JSNS^2 Collaboration, visible-energy measurement and supplemental data, arXiv:2409.01383."
+    },
+    {
+      "page": 28,
+      "text": "Ghent HF-CRPA implementation in GENIE, arXiv:2110.14601."
+    },
+    {
+      "page": 28,
+      "text": "Atomic Mass Data Center, AME 2026. The new acceptance and channel tests use this table."
     }
   ],
   "25689589": [
@@ -8233,52 +8261,68 @@
   ],
   "25689595": [
     {
-      "page": 20,
+      "page": 24,
       "text": "S. Dohare et al. Loss of plasticity in deep continual learning. Nature 632 (2024), 768–774. doi:10.1038/s41586-024-07711-7."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "C. Lyle et al. Understanding plasticity in neural networks. ICML (2023). PMLR 202."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "C. Lyle et al. Disentangling the causes of plasticity loss in neural networks. arXiv:2402.18762."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "L. Dinh, R. Pascanu, S. Bengio and Y. Bengio. Sharp minima can generalize for deep nets. ICML (2017). arXiv:1703.04933."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "I. Loshchilov and F. Hutter. Decoupled weight decay regularization. ICLR (2019). arXiv:1711.05101."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "B. Ellis et al. Adam on local time. Addressing nonstationarity in RL with relative Adam timesteps. arXiv:2412.17113."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "L. Liu et al. On the variance of the adaptive learning rate and beyond. ICLR (2020). arXiv:1908.03265."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "J. F. Hernandez-Garcia, T. Figliolia and B. Millidge. Can scale save us from plasticity loss in large language models? arXiv:2606.24752."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "J. Wang et al. Predicting plasticity in deep continual learning. A theoretical perspective. arXiv:2605.09044."
     },
     {
-      "page": 20,
+      "page": 24,
       "text": "Y. Ren et al. Learning dynamics of continual learning. A unified view of data attribution, forgetting, and plasticity loss. arXiv:2609.33620."
     },
     {
-      "page": 20,
+      "page": 25,
       "text": "P. Mi et al. CoLES. A continual learning evaluation suite for forgetting and plasticity in LLM post-training. arXiv:2612.40958."
     },
     {
-      "page": 20,
+      "page": 25,
       "text": "J. G. Kemeny. Mathematics without numbers. Daedalus 88 (1959), 577–591."
+    },
+    {
+      "page": 25,
+      "text": "A. Krizhevsky. Learning multiple layers of features from tiny images. Technical report (2009)."
+    },
+    {
+      "page": 25,
+      "text": "H. Xiao, K. Rasul and R. Vollgraf. Fashion-MNIST. arXiv:1708.07747."
+    },
+    {
+      "page": 25,
+      "text": "K. He et al. Deep residual learning for image recognition. CVPR (2016)."
+    },
+    {
+      "page": 25,
+      "text": "W. Shang et al. Understanding and improving convolutional neural networks via concatenated rectified linear units. ICML (2016)."
     }
   ],
   "25689591": [
@@ -8475,32 +8519,200 @@
   ],
   "25721012": [
     {
-      "page": 10,
+      "page": 21,
+      "text": "H. Lee. A counting version of Petersen’s 2-factor theorem. arXiv:2610.10424."
+    },
+    {
+      "page": 22,
+      "text": "P. Csikvári and A. Imolay. Covers, orientations and factors. arXiv:1905.06678."
+    },
+    {
+      "page": 22,
+      "text": "C. Greenhill, B. D. McKay and X. Wang. Asymptotic enumeration of sparse 0–1 matrices with irregular row and column sums. J. Combin. Theory Ser. A 113 (2006), 291–324."
+    },
+    {
+      "page": 22,
       "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "A. Schrijver. Counting 1-factors in regular bipartite graphs. J. Combin. Theory Ser. B 72 (1998), 122–135."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "E. R. Canfield and B. D. McKay. Asymptotic enumeration of dense 0-1 matrices with equal row sums and equal column sums. Electron. J. Combin. 12 (2005), (R29). Theorem 1."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "W. Hoeffding. On the distribution of the number of successes in independent trials. Ann. Math. Statist. 27 (1956), 713–721."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "L. Gurvits and J. Leake. Counting matchings via capacity preserving operators. arXiv:1804.04351."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "M. Hasheminezhad, M. Isaev, B. D. McKay and R.-R. Zhang. On Pauling’s residual entropy estimate for regular graphs with growing degree. arXiv:2509.20671."
     },
     {
-      "page": 10,
+      "page": 22,
       "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate. doi:10.5281/zenodo.25628520."
+    }
+  ],
+  "25759031": [
+    {
+      "page": 8,
+      "text": "S. Alexander and R. Orbach. Density of states on fractals: fractons. J. Physique Lett. 43 (1982), L625–L631."
+    },
+    {
+      "page": 8,
+      "text": "G. Kozma and A. Nachmias. The Alexander–Orbach conjecture holds in high dimensions. arXiv:0806.1442."
+    },
+    {
+      "page": 8,
+      "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
+    },
+    {
+      "page": 8,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 8,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 8,
+      "text": "X. Cao and W. Xiao. Brownian motion and the microscopic clock of critical Ising paths. doi:10.5281/zenodo.25721008."
+    }
+  ],
+  "25759400": [
+    {
+      "page": 5,
+      "text": "M. B. Hastings. An area law for one-dimensional quantum systems. J. Stat. Mech. (2007), P08024."
+    },
+    {
+      "page": 5,
+      "text": "G. Grimmett, T. J. Osborne and P. F. Scudo. Entanglement in the quantum Ising model. J. Stat. Phys. 131 (2008), 305–339."
+    },
+    {
+      "page": 5,
+      "text": "G. Grimmett, T. J. Osborne and P. F. Scudo. Bounded entanglement entropy in the quantum Ising model. J. Stat. Phys. 178 (2020), 281–296. arXiv:1906.11954."
+    },
+    {
+      "page": 5,
+      "text": "M. Aizenman and S. Warzel. Entanglement entropy bounds for pure states of rapid decorrelation. doi:10.1007/s00220-025-05324-3."
+    },
+    {
+      "page": 5,
+      "text": "S. Karlin and Y. Rinott. Classes of orderings of measures and related correlation inequalities. I. Multivariate totally positive distributions. J. Multivariate Anal. 10 (1980), 467–498."
+    },
+    {
+      "page": 5,
+      "text": "C. Fortuin, P. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Comm. Math. Phys. 22 (1971), 89–103."
+    },
+    {
+      "page": 5,
+      "text": "A. Winter. Tight uniform continuity bounds for quantum entropies. arXiv:1507.07775."
+    }
+  ],
+  "25759402": [
+    {
+      "page": 4,
+      "text": "C. S. Gardner, Bound on the energy available from a plasma, Phys. Fluids 6 (1963), 839–840."
+    },
+    {
+      "page": 4,
+      "text": "E. J. Kolmes, P. Helander and N. J. Fisch, Available energy from diffusive and reversible phase space rearrangements, arXiv:2004.01310."
+    },
+    {
+      "page": 4,
+      "text": "P. Helander and R. J. J. Mackenbach, Available energy of plasmas with small fluctuations, J. Plasma Phys. 90 (2024), doi:10.1017/S0022377824000746."
+    },
+    {
+      "page": 4,
+      "text": "C. Henderson, S. Snelson and A. Tarfulea, Local solutions of the Landau equation with rough, slowly decaying initial data, doi:10.1016/j.anihpc.2020.04.004."
+    },
+    {
+      "page": 4,
+      "text": "N. Guillen and L. Silvestre, The Landau equation does not blow up, arXiv:2311.09420."
+    },
+    {
+      "page": 4,
+      "text": "L. B. Wilson III et al., Electron energy partition across interplanetary shocks. I. Methodology and data product, doi:10.3847/1538-4365/ab22bd."
+    }
+  ],
+  "25759442": [
+    {
+      "page": 4,
+      "text": "O. Lalakulich, U. Mosel and K. Gallmeister, Energy reconstruction in quasielastic scattering in the MiniBooNE and T2K experiments, arXiv:1208.3678."
+    },
+    {
+      "page": 4,
+      "text": "K. Abe et al. (T2K), Phys. Rev. D 98 (2018), 032003, doi:10.1103/PhysRevD.98.032003, Eqs. (6)–(8), Table I, Sec. IV G."
+    },
+    {
+      "page": 4,
+      "text": "T2K Collaboration, transverse and inferred kinematics data release, v1p3, https://t2k-experiment.org/results/2018-transverse-cc0pi/."
+    },
+    {
+      "page": 4,
+      "text": "B. Bourguille, J. Nieves and F. Sanchez, JHEP 04 (2021), 004, Eqs. (4.7)–(4.9), doi:10.1007/JHEP04(2021)004."
+    },
+    {
+      "page": 4,
+      "text": "NUISANCE collaboration, FitUtils.cxx, revision 90d529c, lines 1192–1251."
+    },
+    {
+      "page": 4,
+      "text": "Atomic Mass Data Center, AME 2026 mass table."
+    }
+  ],
+  "25759500": [
+    {
+      "page": 32,
+      "text": "H. Ohsugi and K. Shibata, Roots of the Ehrhart polynomial of hypersimplices, arXiv:1304.7587."
+    },
+    {
+      "page": 32,
+      "text": "M. Katzman, The Hilbert series of algebras of the Veronese type, Comm. Algebra 33 (2005), 1141–1146."
+    },
+    {
+      "page": 32,
+      "text": "C. P. Hughes and A. Nikeghbali, The zeros of random polynomials cluster uniformly near the unit circle, arXiv:math/0406376."
+    }
+  ],
+  "25759513": [
+    {
+      "page": 6,
+      "text": "Y. Leviathan, M. Kalman and Y. Matias, Fast inference from transformers via speculative decoding, ICML (2023), arXiv:2211.17192."
+    },
+    {
+      "page": 6,
+      "text": "C. Chen et al., Accelerating large language model decoding with speculative sampling, arXiv:2302.01318."
+    },
+    {
+      "page": 6,
+      "text": "X. Miao et al., SpecInfer, arXiv:2305.09781."
+    },
+    {
+      "page": 6,
+      "text": "T. Cai et al., Medusa, arXiv:2401.10774."
+    },
+    {
+      "page": 6,
+      "text": "Thinking Machines Lab, Defeating nondeterminism in LLM inference (2025)."
+    },
+    {
+      "page": 6,
+      "text": "R. Gond, A. K. Kamath, R. Ramjee and A. Panwar, LLM-42: Enabling determinism in LLM inference with verified speculation, arXiv:2601.17768."
+    },
+    {
+      "page": 6,
+      "text": "Y. Yao, Y. Xia, S. Wang and D. Zhuo, Parallel prefix verification for speculative generation, arXiv:2605.04263."
+    },
+    {
+      "page": 6,
+      "text": "B. Hui et al., Qwen2.5-Coder technical report, arXiv:2409.12186."
     }
   ]
 }

@@ -13,6 +13,7 @@
     "Airy function": "Q409415",
     "Airy functions": "Q409415",
     "Airy zeros": null,
+    "Alexander–Orbach conjecture": null,
     "Algorithmic complexity": null,
     "Algorithmic group theory": null,
     "All-pairs shortest paths": null,
@@ -76,6 +77,7 @@
     "Convex optimization": "Q463359",
     "Convex order": null,
     "Correlation inequalities": "Q5172854",
+    "Coulomb collisions": "Q869411",
     "Covariance rank": null,
     "Critical exponents": "Q901927",
     "Critical phenomena": "Q900634",
@@ -136,6 +138,7 @@
     "Extreme degrees": null,
     "FIELDS": "Q56278925",
     "FK-Ising model": null,
+    "FK–Ising": null,
     "FK–Ising model": null,
     "Facet transversals": null,
     "Factor complexity": null,
@@ -173,6 +176,7 @@
     "Galactic dynamics": null,
     "Gale duality": null,
     "Galton–Watson trees": null,
+    "Gardner available energy": null,
     "Gaussian precision learning": null,
     "Gaussian processes": "Q1496376",
     "Gaussian time series": null,
@@ -222,6 +226,7 @@
     "Kempner number": "Q138028016",
     "Kronecker blocks": null,
     "Labelled Markov chains": null,
+    "Landau equation": null,
     "Langevin dynamics": "Q6485978",
     "Laplace transforms": "Q199691",
     "Latent Gaussian models": null,
@@ -281,7 +286,9 @@
     "Nielsen transformations": "Q15021036",
     "Nikolskii inequalities": null,
     "Nilpotency class": null,
+    "NuWro": null,
     "Observation times": null,
+    "Ohsugi–Shibata conjecture": null,
     "One-counter automata": null,
     "One-counter languages": null,
     "Online competitive algorithms": null,
@@ -411,6 +418,7 @@
     "Substring compositions": null,
     "Supermodularity": null,
     "Symbolic dynamics": "Q1350838",
+    "T2K": null,
     "Tag systems": "Q3267583",
     "Time reversal": null,
     "Time-space tradeoffs": null,
@@ -458,6 +466,7 @@
     "anti-Monge matrices": null,
     "approximation schemes": null,
     "approximation theory": "Q774123",
+    "area law": null,
     "arithmetic progressions": "Q170008",
     "arithmetical hierarchy": "Q669094",
     "aspect ratio constraints": null,
@@ -486,6 +495,7 @@
     "character sums": "Q5073749",
     "charged-current interactions": null,
     "checksum": "Q218341",
+    "code completion": null,
     "coefficient inequalities": null,
     "combinatorial degenerations": null,
     "complete caps": null,
@@ -520,6 +530,7 @@
     "definite languages": null,
     "dense matter": null,
     "detector artifacts": null,
+    "deterministic inference": null,
     "diffusion coefficient": null,
     "diffusion on metric graphs": null,
     "diluted Ising model": null,
@@ -529,6 +540,7 @@
     "effective finiteness": null,
     "effectively closed sets": null,
     "electron recoil": null,
+    "entanglement entropy": null,
     "entanglement fidelity": null,
     "entropy": null,
     "entropy bounds": null,
@@ -559,6 +571,7 @@
     "fractional two-factors": null,
     "free groups": "Q431078",
     "freeness problem": null,
+    "function-preserving transformations": null,
     "galaxy redshifts": null,
     "galaxy spectroscopy": null,
     "generalized snake posets": null,
@@ -578,6 +591,7 @@
     "hypersimplices": null,
     "hypothesis testing": null,
     "identifiability": "Q1656753",
+    "incipient infinite cluster": null,
     "incremental inference": null,
     "infinite Post correspondence problem": null,
     "information spectrum": null,
@@ -597,6 +611,8 @@
     "iterated function systems": "Q1502167",
     "k-modal subsequences": null,
     "k-regret queries": null,
+    "kappa distributions": null,
+    "kinetic theory": null,
     "large deviations": null,
     "large language models": "Q115305900",
     "lattice geometry": null,
@@ -628,6 +644,7 @@
     "muon polarimetry": null,
     "navigable graphs": null,
     "near-critical percolation": null,
+    "neutrino energy reconstruction": null,
     "neutrino interactions": null,
     "neutrino oscillations": "Q509021",
     "neutrino-nucleus scattering": null,
@@ -663,26 +680,32 @@
     "probabilistic automata": null,
     "probabilistic number theory": "Q7246860",
     "projective multidegrees": null,
+    "proton kinematics": null,
     "pseudorandomness": null,
     "quadratic characters": null,
     "quadratic normalizers": null,
     "quadratic residuals": null,
     "quadrature": null,
     "quality assessment": null,
+    "quantum Ising model": null,
     "quantum channels": "Q2122176",
+    "quantum correlations": "Q7269027",
     "quantum error correction": "Q1536431",
+    "quasielastic scattering": "Q7269496",
     "radial stability": null,
     "radial velocities": "Q240105",
     "random clusters": null,
     "random currents": null,
     "random graphs": "Q910404",
     "random lifts": null,
+    "random longitudinal fields": null,
     "random permutations": "Q3375503",
     "random regular graphs": "Q7291988",
     "random simplices": null,
     "random tensor networks": null,
     "random trees": "Q14942679",
     "random walk capacity": null,
+    "random walks": "Q856741",
     "random-cluster model": null,
     "range searching": "Q3421947",
     "rank correlation": "Q3753228",
@@ -724,11 +747,13 @@
     "solution-free sets": null,
     "spanning trees": "Q831672",
     "spectrahedral shadows": null,
+    "spectral dimension": "Q112182592",
     "spectral edge": null,
     "spectral graph theory": "Q3180727",
     "spectral rigidity": null,
     "spectral theory": "Q2409122",
     "spectroscopy": "Q483666",
+    "speculative decoding": "Q139963345",
     "spherical harmonics": "Q877100",
     "square packing": null,
     "square-root bound": null,
@@ -766,8 +791,10 @@
     "transaction histories": null,
     "transformers": null,
     "transit timing": null,
+    "tree verification": null,
     "triangle cuttings": null,
     "truncated moments": null,
+    "two-factors": null,
     "uncertain decay": null,
     "undecidability": null,
     "uniform estimates": null,
@@ -776,11 +803,13 @@
     "video evaluation": null,
     "video reward models": null,
     "weak epsilon-nets": null,
+    "weight decay": "Q3567085",
     "weighted subsequences": null,
     "window observations": null,
     "word equations": "Q131320069",
     "word morphisms": null,
-    "zero trajectories": null
+    "zero trajectories": null,
+    "zeros of polynomials": null
   },
   "entities": {
     "Q107132312": {
@@ -801,6 +830,9 @@
       "ru": "модель Изинга",
       "ar": "نموذج إيزينج",
       "id": "model Ising"
+    },
+    "Q112182592": {
+      "en": "Spectral dimension"
     },
     "Q11246292": {
       "en": "signed graph",
@@ -965,6 +997,12 @@
     },
     "Q138028016": {
       "en": "Kempner number"
+    },
+    "Q139963345": {
+      "en": "Speculative decoding",
+      "zh": "推测解码",
+      "ko": "추측 디코딩",
+      "pt": "Decodificação especulativa"
     },
     "Q141252220": {
       "en": "Semilinear set"
@@ -1850,6 +1888,12 @@
       "pt": "sequência de Davenport–Schinzel",
       "ru": "Последовательность Дэвенпорта — Шинцеля"
     },
+    "Q3567085": {
+      "en": "weight decay",
+      "zh": "权值衰减",
+      "fr": "weight decay",
+      "it": "weight decay"
+    },
     "Q358014": {
       "en": "Adler-32",
       "zh": "Adler-32",
@@ -2411,6 +2455,18 @@
       "ja": "パルサータイミングアレイ",
       "fr": "Chronométrage de réseau de pulsars"
     },
+    "Q7269027": {
+      "en": "quantum correlation",
+      "zh": "量子关联",
+      "zh-hant": "量子關聯",
+      "ko": "양자 상관관계",
+      "pt": "Correlação quântica"
+    },
+    "Q7269496": {
+      "en": "quasielastic scattering",
+      "zh": "準彈性散射",
+      "de": "Quasielastische Streuung"
+    },
     "Q7291988": {
       "en": "Random regular graph"
     },
@@ -2724,6 +2780,22 @@
       "tr": "mıknatıslanma",
       "vi": "từ hóa"
     },
+    "Q856741": {
+      "en": "random walk",
+      "zh": "随机漫步",
+      "zh-hant": "隨機漫步",
+      "ja": "ランダムウォーク",
+      "ko": "무작위 행보",
+      "fr": "marche aléatoire",
+      "de": "Random Walk",
+      "es": "camino aleatorio",
+      "pt": "passeio aleatório",
+      "it": "passeggiata aleatoria",
+      "ru": "Случайное блуждание",
+      "ar": "سير عشوائي",
+      "id": "Langkah acak",
+      "tr": "Rastgele Yürüyüş"
+    },
     "Q85791185": {
       "en": "order polytope"
     },
@@ -2760,6 +2832,13 @@
       "ar": "هالة المادة المظلمة",
       "id": "Halo materi gelap",
       "tr": "Karanlık madde halesi"
+    },
+    "Q869411": {
+      "en": "Coulomb collision",
+      "zh": "庫侖碰撞",
+      "ja": "クーロン衝突",
+      "ko": "쿨롱 충돌",
+      "pt": "Colisão de Coulomb"
     },
     "Q874709": {
       "en": "computational geometry",

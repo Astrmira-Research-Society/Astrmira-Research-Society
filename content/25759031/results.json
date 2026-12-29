@@ -1,0 +1,44 @@
+[
+  {
+    "id": "spectral-dimension",
+    "title": "The Alexander–Orbach law for point conditioning",
+    "statement": "On the point incipient infinite cluster of critical nearest-neighbour FK–Ising in dimension d ≥ 7, the continuous-time walk with unit conductance on every open edge has return probability t^(−2/3+o(1)) for almost every cluster. Its spectral dimension is 4/3.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "two-clocks",
+    "title": "Euclidean and intrinsic exit times",
+    "statement": "The mean and almost-sure exit times have exponents six in Euclidean radius and three in graph distance. The corresponding maximal displacements up to time t grow with exponents 1/6 and 1/3.",
+    "source": "Theorem 1.1 and §5",
+    "page": 1
+  },
+  {
+    "id": "volume-resistance",
+    "title": "Two pairs of volume and resistance exponents",
+    "statement": "Above six dimensions the root component inside a box of radius R has volume exponent four and resistance to the exterior exponent two. For an intrinsic ball these exponents are two and one.",
+    "source": "Theorem 1.2",
+    "page": 2
+  },
+  {
+    "id": "accessible-mass",
+    "title": "Most of the volume exponent survives a path-length restriction",
+    "statement": "For every ε > 0, eventually at least R^(4−ε) sites are reachable from the root without leaving the box or taking more than C R² steps. A second-moment estimate counts contacts between accessible clusters and the source path.",
+    "source": "Theorem 1.2 and §3.1",
+    "page": 2
+  },
+  {
+    "id": "local-volume",
+    "title": "A local source of large branches",
+    "statement": "In the free restricted graph a safe seed with sufficient surrounding space has probability at least c/r² of reaching at least κr⁴ sites within the short-path budget. Disjoint padded boxes let these local estimates accumulate along the conditioning path.",
+    "source": "Lemma 3.1",
+    "page": 5
+  },
+  {
+    "id": "six-dimensional-recurrence",
+    "title": "Recurrence at the marginal dimension",
+    "statement": "In dimension six a logarithmic test function with harmonic extension has expected energy of order at most 1/log R. The root has zero capacity, proving recurrence without assigning the higher-dimensional walk exponents to this case.",
+    "source": "§6 and Theorem 1.1",
+    "page": 7
+  }
+]

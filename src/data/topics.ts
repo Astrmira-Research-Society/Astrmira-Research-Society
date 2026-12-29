@@ -97,6 +97,11 @@ export const topics = {
     title: 'Potts models and phase transitions',
     introduction: 'Can a magnet jump between two ordered states as it cools? In a Potts model on a random graph, even two different vertex weights can produce a second abrupt change in magnetization.',
   },
+  kinetics: {
+    field: 'physics',
+    title: 'Plasma kinetic theory',
+    introduction: 'How much energy can be released by rearranging particles in velocity space? When two populations of particles drift through one another, Coulomb collisions can raise or lower this available energy depending on their relative speed.',
+  },
   probability: {
     field: 'maths',
     title: 'Probability and random processes',

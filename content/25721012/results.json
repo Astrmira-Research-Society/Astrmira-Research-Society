@@ -1,51 +1,81 @@
 [
   {
+    "id": "sparse-extremum",
+    "group": "Extremal counts",
+    "title": "Which regular graphs maximize the number of factors?",
+    "statement": "For sufficiently large d and 1 ≤ min(k,d−k) ≤ d^(1/200), the number of spanning k-factors of a simple d-regular graph, raised to the reciprocal of its order, is at most the corresponding value for K(d,d). Equality holds exactly for disjoint unions of K(d,d), with no restriction on the order relative to d.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "two-factors",
+    "title": "The two-factor upper bound in large even degree",
+    "statement": "Taking k = 2 gives a sharp upper bound on spanning collections of disjoint cycles in every sufficiently large even degree. Each collection counts once regardless of its decompositions into matchings.",
+    "source": "Theorem 1, k = 2",
+    "page": 1
+  },
+  {
+    "id": "centre",
+    "title": "An exact bound at half degree for every even d",
+    "statement": "For k = d/2 the complete bipartite bound holds without a large-degree assumption. Conjugation pairs the middle elementary symmetric polynomial with itself in a Fourier integral, and the bipartite double cover extends the inequality to general hosts.",
+    "source": "§1, The centre by a different argument",
+    "page": 2
+  },
+  {
+    "id": "defect-cost",
+    "title": "Distinguishing a single faulty block in a large graph",
+    "statement": "The sparse comparison charges omissions inside nearly complete rectangles, exceptional vertices and imbalance across block boundaries. Keeping the second-order cancellation in the local estimates controls the sum uniformly in the number of blocks.",
+    "source": "§2",
+    "page": 2
+  },
+  {
     "id": "sharp-correction",
+    "group": "Entropy at positive density",
     "title": "The sharp correction to the Bethe count",
     "statement": "For simple d-regular bipartite graphs with k/d bounded away from zero and one, the log number of spanning k-factors per vertex exceeds the Bethe prediction by at most (1/2 + o(1)) log(d)/d uniformly over hosts and admissible densities.",
-    "source": "Theorem 1, (F1)",
-    "page": 1
+    "source": "Theorem 2, (F1)",
+    "page": 13
   },
   {
     "id": "complete-extremizer",
     "title": "Complete bipartite graphs attain the leading constant",
     "statement": "For K(d,d) and α = k/d, the excess is [log d + ½ log(2πα(1−α)) − ½ + o(1)]/(2d). The leading coefficient is attained even along oscillating interior density sequences.",
-    "source": "Theorem 1, (F2) and §7",
-    "page": 1
+    "source": "Theorem 2, (F2) and §9",
+    "page": 13
   },
   {
     "id": "capacity-bound",
     "title": "The lower estimate at the prescribed density",
     "statement": "A central-mass bound for independent Bernoulli variables with integer mean yields the capacity comparison. Extracting the balanced coefficient of the product of elementary symmetric polynomials counts simple spanning k-factors and gives the lower Bethe estimate.",
-    "source": "§2, (F3)–(F5)",
-    "page": 2
+    "source": "§4, (F3)–(F5)",
+    "page": 14
   },
   {
     "id": "entropy-identity",
     "title": "Exactly what the product prediction loses",
     "statement": "The correction decomposes into the expected logarithmic gain from conditioning each predicted star on its required total, less the relative entropy of the true conditional law against that predictor, summed per vertex.",
-    "source": "§3.1",
-    "page": 5
+    "source": "§5.1",
+    "page": 16
   },
   {
     "id": "same-mean",
     "title": "Equal predicted totals can conceal different lattice probabilities",
     "statement": "Among the 90 two-factors of K(4,4), after two left neighbourhoods are revealed, three types of history yield predictors with mean two but probabilities 1, 1/2 or 3/8 of hitting two.",
-    "source": "Example 1",
-    "page": 5
+    "source": "Example 2",
+    "page": 16
   },
   {
     "id": "residual-window",
     "title": "The final exposures without an independence assumption",
     "statement": "A relative entropy comparison on a random restriction controls the small residual window. The single-choice contribution is tied to having no later neighbour, even though several residual decisions can be dependent.",
-    "source": "§4",
-    "page": 5
+    "source": "§6",
+    "page": 17
   },
   {
     "id": "tilted-predictor",
     "title": "Recovering the constant away from half density",
     "statement": "An exponential tilt centers the lattice sum at the required total and pays for the linear mean-displacement term in the variance comparison. Summing the remaining corrections in the large window supplies the harmonic contribution.",
-    "source": "§§5–6",
-    "page": 7
+    "source": "§§7–8",
+    "page": 19
   }
 ]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "fixed-ranks",
+    "group": "The Ohsugi–Shibata strip",
+    "title": "The strict strip in ranks four and five",
+    "statement": "All zeros of the rank-r hypersimplex Ehrhart polynomial have real part strictly between −n/r and zero for r = 4 and n ≥ 8, and for r = 5 and n ≥ 10.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "disk-certificate",
+    "title": "Fixed-degree certificates for growing dimension",
+    "statement": "A phase parameter turns the inclusion–exclusion sum into an auxiliary polynomial of degree at most r−1. A cubic disk test in rank four and a transported disk margin in rank five combine with finite exact checks to cover the small sizes.",
+    "source": "§§2–3",
+    "page": 2
+  },
+  {
+    "id": "central-strip",
+    "title": "The central family eventually lies in the open strip",
+    "statement": "For n = 2r and all sufficiently large r, every root has real part strictly between −2 and zero. The argument treats both points where the limiting circle touches the strip boundary.",
+    "source": "Theorem 1.2 and §5",
+    "page": 1
+  },
+  {
+    "id": "cotangent-law",
+    "group": "A probability law for the coefficients",
+    "title": "The shifted coefficients converge to a cotangent law",
+    "statement": "In the expansion of Hᵣ(w−1) in odd powers w^(2k+1), the coefficients are positive and sum to one. Sampling k with these probabilities gives k/r converging in distribution to A cot A for A uniform on (0,π/2), with a local density estimate on compact interior intervals.",
+    "source": "§4, (CC1)–(CC3)",
+    "page": 17
+  },
+  {
+    "id": "all-root-circle",
+    "title": "All noncentral roots approach one circle",
+    "statement": "After excluding the forced root at −1, the largest radial error from the unit circle about −1 tends to zero. Counting multiplicities, the angular distribution tends to uniform arclength.",
+    "source": "Theorem 1.2 and §4.7",
+    "page": 1
+  },
+  {
+    "id": "endpoint-limit",
+    "title": "The limiting transform at the microscopic scale",
+    "statement": "At z = s/r the central Ehrhart polynomial converges locally uniformly to the mean of exp(2s A cot A). Nonvanishing on the closed right half-plane excludes roots on compact outward microscopic windows at both endpoints by symmetry.",
+    "source": "§4, Transition at the real endpoints",
+    "page": 24
+  },
+  {
+    "id": "moving-point",
+    "title": "Closing the gap between circle convergence and the endpoint limit",
+    "statement": "A uniform coefficient comparison gives a nonzero square-root asymptotic along moving points near tangency. It excludes the intermediate scales where the compact limit and the global annulus alone leave open a possible strip violation.",
+    "source": "§5, (CM19) and closure",
+    "page": 31
+  }
+]
