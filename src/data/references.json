@@ -351,31 +351,47 @@
   ],
   "25327137": [
     {
-      "page": 30,
+      "page": 37,
       "text": "M. O. Rabin. Probabilistic automata. Information and Control 6 (1963), 230–245. doi:10.1016/S0019-9958(63)90290-0."
     },
     {
-      "page": 30,
+      "page": 37,
+      "text": "V. Claus. The (n,k)-bounded emptiness-problem for probabilistic acceptors and related problems. Acta Informatica 16 (1981), 139–160. doi:10.1007/BF00261257."
+    },
+    {
+      "page": 37,
       "text": "V. D. Blondel and V. Canterini. Undecidable problems for probabilistic automata of fixed dimension. Theory of Computing Systems 36 (2003), 231–245. doi:10.1007/s00224-003-1061-2."
     },
     {
-      "page": 30,
-      "text": "A. Bertoni, G. Mauri and M. Torelli. Some recursively unsolvable problems relating to isolated cutpoints in probabilistic automata. ICALP, LNCS 52 (1977), 87–94."
+      "page": 37,
+      "text": "A. Bertoni, G. Mauri and M. Torelli. Some recursively unsolvable problems relating to isolated cutpoints in probabilistic automata. ICALP, LNCS 52 (1977), 87–94. 10.1007/3-540-08342-1_7."
     },
     {
-      "page": 30,
+      "page": 37,
       "text": "P. C. Bell and P. Semukhin. Decision questions for probabilistic automata on small alphabets. Logical Methods in Computer Science 19(4), article 36 (2023). doi:10.46298/lmcs-19(4:36)2023."
     },
     {
-      "page": 30,
+      "page": 37,
       "text": "G. Rote. Probabilistic finite automaton emptiness is undecidable for a fixed automaton. MFCS, 2025. doi:10.4230/LIPIcs.MFCS.2025.86."
     },
     {
-      "page": 30,
+      "page": 37,
       "text": "V. Halava and V. Salo. The Post correspondence problem with four pairs. arXiv:2612.09469, 2026."
     },
     {
-      "page": 30,
+      "page": 37,
+      "text": "R. Beigel, W. I. Gasarch, J. Gill and J. C. Owings. Terse, superterse, and verbose sets. Information and Computation 103 (1993), 68–85. doi:10.1006/inco.1993.1014."
+    },
+    {
+      "page": 37,
+      "text": "H. Weyl. Über die Gleichverteilung von Zahlen mod. Eins. Mathematische Annalen 77 (1916), 313–352. doi:10.1007/BF01475864."
+    },
+    {
+      "page": 37,
+      "text": "N. Fijalkow, C. Riveros and J. Worrell. Probabilistic automata of bounded ambiguity. Information and Computation 282 (2022), 104648. doi:10.1016/j.ic.2020.104648."
+    },
+    {
+      "page": 37,
       "text": "R. I. Soare. Recursively Enumerable Sets and Degrees. Springer, 1987."
     }
   ],

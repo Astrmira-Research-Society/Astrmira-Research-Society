@@ -546,6 +546,7 @@
     "effective resistance": null,
     "effectively closed sets": null,
     "electron recoil": null,
+    "emptiness problem": "Q1277962",
     "energy field": null,
     "energy transfer": null,
     "entanglement entropy": null,
@@ -702,6 +703,7 @@
     "probabilistic automata": null,
     "probabilistic number theory": "Q7246860",
     "probability calibration": null,
+    "products of stochastic matrices": null,
     "projective multidegrees": null,
     "proton kinematics": null,
     "pseudorandomness": null,
@@ -987,6 +989,10 @@
       "pt": "Linguagem de Dyck",
       "it": "Parola di Dyck",
       "ru": "Язык Дика"
+    },
+    "Q1277962": {
+      "en": "emptiness problem",
+      "de": "Leerheitsproblem"
     },
     "Q1280998": {
       "en": "optimal transport",

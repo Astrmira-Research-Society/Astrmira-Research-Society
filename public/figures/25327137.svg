@@ -4,53 +4,12 @@
 :is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
 @media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
 @media(prefers-reduced-motion:no-preference){
-@keyframes trace{0%,100%{stroke-dashoffset:1}45%,62%{stroke-dashoffset:0}}
-@keyframes beat{0%,100%{opacity:.17}38%,58%{opacity:1}}
-@keyframes drift{to{stroke-dashoffset:-60}}
-@keyframes turn{to{transform:rotate(360deg)}}
-@keyframes swing{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
-:is(#preview,#play):target~.plate .trace{animation:trace 5.6s ease-in-out infinite;animation-delay:var(--wait,0s)}
+@keyframes m0{0%{transform:rotate(-32.52deg)}12.5%{transform:rotate(-16.26deg)}25%{transform:rotate(0deg)}37.5%{transform:rotate(0deg)}50%{transform:rotate(16.26deg)}62.5%{transform:rotate(0deg)}75%{transform:rotate(0deg)}87.5%{transform:rotate(-16.26deg)}100%{transform:rotate(-32.52deg)}}
+:is(#preview,#play):target~.plate .m0{animation:m0 8s ease-in-out 0s infinite}
 }
 ]]></style>
-<title>A six-state transition diagram with one accepting state</title>
 <g id="cover"/><g id="preview"/><g id="play"/>
-<g class="plate" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round">
-<path d="M178 75 149 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M178 75Q195.34 118.5 149 125.23" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M178 75 91 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M178 75 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M178 75 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M178 75 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M178 75Q195.34 31.5 149 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M149 125.23 91 125.23" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M149 125.23Q120 162 91 125.23" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M149 125.23 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M149 125.23 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M149 125.23 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M91 125.23 62 75" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M91 125.23Q44.66 118.5 62 75" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M91 125.23 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M91 125.23 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M62 75 91 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M62 75Q44.66 31.5 91 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M62 75 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M91 24.77 149 24.77" class="f" stroke-width="0.72" opacity="0.63"/>
-<path d="M91 24.77Q120 -12 149 24.77" class="i" stroke-width="1.05" opacity="0.85"/>
-<path d="M62 75 149 24.77" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1"/>
-<path d="M149 24.77 91 125.23" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-0.64s"/>
-<path d="M91 125.23 178 75" class="g trace" stroke-width="1.9" pathLength="1" stroke-dasharray="1 1" style="--wait:-1.28s"/>
-<circle cx="178" cy="75" r="3.65" class="g" fill="currentColor" stroke="none"/>
-<circle cx="178" cy="75" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="149" cy="125.23" r="3.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="149" cy="125.23" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="91" cy="125.23" r="3.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="91" cy="125.23" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="62" cy="75" r="3.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="62" cy="75" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="91" cy="24.77" r="3.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="91" cy="24.77" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="149" cy="24.77" r="3.65" class="i" fill="currentColor" stroke="none"/>
-<circle cx="149" cy="24.77" r="7.2" class="i" stroke-width="0.8" opacity="0.84"/>
-<circle cx="178" cy="75" r="10.4" class="g" stroke-width="1.15"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="59" cy="75" rx="46" ry="46" class="f" opacity="0.65" stroke-width="0.9"/><path d="M105,75 73.21,118.75" class="i" opacity="0.58"/><path d="M105,75 21.79,102.04" class="i" opacity="0.58"/><path d="M73.21,118.75 21.79,102.04" class="i" opacity="0.58"/><path d="M105,75 21.79,47.96" class="i" opacity="0.58"/><path d="M73.21,118.75 21.79,47.96" class="i" opacity="0.58"/><path d="M21.79,102.04 21.79,47.96" class="i" opacity="0.58"/><path d="M105,75 73.21,31.25" class="i" opacity="0.58"/><path d="M73.21,118.75 73.21,31.25" class="i" opacity="0.58"/><path d="M21.79,102.04 73.21,31.25" class="i" opacity="0.58"/><path d="M21.79,47.96 73.21,31.25" class="i" opacity="0.58"/><ellipse cx="105" cy="75" rx="7.7" ry="7.7" class="g" opacity="0.8"/><circle cx="105" cy="75" r="4.7" class="g" stroke="none" fill="currentColor"/><ellipse cx="73.21" cy="118.75" rx="6.2" ry="6.2" class="i" opacity="0.8"/><circle cx="73.21" cy="118.75" r="3.2" class="i" stroke="none" fill="currentColor"/><ellipse cx="21.79" cy="102.04" rx="6.2" ry="6.2" class="i" opacity="0.8"/><circle cx="21.79" cy="102.04" r="3.2" class="i" stroke="none" fill="currentColor"/><ellipse cx="21.79" cy="47.96" rx="6.2" ry="6.2" class="i" opacity="0.8"/><circle cx="21.79" cy="47.96" r="3.2" class="i" stroke="none" fill="currentColor"/><ellipse cx="73.21" cy="31.25" rx="6.2" ry="6.2" class="i" opacity="0.8"/><circle cx="73.21" cy="31.25" r="3.2" class="i" stroke="none" fill="currentColor"/><path d="M105,75 133,122" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M133,122 233,122" class="f"/><path d="M133,122 133,22" class="f"/><path d="M221,122 220.95,119.12 220.81,116.24 220.58,113.37 220.25,110.51 219.82,107.67 219.31,104.83 218.7,102.02 218,99.22 217.21,96.45 216.33,93.71 215.36,91 214.3,88.32 213.16,85.68 211.92,83.08 210.61,80.52 209.21,78 207.73,75.53 206.17,73.11 204.53,70.74 202.82,68.43 201.02,66.17 199.16,63.98 197.23,61.84 195.23,59.77 193.16,57.77 191.02,55.84 188.83,53.98 186.57,52.18 184.26,50.47 181.89,48.83 179.47,47.27 177,45.79 174.48,44.39 171.92,43.08 169.32,41.84 166.68,40.7 164,39.64 161.29,38.67 158.55,37.79 155.78,37 152.98,36.3 150.17,35.69 147.33,35.18 144.49,34.75 141.63,34.42 138.76,34.19 135.88,34.05 133,34" class="i" opacity="0.65"/><path d="M133,122 203,52 202.53,51.53 202.06,51.06 201.58,50.6 201.1,50.14 200.62,49.69 200.13,49.24 199.64,48.79 199.15,48.34 198.66,47.9 198.16,47.46 197.66,47.03 197.15,46.6 196.65,46.17 196.14,45.74 195.62,45.32 195.11,44.91 194.59,44.49 194.07,44.08 193.55,43.67 193.02,43.27 192.49,42.87 191.96,42.47 191.42,42.08 190.89,41.69 190.35,41.3 189.8,40.92 189.26,40.54 188.71,40.16 188.16,39.79 187.61,39.42 187.06,39.06 186.5,38.7 185.94,38.34 185.38,37.99 184.81,37.64 184.25,37.3 183.68,36.95 183.11,36.62 182.53,36.28 181.96,35.95 181.38,35.63 180.8,35.3 180.22,34.99 179.63,34.67 179.05,34.36 178.46,34.05 177.87,33.75 177.27,33.45Z" class="g" opacity="0.15" fill="currentColor" stroke="none"/><path d="M133,122 203,52" class="g" opacity="0.8" stroke-dasharray="3 3"/><path d="M133,122 177.27,33.45" class="g" opacity="0.8" stroke-dasharray="3 3"/><path d="M133,122 133,34" class="i" opacity="0.7"/><circle cx="133" cy="34" r="3" class="i" stroke="none" fill="currentColor"/><path d="M133,122 157.64,37.52" class="i" opacity="0.7"/><circle cx="157.64" cy="37.52" r="3" class="i" stroke="none" fill="currentColor"/><path d="M133,122 180.31,47.8" class="i" opacity="0.7"/><circle cx="180.31" cy="47.8" r="3" class="i" stroke="none" fill="currentColor"/><path d="M133,122 199.19,64.01" class="i" opacity="0.7"/><circle cx="199.19" cy="64.01" r="3" class="i" stroke="none" fill="currentColor"/><g class="m0" style="transform-origin:133px 122px"><path d="M133,122 180.31,47.8" class="g" stroke-width="2"/><circle cx="180.31" cy="47.8" r="4.1" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="180.31" cy="47.8" rx="7.2" ry="7.2" class="g" stroke-width="1.35"/><circle cx="133" cy="122" r="2.8" class="i" stroke="none" fill="currentColor"/>
 </g>
 </svg>

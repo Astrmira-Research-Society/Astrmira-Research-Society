@@ -21,6 +21,10 @@ const {
   guide,
   axis,
   target,
+  orbit,
+  polar,
+  fill,
+  rotate,
   move,
   fade,
   scaleY,
@@ -28,6 +32,31 @@ const {
 } = require('../collection.cjs');
 
 module.exports = {
+  // Five states and the direction test of Figure 2, modulo a half-turn.
+  25327137() {
+    const center = [59, 75], states = orbit(center, 46, 5, 0);
+    const origin = [133, 122], quarter = Math.PI / 2;
+    const at = (r, angle) => polar(origin, r, -angle);
+    const arc = (r, from, to) => sample(t => at(r, from + (to - from) * t));
+    const lower = Math.PI / 4, upper = Math.atan(2), step = Math.atan2(7, 24);
+    const direction = j => at(88, quarter - j * step);
+    const angle = step * 180 / Math.PI;
+    return (
+      ring(center, 46, fine, .9, .65) +
+      each(states, (p, i) => many(i, j => line(states[j], p, ink, 1, .58))) +
+      each(states, (p, i) => target(p, i ? ink : gold, i ? 3.2 : 4.7)) +
+      guide(states[0], origin) +
+      line(origin, at(100, 0), fine) + line(origin, at(100, quarter), fine) +
+      poly(arc(88, 0, quarter), ink, 1, .65) +
+      fill([origin, ...arc(99, lower, upper)], gold, .15) +
+      each([lower, upper], a => line(origin, at(99, a), gold, 1, .8, '3 3')) +
+      many(4, j => line(origin, direction(j), ink, 1, .7) + dot(direction(j), 3)) +
+      rotate(line(origin, direction(2), gold, 2) + dot(direction(2), 4.1, gold),
+        origin, [-2*angle, -angle, 0, 0, angle, 0, 0, -angle, -2*angle], 8) +
+      ring(direction(2), 7.2, gold, 1.35) + dot(origin, 2.8, ink)
+    );
+  },
+
   // (001,0), (10,0), (001,110001) concatenate to 00110001 on both
   // lines. The unmatched suffix grows, then disappears on the last tile.
   25297734() {

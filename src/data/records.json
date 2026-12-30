@@ -1,5 +1,110 @@
 [
   {
+    "id": "25327137",
+    "topic": "logic",
+    "date": "2026-12-31",
+    "original": "Probabilistic Automaton Emptiness Is Undecidable with Five States",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25802947",
+    "family": "10.5281/zenodo.25327136",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25802947",
+    "license": "cc-by-4.0",
+    "abstract": "Can a finite word put more than one fifth of the probability mass on a designated state of a five-state automaton? We construct three fixed, strictly positive, invertible rational transition matrices for which this question is undecidable. Two letters perform the computation. The third rotates a quadratic form, so that an accepting suffix exists exactly when the form has a negative direction. This saves the coordinate usually needed for the mixed product. With two letters, six states suffice even under the promise that at most one word is accepted. In each case, three variable initial probabilities are necessary and sufficient for recursively enumerable completeness of nonemptiness under computable many-one reductions. For every rational start the supremum of the acceptance probabilities is rational and uniformly approximable, yet whether any word attains it is undecidable. For exact equality and cutpoint isolation, three states and two letters suffice with only the cutpoint varying.",
+    "keywords": [
+      "Probabilistic finite automata",
+      "undecidability",
+      "cutpoint isolation",
+      "automata theory",
+      "reachability",
+      "emptiness problem",
+      "products of stochastic matrices"
+    ],
+    "versions": [
+      {
+        "title": "Probabilistic Automaton Emptiness Is Undecidable with Five States",
+        "doi": "10.5281/zenodo.25802947",
+        "date": "2026-12-31",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25802947"
+      },
+      {
+        "title": "Small Probabilistic Automata with Undecidable Acceptance Problems",
+        "doi": "10.5281/zenodo.25327137",
+        "date": "2026-12-17",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25327137"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "small-probabilistic-automata-v2-source.zip",
+        "url": "https://zenodo.org/records/25802947/files/small-probabilistic-automata-v2-source.zip"
+      },
+      {
+        "name": "small-probabilistic-automata-v2-checks.zip",
+        "url": "https://zenodo.org/records/25802947/files/small-probabilistic-automata-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0019-9958(63)90290-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF00261257"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00224-003-1061-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/3-540-08342-1_7"
+      },
+      {
+        "kind": "cites",
+        "id": "10.46298/lmcs-19(4:36)2023"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.MFCS.2025.86"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1006/inco.1993.1014"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01475864"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.ic.2020.104648"
+      }
+    ],
+    "pages": 37,
+    "html": true
+  },
+  {
     "id": "25791212",
     "topic": "orders",
     "date": "2026-12-30",
@@ -9521,82 +9626,6 @@
       }
     ],
     "pages": 13,
-    "html": true
-  },
-  {
-    "id": "25327137",
-    "topic": "logic",
-    "date": "2026-12-17",
-    "original": "Small Probabilistic Automata with Undecidable Acceptance Problems",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Tech."
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Tech."
-      }
-    ],
-    "doi": "10.5281/zenodo.25327137",
-    "family": "10.5281/zenodo.25327136",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25327137",
-    "license": "cc-by-4.0",
-    "abstract": "Fix two strictly positive rational stochastic matrices on six states, one accepting state and a rational cutpoint. Can any finite product send a given distribution above the cutpoint? We construct a fixed pair for which this is undecidable even when only three initial probabilities vary and the accepted language is promised to be empty or a singleton. Three letters suffice on five states. For exact equality and for isolation, two letters suffice on three states with a fixed pure start and only the cutpoint varying. All matrices are invertible. The binary construction recognizes the end of a computation by the sign of a transported quadratic moment. A third letter tests directions of a quadratic form and saves one state.",
-    "keywords": [
-      "Probabilistic finite automata",
-      "undecidability",
-      "cutpoint isolation",
-      "automata theory",
-      "reachability"
-    ],
-    "versions": [
-      {
-        "title": "Small Probabilistic Automata with Undecidable Acceptance Problems",
-        "doi": "10.5281/zenodo.25327137",
-        "date": "2026-12-17",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25327137"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "small-probabilistic-automata-source.zip",
-        "url": "https://zenodo.org/records/25327137/files/small-probabilistic-automata-source.zip"
-      },
-      {
-        "name": "small-probabilistic-automata-checks.zip",
-        "url": "https://zenodo.org/records/25327137/files/small-probabilistic-automata-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.1016/S0019-9958(63)90290-0"
-      },
-      {
-        "kind": "cites",
-        "id": "10.1007/s00224-003-1061-2"
-      },
-      {
-        "kind": "cites",
-        "id": "10.46298/lmcs-19(4:36)2023"
-      },
-      {
-        "kind": "cites",
-        "id": "10.4230/LIPIcs.MFCS.2025.86"
-      }
-    ],
-    "pages": 30,
     "html": true
   },
   {

@@ -1,51 +1,132 @@
 [
   {
-    "id": "a-fixed-six-state-binary-automaton",
-    "title": "A fixed six-state binary automaton",
-    "statement": "For a fixed pair of strictly positive invertible rational stochastic matrices on six states, strict nonemptiness is recursively enumerable complete with only three initial probabilities varying. Reduction instances have no finite ties and accept either no word or a single word.",
-    "page": 1,
-    "source": "Theorem 1"
-  },
-  {
     "id": "five-states-with-a-third-letter",
-    "title": "Five states with a third letter",
-    "statement": "Three input letters suffice for strict nonemptiness hardness on five states under the same positivity, invertibility and three-entry variation restrictions. Both the five- and six-state bounds also hold for a fixed pure start with variable transition data.",
-    "page": 1,
-    "source": "Theorem 1"
+    "group": "Strict acceptance and the initial distribution",
+    "title": "Five states, three fixed letters and a cutpoint of one fifth",
+    "statement": "For a fixed five-state automaton with three strictly positive invertible rational transition matrices, deciding whether any finite word puts more than 1/5 of the mass on one designated state is recursively enumerable complete. Only three entries of the initial distribution vary. No word ties the cutpoint on the reduction instances.",
+    "source": "Theorem 1(i)",
+    "page": 2
   },
   {
-    "id": "equality-and-isolation-for-a-fixed-three-state-orbit",
-    "title": "Equality and isolation for a fixed three-state orbit",
-    "statement": "For one binary three-state machine with a fixed pure start, hitting a rational cutpoint by a nonempty word is recursively enumerable complete. Membership in the orbit closure and membership in the closure without a finite hit are both co-recursively enumerable complete. All transition entries exceed 1/10.",
-    "page": 1,
-    "source": "Theorem 2"
+    "id": "a-fixed-six-state-binary-automaton",
+    "title": "A binary six-state automaton with at most one accepted word",
+    "statement": "For a fixed pair of strictly positive invertible rational stochastic matrices on six states, strict nonemptiness remains recursively enumerable complete with only three initial probabilities varying, even under the promise that the language is empty or a singleton. No computable function of the input bit length bounds the unique successful word’s length whenever it exists.",
+    "source": "Theorem 1(ii)",
+    "page": 2
+  },
+  {
+    "id": "pure-start",
+    "title": "Trading a variable start for variable transitions",
+    "statement": "Both size bounds also hold with a fixed pure starting state when the transition data may vary. The five-state construction uses three letters and the six-state construction uses two.",
+    "source": "Theorem 1 and §§6, 8",
+    "page": 2
+  },
+  {
+    "id": "three-entries",
+    "title": "Why three moving probabilities are necessary for many-one completeness",
+    "statement": "For any fixed automaton, accepting state and cutpoint, strict nonemptiness on a fixed finite union of rational affine lines of starts cannot be recursively enumerable hard under computable many-one reductions. Two moving entries from a common baseline stay on such lines. Whether undecidability alone is possible on one line remains open.",
+    "source": "Theorem 2 and §2",
+    "page": 2
+  },
+  {
+    "id": "parallel-lines",
+    "title": "Bounded parallel queries cannot bypass the line restriction",
+    "statement": "On each line the starts admitting no accepted word form an interval. Even a constant number of parallel nonemptiness queries on finitely many fixed rational lines, followed by an arbitrary Boolean truth table, cannot decide halting.",
+    "source": "Proposition 5",
+    "page": 4
   },
   {
     "id": "a-strict-report-test-without-ties",
+    "group": "The languages recognized by the constructions",
     "title": "A strict report test without ties",
     "statement": "One fixed pair of diagonal maps and a rational line identify the reversed prefixes immediately preceding reports of a specified index. The pattern is computable from the index and successive selected lengths can have ratios tending to infinity when there are infinitely many reports.",
-    "page": 11,
-    "source": "Lemma 3"
+    "source": "Lemma 6, equation (R1)",
+    "page": 13
   },
   {
     "id": "finiteness-regularity-and-bounded-suffix-memory",
-    "title": "Finiteness, regularity and bounded suffix memory",
-    "statement": "In the binary report family, finiteness, regularity and determination by a bounded suffix coincide. Each decision problem is Σ⁰₂-complete. The obstruction uses a reversed infinite language contained in the prefixes of a fixed aperiodic word.",
-    "page": 15,
-    "source": "§5, Decision consequences"
+    "title": "Three language properties at the second arithmetical level",
+    "statement": "For the fixed six-state binary automaton with three moving probabilities and the singleton promise removed, finiteness, regularity and recognition by some bounded suffix window are each Σ⁰₂-complete. In the hard family an infinite set of accepted words reverses to a subset of the prefixes of one fixed aperiodic word.",
+    "source": "Theorem 3 and §6, Decision consequences",
+    "page": 17
+  },
+  {
+    "id": "rotation",
+    "title": "A rotating test replaces the mixed product",
+    "statement": "The binary letters update four coordinates without storing the mixed product xy. A third letter samples a dense set of directions of a symmetric quadratic form. An accepting power of that letter exists exactly when the form has a negative direction.",
+    "source": "§8, equations (F1)–(F4)",
+    "page": 22
+  },
+  {
+    "id": "restart",
+    "title": "Why resuming computation after a rotation cannot help",
+    "statement": "The rotating letter contracts the encoded state toward a common center. If computation resumes, the separation estimates force positive definiteness after the next binary segment. Any remaining rotations preserve it, ruling out spurious matches from interleaving the two stages.",
+    "source": "§8, An inserted rotation cannot create a new success",
+    "page": 25
+  },
+  {
+    "id": "accepted-density",
+    "title": "The exact density of accepted lengths",
+    "statement": "When the five-state reduction succeeds, all accepted words share one binary prefix followed by powers of the rotating letter. For eigenvalues λ₋ < 0 < λ₊ of the resulting form, the natural density of accepted lengths is (2/π) arctan √(−λ₋/λ₊). The same fraction holds along every infinite arithmetic progression of lengths.",
+    "source": "Corollary 7",
+    "page": 26
   },
   {
     "id": "undecidability-of-context-freeness-for-the-rotating-test",
-    "title": "Undecidability of context-freeness for the rotating test",
-    "statement": "On successful simulation, every arithmetic progression of rotation powers contains infinitely many positive and negative tests. The resulting infinite language has no infinite context-free sublanguage, giving an undecidability result for context-freeness in the five-state family.",
-    "page": 22,
-    "source": "§7, Strict signs and consequences"
+    "title": "No infinite context-free sublanguage in the successful case",
+    "statement": "Any infinite context-free subset would supply an entire arithmetic progression of accepted lengths, contradicting the strict density bound. Finiteness, regularity, context-freeness, bounded suffix memory and positivity of the density of accepted lengths are all undecidable in this family, even with at most one word per length.",
+    "source": "Corollary 7 and its consequences",
+    "page": 26
+  },
+  {
+    "id": "equality-and-isolation-for-a-fixed-three-state-orbit",
+    "group": "Exact hits, isolation and optimal values",
+    "title": "Equality and isolation for a fixed three-state orbit",
+    "statement": "For one binary three-state machine with a fixed pure start, hitting a rational cutpoint by a nonempty word is recursively enumerable complete. Membership in the orbit closure and membership in the closure without a finite hit are both co-recursively enumerable complete. All transition entries exceed 1/10.",
+    "source": "Theorem 4 and §10",
+    "page": 2
   },
   {
     "id": "certifying-separation-from-the-orbit",
     "title": "Certifying separation from the orbit",
     "statement": "The fixed three-state maps contract total variation by a factor at most 0.7. Enumerating short words and bounding longer images by the three simplex vertices eventually certifies every strictly separated cutpoint.",
-    "page": 29,
-    "source": "§9, Three outcomes and upper bounds"
+    "source": "§10, Three outcomes and upper bounds",
+    "page": 33
+  },
+  {
+    "id": "rational-value",
+    "title": "Rational suprema with no uniform exact fraction algorithm",
+    "statement": "For either fixed automaton of Theorem 1, every rational initial distribution has a rational supremum of acceptance probabilities. One can uniformly approximate it to any prescribed accuracy, but no algorithm always returns its exact numerator and denominator.",
+    "source": "Theorem 8",
+    "page": 33
+  },
+  {
+    "id": "attainment",
+    "title": "Whether a finite word attains the supremum is undecidable",
+    "statement": "Attainment is recursively enumerable complete for both fixed machines even when only the same three starting probabilities vary. A word attains the supremum exactly when some word reaches or exceeds the cutpoint. In the binary singleton family the unique accepted word, when present, is the unique maximizer.",
+    "source": "Theorem 8 and §11",
+    "page": 33
+  },
+  {
+    "id": "value-envelope",
+    "title": "A certified error for truncating the search by word length",
+    "statement": "For strictly positive d-state transitions with entries at least δ and 0 < 1 − dδ < 1, the maximum over words of length at most n lies within (1 − dδ)ⁿ of the supremum. If one start rejects everything and arbitrarily long words succeed across starts, the exact-length maxima approach the cutpoint at the same rate for every start.",
+    "source": "Lemma 9",
+    "page": 34
+  },
+  {
+    "id": "shortest-length",
+    "group": "An explicit five-state example",
+    "title": "A shortest accepted word with a 174-digit length",
+    "statement": "For the explicit rational five-state machine started in state 2, the shortest accepted word consists of a prescribed 36-bit prefix followed by about 3.56 × 10¹⁷³ copies of the rotating letter. All three transition matrices have rank five and every entry exceeds 1/1000.",
+    "source": "Appendix A, Proposition 10",
+    "page": 35
+  },
+  {
+    "id": "first-rotation",
+    "title": "Certifying the first hit without enumerating the rotations",
+    "statement": "The suffix test becomes a first visit to an interval of width between 1.411 × 10⁻¹⁷⁴ and 1.412 × 10⁻¹⁷⁴. Two rational approximants with determinant of absolute value one certify that the specified index hits the interval and exclude every earlier positive index.",
+    "source": "Appendix A, A certificate for the first rotation",
+    "page": 36
   }
 ]
