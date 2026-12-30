@@ -1,0 +1,51 @@
+[
+  {
+    "id": "white-noise",
+    "title": "The four-dimensional critical energy field converges to white noise",
+    "statement": "In the infinite-volume free state of the zero-field nearest-neighbour Ising model at criticality, dividing centered bond-energy sums by R² times the square root of the truncated energy susceptibility gives standard real white noise in finite-dimensional distributions.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "spin-independence",
+    "title": "Spin and energy become independent in every joint limit",
+    "statement": "Along any subsequence on which finitely many normalized spin tests converge, their centered Gaussian limit is independent of every finite list of limiting energy tests. Spin-flip symmetry alone only gives vanishing cross-covariance.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "susceptibility",
+    "title": "The normalization works without a specific-heat asymptotic",
+    "statement": "The truncated energy susceptibility has ratio tending to one at any two fixed multiples of R. The argument treats both bounded and divergent susceptibility, with a separate removal of local bond noise in the bounded case.",
+    "source": "§§2–3",
+    "page": 2
+  },
+  {
+    "id": "three-bonds",
+    "title": "Three bond products reduce to a triangle of spin correlations",
+    "statement": "For finite zero-field ferromagnetic Ising models, a splitting inequality bounds the absolute joint cumulant of three bonds by a constant times a sum of products of pair correlations joining the six labeled endpoints in a triangle.",
+    "source": "Lemma 2.1",
+    "page": 2
+  },
+  {
+    "id": "thermal",
+    "title": "A local quadratic approximation with a cubic error",
+    "statement": "For a bounded weighted sum of bonds anchored in a cube of side s, the centered log moment generating function differs from its variance term by at most C times |θ|³s⁶ for |θ| at most c/s².",
+    "source": "Proposition 2.2",
+    "page": 3
+  },
+  {
+    "id": "tilts",
+    "title": "One-sided changes of coupling suffice to prove independence",
+    "statement": "Two centered Gaussian marginals are independent if exponential tilts by the second leave the first centered Gaussian throughout an open interval. Locally decreasing the couplings lets the spin and energy tests meet this criterion.",
+    "source": "Lemma 4.1 and §4",
+    "page": 4
+  },
+  {
+    "id": "response",
+    "title": "A local temperature change shifts only the limiting noise",
+    "statement": "For sufficiently small fixed exponential tilts by energy profiles the limiting spin law is unchanged and the white noise gains the corresponding deterministic mean. If the susceptibility diverges the conclusion extends to every fixed tilt vector.",
+    "source": "§5",
+    "page": 5
+  }
+]

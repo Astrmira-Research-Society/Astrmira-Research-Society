@@ -1,5 +1,586 @@
 [
   {
+    "id": "25791212",
+    "topic": "orders",
+    "date": "2026-12-30",
+    "original": "Cycles and Fixed Points of Random Permutations with Forbidden Positions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791212",
+    "family": "10.5281/zenodo.25791211",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791212",
+    "license": "cc-by-4.0",
+    "abstract": "Allow d images for each of n letters and d preimages for each letter. A uniform allowed permutation has at most (1+o(1))n log d/d cycles in expectation, uniformly in n. For every fixed length the bound improves to O(n/d). This proves Conjecture 4.1 and answers Problem 4.2 of Christoph et al. The two answers differ at the level of constants. Complete blocks give the sharp leading constant for all cycles together, but can be beaten by a fixed factor for fixed points alone, even when the entire diagonal is allowed. We prove a stronger exponential bound for the logarithmic lengths of cycles under doubly stochastic weights. To count fixed points we construct a comparison law with prescribed marginals by weighting permutations with directed trees.",
+    "keywords": [
+      "random permutations",
+      "cycle factors",
+      "fixed points",
+      "permanents",
+      "entropy method"
+    ],
+    "versions": [
+      {
+        "title": "Cycles and Fixed Points of Random Permutations with Forbidden Positions",
+        "doi": "10.5281/zenodo.25791212",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791212"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "permutation-cycles-checks.zip",
+        "url": "https://zenodo.org/records/25791212/files/permutation-cycles-checks.zip"
+      },
+      {
+        "name": "permutation-cycles-source.zip",
+        "url": "https://zenodo.org/records/25791212/files/permutation-cycles-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 10,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25791247",
+    "topic": "ising",
+    "date": "2026-12-30",
+    "original": "Energy White Noise and Spin–Energy Independence in the Four-Dimensional Ising Model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791247",
+    "family": "10.5281/zenodo.25791246",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791247",
+    "license": "cc-by-4.0",
+    "abstract": "For the nearest-neighbour Ising model at criticality in four dimensions we prove that the centred energy field, normalized by the square root of the truncated energy susceptibility as well as by volume, converges to white noise. In every joint scaling limit this noise is independent of the spin field. No asymptotic equivalent for the specific heat is required. A splitting inequality turns the third cumulant of the energy into a triangle of two-point functions. For independence we decrease the couplings locally. The spin field remains Gaussian under the resulting one-sided exponential tilts, which forces the limiting joint law to factor.",
+    "keywords": [
+      "four-dimensional Ising model",
+      "energy field",
+      "white noise",
+      "scaling limits",
+      "spin correlations"
+    ],
+    "versions": [
+      {
+        "title": "Energy White Noise and Spin–Energy Independence in the Four-Dimensional Ising Model",
+        "doi": "10.5281/zenodo.25791247",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791247"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-energy-noise-checks.zip",
+        "url": "https://zenodo.org/records/25791247/files/ising-energy-noise-checks.zip"
+      },
+      {
+        "name": "ising-energy-noise-source.zip",
+        "url": "https://zenodo.org/records/25791247/files/ising-energy-noise-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25759031",
+    "topic": "fk",
+    "date": "2026-12-30",
+    "original": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791152",
+    "family": "10.5281/zenodo.25759030",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791152",
+    "license": "cc-by-4.0",
+    "abstract": "What does a walk see on the incipient infinite cluster of FK–Ising? Above dimension six we obtain the Alexander–Orbach spectral dimension 4/3 and Euclidean exit exponent six. At six, the mean return probability is t^(−2/3)(log t)^(−1/18+o(1)) and the exit scale is R⁶(log R)^(−5/6+o(1)) in every fixed positive moment. At five we prove recurrence and an almost sure lower resistance exponent of 3/2. We work on the full point-conditioned cluster. The proofs use three different features of its geometry: serial cut edges at five, the resistance lost to bypasses at six, and positive density of separating edges along the source path above six.",
+    "keywords": [
+      "FK–Ising",
+      "Alexander–Orbach conjecture",
+      "random walks",
+      "spectral dimension",
+      "incipient infinite cluster",
+      "effective resistance",
+      "logarithmic corrections"
+    ],
+    "versions": [
+      {
+        "title": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
+        "doi": "10.5281/zenodo.25791152",
+        "date": "2026-12-30",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25791152"
+      },
+      {
+        "title": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
+        "doi": "10.5281/zenodo.25759031",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759031"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-iic-walk-v2-source.zip",
+        "url": "https://zenodo.org/records/25791152/files/fk-iic-walk-v2-source.zip"
+      },
+      {
+        "name": "fk-iic-walk-v2-checks.zip",
+        "url": "https://zenodo.org/records/25791152/files/fk-iic-walk-v2-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25721008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25720947"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628828"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25667206"
+      }
+    ],
+    "pages": 13,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25791239",
+    "topic": "channels",
+    "date": "2026-12-30",
+    "original": "How Much Entanglement Does a Local Spectrum Certify?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791239",
+    "family": "10.5281/zenodo.25791236",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791239",
+    "license": "cc-by-4.0",
+    "abstract": "A single spin can have a broad spectrum because it is entangled with other spins, or because its local field varies from sample to sample. We determine the least mean ground-state entanglement compatible with a given ensemble-averaged longitudinal spectrum of a spin with calibrated transverse field. In inverse frequency the problem becomes a one-dimensional transport problem. Its extremal ensembles consist of single spins and ferromagnetic dimers. Even a single window below the bare splitting gives a sharp bound. We also derive lower bounds from finitely many time samples after opposite local rotations, without a high-frequency cutoff on the system.",
+    "keywords": [
+      "quantum entanglement",
+      "local spectroscopy",
+      "transverse-field Ising model",
+      "optimal transport",
+      "entanglement witnesses"
+    ],
+    "versions": [
+      {
+        "title": "How Much Entanglement Does a Local Spectrum Certify?",
+        "doi": "10.5281/zenodo.25791239",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791239"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "local-spectrum-entanglement-source.zip",
+        "url": "https://zenodo.org/records/25791239/files/local-spectrum-entanglement-source.zip"
+      },
+      {
+        "name": "local-spectrum-entanglement-checks.zip",
+        "url": "https://zenodo.org/records/25791239/files/local-spectrum-entanglement-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1103/PhysRevA.111.022442"
+      }
+    ],
+    "pages": 4,
+    "html": true
+  },
+  {
+    "id": "25791238",
+    "topic": "kinetics",
+    "date": "2026-12-30",
+    "original": "Indistinguishable Plasma Equilibria with Opposite Collisional Energy Transfer",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791238",
+    "family": "10.5281/zenodo.25791237",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791238",
+    "license": "cc-by-4.0",
+    "abstract": "Two collisionless equilibria can have the same spatially resolved electric and magnetic fields, the same ion distribution, the same electron velocity marginal in the plane of current and propagation, and the same pressure tensors, yet transfer energy between fields and particles in opposite directions. We construct such equilibria for mobile ions and electrons of mass ratio 1836. With reciprocal Coulomb collisions the magnetic energy and the total field energy increase in one preparation and decrease in the other on a common short time interval independent of the collision multiplier 0 < ν ≤ 1. The separation is of order νt³. A single weighted projection of the hidden velocity distribution distinguishes the two responses.",
+    "keywords": [
+      "plasma physics",
+      "Vlasov–Maxwell–Landau system",
+      "Coulomb collisions",
+      "energy transfer",
+      "kinetic theory"
+    ],
+    "versions": [
+      {
+        "title": "Indistinguishable Plasma Equilibria with Opposite Collisional Energy Transfer",
+        "doi": "10.5281/zenodo.25791238",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791238"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "plasma-energy-reversal-source.zip",
+        "url": "https://zenodo.org/records/25791238/files/plasma-energy-reversal-source.zip"
+      },
+      {
+        "name": "plasma-energy-reversal-checks.zip",
+        "url": "https://zenodo.org/records/25791238/files/plasma-energy-reversal-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25759402"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25791331",
+    "topic": "regret",
+    "date": "2026-12-30",
+    "original": "The Value of a Derivative in Nonconvex Bandit Learning",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791331",
+    "family": "10.5281/zenodo.25791329",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791331",
+    "license": "cc-by-4.0",
+    "abstract": "A learner pays the loss at one point of an interval. How valuable is a derivative at that same point? For arbitrary sequences of nonconvex Lipschitz losses, either values alone or derivatives alone give minimax regret of order T^(2/3). Together they give T^(4/7). With values available throughout, T^(5/7) derivative queries are necessary and sufficient up to constants. Our optimal policy reads at most one number per round, even against competitors allowed to inspect one number before buying the other. We give the rate for every pair of hard budgets and every smoothness between one and two. When derivatives may be arbitrarily misleading, retaining T^(4/7) on exact data costs T^(5/7) in the worst case. A centred integral estimator separates the cost of a bad signal on the comparator from the cost on the played distribution.",
+    "keywords": [
+      "continuum-armed bandits",
+      "nonconvex optimization",
+      "derivative feedback",
+      "minimax regret",
+      "online learning"
+    ],
+    "versions": [
+      {
+        "title": "The Value of a Derivative in Nonconvex Bandit Learning",
+        "doi": "10.5281/zenodo.25791331",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791331"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "value-of-a-derivative-source.zip",
+        "url": "https://zenodo.org/records/25791331/files/value-of-a-derivative-source.zip"
+      },
+      {
+        "name": "value-of-a-derivative-checks.zip",
+        "url": "https://zenodo.org/records/25791331/files/value-of-a-derivative-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25791334",
+    "topic": "neutrinos",
+    "date": "2026-12-30",
+    "original": "Sampling Multinucleon Final States in the Nuclear Medium",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791334",
+    "family": "10.5281/zenodo.25791332",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791334",
+    "license": "cc-by-4.0",
+    "abstract": "A three-nucleon decay can have no accepted configurations in a centre-of-momentum Pauli test and yet have positive occupied-medium phase space. In one example the allowed fraction in the medium is 9.07%. We integrate the angular constraints at fixed outgoing energies and obtain a bounded weight on a two-dimensional simplex. It gives the normalization and momenta in the same draw. The open volume scales quadratically in excess energy in the interior and cubically at the collinear edge. We use the volume to couple the primary vertex, recoil and outgoing state in a carbon simulation. At fixed lepton transfer even two prescriptions respecting energy and charge conservation give opposite changes of the proton kinetic-energy signal for the two beam signs. The phase-space comparison and the propagation comparison change different parts of the event law.",
+    "keywords": [
+      "neutrino–nucleus interactions",
+      "multinucleon emission",
+      "Pauli blocking",
+      "phase space",
+      "event generators"
+    ],
+    "versions": [
+      {
+        "title": "Sampling Multinucleon Final States in the Nuclear Medium",
+        "doi": "10.5281/zenodo.25791334",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791334"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "multinucleon-sampling-source.zip",
+        "url": "https://zenodo.org/records/25791334/files/multinucleon-sampling-source.zip"
+      },
+      {
+        "name": "multinucleon-sampling-checks.zip",
+        "url": "https://zenodo.org/records/25791334/files/multinucleon-sampling-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25759061"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25791333",
+    "topic": "fk",
+    "date": "2026-12-30",
+    "original": "Two Critical Windows in the High-Dimensional Ising Model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25791333",
+    "family": "10.5281/zenodo.25791330",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791333",
+    "license": "cc-by-4.0",
+    "abstract": "On a periodic box above four dimensions, the critical FK–Ising graph typically carries all winding parities. This already happens on the subcritical side, well before the magnetic finite-size window. We locate the transition on the scale L⁻² and obtain exponential suppression outside it and a power bound on the probability of missing a parity near criticality. The same bounds hold for the support of two sourceless currents. The proof counts individual units of current detected by a twist. Transferring their sources to opposite sheets of a cover controls one side of the transition. On the other side we compare a layer magnetization with the zero Fourier mode.",
+    "keywords": [
+      "high-dimensional Ising model",
+      "finite-size scaling",
+      "random currents",
+      "winding numbers",
+      "FK–Ising"
+    ],
+    "versions": [
+      {
+        "title": "Two Critical Windows in the High-Dimensional Ising Model",
+        "doi": "10.5281/zenodo.25791333",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791333"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-torus-winding-source.zip",
+        "url": "https://zenodo.org/records/25791333/files/ising-torus-winding-source.zip"
+      },
+      {
+        "name": "ising-torus-winding-checks.zip",
+        "url": "https://zenodo.org/records/25791333/files/ising-torus-winding-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25791336",
+    "topic": "learning",
+    "date": "2026-12-30",
+    "original": "What Distribution Does Minibatch Sign Descent Learn?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25791336",
+    "family": "10.5281/zenodo.25791335",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25791336",
+    "license": "cc-by-4.0",
+    "abstract": "Take two labels per update and a three-class source with probabilities (.35,.34,.31). If the labels are independent, sign descent on the softmax logits converges to (.5,.5,0). If one label is drawn and repeated, it converges to (1,0,0). The expected cross-entropy gradient is identical in the two experiments. We determine the limiting probabilities for every law of a minibatch by sorting count tail probabilities. A unique limit has at most as many positive entries as the batch has slots. We characterize ties and derive bounded updates calibrated to independent draws or to arbitrary within-batch dependence. Using the wrong calibration can assign nearly all the probability to labels which never occur, even as every one of their logits decreases.",
+    "keywords": [
+      "sign descent",
+      "stochastic optimization",
+      "minibatch sampling",
+      "softmax",
+      "probability calibration"
+    ],
+    "versions": [
+      {
+        "title": "What Distribution Does Minibatch Sign Descent Learn?",
+        "doi": "10.5281/zenodo.25791336",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791336"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "minibatch-sign-law-checks.zip",
+        "url": "https://zenodo.org/records/25791336/files/minibatch-sign-law-checks.zip"
+      },
+      {
+        "name": "minibatch-sign-law-source.zip",
+        "url": "https://zenodo.org/records/25791336/files/minibatch-sign-law-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
     "id": "25578116",
     "topic": "correspondence",
     "date": "2026-12-30",
@@ -305,66 +886,6 @@
     "pages": 303,
     "html": false,
     "form": "monograph"
-  },
-  {
-    "id": "25759031",
-    "topic": "fk",
-    "date": "2026-12-29",
-    "original": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25759031",
-    "family": "10.5281/zenodo.25759030",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25759031",
-    "license": "cc-by-4.0",
-    "abstract": "A walk on a critical cluster spends time on branches that a path to infinity can avoid. We show that on the point incipient infinite cluster of nearest-neighbour FK–Ising on ℤᵈ, d > 6, the quenched spectral dimension is 4/3. The mean exit time from the Euclidean ball of radius R is R^(6+o(1)). The maximal Euclidean and intrinsic displacements by time t have exponents 1/6 and 1/3. A short-path volume estimate is central to the argument. We obtain it by attaching large finite clusters to a source path in disjoint boxes, with a second moment that charges contacts rather than boxes. At d = 6 a logarithmic test function proves recurrence.",
-    "keywords": [
-      "FK–Ising",
-      "Alexander–Orbach conjecture",
-      "random walks",
-      "spectral dimension",
-      "incipient infinite cluster"
-    ],
-    "versions": [
-      {
-        "title": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
-        "doi": "10.5281/zenodo.25759031",
-        "date": "2026-12-29",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25759031"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-iic-walk-source.zip",
-        "url": "https://zenodo.org/records/25759031/files/fk-iic-walk-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25721008"
-      }
-    ],
-    "pages": 8,
-    "html": true
   },
   {
     "id": "25759400",

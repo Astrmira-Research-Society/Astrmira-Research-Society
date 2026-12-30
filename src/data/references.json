@@ -8589,28 +8589,44 @@
   ],
   "25759031": [
     {
-      "page": 8,
+      "page": 13,
       "text": "S. Alexander and R. Orbach. Density of states on fractals: fractons. J. Physique Lett. 43 (1982), L625–L631."
     },
     {
-      "page": 8,
+      "page": 13,
       "text": "G. Kozma and A. Nachmias. The Alexander–Orbach conjecture holds in high dimensions. arXiv:0806.1442."
     },
     {
-      "page": 8,
+      "page": 13,
       "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
     },
     {
-      "page": 8,
+      "page": 13,
       "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
     },
     {
-      "page": 8,
+      "page": 13,
       "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
     },
     {
-      "page": 8,
+      "page": 13,
       "text": "X. Cao and W. Xiao. Brownian motion and the microscopic clock of critical Ising paths. doi:10.5281/zenodo.25721008."
+    },
+    {
+      "page": 13,
+      "text": "X. Cao and W. Xiao. One arm and the near-critical cluster law in five-dimensional FK–Ising. doi:10.5281/zenodo.25720947."
+    },
+    {
+      "page": 13,
+      "text": "X. Cao and W. Xiao. Critical FK–Ising in six dimensions: Arms, capacity and spanning clusters. doi:10.5281/zenodo.25628828."
+    },
+    {
+      "page": 13,
+      "text": "X. Cao and W. Xiao. Conformal geometry of critical FK–Ising clusters in six dimensions. doi:10.5281/zenodo.25667206."
+    },
+    {
+      "page": 13,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. arXiv:1912.07973."
     }
   ],
   "25759400": [
@@ -8741,6 +8757,250 @@
     {
       "page": 6,
       "text": "B. Hui et al., Qwen2.5-Coder technical report, arXiv:2409.12186."
+    }
+  ],
+  "25791212": [
+    {
+      "page": 10,
+      "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
+    },
+    {
+      "page": 10,
+      "text": "M. Christoph, N. Draganić, A. Girão, E. Hurley, L. Michel and A. Müyesser. Cycle-factors of regular graphs via entropy. arXiv:2507.19417."
+    },
+    {
+      "page": 10,
+      "text": "F. R. K. Chung. Spectral Graph Theory. CBMS 92, AMS, 1997."
+    },
+    {
+      "page": 10,
+      "text": "R. Gajjala. Counterexamples to an extremal conjecture for random cycle-factors. arXiv:2604.26101."
+    },
+    {
+      "page": 10,
+      "text": "B. Granet and F. Joos. Random perfect matchings in regular graphs. arXiv:2301.10131."
+    },
+    {
+      "page": 10,
+      "text": "J. H. van Lint and R. M. Wilson. A Course in Combinatorics. Second edition, Cambridge University Press, 2001."
+    }
+  ],
+  "25791247": [
+    {
+      "page": 5,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. Ann. of Math. 194 (2021), 163–235. arXiv:1912.07973."
+    },
+    {
+      "page": 5,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 5,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 5,
+      "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
+    },
+    {
+      "page": 5,
+      "text": "D. G. Kelly and S. Sherman. General Griffiths’ inequalities on correlations in Ising ferromagnets. J. Math. Phys. 9 (1968), 466–484."
+    },
+    {
+      "page": 5,
+      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    },
+    {
+      "page": 5,
+      "text": "V. P. Leonov and A. N. Shiryaev. On a method of calculation of semi-invariants. Theory Probab. Appl. 4 (1959), 319–329."
+    },
+    {
+      "page": 5,
+      "text": "C. M. Newman. Normal fluctuations and the FKG inequalities. Comm. Math. Phys. 74 (1980), 119–128."
+    }
+  ],
+  "25791239": [
+    {
+      "page": 4,
+      "text": "A. Scheie et al. Tutorial: Extracting entanglement signatures from neutron spectroscopy. arXiv:2409.15249."
+    },
+    {
+      "page": 4,
+      "text": "P. Hauke, M. Heyl, L. Tagliacozzo and P. Zoller. Measuring multipartite entanglement via dynamic susceptibilities. Nature Phys. 12, 778–782 (2016). arXiv:1509.01739."
+    },
+    {
+      "page": 4,
+      "text": "N. Bauer et al. Progress towards neutron-scattering simulation on an analog quantum processor. Phys. Rev. A 111, 022442 (2025). doi:10.1103/PhysRevA.111.022442."
+    },
+    {
+      "page": 4,
+      "text": "M. Grotti, S. Julià-Farré, E. Ercolessi and A. Dauphin. Benchmarking dynamical-structure-factor protocols in programmable neutral-atom geometries. arXiv:2609.07634."
+    }
+  ],
+  "25791238": [
+    {
+      "page": 5,
+      "text": "M. G. Harrison and T. Neukirch. Some remarks on one-dimensional force-free Vlasov–Maxwell equilibria. arXiv:0811.4604."
+    },
+    {
+      "page": 5,
+      "text": "F. Wilson, T. Neukirch and O. Allanson. Force-free collisionless current sheet models with non-uniform temperature and density profiles. arXiv:1708.01105."
+    },
+    {
+      "page": 5,
+      "text": "X. Cao and W. Xiao. Coulomb collisions can increase Gardner available energy. doi:10.5281/zenodo.25759402."
+    },
+    {
+      "page": 5,
+      "text": "C. Henderson, S. Snelson and A. Tarfulea. Local existence, lower mass bounds, and a new continuation criterion for the Landau equation. arXiv:1712.07111."
+    },
+    {
+      "page": 5,
+      "text": "P. Flynn. Local well-posedness of the Vlasov–Poisson–Landau system and related models. arXiv:2310.00777."
+    }
+  ],
+  "25791331": [
+    {
+      "page": 8,
+      "text": "A. Antos, G. Bartók, D. Pál and C. Szepesvári. Toward a classification of finite partial-monitoring games. arXiv:1102.2041."
+    },
+    {
+      "page": 8,
+      "text": "H. Hadiji. Polynomial cost of adaptation for X-armed bandits. arXiv:1905.10221."
+    },
+    {
+      "page": 8,
+      "text": "X. Hu, L. A. Prashanth, A. György and C. Szepesvári. (Bandit) convex optimization with biased noisy gradient oracles. AISTATS, 2016."
+    },
+    {
+      "page": 8,
+      "text": "R. Kleinberg. Nearly tight bounds for the continuum-armed bandit problem. NIPS, 2004."
+    },
+    {
+      "page": 8,
+      "text": "T. Lattimore. The Pareto regret frontier for bandits. arXiv:1511.00048."
+    },
+    {
+      "page": 8,
+      "text": "S. Singh. Continuum-armed bandits: A function space perspective. AISTATS, 2021."
+    },
+    {
+      "page": 8,
+      "text": "A. D. Tucker, C. Biddulph, C. Wang and T. Joachims. Bandits with costly reward observations. UAI, 2023."
+    },
+    {
+      "page": 8,
+      "text": "Y. Zhu and R. Nowak. Pareto optimal model selection in linear bandits. AISTATS, 2022."
+    },
+    {
+      "page": 8,
+      "text": "J. Zimmert and Y. Seldin. Tsallis-INF: An optimal algorithm for stochastic and adversarial bandits. JMLR 22 (2021). arXiv:1807.07623."
+    }
+  ],
+  "25791334": [
+    {
+      "page": 5,
+      "text": "I. Ruiz Simo et al. Angular distribution in two-particle emission induced by neutrinos and electrons. arXiv:1407.7122."
+    },
+    {
+      "page": 5,
+      "text": "J. E. Sobczyk, J. Nieves and F. Sánchez. Exclusive final state hadron observables from neutrino-nucleus multi-nucleon knockout. arXiv:2002.08302."
+    },
+    {
+      "page": 5,
+      "text": "J. E. Sobczyk and J. Nieves. Neutrino and antineutrino charged-current multi-nucleon cross sections revisited. arXiv:2407.21587."
+    },
+    {
+      "page": 5,
+      "text": "H. Prasad et al. New multinucleon knockout model in the NuWro Monte Carlo generator. Phys. Rev. D 111, 036032 (2025). arXiv:2411.11523."
+    },
+    {
+      "page": 5,
+      "text": "NuWro 25.11. Valencia implementation, triplet test and three-body decay, revision b9b1ea9c90d6."
+    },
+    {
+      "page": 5,
+      "text": "X. Cao and W. Xiao. Physical support in neutrino event generation: From the lepton response to the escaping proton. doi:10.5281/zenodo.25759061."
+    }
+  ],
+  "25791333": [
+    {
+      "page": 5,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. arXiv:1912.07973."
+    },
+    {
+      "page": 5,
+      "text": "M. Biskup. Reflection positivity and phase transitions in lattice spin models. arXiv:math-ph/0610025."
+    },
+    {
+      "page": 5,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 5,
+      "text": "S. Fang, Z. Zhou and Y. Deng. Geometric scaling behaviors of the Fortuin–Kasteleyn Ising model in high dimensions. arXiv:2212.08544."
+    },
+    {
+      "page": 5,
+      "text": "G. Grimmett and S. Janson. Random even graphs. arXiv:0709.3039."
+    },
+    {
+      "page": 5,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419."
+    },
+    {
+      "page": 5,
+      "text": "Y. Liu, R. Panis and G. Slade. The torus plateau for the high-dimensional Ising model. arXiv:2405.17353."
+    },
+    {
+      "page": 5,
+      "text": "N. Ruozzi. The Bethe partition function of log-supermodular graphical models. arXiv:1202.6035."
+    },
+    {
+      "page": 5,
+      "text": "Y. Watanabe. A covering conjecture for the first Lee–Yang zero of the ferromagnetic Ising model. arXiv:2612.02542."
+    },
+    {
+      "page": 5,
+      "text": "T. Xiao, Z. Li, Z. Zhou, S. Fang and Y. Deng. Finite-size scaling of the high-dimensional Ising model in the loop representation. arXiv:2310.11712."
+    }
+  ],
+  "25791336": [
+    {
+      "page": 6,
+      "text": "A. Benhaim, F. Bach and F. Kunstner. The cross-entropy gap: Scaling laws for sign descent and gradient descent. arXiv:2612.02334."
+    },
+    {
+      "page": 6,
+      "text": "J. Bernstein, Y.-X. Wang, K. Azizzadenesheli and A. Anandkumar. signSGD: Compressed optimisation for non-convex problems. arXiv:1802.04434."
+    },
+    {
+      "page": 6,
+      "text": "X. Chen, T. Chen, H. Sun, Z. S. Wu and M. Hong. Distributed training with heterogeneous data: Bridging median- and mean-based algorithms. arXiv:1906.01736."
+    },
+    {
+      "page": 6,
+      "text": "S. Kar. Why adaptive optimizers underestimate rare tokens. arXiv:2609.37535."
+    },
+    {
+      "page": 6,
+      "text": "S. P. Karimireddy, Q. Rebjock, S. U. Stich and M. Jaggi. Error feedback fixes SignSGD and other gradient compression schemes. arXiv:1901.09847."
+    },
+    {
+      "page": 6,
+      "text": "J. Li, X. Tang and D. Zou. The implicit bias of steepest descent with mini-batch stochastic gradient. arXiv:2602.11557."
+    },
+    {
+      "page": 6,
+      "text": "R. Yadav, S. Xie, T. Wang and Z. Li. Provable benefit of SignGD: A minimal model under heavy-tailed class imbalance. arXiv:2512.00763."
+    },
+    {
+      "page": 6,
+      "text": "D. Yu, R. Pan, Y. Liu, D. Zou and T. Zhang. StoSignSGD: Unbiased structural stochasticity fixes SignSGD for training large language models. arXiv:2604.15416."
+    },
+    {
+      "page": 6,
+      "text": "Z. Zhou, P. Mertikopoulos, N. Bambos, S. Boyd and P. Glynn. On the convergence of mirror descent beyond stochastic convex programming. arXiv:1706.05681."
     }
   ]
 }

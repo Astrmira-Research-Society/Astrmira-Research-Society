@@ -1,0 +1,169 @@
+<h2 data-at="0.3907" data-num="1" data-page="1" id="sec-1">Which classes survive normalization?</h2>
+<p id="para-1">Suppose the logit of a rare label decreases at every step. Its probability can still rise if competing logits fall faster. Conversely, a label whose logit tends to positive infinity can disappear from the distribution. We study this distinction in a model small enough that the true distribution is exactly representable whenever all classes have positive probability.</p>
+<p id="para-2">There is one context, <span class="math inline">V\ge2</span> classes and one free logit <span class="math inline">s_i</span> per class. Write <span class="math inline">p=\operatorname{softmax}(s)</span>. In each batch of <span class="math inline">B</span> observations let <span class="math inline">N_i</span> count class <span class="math inline">i</span>, <span class="math inline">\sum N_i=B</span>. Count vectors are independent and identically distributed over steps. Within a batch we allow arbitrary dependence. Let <span class="math inline">q_i=\mathbb EN_i/B</span>. The update is the coordinatewise sign of the negative minibatch cross-entropy gradient, <span class="math display" data-at="0.5674" data-eq="1" data-page="1" id="eq-1">s_{t+1,i}=s_{t,i}+\eta_t\operatorname{sign}(N_{t,i}/B-p_{t,i}),\quad \operatorname{sign}(0)=0 .</span> We assume finite initial logits, deterministic positive steps, <span class="math inline">\sum\eta_t=\infty</span> and <span class="math inline">\sum\eta_t^2&lt;\infty</span> for convergence results.</p>
+<p id="para-3">Sign compression has a long history in distributed training [<a href="#cite.bern">2</a>], including convex failure examples [<a href="#cite.error">5</a>] and a median-versus-mean explanation [<a href="#cite.chen">3</a>]. The closest starting point here is Kar’s analysis of logit drift in the unigram model [<a href="#cite.kar">4</a>, Section 4.2]. In particular a label appearing in fewer than half the batches has negative expected logit drift. For probabilities it matters how all labels share a common denominator. This changes even the qualitative conclusion one might draw from the drift of an individual coordinate. Other settings include separable classification [<a href="#cite.li">6</a>, <a href="#cite.yadav">7</a>], full-loss scaling in a bigram model [<a href="#cite.ben">1</a>], and randomized sign operators [<a href="#cite.yu">8</a>]. Our results are for direct scores without momentum.</p>
+<h2 data-at="0.7723" data-num="2" data-page="1" id="sec-2">The allocation rule</h2>
+<p id="para-4">For each label make a list of <span class="math inline">B</span> numbers, in order: <span class="math display">\tau_{ik}=\Pr(N_i\ge k),\qquad k=1,\ldots,B .</span> An entry is an opportunity to allocate <span class="math inline">1/B</span> probability to that label. Sort the combined lists in decreasing order, preserving order within each list.</p>
+<div class="statement" data-at="0.1114" data-page="2" id="theorem-2.1"><p id="para-5"><strong>Theorem 2.1</strong>. Let <span class="math inline">\theta</span> be the <span class="math inline">B</span>th largest entry, <span class="math inline">l_i=\#\{k:\tau_{ik}&gt;\theta\}</span> and <span class="math inline">u_i=\#\{k:\tau_{ik}\ge\theta\}</span>. Then <span class="math inline">p_t</span> converges almost surely to a point of <span class="math display">\mathcal M=\{p:\textstyle\sum p_i=1,\quad l_i\le Bp_i\le u_i\}.</span> If the <span class="math inline">B</span>th and <span class="math inline">(B+1)</span>st entries differ, this point is the frequency vector of the first <span class="math inline">B</span> entries. More generally any singleton <span class="math inline">\mathcal M</span> has this form, so at most <span class="math inline">B</span> classes survive. If <span class="math inline">q</span> has more than <span class="math inline">B</span> positive entries in that case, the population cross-entropy tends to infinity.</p></div>
+
+<figure data-at="0.2482" data-page="2" id="figure-1"><img alt="Count tail probabilities under independent and repeated sampling from the same label distribution." height="444" loading="lazy" src="/papers/25791336/figure-1.png" width="1856"/><figcaption><strong>Figure 1. </strong>The same class frequencies and two different distributions of counts. Each pair of bars shows <span class="math inline">\Pr(N_i\ge1)</span> and <span class="math inline">\Pr(N_i\ge2)</span>. The two dark bars receive the mass, half each. The dashed lines separate the selected entries.</figcaption></figure>
+<h3 data-at="0.4594" data-num="2.1" data-page="2" id="sec-2.1">The loss followed in probability space</h3>
+<p id="para-6">For a fixed count vector set <span class="math inline">\ell_N(p)=\sum_i|p_i-N_i/B|</span>. Taking the softmax of (<a href="#eq-1">1</a>) gives identically <span class="math display">p_{t+1,i}=\frac{p_{t,i}e^{-\eta_t g_{t,i}}}{\sum_j p_{t,j}e^{-\eta_t g_{t,j}}},
+ \qquad g_{t,i}=\operatorname{sign}(p_{t,i}-N_{t,i}/B).</span> Thus the scores implement entropic mirror descent on a sample absolute distance in probability space. This identity holds for every sequence of batches. Independence will enter only when we pass to <span class="math inline">F(p)=\mathbb E\ell_N(p)</span>.</p>
+<p id="para-7">On <span class="math inline">((k-1)/B,k/B)</span> the <span class="math inline">i</span>th term of <span class="math inline">F</span> has slope <span class="math inline">1-2\tau_{ik}</span>. Successive slopes within a label are nondecreasing. Filling the cheapest <span class="math inline">B</span> intervals, allowing fractional allocation at the boundary price, gives precisely <span class="math inline">\mathcal M</span>. An integral optimum in units of <span class="math inline">1/B</span> always exists. For one such optimum <span class="math inline">p^*=n/B</span> put <span class="math display">\Delta_*=\min_{\substack{i\ne j\\ n_i&gt;0,\ n_j&lt;B}}
+           (\tau_{i,n_i}-\tau_{j,n_j+1}).</span></p>
+<div class="statement" data-at="0.721" data-page="2" id="theorem-2.2"><p id="para-8"><strong>Proposition 2.2</strong>. The largest constant <span class="math inline">c</span> for which <span class="math inline">F(p)-F(p^*)\ge c\|p-p^*\|_1</span> for all probabilities is <span class="math inline">\Delta_*</span>. In particular uniqueness is equivalent to <span class="math inline">\Delta_*&gt;0</span>.</p></div>
+
+<p id="para-9"><em>Proof.</em> Transport the excess of <span class="math inline">p^*</span> over <span class="math inline">p</span> to the deficient coordinates. The cheapest unit moved from <span class="math inline">i</span> to <span class="math inline">j</span> costs twice the indicated tail difference by the one-sided slopes. All later units cost at least as much. The transported mass is half the distance. Moving any positive amount up to <span class="math inline">1/B</span> along a minimizing pair attains the bound. <span class="math inline">\square</span></p>
+<p id="para-10">The exclusion of <span class="math inline">i=j</span> matters. For <span class="math inline">B=2</span> give counts <span class="math inline">(2,0,0),(0,2,0),(0,1,1)</span> probabilities <span class="math inline">.40,.25,.35</span>. The three largest tails are <span class="math inline">.60,.40,.40</span>. The last two are both from label one. The minimizer is uniquely <span class="math inline">(.5,.5,0)</span>, with <span class="math inline">\Delta_*=.05</span>.</p>
+<h3 data-at="0.1145" data-num="2.2" data-page="3" id="sec-2.2">Convergence, including faces</h3>
+<p id="para-11"><em>Proof of Theorem <a href="#theorem-2.1">2.1</a>.</em> For <span class="math inline">u\in\mathcal M</span> let <span class="math inline">D_t=D_{\rm KL}(u\Vert p_t)</span>. The exponential moment inequality for a variable in <span class="math inline">[-1,1]</span> and the subgradient inequality imply <span class="math display" data-at="0.1799" data-eq="2" data-page="3" id="eq-2">\mathbb E[D_{t+1}\mid\mathcal F_t]\le D_t-\eta_t(F(p_t)-F(u))+\eta_t^2/2 ,</span> where <span class="math inline">\mathcal F_t</span> is the history before drawing batch <span class="math inline">t</span>. Adding the remaining sum of half squared steps and the accumulated weighted gaps gives a nonnegative supermartingale. Hence <span class="math inline">D_t</span> converges and the weighted gaps sum to a finite value almost surely. A subsequence approaches some <span class="math inline">x\in\mathcal M</span> by compactness.</p>
+<p id="para-12">To handle a random boundary point, choose in advance a countable dense subset of the relative interior of every face of <span class="math inline">\mathcal M</span>, including <span class="math inline">\mathcal M</span> itself. Take the simultaneous probability-one event for these comparators. On the smallest face containing <span class="math inline">x</span>, each chosen <span class="math inline">u</span> has support contained in that of <span class="math inline">x</span>. Thus along the selected subsequence <span class="math inline">D_t\to D_{\rm KL}(u\Vert x)</span>, which is also its full limit. Pinsker gives <span class="math display">\limsup_t\|p_t-x\|_1\le\sqrt{2D_{\rm KL}(u\Vert x)}+\|u-x\|_1.</span> Let <span class="math inline">u\to x</span> on that face. Finally any label with <span class="math inline">q_i&gt;0</span> and limiting probability zero makes the cross-entropy diverge. <span class="math inline">\square</span></p>
+<p id="para-13">This is the stochastic mirror descent argument [<a href="#cite.zhou">9</a>] with an explicit face selection. In the unique case summing (<a href="#eq-2">2</a>) also yields <span class="math display">\frac{\sum_{t&lt;T}\eta_t\mathbb E\|p_t-p^*\|_1}{\sum_{t&lt;T}\eta_t}
+ \le\frac{D_{\rm KL}(p^*\Vert p_0)+\frac12\sum_{t&lt;T}\eta_t^2}
+          {\Delta_*\sum_{t&lt;T}\eta_t}.</span> This finite bound holds for constant steps as well. The face description is essential: if all <span class="math inline">V&gt;B</span> labels are equiprobable and draws independent, all first slots tie and the uniform distribution is itself an optimum.</p>
+<h2 data-at="0.6018" data-num="3" data-page="3" id="sec-3">Holding frequencies fixed</h2>
+<p id="para-14">For independent pairs the entries are <span class="math inline">2q_i-q_i^2,q_i^2</span>. In the opening example all three labels appear in more than half the batches. The third nevertheless loses. When both positions are copies the entries are <span class="math inline">q_i,q_i</span>, so label one takes both slots. In a second example <span class="math inline">q=(.24,.22,.20,.18,.16)</span> no label appears in half the independent batches, yet two each receive half of the limiting probability.</p>
+<p id="para-15">We simulated (<a href="#eq-1">1</a>) from equal scores in 48 replicates per setting, with <span class="math inline">B=2</span> and <span class="math inline">\eta_t=.32/(1+t/12)^{.61}</span> starting at <span class="math inline">t=1</span>. After <span class="math inline">10^5</span> steps the mean probabilities in the first case were <span class="math inline">(.4980,.4979,.0040)</span>. The third logit had <em>positive</em> displacement per unit accumulated step, <span class="math inline">.0450</span>, against <span class="math inline">.0599</span> for each leader. With copies the first two probabilities averaged <span class="math inline">.9484,.0516</span> and all score displacements were negative. The small gap between the leading drifts explains the slow approach to a vertex.</p>
+<h3 data-at="0.8309" data-num="3.1" data-page="3" id="sec-3.1">A fixed collection of text targets</h3>
+<p id="para-16">To isolate the effect of grouping, we used twelve token streams, six in each of the SmolLM2 and Qwen tokenizations. The four source domains are encyclopedic text, movie reviews, mathematics questions and science questions. Each stream has 1,536 batches of four windows with 64 prediction targets per window. For this calculation the empirical batch law samples a batch uniformly with replacement. We optimize one context-independent vector of logits. The calculation uses token counts alone, with no updates to a Transformer.</p>
+<p id="para-17">For each stream we kept all 393,216 targets. We compared the original grouping, a shuffle of whole windows and a shuffle of individual tokens. Two further constructions sort all labels, distributing them cyclically over batches or filling consecutive batches completely. They show how much variation the same histogram permits. For exact ties put <span class="math inline">m=B-\sum l_i</span> and <span class="math inline">d_i=u_i-l_i</span>. The minimum and maximum allocation to label <span class="math inline">i</span> in slot units are <span class="math display">l_i+(m-\textstyle\sum_{j\ne i}d_j)_+,\qquad l_i+\min(m,d_i).</span> Thus lost mass can be computed without simulating a single step.</p>
+<figure data-at="0.3231" data-page="4" id="table-1"><figcaption><strong>Table 1. </strong>Mean number of labels positive in every optimum or in at least one optimum. Lost mass is the empirical frequency of labels assigned zero by every optimum. Each entry averages six streams.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Grouping</th>
+<th style="text-align: right;">SmolLM2 required</th>
+<th style="text-align: right;">SmolLM2 possible</th>
+<th style="text-align: right;">SmolLM2 lost (%)</th>
+<th style="text-align: right;">Qwen required</th>
+<th style="text-align: right;">Qwen possible</th>
+<th style="text-align: right;">Qwen lost (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Original</td>
+<td style="text-align: right;">93.17</td>
+<td style="text-align: right;">94.17</td>
+<td style="text-align: right;">48.20</td>
+<td style="text-align: right;">113.33</td>
+<td style="text-align: right;">113.83</td>
+<td style="text-align: right;">49.67</td>
+</tr>
+<tr>
+<td style="text-align: left;">Windows shuffled</td>
+<td style="text-align: right;">111.00</td>
+<td style="text-align: right;">111.00</td>
+<td style="text-align: right;">45.87</td>
+<td style="text-align: right;">128.50</td>
+<td style="text-align: right;">128.50</td>
+<td style="text-align: right;">48.23</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tokens shuffled</td>
+<td style="text-align: right;">127.00</td>
+<td style="text-align: right;">127.17</td>
+<td style="text-align: right;">44.41</td>
+<td style="text-align: right;">145.50</td>
+<td style="text-align: right;">145.67</td>
+<td style="text-align: right;">46.82</td>
+</tr>
+<tr>
+<td style="text-align: left;">Cyclic</td>
+<td style="text-align: right;">173.83</td>
+<td style="text-align: right;">174.00</td>
+<td style="text-align: right;">41.54</td>
+<td style="text-align: right;">189.17</td>
+<td style="text-align: right;">190.00</td>
+<td style="text-align: right;">44.10</td>
+</tr>
+<tr>
+<td style="text-align: left;">Concentrated</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">96.27</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">96.12</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-18">In the first SmolLM2 stream a label with 1,316 occurrences is necessarily lost while one with 393 occurrences is necessarily retained. In the original grouping an average of 67.00 and 89.33 required labels, respectively, occur in less than half the batches. The two tokenizations are separate examples, with no assumption of document matching between them.</p>
+<h2 data-at="0.5896" data-num="4" data-page="4" id="sec-4">A bounded update that learns the source</h2>
+<p id="para-19">Can the magnitude cap be retained without quantizing the limiting distribution? For a predicted coordinate <span class="math inline">p\in(0,1)</span> use a score increment <span class="math inline">\eta a_p(N)</span> with <span class="math inline">|a_p(k)|\le1</span>. Under independent draws require zero mean when the source probability equals the prediction. Among these calibrated rules maximize the local restoring slope <span class="math display">G(p)=\left.\partial_q\mathbb E_{\mathrm{Bin}(B,q)} a_p(N)\right|_{q=p}
+      =\frac{\mathbb E_p[(N-Bp)a_p(N)]}{p(1-p)} .</span></p>
+<div class="statement" data-at="0.7407" data-page="4" id="theorem-4.1"><p id="para-20"><strong>Theorem 4.1</strong>. Let <span class="math inline">K\sim\mathrm{Bin}(B,p)</span> and <span class="math inline">m</span> be a median in the support. A maximizer is <span class="math display">a_p(k)=
+ \begin{cases}
+ -1&amp;k&lt;m,\\
+ \{\Pr(K&lt;m)-\Pr(K&gt;m)\}/\Pr(K=m)&amp;k=m,\\
+ 1&amp;k&gt;m.
+ \end{cases}</span> With independent draws, updating all logits by this rule gives <span class="math inline">p_t\to q</span> almost surely, including when some classes never occur.</p></div>
+
+<p id="para-21"><em>Proof.</em> Zero mean permits replacing <span class="math inline">N-Bp</span> by <span class="math inline">N-m</span> in the numerator. The expectation is at most <span class="math inline">\mathbb E_p|N-m|</span>, attained by the displayed signs with a feasible middle value since <span class="math inline">m</span> is a median. For fixed interior <span class="math inline">p</span> the action is nonconstant and nondecreasing in the count. Writing <span class="math inline">F_p(q)=\mathbb E_q a_p(N)</span>, <span class="math display">F'_p(q)=B\,\mathbb E_{J\sim\mathrm{Bin}(B-1,q)}
+              [a_p(J+1)-a_p(J)]&gt;0\quad(0&lt;q&lt;1).</span> As <span class="math inline">p</span> varies, the median action decreases at fixed median, since increasing the binomial parameter increases the expectation of the old action. At transitions the adjacent formulas agree. There is a continuous extension at zero with actions <span class="math inline">0,1,\ldots,1</span>, and a symmetric extension at one. Consequently <span class="math inline">(q-p)F_p(q)&gt;0</span> whenever <span class="math inline">p\ne q</span>, including boundary predictions. Use (<a href="#eq-2">2</a>) with comparator <span class="math inline">q</span> and descent term <span class="math inline">\sum_i(q_i-p_i)F_{p_i}(q_i)</span>. It is continuous and strictly positive off <span class="math inline">q</span>. A subsequence converges to <span class="math inline">q</span>, so the full relative entropy limit is zero. <span class="math inline">\square</span></p>
+<p id="para-22">In the rare regime <span class="math inline">(1-p)^B\ge1/2</span>, reward any appearance by one and assign an absence <span class="math inline">1-(1-p)^{-B}</span>. Here <span class="math inline">F_p(q)=1-((1-q)/(1-p))^B</span> and <span class="math inline">G(p)=B/(1-p)</span>. If calibration must instead hold for <em>every</em> count law with mean <span class="math inline">Bp</span>, the action must be <span class="math inline">c(p)(k/B-p)</span>. Indeed a binomial law is interior relative to the two linear constraints on probability and mean, so the action must annihilate their common nullspace. The magnitude bound gives <span class="math inline">c(p)\le1/\max(p,1-p)</span>, attained with the indicated linear rule. Thus the best local slope differs by exactly a factor <span class="math inline">B</span> in the rare regime. This is a gain per bounded update. Under independent sampling Cauchy–Schwarz gives <span class="math inline">\operatorname{Var}_p(a_p)\ge G(p)^2p(1-p)/B</span>, so the slope gain alone does not imply an efficiency gain.</p>
+<h2 data-at="0.5081" data-num="5" data-page="5" id="sec-5">How a wrong calibration puts mass on impossible labels</h2>
+<p id="para-23">Now use the binomial rule of Theorem <a href="#theorem-4.1">4.1</a> under dependent sampling. Let <span class="math inline">d_i=\Pr(N_i=0)&gt;0</span> and set <span class="math display">s_i^*=1-d_i^{1/B},\quad S=\sum_i s_i^*,\quad
+ f=\frac{1-S}{V-S},\qquad p_i^*=s_i^*+(1-s_i^*)f .</span> Suppose <span class="math inline">S&lt;1</span> and every <span class="math inline">p_i^*&lt;1-2^{-1/B}</span>. Then <span class="math inline">p_t\to p^*</span> almost surely. Indeed all the mean actions at <span class="math inline">p^*</span> equal <span class="math inline">1-(1-f)^{-B}</span>, since the mean action at <span class="math inline">p</span> in the low region is <span class="math inline">1-d_i/(1-p)^B</span>. Equal drifts suffice because a common logit shift cancels. Each mean action is globally nonincreasing and strictly decreasing locally at <span class="math inline">p_i^*</span>. Subtract the common drift in the descent term of (<a href="#eq-2">2</a>), now with comparator <span class="math inline">p^*</span>. The resulting sum is strictly positive off <span class="math inline">p^*</span>, proving convergence.</p>
+<p id="para-24">A class never drawn has <span class="math inline">d_i=1</span> and hence receives <span class="math inline">f</span>. If <span class="math inline">M</span> independent labels are each repeated <span class="math inline">B/M</span> times, <span class="math inline">d_i=(1-q_i)^M</span>. With <span class="math inline">K</span> equiprobable active classes, <span class="math inline">S=K[1-(1-1/K)^{M/B}]</span>. First letting the number of extra impossible classes grow and then <span class="math inline">K</span> grow gives total impossible mass approaching <span class="math inline">1-M/B</span> for <span class="math inline">M&lt;B</span>. Every impossible logit is decreasing at every finite step.</p>
+<figure data-at="0.1064" data-page="6" id="table-2"><figcaption><strong>Table 2. </strong>The last three columns report alternative updates at step 6000. Percentage of mass on 1,016 impossible labels, starting at <span class="math inline">0.1\%</span>. The misspecified update here is the proposed calibrated rule, distinct from ordinary sign descent in Theorem <a href="#theorem-2.1">2.1</a>.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="math inline">M</span></th>
+<th style="text-align: right;">Independent (<span class="math inline">B=64</span>) limit</th>
+<th style="text-align: right;">Independent (<span class="math inline">B=64</span>) step 6000</th>
+<th style="text-align: right;">Known <span class="math inline">M</span></th>
+<th style="text-align: right;">Estimated <span class="math inline">M</span></th>
+<th style="text-align: right;">Gradient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">97.566</td>
+<td style="text-align: right;">97.567</td>
+<td style="text-align: right;">.102</td>
+<td style="text-align: right;">.102</td>
+<td style="text-align: right;">.099</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">95.917</td>
+<td style="text-align: right;">95.915</td>
+<td style="text-align: right;">.108</td>
+<td style="text-align: right;">.109</td>
+<td style="text-align: right;">.099</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">92.628</td>
+<td style="text-align: right;">92.621</td>
+<td style="text-align: right;">.119</td>
+<td style="text-align: right;">.121</td>
+<td style="text-align: right;">.099</td>
+</tr>
+<tr>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">.066</td>
+<td style="text-align: right;">.066</td>
+<td style="text-align: right;">.066</td>
+<td style="text-align: right;">.099</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-25">We used eight equiprobable active classes, 32 realizations and <span class="math inline">\eta_t=.2/(1+t/25)^{.61}</span>. The last column uses the ordinary cross-entropy gradient. To estimate <span class="math inline">M</span> use only earlier histogram pairs <span class="math inline">h_t=N_t/B</span>. Since <span class="math inline">\mathbb Eh_t^\top h_{t-1}=\|q\|^2</span> and <span class="math inline">\mathbb E\|h_t\|^2=\|q\|^2+(1-\|q\|^2)/M</span>, take the ratio of one minus the estimated cross moment to the estimated difference, rounded to the nearest divisor of <span class="math inline">B</span>. With at least two active classes, the law of large numbers for the two overlapping subsequences gives eventual identification under equal replication. The implementation starts with one effective draw and interpolates the action between neighbouring counts when needed. Under general dependence a single effective batch size need not exist.</p>
+<p id="para-26">The contrast between the two tables has a practical implication for analysis. Reporting batch size and label frequencies leaves the training objective of sign descent undetermined. For direct scores the additional statistics one needs are the marginal count tails. Extending this characterization to a shared feature map requires tracking how updates for different contexts interact before the sign is taken.</p>
+<p id="para-27"><strong>Disclosure.</strong> Generative AI assisted with mathematical derivations, literature searches, figure preparation, experiments, data analysis and manuscript preparation. The authors take responsibility for the results and the text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.5068" data-page="6" id="references">References</h2>
+<p class="bib" data-at="0.5068" data-page="6" id="cite.ben"><strong>[1] </strong>A. Benhaim, F. Bach and F. Kunstner. The cross-entropy gap: Scaling laws for sign descent and gradient descent. <a href="https://arxiv.org/abs/2612.02334" rel="noopener" target="_blank">arXiv:2612.02334</a>.</p>
+<p class="bib" data-at="0.5481" data-page="6" id="cite.bern"><strong>[2] </strong>J. Bernstein, Y.-X. Wang, K. Azizzadenesheli and A. Anandkumar. signSGD: Compressed optimisation for non-convex problems. <a href="https://arxiv.org/abs/1802.04434" rel="noopener" target="_blank">arXiv:1802.04434</a>.</p>
+<p class="bib" data-at="0.5872" data-page="6" id="cite.chen"><strong>[3] </strong>X. Chen, T. Chen, H. Sun, Z. S. Wu and M. Hong. Distributed training with heterogeneous data: Bridging median- and mean-based algorithms. <a href="https://arxiv.org/abs/1906.01736" rel="noopener" target="_blank">arXiv:1906.01736</a>.</p>
+<p class="bib" data-at="0.6262" data-page="6" id="cite.kar"><strong>[4] </strong>S. Kar. Why adaptive optimizers underestimate rare tokens. <a href="https://arxiv.org/abs/2609.37535" rel="noopener" target="_blank">arXiv:2609.37535</a>.</p>
+<p class="bib" data-at="0.6517" data-page="6" id="cite.error"><strong>[5] </strong>S. P. Karimireddy, Q. Rebjock, S. U. Stich and M. Jaggi. Error feedback fixes SignSGD and other gradient compression schemes. <a href="https://arxiv.org/abs/1901.09847" rel="noopener" target="_blank">arXiv:1901.09847</a>.</p>
+<p class="bib" data-at="0.6901" data-page="6" id="cite.li"><strong>[6] </strong>J. Li, X. Tang and D. Zou. The implicit bias of steepest descent with mini-batch stochastic gradient. <a href="https://arxiv.org/abs/2602.11557" rel="noopener" target="_blank">arXiv:2602.11557</a>.</p>
+<p class="bib" data-at="0.7292" data-page="6" id="cite.yadav"><strong>[7] </strong>R. Yadav, S. Xie, T. Wang and Z. Li. Provable benefit of SignGD: A minimal model under heavy-tailed class imbalance. <a href="https://arxiv.org/abs/2512.00763" rel="noopener" target="_blank">arXiv:2512.00763</a>.</p>
+<p class="bib" data-at="0.7682" data-page="6" id="cite.yu"><strong>[8] </strong>D. Yu, R. Pan, Y. Liu, D. Zou and T. Zhang. StoSignSGD: Unbiased structural stochasticity fixes SignSGD for training large language models. <a href="https://arxiv.org/abs/2604.15416" rel="noopener" target="_blank">arXiv:2604.15416</a>.</p>
+<p class="bib" data-at="0.8073" data-page="6" id="cite.zhou"><strong>[9] </strong>Z. Zhou, P. Mertikopoulos, N. Bambos, S. Boyd and P. Glynn. On the convergence of mirror descent beyond stochastic convex programming. <a href="https://arxiv.org/abs/1706.05681" rel="noopener" target="_blank">arXiv:1706.05681</a>.</p>

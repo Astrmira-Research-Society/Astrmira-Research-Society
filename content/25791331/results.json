@@ -1,0 +1,51 @@
+[
+  {
+    "id": "joint-rate",
+    "title": "The value of combining losses and derivatives",
+    "statement": "For arbitrary preassigned sequences of nonconvex 1-Lipschitz losses on an interval, values alone and derivatives alone each have minimax regret of order T^(2/3). Access to both at the played point gives order T^(4/7).",
+    "source": "Theorem 2.1 and Table 1",
+    "page": 2
+  },
+  {
+    "id": "one-reading",
+    "title": "A second observation on the same round cannot improve the rate",
+    "statement": "The optimal upper bound uses at most one reading on any round. The matching lower bound permits the learner to see one reading before deciding whether to request the other, with both budgets enforced on every path.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "budget-map",
+    "title": "Sharp rates across budgets and smoothness",
+    "statement": "For smoothness s between one and two and a full value budget, derivative queries start improving the rate at scale T^((2s−1)/(2s+1)) and saturate at T^((2s+3)/(2s+5)). Between the thresholds the regret is of order T^(3/4) G^(−1/4) for G derivative queries.",
+    "source": "§2 and Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "threshold",
+    "title": "How many derivatives buy the full Lipschitz rate?",
+    "statement": "With all values available, order T^(5/7) derivative queries are necessary and sufficient for order T^(4/7) regret. Even with all derivatives available, achieving the full rate requires a linear number of value queries.",
+    "source": "Figure 1 and Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "integrated-error",
+    "title": "A minimax rate for an imperfect derivative",
+    "statement": "The error model controls increments of the integrated report minus the loss. It includes uniform slope errors and oscillatory errors that cancel upon integration. The sharp rate combines the exact-feedback cost with a bias term capped by the value-only rate.",
+    "source": "Theorem 2.2",
+    "page": 2
+  },
+  {
+    "id": "robustness",
+    "title": "The cost of relying on exact slopes",
+    "statement": "With unrestricted readings and arbitrary bounded derivative reports, insisting on the optimal exact-feedback rate forces worst-case regret of order T^(5/7) for Lipschitz losses and T^(17/27) at smoothness two. Matching policies attain these tradeoffs.",
+    "source": "Theorem 2.3 and §6",
+    "page": 3
+  },
+  {
+    "id": "interval-estimator",
+    "title": "Estimating relative losses across an interval from one reading",
+    "statement": "A centered integral of the sampled derivative estimates differences across grid points while value readings anchor the average. Centering separates the effect of derivative error on the comparator from its effect on the played distribution.",
+    "source": "§4 and §6",
+    "page": 4
+  }
+]

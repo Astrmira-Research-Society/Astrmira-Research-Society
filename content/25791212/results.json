@@ -1,0 +1,51 @@
+[
+  {
+    "id": "total-cycles",
+    "title": "The sharp leading constant for the total number of cycles",
+    "statement": "For an n by n board with d allowed positions in every row and column, a uniform allowed permutation has at most (1 + o(1)) n log(d)/d cycles in expectation as d grows, uniformly in n ≥ d. Disjoint complete blocks attain the leading term. This settles Conjecture 4.1 of Christoph and coauthors.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "fixed-length",
+    "title": "Every fixed length loses the logarithm",
+    "statement": "For each fixed r the expected number of r-cycles is at most a constant depending on r times n/d. At r = 1 this answers Problem 4.2 on fixed points. Randomly coloring the vertices exposes longer fixed-length cycles as returns through successive color classes.",
+    "source": "Theorem 1.1 and §4",
+    "page": 1
+  },
+  {
+    "id": "diagonal",
+    "title": "Complete blocks can be beaten for fixed points",
+    "statement": "A family of boards of order 50d keeps every diagonal entry allowed. Along even d, the expected number of fixed points divided by n/d tends to a constant strictly between 1.00958 and 1.00960, above the complete-block value of one.",
+    "source": "§5 and Theorem 1.1",
+    "page": 9
+  },
+  {
+    "id": "weighted-cycles",
+    "title": "An exponential bound for logarithmic cycle lengths",
+    "statement": "Weight permutations by products of entries of a doubly stochastic matrix bounded by 1/d. For any bounded continuous nonnegative f, the log moment generating function of the sum of f(log length / log d) over cycles is bounded above to leading order by n log(d)/d times the integral of exp(f) − 1 over [0,1].",
+    "source": "Theorem 1.2",
+    "page": 2
+  },
+  {
+    "id": "length-profile",
+    "title": "Near equality determines the mean length profile",
+    "statement": "When the expected total cycle count approaches the sharp leading term in ratio, the mean counting measure of logarithmic cycle lengths, normalized by n log(d)/d, converges weakly to the uniform measure on [0,1].",
+    "source": "Theorem 1.2",
+    "page": 2
+  },
+  {
+    "id": "marked-edges",
+    "title": "A bound on the most likely assignment in each row",
+    "statement": "For arbitrary doubly stochastic weights, the marked-edge exponential estimate controls the sum of the largest true permutation marginals in each row by a universal constant times the sum of the original row and column maxima.",
+    "source": "Theorem 1.3",
+    "page": 2
+  },
+  {
+    "id": "tree-law",
+    "title": "A comparison distribution with exactly prescribed marginals",
+    "statement": "Weighting permutations with directed trees gives a comparison law whose assignment marginals are the prescribed matrix P. Its relative entropy against the product-weighted permutation law is at most 3,000 times the sum of the row and column maxima of P.",
+    "source": "Lemma 3.1",
+    "page": 6
+  }
+]

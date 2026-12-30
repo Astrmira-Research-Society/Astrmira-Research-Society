@@ -1,0 +1,58 @@
+[
+  {
+    "id": "allocation",
+    "title": "A sorting rule determines the limiting distribution",
+    "statement": "For one free softmax logit per class and independent identically distributed batch count vectors, sort all probabilities that a class occurs at least k times. Under the stated diminishing steps, sign descent converges almost surely to an allocation of B slots among the largest tails, allowing fractional allocations at the cutoff.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "support",
+    "title": "A unique limit has at most one surviving class per batch slot",
+    "statement": "If the optimal allocation is unique, every limiting probability is a multiple of 1/B and at most B labels survive. When the source has more than B positive classes in this case, population cross-entropy diverges.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "absolute-distance",
+    "title": "The loss followed in probability space",
+    "statement": "For every batch sequence the softmax update is entropic mirror descent on absolute distance to the observed frequency vector. A gap between exchangeable tail entries gives the sharp linear growth constant for the expected loss and detects uniqueness.",
+    "source": "§2.1 and Proposition 2.2",
+    "page": 2
+  },
+  {
+    "id": "same-gradient",
+    "title": "Identical expected gradients can lead to different supports",
+    "statement": "With source probabilities (0.35, 0.34, 0.31) and two slots, independent labels give a limiting distribution (0.5, 0.5, 0). Repeating a single draw gives (1, 0, 0). Both experiments have the same expected cross-entropy gradient at each fixed predictor.",
+    "source": "§3 and Figure 1",
+    "page": 3
+  },
+  {
+    "id": "text-grouping",
+    "title": "Regrouping the same token targets changes the lost mass",
+    "statement": "For a context-independent predictor on the original text batches, labels absent from every optimal allocation account on average for 48.20% of the SmolLM2 token mass and 49.67% of the Qwen token mass. Shuffling individual tokens lowers these to 44.41% and 46.82%. These are count calculations with no Transformer updates.",
+    "source": "§3.1 and Table 1",
+    "page": 4
+  },
+  {
+    "id": "median-rule",
+    "title": "A bounded binomial update recovers the source",
+    "statement": "With independent draws, a signed count score adjusted at a binomial median maximizes the local restoring slope among bounded calibrated scores. Updating all logits with this rule recovers the source probabilities almost surely, including zero coordinates.",
+    "source": "Theorem 4.1",
+    "page": 4
+  },
+  {
+    "id": "dependence",
+    "title": "Calibration under arbitrary dependence forces a linear score",
+    "statement": "Requiring zero mean for every count distribution with a specified mean forces a multiple of observed frequency minus prediction. In the rare-label regime the optimal binomial score has B times the best dependence-robust local slope. This comparison alone does not establish statistical efficiency.",
+    "source": "§4",
+    "page": 5
+  },
+  {
+    "id": "impossible-labels",
+    "title": "Wrong independence assumptions can favor impossible labels",
+    "statement": "When M independent labels are repeated to fill B slots, applying the binomial calibration can place total limiting mass approaching 1 − M/B on labels that are never drawn, even though their logits decrease at every step. This example concerns the miscalibrated rule.",
+    "source": "§5 and Table 2",
+    "page": 5
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "windows",
+    "title": "Winding appears before the magnetic critical window",
+    "statement": "On a periodic nearest-neighbour Ising box of side L in fixed dimension d > 4, winding parities span the full binary space with high probability already for L^(−d/2) ≪ βc − β ≪ L⁻². The geometric transition occurs on the wider L⁻² scale.",
+    "source": "Theorem 1.1 and Figure 1",
+    "page": 1
+  },
+  {
+    "id": "cold",
+    "title": "Exponential suppression on the subcritical side",
+    "statement": "For τ = βc − β with τL² ≥ 1, the probability of any nonzero winding parity is at most C(1 + L√τ) exp(−cL√τ). The bound holds for FK–Ising and for the support of two independent sourceless currents.",
+    "source": "Theorem 1.1, equation (1)",
+    "page": 1
+  },
+  {
+    "id": "warm",
+    "title": "A power bound on missing a parity at criticality",
+    "statement": "For either ensemble the probability that winding parities fail to span the full space is at most C times the sum of (max(τ,0)L²)^(1/6) and L^(−(d−4)/20). The latter is an upper bound at criticality, without a claim of exponent optimality.",
+    "source": "Theorem 1.1, equation (2)",
+    "page": 1
+  },
+  {
+    "id": "characters",
+    "title": "An exact finite-size statistic shared by both graphs",
+    "statement": "For every binary twist the same partition-function ratio gives the probability of annihilating the winding space in either ensemble. Summing gives identical expectations of two to the negative winding rank. Equality of the full rank distributions remains open.",
+    "source": "Lemma 2.1 and §6",
+    "page": 2
+  },
+  {
+    "id": "double-cover",
+    "title": "A current crossing becomes a two-point estimate",
+    "statement": "Counting individual current units detected by a twist and moving their sources to a two-sheeted cover bounds their contribution by a spin correlation between lifted endpoints.",
+    "source": "Lemma 3.1",
+    "page": 2
+  },
+  {
+    "id": "layer",
+    "title": "Detecting a twist with one layer of spins",
+    "statement": "A layer magnetization differs from the total magnetization divided by L by a term with second moment at most order Lᵈ. A small-ball bound on normalized magnetization then controls the probability of a missing winding direction.",
+    "source": "Lemmas 4.1 and 5.1",
+    "page": 3
+  }
+]

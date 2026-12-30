@@ -25,7 +25,7 @@ export const topics = {
   orders: {
     field: 'maths',
     title: 'Permutations and additive combinatorics',
-    introduction: 'Different choices can give the same outcome. These studies examine how multiplicity affects permutation orders, subsequences, sums in finite groups and the behavior of threshold decisions.',
+    introduction: 'How many cycles can a random permutation have when some positions are forbidden? These studies examine cycle counts, permutation orders, subsequences, sums in finite groups and the behavior of threshold decisions.',
   },
   recovery: {
     field: 'maths',
@@ -50,7 +50,7 @@ export const topics = {
   regret: {
     field: 'cs',
     title: 'Minimax regret',
-    introduction: 'Knowing every preference or boundary flux would allow a different optimum in each case. When the choice must come first, how small can the worst shortfall be?',
+    introduction: 'When a choice must come before the loss is known, how small can the worst shortfall be? In online learning, even the choice of what to measure matters. A derivative and a loss value can reveal different features of the same curve.',
   },
   quant: {
     field: 'cs',
@@ -100,7 +100,7 @@ export const topics = {
   kinetics: {
     field: 'physics',
     title: 'Plasma kinetic theory',
-    introduction: 'How much energy can be released by rearranging particles in velocity space? When two populations of particles drift through one another, Coulomb collisions can raise or lower this available energy depending on their relative speed.',
+    introduction: 'How much energy can be released by rearranging particles in velocity space? How much of the velocity distribution must we measure to predict the direction of energy transfer when Coulomb collisions begin?',
   },
   probability: {
     field: 'maths',
@@ -124,8 +124,8 @@ export const topics = {
   },
   channels: {
     field: 'quantum',
-    title: 'Quantum channels and information recovery',
-    introduction: 'When part of a quantum system is lost, what can an observer recover from what remains? In a random tensor network, two erasures can remove the same weight and leave different opportunities for decoding.',
+    title: 'Quantum information, recovery and entanglement',
+    introduction: 'What can an observer recover from part of a quantum system? In a random tensor network, two erasures of equal weight can leave different opportunities for decoding. For an ensemble of spins, a single spectral band can certify a minimum amount of entanglement.',
   },
   other: {
     field: 'other',

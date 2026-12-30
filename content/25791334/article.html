@@ -1,0 +1,208 @@
+<h2 data-at="0.3407" data-num="1" data-page="1" id="sec-1">Which particles are blocked?</h2>
+<p id="para-1">Fix three on-shell nucleons, <span class="math inline">n,p,n</span>, carrying a total of <span class="math inline">90</span> MeV in kinetic energy and <span class="math inline">615</span> MeV of momentum along the transfer direction, all in the nuclear rest frame. Give each species a Fermi momentum of <span class="math inline">211</span> MeV. In the centre of momentum of the three particles their total kinetic energy is only <span class="math inline">24.2</span> MeV. Even the sum of the three threshold kinetic energies exceeds it. No number of isotropic retries in that frame can put every particle above <span class="math inline">211</span> MeV. A boost back to the nucleus changes the answer.</p>
+<p id="para-2">The occupied spheres describe a material medium. With four-velocity <span class="math inline">u</span> the test on a final nucleon of mass <span class="math inline">m_i</span> is <span class="math display" data-at="0.4702" data-eq="1" data-page="1" id="eq-1">p_i\cdot u\ge\epsilon_i,\qquad
+ \epsilon_i=\sqrt{m_i^2+k_i^2}.</span> The momentum threshold <span class="math inline">k_i</span> can depend on species and vertex. Boosting both <span class="math inline">p_i</span> and <span class="math inline">u</span> preserves the decision. Resetting <span class="math inline">u</span> to <span class="math inline">(1,\mathbf0)</span> after boosting just the particles describes a different medium.</p>
+<p id="para-3">Angular phase space and Pauli restrictions in two-particle emission have been studied explicitly [<a href="#cite.ruiz">1</a>]. The distribution of hadrons at given lepton kinematics is important for multinucleon models [<a href="#cite.val">2</a>, <a href="#cite.rev">3</a>, <a href="#cite.nw">4</a>]. In particular Prasad et al. [<a href="#cite.nw">4</a>, Appendix A] develop a dynamical cut for pairs. For three particles a free Dalitz draw still requires specifying how occupation is imposed and which variables are redrawn. We address both issues. Earlier support tests [<a href="#cite.support">6</a>] ask whether an event can be completed. We compute the measure of its allowed completions and show how this measure changes a simulation upstream of transport.</p>
+<h2 data-at="0.6281" data-num="2" data-page="1" id="sec-2">Eliminating the angular constraints</h2>
+<p id="para-4">In the medium frame write the available four-vector <span class="math inline">D=(E,\mathbf P)</span>, <span class="math inline">P=|\mathbf P|</span>. Use units <span class="math inline">c=1</span> and the labelled phase space <span class="math display">d\Phi_n=(2\pi)^4\delta^4(D-\textstyle\sum_i p_i)
+            \prod_i\frac{d^3\mathbf p_i}{(2\pi)^3\,2E_i}.</span> Let <span class="math inline">\Phi_n^+</span> denote its volume subject to (<a href="#eq-1">1</a>). Any identical-particle factor belongs in the channel rate. Put <span class="math inline">K=E-\sum_i\epsilon_i</span>. If <span class="math inline">K\le0</span> the three-body volume is zero. Otherwise put <span class="math inline">E_i=\epsilon_i+x_i</span> and <span class="math inline">l_i=(E_i^2-m_i^2)^{1/2}</span>, with <span class="math inline">x_i\ge0</span> and <span class="math inline">\sum x_i=K</span>.</p>
+<div class="statement" data-at="0.7455" data-page="1" id="theorem-2.1"><p id="para-5"><strong>Proposition 2.1</strong>. For <span class="math inline">P&gt;0</span> set <span class="math display">I=[|l_1-l_2|,l_1+l_2]\cap[|P-l_3|,P+l_3],\qquad L=|I|.</span> On the energy simplex, <span class="math display">d\Phi_3^+=\frac{L}{64\pi^3P}\,dx_1dx_2 .</span> Thus a uniform simplex draw has unbiased volume weight <span class="math display" data-at="0.8617" data-eq="2" data-page="1" id="eq-2">\widehat\Phi_3=\frac{K^2}{64\pi^3}\,\frac{L}{2P},
+ \qquad 0\le L/(2P)\le1 .</span> At <span class="math inline">P=0</span> use the indicator that <span class="math inline">l_1,l_2,l_3</span> form a triangle in place of <span class="math inline">L/(2P)</span>.</p></div>
+
+<p id="para-6"><em>Proof.</em> Fix <span class="math inline">\mathbf b=\mathbf P-\mathbf p_3</span> of length <span class="math inline">b</span>. Integration over the first two directions gives <span class="math inline">2\pi/(l_1 l_2 b)</span> on their triangle interval. Indeed integrating the second direction leaves <span class="math inline">\delta(|\mathbf b-\mathbf p_1|-l_2)/l_2^2</span>, whose polar Jacobian is <span class="math inline">l_2/(b l_1)</span>. Integration of the third azimuth and change of polar coordinate give <span class="math inline">2\pi b\,db/(P l_3)</span>. The other triangle interval is the range of <span class="math inline">b</span> in this change. The radial factors <span class="math inline">l_i\,dE_i/2</span> cancel the momentum denominators. Energy conservation eliminates <span class="math inline">E_3</span>. The simplex area in <span class="math inline">dx_1dx_2</span> is <span class="math inline">K^2/2</span>. At <span class="math inline">P=0</span> the third solid angle gives <span class="math inline">4\pi</span> directly and <span class="math inline">b=l_3</span>. Boundary degeneracies are null for positive open volume. <span class="math inline">\square</span></p>
+<figure data-at="0.1983" data-page="2" id="figure-1"><img alt="Intersection of the two admissible momentum intervals for three outgoing nucleons." height="464" loading="lazy" src="/papers/25791334/figure-1.png" width="1780"/><figcaption><strong>Figure 1. </strong>The two triangle conditions at fixed energies. The overlap determines the weight of the energy draw. Once that draw is retained, it also gives the interval for the remaining scalar momentum.</figcaption></figure>
+<p id="para-7"><strong>Sampling the momenta.</strong> Draw <span class="math inline">b</span> uniformly on <span class="math inline">I</span> when <span class="math inline">L&gt;0</span>. The cosine of the third polar angle about <span class="math inline">\mathbf P</span> is <span class="math inline">(P^2+l_3^2-b^2)/(2Pl_3)</span>. Choose its azimuth uniformly. In the frame with axis <span class="math inline">\mathbf b</span> draw the first direction at cosine <span class="math inline">(b^2+l_1^2-l_2^2)/(2bl_1)</span> and uniform azimuth. Set <span class="math inline">\mathbf p_2=\mathbf b-\mathbf p_1</span>. For <span class="math inline">P=0</span> take the third direction isotropic. At small positive <span class="math inline">P</span> one can compute the intersection in <span class="math inline">b-l_3</span> to avoid subtracting nearly equal endpoints. For a fixed parent, accepting with probability <span class="math inline">L/(2P)</span> produces unweighted samples. Keeping the weight instead requires just one simplex proposal, including zero weight outside the allowed region.</p>
+<p id="para-8"><strong>Two particles.</strong> For <span class="math inline">W=\sqrt{D^2}</span> let <span class="math inline">p^*=\sqrt{[W^2-(m_1+m_2)^2][W^2-(m_1-m_2)^2]}/(2W)</span> above threshold. Intersect <span class="math inline">[-1,1]</span> with <span class="math display">E E_1^*+Pp^* z\ge W\epsilon_1,\qquad
+ E E_2^*-Pp^* z\ge W\epsilon_2 .</span> For an interval of length <span class="math inline">l</span> the volume is <span class="math inline">p^* l/(8\pi W)</span>, with uniform cosine <span class="math inline">z</span> and azimuth. The inequalities include unequal species cuts and are well defined at <span class="math inline">P=0</span>.</p>
+<h2 data-at="0.5979" data-num="3" data-page="2" id="sec-3">The edge of the occupied phase space</h2>
+<p id="para-9">Assume positive <span class="math inline">k_i</span> and let <span class="math inline">b_i=\sqrt{(\epsilon_i+K)^2-m_i^2}</span>. The following two finite regions allow a direct check of Proposition <a href="#theorem-2.1">2.1</a>.</p>
+<p id="para-10">If <span class="math inline">P+b_i\le k_j+k_k</span> for each permutation, the second interval lies in the first. Indeed the three inequalities bound the upper endpoint and both possible signed differences <span class="math inline">l_1-l_2</span> and <span class="math inline">l_2-l_1</span> by <span class="math inline">l_3-P</span> where needed. Hence <span class="math inline">\Phi_3^+=K^2/(64\pi^3)</span> throughout this plateau. At the other extreme, suppose <span class="math display">\max_i(b_j+b_k-k_i)&lt;P&lt;\min_i(b_i+k_j+k_k),
+ \qquad\{i,j,k\}=\{1,2,3\}.</span> Then <span class="math inline">P-l_3&gt;|l_1-l_2|</span> and <span class="math inline">l_1+l_2&lt;P+l_3</span>. The concave sum <span class="math inline">\sum l_i</span> has its minimum at a vertex of the simplex and is greater than <span class="math inline">P</span>. Thus <span class="math inline">L=\sum l_i-P</span> everywhere and <span class="math display">\Phi_3^+=\frac{K^2}{128\pi^3 P}\left(\sum_i\bar l_i-P\right),
+ \qquad \bar l_i=\frac{2}{K^2}\int_0^K(K-x)\sqrt{(\epsilon_i+x)^2-m_i^2}\,dx .</span></p>
+<p id="para-11">At fixed <span class="math inline">P&gt;0</span> with positive overlap <span class="math inline">L_0</span> at <span class="math inline">K=0</span>, continuity gives <span class="math inline">\Phi_3^+\sim K^2 L_0/(128\pi^3P)</span>. At <span class="math inline">P_0=\sum k_i</span> the overlap just closes. Rescaling <span class="math inline">x_i=K u_i</span> with uniform simplex coordinates <span class="math inline">u_i</span>, we get, uniformly for bounded <span class="math inline">\zeta</span>, <span class="math display" data-at="0.8781" data-eq="3" data-page="2" id="eq-3">\lim_{K\downarrow0} K^{-3}\Phi_3^+(P_0+\zeta K)=
+ \frac{1}{128\pi^3P_0}\mathbb E\left[\sum_i(\epsilon_i/k_i)u_i-\zeta\right]_+ .</span> Indeed only the positive part of <span class="math inline">\sum l_i-P</span> remains near this edge. Taylor expansion has uniform remainder <span class="math inline">O(K^2)</span> before taking the positive part. At <span class="math inline">\zeta=0</span> the coefficient is <span class="math inline">\sum_i(\epsilon_i/k_i)/(384\pi^3P_0)</span>. The extra power of <span class="math inline">K</span> is angular. An invariant excess above free threshold alone cannot describe it.</p>
+<h2 data-at="0.1562" data-num="4" data-page="3" id="sec-4">Changing the frame in a decay routine</h2>
+<p id="para-12">The three-body branch of the Valencia implementation in NuWro 25.11 compares daughter momenta to local Fermi radii before boosting from the triplet centre of momentum [<a href="#cite.source">5</a>]. To isolate this operation we link the release three-body decay routine unchanged and test each proposed decay twice. One test uses its output immediately. The other first boosts the particles into the nuclear frame. We stop before any counter limiting the number of retries or any choice between reaction channels.</p>
+<figure data-at="0.2669" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Allowed fraction of the unrestricted invariant phase space for <span class="math inline">n,p,n</span>. Energies and momenta are in MeV. The first four entries in the fourth column use the analytic regimes. The remaining two use weighted draws. The release proposals in each row use the same decays for the two tests.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="math inline">\sum T_i</span></th>
+<th style="text-align: right;"><span class="math inline">P</span></th>
+<th style="text-align: center;"><span class="math inline">(k_n,k_p)</span></th>
+<th style="text-align: left;">Medium, Eq. (<a href="#eq-2">2</a>)</th>
+<th style="text-align: left;">Decay, medium</th>
+<th style="text-align: left;">Decay, CM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: center;">(211,211)</td>
+<td style="text-align: left;">.081035</td>
+<td style="text-align: left;">.081740</td>
+<td style="text-align: left;">.081740</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: center;">(211,211)</td>
+<td style="text-align: left;">.083584</td>
+<td style="text-align: left;">.083726</td>
+<td style="text-align: left;">.072588</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">410</td>
+<td style="text-align: center;">(211,211)</td>
+<td style="text-align: left;">.065565</td>
+<td style="text-align: left;">.065772</td>
+<td style="text-align: left;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">615</td>
+<td style="text-align: center;">(211,211)</td>
+<td style="text-align: left;">.090696</td>
+<td style="text-align: left;">.091240</td>
+<td style="text-align: left;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">164</td>
+<td style="text-align: right;">400</td>
+<td style="text-align: center;">(240,190)</td>
+<td style="text-align: left;">.408679</td>
+<td style="text-align: left;">.408820</td>
+<td style="text-align: left;">.300330</td>
+</tr>
+<tr>
+<td style="text-align: right;">315</td>
+<td style="text-align: right;">790</td>
+<td style="text-align: center;">(240,190)</td>
+<td style="text-align: left;">.695734</td>
+<td style="text-align: left;">.694728</td>
+<td style="text-align: left;">.623400</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-13">When <span class="math inline">P=90</span> MeV, <span class="math inline">42.37\%</span> of centre-of-momentum passes fail in the medium. Conversely <span class="math inline">50.04\%</span> of medium passes fail in the centre of momentum on the same decay draws. A multiplicative adjustment of the accepted rate cannot exchange those two event sets. At <span class="math inline">P=410</span> and <span class="math inline">615</span> MeV the zero is forced by <span class="math inline">W&lt;\sum\epsilon_i</span>.</p>
+<p id="para-14">The unrestricted denominator is <span class="math inline">\int\Phi_2(W;\sqrt s,m_3)\Phi_2(\sqrt s;m_1,m_2)\,ds/(2\pi)</span> over the physical pair mass. We used 500,000 proposals per method per configuration, with eleven configurations including two-body and near-zero momentum checks. Across normalization and eleven moment tests the largest absolute difference between the simplex and boosted methods was <span class="math inline">2.38</span> estimated Monte Carlo standard errors. Tests include an energy product, transverse momentum squared, energy ordering and the largest momentum. These are fixed-parent checks of the decay measure.</p>
+<h2 data-at="0.5849" data-num="5" data-page="3" id="sec-5">Conditioning the production site</h2>
+<p id="para-15">Consider a channel of positive lepton differential rate <span class="math inline">H_c(q)</span>. Let <span class="math inline">\lambda</span> specify the site, hole momenta and residual state, with prior <span class="math inline">\mu_c</span>. Our example uses a constant spin-summed exit matrix element within the channel. With <span class="math inline">P_C</span> the target momentum, <span class="math inline">q</span> the lepton transfer and <span class="math inline">R</span> the recoil, set <span class="math inline">D=P_C+q-R</span>. The desired conditional law is <span class="math display">dK_c=\frac{d\mu_c(\lambda)\,d\Phi_n^+(D;\lambda)}{Z_c(q)},
+ \qquad Z_c(q)=\int\Phi_n^+(D;\lambda)\,d\mu_c(\lambda).</span> Where <span class="math inline">Z_c&gt;0</span>, multiplying <span class="math inline">dK_c</span> by <span class="math inline">H_c</span> retains the prescribed lepton marginal. An absolute cross section calculated from a nuclear current requires that current and its normalization separately.</p>
+<p id="para-16"><strong>A rejection step for the whole event.</strong> Suppose <span class="math inline">\widehat\Phi(\lambda,\xi)</span> is the volume weight above, using proposal randomness <span class="math inline">\xi</span>, and <span class="math inline">0\le\widehat\Phi\le U</span> with <span class="math inline">U</span> independent of the parent. Draw a fresh <span class="math inline">\lambda,\xi</span> each trial. Keep the trial with probability <span class="math inline">\widehat\Phi/U</span> and generate the conditional angles. For any test function <span class="math inline">F</span> the single-trial expectation of <span class="math inline">F</span> times the acceptance indicator equals <span class="math inline">U^{-1}\int F\,d\mu_c\,d\Phi_n^+</span>. Dividing by the acceptance probability <span class="math inline">Z_c/U</span> proves the sampling law. In particular the parent distribution acquires the factor <span class="math inline">\Phi_n^+</span>. Retrying daughters only would divide it out. Likewise omitting the factor <span class="math inline">K^2</span> from (<a href="#eq-2">2</a>) can preserve the shape at each parent while distorting the distribution of parents.</p>
+<p id="para-17">In the carbon calculation the site density with respect to <span class="math inline">d^3r</span> is proportional to <span class="math inline">\rho(\mathbf r)^n</span>, and holes <span class="math inline">\mathbf h_i</span> are conditionally independent uniform draws in their local species Fermi balls. With daughter centroid mass <span class="math inline">M'</span> take <span class="math display">U_0=\sum_i\left(\sqrt{m_i^2+k_{Fi}^2}-\sqrt{m_i^2+|\mathbf h_i|^2}\right),
+ \quad \mathbf R=-\sum_i\mathbf h_i,\qquad
+ R^0=\sqrt{(M'+U_0)^2+|\mathbf R|^2}.</span> The hole energies enter the excitation prescription only once. For triplets a valid envelope is <span class="math inline">(M_C+\omega-M'-\sum_i m_i^{\rm out})_+^2/(64\pi^3)</span>. For pairs use the free volume at <span class="math inline">W_{\max}=\sqrt{(P_C+q)^2}-M'</span> when above threshold, since <span class="math inline">p^*/W</span> is increasing. Positive-volume support is checked before sampling. In the isoscalar example a sufficient strict condition is <span class="math display">M_C+\omega-M'&gt;\sum_i\sqrt{(m_i^{\rm out})^2+\max(k_F^{\max},|\mathbf q|/n)^2}.</span> Indeed one can approach a zero-sum pair or triangle on the hole spheres. Then <span class="math inline">U_0</span> and <span class="math inline">\mathbf R</span> approach zero. Equal outgoing magnitudes above both bounds can realize the desired sum away from the collinear endpoints. A neighbourhood has positive measure.</p>
+<h2 data-at="0.2469" data-num="6" data-page="4" id="sec-6">A paired carbon experiment</h2>
+<p id="para-18">Does the distinction between the two parent laws survive transport? We coupled the sampler to a modified NuWro cascade with moving recoil. We separate a change of site law from a change of propagation origin and a change of energy available at collisions. All numbers below are conditional simulation results for <span class="math inline">^{12}</span>C at incident energy <span class="math inline">600</span> MeV and <span class="math inline">(|\mathbf q|,\omega)=(460,270)</span> MeV. No incident flux or detector response is folded in.</p>
+<p id="para-19">The five strata are pairs with zero or one outgoing proton and triplets with zero, one or two for antineutrinos. For neutrinos replace each count <span class="math inline">k</span> by <span class="math inline">n-k</span>. The weights in this order are <span class="math display">\begin{array}{c|rrrrr}
+ \bar\nu_\mu&amp;.626043&amp;.314063&amp;.009982&amp;.029947&amp;.019965\\
+ \nu_\mu&amp;.706822&amp;.206262&amp;.014486&amp;.043458&amp;.028972
+ \end{array}</span> up to rounding. We use the half-angle response convention of [<a href="#cite.support">6</a>] and charge shares <span class="math inline">1:3:2</span> within the triplets. Each stratum uses 10,000 keys. Two random streams restart for each intervention. For a change in an observable we subtract within key, average separately in each stratum and add with the fixed weights. The estimated variance is the sum over strata of squared weights times the within-stratum sample variance of the differences divided by the number of keys. These Monte Carlo errors do not include nuclear model uncertainty.</p>
+<p id="para-20">The reference starts propagation at the sampled position with the recoil above. It keeps inherited excitation in the core during each collision. In the moving core frame an accepted collision updates charge, momentum and excitation together. A veto retains the unchanged propagation state. Subsequent cooling permits evaporation and photon emission, with <span class="math inline">^9</span>B and <span class="math inline">^8</span>Be resolved by the proton and two-alpha exits respectively. The model is a conditional completion of the lepton response. The inclusive table does not uniquely determine this choice of excitation or cooling.</p>
+<figure data-at="0.5594" data-page="4" id="table-2"><figcaption><strong>Table 2. </strong>Probability of an escaping proton of momentum at least 450 MeV with no escaping pion. Changes are percentage points. The last two rows start from the identical primary states as the reference.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Intervention relative to joint sampling</th>
+<th style="text-align: right;"><span class="math inline">\bar\nu_\mu</span></th>
+<th style="text-align: right;"><span class="math inline">\nu_\mu</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Reference probability (%)</td>
+<td style="text-align: right;"><span class="math inline">14.66\pm0.17</span></td>
+<td style="text-align: right;"><span class="math inline">68.15\pm0.30</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Keep the site and retry there</td>
+<td style="text-align: right;"><span class="math inline">-0.41\pm0.14</span></td>
+<td style="text-align: right;"><span class="math inline">-1.22\pm0.24</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Move propagation origin to the centre</td>
+<td style="text-align: right;"><span class="math inline">-0.56\pm0.15</span></td>
+<td style="text-align: right;"><span class="math inline">-3.22\pm0.31</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Make all inherited excitation available</td>
+<td style="text-align: right;"><span class="math inline">+0.58\pm0.14</span></td>
+<td style="text-align: right;"><span class="math inline">-2.89\pm0.25</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<h3 data-at="0.7186" data-num="6.1" data-page="4" id="sec-6.1">Where an energy sign changes</h3>
+<p id="para-21">Consider the deliberately extreme last intervention, which changes both collision acceptance and the kinematics of accepted collisions. Sum escaping proton kinetic energies above momentum 250 MeV to obtain <span class="math inline">P_{250}</span>. For the prompt state let <span class="math inline">G</span> be released excitation, <span class="math inline">H</span> new hole excitation, <span class="math inline">S</span> the change in total rest mass and <span class="math inline">T_R</span> recoil kinetic energy. On the pion-free histories in the two arms the excitation before cooling is <span class="math inline">U_0+H-G</span>. Subtracting energy conservation at fixed primary gives <span class="math display">\Delta T_p^{\rm prompt}
+  =\Delta G-\Delta H-\Delta S-\Delta T_R-\Delta T_n^{\rm prompt}.</span> The table follows this identity through cooling and selection.</p>
+<figure data-at="0.0905" data-page="5" id="table-3"><figcaption><strong>Table 3. </strong>Releasing the inherited excitation. Small differences in sums are due to rounding. Both prompt proton changes are positive. The neutrino sign reverses in the cooling term.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Signed contribution (MeV)</th>
+<th style="text-align: right;"><span class="math inline">\bar\nu_\mu</span></th>
+<th style="text-align: right;"><span class="math inline">\nu_\mu</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Release</td>
+<td style="text-align: right;"><span class="math inline">16.138</span></td>
+<td style="text-align: right;"><span class="math inline">16.572</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">New holes</td>
+<td style="text-align: right;"><span class="math inline">-2.668</span></td>
+<td style="text-align: right;"><span class="math inline">-2.722</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Separation</td>
+<td style="text-align: right;"><span class="math inline">-2.956</span></td>
+<td style="text-align: right;"><span class="math inline">-2.798</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Recoil</td>
+<td style="text-align: right;"><span class="math inline">-0.571</span></td>
+<td style="text-align: right;"><span class="math inline">-0.568</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Prompt neutrons</td>
+<td style="text-align: right;"><span class="math inline">-1.606</span></td>
+<td style="text-align: right;"><span class="math inline">-9.327</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Prompt protons</td>
+<td style="text-align: right;"><span class="math inline">8.337</span></td>
+<td style="text-align: right;"><span class="math inline">1.157</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Protons from cooling</td>
+<td style="text-align: right;"><span class="math inline">-1.693</span></td>
+<td style="text-align: right;"><span class="math inline">-5.997</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Proton threshold</td>
+<td style="text-align: right;"><span class="math inline">-0.951</span></td>
+<td style="text-align: right;"><span class="math inline">0.752</span></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">\Delta P_{250}</span></td>
+<td style="text-align: right;"><span class="math inline">\mathbf{5.694}\pm0.210</span></td>
+<td style="text-align: right;"><span class="math inline">\mathbf{-4.088}\pm0.254</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-22">The larger prompt neutron share leaves less prompt proton energy in the neutrino difference. Losing cooling protons then outweighs the remaining gain. The neutron sum above 70 MeV kinetic energy changes by <span class="math inline">-4.589\pm.312</span> and <span class="math inline">+3.497\pm.200</span> MeV respectively. The sign of a visible energy response thus depends on which particles and which stage of the event are counted.</p>
+<h2 data-at="0.3144" data-num="7" data-page="5" id="sec-7">Consequences for generator comparisons</h2>
+<p id="para-23">Three diagnostics can be performed separately. At fixed parent, boost the same proposals and record the two disagreement sets as well as their rates. At fixed lepton kinematics, compare the accepted site distribution to the prior weighted by the first-proposal phase volume. At fixed primary, compare the prompt and cooled energy budgets. This last comparison isolates a different sensitivity from the frame test. In particular the proton changes above cannot be attributed to a change of frame in the release generator.</p>
+<p id="para-24">The accompanying files give the raw sums for the phase-space calculation, the paired summaries and the event-generation and analysis code. In the larger simulation covering seventeen strata and ten interventions, four-vector closure errors were below <span class="math inline">6.6\times10^{-12}</span> MeV. Closure is a useful implementation check. It cannot select one probability measure on the allowed states.</p>
+<p id="para-25"><strong>Disclosure.</strong> Generative AI assisted with mathematical derivations, literature searches, figure preparation, simulation and analysis code and manuscript preparation. The authors take responsibility for the results and the text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.5506" data-page="5" id="references">References</h2>
+<p class="bib" data-at="0.5506" data-page="5" id="cite.ruiz"><strong>[1] </strong>I. Ruiz Simo et al. Angular distribution in two-particle emission induced by neutrinos and electrons. <a href="https://arxiv.org/abs/1407.7122" rel="noopener" target="_blank">arXiv:1407.7122</a>.</p>
+<p class="bib" data-at="0.5752" data-page="5" id="cite.val"><strong>[2] </strong>J. E. Sobczyk, J. Nieves and F. Sánchez. Exclusive final state hadron observables from neutrino-nucleus multi-nucleon knockout. <a href="https://arxiv.org/abs/2002.08302" rel="noopener" target="_blank">arXiv:2002.08302</a>.</p>
+<p class="bib" data-at="0.6085" data-page="5" id="cite.rev"><strong>[3] </strong>J. E. Sobczyk and J. Nieves. Neutrino and antineutrino charged-current multi-nucleon cross sections revisited. <a href="https://arxiv.org/abs/2407.21587" rel="noopener" target="_blank">arXiv:2407.21587</a>.</p>
+<p class="bib" data-at="0.6332" data-page="5" id="cite.nw"><strong>[4] </strong>H. Prasad et al. New multinucleon knockout model in the NuWro Monte Carlo generator. Phys. Rev. D 111, 036032 (2025). <a href="https://arxiv.org/abs/2411.11523" rel="noopener" target="_blank">arXiv:2411.11523</a>.</p>
+<p class="bib" data-at="0.6665" data-page="5" id="cite.source"><strong>[5] </strong>NuWro 25.11. <a href="https://github.com/NuWro/nuwro/blob/b9b1ea9c90d61e60cc8a8c5720d96a1e50e7187f/src/mecevent_2020Valencia.cc#L835-L965" rel="noopener" target="_blank">Valencia implementation, triplet test and three-body decay</a>, revision <code>b9b1ea9c90d6</code>.</p>
+<p class="bib" data-at="0.6912" data-page="5" id="cite.support"><strong>[6] </strong>X. Cao and W. Xiao. Physical support in neutrino event generation: From the lepton response to the escaping proton. <a href="https://doi.org/10.5281/zenodo.25759061" rel="noopener" target="_blank">doi:10.5281/zenodo.25759061</a>.</p>

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "frame-choice",
+    "title": "A decay rejected in its own frame can be open in the medium",
+    "statement": "For an n,p,n final state with total kinetic energy 90 MeV, momentum 615 MeV and both Fermi momenta 211 MeV, the center-of-momentum Pauli test accepts nothing. The allowed fraction in the nuclear rest frame is approximately 9.07%.",
+    "source": "§4 and Table 1",
+    "page": 3
+  },
+  {
+    "id": "angular-volume",
+    "title": "Two triangle inequalities replace the angular integral",
+    "statement": "At fixed outgoing energies the intersection of two intervals for an intermediate momentum has length L. For total momentum P > 0 a uniform draw on the two-dimensional energy simplex has a volume weight proportional to L/(2P), between zero and one after scaling. At rest a triangle indicator replaces the ratio.",
+    "source": "Proposition 2.1",
+    "page": 1
+  },
+  {
+    "id": "same-draw",
+    "title": "One draw supplies both normalization and momenta",
+    "statement": "Sampling the intermediate magnitude uniformly in the overlap and completing the two angular configurations gives the conditional momenta. The overlap used to generate the configuration also supplies the unbiased phase-space weight.",
+    "source": "§2 and Figure 1",
+    "page": 2
+  },
+  {
+    "id": "edge-power",
+    "title": "An extra power of excess energy at the collinear edge",
+    "statement": "For positive fixed momentum and nonzero threshold overlap the open volume grows quadratically in excess energy K. At the collinear endpoint it grows cubically. A uniform limit covers momenta within order K of the endpoint.",
+    "source": "§3, equation (3)",
+    "page": 2
+  },
+  {
+    "id": "parent-law",
+    "title": "The available volume reweights the production site",
+    "statement": "Redrawing the parent and the final state together gives the site and recoil law weighted by available phase space. Retrying daughters at a fixed parent removes this factor. Normalization at positive volume preserves the prescribed lepton marginal.",
+    "source": "§5",
+    "page": 3
+  },
+  {
+    "id": "propagation",
+    "title": "Separating site selection from the start of propagation",
+    "statement": "In a conditional carbon-12 simulation at 600 MeV, retrying at the same site lowers the neutrino probability of an escaping proton above the 450 MeV threshold with no escaping pion by 1.22 percentage points. Moving the propagation origin to the center lowers it by 3.22 points.",
+    "source": "§6, Table 2",
+    "page": 4
+  },
+  {
+    "id": "cooling",
+    "title": "Cooling reverses one beam sign in a paired comparison",
+    "statement": "Making inherited excitation available increases prompt proton energy for both beams. After cooling and the momentum cut, the change in summed proton kinetic energy is +5.694 ± 0.210 MeV for antineutrinos and −4.088 ± 0.254 MeV for neutrinos at the specified transfer.",
+    "source": "§6.1, Table 3",
+    "page": 5
+  }
+]

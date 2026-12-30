@@ -1,0 +1,51 @@
+[
+  {
+    "id": "spectral-variance",
+    "title": "One calibrated spectrum determines the tangle of a pure ground state",
+    "statement": "For a distinguished spin with calibrated transverse field, normalize frequency by the bare splitting. The second connected spectral moment is one and the tangle equals the zeroth moment minus the square of the first. Taking this expression after ensemble averaging overestimates mean tangle by the variance of the individual first moments.",
+    "source": "§2, equation (2)",
+    "page": 1
+  },
+  {
+    "id": "low-band",
+    "title": "A single low-frequency band gives a sharp certificate",
+    "statement": "If at least a of the connected spectral weight lies at normalized frequencies at most r, with 0 < a,r < 1, the tangle is at least a(√(1−r²a) − r√(1−a))². Ferromagnetic dimers attain the bound and its associated entropy bound.",
+    "source": "Theorem 2.1",
+    "page": 1
+  },
+  {
+    "id": "inverse-frequency",
+    "title": "An exact inverse problem for an ensemble of spins",
+    "statement": "For an averaged connected spectrum without a zero atom, inverse frequency turns the least compatible mean tangle and mean entropy into one-dimensional transport problems. Isolated spins and ferromagnetic dimers realize the required decompositions.",
+    "source": "Theorem 3.1",
+    "page": 2
+  },
+  {
+    "id": "objective",
+    "title": "The optimal coupling depends on which entanglement measure is used",
+    "statement": "Opposite quantiles of the selected masses minimize mean tangle. An explicit example with two possible partner frequencies reverses the cost ordering for entropy, so converting the tangle optimum can miss the sharp entropy bound.",
+    "source": "§3, A choice of objective matters",
+    "page": 3
+  },
+  {
+    "id": "zero-threshold",
+    "title": "Which spectral weight forces entanglement?",
+    "statement": "An admissible ensemble spectrum supported entirely at or above the bare splitting can come from unentangled spins. Integrating the squared positive part of one minus normalized frequency gives a universal lower bound on mean tangle that also permits an elastic atom.",
+    "source": "§3, equation (3)",
+    "page": 3
+  },
+  {
+    "id": "time-samples",
+    "title": "Finite-time certificates without a high-frequency cutoff",
+    "statement": "The difference of signals after opposite local rotations measures the sine transform of the connected spectrum. A pointwise inequality on the full frequency half-line turns finitely many samples and simultaneous error bounds into a lower bound on mean tangle.",
+    "source": "§4, equation (4)",
+    "page": 3
+  },
+  {
+    "id": "synthetic-traces",
+    "title": "How uncertainty weakens a certificate from 15 samples",
+    "statement": "For the synthetic nearest-neighbour chain of 11 spins, the time-domain lower bound falls from 0.4243 at nominal signals to 0.3756 at a uniform error budget of 0.050. The table also treats power-law couplings and a disordered ensemble.",
+    "source": "Table 1",
+    "page": 4
+  }
+]

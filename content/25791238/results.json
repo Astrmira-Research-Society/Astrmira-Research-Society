@@ -1,0 +1,44 @@
+[
+  {
+    "id": "same-observations",
+    "title": "Two equilibria agree on fields, ion data and electron moments",
+    "statement": "For mobile ions and electrons with mass ratio 1,836, two smooth positive collisionless equilibria have the same fields and ion distribution. Their electron densities integrated over the hidden velocity coordinate against 1, z and z² agree at every position and every pair of visible velocities.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "opposite-transfer",
+    "title": "Opposite signs of field-energy transfer over a common interval",
+    "statement": "With reciprocal Coulomb collisions the magnetic and total field energies increase for one preparation and decrease for the other. The interval works for every multiplier 0 < ν ≤ 1 and all four energy changes have magnitude comparable to νt³. Both initial states have positive collisional entropy production.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "hidden-variance",
+    "title": "A hidden Gaussian mixture preserves the pressure tensors",
+    "statement": "One preparation uses a unit-variance Gaussian in the unobserved direction. The other uses equal weights on Gaussians of variances 1/2 and 3/2. The same first two moments allow the two preparations to share a static field branch.",
+    "source": "§3",
+    "page": 2
+  },
+  {
+    "id": "friction",
+    "title": "Separating the two friction thresholds",
+    "statement": "The cold-to-hot kernel ratio is strictly larger for the variance mixture than for the single Gaussian. Choosing a common parameter between the two ratios reverses the sign of the initial collisional current response.",
+    "source": "Lemma 4.1 and Figure 1",
+    "page": 3
+  },
+  {
+    "id": "initial-trace",
+    "title": "A uniform short-time expansion connects current and field energy",
+    "statement": "The evolution has a common local interval including the collisionless limit. A uniform expansion of the particle distributions and fields transfers the sign of the friction term to the cubic energy change.",
+    "source": "Lemma 5.1 and §5",
+    "page": 4
+  },
+  {
+    "id": "one-projection",
+    "title": "One weighted velocity measurement separates the preparations",
+    "statement": "Within this family a bounded even weight with exactly one positive zero detects the missing friction information. Its integral against the hidden velocity law fixes the leading small-amplitude coefficient of the relative magnetic-energy change.",
+    "source": "§6",
+    "page": 5
+  }
+]
