@@ -1,0 +1,58 @@
+[
+  {
+    "id": "metric",
+    "title": "Propagated covariance supplies an orientation test",
+    "statement": "For fixed Wiener–SVD filtering the additional smearing A and propagated noise covariance C obey AC = CAᵀ. The identity survives an invertible change of units with the corresponding transformations of both matrices. It can be checked before choosing a generator.",
+    "source": "Proposition 2.1",
+    "page": 2
+  },
+  {
+    "id": "ambiguity",
+    "title": "Both orientations pass only for a null-space ambiguity",
+    "statement": "If M passes, its transpose passes exactly when M − Mᵀ is supported entirely on the covariance kernel. The smallest positive covariance eigenvalue controls the part outside that kernel by the sum of the two defects, with a stronger factor for positive definite covariance.",
+    "source": "Theorem 2.2",
+    "page": 2
+  },
+  {
+    "id": "cone",
+    "title": "A contrast can exclude every nonnegative truth vector",
+    "statement": "A contrast nonnegative on the prediction cone but negative on the measured integral gives a covariance-weighted lower bound on the discrepancy. With positive definite covariance the best such bound equals the squared distance to the cone.",
+    "source": "Proposition 3.1",
+    "page": 2
+  },
+  {
+    "id": "archives",
+    "title": "Three MicroBooNE releases separate the orientations",
+    "statement": "Across 26 distinct matrix sets the supported orientation has relative covariance defect below 9 × 10⁻¹¹. The transposed defects exceed 0.69. ROOT and uproot agree on 41,240 entries counting repetitions.",
+    "source": "§4 and Table 1",
+    "page": 3
+  },
+  {
+    "id": "contrasts",
+    "title": "Integer contrasts independently reject the transpose",
+    "statement": "For projections spanning seven to 52 bins, the reported contrasts certify squared discrepancies between 72.77 and 253.33 for the transpose convention. A thirteen-bin example also bounds the size of an omitted additive background independently of overall covariance scale.",
+    "source": "§4 and Figure 1",
+    "page": 4
+  },
+  {
+    "id": "background",
+    "title": "The same contrast bounds a missing background",
+    "statement": "In the thirteen-bin example an unrestricted additive background would need maximum absolute entry at least 0.2641 in the integrated units to match the central values with transposed smearing and nonnegative truth. An overall covariance rescaling leaves this lower bound unchanged.",
+    "source": "§4, thirteen-bin example",
+    "page": 4
+  },
+  {
+    "id": "rebinning",
+    "title": "Summing bins can obscure the original test",
+    "statement": "For a full-row-rank bin sum S, a coarse smearing satisfying SA = A_c S exists exactly when the fine smearing preserves the kernel of S. A compatible square matrix at fine resolution need not admit such a coarse representation.",
+    "source": "§4, rebinning",
+    "page": 4
+  },
+  {
+    "id": "bayesian",
+    "title": "Iterative Bayesian unfolding uses a different metric",
+    "statement": "For the final update the diagonal metric depends on the positive input and efficiencies. Across eleven square blocks of a 183-bin release its defect stays below 1.46 × 10⁻¹⁵ in the supported orientation. Substituting the reported covariance gives defects from 0.013 to 0.152.",
+    "source": "§5, iterative Bayesian unfolding",
+    "page": 5
+  }
+]

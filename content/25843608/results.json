@@ -1,0 +1,51 @@
+[
+  {
+    "id": "aperture",
+    "title": "A finite speed aperture can certify available energy",
+    "statement": "For a nonnegative distribution of finite kinetic energy, Gardner available energy is at least 3‖q_R‖²/(5m M₄,R) when the measured fourth moment is positive. Both measurements use the same speed ball, so no full-space fourth moment is needed. In dimension d the corresponding upper-bound constant 5/3 becomes 1 + 2/d.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "mask",
+    "title": "The bound survives symmetric gaps in angular coverage",
+    "statement": "For any inversion-symmetric measurable subset of the speed ball, the squared heat flux in that subset is at most (10/3)m M₄,R times the available energy. The fourth moment here covers the ball.",
+    "source": "Proposition 3.1",
+    "page": 3
+  },
+  {
+    "id": "cells",
+    "title": "Antipodal count differences supply an independent certificate",
+    "statement": "For disjoint pairs of opposite cells within the aperture, weight each absolute count difference by the cube of the lowest speed in the cell. Squaring the resulting sum and multiplying by m/(28nR⁴) gives a lower bound without specifying the density inside a cell.",
+    "source": "Lemma 3.2 and §3",
+    "page": 3
+  },
+  {
+    "id": "frame",
+    "title": "An uncertain center can be handled without moving the mask",
+    "statement": "If the trial velocity is within h of the bulk velocity, subtract mn h²/2 from the trial-frame aperture certificate and take the positive part. Both measured moments remain in the original trial frame.",
+    "source": "§4, uncertain bulk velocity",
+    "page": 3
+  },
+  {
+    "id": "interpolation",
+    "title": "A moment strictly above three can replace the fourth moment",
+    "statement": "For 3 < p < 4, controlling the omitted heat by the p-th moment gives a positive bound from nonzero total heat. At fixed heat the power M_p^(−1/(p−3)) is attained in order by the dilute Gaussian construction.",
+    "source": "§4, intermediate moments",
+    "page": 4
+  },
+  {
+    "id": "constant",
+    "title": "The best full-space constant lies between 7/6 and 5/3",
+    "statement": "A centered two-ball family bounds the smallest constant C in ‖q‖² ≤ C m M₄ 𝒜 from below by 7/6. The aperture theorem supplies 5/3 as an upper bound. The exact value is not fixed by these estimates.",
+    "source": "§5 and Figure 1",
+    "page": 4
+  },
+  {
+    "id": "pressure",
+    "title": "Total heat and the entire pressure tensor do not suffice",
+    "statement": "Smooth densities can keep density, the full pressure tensor and a nonzero heat flux fixed while available energy tends to zero. A small displaced population gives the inverse-fourth-moment order even with bounded peak density.",
+    "source": "§6",
+    "page": 5
+  }
+]

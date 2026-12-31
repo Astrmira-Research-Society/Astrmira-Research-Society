@@ -10652,5 +10652,205 @@
       "page": 9,
       "text": "C. D. Tóth. Binary plane partitions for disjoint line segments. Discrete & Computational Geometry 45 (2011), 617–646."
     }
+  ],
+  "25843354": [
+    {
+      "page": 9,
+      "text": "M. Namazifar et al. Role of bias terms in dot-product attention. arXiv:2302.08626."
+    },
+    {
+      "page": 9,
+      "text": "S. Biderman et al. Pythia: A suite for analyzing large language models across training and scaling. ICML (2023). arXiv:2304.01373."
+    },
+    {
+      "page": 9,
+      "text": "P. Kalyan. A bias that does nothing broke Pythia in BF16. Technical post, 11 November 2026."
+    },
+    {
+      "page": 9,
+      "text": "J. Zhang et al. SageAttention: accurate 8-bit attention for plug-and-play inference acceleration. arXiv:2410.02367."
+    },
+    {
+      "page": 9,
+      "text": "H. Qiu and Q. Yao. Why low-precision Transformer training fails: an analysis on Flash Attention. arXiv:2510.04212."
+    },
+    {
+      "page": 9,
+      "text": "J. Chen et al. Broken symmetry in BF16 attention: why FlashAttention gradients blow up late in training. arXiv:2609.34272."
+    },
+    {
+      "page": 9,
+      "text": "C. Wang et al. Slower where it counts: layer-selective FlashAttention under a fixed time budget. arXiv:2612.44163."
+    },
+    {
+      "page": 9,
+      "text": "PyTorch. CUDA memory-efficient attention, revision 7269437, kernel_forward.h near line 1133 and kernel_backward.h near line 1483."
+    }
+  ],
+  "25843533": [
+    {
+      "page": 5,
+      "text": "A. Swan et al. The DESI Data Release 1 white dwarf catalogue, Sect. 7.8.5 and Fig. 33. arXiv:2609.04314."
+    },
+    {
+      "page": 5,
+      "text": "J. Guy et al. The spectroscopic data processing pipeline for the Dark Energy Spectroscopic Instrument. arXiv:2209.14482."
+    },
+    {
+      "page": 5,
+      "text": "DESI Collaboration. desispec, release 0.56.2, preprocessing and raw input routines."
+    }
+  ],
+  "25843550": [
+    {
+      "page": 5,
+      "text": "W. Tang et al. Data unfolding with Wiener-SVD method. arXiv:1705.03568."
+    },
+    {
+      "page": 5,
+      "text": "MicroBooNE Collaboration. First double-differential measurement of kinematic imbalance in neutrino interactions with the MicroBooNE detector. arXiv:2301.03706v2."
+    },
+    {
+      "page": 5,
+      "text": "MicroBooNE Collaboration. Multi-differential cross section measurements of muon-neutrino-argon quasielastic-like reactions with the MicroBooNE detector. arXiv:2301.03700v4."
+    },
+    {
+      "page": 5,
+      "text": "MicroBooNE Collaboration. Measurement of nuclear effects in neutrino-argon interactions using generalized kinematic imbalance variables with the MicroBooNE detector. arXiv:2310.06082v4."
+    },
+    {
+      "page": 5,
+      "text": "MicroBooNE Collaboration. First double-differential cross-section measurements in proton multiplicity and kinematics for mesonless \\nu_\\mu charged-current interactions on argon using the MicroBooNE detector. arXiv:2609.40237v1."
+    }
+  ],
+  "25843581": [
+    {
+      "page": 7,
+      "text": "J. C. H. Lee and P. Valiant. Uncertainty about uncertainty: optimal adaptive algorithms for estimating mixtures of unknown coins. arXiv:1904.09228."
+    },
+    {
+      "page": 7,
+      "text": "G. Sagnol. Computing optimal designs of multiresponse experiments reduces to second-order cone programming. arXiv:0912.5467."
+    },
+    {
+      "page": 7,
+      "text": "P. Hall and C. C. Heyde. Martingale Limit Theory and Its Application. Academic Press, 1980."
+    }
+  ],
+  "25843608": [
+    {
+      "page": 5,
+      "text": "C. S. Gardner. Bound on the energy available from a plasma. Phys. Fluids 6 (1963), 839–840."
+    },
+    {
+      "page": 5,
+      "text": "E. J. Kolmes, P. Helander and N. J. Fisch. Available energy from diffusive and reversible phase space rearrangements. arXiv:2004.01310."
+    },
+    {
+      "page": 5,
+      "text": "P. Helander and R. J. J. Mackenbach. Available energy of plasmas with small fluctuations. J. Plasma Phys. 90 (2024). doi:10.1017/S0022377824000746."
+    },
+    {
+      "page": 5,
+      "text": "X. Cao and W. Xiao. Coulomb collisions can increase Gardner available energy. doi:10.5281/zenodo.25759402."
+    }
+  ],
+  "25843612": [
+    {
+      "page": 10,
+      "text": "Y. Aoun. Sharp asymptotics of correlation functions in the subcritical long-range random-cluster and Potts models. Electron. Commun. Probab. 26 (2021), 22. doi:10.1214/21-ECP390."
+    },
+    {
+      "page": 10,
+      "text": "J. E. Björnberg and G. R. Grimmett. The phase transition of the quantum Ising model is sharp. arXiv:0901.0328."
+    },
+    {
+      "page": 10,
+      "text": "A. Braemer et al. Pair localization in dipolar systems with tunable positional disorder. arXiv:2207.14474."
+    },
+    {
+      "page": 10,
+      "text": "X. Cao and W. Xiao. The loss of Lee–Yang periodicity in a dilute quantum ferromagnet. doi:10.5281/zenodo.25834629."
+    },
+    {
+      "page": 10,
+      "text": "J. van den Berg and H. Kesten. Inequalities with applications to percolation and reliability. J. Appl. Probab. 22 (1985), 556–569."
+    }
+  ],
+  "25843615": [
+    {
+      "page": 11,
+      "text": "D. A. Croydon. Hausdorff measure of arcs and Brownian motion on Brownian spatial trees. arXiv:0907.4260."
+    },
+    {
+      "page": 11,
+      "text": "D. A. Croydon. Scaling limits of stochastic processes associated with resistance forms. arXiv:1609.05666."
+    },
+    {
+      "page": 11,
+      "text": "D. A. Croydon, B. M. Hambly and T. Kumagai. Time-changes of stochastic processes associated with resistance forms. arXiv:1609.02120."
+    },
+    {
+      "page": 11,
+      "text": "E. Gassiat, S. Le Corff and L. Lehéricy. Identifiability and consistent estimation of nonparametric translation hidden Markov models with general state space. J. Mach. Learn. Res. 21 (2020), 115, 1–40."
+    },
+    {
+      "page": 11,
+      "text": "P. Mattila. Geometry of Sets and Measures in Euclidean Spaces. Cambridge University Press, 1995."
+    },
+    {
+      "page": 11,
+      "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
+    },
+    {
+      "page": 11,
+      "text": "X. Cao and W. Xiao. Random walk on critical FK–Ising clusters in dimensions five and above. doi:10.5281/zenodo.25791152."
+    },
+    {
+      "page": 11,
+      "text": "X. Cao and W. Xiao. Random walk on high-dimensional FK–Ising incipient clusters. doi:10.5281/zenodo.25834676."
+    }
+  ],
+  "25843617": [
+    {
+      "page": 12,
+      "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. Ann. of Math. 194 (2021), 163–235. arXiv:1912.07973."
+    },
+    {
+      "page": 12,
+      "text": "M. Aizenman and R. Fernández. On the critical behavior of the magnetization in high-dimensional Ising models. J. Stat. Phys. 44 (1986), 393–454."
+    },
+    {
+      "page": 12,
+      "text": "R. Bauerschmidt, D. C. Brydges and G. Slade. Scaling limits and critical behaviour of the 4-dimensional n-component |\\varphi|^4 spin model. arXiv:1403.7424."
+    },
+    {
+      "page": 12,
+      "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
+    },
+    {
+      "page": 12,
+      "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
+    },
+    {
+      "page": 12,
+      "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
+    },
+    {
+      "page": 12,
+      "text": "P. H. Lundow and K. Markström. Revising the universality class of the four-dimensional Ising model. arXiv:2209.05292."
+    },
+    {
+      "page": 12,
+      "text": "A. Zahid. Random currents and logarithmic critical behaviour of the four-dimensional Ising model. Hexagon 2612.02821v1 (2026)."
+    },
+    {
+      "page": 12,
+      "text": "X. Cao and W. Xiao. Energy white noise and spin–energy independence in the four-dimensional Ising model. doi:10.5281/zenodo.25791247."
+    },
+    {
+      "page": 12,
+      "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    }
   ]
 }

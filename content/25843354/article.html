@@ -1,0 +1,323 @@
+<h2 data-at="0.3711" data-num="1" data-page="1" id="sec-1">A parameter transplant</h2>
+<p id="para-1">At the end of 128 updates, we save the optimizer, the weights, the input history and the position in a stream of text. Two copies continue reading exactly the same words. In one copy we change only part of the key bias. The two networks still represent the same mathematical function. Over the next 128 updates the copy receiving the replacement makes better predictions. In a second experiment we begin with the replacement and put back the original bias halfway through. The cost returns (Fig. <a href="#figure-1">1</a>).</p>
+<figure data-at="0.5176" data-page="1" id="figure-1"><img alt="Differences in continuation losses across eight text orders after removing or restoring the shared key bias." height="606" loading="lazy" src="/papers/25843354/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>Each line subtracts a continuation with no intervention from a continuation with the indicated transplant. We accumulate per-batch mean next-token loss in nats. Thin lines follow eight matched histories, thick lines their means. The two panels have different training prefixes.</figcaption></figure>
+<p id="para-2">The bias is especially informative because it cannot improve the exact model’s fit. It can, however, change the scale on which the machine subtracts nearly equal numbers. A small probability discrepancy can then become a large error in an update. We study this effect both at its source, inside a fused attention kernel, and at its point of use, when the gradient ranks possible parameter changes.</p>
+<p id="para-3">The distinction matters for interpreting training failures. An implementation can agree with a reference on predictions and disagree on the sign of a directional derivative. Conversely a checkpoint carrying a large constant key component can be made easier to train even with the original implementation. We first derive predictions that distinguish the arithmetic mechanisms and then test their effects separately.</p>
+<p id="para-4"><strong>Context.</strong> The cancellation of a key bias is classical [<a href="#cite.bias">1</a>]. Key centering has been used for low-bit attention [<a href="#cite.sage">4</a>]. Kalyan discusses the Pythia bias at inference [<a href="#cite.trace">3</a>]. Qiu and Yao study persistent errors in low-precision training [<a href="#cite.qiu">5</a>]. Chen et al. identify broken row conservation in BF16 and repair it by projection [<a href="#cite.chen">6</a>]. Wang et al. compare layer-specific kernels under a wall-clock budget, including on Pythia [<a href="#cite.wang">7</a>]. Our experiment holds the mathematical model and the number of text updates fixed. We ask which discrepancies survive an FP32 interface, why replacing a single saved scalar cannot in general fix them, and whether the accumulated bias itself has a causal effect during continuation.</p>
+<h2 data-at="0.3708" data-num="2" data-page="2" id="sec-2">Two probability rows in a single call</h2>
+<p id="para-5">For a fixed query <span class="math inline">q</span> of width <span class="math inline">d</span> let <span class="math inline">s_j=q^\top k_j/\sqrt d</span>, <span class="math inline">p=\mathrm{softmax}(s)</span> and <span class="math inline">o=\sum p_jv_j</span>. The index set consists of the visible keys. With output derivative <span class="math inline">u</span>, put <span class="math inline">a_j=u^\top v_j</span>. The derivative with respect to <span class="math inline">s</span> is <span class="math display">h_j=p_j(a_j-p^\top a),\qquad \sum h_j=0.</span> Replacing every <span class="math inline">k_j</span> by <span class="math inline">k_j-b</span> leaves the probabilities and the query derivative unchanged. This holds for a differentiable, parameter-dependent <span class="math inline">b</span> as well: its chain-rule term has coefficient zero. Before partial rotary encoding we apply this observation only to coordinates on which the rotation acts as the identity.</p>
+<div class="statement" data-at="0.5632" data-page="2" id="theorem-2.1"><p id="para-6"><strong>Proposition 2.1</strong> (A row diagnostic). Write the computed output as <span class="math inline">o_f=\sum f_j v_j+e</span> for a probability vector <span class="math inline">f</span>. Suppose backward uses nonnegative weights <span class="math inline">r</span> of positive mass <span class="math inline">m</span> and subtracts <span class="math inline">u^\top o_f</span> in every coordinate. Ignoring subsequent rounding, its score derivative <span class="math inline">\widetilde h</span> satisfies <span class="math display">\mathbf1^\top\widetilde h=m[(r/m-f)^\top a-u^\top e].</span> If <span class="math inline">k_j=b+z_j</span>, the query error is exactly <span class="math display">\frac{b}{\sqrt d}\mathbf1^\top\widetilde h+
+ \frac1{\sqrt d}\sum_j z_j(\widetilde h_j-h_j).</span> With exact value aggregation, a change to a shared log normalizer alone can enforce zero sum for all values and upstream vectors only if <span class="math inline">r/m=f</span> already.</p></div>
+
+<p id="para-7"><em>Proof.</em> Sum <span class="math inline">r_j(a_j-u^\top o_f)</span> and expand the query derivative. A new log normalizer multiplies <span class="math inline">r</span> by a positive scalar, leaving <span class="math inline">r/m</span> unchanged. Taking scalar values equal to successive coordinate vectors proves necessity. <span class="math inline">\square</span></p>
+<p id="para-8">A useful sharp consequence is that, for <span class="math inline">e=0</span> and <span class="math inline">0\le a_j\le1</span>, the largest absolute leak equals <span class="math inline">m\|r/m-f\|_1/2</span>. Choose the indicator of the positive part of <span class="math inline">r/m-f</span>. Thus a discrepancy measured by a forward probability test has an operational meaning: it prices the worst spurious gradient in an otherwise invisible coordinate. The two terms of the query error can cancel. A large <span class="math inline">b</span> alone does not diagnose a bad gradient.</p>
+<h3 data-at="0.1475" data-num="2.1" data-page="3" id="sec-2.1">Reading both rows</h3>
+<p id="para-9">Choose values equal to coordinate vectors. The output reads the forward row, while the value derivative for an upstream unit coordinate at one query reads the reconstructed weights. These probes distinguish an error in row mass from an error in relative probabilities. For ordinary non-basis values one can also change the saved output, holding scores and the upstream derivative fixed. The appropriate subtraction for zero sum is <span class="math inline">(r/m)^\top a</span>. Replacing the saved output by a more accurate estimate of the <em>mathematical</em> output need not help if the backward probabilities are wrong. This is the exact-arithmetic centering underlying the projection in [<a href="#cite.chen">6</a>].</p>
+<p id="para-10">In the late checkpoint after 16 steps, imposing unit mass by itself gives a median gradient error of .537. Computing the subtraction with the normalized backward probabilities instead gives .00308. When we restrict this change to the query derivative, the error is .00421, compared with .536 when we change the key derivative alone. All these contrasts keep the forward fixed. This asymmetry is predicted by Proposition <a href="#theorem-2.1">2.1</a>: it is the query derivative that multiplies the common key component.</p>
+<h3 data-at="0.4156" data-num="2.2" data-page="3" id="sec-2.2">Changing units before subtraction</h3>
+<p id="para-11">The tested forward implementation converts scores into units of <span class="math inline">\log 2</span> before reduction. Backward recomputes scores in natural units, subtracts the saved log normalizer and exponentiates. See the source locations in [<a href="#cite.torch">8</a>]. Let <span class="math display">R(s)=\operatorname{fl}_{32}(s\operatorname{fl}_{32}(\log_2 e)).</span> For two exactly representable scores <span class="math inline">c,c+5/8</span>, the second forward probability predicted from this rounding alone is <span class="math inline">\sigma((\log 2)[R(c+5/8)-R(c)])</span>, with <span class="math inline">\sigma</span> the logistic function. The normalized backward probability in the same approximation is <span class="math inline">\sigma(5/8)</span>.</p>
+<p id="para-12">Set <span class="math inline">d=64</span>, the first key coordinate to 1024 and the first query coordinate to <span class="math inline">c/128</span>. The second query coordinate is 8 and the second key coordinates are 0 and <span class="math inline">5/8</span>. Take <span class="math inline">a=(0,1)</span>. The mathematical derivative in the first query coordinate vanishes. Proposition <a href="#theorem-2.1">2.1</a> predicts the signed residue <span class="math display">128m\{\sigma(5/8)-\sigma((\log 2)[R(c+5/8)-R(c)])\}.</span> The common score <span class="math inline">c</span> moves the two roundings across different representable numbers. Subtracting the row maximum before conversion removes <span class="math inline">c</span> from this calculation. In the ordinary FP32 multiply-add build the prediction gave the correct sign on all 320 large-shift cases, with maximum absolute discrepancy <span class="math inline">9.25\,10^{-6}</span>. The largest spurious derivative was 0.7352. Moving the subtraction reduced the maximum to <span class="math inline">5.72\,10^{-6}</span>.</p>
+<h3 data-at="0.7659" data-num="2.3" data-page="3" id="sec-2.3">The same dot product in reverse</h3>
+<p id="para-13">Even when the scores use the same units, forward can form <span class="math inline">QK^\top</span> while backward forms <span class="math inline">KQ^\top</span>. In the three-product FastF32 path the high and low pieces contribute in the order <span class="math display">Q_lK_h,\ Q_hK_l,\ Q_hK_h.</span> Transposition exchanges the first two terms. In an accumulation into a running partial sum their order matters. Exchanging those two calls in the forward build matched the transposed score probe at all 12,582,912 tested entries. With identity values the maximum row-wise distance in <span class="math inline">\ell^1</span> between forward and normalized backward probabilities fell from .007479 to <span class="math inline">3.35\,10^{-7}</span> in the order test with the unit discrepancy removed. The compiled change can affect value multiplication too. The basis probe isolates the score comparison.</p>
+<h2 data-at="0.2003" data-num="3" data-page="4" id="sec-3">Which errors reach the parameters?</h2>
+<p id="para-14">We use PyTorch 2.12.1+cu130, Transformers 4.56.2 and an RTX 3090. Default scaled dot-product attention selected the memory-efficient path for these inputs. We distinguish an FP32 interface from the instructions emitted inside it. We compiled both the three-product path and a conventional multiply-add variant for SM86. Disassembly of the latter contained no TF32 or HMMA instructions in the attention products. The recompiled FastF32 pair reproduced the native gradients on the sixteen states used for the comparison.</p>
+<p id="para-15"><strong>Matched states.</strong> We load Pythia-70M [<a href="#cite.pythia">2</a>] at six ages. For eight text orders we evaluate the next batch at initialization and after 16 continuation steps. All variants at each comparison see the same weights. The reference lifts those weights to double precision and uses explicit mathematical attention. The statistic is <span class="math inline">\|\widehat g-g_{64}\|_2/\|g_{64}\|_2</span> before clipping, over the six blocks and final normalization (18,915,328 trainable entries). We aggregate within a checkpoint by the median across histories. The two vocabulary matrices stay fixed.</p>
+<figure data-at="0.4677" data-page="4" id="table-1"><figcaption><strong>Table 1. </strong>Relative gradient error after 16 updates. Last column gives the forward divergence of the default path from the reference.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Pretraining step</th>
+<th style="text-align: right;">Default</th>
+<th style="text-align: right;">Math</th>
+<th style="text-align: right;">Subtract first key</th>
+<th style="text-align: right;">Mean KL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">.00000134</td>
+<td style="text-align: right;">.00000132</td>
+<td style="text-align: right;">.00000135</td>
+<td style="text-align: right;"><span class="math inline">9.04\,10^{-14}</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">.00000441</td>
+<td style="text-align: right;">.00000434</td>
+<td style="text-align: right;">.00000443</td>
+<td style="text-align: right;"><span class="math inline">4.18\,10^{-12}</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">.00000823</td>
+<td style="text-align: right;">.00000815</td>
+<td style="text-align: right;">.00000805</td>
+<td style="text-align: right;"><span class="math inline">6.03\,10^{-12}</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">36,000</td>
+<td style="text-align: right;">.01158</td>
+<td style="text-align: right;">.000106</td>
+<td style="text-align: right;">.000012</td>
+<td style="text-align: right;"><span class="math inline">1.69\,10^{-10}</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">72,000</td>
+<td style="text-align: right;">.06805</td>
+<td style="text-align: right;">.000578</td>
+<td style="text-align: right;">.000041</td>
+<td style="text-align: right;"><span class="math inline">2.89\,10^{-9}</span></td>
+</tr>
+<tr>
+<td style="text-align: right;">143,000</td>
+<td style="text-align: right;">.5358</td>
+<td style="text-align: right;">.004504</td>
+<td style="text-align: right;">.000238</td>
+<td style="text-align: right;"><span class="math inline">7.88\,10^{-8}</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-16">Ages are snapshots of one pretraining run. The late separation in Table <a href="#table-1">1</a> motivates a direct intervention at step 143,000. We also compare the sign of the derivative along each of 24 possible layer updates at the same states. These directions change the update orientation while preserving its current first-order work, as specified below.</p>
+<figure data-at="0.0689" data-page="5" id="table-2"><figcaption><strong>Table 2. </strong>Crossing two arithmetic changes at the late checkpoint. Flips count disagreements with the reference across <span class="math inline">8\times24</span> directions after 16 steps.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Forward and backward pair</th>
+<th style="text-align: right;">Initial</th>
+<th style="text-align: right;">After 16</th>
+<th style="text-align: right;">Flips</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">FastF32, native</td>
+<td style="text-align: right;">.55783</td>
+<td style="text-align: right;">.53577</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td style="text-align: left;">Exchange cross products</td>
+<td style="text-align: right;">.46994</td>
+<td style="text-align: right;">.51485</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td style="text-align: left;">Subtract before conversion</td>
+<td style="text-align: right;">.00851</td>
+<td style="text-align: right;">.01461</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">Both changes</td>
+<td style="text-align: right;">.00318</td>
+<td style="text-align: right;">.00337</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ordinary FP32, native conversion</td>
+<td style="text-align: right;">.52902</td>
+<td style="text-align: right;">.56856</td>
+<td style="text-align: right;">26</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ordinary FP32, late conversion</td>
+<td style="text-align: right;">.00475</td>
+<td style="text-align: right;">.00471</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ordinary forward, FastF32 backward, late conversion</td>
+<td style="text-align: right;">5.16343</td>
+<td style="text-align: right;">5.12081</td>
+<td style="text-align: right;">46</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-17">Moving the conversion removes most of the error. Reordering the products helps once the units agree. The deliberately mismatched pair gives the worst result. These effects do not follow a ranking by forward precision.</p>
+<h2 data-at="0.8097" data-num="4" data-page="4" id="sec-4">Moving the origin without examples</h2>
+<p id="para-18">For an unrotated key after LayerNorm write <span class="math inline">k=W(\Gamma z+\beta)+b</span>. Set <span class="math inline">b_*=-W\beta</span>. For any centrally symmetric bounded set of normalized inputs and any positive semidefinite metric <span class="math inline">M</span> this choice minimizes the worst squared key norm. Indeed, for offsets <span class="math inline">w=b+W\beta</span> the mean of the squared <span class="math inline">M</span>-norms at <span class="math inline">z,-z</span> equals <span class="math inline">\|W\Gamma z\|_M^2+\|w\|_M^2</span>. Taking the supremum proves the claim, including the additive lower bound on the price of a different origin. This argument concerns key magnitude. Training performance requires a separate experiment.</p>
+<p id="para-19">In each of the 48 heads we change only the final 48 of 64 key coordinates. The first 16 participate in rotary encoding. Applying the same prescription indiscriminately there would change relative scores. An alternative is to subtract the first visible key after rotation, which we use as a common evaluator. We use unpadded causal segments.</p>
+<h3 data-at="0.4515" data-num="4.1" data-page="5" id="sec-4.1">Learning protocol</h3>
+<p id="para-20">Each stream contains sixteen 16-update blocks drawn from WikiText, IMDb, GSM8K and SciQ. Each update uses four segments with 64 next-token targets each. AdamW uses rate <span class="math inline">2\,10^{-5}</span>, moments <span class="math inline">(.9,.99)</span>, weight decay .01 and unit global clipping. In addition to ordinary AdamW we use a history-sensitive update. This supplies both a second optimizer condition and directions for measuring learning credit.</p>
+<p id="para-21">Append a constant to affine inputs. Let <span class="math inline">D</span> be an AdamW displacement, <span class="math inline">G</span> the present gradient and <span class="math inline">C</span> a positive semidefinite sketch of earlier input second moments. For <span class="math inline">P=(I+C)^{-1}</span> the minimizer of <span class="math inline">\|B-D\|_F^2+\operatorname{tr}(BCB^\top)</span> subject to <span class="math inline">\langle G,B-D\rangle=0</span> is <span class="math display">B=DP+\frac{\langle G,D-DP\rangle}{\langle G,GP\rangle}GP.</span> This follows by a scalar Lagrange multiplier, with <span class="math inline">B=DP</span> at <span class="math inline">G=0</span>. The protected run takes <span class="math inline">(B+D)/2</span> separately in the four affine maps of each block. We accumulate a 32-row random projection of past inputs and refresh the inverse after the first step and at 32-step intervals. More precisely <span class="math inline">R=\sum_t Z_t H_t</span>, where the <span class="math inline">H_t</span> are augmented inputs and <span class="math inline">Z_t</span> are fresh standard Gaussian matrices shared across layers at each step. We take <span class="math inline">C=d_{\rm in}R^\top R/(32\sum_t\|H_t\|_F^2)</span> with augmented width <span class="math inline">d_{\rm in}</span>. The contrast direction is <span class="math inline">B-D</span>. The same proposed change is scored by each implementation against a future batch.</p>
+<h3 data-at="0.8087" data-num="4.2" data-page="5" id="sec-4.2">Removing and restoring the offset</h3>
+<p id="para-22">The eleven arms per stream comprise four ordinary conditions and seven protected ones. A single reset sets <span class="math inline">b_*</span> only at initialization. Continuous resetting repeats the operation after updates. The two switches in Fig. <a href="#figure-1">1</a> change only the bias, preserving even optimizer moments accumulated in the preceding 128 steps. We checked equality of each paired prefix. Online loss is measured before each update. A common first-key evaluation on held-out segments measures the four-domain endpoint.</p>
+<figure data-at="0.1176" data-page="6" id="table-3"><figcaption><strong>Table 3. </strong>Continuation at step 143,000. Means over eight histories. The last column reports the median final gradient error.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Update</th>
+<th style="text-align: left;">Key treatment</th>
+<th style="text-align: right;">Online</th>
+<th style="text-align: right;">Endpoint</th>
+<th style="text-align: right;">Error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">AdamW</td>
+<td style="text-align: left;">Original</td>
+<td style="text-align: right;">3.92182</td>
+<td style="text-align: right;">3.83546</td>
+<td style="text-align: right;">.39692</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Single reset</td>
+<td style="text-align: right;">3.88237</td>
+<td style="text-align: right;">3.81537</td>
+<td style="text-align: right;">.000080</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Continuous reset</td>
+<td style="text-align: right;">3.88095</td>
+<td style="text-align: right;">3.81481</td>
+<td style="text-align: right;">.000098</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">First-key shift</td>
+<td style="text-align: right;">3.87994</td>
+<td style="text-align: right;">3.80578</td>
+<td style="text-align: right;">.000178</td>
+</tr>
+<tr>
+<td style="text-align: left;">Protected</td>
+<td style="text-align: left;">Original</td>
+<td style="text-align: right;">3.90030</td>
+<td style="text-align: right;">3.76627</td>
+<td style="text-align: right;">.42072</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Single reset</td>
+<td style="text-align: right;">3.85092</td>
+<td style="text-align: right;">3.73431</td>
+<td style="text-align: right;">.000103</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Zero at start</td>
+<td style="text-align: right;">3.84986</td>
+<td style="text-align: right;">3.73578</td>
+<td style="text-align: right;">.000130</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Continuous reset</td>
+<td style="text-align: right;">3.85152</td>
+<td style="text-align: right;">3.73521</td>
+<td style="text-align: right;">.000088</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">First-key shift</td>
+<td style="text-align: right;">3.84963</td>
+<td style="text-align: right;">3.73368</td>
+<td style="text-align: right;">.000221</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Remove at midpoint</td>
+<td style="text-align: right;">3.89410</td>
+<td style="text-align: right;">3.75875</td>
+<td style="text-align: right;">.000105</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Restore at midpoint</td>
+<td style="text-align: right;">3.85540</td>
+<td style="text-align: right;">3.74198</td>
+<td style="text-align: right;">.44343</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-23">Immediately upon removal, the median relative gradient error drops from .51286 to .000079. The 27 reversed signs out of 192 disappear. Restoration raises the error from .000083 to .47273 and creates 16 reversals. Over the remaining steps the paired mean changes in online loss are <span class="math inline">-.01238</span> (standard error .00166) and <span class="math inline">+.00895</span> (.00070). Restoring changes the endpoint loss by <span class="math inline">+.00767</span> (.00267), removing by <span class="math inline">-.00752</span> (.00516). Standard errors describe variation across text histories conditional on the model. Histories may reuse source documents.</p>
+<h3 data-at="0.5093" data-num="4.3" data-page="6" id="sec-4.3">A separate forward/backward exchange</h3>
+<p id="para-24">In six longer streams we present five stages of 256 steps, returning to the initial domain with fresh paragraphs. The orders are WikiText–IMDb–GSM8K–SciQ–WikiText and GSM8K–SciQ–IMDb–WikiText–GSM8K. At each attention call we use either the original or shifted forward and the derivative of either implementation at the actual input. This separates changing the prediction from changing the direction sent to earlier layers.</p>
+<p id="para-25">Mean online losses for original, forward-only, backward-only and both are 3.58452, 3.58041, 3.55263 and 3.55161. Switching the backward pass alone recovers most of the improvement. Yet relative forgetting changes from .576 to .579 with both changes. Learning the stream better and preserving each past best score are distinct outcomes.</p>
+<h2 data-at="0.7106" data-num="5" data-page="6" id="sec-5">What a zero row sum cannot fix</h2>
+<p id="para-26">The FP32 error above is amplified by a common key. Even a perfectly translation-invariant backward pass can fail for a second reason: it can reverse the derivative in the remaining, identifiable direction. We isolate that possibility before testing a different arithmetic intervention.</p>
+<div class="statement" data-at="0.8068" data-page="6" id="theorem-5.1"><p id="para-27"><strong>Theorem 5.1</strong> (A repelling optimum). There exists a binary cross-entropy problem with exact forward probabilities, score derivatives rounded once to FP16, and exact projection onto row conservation, for which the corrected expected derivative is <span class="math inline">-1/3</span> of the true derivative throughout an open interval containing the optimum.</p></div>
+
+<p id="para-28"><em>Proof.</em> Give <span class="math inline">m</span> keys feature and value <span class="math inline">x_j=1</span> and <span class="math inline">3m</span> keys <span class="math inline">x_j=0</span>. Scores <span class="math inline">\theta(x_j-b)</span> produce <span class="math inline">p=e^\theta/(e^\theta+3)</span> for every constant <span class="math inline">b</span>. Use the feature derivative with the origin held fixed. For label <span class="math inline">y\in\{0,1\}</span> the two groups of per-score derivatives are <span class="math inline">(p-y)/m</span> and <span class="math inline">-(p-y)/(3m)</span>. Scale the loss by <span class="math inline">3mr\delta</span>, where <span class="math inline">\delta=2^{-24}</span> is the FP16 subnormal spacing and <span class="math inline">r</span> is a positive integer with <span class="math inline">3r\le1024</span>. Round these scaled derivatives to nearest, excluding ties, then undo the scaling. With <span class="math display">A=\operatorname{round}(3rp),\qquad B=\operatorname{round}(rp),
+ \qquad c=(A-3B)/(3r)</span> the signed sums in the two groups are <span class="math inline">A/(3r)-y</span> and <span class="math inline">-B/r+y</span>, since the label shifts both groups by integer grid units. The total leak <span class="math inline">c</span> is independent of the label.</p>
+<p id="para-29">Subtract <span class="math inline">c</span> times the exact probability row. The feature expectation is <span class="math inline">p-b</span>, so the corrected derivative averaged over a positive fraction <span class="math inline">t</span> is <span class="math display">G_{\rm proj}=A/(3r)-t-bc-c(p-b)=A/(3r)-t-pc .</span> Set <span class="math inline">r=1</span>, <span class="math inline">t=1/4</span>. On <span class="math inline">1/6&lt;p&lt;1/2</span> we have <span class="math inline">A=1</span>, <span class="math inline">B=0</span> and therefore <span class="math display">G_{\rm proj}=-(p-1/4)/3.</span> The true derivative is <span class="math inline">p-1/4</span>. At <span class="math inline">\theta=0</span> the derivative of the descent map with step size <span class="math inline">\eta&gt;0</span> is <span class="math inline">1+\eta/16</span>. Every nonstationary step started in the interval moves away from the unique minimum of the convex expected loss. <span class="math inline">\square</span></p>
+<p id="para-30">More generally, setting <span class="math inline">e_1=A-3rp</span> and <span class="math inline">e_0=B-rp</span> gives <span class="math display">G_{\rm proj}-(p-t)=(1-p)e_1/(3r)+p e_0/r .</span> Consequently <span class="math inline">(1+2p)/(6r)</span> bounds the absolute error. This bound supplies a sign test outside a neighborhood of the optimum. Conditional unbiased rounding would restore the expected derivative in this exact-forward example by linearity. A zero sum alone gives no such guarantee.</p>
+<figure data-at="0.0689" data-page="8" id="figure-2"><img alt="Local slope reversal after row conservation and two FP16 training paths moving away from the optimum." height="674" loading="lazy" src="/papers/25843354/figure-2.png" width="1550"/><figcaption><strong>Figure 2. </strong>Left: within a single rounding cell, restoring conservation reverses the slope. Right: actual half-precision kernel with a four-example batch, starting on either side of the optimum (dotted). The state shown is the exact probability at the current scalar parameter.</figcaption></figure>
+<p id="para-31">For a hardware check we encode the scalar features in coordinate one of a width-64 head with unit scale and query coordinate one. Three negative labels and one positive label realize <span class="math inline">t</span> exactly. Feed the FP16 FlashAttention operator the derivative of binary cross-entropy at the returned value, scaled as in the theorem. Read the returned key gradient, undo the multiplier and take the feature contrast. Using the exact <span class="math inline">p</span> as the subtracted feature mean implements the ideal probability projection at this last step. We compare it with physically shifting the keys before evaluation. Across 4, 64, 256 and 2048 keys, eight probabilities, four origins and two implementations of the shift, all 256 tests at each of <span class="math inline">r=1,4</span> agree with the rounding calculation to <span class="math inline">1.2\,10^{-16}</span>. At <span class="math inline">r=16</span> there are 38 exceptions, including 30 at a tie. Native arithmetic contains other roundings. Figure <a href="#figure-2">2</a> uses 64 keys and step sizes <span class="math inline">1/\sqrt{j}</span> for 192 steps. From .34375 the ending probabilities at <span class="math inline">r=1,16,64</span> are .4970, .2603 and .2525 respectively.</p>
+<h3 data-at="0.7656" data-num="5.1" data-page="7" id="sec-5.1">Changing the internal gradient scale</h3>
+<p id="para-32">Let <span class="math inline">\alpha</span> be the attention scale, <span class="math inline">D</span> the upstream derivative, <span class="math inline">L</span> the row log normalizer and <span class="math inline">O</span> the saved output. With <span class="math inline">P</span> the reconstructed probabilities the intermediate score derivative is <span class="math display">H=P\odot(DV^\top-\operatorname{rowsum}(D\odot O)\mathbf1^\top).</span> One can give this tensor more exponent range while leaving the external forward and all three units of the returned derivatives alone. For the backward call only, replace <span class="math display">(Q,K,V,O)\mapsto r(Q,K,V,O),\qquad
+ \alpha\mapsto\alpha/r^2,\qquad (D,L)\mapsto(D,L).</span> The scores stay fixed and <span class="math inline">H</span> becomes <span class="math inline">rH</span>. The products <span class="math inline">\alpha HK,\alpha H^\top Q,P^\top D</span> are unchanged in exact arithmetic. Among positive scalar multipliers <span class="math inline">u,v,w,t</span> on <span class="math inline">Q,K,(V,O),\alpha</span>, preserving the scores and the two query/key derivative units requires <span class="math inline">uvt=vwt=uwt=1</span>. Hence <span class="math inline">u=v=w</span> and <span class="math inline">t=u^{-2}</span>. Scaling the forward and dividing its output before ordinary differentiation would also divide <span class="math inline">D</span>, canceling the intended lift.</p>
+<figure data-at="0.5681" data-page="8" id="table-4"><figcaption><strong>Table 4. </strong>FP16 FlashAttention at length 2048. Median relative parameter-gradient errors over eight segments. The comparator recomputes the local Jacobian in double precision at the same low-precision activations. The multiplier actually applied to mean cross-entropy is the tabulated scale divided by 32, hence 8 or 128.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Age</th>
+<th style="text-align: right;">Scale</th>
+<th style="text-align: right;">Native</th>
+<th style="text-align: right;">Backward lift <span class="math inline">16</span></th>
+<th style="text-align: right;">Forward rescaling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1,000</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">.001368</td>
+<td style="text-align: right;">.000295</td>
+<td style="text-align: right;">.002381</td>
+</tr>
+<tr>
+<td style="text-align: right;">10,000</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">.003542</td>
+<td style="text-align: right;">.000506</td>
+<td style="text-align: right;">.004021</td>
+</tr>
+<tr>
+<td style="text-align: right;">36,000</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">.22672</td>
+<td style="text-align: right;">.05611</td>
+<td style="text-align: right;">.22329</td>
+</tr>
+<tr>
+<td style="text-align: right;">72,000</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">.73887</td>
+<td style="text-align: right;">.25511</td>
+<td style="text-align: right;">.74057</td>
+</tr>
+<tr>
+<td style="text-align: right;">36,000</td>
+<td style="text-align: right;">4096</td>
+<td style="text-align: right;">.05626</td>
+<td style="text-align: right;">.05086</td>
+<td style="text-align: right;">.05684</td>
+</tr>
+<tr>
+<td style="text-align: right;">72,000</td>
+<td style="text-align: right;">4096</td>
+<td style="text-align: right;">.25014</td>
+<td style="text-align: right;">.25098</td>
+<td style="text-align: right;">.24039</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-33">These tests use four segments each from WikiText and IMDb, half-precision attention with FP32 outside, and the same forward logits across treatments. At the lower scale all 32 long-segment comparisons favor the backward lift. At 72,000 steps and the higher scale only four of eight do. Powers of two preserve normal significands but cannot prevent overflow. Our largest absolute scaled activation was 584.5. This test concerns derivatives at fixed states. The checkpoint intervention in Fig. <a href="#figure-1">1</a> addresses a different mechanism and directly measures continued learning.</p>
+<h2 data-at="0.0775" data-num="6" data-page="9" id="sec-6">When to suspect a bad origin</h2>
+<p id="para-34">In a matched-paragraph comparison across four released checkpoints, the default block-gradient error was .501 for late Pythia-70M and below .0001 for DistilGPT2, SmolLM2-135M and Qwen2.5-0.5B-Instruct. The Qwen score peak fell from 1,677 to 71 under translation even though its original derivative was already accurate. A large raw score is a reason to run a test, not a decision rule.</p>
+<p id="para-35">We would first compare derivatives on the same batch before and after a common post-rotation shift. If they disagree, basis values separate the two probability rows, and a double-precision check determines which derivative to trust. The transplant then asks the more expensive question: does the discrepancy matter for what this checkpoint will learn? In the late Pythia case an offset that the exact network cannot see changes the cost of learning the very next text.</p>
+<p id="para-36"><em>Disclosures.</em> OpenAI Codex helped with derivations, code, data analysis, figures and writing. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.348" data-page="9" id="references">References</h2>
+<p class="bib" data-at="0.348" data-page="9" id="cite.bias"><strong>[1] </strong>M. Namazifar et al. Role of bias terms in dot-product attention. <a href="https://arxiv.org/abs/2302.08626" rel="noopener" target="_blank">arXiv:2302.08626</a>.</p>
+<p class="bib" data-at="0.3776" data-page="9" id="cite.pythia"><strong>[2] </strong>S. Biderman et al. Pythia: A suite for analyzing large language models across training and scaling. ICML (2023). <a href="https://arxiv.org/abs/2304.01373" rel="noopener" target="_blank">arXiv:2304.01373</a>.</p>
+<p class="bib" data-at="0.4191" data-page="9" id="cite.trace"><strong>[3] </strong>P. Kalyan. <a href="https://cintu07.github.io/posts/kerneltrace-bf16/" rel="noopener" target="_blank">A bias that does nothing broke Pythia in BF16</a>. Technical post, 11 November 2026.</p>
+<p class="bib" data-at="0.4455" data-page="9" id="cite.sage"><strong>[4] </strong>J. Zhang et al. SageAttention: accurate 8-bit attention for plug-and-play inference acceleration. <a href="https://arxiv.org/abs/2410.02367" rel="noopener" target="_blank">arXiv:2410.02367</a>.</p>
+<p class="bib" data-at="0.4839" data-page="9" id="cite.qiu"><strong>[5] </strong>H. Qiu and Q. Yao. Why low-precision Transformer training fails: an analysis on Flash Attention. <a href="https://arxiv.org/abs/2510.04212" rel="noopener" target="_blank">arXiv:2510.04212</a>.</p>
+<p class="bib" data-at="0.5254" data-page="9" id="cite.chen"><strong>[6] </strong>J. Chen et al. Broken symmetry in BF16 attention: why FlashAttention gradients blow up late in training. <a href="https://arxiv.org/abs/2609.34272" rel="noopener" target="_blank">arXiv:2609.34272</a>.</p>
+<p class="bib" data-at="0.5693" data-page="9" id="cite.wang"><strong>[7] </strong>C. Wang et al. Slower where it counts: layer-selective FlashAttention under a fixed time budget. <a href="https://arxiv.org/abs/2612.44163" rel="noopener" target="_blank">arXiv:2612.44163</a>.</p>
+<p class="bib" data-at="0.6084" data-page="9" id="cite.torch"><strong>[8] </strong>PyTorch. <a href="https://github.com/pytorch/pytorch/tree/7269437d655783a26cba32aa88195b741ff496aa/aten/src/ATen/native/transformers/cuda/mem_eff_attention" rel="noopener" target="_blank">CUDA memory-efficient attention</a>, revision 7269437, <code>kernel_forward.h</code> near line 1133 and <code>kernel_backward.h</code> near line 1483.</p>

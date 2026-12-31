@@ -1,0 +1,72 @@
+[
+  {
+    "id": "recovery",
+    "title": "One discrete record identifies a marked resistance space",
+    "statement": "Under the recurrence and regularity hypotheses and almost-everywhere unique spatial labels, an infinite trajectory at one known sampling interval recovers the complete marked space almost surely, up to multiplying resistance and dividing speed by the same constant.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "locations",
+    "title": "A single calibration fixes the remaining scale",
+    "statement": "All positive-index sample locations are recovered intrinsically. A unique initial label identifies the root, and either one known finite nonzero speed mass or one known positive resistance removes the scaling ambiguity.",
+    "source": "Theorem 2.1, normalization",
+    "page": 2
+  },
+  {
+    "id": "operator",
+    "title": "Visit counts lead back to pointwise resistance",
+    "statement": "Normalized ordered pair counts recover the reversible one-step operator. Its logarithm determines the form. A countable family of continuous form representatives then recovers point distances and the completion, including points not sampled exactly.",
+    "source": "Lemma 2.2 and §2",
+    "page": 3
+  },
+  {
+    "id": "noise",
+    "title": "Two lags identify an unknown Gaussian noise variance",
+    "statement": "For a nontrivial space with polynomial growth of the spatial speed measure, independent isotropic Gaussian observation noise may have unknown variance. Limiting occupation ratios and ordered pairs at lags one and two determine both that variance and the marked space up to scale.",
+    "source": "Theorem 3.1",
+    "page": 4
+  },
+  {
+    "id": "projection",
+    "title": "Small deterministic observation errors can hide an entire branch",
+    "statement": "Splitting a single branch into two with complementary speed and energy weights preserves the projected path law from exterior starts. This gives a loss of resolution for bounded errors distinct from the independent Gaussian noise model.",
+    "source": "§3, deterministic loss of resolution",
+    "page": 5
+  },
+  {
+    "id": "hidden-time",
+    "title": "Recovering the geometry need not reveal the first visit time",
+    "statement": "For a zero-speed-mass point hit almost surely from a different start, the conditional first-hit time has no atoms even given the environment and all sampled intrinsic states. Under additional killed-kernel assumptions, even the sequence of interval visit indicators has atomless conditional law.",
+    "source": "Theorem 4.1 and Proposition 4.2",
+    "page": 6
+  },
+  {
+    "id": "static",
+    "title": "An uncountable family has identical static occupation data",
+    "statement": "Exchanging intrinsic arm membership on a sequence of spatial intervals preserves static occupation in the two-arm construction. The crossing illustrates how labels can coincide at exceptional points and why transition order matters.",
+    "source": "§5 and Figure 1",
+    "page": 7
+  },
+  {
+    "id": "killed-tree",
+    "title": "Two occupation moments identify a tree in a second experiment",
+    "statement": "For a compact marked real tree with arc resistance under the stated label and speed assumptions, the first two spatial occupation moments from a known root up to killing at a leaf, together with the root label and known root-to-leaf distance, determine the tree and killing leaf.",
+    "source": "Theorem 6.1",
+    "page": 8
+  },
+  {
+    "id": "finite",
+    "title": "Several measured lags approximate two-point resistance",
+    "statement": "On recurrent trees the paper bounds the error in estimating lag statistics from a single record with bounded coordinate perturbations. The reconstruction separates finite visit counts, coordinate noise and deterministic approximation of the resistance.",
+    "source": "§7, bounded coordinate errors",
+    "page": 10
+  },
+  {
+    "id": "six-dimensional",
+    "title": "The six-dimensional application concerns individual subsequences",
+    "statement": "The inverse result applies to a point-conditioned FK–Ising continuum subsequence satisfying the specified geometric and diffusion assumptions. A dimension bound on multiply represented labels gives a sufficient test for typical uniqueness. Uniqueness of the subsequential law is not assumed.",
+    "source": "§8",
+    "page": 10
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "key-translation",
+    "title": "A shared key offset can change continued learning",
+    "statement": "A common bias added after positional encoding cancels from attention in exact arithmetic. At a late Pythia-70M checkpoint, removing the bias in unrotated coordinates lowered cumulative prediction loss on all eight tested text orders. Restoring it on a separately corrected trajectory raised loss on all eight.",
+    "source": "§1 and Figure 1",
+    "page": 1
+  },
+  {
+    "id": "transplant",
+    "title": "The same parameter can switch a gradient discrepancy off and on",
+    "statement": "Immediately after removal the median relative gradient error fell from 0.51286 to 0.000079 and all 27 sign reversals among 192 tested directions disappeared. Restoration raised the error from 0.000083 to 0.47273 and introduced 16 reversals.",
+    "source": "§4, Table 3",
+    "page": 6
+  },
+  {
+    "id": "row-diagnostic",
+    "title": "A row-sum error couples directly to the shared key offset",
+    "statement": "The query-gradient error splits into the shared offset times the score-gradient row sum, with dimension scaling, and a term involving centered keys. With exact value aggregation a common log-normalizer adjustment works for all values and upstream vectors only if normalized backward weights already match the forward probabilities.",
+    "source": "Proposition 2.1",
+    "page": 2
+  },
+  {
+    "id": "rounding",
+    "title": "Two arithmetic choices separate forward and backward probabilities",
+    "statement": "The paper isolates when scores are converted to base two and how dot-product operands are paired in reverse. In 320 large-shift tests using ordinary FP32 multiply-add, subtracting before conversion cut the largest spurious derivative from 0.7352 to 5.72 × 10⁻⁶.",
+    "source": "§2, arithmetic diagnostics",
+    "page": 3
+  },
+  {
+    "id": "origin",
+    "title": "A checkpoint repair needs no training examples",
+    "statement": "For unrotated keys after LayerNorm, setting the bias to −Wβ minimizes the worst squared key norm on a centrally symmetric bounded input set for every positive semidefinite metric. The checkpoint experiment only changes the 48 unrotated coordinates per head. The minimax argument alone does not establish a training benefit.",
+    "source": "§4",
+    "page": 4
+  },
+  {
+    "id": "exchange",
+    "title": "The backward pass accounts for most of the stream improvement",
+    "statement": "In six longer streams, switching the backward pass alone moved mean online loss from 3.58452 to 3.55263, close to 3.55161 when switching both passes. The joint change did not improve relative forgetting.",
+    "source": "§4, forward/backward exchange",
+    "page": 6
+  },
+  {
+    "id": "precision",
+    "title": "Conversion order matters even with ordinary FP32 products",
+    "statement": "At the late checkpoint, delaying conversion reduced median relative gradient error after 16 updates from 0.56856 to 0.00471 with ordinary FP32 products. Combining the two arithmetic changes in the FastF32 experiment reduced the error to 0.00337.",
+    "source": "Table 2",
+    "page": 5
+  },
+  {
+    "id": "repelling",
+    "title": "Exact row conservation can still leave a repelling optimum",
+    "statement": "In a binary cross-entropy example with exact forward probabilities, one FP16 rounding of score derivatives followed by exact projection to zero row sum gives an expected derivative equal to minus one third of the true derivative throughout an open interval around the optimum.",
+    "source": "Theorem 5.1",
+    "page": 6
+  },
+  {
+    "id": "backward-scale",
+    "title": "Changing the internal gradient scale can help at fixed logits",
+    "statement": "At the lower tested scale all 32 long-segment comparisons favored the backward lift. At the higher scale and 72,000 steps only four of eight did. The test holds forward logits fixed and concerns derivatives at the tested states.",
+    "source": "§5, Figure 2 and Table 4",
+    "page": 8
+  },
+  {
+    "id": "screening",
+    "title": "A high raw score alone does not diagnose a gradient failure",
+    "statement": "Among four matched checkpoint comparisons, late Pythia-70M had a block-gradient error of 0.501 and the other three were below 0.0001. Translation reduced Qwen’s score peak from 1,677 to 71 even though its derivative was already accurate.",
+    "source": "§6",
+    "page": 9
+  }
+]

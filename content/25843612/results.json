@@ -1,0 +1,58 @@
+[
+  {
+    "id": "tail-amplitude",
+    "title": "A remote spatial correlation measures a time autocorrelation",
+    "statement": "For unit Poisson sites with coupling A r^(−α), α > d, at fixed positive temperature and sufficiently large transverse field, the distance-to-the-α rescaled correlation converges uniformly around the time circle. Its limit is A times the circular autocorrelation of the uniform imaginary-time response.",
+    "source": "Theorem 1.1",
+    "page": 1
+  },
+  {
+    "id": "pivotal",
+    "title": "A long bridge supplies the leading amplitude",
+    "statement": "Suppressing direct bridges between growing neighborhoods of the inserted points makes the rescaled residual connection probability vanish in the stated iterated limit. The pivotal-bridge calculation then gives the coefficient of the long-distance tail.",
+    "source": "Lemma 2.1 and §3",
+    "page": 2
+  },
+  {
+    "id": "spectrum",
+    "title": "The whole time profile determines the folded collective measure",
+    "statement": "Nonnegative Fourier coefficients fix the signs lost by taking an autocorrelation. Recovering the response coefficients and inverting the time transform identifies the full folded collective spectrum from the limiting profile and the known A and β.",
+    "source": "§4",
+    "page": 4
+  },
+  {
+    "id": "local-pair",
+    "title": "A strongly bound pair can be analyzed inside a large host",
+    "statement": "When each endpoint’s remaining incident coupling is bounded by K, the local transverse expectation equals Γ/J up to order J^(−3/2). The estimate is uniform in the rest of the system and does not require the pair to be isolated.",
+    "source": "Lemma 5.1",
+    "page": 5
+  },
+  {
+    "id": "high-frequency",
+    "title": "Close pairs determine the high-frequency tail including its coefficient",
+    "statement": "For q = d/α the spectral mass above W is asymptotic to 4Γ² times the unit-sphere area and (2A)^q, divided by α(2 + q) W^(2+q). Localizing three weighted moments of pair probes retains the cross terms in the collective signal.",
+    "source": "Theorem 1.1 and §6",
+    "page": 7
+  },
+  {
+    "id": "short-time",
+    "title": "The spectral tail leaves a fractional short-time term",
+    "statement": "After the constant and quadratic terms, the symmetrized real-time response has a correction proportional to the absolute time raised to 2 + d/α. The same exponent appears in imaginary time after the constant, linear and quadratic terms.",
+    "source": "§7",
+    "page": 8
+  },
+  {
+    "id": "prediction",
+    "title": "An imperfect profile still controls finite-time prediction",
+    "statement": "For a common coupling, temperature and mass and tail bounds, a uniform profile error e gives an O(e^(1/4)) response error in imaginary time. An analytic continuation estimate then controls the symmetrized real-time response on each fixed bounded interval.",
+    "source": "§8, finite precision",
+    "page": 9
+  },
+  {
+    "id": "finite-observations",
+    "title": "Finite observation lists can miss different interacting spectra",
+    "statement": "In the extension with random transverse fields and sufficiently small positive interaction depending on N, every continuous N-dimensional observation of the mark law agrees for two laws whose normalized folded spectra have a positive explicit Wasserstein separation. This includes any fixed list of N time samples.",
+    "source": "Theorem 8.1",
+    "page": 9
+  }
+]

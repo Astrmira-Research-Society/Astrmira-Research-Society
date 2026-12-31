@@ -1,0 +1,37 @@
+[
+  {
+    "id": "second-epoch",
+    "title": "A second spectrum lacks absorption of the historical depth",
+    "statement": "For the same Gaia source, the BOSS data favor zero absorption over the depth predicted from DESI in all 45 usable template comparisons with projected signal-to-noise at least three. This tests recurrence of a strong feature and still allows intrinsic variability.",
+    "source": "§2 and Table 1",
+    "page": 2
+  },
+  {
+    "id": "profile",
+    "title": "The spatial residual concentrates in detector column 3284",
+    "statement": "A held-out profile fit overpredicts the signal by more than three nominal noise units in 30 of 33 line rows. The five-column line-to-side residual statistic is 4.88, above the maximum of 1.62 at eighteen control centers. The nominal scale does not imply independent Gaussian errors.",
+    "source": "§3",
+    "page": 3
+  },
+  {
+    "id": "mask",
+    "title": "Removing one column suppresses most of the fitted line",
+    "statement": "Keeping calibration and the resolution operator fixed in exposure 134605, omitting column 3284 lowers the fitted amplitudes by 80.37%, 78.17% and 76.02% for the three continuum models. This is a sensitivity measurement, not a reconstruction of the intrinsic stellar spectrum.",
+    "source": "§4 and Table 2",
+    "page": 4
+  },
+  {
+    "id": "same-pixels",
+    "title": "The deficit follows detector position across different targets",
+    "statement": "Three adjacent science exposures with different targets show a deficit at the same detector location. In one exposure the deficit extends into the side region, so a recurrent spatial mismatch need not produce an identical spectral feature.",
+    "source": "§5 and Table 3",
+    "page": 4
+  },
+  {
+    "id": "illumination",
+    "title": "Bright calibration data constrain the instrumental explanation",
+    "statement": "The bright calibration exposure lacks a comparable fractional loss, disfavoring a fixed multiplicative sensitivity defect. The illumination comparison does not identify the physical cause or calibrate a charge-transfer correction for the star.",
+    "source": "§5 and Figure 2",
+    "page": 5
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "minimax",
+    "title": "Information per paid observation determines the local risk",
+    "statement": "For two pools, a fixed repeat cap K ≥ 3 and separation parameter δ tending to zero with nδ⁶ tending to infinity, the sharp local minimax limit of nδ⁴ times squared risk for the signed-mean midpoint c is 1/J. J maximizes a variance over paid positions of a stopped fair walk. The midpoint in probability units is (1 + c)/2.",
+    "source": "Theorem 2.1",
+    "page": 2
+  },
+  {
+    "id": "score",
+    "title": "A short walk records the first-order information",
+    "statement": "For bounded local alternatives, the leading scaled derivatives of the next conditional mean depend on the pool, number of previous replies and their signed sum. This reduction is uniform over histories below the repeat cap.",
+    "source": "Lemma 3.1",
+    "page": 2
+  },
+  {
+    "id": "trees",
+    "title": "Two deterministic trees and their reflections suffice",
+    "statement": "The optimal first moment is unique. A supporting-line argument reduces the variance optimum to a mixture of at most two stopping trees whose decisions use only time and walk position. Reflecting signs gives the other pool’s design.",
+    "source": "Lemma 4.1",
+    "page": 3
+  },
+  {
+    "id": "reversal",
+    "title": "Knowing a nuisance parameter can reverse the policy ranking",
+    "statement": "At K = 3 and β = 1/4, tree B maximizes the known-nuisance second moment but its variance 5/32 falls below tree A’s 7/44. The variance-optimal mixture puts 9/22 of paid positions on B, corresponding to entry probability 99/203.",
+    "source": "§4, three observations",
+    "page": 4
+  },
+  {
+    "id": "interleaving",
+    "title": "A sequential design matches a lower bound allowing arbitrary interleaving",
+    "statement": "The lower bound permits a procedure to know β and δ and to interleave many sources. The attaining policy learns its design without either parameter or a separate calibration sample, using eleven integer sums and a source counter.",
+    "source": "§§5–6",
+    "page": 4
+  },
+  {
+    "id": "levels",
+    "title": "Both response levels inherit the midpoint’s first-order error",
+    "statement": "An additional fit from completed sessions has a unique local root with probability tending to one. On the √n δ² scale the two estimated signed response levels have the same first-order errors as the midpoint estimator.",
+    "source": "Proposition 6.1",
+    "page": 6
+  },
+  {
+    "id": "gain",
+    "title": "Selective repeats can beat spending the full cap on each source",
+    "statement": "At K = 8 and β = 1/2, the exact optimal information per paid position exceeds the fixed full-tree information by about 49.5%. This is a comparison of information, separate from the finite-budget simulated risks.",
+    "source": "§7 and Figure 1",
+    "page": 7
+  }
+]

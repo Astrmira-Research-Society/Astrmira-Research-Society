@@ -1,5 +1,540 @@
 [
   {
+    "id": "25843354",
+    "topic": "learning",
+    "date": "2027-01-01",
+    "original": "When a Redundant Parameter Changes How a Transformer Learns",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25843354",
+    "family": "10.5281/zenodo.25843353",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843354",
+    "license": "cc-by-4.0",
+    "abstract": "In exact arithmetic a bias shared by all keys after positional encoding cancels out of attention. At a late Pythia-70M checkpoint we can switch a large training error off and on by replacing and restoring this bias in the unrotated coordinates. The median relative gradient error drops from 0.513 to 0.000079 on removal. Restoring the old bias on a separately corrected trajectory raises the error from 0.000083 to 0.473. Subsequent prediction losses move in the corresponding direction on all eight text orders in each experiment. We locate two discrepancies between the probabilities used in a fused forward pass and those reconstructed in backward. Even with ordinary single-precision products, changing when the scores are converted to base two reduces a median error from 0.569 to 0.0047. A parameter-only change of origin offers a complementary repair at the checkpoint. In a separate FP16 example, exact restoration of row conservation still leaves a repelling optimum.",
+    "keywords": [
+      "Transformer",
+      "attention",
+      "key bias",
+      "Pythia-70M",
+      "FlashAttention",
+      "mixed-precision training",
+      "gradient error",
+      "softmax",
+      "rounding error"
+    ],
+    "versions": [
+      {
+        "title": "When a Redundant Parameter Changes How a Transformer Learns",
+        "doi": "10.5281/zenodo.25843354",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843354"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "attention-key-origin-source.zip",
+        "url": "https://zenodo.org/records/25843354/files/attention-key-origin-source.zip"
+      },
+      {
+        "name": "attention-key-origin-checks.zip",
+        "url": "https://zenodo.org/records/25843354/files/attention-key-origin-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 9,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25843533",
+    "topic": "astro",
+    "date": "2027-01-01",
+    "original": "A detector column behind the unusual 4980 Å feature of WD J204047.18-075614.88",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843533",
+    "family": "10.5281/zenodo.25843532",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843533",
+    "license": "cc-by-4.0",
+    "abstract": "The DESI DR1 white dwarf catalogue reports a deep unidentified absorption near 4980 Å in WD J204047.18-075614.88. A later BOSS spectrum of the same Gaia source lacks a feature of the historical depth. In the original DESI image, a held-out spatial profile fit overpredicts the signal at one detector column in 30 of 33 line rows by more than three nominal noise units. Omitting this column in a local re-extraction reduces the fitted absorption amplitude by 76–80 per cent across three continuum models. Three further science exposures of different sources show deficits at the same detector location. The observations favour a substantial instrumental contribution. A bright calibration exposure does not show a comparable fractional loss, which constrains explanations based on a fixed multiplicative sensitivity.",
+    "keywords": [
+      "white dwarfs",
+      "DESI DR1",
+      "WD J204047.18-075614.88",
+      "spectroscopy",
+      "absorption line",
+      "4980 Å",
+      "detector artifacts",
+      "BOSS"
+    ],
+    "versions": [
+      {
+        "title": "A detector column behind the unusual 4980 Å feature of WD J204047.18-075614.88",
+        "doi": "10.5281/zenodo.25843533",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843533"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "desi-white-dwarf-line-checks.zip",
+        "url": "https://zenodo.org/records/25843533/files/desi-white-dwarf-line-checks.zip"
+      },
+      {
+        "name": "desi-white-dwarf-line-source.zip",
+        "url": "https://zenodo.org/records/25843533/files/desi-white-dwarf-line-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25843550",
+    "topic": "neutrinos",
+    "date": "2027-01-01",
+    "original": "Which Way Does the Smearing Matrix Act? A Covariance Test for Unfolded Neutrino Cross Sections",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843550",
+    "family": "10.5281/zenodo.25843549",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843550",
+    "license": "cc-by-4.0",
+    "abstract": "An unfolded cross section and a prediction can have the same bins and incompatible resolutions. The matrix supplied to put them at a common resolution is often square, so an axis reversal passes a dimensional check. We show how to check the orientation before choosing an event generator. For fixed Wiener–SVD filtering the added smearing is self-adjoint in a covariance-weighted sense. The two orientations can both satisfy the identity only if their difference is confined to the covariance null space. In three MicroBooNE archives, 26 distinct objects give relative defects below 9 × 10⁻¹¹ in one orientation and above 0.69 in the other. Independently, integer contrasts separate the measured central values from the entire cone of nonnegative predictions in the latter orientation. A fourth release illustrates why the metric must change for iterative Bayesian unfolding.",
+    "keywords": [
+      "neutrino cross sections",
+      "MicroBooNE",
+      "Wiener–SVD unfolding",
+      "smearing matrix",
+      "covariance matrix",
+      "iterative Bayesian unfolding",
+      "nonnegative predictions"
+    ],
+    "versions": [
+      {
+        "title": "Which Way Does the Smearing Matrix Act? A Covariance Test for Unfolded Neutrino Cross Sections",
+        "doi": "10.5281/zenodo.25843550",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843550"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "smearing-orientation-checks.zip",
+        "url": "https://zenodo.org/records/25843550/files/smearing-orientation-checks.zip"
+      },
+      {
+        "name": "smearing-orientation-source.zip",
+        "url": "https://zenodo.org/records/25843550/files/smearing-orientation-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25843581",
+    "topic": "distributions",
+    "date": "2027-01-01",
+    "original": "When Is It Worth Asking Again? Adaptive Sampling near a Two-Point Mixture",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843581",
+    "family": "10.5281/zenodo.25843580",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843581",
+    "license": "cc-by-4.0",
+    "abstract": "A new source has one of two unknown response probabilities. Each paid observation is a fresh binary response from a source of our choice. We estimate the midpoint as the two probabilities coalesce, with two sampling pools and a fixed cap on repeat visits. The sharp local minimax constant is the reciprocal of a maximum variance over the paid positions of a stopped fair walk. A known nuisance parameter changes this variance criterion to a second moment and can reverse the ranking of stopping rules. Two deterministic trees and their sign reflections suffice, even against procedures that interleave arbitrarily many sources. A sequential design attains the bound using eleven integer sums and a source counter, without a separate calibration sample.",
+    "keywords": [
+      "adaptive sampling",
+      "two-point mixtures",
+      "Bernoulli mixtures",
+      "local minimax risk",
+      "optimal stopping",
+      "nuisance parameters",
+      "repeated measurements"
+    ],
+    "versions": [
+      {
+        "title": "When Is It Worth Asking Again? Adaptive Sampling near a Two-Point Mixture",
+        "doi": "10.5281/zenodo.25843581",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843581"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "adaptive-repeats-source.zip",
+        "url": "https://zenodo.org/records/25843581/files/adaptive-repeats-source.zip"
+      },
+      {
+        "name": "adaptive-repeats-checks.zip",
+        "url": "https://zenodo.org/records/25843581/files/adaptive-repeats-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25843608",
+    "topic": "kinetics",
+    "date": "2027-01-01",
+    "original": "How Much Available Energy Does a Plasma Heat Flux Certify?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843608",
+    "family": "10.5281/zenodo.25843607",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843608",
+    "license": "cc-by-4.0",
+    "abstract": "A heat-flux measurement on a ball in velocity space gives a lower bound on Gardner available energy even if the tail is completely unobserved. In the bulk frame let q_R be the heat flux within speed R, M_{4,R} the fourth moment there and m the particle mass. We prove 𝒜 ≥ 3|q_R|²/(5m M_{4,R}) for arbitrary nonnegative distributions of finite kinetic energy. For the full-space inequality the optimal denominator constant lies between 7/6 and 5/3. A separate bound uses counts in antipodal cells without a model within each cell. In contrast, fixing a nonzero total heat flux, density and the entire pressure tensor permits arbitrarily little available energy. A dilute displaced population exhibits the sharp inverse-fourth-moment scale.",
+    "keywords": [
+      "Gardner available energy",
+      "heat flux",
+      "plasma kinetics",
+      "velocity distribution",
+      "fourth moment",
+      "pressure tensor",
+      "phase-space rearrangement"
+    ],
+    "versions": [
+      {
+        "title": "How Much Available Energy Does a Plasma Heat Flux Certify?",
+        "doi": "10.5281/zenodo.25843608",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843608"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "heat-flux-available-energy-checks.zip",
+        "url": "https://zenodo.org/records/25843608/files/heat-flux-available-energy-checks.zip"
+      },
+      {
+        "name": "heat-flux-available-energy-source.zip",
+        "url": "https://zenodo.org/records/25843608/files/heat-flux-available-energy-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1017/S0022377824000746"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25759402"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25843612",
+    "topic": "rare",
+    "date": "2027-01-01",
+    "original": "Distant Correlations and the Collective Spectrum of a Poisson Quantum Ferromagnet",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843612",
+    "family": "10.5281/zenodo.25843610",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843612",
+    "license": "cc-by-4.0",
+    "abstract": "Consider a transverse Ising ferromagnet on unit Poisson points with coupling A|x−y|^(−α), α > d. At fixed positive temperature and sufficiently large transverse field, the amplitude of the spatial correlation tail is a circular autocorrelation of the uniform imaginary-time response. Positivity of its Fourier coefficients recovers the entire folded collective spectrum from this amplitude. The opposite spatial extreme determines the high-frequency end of the same measure. With q = d/α, the spectral mass beyond W is asymptotic to 4Γ²|S^(d−1)|(2A)^q W^(−2−q)/[α(2+q)]. We obtain the coefficient by localizing weighted spectral moments of sums of pair probes. The argument retains their cross terms. We also give a finite-time stability estimate for predicting real-time correlations.",
+    "keywords": [
+      "Poisson point processes",
+      "transverse-field Ising model",
+      "quantum ferromagnetism",
+      "long-range interactions",
+      "imaginary-time correlations",
+      "spectral tails",
+      "collective spectrum"
+    ],
+    "versions": [
+      {
+        "title": "Distant Correlations and the Collective Spectrum of a Poisson Quantum Ferromagnet",
+        "doi": "10.5281/zenodo.25843612",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843612"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "quantum-distant-spectrum-source.zip",
+        "url": "https://zenodo.org/records/25843612/files/quantum-distant-spectrum-source.zip"
+      },
+      {
+        "name": "quantum-distant-spectrum-checks.zip",
+        "url": "https://zenodo.org/records/25843612/files/quantum-distant-spectrum-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1214/21-ECP390"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25834629"
+      }
+    ],
+    "pages": 10,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25843615",
+    "topic": "probability",
+    "date": "2027-01-01",
+    "original": "Recovering a Resistance Space from One Discretely Observed Trajectory",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843615",
+    "family": "10.5281/zenodo.25843614",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843615",
+    "license": "cc-by-4.0",
+    "abstract": "A recurrent particle is observed through a continuous spatial map that can identify distinct states. We prove that a single infinite record at any one known sampling interval determines the complete marked resistance space, up to reciprocal rescaling of resistance and speed, when almost every state has a unique spatial label. Even the variance of independent isotropic Gaussian observation noise can be unknown. In a polynomial-growth class, a two-lag operator identity identifies it along with the environment. Visit counts recover a reversible operator, its logarithm recovers a form, and differentiation of countably many form functions recovers point distances. Even with the environment given, the same record can leave an atomless conditional law for the first visit time of a marked point. We construct a family with identical static occupation and give a quantitative reconstruction of two-point resistance from noisy observations on recurrent trees.",
+    "keywords": [
+      "resistance forms",
+      "resistance metric",
+      "recurrent diffusion",
+      "discrete sampling",
+      "Gaussian measurement error",
+      "inverse problems",
+      "hitting times",
+      "FK–Ising model"
+    ],
+    "versions": [
+      {
+        "title": "Recovering a Resistance Space from One Discretely Observed Trajectory",
+        "doi": "10.5281/zenodo.25843615",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843615"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "trajectory-resistance-source.zip",
+        "url": "https://zenodo.org/records/25843615/files/trajectory-resistance-source.zip"
+      },
+      {
+        "name": "trajectory-resistance-checks.zip",
+        "url": "https://zenodo.org/records/25843615/files/trajectory-resistance-checks.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25791152"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25834676"
+      }
+    ],
+    "pages": 11,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25843617",
+    "topic": "ising",
+    "date": "2027-01-01",
+    "original": "Critical Correlations and Specific Heat in the Four-Dimensional Ising Model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25843617",
+    "family": "10.5281/zenodo.25843616",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25843617",
+    "license": "cc-by-4.0",
+    "abstract": "We study how thermal and spatial amplitudes are linked in the nearest-neighbour Ising model on ℤ⁴. A comparison with error O(log log(1/t)) transfers the critical energy variance at radius t^(−1/2) to the bulk energy susceptibility at inverse-temperature deficit t, and to corresponding differences of the energy and pressure. We give a conditional amplitude theorem with three explicit inputs: a contact flow, a signed endpoint estimate and a two-bond comparison. They imply a pointwise critical Green function, a specific heat growing as (log(1/t))^(1/3) and an amplitude relation in which the contact constant cancels. The same hypotheses determine the spin and energy fields throughout the susceptibility crossover. We prove the analytic and fluctuation implications, isolating the microscopic current comparisons that remain to be established.",
+    "keywords": [
+      "four-dimensional Ising model",
+      "critical phenomena",
+      "specific heat",
+      "logarithmic corrections",
+      "energy fluctuations",
+      "critical Green function",
+      "random currents",
+      "susceptibility"
+    ],
+    "versions": [
+      {
+        "title": "Critical Correlations and Specific Heat in the Four-Dimensional Ising Model",
+        "doi": "10.5281/zenodo.25843617",
+        "date": "2027-01-01",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25843617"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-critical-fields-checks.zip",
+        "url": "https://zenodo.org/records/25843617/files/ising-critical-fields-checks.zip"
+      },
+      {
+        "name": "ising-critical-fields-source.zip",
+        "url": "https://zenodo.org/records/25843617/files/ising-critical-fields-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25791247"
+      }
+    ],
+    "pages": 12,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25838484",
     "topic": "graphics",
     "date": "2026-12-31",
