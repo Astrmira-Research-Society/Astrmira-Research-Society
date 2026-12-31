@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{transform:translate(0px,0px)}50%{transform:translate(50px,0px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{transform:translate(0px,0px)}50%{transform:translate(-50px,0px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10,128 230,128" class="f" opacity="0.65" stroke-width="0.9"/><path d="M161,123 204,123 204,133 161,133Z" class="g" opacity="0.12" fill="currentColor" stroke="none"/><path d="M95,76 128,76" class="i" stroke-width="3"/><path d="M34,24 128,76 222,128" class="f" opacity="0.65"/><path d="M42,24 128,76 214,128" class="f" opacity="0.65"/><path d="M50,24 128,76 206,128" class="f" opacity="0.65"/><path d="M58,24 128,76 198,128" class="f" opacity="0.65"/><path d="M66,24 128,76 190,128" class="f" opacity="0.65"/><path d="M74,24 128,76 182,128" class="f" opacity="0.65"/><path d="M82,24 128,76 174,128" class="f" opacity="0.65"/><path d="M84,24 128,76 172,128" class="i" opacity="0.65"/><path d="M92,24 128,76 164,128" class="i" opacity="0.65"/><path d="M100,24 128,76 156,128" class="i" opacity="0.65"/><path d="M108,24 128,76 148,128" class="i" opacity="0.65"/><path d="M116,24 128,76 140,128" class="i" opacity="0.65"/><path d="M124,24 128,76 132,128" class="i" opacity="0.65"/><path d="M132,24 128,76 124,128" class="i" opacity="0.65"/><path d="M34,24 132,24" class="f"/><g class="m0" ><path d="M34,24 82,24" class="g" stroke-width="4"/></g><g class="m1" ><path d="M174,128 222,128" class="g" stroke-width="3"/></g><ellipse cx="128" cy="76" rx="6" ry="6" class="i" opacity="0.8"/><circle cx="128" cy="76" r="3" class="i" stroke="none" fill="currentColor"/>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s ease-in-out -0.75s infinite}
+@keyframes m2{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m2{animation:m2 6s ease-in-out -1.5s infinite}
+@keyframes m3{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m3{animation:m3 6s ease-in-out -2.25s infinite}
+@keyframes m4{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m4{animation:m4 6s ease-in-out -3s infinite}
+@keyframes m5{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m5{animation:m5 6s ease-in-out -3.75s infinite}
+@keyframes m6{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m6{animation:m6 6s ease-in-out -4.5s infinite}
+@keyframes m7{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m7{animation:m7 6s ease-in-out -5.25s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M135,74h0M93.17,85.48h0M118.43,53.08h0M144.69,93.84h0M57.49,68.94h0M131.88,56.29h0M107.31,86.55h0M96.94,58.91h0M160.83,81.21h0M61.01,83.53h0M123.48,47.74h0M123.85,105.49h0M81.09,67.48h0M162.67,70.36h0M81.39,91.17h0M112.44,49.21h0M137.62,92.7h0M75.83,75.34h0M149.61,64.84h0M112.26,90.98h0M102.2,57.87h0M144.33,77.35h0M82.8,90.54h0M125.75,41.81h0M143.99,85.29h0M95.95,68.82h0M141.88,65.21h0M99.83,97.05h0" class="f" opacity="0.8" stroke-width="3.4"/><path d="M19.76,81.21 66.24,19.79" class="f" opacity="0.7" stroke-width="0.9"/><g class="m0" opacity="0"><path d="M19.76,81.21 66.24,19.79" class="g" stroke-width="1.8"/></g><path d="M36.21,35.63 140.79,17.37" class="f" opacity="0.7" stroke-width="0.9"/><g class="m1" opacity="0"><path d="M36.21,35.63 140.79,17.37" class="g" stroke-width="1.8"/></g><path d="M101.19,17.7 195.81,34.3" class="f" opacity="0.7" stroke-width="0.9"/><g class="m2" opacity="0"><path d="M101.19,17.7 195.81,34.3" class="g" stroke-width="1.8"/></g><path d="M167.1,15.49 216.9,93.51" class="f" opacity="0.7" stroke-width="0.9"/><g class="m3" opacity="1"><path d="M167.1,15.49 216.9,93.51" class="g" stroke-width="1.8"/></g><path d="M215.58,66.12 172.42,125.88" class="f" opacity="0.7" stroke-width="0.9"/><g class="m4" opacity="0"><path d="M215.58,66.12 172.42,125.88" class="g" stroke-width="1.8"/></g><path d="M204.76,109.05 85.24,133.95" class="f" opacity="0.7" stroke-width="0.9"/><g class="m5" opacity="0"><path d="M204.76,109.05 85.24,133.95" class="g" stroke-width="1.8"/></g><path d="M128.47,135.93 30.53,101.07" class="f" opacity="0.7" stroke-width="0.9"/><g class="m6" opacity="0"><path d="M128.47,135.93 30.53,101.07" class="g" stroke-width="1.8"/></g><path d="M56.93,120.87 22.07,56.13" class="f" opacity="0.7" stroke-width="0.9"/><g class="m7" opacity="0"><path d="M56.93,120.87 22.07,56.13" class="g" stroke-width="1.8"/></g><path d="M29,69 57,32 120,21 177,31 207,78 181,114 109,129 50,108Z" class="i" stroke-width="1.6"/><path d="M29,69h0M57,32h0M120,21h0M177,31h0M207,78h0M181,114h0M109,129h0M50,108h0" class="i" stroke-width="5.4"/>
+</g>
+</svg>

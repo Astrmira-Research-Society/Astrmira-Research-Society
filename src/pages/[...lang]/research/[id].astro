@@ -97,6 +97,7 @@ const book=volumeOf(p), l=library[lang];
           {p.versions.length?p.versions.map(v=><a dir="ltr" href={v.url}><time>{v.date}</time> v{v.version} · {v.doi}{v.title!==p.original&&<small>{v.title}</small>}</a>):<a dir="ltr" href={p.sourceUrl}>{p.source} · {p.date}</a>}
           {p.also.map(v=><a href={'https://doi.org/'+v}>Preprints.org · {v}</a>)}
           {p.license==='cc-by-4.0'&&<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>}
+          {p.rightsNote && <p lang="en" dir="ltr">{p.rightsNote}</p>}
         </details>
         {p.resources.length>0&&<details class="files" id="materials" open={!!book}><summary>{u.resources}</summary>{p.resources.map(f=><a dir="ltr" href={f.url}>{f.name}</a>)}</details>}
         {p.relations.length>0&&<details class="files"><summary>{u.related}</summary>{p.relations.map(r=><a dir="ltr" href={r.id.startsWith('10.')?'https://doi.org/'+r.id:r.id}>{r.kind} · {r.id}</a>)}</details>}

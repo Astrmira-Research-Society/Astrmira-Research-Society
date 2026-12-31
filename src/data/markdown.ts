@@ -69,6 +69,7 @@ function overview(p: Paper, lang: Language) {
     p.versions.length ? '## ' + labels.versions : undefined,
     p.versions.map((v) => '- ' + link(v.date + ' · v' + v.version + ' · ' + v.title, v.url)).join('\n'),
     p.resources.map((r) => '- ' + link(r.name, r.url)).join('\n'),
+    p.rightsNote,
     m.references && link(labels.references, m.references),
   );
 }

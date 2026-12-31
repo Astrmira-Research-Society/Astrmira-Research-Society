@@ -1,0 +1,37 @@
+[
+  {
+    "id": "augmentation",
+    "title": "Two prescribed concepts cost one dimension",
+    "statement": "On finite domains the worst VC dimension increase to include r prescribed concepts is exactly ⌈r/2⌉. An extremal class can remain extremal, and a maximum class can remain maximum.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "dual",
+    "title": "Two dual bounds are attained together",
+    "statement": "For every d the construction gives a maximum class of VC dimension d with dual VC dimension and dual Radon number both equal to 2d + 1, answering the two dual questions of Chase and coauthors.",
+    "source": "Corollary 2",
+    "page": 2
+  },
+  {
+    "id": "mistakes",
+    "title": "An entire error family fits in s + 1 extra dimensions",
+    "statement": "An enlargement can include every sequence making at most s errors against fixed rules that each depend only on the preceding bit. The first bit is free.",
+    "source": "Theorem 7",
+    "page": 8
+  },
+  {
+    "id": "decoder",
+    "title": "The old decoder need not change its answers",
+    "statement": "For a maximum class on n coordinates with a size-d unlabeled decoder, the extension uses at most min{n, d + ⌈r/2⌉} coordinates and preserves the output on every old message.",
+    "source": "Corollary 9",
+    "page": 9
+  },
+  {
+    "id": "infinite",
+    "title": "Finite projections miss a compression gap",
+    "statement": "Two countable closed locally d-maximum classes have the same finite projection types and both need d coordinates for finite samples. Allowing infinite samples leaves one at d and raises the other to d + 1.",
+    "source": "Theorem 10 and Appendix A",
+    "page": 10
+  }
+]

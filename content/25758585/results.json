@@ -1,0 +1,30 @@
+[
+  {
+    "id": "orders",
+    "title": "Two sharp vertex bounds for irreducible surface triangulations",
+    "statement": "If every edge belongs to a shortest noncontractible cycle of length k ≥ 3, the maximum vertex count is k² − k + 1 on the projective plane and k² + (k − 2)² on the torus. These bounds match the known constructions.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "unique",
+    "title": "Only one torus triangulation attains the bound",
+    "statement": "The extremal torus triangulation is unique up to simplicial isomorphism. The proof handles k ≥ 5, complementing the earlier classifications for lengths three and four.",
+    "source": "Theorem 1, torus",
+    "page": 1
+  },
+  {
+    "id": "disk",
+    "title": "A disk estimate controls both surface problems",
+    "statement": "For a triangulated disk with n boundary edges whose interior edges all lie on shortest boundary-to-boundary paths, the number of faces is at most n(n − 2)/2 and the number of vertices at most ⌊n²/4⌋ + 1. Both bounds are sharp for even n.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "directions",
+    "title": "Shortest-cycle directions constrain the torus",
+    "statement": "A cyclic area estimate bounds the face count via the dual stable unit ball. Two independent shortest directions force a square grid in the absence of a third. With three directions a local integer inequality resolves the remaining lengths five and six.",
+    "source": "§§4–6",
+    "page": 7
+  }
+]

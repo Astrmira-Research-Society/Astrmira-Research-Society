@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sample",
+    "title": "Total variation and Hellinger loss need different sample sizes",
+    "statement": "For arbitrary mixing over lines in fixed real dimension d ≥ 2 at small thickness s and accuracy ε, expected TV error ε costs order s^(1−d)/ε² observations. Expected squared Hellinger error ε² costs an extra factor log^(d−1)(e/ε).",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "components",
+    "title": "A statistical gap without a component-count gap",
+    "statement": "The two accuracy criteria have the same order of Gaussian representation size. The sample-size contrast extends to complex and quaternionic lines with the corresponding real codimension, and to the octonionic Hopf family in dimension sixteen.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "radii",
+    "title": "Direction alone loses a logarithmic factor",
+    "statement": "For thin planar line mixtures the radius has the same marginal law under every mixing distribution. Discarding it nevertheless multiplies the minimax expected TV risk by order log^(3/4)(e + ns), since long vectors identify directions more precisely.",
+    "source": "Theorem 3",
+    "page": 4
+  },
+  {
+    "id": "incidence",
+    "title": "A geometric test for logarithmic overhead",
+    "statement": "For compact definable families of r-planes with union dimension greater than r, the fixed small accuracy sample cost has an extra log(1/s) exactly when the points incident to infinitely many planes have full dimension in the union.",
+    "source": "Theorem 6",
+    "page": 7
+  },
+  {
+    "id": "full-vectors",
+    "title": "A full-vector bound for two observation designs",
+    "statement": "The expected TV upper bound of order N/ε² in the paper’s geometric scale N holds both for independent mixture draws and for one observation per fixed site, without a constraint linking thickness to accuracy. It is sharp for lines.",
+    "source": "Appendix J, Theorem 16",
+    "page": 63
+  },
+  {
+    "id": "transfer",
+    "title": "A positive transfer from longer to shorter observations",
+    "statement": "One symmetric Markov kernel transfers the angular law at a larger radius to that at a smaller radius simultaneously for all mixing distributions. This allows directional information to be pooled across lengths.",
+    "source": "Lemma 2",
+    "page": 3
+  }
+]

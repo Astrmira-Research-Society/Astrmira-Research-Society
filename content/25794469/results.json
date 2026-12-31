@@ -1,0 +1,44 @@
+[
+  {
+    "id": "forest",
+    "title": "Proper prediction can cost nearly an inverse accuracy factor",
+    "statement": "One countable VC-one path class under a uniform feature law gives a proper-to-unrestricted label ratio of ε^(−1+o(1)) for a suitable vanishing error cap at confidence 0.9. A proper path must reach a leaf.",
+    "source": "Abstract and §1",
+    "page": 1
+  },
+  {
+    "id": "pool",
+    "title": "The same pool size can hide very different label costs",
+    "statement": "At cap β = ε^(3/4), unrestricted prediction costs order ε^(−1/2) labels and proper prediction costs order 1/(ε√log(1/ε)). Both require order ε^(−5/4) unlabeled records. Deterministic labels suffice for the lower bounds.",
+    "source": "Abstract, fixed feature law",
+    "page": 1
+  },
+  {
+    "id": "minimax",
+    "title": "The proper minimax rate across noise caps",
+    "statement": "For VC dimension d ≥ 2 and fixed confidence, put b = min(1, β + ε). The worst-case label cost is of order d log(e/b) divided by ε log(1 + ε/b²). The theorem also quantifies the dependence on the failure probability.",
+    "source": "Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "star",
+    "title": "A small star number removes the logarithmic penalty",
+    "statement": "For ε ≤ β² and star number at most s, the logarithm in the fixed-confidence quadratic rate becomes log(e min{s/d, 1/β}). A single proper learner achieves the optimal label and pool orders.",
+    "source": "Theorem 1, star number",
+    "page": 3
+  },
+  {
+    "id": "adaptive",
+    "title": "A fixed class separates the adaptive budgets",
+    "statement": "At ε = β³ a single countable VC-two class requires order at least β^(−4) log(1/β) proper labels at confidence 0.9 for all sufficiently small β.",
+    "source": "Corollary 2",
+    "page": 4
+  },
+  {
+    "id": "unrestricted",
+    "title": "An improved additive term for unrestricted output",
+    "statement": "The unrestricted guarantee retains the leading term while reducing the additive dependence on VC dimension d and star number s from ds to s up to logarithmic factors. The paper shows why the unrestricted bounds cannot hold uniformly for proper learners.",
+    "source": "Theorem 3",
+    "page": 5
+  }
+]

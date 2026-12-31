@@ -171,6 +171,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             <div class="reading-access">
               <a href="paper.pdf">PDF <Icon name="diagonal"/></a>
               <a href="paper.md">Markdown</a>
+              {!book && p.resources.filter(f=>f.name.toLowerCase().endsWith('.pdf')).map(f=><a href={f.url} title={f.name}>Supplementary PDF <Icon name="diagonal"/></a>)}
               <a href={paperPath(p)+'citation.bib'} download>BibTeX</a>
               {book?.expanded && <a href={editionPath(p,other)}>{expanded?'Main edition':'Expanded edition'}</a>}
               <a href={p.sourceUrl}>{p.doi}</a>
@@ -204,6 +205,7 @@ const alternatives=papers.filter(x=>x.pages>0&&x!==p);
             {p.family!==p.doi && <> · <a href={'https://doi.org/'+p.family}>All versions</a></>}
             {' · '}<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
             {' · '}{p.html ? 'Web edition with adapted layout and illustrations.' : 'Text extracted from the original PDF.'}
+            {p.rightsNote && <p>{p.rightsNote}</p>}
           </div>
         </article>
         <div id="facsimile" hidden></div>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "lower",
+    "title": "Logarithmic height forces optimal-order fragmentation",
+    "statement": "There are n disjoint rational unit segments with a common transversal that can be stored whole. For every fixed C > 0, any binary space partition of height at most C log n needs Ω_C(n log n) pieces even with arbitrary cutting lines.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "tradeoff",
+    "title": "One family realizes a full height–size tradeoff",
+    "statement": "For h ≥ 2⌈log₂ n⌉ + 1 the minimum size on that family is of order n + n log n/log(2 + h/log n). The lower bound extends to every feasible height cap.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "charging",
+    "title": "An ordered list of tips controls cuts in arbitrary directions",
+    "statement": "When a cut creates a boundary in the tangency order, it limits nearby fragment lengths throughout the remaining recursion. This charges even highly uneven divisions to actual segment splits.",
+    "source": "Proposition 7",
+    "page": 6
+  },
+  {
+    "id": "construction",
+    "title": "A tunable construction matches the tradeoff",
+    "statement": "For each integer b ≥ 2, grouping the ordered tips into nearly equal blocks gives height at most 2(b − 1)⌈log_b n⌉ + 1 with at most n(1 + ⌈log_b n⌉) pieces.",
+    "source": "Proposition 9",
+    "page": 8
+  }
+]

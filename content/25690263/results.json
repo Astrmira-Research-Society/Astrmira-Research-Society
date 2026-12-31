@@ -1,0 +1,30 @@
+[
+  {
+    "id": "selection",
+    "title": "Unit scores already give NP-complete selection",
+    "statement": "In a three-dimensional Delaunay triangulation it is NP-complete to decide whether enough allowed tetrahedra can be selected with manifold boundary, even when the allowed set is face-connected and lies strictly inside the hull.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "growth",
+    "title": "Requiring a sphere throughout growth preserves hardness",
+    "statement": "The reduction also gives NP-completeness with spherical boundary and both sides face-connected, including the version requiring those properties after each addition from a specified seed.",
+    "source": "Theorem 1, sphere and growth variants",
+    "page": 2
+  },
+  {
+    "id": "identity",
+    "title": "Three optimum scores equal the same graph invariant plus a baseline",
+    "statement": "For an induced triangular-grid graph the manifold, sphere and seeded growth optima equal the slab cell count plus the number of designated lower sites plus the independence number. A vertex-link bound and a matching growth order give equality.",
+    "source": "Equation (1) and §§3–4",
+    "page": 2
+  },
+  {
+    "id": "position",
+    "title": "The reduction accommodates two geometric restrictions",
+    "statement": "The construction uses congruent tetrahedra with strictly empty circumspheres on six parallel planes. A rational perturbation preserves hardness in general position when congruence is dropped.",
+    "source": "Corollary 8",
+    "page": 9
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "critical",
+    "title": "The two leading terms at the critical tail scale",
+    "statement": "For standard Gaussian location mixtures with mixing tail bounded by exp(−r²/2), the largest forward KL divergence at squared Hellinger distance at most h is (2/√π)h√log(1/h) + (1−2/π)h log log(1/h) + O(h). The remainder is uniform in dimension.",
+    "source": "Abstract, comparison at K = 1",
+    "page": 1
+  },
+  {
+    "id": "symmetric",
+    "title": "Symmetrizing KL keeps both leading terms",
+    "statement": "The worst sum of the two directed divergences has the same two critical terms as the one-way supremum. The comparison also tracks the transition for tail scales on either side of one.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "background",
+    "title": "What supplies the second term",
+    "statement": "A rare component against a standard Gaussian background attains the leading term. Reducing background mass near that component also produces the second term in the critical expansion.",
+    "source": "Abstract, lower constructions",
+    "page": 1
+  },
+  {
+    "id": "expected",
+    "title": "A random estimate obeys the same sharp expansion",
+    "statement": "The first two terms persist under an expected squared Hellinger constraint when the estimate belongs to the specified mixture class almost surely.",
+    "source": "Corollary 6",
+    "page": 10
+  },
+  {
+    "id": "estimators",
+    "title": "Optimal Hellinger risk need not give optimal KL risk",
+    "statement": "On a fixed one-dimensional two-component family, one estimator achieves both minimax rates of order 1/n. Another is asymptotically minimax for squared Hellinger loss while losing a diverging factor in KL at criticality.",
+    "source": "Theorem 7",
+    "page": 11
+  }
+]

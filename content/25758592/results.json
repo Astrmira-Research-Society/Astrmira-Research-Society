@@ -1,0 +1,30 @@
+[
+  {
+    "id": "polygon",
+    "title": "Binary answers suffice for quadratic approximation",
+    "statement": "For an unknown finite set in the unit square, q closed-halfplane emptiness queries suffice to construct an outer polygon with both Hausdorff error and excess area O(q⁻²) in O(log log q) adaptive rounds.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "rounds",
+    "title": "Randomized algorithms cannot avoid the round cost",
+    "statement": "For either loss, achieving quadratic error requires Ω(log log q) rounds even when query count, round count and error are measured in worst-case expectation.",
+    "source": "Theorem 2",
+    "page": 1
+  },
+  {
+    "id": "batch",
+    "title": "A single batch is sharply worse even for four sites",
+    "statement": "The optimal nonadaptive error is of order q^(−1/2) for either loss. Four-point instances already give the lower bound.",
+    "source": "Theorem 2, one batch",
+    "page": 1
+  },
+  {
+    "id": "margin",
+    "title": "An uncertain boundary adds a linear error floor",
+    "statement": "With adversarial answers in a geometric margin η, the optimal error is of order q⁻² + η for both criteria. The deterministic outer approximation retains the adaptive round bound.",
+    "source": "Theorem 3",
+    "page": 2
+  }
+]

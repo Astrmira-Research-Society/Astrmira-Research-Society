@@ -24,6 +24,7 @@ export type Paper = Omit<PaperRecord, 'authors' | 'form' | 'topic'> & {
   figure: string;
   type?: string;
   venue?: string;
+  rightsNote?: string;
 };
 
 export function institutions(author: Author): string[] {

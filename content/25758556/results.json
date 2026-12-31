@@ -1,0 +1,37 @@
+[
+  {
+    "id": "peak",
+    "title": "The sharp local Morse count peaks at two-thirds codimension",
+    "statement": "Set c₀ = 1 and cⱼ = 2ʲ binom(n,j) − cⱼ₋₁. The largest minimum number of unmatched faces in a local cubical costar is c at index ⌊2n/3⌋. Dimension four gives 17, exceeding the proposed 15.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "unique",
+    "title": "The worst costar is unique from dimension two onward",
+    "statement": "For n ≥ 2 the only maximizer consists of exactly the faces of codimension at most ⌊2n/3⌋. The maximum grows as 3^(n+1)/(4√(πn)).",
+    "source": "Theorem 1, equality",
+    "page": 1
+  },
+  {
+    "id": "weighted",
+    "title": "Arbitrary nonnegative prices select rank truncations",
+    "statement": "For codimension prices aⱼ the maximum weighted optimum is the largest aⱼcⱼ. If some price is positive, precisely the truncations at maximizing indices attain it.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "stability",
+    "title": "Near equality forces the rank profile close to extremal",
+    "statement": "A weighted sum of rank deviations is bounded by the deficit from the unweighted maximum, with equality exactly for truncations. The resulting individual rank bounds have best possible denominators.",
+    "source": "Corollary 9",
+    "page": 6
+  },
+  {
+    "id": "betti",
+    "title": "Reduced Betti vectors fill a simplex after convexification",
+    "statement": "For subcomplexes of the boundary of the n-dimensional cross-polytope, the convex hull is the nonnegative simplex given by the sum of zⱼ/cⱼ at most one. Coordinate j records degree j − 1.",
+    "source": "Corollary 10",
+    "page": 7
+  }
+]

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-99.98}100%{stroke-dashoffset:0}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24,75h0" class="i" stroke-width="5"/><path d="M85,42h0M85,108h0" class="i" stroke-width="5"/><path d="M24,75 85,42" class="i" opacity="0.82" stroke-width="1.2"/><path d="M24,75 85,108" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,25.5h0M146,58.5h0M146,91.5h0M146,124.5h0" class="i" stroke-width="5"/><path d="M85,42 146,25.5" class="i" opacity="0.82" stroke-width="1.2"/><path d="M85,42 146,58.5" class="i" opacity="0.82" stroke-width="1.2"/><path d="M85,108 146,91.5" class="i" opacity="0.82" stroke-width="1.2"/><path d="M85,108 146,124.5" class="i" opacity="0.82" stroke-width="1.2"/><path d="M207,17.25h0M207,33.75h0M207,50.25h0M207,66.75h0M207,83.25h0M207,99.75h0M207,116.25h0M207,132.75h0" class="i" stroke-width="5"/><path d="M146,25.5 207,17.25" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,25.5 207,33.75" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,58.5 207,50.25" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,58.5 207,66.75" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,91.5 207,83.25" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,91.5 207,99.75" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,124.5 207,116.25" class="i" opacity="0.82" stroke-width="1.2"/><path d="M146,124.5 207,132.75" class="i" opacity="0.82" stroke-width="1.2"/><ellipse cx="85" cy="108" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="85" cy="108" r="3" class="g" stroke="none" fill="currentColor"/><path d="M24,75 85,108 146,91.5 207,83.25" class="g" stroke-width="1.9"/><g class="m0" stroke-dasharray=".02 101"><path d="M24,75 85,108 146,91.5 207,83.25" class="g" stroke-width="7.6" pathLength="100"/></g><ellipse cx="207" cy="83.25" rx="6" ry="6" class="g"/>
+</g>
+</svg>

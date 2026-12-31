@@ -1,0 +1,30 @@
+[
+  {
+    "id": "growth",
+    "title": "All strict nets have the simple-phase growth constant",
+    "statement": "The number of strict free shapes of a 1 × 1 × N box is Θ(λ^N) for λ approximately 9.49562269, counting up to translation, rotation and reflection. Valid cut sets on a labeled box have the same order.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "joint",
+    "title": "All six branch depths admit a joint tail bound",
+    "statement": "The joint estimates apply both to labeled cuts and to the existence of a realization of a uniform free shape. They include the convention of counting a degree-four branch twice.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "interior",
+    "title": "Deep interior branches are exponentially unlikely",
+    "statement": "For a uniform free shape, the chance of a realization with a branch at least L from both ends is O(r^L), with r approximately 0.693766135. Two such branches in the same realization cost O(r^(2L)).",
+    "source": "Theorem 2, consequences",
+    "page": 2
+  },
+  {
+    "id": "slabs",
+    "title": "Paired slabs track the cost of branching",
+    "statement": "Pairing sections equally far from opposite ends allows the count to track how many paths the intervening branches force across a slab. The resulting penalties control the sum over possible branch positions.",
+    "source": "§§4–5",
+    "page": 8
+  }
+]

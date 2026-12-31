@@ -1,0 +1,30 @@
+[
+  {
+    "id": "budget",
+    "title": "How oracle calls trade off against regret",
+    "statement": "For a hidden class of Littlestone dimension at most d ≥ 1, the proper minimax regret over T rounds is of order max{T^(d/(d+1)), T/(Q+1)^(1/d)} for fixed d. The learner starts with one hypothesis and can query relabelings of past inputs.",
+    "source": "Theorem 2",
+    "page": 3
+  },
+  {
+    "id": "realizable",
+    "title": "The hard sequence needs neither noise nor adaptive labels",
+    "statement": "For each learner, a realizable sequence fixed before its random draws in a finite VC-one class yields the lower bound. The matching upper bound permits arbitrary labels and respects the call budget on every run.",
+    "source": "Theorem 2, lower bound",
+    "page": 3
+  },
+  {
+    "id": "deadlines",
+    "title": "The cost of meeting every deadline",
+    "statement": "Feasibility of a nondecreasing regret target under a cumulative query budget requires both a horizon-wise floor and a sum of recurring costs. The necessity argument for recurring costs permits reactions to the announced prediction distribution.",
+    "source": "Theorem 3",
+    "page": 4
+  },
+  {
+    "id": "reuse",
+    "title": "Reusing hypotheses improves the uniform rate",
+    "statement": "At rank two with order log² T calls by time T, optimal average regret is of order 1/log T at a known deadline. Across deadlines the uniform rate is 1/√log T in general and log log T/log T under a VC-one promise.",
+    "source": "Corollary 4",
+    "page": 5
+  }
+]

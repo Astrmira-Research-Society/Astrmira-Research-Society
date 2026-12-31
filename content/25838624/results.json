@@ -1,0 +1,44 @@
+[
+  {
+    "id": "interval",
+    "title": "A fixed key reduces the light search to a power interval",
+    "statement": "For direct diffuse illumination the exposure and shadow constraints restrict fill power to an interval, possibly empty. The headline constraint applies across the full region behind the text.",
+    "source": "§3, Proposition 3.1",
+    "page": 3
+  },
+  {
+    "id": "simultaneous",
+    "title": "One confidence event covers successive refinements",
+    "statement": "Geometric bounds and shared ray samples enclose responses across continuous families of keys. The simultaneous bounds allow the search to decide which regions to refine using earlier results.",
+    "source": "§§4–5 and Supplement S3",
+    "page": 5
+  },
+  {
+    "id": "stop",
+    "title": "A stopping rule distinguishes exclusion from uncertainty",
+    "statement": "A sufficient interval certifies a light. Empty necessary intervals covering the legal domain exclude the rig. The bounds can also bracket the least fill. Reaching a search limit alone does not prove infeasibility.",
+    "source": "Theorem 5.1",
+    "page": 6
+  },
+  {
+    "id": "width",
+    "title": "Varying width recovers more layouts than translation alone",
+    "statement": "With white diffuse products and no fill, 275 of 512 layouts worked on the 121-key grid. Continuous translation raised that count to 285 and variable width to 364.",
+    "source": "§6, Table 1",
+    "page": 6
+  },
+  {
+    "id": "refinement",
+    "title": "Seven of nine open cases had solutions",
+    "statement": "For 384 scanned-color layouts with adjustable fill and variable width, refinement resolved the nine initially open cases by certifying seven lights and excluding two layouts.",
+    "source": "§6, open outcomes",
+    "page": 7
+  },
+  {
+    "id": "transfer",
+    "title": "A preview can improve transfer to glossy materials",
+    "statement": "Of 128 diffuse solutions, 110 met both absolute exposure targets in the glossy studio. Choosing among certified alternatives by preview raised this to 119. The diffuse certificates themselves do not guarantee glossy performance.",
+    "source": "§7, Table 2",
+    "page": 8
+  }
+]

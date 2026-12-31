@@ -1,0 +1,44 @@
+[
+  {
+    "id": "generic",
+    "title": "Almost every layout needs 4d + 1 observers",
+    "statement": "For ordinary visual angles and for squared sines in dimension d ≥ 2, the sharp almost-everywhere count for distinguishing all nondegenerate segments is 4d + 1. The everywhere full-rank squared-sine differential needs 4d.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "ambiguity",
+    "title": "The lower bound survives perturbations",
+    "statement": "Eight planar observers can fail on an open set of layouts even for disjoint competing segments with strictly acute visual angles. The construction uses transversality near endpoints.",
+    "source": "Proposition 3",
+    "page": 3
+  },
+  {
+    "id": "special",
+    "title": "Special planar designs have narrower unresolved ranges",
+    "statement": "Every six-observer layout fails for ordinary angles, and every seven-observer layout fails for squared sines. The minimum over specially chosen planar layouts is therefore between seven and nine for angles and between eight and nine for squared sines.",
+    "source": "§4, results 7–8",
+    "page": 8
+  },
+  {
+    "id": "integer",
+    "title": "Integer designs and a finite-grid guarantee",
+    "statement": "The paper gives deterministic integer observer coordinates and bounds the failure probability for layouts drawn from a finite grid, complementing the almost-everywhere result.",
+    "source": "§5, results 14–15",
+    "page": 13
+  },
+  {
+    "id": "corruptions",
+    "title": "Each arbitrary corruption costs two observers",
+    "statement": "For almost every layout with b arbitrary corruptions and e erasures, exact recovery requires and suffices with 4d + 1 + 2b + e observers for either measurement.",
+    "source": "Theorem 16",
+    "page": 14
+  },
+  {
+    "id": "stability",
+    "title": "Compact admissible scenes permit stable inversion",
+    "statement": "For a generic layout the inverse is Lipschitz on compact admissible sets. A family of parallel segments bounds how badly the constant can deteriorate as the layout approaches ambiguity.",
+    "source": "§6, results 17–18",
+    "page": 15
+  }
+]

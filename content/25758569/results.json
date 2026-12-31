@@ -1,0 +1,30 @@
+[
+  {
+    "id": "scheme",
+    "title": "Single-exponential approximation on the line",
+    "statement": "For finite nonempty rational point sets on the line, the algorithm returns a correspondence giving a (1 + ε)-approximation to Gromov–Hausdorff distance in 2^O(1/ε) times a polynomial in the input bit length.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "marginals",
+    "title": "The same running time covers two other support constraints",
+    "statement": "The construction also treats bijective additive distortion and infinity-Gromov–Wasserstein distance with prescribed rational marginals.",
+    "source": "Theorem 1, support constraints",
+    "page": 1
+  },
+  {
+    "id": "coverage",
+    "title": "Compatible edges are grouped before a witness is chosen",
+    "statement": "Each feasible support lies inside a candidate bipartite graph. Any two edges within one graph satisfy the relaxed distortion threshold. Sum and difference coordinates encode the graphs by two monotone endpoint sequences.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "density",
+    "title": "The optimal family size depends jointly on density and precision",
+    "statement": "For local occupancy p and precision parameter h the exponent grows first as h, then as p log(1 + h/p), saturating at order p log(1 + p). This bounds simultaneous coverage, not the cost of finding one witness. Local sparsity also permits an exact algorithm.",
+    "source": "Theorem 3",
+    "page": 2
+  }
+]

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{transform:translate(0px,0px)}50%{transform:translate(17.5px,74.65px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m0{animation:m0 5s linear 0s infinite}
+@keyframes m1{0%{transform:translate(0px,0px)}50%{transform:translate(17px,87.79px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m1{animation:m1 5s linear 0s infinite}
+@keyframes m2{0%{transform:translate(0px,0px)}50%{transform:translate(16.5px,71.18px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m2{animation:m2 5s linear 0s infinite}
+@keyframes m3{0%{transform:translate(0px,0px)}50%{transform:translate(-15.5px,87.63px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m3{animation:m3 5s linear 0s infinite}
+@keyframes m4{0%{transform:translate(0px,0px)}50%{transform:translate(-5.5px,87.17px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m4{animation:m4 5s linear 0s infinite}
+@keyframes m5{0%{transform:translate(0px,0px)}50%{transform:translate(-16.5px,75.94px)}100%{transform:translate(0px,0px)}}
+:is(#preview,#play):target~.plate .m5{animation:m5 5s linear 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15,37h0M25.5,40.35h0M36,30.69h0M46.5,45.55h0M57,27.21h0M67.5,46.91h0M78,28.12h0M88.5,43.82h0M99,33.02h0M109.5,37.67h0M120,39.71h0M130.5,31.22h0M141,45.18h0M151.5,27.37h0M162,46.98h0M172.5,27.83h0M183,44.3h0M193.5,32.42h0M204,38.34h0M214.5,39.06h0M225,31.78h0" class="i" stroke-width="5.2"/><path d="M12,37 228,37" class="f" opacity="0.65" stroke-width="0.9"/><path d="M32,115 208,115" class="f" opacity="0.65" stroke-width="0.9"/><path d="M25.5,40.35 43,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m0" ><circle cx="25.5" cy="40.35" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M57,27.21 74,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m1" ><circle cx="57" cy="27.21" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M88.5,43.82 105,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m2" ><circle cx="88.5" cy="43.82" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M151.5,27.37 136,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m3" ><circle cx="151.5" cy="27.37" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M172.5,27.83 167,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m4" ><circle cx="172.5" cy="27.83" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M214.5,39.06 198,115" class="i" opacity="0.8" stroke-width="1.1"/><g class="m5" ><circle cx="214.5" cy="39.06" r="3" class="g" stroke="none" fill="currentColor"/></g><path d="M43,115 74,115" class="g" stroke-width="2"/><path d="M105,115 136,115" class="g" stroke-width="2"/><path d="M167,115 198,115" class="g" stroke-width="2"/><path d="M43,115h0M74,115h0M105,115h0M136,115h0M167,115h0M198,115h0" class="g" stroke-width="6.2"/>
+</g>
+</svg>

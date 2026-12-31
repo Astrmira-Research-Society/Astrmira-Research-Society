@@ -1,0 +1,44 @@
+[
+  {
+    "id": "worst-case",
+    "title": "Parametric learning permits a sharp inverse-accuracy message",
+    "statement": "For real densities learnable from O(ε⁻²) observations, worst-case compression to L¹ error ε costs Θ(1/ε) retained observations and auxiliary bits combined. One compact class of smooth densities forces this even with the target known and any polynomial pool.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "order",
+    "title": "Source order suffices without auxiliary bits",
+    "statement": "A proper decoder needs O(1/ε) records in their original order from an O(ε⁻²) pool. Comparisons within chosen pairs carry a list index, while replacement observations encode the local correction.",
+    "source": "Theorem 1, upper bound",
+    "page": 2
+  },
+  {
+    "id": "nested",
+    "title": "Equal sample complexity allows very different compression",
+    "statement": "Two nested smooth classes have the same Θ(ε⁻² log(1/δ)) learning rate. With a common sufficiently large order-1/ε pool, reordering and zero bits, one needs one record and the other needs order 1/ε.",
+    "source": "Corollary 2",
+    "page": 3
+  },
+  {
+    "id": "linear",
+    "title": "A linear learning curve leads to logarithmic messages",
+    "statement": "For separable atomless real laws with sample complexity at most L/a at accuracy a, one proper decoder uses O_L(log(e/ε)) records, no bits and a pool of O_L(1/ε) samples.",
+    "source": "Theorem 11",
+    "page": 22
+  },
+  {
+    "id": "agnostic",
+    "title": "Agnostic learning can coexist with failure of robust compression",
+    "statement": "A countable class on a countable domain admits proper agnostic TV learning with leading constant one and O(ε⁻² log(e/δ)) draws. No finite message and pool budgets give exact-target robust compression at any fixed positive radius.",
+    "source": "Proposition 19",
+    "page": 38
+  },
+  {
+    "id": "mixtures",
+    "title": "A condition for robust compression of mixtures",
+    "statement": "When the base class has exact-target robust compression at positive radius, the allowed mixtures do too exactly when the base class is totally bounded or the paper’s weight parameter b(W) is positive. Total boundedness suffices on its own.",
+    "source": "Theorem 20",
+    "page": 39
+  }
+]

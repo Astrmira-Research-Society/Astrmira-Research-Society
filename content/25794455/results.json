@@ -1,0 +1,51 @@
+[
+  {
+    "id": "linear",
+    "title": "Logarithmic mistakes cost linearly many consistency queries",
+    "statement": "With T announced inputs and fixed VC dimension v ≥ 1, the optimal worst-case query order for Oᵥ(log T) expected mistakes on realizable labels is T. The upper bound uses O(v 4^v T) calls even when labels depend on the learner’s random tape.",
+    "source": "Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "dimension",
+    "title": "Uniform dimension-optimal mistakes require more queries",
+    "statement": "No budget f(v) T^o(v) with finite f gives a uniform O(v log T) mistake bound. The obstruction persists when the oracle returns a full lexicographically first linear maximizer.",
+    "source": "Theorem 2",
+    "page": 4
+  },
+  {
+    "id": "equal",
+    "title": "The obstruction persists at equal fixed dimensions",
+    "statement": "A second family fixes equal VC and Littlestone dimensions before the horizon grows and rules out a uniform mistake bound linear in Littlestone dimension under the stated query restriction.",
+    "source": "Theorem 3",
+    "page": 4
+  },
+  {
+    "id": "sampling",
+    "title": "Sampling a shattered set across time blocks",
+    "statement": "Weights halve across successive blocks of future inputs. Sampling with these weights avoids evaluating the full potential while one potential controls mistakes across all blocks.",
+    "source": "§2 and Appendix on sampling",
+    "page": 5
+  },
+  {
+    "id": "finite",
+    "title": "A finite weighted-query budget has exponential base three",
+    "statement": "With a fixed realizable target and lexicographic tie breaking, the optimal mistake bound using an expected weighted-query budget depending only on rank d has d-th root tending to three.",
+    "source": "Theorem 6",
+    "page": 10
+  },
+  {
+    "id": "unknown",
+    "title": "Adapting to an unknown number of errors",
+    "statement": "Halving the planned interval after inconsistency and doubling it after success adapts to label errors while preserving a linear-in-T weak-query cap on every execution for fixed VC dimension.",
+    "source": "Corollary 7",
+    "page": 11
+  },
+  {
+    "id": "regret",
+    "title": "The exact threshold for sublinear regret",
+    "statement": "For fixed positive VC cap and arbitrary labels, uniform sublinear expected regret is possible exactly when the positive part of T − Q is o(T), where Q is the hard consistency-query budget.",
+    "source": "Theorem 8",
+    "page": 12
+  }
+]

@@ -127,6 +127,31 @@ export const topics = {
     title: 'Quantum information, recovery and entanglement',
     introduction: 'What can an observer recover from part of a quantum system? In a random tensor network, two erasures of equal weight can leave different opportunities for decoding. For an ensemble of spins, a single spectral band can certify a minimum amount of entanglement.',
   },
+  graphics: {
+    field: 'cs',
+    title: 'Geometry and light in computer graphics',
+    introduction: 'A mesh edit can force changes far from the edited triangles. In a lighting rig, one shadow can rule out a whole family of lights. What can we certify about a scene before recomputing it?',
+  },
+  queries: {
+    field: 'cs',
+    title: 'Learning with queries and restricted predictions',
+    introduction: 'A learner may ask for a label, a statistic or a model that fits the observations. How many questions does it save to predict freely, and what changes when the prediction must belong to a given class?',
+  },
+  distributions: {
+    field: 'maths',
+    title: 'Distribution learning and Gaussian mixtures',
+    introduction: 'Which observations are worth keeping to describe a distribution? A radius can carry information that a direction loses. Even two close Gaussian mixtures can assign very different probabilities to rare events.',
+  },
+  polyhedra: {
+    field: 'maths',
+    title: 'Triangulations, complexes and unfoldings',
+    introduction: 'Which cuts flatten a box without overlap? Can one triangulation be turned into another by local flips? These questions connect the combinatorics of cells to the geometry of the space they fill.',
+  },
+  reconstruction: {
+    field: 'maths',
+    title: 'Geometric reconstruction, rigidity and algorithms',
+    introduction: 'Angles, rays and radii give partial views of a shape. When do they determine it, how stable is the reconstruction, and what does it cost to compare, register or partition geometric data?',
+  },
   other: {
     field: 'other',
     title: 'Further research',

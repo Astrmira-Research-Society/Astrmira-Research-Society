@@ -1,5 +1,2084 @@
 [
   {
+    "id": "25838484",
+    "topic": "graphics",
+    "date": "2026-12-31",
+    "original": "What Must Change After a Mesh Edit? Certified Repair of Shape Correspondences",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Chengcheng Li",
+        "family": "Li",
+        "given": "Chengcheng",
+        "orcid": "0009-0008-3195-8373",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25838484",
+    "family": "10.5281/zenodo.25838483",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25838484",
+    "license": "cc-by-4.0",
+    "abstract": "Suppose a modeling agent can preserve each entry of a shape correspondence after a mesh edit, possibly with a different repair for each entry. Can one repair preserve them all? We study fine target addresses accessed through patches selected by a coarse match. With matching tolerance and locks fixed, two passes over a compiled graph give the least area that must be rewritten to keep each address. We also certify groups that cannot be kept together. Of 300 edits on remeshed FAUST shapes, 299 admit a one-ring repair. Writes are necessary on 95, yet on 33 of those every entry can stay individually. Expanding the patches to two rings makes 600 of 642 compulsory writes individually avoidable. Choosing one repair per edit saves at most 543. Minimizing written area saves 542. We give an exact algorithm for sharing exceptions to the index and realize Set Cover with one angle-improving flip on meshes of pathwidth four. On bounded-degree meshes with one protected address, the last flip in a sequence can force many distant writes even though each can be avoided separately.",
+    "keywords": [
+      "shape correspondence",
+      "mesh editing",
+      "attribute transfer",
+      "discrete optimization",
+      "certificates"
+    ],
+    "versions": [
+      {
+        "title": "What Must Change After a Mesh Edit? Certified Repair of Shape Correspondences",
+        "doi": "10.5281/zenodo.25838484",
+        "date": "2026-12-31",
+        "version": "1",
+        "url": "https://zenodo.org/records/25838484"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "026-What-Must-Change-Authors-Supplement.pdf",
+        "url": "https://zenodo.org/records/25838484/files/026-What-Must-Change-Authors-Supplement.pdf"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1145/1073204.1073207"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s11263-011-0437-z"
+      },
+      {
+        "kind": "cites",
+        "id": "10.18653/v1/W16-5901"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1111/cgf.70208"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/285055.285059"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-1-4684-2001-2_9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.cviu.2008.07.002"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1002/mcda.70024"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10601-015-9183-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/ICCV51701.2025.00093"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-031-73668-1_26"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1111/cgf.14747"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3507905"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1561/2200000001"
+      }
+    ],
+    "pages": 9,
+    "html": false
+  },
+  {
+    "id": "25838624",
+    "topic": "graphics",
+    "date": "2026-12-31",
+    "original": "When Should We Stop Relighting? Certifying Area Light Placement and Fill Power",
+    "authors": [
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Tech."
+      },
+      {
+        "name": "Chengcheng Li",
+        "family": "Li",
+        "given": "Chengcheng",
+        "orcid": "0009-0008-3195-8373",
+        "affiliation": "Astrmira Tech."
+      }
+    ],
+    "doi": "10.5281/zenodo.25838624",
+    "family": "10.5281/zenodo.25838623",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25838624",
+    "license": "cc-by-4.0",
+    "abstract": "After a dozen failed previews, should a lighting agent keep searching or revise the layout? We vary the position and size of a square key light and the power of a fixed fill. The lights must meet exposure targets for a product and a detail, cast a shadow in a designated region and limit shadow loss at every point behind a headline. For each key, feasible fill powers form an interval. Geometry and shared ray samples bound these intervals across continuous families of keys under direct diffuse lighting. The bounds hold simultaneously with high probability. They can certify a light, exclude a rig or bound the least fill required. Inconclusive searches remain open. Of 512 layouts on white diffuse products, 275 worked on a grid of 121 keys, 285 with continuous translation and 364 with variable width, all without fill. With scanned color, variable width and adjustable fill, the first pass left nine of 384 layouts open. Refinement found seven solutions and excluded two layouts. Of the 128 diffuse solutions, 110 met both absolute exposure targets in a glossy studio. A preview among certified alternatives raised the count to 119 on the same products.",
+    "keywords": [
+      "inverse lighting",
+      "area lights",
+      "visibility",
+      "constrained editing",
+      "Monte Carlo integration"
+    ],
+    "versions": [
+      {
+        "title": "When Should We Stop Relighting? Certifying Area Light Placement and Fill Power",
+        "doi": "10.5281/zenodo.25838624",
+        "date": "2026-12-31",
+        "version": "1",
+        "url": "https://zenodo.org/records/25838624"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "When-Should-We-Stop-Relighting-Supplement.pdf",
+        "url": "https://zenodo.org/records/25838624/files/When-Should-We-Stop-Relighting-Supplement.pdf"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1080/2151237x.2005.10129198"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-642-02115-2_11"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/icra46639.2022.9811809"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/192161.192207"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/258734.258785"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10898-016-0452-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00371-016-1237-9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/cvpr52688.2022.00373"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-642-57963-9_13"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1214/20-aos1991"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-031-73024-5_18"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/166117.166136"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3662180"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2312/EGWR/EGSR05/165-172"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/1243980.1243983"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/566654.566617"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/147156.147160"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/cgi.1997.601272"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/166117.166135"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/2629573"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/1073204.1073318"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1093/jrsssb/qkad009"
+      }
+    ],
+    "pages": 9,
+    "html": false,
+    "rightsNote": "Image credits and licensing. Illustrations derived from Google Scanned Objects (© 2020 Google LLC, via Kubric) are licensed under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The credited Poly Haven assets are CC0. The record’s CC BY 4.0 license applies to the authors’ original material, subject to the separate notices in the supplement."
+  },
+  {
+    "id": "25794498",
+    "topic": "distributions",
+    "date": "2026-12-30",
+    "original": "Learning Thin Gaussian Mixtures from Radii and Directions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794498",
+    "family": "10.5281/zenodo.25768536",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794498",
+    "license": "cc-by-4.0",
+    "abstract": "A centered Gaussian has variance one along an r-plane and variance s² in perpendicular directions. Mixing over these planes leaves the distribution of the radius unchanged. Large radii nevertheless give a sharper view of direction. For lines in two dimensions and small s, discarding radii increases the minimax expected total variation (TV) risk for estimating the observation density from n samples by a factor of order log^(3/4)(e + ns). A positive kernel transfers the angular law to smaller radii. For arbitrary mixing over lines in ℝᵈ with fixed d ≥ 2 and small s, ε, expected TV error ε requires order s^(1−d)/ε² observations. Expected squared Hellinger error ε² requires a factor of log^(d−1)(e/ε) more. The two losses require the same order of Gaussian components. The same distinction holds for complex and quaternionic lines with the corresponding real codimension. For compact definable families of r-planes whose union has dimension greater than r, the sample size at fixed small accuracy has an extra factor of log(1/s) exactly when the points on infinitely many planes have full dimension in the union. At finer accuracy a rank condition locates a transition between two rates. We study both iid observations and one observation per fixed site. For uniform mixing we also determine the cost of changing the spectrum in importance sampling.",
+    "keywords": [
+      "Gaussian mixtures",
+      "minimax estimation",
+      "total variation",
+      "Hellinger distance",
+      "positive approximation"
+    ],
+    "versions": [
+      {
+        "title": "Learning Thin Gaussian Mixtures from Radii and Directions",
+        "doi": "10.5281/zenodo.25794498",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794498"
+      },
+      {
+        "title": "Learning Thin Gaussian Mixtures from Radii and Directions",
+        "doi": "10.5281/zenodo.25768537",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25768537"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-025-00805-7"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0021-9045(03)00069-8"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.anihpb.2005.04.004"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25585733"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2307/3315986"
+      },
+      {
+        "kind": "cites",
+        "id": "10.6084/m9.figshare.35439667.v1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.6084/m9.figshare.35069191.v1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1080/01621459.1967.10482935"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1215/S0012-7094-38-00423-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00041-013-9315-0"
+      }
+    ],
+    "pages": 70,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794469",
+    "topic": "queries",
+    "date": "2026-12-30",
+    "original": "The Price of Properness in Agnostic Active Learning",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794469",
+    "family": "10.5281/zenodo.25768292",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794469",
+    "license": "cc-by-4.0",
+    "abstract": "How many extra labels does an active learner need to return a member of its comparison class? We construct one countable VC-one class of paths in a forest under a uniform feature law. A proper learner must follow a path to a leaf. An unrestricted learner can stop early. For excess error ε and a suitable vanishing cap β on the best in-class error, the ratio of proper to unrestricted label budgets reaches ε^(−1+o(1)) at confidence 0.9. At the larger cap β = ε^(3/4), unrestricted output costs order ε^(−1/2) labels and proper output costs order 1/(ε√(log(1/ε))). Both require order ε^(−5/4) unlabeled records. Deterministic labels suffice for these lower bounds. For VC dimension d ≥ 2, we determine the worst-case proper label complexity for all sufficiently small ε, failure probabilities 0 < δ ≤ 1/8 and caps 0 ≤ β ≤ 1. At fixed confidence, with b₀ = min(1, β + ε), it has order d log(e/b₀) / [ε log(1 + ε/b₀²)]. For ε ≤ β², restricting the star number to s replaces the factor log(e/β) in the quadratic rate by log(e min{s/d, 1/β}). A proper learner attains both the label and pool optima. We answer two questions of Hanneke (NeurIPS 2025). Neither of his two unrestricted bounds holds for all proper learning problems. With unrestricted output we reduce the additive term from ds to s up to logarithms and preserve the leading term.",
+    "keywords": [
+      "active learning",
+      "proper learning",
+      "label complexity",
+      "star number",
+      "VC dimension"
+    ],
+    "versions": [
+      {
+        "title": "The Price of Properness in Agnostic Active Learning",
+        "doi": "10.5281/zenodo.25794469",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794469"
+      },
+      {
+        "title": "The Price of Properness in Agnostic Active Learning",
+        "doi": "10.5281/zenodo.25768293",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25768293"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.83249/ztkx-3k67"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25609664"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ICALP.2026.44"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0020-0190(91)90157-D"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S1631-073X(02)02292-6"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-1-4757-2545-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02187876"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02187833"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25747311"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25517053"
+      }
+    ],
+    "pages": 54,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794455",
+    "topic": "queries",
+    "date": "2026-12-30",
+    "original": "Linear Queries for Transductive Online Learning and the Cost of Dimension-Optimal Mistakes",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794455",
+    "family": "10.5281/zenodo.25714014",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794455",
+    "license": "cc-by-4.0",
+    "abstract": "A transductive online learner knows all T inputs in advance. The hypothesis class is hidden. A consistency query returns one bit telling whether a labeling of any subset of the inputs extends to a hypothesis. For every fixed VC dimension v ≥ 1, making O_v(log T) expected mistakes on realizable data costs Θ_v(T) such queries in the worst case. Our learner uses O(v 4^v T) queries and makes O(2^v log(eT)) expected mistakes even when the labels depend on its random tape. Can the coefficient of log T grow only linearly in v if the query budget has a fixed polynomial degree in T? Answering a question of Attias, Hanneke and Ramaswami, we show that a uniform O(v log T) mistake bound is impossible with f(v) T^{o(v)} queries for any finite-valued f. The lower bound holds even if a query returns the lexicographically first maximizer of a linear objective. A second family, with VC and Littlestone dimensions equal and fixed before T grows, rules out a uniform mistake bound linear in the Littlestone dimension. To obtain the upper bound, we sample a shattered set with weights that halve at each successive block of future inputs. This reduces the sampling cost while controlling one potential across all blocks.",
+    "keywords": [
+      "transductive online learning",
+      "consistency oracle",
+      "VC dimension",
+      "Littlestone dimension",
+      "query complexity"
+    ],
+    "versions": [
+      {
+        "title": "Linear Queries for Transductive Online Learning and the Cost of Dimension-Optimal Mistakes",
+        "doi": "10.5281/zenodo.25794455",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794455"
+      },
+      {
+        "title": "Linear Queries for Transductive Online Learning and the Cost of Dimension-Optimal Mistakes",
+        "doi": "10.5281/zenodo.25714015",
+        "date": "2026-12-28",
+        "version": "1",
+        "url": "https://zenodo.org/records/25714015"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/0097-3165(72)90019-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25241502"
+      }
+    ],
+    "pages": 40,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794448",
+    "topic": "queries",
+    "date": "2026-12-30",
+    "original": "The Query Cost of Proper Online Learning with a Hidden Class",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794448",
+    "family": "10.5281/zenodo.25713859",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794448",
+    "license": "cc-by-4.0",
+    "abstract": "How many calls to empirical risk minimization does a proper online learner need when the hypothesis class is hidden? The learner starts with one hypothesis. It may query any relabeling of past inputs and evaluate returned hypotheses on revealed inputs only. Each round it commits to a distribution on class members. The environment sees that distribution before choosing the next example. For classes of Littlestone dimension at most d ≥ 1, the minimax expected regret over T rounds with Q calls is Θ_d(max{T^(d/(d+1)), T/(Q+1)^(1/d)}). The upper bound allows arbitrary labels and respects the budget on every run. For each learner, a realizable sequence fixed before its random draws gives the lower bound in a finite class of VC dimension one. For a learner that must meet targets at every horizon, we characterize the feasible nondecreasing targets under a prescribed cumulative budget. The lower bound on recurring costs allows feedback to depend on the announced distribution. Take Littlestone dimension two and Θ(log² T) calls by time T. At a single announced deadline the optimal average regret has order 1/log T, even with the promise of VC dimension one. Across all deadlines the optimal uniform rate is 1/√(log T) in general and log log T / log T at VC dimension one, where the learner can reuse hypotheses across intervals.",
+    "keywords": [
+      "proper online learning",
+      "Littlestone dimension",
+      "empirical risk minimization",
+      "query complexity",
+      "regret"
+    ],
+    "versions": [
+      {
+        "title": "The Query Cost of Proper Online Learning with a Hidden Class",
+        "doi": "10.5281/zenodo.25794448",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794448"
+      },
+      {
+        "title": "The Query Cost of Proper Online Learning with a Hidden Class",
+        "doi": "10.5281/zenodo.25713860",
+        "date": "2026-12-28",
+        "version": "1",
+        "url": "https://zenodo.org/records/25713860"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25241502"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25699484"
+      }
+    ],
+    "pages": 48,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794412",
+    "topic": "distributions",
+    "date": "2026-12-30",
+    "original": "Sharp KL Bounds at the Critical Scale for Gaussian Location Mixtures",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794412",
+    "family": "10.5281/zenodo.25699820",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794412",
+    "license": "cc-by-4.0",
+    "abstract": "How much excess log loss can a small Hellinger error conceal in a Gaussian location mixture? Take two mixtures p, q with standard Gaussian noise. Under either mixing law, the random location U satisfies Pr(‖U‖ > r) ≤ exp(−r²/(2K²)) for every r ≥ 0. Jia, Polyanskiy and Wu (COLT 2023) proved a linear comparison for K < 1 and showed that it fails for K > 1. At K = 1, the supremum of KL(p‖q) subject to H²(p, q) = ∫(√p − √q)² ≤ h is (2/√π) h√(log(1/h)) + (1 − 2/π) h log log(1/h) + O(h). The remainder is uniform in dimension. The same two terms govern the sum of the two KL divergences. They also govern worst-case expected loss under E H²(p, q) ≤ h when the random estimate q belongs to the class almost surely. A rare component against a standard Gaussian background gives the first term. A background with less mass near that component gives the second. We track the transition on both sides of K = 1 using Gaussian isoperimetry, posterior means and a likelihood-ratio level chosen from the Hellinger mass. On a fixed one-dimensional family of two-component mixtures, one estimator attains both minimax rates of order 1/n. Another is asymptotically minimax for squared Hellinger loss yet loses a diverging factor in KL.",
+    "keywords": [
+      "Gaussian mixtures",
+      "Hellinger distance",
+      "Kullback–Leibler divergence",
+      "Gaussian isoperimetry",
+      "density estimation"
+    ],
+    "versions": [
+      {
+        "title": "Sharp KL Bounds at the Critical Scale for Gaussian Location Mixtures",
+        "doi": "10.5281/zenodo.25794412",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794412"
+      },
+      {
+        "title": "Sharp KL Bounds at the Critical Scale for Gaussian Location Mixtures",
+        "doi": "10.5281/zenodo.25699821",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25699821"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/j.anihpb.2005.04.004"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01425510"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1214/aoms/1177729689"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01086099"
+      }
+    ],
+    "pages": 26,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794401",
+    "topic": "queries",
+    "date": "2026-12-30",
+    "original": "Sharp Augmentation and Dual Dimensions of Extremal Classes",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794401",
+    "family": "10.5281/zenodo.25699767",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794401",
+    "license": "cc-by-4.0",
+    "abstract": "How much must the VC dimension of an extremal class increase to accommodate two prescribed concepts? One extra dimension always suffices, even if the class is maximum and the enlarged class must remain maximum. More generally, the worst-case increase for r concepts is exactly ⌈r/2⌉ over finite domains. List the coordinates where the two concepts disagree before those where they agree. Each new word copies a prefix from the old class, takes one free bit and follows a prescribed continuation. Counting where a prefix first becomes impossible determines the shattered sets. Iterating this construction gives, for every d, a maximum class of VC dimension d whose dual VC dimension and dual Radon number both equal 2d + 1. This answers Open Questions 2 and 3 of Chase et al. (COLT 2024). The construction also accommodates all sequences with at most s prediction errors at a cost of at most s + 1 dimensions. The first bit is free, and a fixed rule at each later position predicts from the preceding bit alone. We use the nested maximum classes to show that two classes with the same finite projection types can require different unlabeled compression sizes when infinite samples are allowed.",
+    "keywords": [
+      "VC dimension",
+      "maximum classes",
+      "shattering-extremal classes",
+      "dual Radon number",
+      "sample compression"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Augmentation and Dual Dimensions of Extremal Classes",
+        "doi": "10.5281/zenodo.25794401",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794401"
+      },
+      {
+        "title": "Sharp Augmentation and Dual Dimensions of Extremal Classes",
+        "doi": "10.5281/zenodo.25699768",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25699768"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/j.jcss.2022.01.003"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1023/A:1022660318680"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-319-46379-7_3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-319-21852-6_21"
+      }
+    ],
+    "pages": 15,
+    "html": false
+  },
+  {
+    "id": "25794362",
+    "topic": "distributions",
+    "date": "2026-12-30",
+    "original": "Sharp Bounds for Compressing Learnable Distributions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794362",
+    "family": "10.5281/zenodo.25643989",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794362",
+    "license": "cc-by-4.0",
+    "abstract": "How many observations must we keep to describe a density that we can learn from O(ε⁻²) observations? For densities on the real line and L¹ error ε, the sharp worst-case message length is Θ(1/ε), counting retained observations and auxiliary bits. One class of smooth densities, compact in L¹, forces this length even when the encoder knows the target and can search any polynomial-size sample pool. This refutes Conjectures 7.2 and 7.3 of Ashtiani et al. (2020). For every class with this learning guarantee, a proper decoder needs only O(1/ε) records in their original order, no auxiliary bits and a pool of O(ε⁻²) draws. The two bounds have a common scale. In the hard examples at accuracy ε, only a fraction of order ε of the draws fall in intervals where the target densities differ. In the upper bound, coupling a coarse estimate to the target leaves a similarly small fraction of observations to replace. By averaging over replacement positions we obtain a list whose entries have short indices. The encoder sends the replacement values and selects pairs of observations whose comparisons encode the index of a good estimate. The learning rate alone can say much less about an individual class. Two nested classes of smooth densities both require Θ(ε⁻² log(1/δ)) draws for 0 < δ ≤ 1/2. With the same pool of ⌈C/ε⌉ draws for a sufficiently large constant C, reordering allowed and no auxiliary bits, one requires a single record and the other Θ(1/ε).",
+    "keywords": [
+      "distribution learning",
+      "sample compression",
+      "density estimation",
+      "coupling"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Bounds for Compressing Learnable Distributions",
+        "doi": "10.5281/zenodo.25794362",
+        "date": "2026-12-30",
+        "version": "4",
+        "url": "https://zenodo.org/records/25794362"
+      },
+      {
+        "title": "Sharp Bounds for Compressing Learnable Distributions",
+        "doi": "10.5281/zenodo.25691631",
+        "date": "2026-12-27",
+        "version": "3",
+        "url": "https://zenodo.org/records/25691631"
+      },
+      {
+        "title": "Sharp Bounds for Compressing Learnable Distributions",
+        "doi": "10.5281/zenodo.25654093",
+        "date": "2026-12-26",
+        "version": "2",
+        "url": "https://zenodo.org/records/25654093"
+      },
+      {
+        "title": "Sharp Bounds for Compressing Learnable Distributions",
+        "doi": "10.5281/zenodo.25643990",
+        "date": "2026-12-26",
+        "version": "1",
+        "url": "https://zenodo.org/records/25643990"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1111/rssb.12336"
+      }
+    ],
+    "pages": 40,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25794183",
+    "topic": "queries",
+    "date": "2026-12-30",
+    "original": "How Weight Order Affects Selective Prediction from Statistical Queries",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25794183",
+    "family": "10.5281/zenodo.25768374",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25794183",
+    "license": "cc-by-4.0",
+    "abstract": "How much of the order of a weighted data set must we know to predict selectively from statistical queries? A predictor must keep abstentions rare under a uniform source on the line and wrong answers rare under the target. The target has N weighted points at unknown locations. We give the learner the weights, each within a factor 1 + ρ of 1/N for fixed 0 < ρ ≤ 1/10, and the counts of all consecutive strings of weights of length at most H in spatial order. During training it can query target averages of bounded functions of the unlabeled input. At tolerance 1/N, the worst-case query count is of order N/log N + N/H. Strings of length Θ(log N) suffice to match the cost of knowing the entire order. For H ≤ log N, we exhibit two families with identical counts related by a fixed permutation of ranks. A learner told which family it faces needs Θ(N/log N) queries for one and Θ(N/log N + N/H) for the other, even at tolerance 1/N³. We determine how the threshold depends on precision and give sharp bounds for unknown weights of bounded variation. The lower bound compares adaptive reply histories one string at a time. The upper bounds need only locate bins on which to abstain.",
+    "keywords": [
+      "statistical queries",
+      "selective prediction",
+      "distribution shift",
+      "adaptive measurements",
+      "quantization"
+    ],
+    "versions": [
+      {
+        "title": "How Weight Order Affects Selective Prediction from Statistical Queries",
+        "doi": "10.5281/zenodo.25794183",
+        "date": "2026-12-30",
+        "version": "2",
+        "url": "https://zenodo.org/records/25794183"
+      },
+      {
+        "title": "How Many Unknown Weights Can a Statistical Query Hide?",
+        "doi": "10.5281/zenodo.25768375",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25768375"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25265340"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.ITCS.2026.91"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0021-9045(86)90043-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1201/9781003505068-11"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/TIT.2009.2013003"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25644140"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.jcta.2013.08.008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1080/01621459.1963.10500830"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/TIT.2021.3084864"
+      }
+    ],
+    "pages": 75,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25784196",
+    "topic": "reconstruction",
+    "date": "2026-12-30",
+    "original": "Optimizing and Counting Plane Rigid Graphs with Few Interior Points",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25784196",
+    "family": "10.5281/zenodo.25784195",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25784196",
+    "license": "cc-by-4.0",
+    "abstract": "We give a deterministic algorithm for a minimum-weight plane Laman graph on n prescribed sites with k points strictly inside the convex hull. It uses 2^O(k) n³ arithmetic operations and price comparisons, answering a question of Higashikawa, Namura and Shiota in the exact comparison model. We permit collinearities, forbidden edges and signed prices. Every triangulation has k surplus edges. Representing its stresses by interior heights reduces the choice of auxiliary rigidity coordinates to hitting a degree-k polynomial on at most 3k labels. A dynamic program then passes velocity constraints across at most k+2 boundary sites. A canonical completion lets us count different graphs and their minimizers in the same operation bound, also for generic rigidity, redundant rigidity and generic global rigidity. Given the hull order in general position, we obtain 2^O(k) n operations for global rigidity with an exact price-query bound. At the prescribed coordinates we can minimize the price of an infinitesimally rigid design surviving specified failures. Paired exterior products give the power sums of its stiffness determinant over the feasible family and a deterministic (1+ε)-approximation to the best geometric mean stiffness. For rational coordinates and prices the algorithms admit fixed-parameter bit bounds. For Euclidean lengths the cost of our exact stopping test additionally depends on the gap to the next distinct length.",
+    "keywords": [
+      "plane Laman graphs",
+      "structural stiffness",
+      "geometric rigidity",
+      "fixed-parameter algorithms",
+      "computational geometry",
+      "graph counting"
+    ],
+    "versions": [
+      {
+        "title": "Optimizing and Counting Plane Rigid Graphs with Few Interior Points",
+        "doi": "10.5281/zenodo.25784196",
+        "date": "2026-12-30",
+        "version": "1",
+        "url": "https://zenodo.org/records/25784196"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1023/A:1021231927255"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-981-95-7127-7_2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.SoCG.2024.54"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.STACS.2026.49"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25707715"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0925-7721(96)00003-X"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/359842.359846"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/21M1432417"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/0221008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.jctb.2004.11.002"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00373-021-02327-4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/24M1639671"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0022-0000(86)90030-9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF01534980"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.IPEC.2022.22"
+      }
+    ],
+    "pages": 35,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25758569",
+    "topic": "reconstruction",
+    "date": "2026-12-29",
+    "original": "Single-Exponential Approximation Schemes for Gromov–Hausdorff Distance on the Line",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758569",
+    "family": "10.5281/zenodo.25758568",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758569",
+    "license": "cc-by-4.0",
+    "abstract": "We give a (1 + ε)-approximation algorithm for the Gromov–Hausdorff distance between two finite rational point sets on the line. It returns a correspondence in time 2^{O(1/ε)} poly(L), where L is the input bit length. The same bound holds for bijective additive distortion and for the ∞-Gromov–Wasserstein distance with prescribed rational marginals. Our algorithm represents a candidate pair by its sum and difference coordinates. At a fixed threshold, we construct a family of bipartite graphs that contains every feasible support as a subgraph. All edges in any one graph are mutually compatible up to the approximation factor. Two monotone sequences of interval endpoints suffice to describe each graph. We determine the optimal exponent for the size of this family as a joint function of the requested precision and the maximum number of points in a short interval. The same construction gives an exact algorithm on locally sparse inputs.",
+    "keywords": [
+      "Gromov–Hausdorff distance",
+      "additive distortion",
+      "correspondence",
+      "approximation scheme"
+    ],
+    "versions": [
+      {
+        "title": "Single-Exponential Approximation Schemes for Gromov–Hausdorff Distance on the Line",
+        "doi": "10.5281/zenodo.25758569",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758569"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1145/321694.321699"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/11538462_10"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.comgeo.2023.102034"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10208-011-9093-5"
+      }
+    ],
+    "pages": 8,
+    "html": false
+  },
+  {
+    "id": "25758586",
+    "topic": "reconstruction",
+    "date": "2026-12-29",
+    "original": "Local Rigidity and Erasure Thresholds for Circumsphere Radii",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758586",
+    "family": "10.5281/zenodo.25758584",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758586",
+    "license": "cc-by-4.0",
+    "abstract": "We determine when the circumradii of all labeled d-simplices in a generic configuration of n points in ℝᵈ determine the configuration locally up to isometry. For d ≥ 2 and n ≥ d + 1 the threshold is n = d + 3. This proves the full-dimensional count conjecture of Beers, Harrington, Leygonie, Lim and Theran. At the threshold the number of measurements exceeds the shape dimension by three. We prove that any three measurements may be deleted and that deleting any four leaves a one-dimensional local family modulo isometries. We also determine the local minimum number of differing radii for every rigid size in the plane and for all sufficiently large sizes in each fixed dimension. In the latter range the extremal motion moves one point along a circle. The proof combines a Fourier calculation of the Jacobian at roots of unity with a rank criterion for the measurements through one point.",
+    "keywords": [
+      "circumsphere frameworks",
+      "generic local rigidity",
+      "measurement redundancy",
+      "point configurations"
+    ],
+    "versions": [
+      {
+        "title": "Local Rigidity and Erasure Thresholds for Circumsphere Radii",
+        "doi": "10.5281/zenodo.25758586",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758586"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1090/S0002-9947-1978-0511410-9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1112/jlms.70633"
+      }
+    ],
+    "pages": 12,
+    "html": false
+  },
+  {
+    "id": "25758585",
+    "topic": "polyhedra",
+    "date": "2026-12-29",
+    "original": "Sharp Bounds for Irreducible Triangulations of the Projective Plane and the Torus",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758585",
+    "family": "10.5281/zenodo.25758583",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758585",
+    "license": "cc-by-4.0",
+    "abstract": "How large can a triangulation be if every edge lies on a shortest noncontractible cycle of length k? We prove that the maximum number of vertices is k² − k + 1 on the projective plane and k² + (k − 2)² on the torus. These upper bounds match Melzer's constructions. We also prove uniqueness on the torus for k ≥ 5, completing the previously classified cases k = 3, 4. The two proofs share a local estimate for the cyclic area swept out by distances to the boundary of a triangulated disk. On the torus this estimate bounds the face count by the area of the dual stable unit ball. Two independent directions of shortest cycles then give a square grid unless a third direction intervenes. In the latter case an integer calculation on a single triangle settles the two remaining lengths, 5 and 6.",
+    "keywords": [
+      "edgewidth",
+      "irreducible triangulations",
+      "graph distance",
+      "stable norm",
+      "systoles"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Bounds for Irreducible Triangulations of the Projective Plane and the Torus",
+        "doi": "10.5281/zenodo.25758585",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758585"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.SoCG.2026.38"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0012-365X(93)E0059-D"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.disc.2013.02.010"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1134/S0081543811040079"
+      }
+    ],
+    "pages": 14,
+    "html": false
+  },
+  {
+    "id": "25758592",
+    "topic": "reconstruction",
+    "date": "2026-12-29",
+    "original": "Optimal Error and Round Complexity for Convex Hulls from Binary Halfplane Queries",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758592",
+    "family": "10.5281/zenodo.25758591",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758592",
+    "license": "cc-by-4.0",
+    "abstract": "An unknown finite point set in the unit square can be queried by asking whether a closed halfplane contains a point. We construct an outer polygon using q such bits with both Hausdorff error and excess area O(q⁻²). The queries take O(log log q) adaptive rounds. We prove that this number of rounds is necessary even when the error, budget and round count are all measured in worst-case expectation. A single batch has optimal rate Θ(q⁻¹ᐟ²), already on four-point inputs. The upper bound uses the chord error on a parent interval to bracket an entire block of descendant support measurements. Three parallel comparison steps resolve each block. For the lower bound, nested perturbations of an interpolated support function hide the relevant thresholds at successive scales. With adversarial answers within geometric margin η, the optimal error becomes Θ(q⁻² + η).",
+    "keywords": [
+      "convex approximation",
+      "halfplane emptiness",
+      "adaptive rounds",
+      "one-bit measurements"
+    ],
+    "versions": [
+      {
+        "title": "Optimal Error and Round Complexity for Convex Hulls from Binary Halfplane Queries",
+        "doi": "10.5281/zenodo.25758592",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758592"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/PL00009313"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02238642"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.SoCG.2026.89"
+      }
+    ],
+    "pages": 10,
+    "html": false
+  },
+  {
+    "id": "25758571",
+    "topic": "reconstruction",
+    "date": "2026-12-29",
+    "original": "Superpolynomial Complexity of Cross-Covariance Hulls and Fixed-Axis Registration",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758571",
+    "family": "10.5281/zenodo.25758570",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758571",
+    "license": "cc-by-4.0",
+    "abstract": "Take the convex hull of the cross-covariance matrices of all bijections between two n-point sets. We construct planar sets for which even the diagonal projection has n^{Ω(log n)} vertices exposed by diag(1, λ) with 1 ≤ λ ≤ 2. This proves the fixed-dimensional growth conjecture of Bhattacharjee, Campbell and Shome. In three dimensions a related construction requires n^{Ω(log n)} distinct optimal assignments as one cloud rotates about a fixed axis. In both cases we obtain unique optima on open intervals with full-dimensional sets and O(log³ n)-bit integer coordinates. The reduction realizes parametric shortest paths in a directed grid using a constant number of rational planar points per edge. We show that the complete geometric assignment preserves all pieces of the path cost, including in the presence of ties.",
+    "keywords": [
+      "point-set registration",
+      "parametric assignment",
+      "shortest paths",
+      "convex polytopes"
+    ],
+    "versions": [
+      {
+        "title": "Superpolynomial Complexity of Cross-Covariance Hulls and Fixed-Axis Registration",
+        "doi": "10.5281/zenodo.25758571",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758571"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1109/FOCS.2019.00057"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.CCC.2021.9"
+      }
+    ],
+    "pages": 9,
+    "html": false
+  },
+  {
+    "id": "25758556",
+    "topic": "polyhedra",
+    "date": "2026-12-29",
+    "original": "Sharp Morse Bounds for Local Costars in Cubical Complexes",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25758556",
+    "family": "10.5281/zenodo.25758555",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25758556",
+    "license": "cc-by-4.0",
+    "abstract": "When a voxel enters a cubical filtration, some of its faces may already be present. Among the faces that enter with the voxel, how many must remain unpaired in a discrete Morse matching? We determine the largest possible minimum in every dimension. Put c₀ = 1 and cⱼ = 2ʲ binom(n, j) − cⱼ₋₁. The answer is c_{⌊2n/3⌋}, asymptotic to 3^(n+1)/(4√(πn)). In dimension four the answer is 17, exceeding the conjectured 15 of Cho and Wagner. For n ≥ 2 the unique worst costar contains exactly the faces of codimension at most ⌊2n/3⌋. Averaging acyclic matchings and then optimizing one step gives all weighted maximizers, a sharp stability inequality for the rank profile, and a deterministic selection procedure. The same calculation describes the convex hull of the reduced Betti vectors of subcomplexes of a cross-polytope boundary.",
+    "keywords": [
+      "cubical filtrations",
+      "discrete Morse matchings",
+      "extremal combinatorics",
+      "cross-polytopes"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Morse Bounds for Local Costars in Cubical Complexes",
+        "doi": "10.5281/zenodo.25758556",
+        "date": "2026-12-29",
+        "version": "1",
+        "url": "https://zenodo.org/records/25758556"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02392300"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1109/TPAMI.2011.95"
+      },
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.SoCG.2023.60"
+      }
+    ],
+    "pages": 8,
+    "html": false
+  },
+  {
+    "id": "25714556",
+    "topic": "reconstruction",
+    "date": "2026-12-28",
+    "original": "How Many Observers Distinguish a Segment by Its Visual Angle?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25714556",
+    "family": "10.5281/zenodo.25697119",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25714556",
+    "license": "cc-by-4.0",
+    "abstract": "Nine observers at almost every choice of planar locations distinguish every nondegenerate segment by its visual angles. Eight observers can fail on a nonempty open set, even when the two competing segments are disjoint and all angles are strictly acute. In ℝ^d, d ≥ 2, the sharp almost-everywhere count is 4d + 1, also for squared sines. The corresponding threshold for an everywhere full-rank squared-sine differential is 4d. We obtain the lower bounds by placing observers near the endpoints and proving transversality there. For ordinary angles every planar layout of six fails and almost every layout of seven fails. For squared sines we exclude every seven-point layout by extending a scalar function of a quadratic pencil to a parameter circle. A specially chosen planar layout therefore needs seven to nine observers for ordinary angles and eight or nine for squared sines. We give deterministic integer layouts, a finite-grid probability bound, and the sharp almost-everywhere redundancy for arbitrary corruptions and erasures. For a generic layout the inverse is Lipschitz on compact admissible sets. A pair of parallel segments gives a lower bound on how this constant deteriorates near ambiguous layouts.",
+    "keywords": [
+      "visual angle",
+      "geometric tomography",
+      "equioptics",
+      "semialgebraic separation",
+      "robust recovery"
+    ],
+    "versions": [
+      {
+        "title": "How Many Observers Distinguish a Segment by Its Visual Angle?",
+        "doi": "10.5281/zenodo.25714556",
+        "date": "2026-12-28",
+        "version": "2",
+        "url": "https://zenodo.org/records/25714556"
+      },
+      {
+        "title": "How Many Observers Distinguish a Segment by Its Visual Angle?",
+        "doi": "10.5281/zenodo.25697120",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25697120"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s10208-024-09641-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/0304-3975(83)90002-6"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-020-00217-9"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/322217.322225"
+      }
+    ],
+    "pages": 17,
+    "html": false
+  },
+  {
+    "id": "25714558",
+    "topic": "polyhedra",
+    "date": "2026-12-28",
+    "original": "The Thickness Spectrum of Tree Unfoldings of Convex Polyhedra",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25714558",
+    "family": "10.5281/zenodo.25697077",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25714558",
+    "license": "cc-by-4.0",
+    "abstract": "How many layers of a fixed convex polyhedron can cover one point after a tree cut? We show that the finite maxima are 1 and every integer at least 3. The values 3 and 7 require five vertices. Every other attainable value, including unbounded thickness, occurs on a tetrahedron. We count interior layers and allow a finite polygonal cut tree to cross faces. The proof realizes any finite family of compatible developing paths in a single unfolding. This identifies the maximum with a covering degree when the affine holonomy is discrete and gives unbounded multiplicity otherwise. The result also holds for a simple polygonal arc visiting the vertices in any prescribed order. At each finite value greater than one there are only finitely many shapes up to similarity. A permutation test lists them. Two triangular caps joined by a cylinder realize the large degrees. In one fixed-area family with four fixed cone angles, an exact arithmetic formula gives finite thickness at rational twists and infinite thickness at irrational twists. Thickness is lower semicontinuous under Hausdorff convergence. Every polyhedron has a stretch axis along which at most seven positive scale factors give finite thickness. For a given stack we give a computable perturbation tolerance.",
+    "keywords": [
+      "polyhedral metrics",
+      "unfolding",
+      "overlap",
+      "Euclidean holonomy",
+      "branched coverings"
+    ],
+    "versions": [
+      {
+        "title": "The Thickness Spectrum of Tree Unfoldings of Convex Polyhedra",
+        "doi": "10.5281/zenodo.25714558",
+        "date": "2026-12-28",
+        "version": "2",
+        "url": "https://zenodo.org/records/25714558"
+      },
+      {
+        "title": "The Thickness Spectrum of Tree Unfoldings of Convex Polyhedra",
+        "doi": "10.5281/zenodo.25697078",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25697078"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1111/cgf.15031"
+      }
+    ],
+    "pages": 16,
+    "html": false
+  },
+  {
+    "id": "25714559",
+    "topic": "graphics",
+    "date": "2026-12-28",
+    "original": "Local Extinction and Sharp Transmittance Bounds for Gaussian Implicit Surfaces",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25714559",
+    "family": "10.5281/zenodo.25697088",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25714559",
+    "license": "cc-by-4.0",
+    "abstract": "A Gaussian implicit surface can agree with a prescribed extinction in every direction while leaving large uncertainty about visibility. We characterize this ambiguity. For a single Gaussian component, a directional difference and six scalar inversions recover the conditional gradient parameters up to scale. Global realizability requires a potential for the recovered vector. We construct a strictly positive definite covariance and control local errors of a finite-feature alternative. We also give a stable inverse from a vector and a second angular moment. Together with one void probability, these fields are equivalent to the void probability and the surface vector metric throughout the domain. We then fix the local law and determine the exact interval of continuous-ray transmittances under a second-derivative bound. A spherical chord comparison extends a classical Gaussian barrier bound to a whole period and to nonstationary fields. For stationary fields without decay, an exact fourth moment and a spectral cutoff have different endpoint behavior. On short minimizing paths we obtain sharp bounds for spatially varying metrics and void probabilities.",
+    "keywords": [
+      "Gaussian process implicit surfaces",
+      "extinction",
+      "transmittance",
+      "Gaussian persistence",
+      "inverse rendering"
+    ],
+    "versions": [
+      {
+        "title": "Local Extinction and Sharp Transmittance Bounds for Gaussian Implicit Surfaces",
+        "doi": "10.5281/zenodo.25714559",
+        "date": "2026-12-28",
+        "version": "2",
+        "url": "https://zenodo.org/records/25714559"
+      },
+      {
+        "title": "Local Extinction and Sharp Transmittance Bounds for Gaussian Implicit Surfaces",
+        "doi": "10.5281/zenodo.25697089",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25697089"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1145/3811280"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25034316"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/2766988"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1088/1742-5468/ac5dc1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5802/ahl.214"
+      },
+      {
+        "kind": "cites",
+        "id": "10.2307/1969989"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1093/biomet/41.3-4.351"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3658121"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1002/j.1538-7305.1962.tb02419.x"
+      }
+    ],
+    "pages": 28,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25714562",
+    "topic": "polyhedra",
+    "date": "2026-12-28",
+    "original": "Counting Strict Nets of a 1 × 1 × N Box",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25714562",
+    "family": "10.5281/zenodo.25690344",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25714562",
+    "license": "cc-by-4.0",
+    "abstract": "How many free polyominoes unfold a 1 × 1 × N box if every shared paper edge must remain joined on the box? Demaine et al. obtained a seven-state count for the simple-phase subclass, with growth constant λ ≈ 9.49562269. We prove that the number of all strict shapes, up to translation, rotation and reflection, lies between constant multiples of λ^N. The same bounds hold for valid cut sets on a labeled box. We bound the joint tail of all six possible branch depths, including a version that counts a degree-four branch twice. The probability that a uniform free shape admits a realization with a branch at distance at least L from both ends is O(r^L), where r ≈ 0.693766135. Two such branches in one realization cost O(r^(2L)). The proof pairs sections at equal distances from the two ends and counts the paths forced across them by the intervening branches.",
+    "keywords": [
+      "Polyominoes",
+      "box unfoldings",
+      "cut trees",
+      "transfer matrices",
+      "enumeration"
+    ],
+    "versions": [
+      {
+        "title": "Counting Strict Nets of a 1 × 1 × N Box",
+        "doi": "10.5281/zenodo.25714562",
+        "date": "2026-12-28",
+        "version": "2",
+        "url": "https://zenodo.org/records/25714562"
+      },
+      {
+        "title": "Counting Strict Nets of a 1 × 1 × N Box",
+        "doi": "10.5281/zenodo.25690345",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25690345"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-031-99984-0_38"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.23606227"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.comgeo.2017.03.001"
+      }
+    ],
+    "pages": 13,
+    "html": false
+  },
+  {
+    "id": "25714442",
+    "topic": "polyhedra",
+    "date": "2026-12-28",
+    "original": "Acute Triangulations of Convex Polytopes in Dimension Four and Higher",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25714442",
+    "family": "10.5281/zenodo.25690168",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25714442",
+    "license": "cc-by-4.0",
+    "abstract": "We prove that the only regular convex Euclidean polytopes in dimensions d ≥ 4 admitting an acute triangulation are the regular simplices and the 600-cell. Boundary and interior Steiner points are allowed. The exclusions of the 16-, 24- and 120-cells confirm conjectures of Kopczyński, Pak and Przytycki. The known central cone on the 600-cell is one member of a family. Every acute triangulation of this polytope cones its original boundary to a single interior point, and 2400 irredundant linear inequalities describe all possible positions of that point. The proof refines the four-dimensional incidence count by recording where each boundary triangle lies on the original polytope. The resulting identity bounds subdivisions using only the original faces and dihedral angles. Each new vertex on an open original edge costs at least five units and each new vertex in an open ridge costs at least nine. Together with convexity of vertex stars it also shows that a simple or edge-neighborly convex polytope in dimension d ≥ 4 admits an acute triangulation exactly when it is itself an acute simplex. A separate count on the Euclidean three-cube gives a lower bound of 174 tetrahedra and forces a budget of at least 402 in dimension four if even one facet is a Euclidean cube.",
+    "keywords": [
+      "acute triangulation",
+      "convex polytope",
+      "600-cell",
+      "Steiner points",
+      "Dehn–Sommerville equations"
+    ],
+    "versions": [
+      {
+        "title": "Acute Triangulations of Convex Polytopes in Dimension Four and Higher",
+        "doi": "10.5281/zenodo.25714442",
+        "date": "2026-12-28",
+        "version": "2",
+        "url": "https://zenodo.org/records/25714442"
+      },
+      {
+        "title": "Acute Triangulations of Convex Polytopes in Dimension Four and Higher",
+        "doi": "10.5281/zenodo.25690169",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25690169"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s10711-019-00481-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/060669073"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1107/S0108767313021442"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00493-012-2691-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-006-1244-0"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-010-9267-y"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1215/S0012-7094-02-11123-5"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.disc.2011.05.012"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.comgeo.2009.09.001"
+      }
+    ],
+    "pages": 18,
+    "html": false
+  },
+  {
+    "id": "25697122",
+    "topic": "polyhedra",
+    "date": "2026-12-27",
+    "original": "Connectivity and Diameter of Flip Graphs on Nine Points in Three Dimensions",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25697122",
+    "family": "10.5281/zenodo.25697121",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25697122",
+    "license": "cc-by-4.0",
+    "abstract": "Fix nine points in three-dimensional space with no four coplanar. We prove by a computer-assisted argument that any two tetrahedralizations using all nine points are joined by at most thirty-four geometric 2 ↔ 3 flips. The coordinates and vertex set remain fixed. At some hull vertex the radial link passes a recursive regularity test either immediately or after at most three flips. Two integer examples require all three steps for this test. We establish the reduction by enumerating compatible vertex stars and certifying, for every surviving case, that the determinant signs cannot exclude all short paths. A separate count of cells avoiding a pivot gives the diameter bound. We also determine the largest diameters on seven and eight points, respectively seven and thirteen, and give an integer nine-point example of diameter twenty-one.",
+    "keywords": [
+      "tetrahedralizations",
+      "geometric flips",
+      "radial links",
+      "order types",
+      "computer-assisted proof"
+    ],
+    "versions": [
+      {
+        "title": "Connectivity and Diameter of Flip Graphs on Nine Points in Three Dimensions",
+        "doi": "10.5281/zenodo.25697122",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25697122"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1007/s004540010013"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0195-6698(13)80052-2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-642-12971-1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.comgeo.2006.07.001"
+      }
+    ],
+    "pages": 17,
+    "html": false
+  },
+  {
+    "id": "25697099",
+    "topic": "reconstruction",
+    "date": "2026-12-27",
+    "original": "Sharp Stability Thresholds for Reconstruction from Unlabeled Oriented Rays",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25697099",
+    "family": "10.5281/zenodo.25697098",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25697099",
+    "license": "cc-by-4.0",
+    "abstract": "A calibrated center reports the multiset of oriented unit rays to all points of a scene, without correspondences to other views. For four affinely independent centers in three dimensions we obtain exact thresholds. The inverse is uniformly Lipschitz through three points, has optimal uniform exponent 1/2 from four through six points, and fails to be injective at seven. A fifth center in affine general position extends the Lipschitz range to five points. The optimal exponent is 1/2 from six through eight. Nine points still admit uniform recovery with exponent 1/4. Every five-center arrangement admits a thirteen-point ambiguity. For up to six points at four centers or seven points at five centers, separation σ in just one scene gives a Lipschitz bound of order 1/σ, which is sharp above the respective Lipschitz thresholds. The proofs use signed cancellation after coordinate deletion, a simultaneous choice of which face distances to discard, and a classification of small arrays in a projective chart.",
+    "keywords": [
+      "unlabeled triangulation",
+      "point X-rays",
+      "multiview geometry",
+      "inverse stability",
+      "discrete tomography"
+    ],
+    "versions": [
+      {
+        "title": "Sharp Stability Thresholds for Reconstruction from Unlabeled Oriented Rays",
+        "doi": "10.5281/zenodo.25697099",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25697099"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1137/040621375"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.compag.2023.107688"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1515/crll.2001.037"
+      }
+    ],
+    "pages": 23,
+    "html": false,
+    "form": "study"
+  },
+  {
+    "id": "25690263",
+    "topic": "polyhedra",
+    "date": "2026-12-27",
+    "original": "Manifold Selection in Delaunay Triangulations Is NP-Complete Even for Sphere Growth",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25690263",
+    "family": "10.5281/zenodo.25690262",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25690263",
+    "license": "cc-by-4.0",
+    "abstract": "Given a set of allowed tetrahedra in a three-dimensional Delaunay triangulation, how many can we select while keeping their boundary a manifold? We prove that the threshold problem is NP-complete, answering Lhuillier's question about score maximization even for unit scores. The same reduction gives NP-completeness if the boundary must be a sphere and both sides must be face-connected, even when these conditions must hold after each addition from a prescribed seed. For an induced triangular-grid graph on m vertices, the three optima coincide and equal an explicit baseline plus the independence number. Vertex links give an upper bound for arbitrary partial selections. A growth order attaining it recovers one cell at every unused contact vertex. The construction has a face-connected allowed set, O(m²) sites on six parallel planes and O(m²) congruent tetrahedra with strictly empty circumspheres. Hardness persists after a rational perturbation to general position that drops the congruence requirement.",
+    "keywords": [
+      "Delaunay triangulation",
+      "surface reconstruction",
+      "manifold boundary",
+      "independent set",
+      "computational complexity"
+    ],
+    "versions": [
+      {
+        "title": "Manifold Selection in Delaunay Triangulations Is NP-Complete Even for Sphere Growth",
+        "doi": "10.5281/zenodo.25690263",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25690263"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.4230/LIPIcs.SoCG.2017.22"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1137/18M1168704"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.comgeo.2019.01.010"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/978-3-642-19391-0_2"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-011-9382-4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10851-014-0508-1"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s10851-017-0734-4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.cviu.2018.09.007"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/j.cviu.2013.08.002"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1145/3564246.3585152"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/PL00009339"
+      }
+    ],
+    "pages": 11,
+    "html": false
+  },
+  {
+    "id": "25690080",
+    "topic": "reconstruction",
+    "date": "2026-12-27",
+    "original": "A Sharp Size Bound for Planar Binary Space Partitions of Logarithmic Height",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25690080",
+    "family": "10.5281/zenodo.25690079",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25690080",
+    "license": "cc-by-4.0",
+    "abstract": "How much fragmentation does logarithmic height force in a planar binary space partition? We construct n disjoint unit segments with rational endpoints and a common transversal. One partition stores each segment whole. For every fixed C > 0, any partition of height at most C log n needs Ω_C(n log n) pieces, even when each cut may use an arbitrary line. This matches the general upper bound of Paterson and Yao and answers a question of Tóth. On the same family we determine the minimum size up to constant factors for every height cap h ≥ 2⌈log₂ n⌉ + 1. The dependence on h already occurs in Arya's lower bound for orthogonal cuts. To handle arbitrary directions, we follow one end of each segment as cuts divide an ordered list of tangency points. A cut that creates an interval boundary limits the lengths of nearby fragments for the rest of the recursion. This lets us charge even very uneven divisions of the list to actual splits.",
+    "keywords": [
+      "Binary space partitions",
+      "disjoint segments",
+      "height",
+      "fragmentation",
+      "geometric lower bounds"
+    ],
+    "versions": [
+      {
+        "title": "A Sharp Size Bound for Planar Binary Space Partitions of Logarithmic Height",
+        "doi": "10.5281/zenodo.25690080",
+        "date": "2026-12-27",
+        "version": "1",
+        "url": "https://zenodo.org/records/25690080"
+      }
+    ],
+    "also": [],
+    "resources": [],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1016/S0020-0190(02)00284-3"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1016/S0925-7721(97)00008-4"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1142/S0218195912500045"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/BF02187806"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-003-2921-x"
+      },
+      {
+        "kind": "cites",
+        "id": "10.1007/s00454-011-9341-0"
+      }
+    ],
+    "pages": 9,
+    "html": false
+  },
+  {
     "id": "25721012",
     "topic": "graphs",
     "date": "2026-12-31",

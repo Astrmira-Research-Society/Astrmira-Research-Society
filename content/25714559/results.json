@@ -1,0 +1,44 @@
+[
+  {
+    "id": "potential",
+    "title": "Local extinction must satisfy a global compatibility test",
+    "statement": "For one Gaussian component, directional extinction identifies conditional gradient data up to scale. A potential for the recovered vector is needed for global realization. The paper constructs a strictly positive definite covariance.",
+    "source": "Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "nine",
+    "title": "Nine fixed directional measurements are necessary and sufficient",
+    "statement": "Three opposite-axis differences recover the normalized mean and six scalar inversions recover the remaining parameters. No smaller fixed sampling set works on an open set of single-component parameters.",
+    "source": "Corollary 2",
+    "page": 4
+  },
+  {
+    "id": "moments",
+    "title": "Two angular moments provide a stable inverse",
+    "statement": "A vector and a second angular moment stably recover normalized local data. On the realizable class these fields together with one void probability determine the void probability and surface vector metric throughout the domain.",
+    "source": "Theorem 6 and Corollary 7",
+    "page": 8
+  },
+  {
+    "id": "interval",
+    "title": "Local laws leave a sharp interval of ray transmittances",
+    "statement": "With the local law and derivative bound fixed, a spherical chord comparison gives exact transmittance ranges. Beyond the normalized period, allowing nonstationarity can make zero attainable while stationarity with decay excludes it.",
+    "source": "Theorem 11",
+    "page": 12
+  },
+  {
+    "id": "cutoff",
+    "title": "A spectral cutoff changes attainability of zero",
+    "statement": "For stationary fields without a decay requirement, a hard spectral cutoff excludes zero transmittance. A fourth-moment constraint, even with exact moment prescribed, permits zero beyond one normalized period under the theorem’s assumptions.",
+    "source": "Proposition 14",
+    "page": 19
+  },
+  {
+    "id": "varying",
+    "title": "Sharp comparisons extend to short minimizing paths",
+    "statement": "Under the prescribed one-point law of Theorem 18 and for metric length 0 < L ≤ π, the closure of possible transmittances is [1 − L/π, 1] exactly when the path minimizes metric length between its endpoints.",
+    "source": "Theorem 18",
+    "page": 23
+  }
+]

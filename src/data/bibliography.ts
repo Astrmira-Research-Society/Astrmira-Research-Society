@@ -108,6 +108,7 @@ export function metadata(p: Paper) {
     subject: topics[p.topic].title,
     topicUrl: origin + topicPath(p.topic),
     license: p.license,
+    rightsNote: p.rightsNote,
     versions: p.versions,
     alternateDois: p.also,
     resources: p.resources,
@@ -157,6 +158,7 @@ export function schema(p: Paper) {
     keywords: p.keywords,
     about: { '@type': 'Thing', name: row.subject, url: row.topicUrl },
     license: p.license === 'cc-by-4.0' ? 'https://creativecommons.org/licenses/by/4.0/' : undefined,
+    creditText: p.rightsNote,
     sameAs: [p.sourceUrl, ...p.also.map((d) => 'https://doi.org/' + d)],
     author: p.authors.map((a) => ({
       ...personRef(a),

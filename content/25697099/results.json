@@ -1,0 +1,30 @@
+[
+  {
+    "id": "four",
+    "title": "Four views have a sharp transition at four sites",
+    "statement": "For four affinely independent centers in three dimensions, recovery from unlabeled oriented rays is uniformly Lipschitz through three points. The optimal uniform exponent is 1/2 for four through six. Seven points can be ambiguous.",
+    "source": "Theorem 1, threshold table",
+    "page": 2
+  },
+  {
+    "id": "five",
+    "title": "A fifth center extends the stable range",
+    "statement": "For five centers in affine general position, Lipschitz stability extends through five points. The sharp exponent is 1/2 at six through eight. Nine points admit exponent 1/4, with no assertion that this last exponent is optimal.",
+    "source": "Theorem 1, five views",
+    "page": 2
+  },
+  {
+    "id": "separation",
+    "title": "Separating just one scene restores Lipschitz control",
+    "statement": "Separation σ in one scene gives a bound of order 1/σ through six points for four centers or seven for five centers. The dependence on separation is sharp above the respective uniform Lipschitz ranges.",
+    "source": "Theorem 9",
+    "page": 8
+  },
+  {
+    "id": "ambiguity",
+    "title": "Five-view uniqueness and ambiguity are separated by a gap",
+    "statement": "Nine points remain uniquely recoverable. Every five-center arrangement under the paper’s assumptions admits a thirteen-point ambiguity. The first possible failure is thus between ten and thirteen points.",
+    "source": "Corollary 20 and Theorem 21",
+    "page": 21
+  }
+]

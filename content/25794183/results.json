@@ -1,0 +1,37 @@
+[
+  {
+    "id": "strings",
+    "title": "How much local weight order suffices",
+    "statement": "For N unknown sites on the line with known near-uniform weights and consecutive weight-string counts through length H, the worst query cost at tolerance 1/N is Θ(N/log N + N/H). Logarithmic string length matches knowing the full order.",
+    "source": "Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "permutation",
+    "title": "Identical counts conceal different query costs",
+    "statement": "For H ≤ log N two families related by a fixed permutation of ranks share all the specified counts. Even when told the family and given tolerance 1/N³, the learner faces cost Θ(N/log N) for one and Θ(N/log N + N/H) for the other.",
+    "source": "Theorem 1 and Appendix on moving weights",
+    "page": 3
+  },
+  {
+    "id": "prices",
+    "title": "A common measure compares different precisions",
+    "statement": "With a public profile, a sufficiently large total precision credit suffices for a fixed nonadaptive list. One profile forces a matching lower bound up to constants even for adaptive queries, yielding the optimal order under positive precision prices.",
+    "source": "Corollary 2",
+    "page": 4
+  },
+  {
+    "id": "variation",
+    "title": "Unknown weights have a separate regularity cost",
+    "statement": "For the two local regularity models, the sharp query bound separates a structural cost from a tolerance-dependent term. The proof allows a mixture of exact and noisy requests chosen from previous answers.",
+    "source": "Theorem 3",
+    "page": 7
+  },
+  {
+    "id": "rational",
+    "title": "An exact query can exploit rational masses",
+    "statement": "With rational weights and no denominator bound, one exact query suffices under either promise. The positive-tolerance lower bounds persist in their stated ranges, even when the tolerance is arbitrarily small.",
+    "source": "Corollary 17",
+    "page": 42
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "threshold",
+    "title": "The local rigidity threshold is d + 3 points",
+    "statement": "For generic configurations of n ≥ d + 1 labeled points in dimension d ≥ 2, the circumradii of all d-simplices determine the configuration locally up to isometry exactly when n ≥ d + 3.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "erasures",
+    "title": "Any three measurements can be erased at threshold",
+    "statement": "At n = d + 3 the three excess measurements can be removed in any positions. Deleting any four leaves a one-dimensional local family modulo isometries.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "planar",
+    "title": "The minimum number of altered planar radii is exact",
+    "statement": "For five generic planar points the local minimum is four. For n ≥ 6 it is the number of pairs among n − 1 points minus one.",
+    "source": "Theorem 3",
+    "page": 2
+  },
+  {
+    "id": "circle",
+    "title": "The nearest ambiguities move just one point",
+    "statement": "In every fixed dimension and for sufficiently many sites, the closest local pairs are characterized up to labels and isometry by moving one point on a circle through two fixed anchors. All simplices containing those three retain their circumspheres.",
+    "source": "Theorem 3, extremal motion",
+    "page": 2
+  }
+]

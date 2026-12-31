@@ -1,0 +1,23 @@
+[
+  {
+    "id": "projection",
+    "title": "A planar diagonal projection has superpolynomially many vertices",
+    "statement": "For all sufficiently large n, planar n-point sets can yield n^Ω(log n) exposed vertices of the diagonal projection of the cross-covariance hull, using only objectives diag(1, λ) with 1 ≤ λ ≤ 2.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "axis",
+    "title": "One rotation axis can induce superpolynomially many assignments",
+    "statement": "Two three-dimensional clouds can have n^Ω(log n) different uniquely optimal assignments on open intervals of rotation about one fixed axis. Both constructions admit full-dimensional inputs with O(log³ n)-bit integer coordinates.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "grid",
+    "title": "A geometric assignment preserves the pieces of a path cost",
+    "statement": "A directed grid for parametric shortest paths is realized with a constant number of rational planar points per edge. Passing to the complete geometric assignment preserves the cost pieces even in the presence of ties.",
+    "source": "§§2–4",
+    "page": 4
+  }
+]

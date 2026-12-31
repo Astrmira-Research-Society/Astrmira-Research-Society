@@ -9156,5 +9156,1501 @@
       "page": 6,
       "text": "J. De Vadder, J. De Jonghe and R. Keppens. Collisional damping of wave modes in ion-electron plasmas. arXiv:2405.11565."
     }
+  ],
+  "25838484": [
+    {
+      "page": 9,
+      "text": "D. Anguelov, P. Srinivasan, D. Koller, S. Thrun, J. Rodgers, and J. Davis. 2005. SCAPE: Shape completion and animation of people. ACM Trans. Graph. 24, 3, 408–416. doi:10.1145/1073204.1073207."
+    },
+    {
+      "page": 9,
+      "text": "R. Barták, T. Müller, and H. Rudová. 2003. A new approach to modeling and solving minimal perturbation problems. ERCIM Workshop on Constraints."
+    },
+    {
+      "page": 9,
+      "text": "F. Bogo, J. Romero, M. Loper, and M. J. Black. 2014. FAUST: Dataset and evaluation for 3D mesh registration. In CVPR."
+    },
+    {
+      "page": 9,
+      "text": "K. Chandrasekaran, R. Karp, E. Moreno-Centeno, and S. Vempala. 2011. Algorithms for implicit hitting set problems. arXiv:1102.1472."
+    },
+    {
+      "page": 9,
+      "text": "A. Delong, A. Osokin, H. Isack, and Y. Boykov. 2012. Fast approximate energy minimization with label costs. Int. J. Comput. Vis. 96, 1, 1–27. doi:10.1007/s11263-011-0437-z."
+    },
+    {
+      "page": 9,
+      "text": "I. Dinur and D. Steurer. 2014. Analytical approach to parallel repetition. In STOC. Corollary 1.5."
+    },
+    {
+      "page": 9,
+      "text": "J. Eisner. 2016. Inside-outside and forward-backward algorithms are just backprop (tutorial paper). In Workshop on Structured Prediction for NLP, 1–17. doi:10.18653/v1/W16-5901."
+    },
+    {
+      "page": 9,
+      "text": "N. El Amrani, P. Roetzer, and F. Bernard. 2025. High-resolution 3D shape matching with global optimality and geometric consistency. Comput. Graph. Forum 44, 5. doi:10.1111/cgf.70208."
+    },
+    {
+      "page": 9,
+      "text": "U. Feige. 1998. A threshold of ln 𝑛for approximating set cover. J. ACM 45, 4, 634–652. doi:10.1145/285055.285059."
+    },
+    {
+      "page": 9,
+      "text": "H. Hoppe. 1996. Progressive meshes. In Proceedings of the 23rd Annual Conference on Computer Graphics and Interactive Techniques (SIGGRAPH 1996), 99–108."
+    },
+    {
+      "page": 9,
+      "text": "U. Junker. 2004. QuickXplain: Preferred explanations and relaxations for overconstrained problems. In AAAI, 167–172. https://cdn.aaai.org/AAAI/2004/AAAI04-027.pdf."
+    },
+    {
+      "page": 9,
+      "text": "R. M. Karp. 1972. Reducibility among combinatorial problems. In Complexity of Computer Computations, 85–103. doi:10.1007/978-1-4684-2001-2_9."
+    },
+    {
+      "page": 9,
+      "text": "P. Kohli and P. H. S. Torr. 2008. Measuring uncertainty in graph cut solutions. Comput. Vis. Image Underst. 112, 1, 30–38. doi:10.1016/j.cviu.2008.07.002."
+    },
+    {
+      "page": 9,
+      "text": "D. Könen and M. Stiglmayr. 2025. On supportedness in multi-objective integer linear programming. J. Multi-Crit. Decis. Anal. 32, 3, e70024. doi:10.1002/mcda.70024."
+    },
+    {
+      "page": 9,
+      "text": "J.-H. Lange and P. Swoboda. 2021. Efficient message passing for 0–1 ILPs with binary decision diagrams. In ICML, 6000–6010. https://proceedings.mlr.press/v139/lange21a.html."
+    },
+    {
+      "page": 9,
+      "text": "M. H. Liffiton, A. Previti, A. Malik, and J. Marques-Silva. 2016. Fast, flexible MUS enumeration. Constraints. doi:10.1007/s10601-015-9183-0."
+    },
+    {
+      "page": 9,
+      "text": "LIX. Remeshed FAUST and SCAPE surfaces and VTS maps. Data archive."
+    },
+    {
+      "page": 9,
+      "text": "Meshcapade. SMPL vertex segmentation. Revision 23b9518fc149."
+    },
+    {
+      "page": 9,
+      "text": "G. Pavlakos et al. SMPL-X implementation, SMPL-H vertex identifiers. The perdirection locks are included in the numerical package."
+    },
+    {
+      "page": 9,
+      "text": "P. Roetzer and F. Bernard. 2025a. Fast globally optimal and geometrically consistent 3D shape matching. In ICCV. doi:10.1109/ICCV51701.2025.00093."
+    },
+    {
+      "page": 9,
+      "text": "P. Roetzer and F. Bernard. 2025b. GeCo source and example. Revision f81baf54f856."
+    },
+    {
+      "page": 9,
+      "text": "P. Roetzer, A. Abbas, D. Cao, F. Bernard, and P. Swoboda. 2024. DiscoMatch: Fast discrete optimisation for geometrically consistent 3D shape matching. In ECCV, 443– 460. doi:10.1007/978-3-031-73668-1_26."
+    },
+    {
+      "page": 9,
+      "text": "P. Schmidt, D. Pieper, and L. Kobbelt. 2023. Surface maps via adaptive triangulations. Comput. Graph. Forum 42, 2, 103–117. doi:10.1111/cgf.14747."
+    },
+    {
+      "page": 9,
+      "text": "N. Sharp, S. Attaiki, K. Crane, and M. Ovsjanikov. 2022a. DiffusionNet: Discretization agnostic learning on surfaces. ACM Trans. Graph. 41, 3, Article 27. doi:10.1145/3507905."
+    },
+    {
+      "page": 9,
+      "text": "N. Sharp et al. 2022b. DiffusionNet functional correspondence experiment, revision b1019b049597, faust_hks.pth."
+    },
+    {
+      "page": 9,
+      "text": "D. Sontag, T. Meltzer, A. Globerson, T. Jaakkola, and Y. Weiss. 2008. Tightening LP relaxations for MAP using message passing. In UAI, 503–510."
+    },
+    {
+      "page": 9,
+      "text": "M. J. Wainwright and M. I. Jordan. 2008. Graphical models, exponential families, and variational inference. Foundations and Trends in Machine Learning 1, 1–305. doi:10.1561/2200000001."
+    },
+    {
+      "page": 9,
+      "text": "L. Zhu, M. Tao, Y. Hu, D. Panozzo, and D. Zorin. 2026. BijectiveRemesh: Maintaining bijective mappings for data transfer across remeshed manifolds. arXiv:2605.30744."
+    }
+  ],
+  "25838624": [
+    {
+      "page": 8,
+      "text": "Tomas Akenine-Möller and Timo Aila. 2005. Conservative and Tiled Rasterization Using a Modified Triangle Set-Up. Journal of Graphics Tools 10, 3 (2005), 1–8. doi:10.1080/2151237x.2005.10129198"
+    },
+    {
+      "page": 8,
+      "text": "Alibaba Cloud. n.d.. Batch production of e-commerce product scene images. Model Studio CLI documentation (in Chinese). https://help.aliyun.com/zh/model-studio/cli/best-practices/ecommerce-scene-images Accessed December 31, 2026."
+    },
+    {
+      "page": 8,
+      "text": "Pierre Bosset. 2026. How Open USD and automation can accelerate content production. Adobe Blog. https://blog.adobe.com/en/publish/2026/04/02/how-open-usdautomation-can-accelerate-content-production"
+    },
+    {
+      "page": 8,
+      "text": "Francesc Castro, Esteve del Acebo, and Mateu Sbert. 2009. Heuristic-Search-Based Light Positioning According to Irradiance Intervals. In Smart Graphics. Springer, Berlin, Heidelberg, 128–139. doi:10.1007/978-3-642-02115-2_11"
+    },
+    {
+      "page": 8,
+      "text": "Laura Downs, Anthony Francis, Nate Koenig, Brandon Kinman, Ryan Hickman, Krista Reymann, Thomas B. McHugh, and Vincent Vanhoucke. 2022. Google Scanned Objects: A High-Quality Dataset of 3D Scanned Household Items. In Proceedings of the IEEE International Conference on Robotics and Automation. IEEE, Piscataway, NJ, USA, 2553–2560. doi:10.1109/icra46639.2022.9811809"
+    },
+    {
+      "page": 8,
+      "text": "George Drettakis and Eugene Fiume. 1994. A Fast Shadow Algorithm for Area Light Sources Using Backprojection. In Proceedings of SIGGRAPH 1994 (Annual Conference Series). ACM Press, New York, NY, USA, 223–230. doi:10.1145/192161.192207"
+    },
+    {
+      "page": 9,
+      "text": "Frédo Durand, George Drettakis, and Claude Puech. 1997. The Visibility Skeleton: A Powerful and Efficient Multi-Purpose Global Visibility Tool. In Proceedings of SIGGRAPH 1997 (Annual Conference Series). ACM Press, New York, NY, USA, 89– 100. doi:10.1145/258734.258785"
+    },
+    {
+      "page": 9,
+      "text": "Maximilian Ernestus, Stephan Friedrichs, Michael Hemmer, Jan Kokemüller, Alexander Kröller, Mahdi Moeini, and Christiane Schmidt. 2017. Algorithms for Art Gallery Illumination. Journal of Global Optimization 68, 1 (2017), 23–45. doi:10.1007/s10898-016-0452-2"
+    },
+    {
+      "page": 9,
+      "text": "Anastasios Gkaravelis and Georgios Papaioannou. 2016. Inverse Lighting Design Using a Coverage Optimization Strategy. The Visual Computer 32, 6–8 (2016), 771–780. doi:10.1007/s00371-016-1237-9"
+    },
+    {
+      "page": 9,
+      "text": "Klaus Greff, François Belletti, Lucas Beyer, Carl Doersch, Yilun Du, Daniel Duckworth, David J Fleet, Dan Gnanapragasam, Florian Golemo, Charles Herrmann, Thomas Kipf, Abhijit Kundu, Dmitry Lagun, Issam Laradji, Hsueh-Ti Liu, Henning Meyer, Yishu Miao, Derek Nowrouzezahrai, Cengiz Öztireli, Etienne Pot, Noha Radwan, Daniel Rebain, Sara Sabour, Mehdi S. M. Sajjadi, Matan Sela, Vincent Sitzmann, Austin Stone, Deqing Sun, Suhani Vora, Ziyu Wang, Tianhao Wu, Kwang Moo Yi, Fangcheng Zhong, and Andrea Tagliasacchi. 2022. Kubric: A scalable dataset generator. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. IEEE, Piscataway, NJ, USA, 3739–3751. doi:10.1109/cvpr52688.2022.00373"
+    },
+    {
+      "page": 9,
+      "text": "Eric A. Haines and John R. Wallace. 1994. Shaft Culling for Efficient Ray-Cast Radiosity. In Photorealistic Rendering in Computer Graphics. Springer, Berlin, Germany, 122– 138. doi:10.1007/978-3-642-57963-9_13"
+    },
+    {
+      "page": 9,
+      "text": "Steven R. Howard, Aaditya Ramdas, Jon McAuliffe, and Jasjeet Sekhon. 2021. Timeuniform, nonparametric, nonasymptotic confidence sequences. The Annals of Statistics 49, 2 (2021), 1055–1080. doi:10.1214/20-aos1991"
+    },
+    {
+      "page": 9,
+      "text": "Ian Huang, Guandao Yang, and Leonidas Guibas. 2024. BlenderAlchemy: Editing 3D Graphics with Vision-Language Models. In Computer Vision – ECCV 2024. Springer, Cham, Switzerland, 297–314. doi:10.1007/978-3-031-73024-5_18"
+    },
+    {
+      "page": 9,
+      "text": "John K. Kawai, James S. Painter, and Michael F. Cohen. 1993. Radioptimization: Goal Based Rendering. In Proceedings of SIGGRAPH 1993 (Annual Conference Series). ACM, New York, NY, USA, 147–154. doi:10.1145/166117.166136"
+    },
+    {
+      "page": 9,
+      "text": "Lukas Lipp, David Hahn, Pierre Ecormier-Nocca, Florian Rist, and Michael Wimmer. 2024. View-Independent Adjoint Light Tracing for Lighting Design Optimization. ACM Transactions on Graphics 43, 3, Article 35 (2024), 16 pages. doi:10.1145/3662180"
+    },
+    {
+      "page": 9,
+      "text": "Ankit Mohan, Jack Tumblin, Bobby Bodenheimer, Cindy Grimm, and Reynold Bailey. 2005. Table-top Computed Lighting for Practical Digital Photography. In Eurographics Symposium on Rendering. Eurographics Association, Aire-la-Ville, Switzerland, 165–172. doi:10.2312/EGWR/EGSR05/165-172"
+    },
+    {
+      "page": 9,
+      "text": "Fabio Pellacini, Frank Battaglia, R. Keith Morley, and Adam Finkelstein. 2007. Lighting with Paint. ACM Transactions on Graphics 26, 2, Article 9 (2007), 14 pages. doi:10.1145/1243980.1243983"
+    },
+    {
+      "page": 9,
+      "text": "Fabio Pellacini, Parag Tole, and Donald P. Greenberg. 2002. A User Interface for Interactive Cinematic Shadow Design. ACM Transactions on Graphics 21, 3 (2002), 563–566. doi:10.1145/566654.566617"
+    },
+    {
+      "page": 9,
+      "text": "Pierre Poulin and Alain Fournier. 1992. Lights from Highlights and Shadows. In Proceedings of the Symposium on Interactive 3D Graphics. ACM Press, New York, NY, USA, 31–38. doi:10.1145/147156.147160"
+    },
+    {
+      "page": 9,
+      "text": "P. Poulin, K. Ratib, and M. Jacques. 1997. Sketching Shadows and Highlights to Position Lights. In Proceedings of Computer Graphics International. IEEE Computer Society Press, Los Alamitos, CA, USA, 56–63. doi:10.1109/cgi.1997.601272"
+    },
+    {
+      "page": 9,
+      "text": "Chris Schoeneman, Julie Dorsey, Brian Smits, James Arvo, and Donald Greenberg. 1993. Painting with Light. In Proceedings of SIGGRAPH 1993 (Annual Conference Series). ACM, New York, NY, USA, 143–146. doi:10.1145/166117.166135"
+    },
+    {
+      "page": 9,
+      "text": "Michael Schwarz and Peter Wonka. 2014. Procedural Design of Exterior Lighting for Buildings with Complex Constraints. ACM Transactions on Graphics 33, 5, Article 166 (2014), 16 pages. doi:10.1145/2629573"
+    },
+    {
+      "page": 9,
+      "text": "Bruce Walter, Sebastian Fernandez, Adam Arbree, Kavita Bala, Michael Donikian, and Donald P. Greenberg. 2005. Lightcuts: A Scalable Approach to Illumination. ACM Transactions on Graphics 24, 3 (2005), 1098–1107. doi:10.1145/1073204.1073318"
+    },
+    {
+      "page": 9,
+      "text": "Ian Waudby-Smith and Aaditya Ramdas. 2024. Estimating means of bounded random variables by betting. Journal of the Royal Statistical Society Series B: Statistical Methodology 86, 1 (2024), 1–27. doi:10.1093/jrsssb/qkad009"
+    }
+  ],
+  "25794498": [
+    {
+      "page": 12,
+      "text": "N. Ito, S. Araki and T. Nakatani. Complex angular central Gaussian mixture model for directional statistics in mask-based microphone array signal processing. EUSIPCO, 2016. Proceedings paper."
+    },
+    {
+      "page": 12,
+      "text": "T. Okuda. Relation between spherical designs through a Hopf map. arXiv:1506.08414, 2015."
+    },
+    {
+      "page": 12,
+      "text": "A. Lindblad. Designs related through projective and Hopf maps. Discrete Comput. Geom. doi:10.1007/s00454-025-00805-7."
+    },
+    {
+      "page": 12,
+      "text": "Yu. I. Lyubich. Lower bounds for projective designs, cubature formulas and related isometric embeddings. arXiv:math/0703569."
+    },
+    {
+      "page": 12,
+      "text": "C. Bachoc and M. Ehler. Tight p-fusion frames. Appl. Comput. Harmon. Anal. Primary article."
+    },
+    {
+      "page": 12,
+      "text": "Z. Li and Y. Xu. Summability of orthogonal expansions of several variables. J. Approx. Theory 122 (2003), 267–333. DOI."
+    },
+    {
+      "page": 13,
+      "text": "Y. Ma, Y. Wu and P. Yang. On the best approximation by finite Gaussian mixtures. arXiv:2404.08913."
+    },
+    {
+      "page": 13,
+      "text": "N. Doss, Y. Wu, P. Yang and H. H. Zhou. Optimal estimation of high-dimensional Gaussian location mixtures. arXiv:2002.05818."
+    },
+    {
+      "page": 13,
+      "text": "L. Birgé. Model selection via testing: An alternative to (penalized) maximum likelihood estimators. Ann. Inst. H. Poincaré Probab. Statist. 42, 273–325, 2006."
+    },
+    {
+      "page": 13,
+      "text": "S. Axler, P. Bourdon and W. Ramey. Harmonic Function Theory. Second edition, Springer, 2001. Chapter 5."
+    },
+    {
+      "page": 13,
+      "text": "S. Hayakawa, H. Oberhauser and T. Lyons. Positively weighted kernel quadrature via subsampling. NeurIPS 2022. arXiv version."
+    },
+    {
+      "page": 13,
+      "text": "B. Yates. Positive quadrature for exponentials on the sphere with uniform relative error, and finite link variables in SU(2) lattice gauge theory. Zenodo, 2026."
+    },
+    {
+      "page": 13,
+      "text": "P. T. Kim and J.-Y. Koo. Directional mixture models and optimal estimation of the mixing density. Canad. J. Stat. doi:10.2307/3315986."
+    },
+    {
+      "page": 13,
+      "text": "Z. Jia, Y. Polyanskiy and Y. Wu. Entropic characterization of optimal rates for learning Gaussian mixtures. COLT 2023."
+    },
+    {
+      "page": 13,
+      "text": "A. Koide. Sharp risks and information limits for Gaussian mixtures on semialgebraic sets. Figshare preprint, 2026."
+    },
+    {
+      "page": 13,
+      "text": "A. Koide. Sharp information limits for Gaussian covariance mixtures under partial observation. Figshare preprint, 2026."
+    },
+    {
+      "page": 13,
+      "text": "Unpublished research notes on Gaussian mixtures on real planes and projective lines, spectral approximation and testing convex sieves."
+    },
+    {
+      "page": 13,
+      "text": "D. Darrow. Sharp Gaussian approximation on the line. arXiv:2612.31705v1, 2026. See in particular Proposition 7.1 and Section 11."
+    },
+    {
+      "page": 13,
+      "text": "Z. Šidák. Rectangular confidence regions for the means of multivariate normal distributions. JASA, 1967. DOI."
+    },
+    {
+      "page": 13,
+      "text": "Y. Lu, A. Stuart and H. Weber. Gaussian approximations for probability measures on Rd . arXiv:1611.08642."
+    },
+    {
+      "page": 13,
+      "text": "L. A. Kruse, M. R. Schlichting and M. J. Kochenderfer. Scalable importance sampling in high dimensions with low-rank mixture proposals. arXiv:2505.13335."
+    },
+    {
+      "page": 13,
+      "text": "P. Lorek, R. Nowak, R. Topolnicki, T. Trzciński and M. Zi˛eba. Robust importance sampling for rare events via constrained Gaussian mixtures. NeurIPS, 2026."
+    },
+    {
+      "page": 14,
+      "text": "S. Chen and A. Kalavasis. Learning Gaussian mixture models using PSD density fitting. arXiv:2612.38154v1, 2026."
+    },
+    {
+      "page": 14,
+      "text": "S. Chen and A. Kalavasis. Optimal density estimation of arbitrary Gaussian mixtures. Hexagon 2612.06356v1, 2026."
+    },
+    {
+      "page": 14,
+      "text": "F. John. The ultrahyperbolic differential equation with four independent variables. Duke Math. J. 4, 300–322, 1938."
+    },
+    {
+      "page": 14,
+      "text": "E. Symeonidis. On the image of a generalized d-plane transform on Rn . Journal of Lie Theory 9, 1999."
+    },
+    {
+      "page": 14,
+      "text": "H. Kimura. On Radon hypergeometric functions on the Grassmannian manifold. arXiv:2507.19048, 2025. Section 3."
+    },
+    {
+      "page": 14,
+      "text": "J. C. Baez. The octonions. Bull. Amer. Math. Soc. 39, 145–205, 2002."
+    },
+    {
+      "page": 14,
+      "text": "R. Mendes and M. Radeschi. Singular Riemannian foliations and their quadratic basic polynomials. arXiv:1611.02067, 2016."
+    },
+    {
+      "page": 14,
+      "text": "J. Pila and A. J. Wilkie. The rational points of a definable set. Duke Math. J. 133, 591–616, 2006."
+    },
+    {
+      "page": 14,
+      "text": "N. Bhardwaj and L. van den Dries. On the Pila–Wilkie theorem. 2022. Appendix A."
+    },
+    {
+      "page": 14,
+      "text": "G. Marmo, P. W. Michor and Y. A. Neretin. The Lagrangian Radon transform and the Weil representation. J. Fourier Anal. Appl. 20, 321–361, 2014."
+    },
+    {
+      "page": 14,
+      "text": "T. Byczkowski, J. Chorowski, P. Graczyk and J. Małecki. Hitting half-spaces or spheres by the Ornstein–Uhlenbeck type diffusions. 2011, Theorem 7."
+    },
+    {
+      "page": 14,
+      "text": "J. T. Kent. Directional distributions and the half-angle principle. In Robust and Multivariate Statistical Methods, 137–154, 2023."
+    },
+    {
+      "page": 14,
+      "text": "G. Kerkyacharian, T. M. Pham Ngoc and D. Picard. Localized spherical deconvolution. Ann. Statist. 39, 1042–1068, 2011."
+    }
+  ],
+  "25794469": [
+    {
+      "page": 13,
+      "text": "S. Hanneke. Agnostic active learning is always better than passive learning. NeurIPS, 2025."
+    },
+    {
+      "page": 13,
+      "text": "S. Hanneke and L. Yang. Minimax analysis of active learning. JMLR, 2015."
+    },
+    {
+      "page": 13,
+      "text": "C. Zhang and K. Chaudhuri. Beyond disagreement-based agnostic active learning. NeurIPS, 2014."
+    },
+    {
+      "page": 13,
+      "text": "N. Ailon, R. Begleiter, and E. Ezra. Active learning using smooth relative regret approximations with applications. COLT, 2012."
+    },
+    {
+      "page": 13,
+      "text": "E. Price and Y. Zhou. A competitive algorithm for agnostic active learning. arXiv:2310.18786v4."
+    },
+    {
+      "page": 13,
+      "text": "X. Li. Uniform convergence for direct sums of concept classes: A characterization via local packing entropy. alphaXiv, v1, December 28, 2026."
+    },
+    {
+      "page": 13,
+      "text": "512 Lab. How much information about the optimal error does multi-source active learning need? Zenodo, v2, December 24, 2026."
+    },
+    {
+      "page": 13,
+      "text": "J. Brakensiek and V. Guruswami. Redundancy is all you need (for CSP sparsification). STOC 2025. Expanded arXiv v2, May 2026."
+    },
+    {
+      "page": 13,
+      "text": "J. Brakensiek, V. Guruswami, and A. Putterman. Multiplicative Error Set System Sparsification: A Simpler Proof via Chain Length Contraction. ICALP 2026."
+    },
+    {
+      "page": 14,
+      "text": "S. Khanna, A. Putterman, and M. Sudan. A Unified Theory of Sparsification. 2026."
+    },
+    {
+      "page": 14,
+      "text": "R. M. Dudley. Notes on Empirical Processes. MaPhySto lecture notes, 1999; revised printing, 2000."
+    },
+    {
+      "page": 14,
+      "text": "I. Newman. Private vs. common random bits in communication complexity. Information Processing Letters, 1991."
+    },
+    {
+      "page": 14,
+      "text": "J. von Neumann. Various techniques used in connection with random digits. In Monte Carlo Method, 1951."
+    },
+    {
+      "page": 14,
+      "text": "A. Agarwal, S. Agarwal, S. Assadi, and S. Khanna. Learning with limited rounds of adaptivity: Coin tossing, multi-armed bandits, and ranking. COLT, 2017."
+    },
+    {
+      "page": 14,
+      "text": "A. Beygelzimer, S. Dasgupta, and J. Langford. Importance weighted active learning. ICML, 2009."
+    },
+    {
+      "page": 14,
+      "text": "T.-K. Huang, A. Agarwal, D. Hsu, J. Langford, and R. Schapire. Efficient and parsimonious agnostic active learning. NeurIPS, 2015."
+    },
+    {
+      "page": 14,
+      "text": "J. Katz-Samuels, J. Zhang, L. Jain, and K. Jamieson. Improved algorithms for agnostic pool-based active classification. ICML, 2021."
+    },
+    {
+      "page": 14,
+      "text": "N. Cesa-Bianchi and G. Lugosi. Prediction, Learning, and Games. Cambridge University Press, 2006."
+    },
+    {
+      "page": 14,
+      "text": "O. Bousquet. A Bennett concentration inequality and its application to suprema of empirical processes. C. R. Acad. Sci. Paris, 2002."
+    },
+    {
+      "page": 14,
+      "text": "A. W. van der Vaart and J. A. Wellner. Weak Convergence and Empirical Processes. Springer, 1996."
+    },
+    {
+      "page": 14,
+      "text": "D. Haussler and E. Welzl. ϵ-nets and simplex range queries. Discrete Comput. Geom., 1987."
+    },
+    {
+      "page": 14,
+      "text": "J. Komlós, J. Pach and G. Woeginger. Almost tight bounds for ϵ-nets. Discrete Comput. Geom., 1992."
+    },
+    {
+      "page": 14,
+      "text": "S. Ben-David. Notes on classes with Vapnik–Chervonenkis dimension 1. 2015."
+    },
+    {
+      "page": 14,
+      "text": "P. Dewasurendra. The price of repeated labels in active learning at VC dimensions one and two. Zenodo, 2026."
+    },
+    {
+      "page": 14,
+      "text": "P. Dewasurendra. The logarithmic price of bandit feedback: Binary policies and agnostic apple tasting. Zenodo, 2026."
+    },
+    {
+      "page": 14,
+      "text": "S. Hanneke, K. G. Larsen, and N. Zhivotovskiy. Revisiting agnostic PAC learning. 2024."
+    },
+    {
+      "page": 15,
+      "text": "O. Bousquet, S. Hanneke, S. Moran, and N. Zhivotovskiy. Proper learning, Helly number, and an optimal SVM bound. COLT 2020."
+    },
+    {
+      "page": 15,
+      "text": "D. Kane, R. Livni, S. Moran and A. Yehudayoff. On Communication Complexity of Classification Problems. COLT, 2019."
+    },
+    {
+      "page": 15,
+      "text": "E. Even-Dar, S. Mannor and Y. Mansour. Action Elimination and Stopping Conditions for the Multi-Armed Bandit and Reinforcement Learning Problems. JMLR, 2006."
+    },
+    {
+      "page": 15,
+      "text": "P. Lu, C. Tao and X. Zhang. Variance-Dependent Best Arm Identification. UAI, 2021."
+    }
+  ],
+  "25794455": [
+    {
+      "page": 13,
+      "text": "N. Sauer. On the density of families of sets. Journal of Combinatorial Theory A, 13:145–147, 1972."
+    },
+    {
+      "page": 13,
+      "text": "I. Attias, S. Hanneke and A. Ramaswami. Tradeoffs between mistakes and ERM oracle calls in online and transductive online learning. NeurIPS, 2025."
+    },
+    {
+      "page": 13,
+      "text": "X. Li. An exponential deterministic–randomized gap in ERM-oracle complexity for thresholds on an unknown order. arXiv:2609.10196v1, 2026."
+    },
+    {
+      "page": 13,
+      "text": "N. Littlestone. Learning quickly when irrelevant attributes abound: A new linearthreshold algorithm. Machine Learning, 2:285–318, 1988."
+    },
+    {
+      "page": 13,
+      "text": "C. Wu. The complexity of oracle-efficient realizable transductive learning. arXiv:2611.28757v2, 2026."
+    },
+    {
+      "page": 13,
+      "text": "A. Kozachinskiy and T. Steifer. Simple online learning with consistent oracle. COLT, PMLR 247:3241–3256, 2024."
+    },
+    {
+      "page": 13,
+      "text": "X. Zhou. The exponential rate of online learning with a consistent oracle. Zenodo, 2026."
+    },
+    {
+      "page": 13,
+      "text": "T. Kocák, G. Neu, M. Valko and R. Munos. Efficient learning by implicit exploration in bandit problems with side observations. NeurIPS, 2014."
+    },
+    {
+      "page": 13,
+      "text": "G. Neu. Explore no more: Improved high-probability regret bounds for non-stochastic bandits. NeurIPS, 2015."
+    },
+    {
+      "page": 13,
+      "text": "L. Mendo. An asymptotically optimal Bernoulli factory for certain functions that can be expressed as power series. Stochastic Processes and their Applications, 129(11):4366–4384, 2019."
+    },
+    {
+      "page": 14,
+      "text": "I. Attias, S. Hanneke and A. Ramaswami. Regret-oracle complexity tradeoffs in agnostic online learning. arXiv:2605.07155v2, 2026."
+    }
+  ],
+  "25794448": [
+    {
+      "page": 13,
+      "text": "N. Littlestone. Learning quickly when irrelevant attributes abound: A new linearthreshold algorithm. Machine Learning, 2:285–318, 1988."
+    },
+    {
+      "page": 13,
+      "text": "A. Assos, I. Attias, Y. Dagan, C. Daskalakis and M. K. Fishelson. Online learning and solving infinite games with an ERM oracle. COLT, PMLR 195:274–324, 2023."
+    },
+    {
+      "page": 13,
+      "text": "A. Kozachinskiy and T. Steifer. Simple online learning with consistent oracle. COLT, PMLR 247:3241–3256, 2024."
+    },
+    {
+      "page": 13,
+      "text": "X. Zhou. The exponential rate of online learning with a consistent oracle. Zenodo, 2026."
+    },
+    {
+      "page": 13,
+      "text": "I. Attias, S. Hanneke and A. Ramaswami. Tradeoffs between mistakes and ERM oracle calls in online and transductive online learning. NeurIPS, 2025 (preprint 2506.00135)."
+    },
+    {
+      "page": 13,
+      "text": "I. Attias, S. Hanneke and A. Ramaswami. Regret-oracle complexity tradeoffs in agnostic online learning. arXiv:2605.07155v2, 2026."
+    },
+    {
+      "page": 13,
+      "text": "Z. Chase and I. Mehalel. Optimal randomized proper online learning. arXiv:2609.21445, 2026."
+    },
+    {
+      "page": 13,
+      "text": "G. Chen. Online learnability at the optimal scale: Sharp rates for sequential scalesensitive shattering, v7. Zenodo, 2026."
+    },
+    {
+      "page": 13,
+      "text": "D. Blackwell. An analog of the minimax theorem for vector payoffs. Pacific Journal of Mathematics, 6:1–8, 1956."
+    },
+    {
+      "page": 14,
+      "text": "Y. Freund and R. E. Schapire. A decision-theoretic generalization of on-line learning and an application to boosting. Journal of Computer and System Sciences, 55(1):119– 139, 1997."
+    },
+    {
+      "page": 14,
+      "text": "M. Zinkevich. Online convex programming and generalized infinitesimal gradient ascent. ICML, 2003."
+    },
+    {
+      "page": 14,
+      "text": "D. Haussler and E. Welzl. Epsilon-nets and simplex range queries. Discrete & Computational Geometry, 2:127–151, 1987."
+    },
+    {
+      "page": 14,
+      "text": "S. Ben-David. 2 notes on classes with Vapnik–Chervonenkis dimension 1. arXiv:1507.05307, 2015. Section 2."
+    },
+    {
+      "page": 14,
+      "text": "O. Goldreich. On parallel repetition of interactive proof systems. February 7, 2025."
+    }
+  ],
+  "25794412": [
+    {
+      "page": 13,
+      "text": "L. Birgé. Model selection via testing: an alternative to (penalized) maximum likelihood estimators. Annales de l’Institut Henri Poincaré, Probabilités et Statistiques, 42:273–325, 2006."
+    },
+    {
+      "page": 13,
+      "text": "C. Borell. The Brunn–Minkowski inequality in Gauss space. Inventiones Mathematicae, 30:207–216, 1975."
+    },
+    {
+      "page": 13,
+      "text": "A. Dvoretzky, A. Wald, and J. Wolfowitz. Elimination of randomization in certain statistical decision procedures and zero-sum two-person games. Annals of Mathematical Statistics, 22:1–21, 1951."
+    },
+    {
+      "page": 13,
+      "text": "Z. Jia, Y. Polyanskiy, and Y. Wu. Entropic characterization of optimal rates for learning Gaussian mixtures. In Conference on Learning Theory, PMLR 195:4296–4335, 2023."
+    },
+    {
+      "page": 13,
+      "text": "T. Kaji. The Hellinger bounds on the Kullback–Leibler divergence and the Bernstein norm. arXiv:2601.17860, 2026."
+    },
+    {
+      "page": 13,
+      "text": "J. Lee and C. Ma. Dimension-free comparison inequalities between f -divergences for Gaussian location mixtures. arXiv:2610.25070, 2026."
+    },
+    {
+      "page": 13,
+      "text": "V. N. Sudakov and B. S. Tsirel’son. Extremal properties of half-spaces for spherically invariant measures. Journal of Soviet Mathematics, 9:9–18, 1978."
+    }
+  ],
+  "25794401": [
+    {
+      "page": 12,
+      "text": "J. Chalopin, V. Chepoi, S. Moran, and M. K. Warmuth. Unlabeled sample compression schemes and corner peelings for ample and maximum classes. Journal of Computer and System Sciences, 127:1–28, 2022. Preprint with Proposition 5.2."
+    },
+    {
+      "page": 12,
+      "text": "Z. Chase, B. Chornomaz, S. Hanneke, S. Moran, and A. Yehudayoff. Dual VC dimension obstructs sample compression by embeddings. In Conference on Learning Theory, PMLR 247:923–946, 2024."
+    },
+    {
+      "page": 12,
+      "text": "V. Chepoi and M. Maat. Ample sets in Cartesian products. arXiv:2607.04014, 2026."
+    },
+    {
+      "page": 12,
+      "text": "S. Floyd and M. K. Warmuth. Sample compression, learnability, and the Vapnik– Chervonenkis dimension. Machine Learning, 21:269–304, 1995."
+    },
+    {
+      "page": 12,
+      "text": "S. Hanneke. The star number and eluder dimension: elementary observations about the dimensions of disagreement. In Conference on Learning Theory, PMLR 247:2308–2359, 2024."
+    },
+    {
+      "page": 12,
+      "text": "D. Kuzmin and M. K. Warmuth. Unlabeled compression schemes for maximum classes. Journal of Machine Learning Research, 8:2047–2081, 2007."
+    },
+    {
+      "page": 12,
+      "text": "S. Moran. Shattering-extremal systems. Master’s thesis, 2012. arXiv:1211.2980."
+    },
+    {
+      "page": 12,
+      "text": "S. Moran and M. K. Warmuth. Labeled compression schemes for extremal classes. In Algorithmic Learning Theory, LNCS 9925, pp. 34–49, 2016."
+    },
+    {
+      "page": 12,
+      "text": "B. I. P. Rubinstein and J. H. Rubinstein. A geometric approach to sample compression. Journal of Machine Learning Research, 13:1221–1261, 2012."
+    },
+    {
+      "page": 12,
+      "text": "J. H. Rubinstein, B. I. P. Rubinstein, and P. L. Bartlett. Bounding embeddings of VC classes into maximum classes. In Measures of Complexity, pp. 303–325. Springer, 2015."
+    },
+    {
+      "page": 12,
+      "text": "J. Zhou, H. Rong, and C. Lin. Stable sample compression and recursive teaching at finite Littlestone dimension. arXiv:2612.25536, 2026."
+    }
+  ],
+  "25794362": [
+    {
+      "page": 13,
+      "text": "H. Ashtiani, S. Ben-David, N. J. A. Harvey, C. Liaw, A. Mehrabian, and Y. Plan. Near-optimal sample complexity bounds for robust learning of Gaussian mixtures via compression schemes. JACM 67(6), 2020. Final author-hosted PDF."
+    },
+    {
+      "page": 13,
+      "text": "T. Lechner and S. Ben-David. Inherent limitations of dimensions for characterizing learnability of distribution classes. COLT 2024. https://proceedings.mlr.press/v247/lechner24a.html."
+    },
+    {
+      "page": 13,
+      "text": "T. Lechner and S. Ben-David. No scale sensitive dimension for distribution learning. ALT, PMLR 313:1–27, 2026. https://proceedings.mlr.press/v313/lechner26a.html."
+    },
+    {
+      "page": 13,
+      "text": "P. Turner, J. Liu and P. Rigollet. A statistical perspective on coreset density estimation. AISTATS, PMLR 130:2512–2520, 2021. Paper and supplement."
+    },
+    {
+      "page": 13,
+      "text": "S. Ben-David, A. Bie, G. Kamath and T. Lechner. Distribution learnability and robustness. NeurIPS 2023. https://arxiv.org/abs/2406.17814."
+    },
+    {
+      "page": 13,
+      "text": "A. Boushehrian and A. Najafi. Provable bounds for the learnability of samplecompressible families from noisy samples. ICML, PMLR 306:9430–9466, 2026. https://proceedings.mlr.press/v306/boushehrian26a.html."
+    },
+    {
+      "page": 13,
+      "text": "S. Ben-David, A. Bie, C. L. Canonne, G. Kamath and V. Singhal. Private distribution learning with public data: the view from sample compression. NeurIPS 2023. https://arxiv.org/abs/2308.06239."
+    },
+    {
+      "page": 13,
+      "text": "M. Afzali, H. Ashtiani, A. Bie, G. Kamath, P. Liu, A. Mouzakis, and V. Singhal. Actually, all learnable distribution classes are privately learnable. Preprint, 2026. https://arxiv.org/abs/2610.28878."
+    },
+    {
+      "page": 14,
+      "text": "Y. Yang and A. R. Barron. Information-theoretic determination of minimax rates of convergence. Annals of Statistics, 27(5):1564–1599, 1999. Author-hosted paper."
+    },
+    {
+      "page": 14,
+      "text": "P. E. Jacob, J. O’Leary and Y. F. Atchadé. Unbiased Markov chain Monte Carlo methods with couplings. JRSS B, 82(3):543–600, 2020. doi:10.1111/rssb.12336."
+    },
+    {
+      "page": 14,
+      "text": "A. Dvoretzky, A. Wald and J. Wolfowitz. Relations among certain ranges of vector measures. Pacific Journal of Mathematics, 1(1):59–74, 1951. Article."
+    },
+    {
+      "page": 14,
+      "text": "D. P. Bertsekas and S. E. Shreve. Stochastic Optimal Control: The Discrete-Time Case. Academic Press, 1978, Section 7.7. Author-hosted book."
+    },
+    {
+      "page": 14,
+      "text": "I. Aden-Ali, H. Ashtiani and C. Liaw. Privately learning mixtures of axis-aligned Gaussians. NeurIPS 2021. https://arxiv.org/abs/2106.02162."
+    }
+  ],
+  "25794183": [
+    {
+      "page": 13,
+      "text": "S. Goldwasser, A. T. Kalai, Y. T. Kalai, and O. Montasser. Beyond Perturbations: Learning Guarantees with Arbitrary Adversarial Test Examples. NeurIPS 2020."
+    },
+    {
+      "page": 13,
+      "text": "A. T. Kalai and V. Kanade. Efficient Learning with Arbitrary Covariate Shift. ALT 2021."
+    },
+    {
+      "page": 13,
+      "text": "A. Klivans, K. Stavropoulos, and A. Vasilyan. Testable Learning with Distribution Shift. COLT 2024."
+    },
+    {
+      "page": 13,
+      "text": "S. Patel, A. Klivans, K. Stavropoulos, and A. Vasilyan. Equivalence of Coarse and Fine-Grained Models for Learning with Distribution Shift. COLT 2026."
+    },
+    {
+      "page": 13,
+      "text": "Y. Wang. PQ and TDS learning are equivalent for each fixed training distribution. Zenodo v1.0.0, December 16, 2026."
+    },
+    {
+      "page": 13,
+      "text": "E. Price and D. P. Woodruff. Lower Bounds for Adaptive Sparse Recovery. SODA 2013."
+    },
+    {
+      "page": 13,
+      "text": "E. Arias-Castro, E. J. Candès, and M. A. Davenport. On the Fundamental Limits of Adaptive Sensing. IEEE Transactions on Information Theory, 2013."
+    },
+    {
+      "page": 13,
+      "text": "R. M. Castro. Adaptive sensing performance lower bounds for sparse signal detection and support estimation. Bernoulli, 2014."
+    },
+    {
+      "page": 14,
+      "text": "D. Zhang and H. Sun. Query complexity and noise sensitivity share a threshold in the binary perceptron. arXiv:2612.24697v1, 2026."
+    },
+    {
+      "page": 14,
+      "text": "J. Nunley. Stable Gaussian projections and adaptive linear measurements. Hexagon 2612.05496v2, December 2026."
+    },
+    {
+      "page": 14,
+      "text": "V. Feldman. A General Characterization of the Statistical Query Complexity. COLT 2017."
+    },
+    {
+      "page": 14,
+      "text": "J. Lange and M. Qiao. Limitations of Membership Queries in Testable Learning. ITCS 2026."
+    },
+    {
+      "page": 14,
+      "text": "L. Plaskota and P. Siedlecki. Worst case tractability of linear problems in the presence of noise: Linear information. arXiv:2303.16328, 2023."
+    },
+    {
+      "page": 14,
+      "text": "G. W. Wasilkowski and H. Woźniakowski. Average case optimal algorithms in Hilbert spaces. J. Approximation Theory, 1986."
+    },
+    {
+      "page": 14,
+      "text": "P. Ding. Leverage Scores and Leave-One-Out Formulas. In Linear Model and Extensions, 2026."
+    },
+    {
+      "page": 14,
+      "text": "Y. Polyanskiy and Y. Wu. Information Theory: From Coding to Learning, book draft, Section 2.6."
+    },
+    {
+      "page": 14,
+      "text": "W.-N. Chen and I.-H. Wang. Partial Data Extraction via Noisy Histogram Queries: Information Theoretic Bounds. ISIT 2017."
+    },
+    {
+      "page": 14,
+      "text": "Y.-H. Li and I.-H. Wang. Non-adaptive Combinatorial Quantitative Group Testing with Adversarially Perturbed Measurements. arXiv:2101.12653v3, 2022."
+    },
+    {
+      "page": 14,
+      "text": "K. Stavropoulos. Multiaccuracy as an Error Benchmark for Learning with Distribution Shift. 2026."
+    },
+    {
+      "page": 14,
+      "text": "I. Diakonikolas, G. Iakovidis, D. M. Kane, and M. Ma. Gaussian Partitioning for Reliable Learning of Multi-Index Models. 2026."
+    },
+    {
+      "page": 14,
+      "text": "N. Tan, P. Pascual Cobo and R. Venkataramanan. Quantitative group testing and pooled data in the linear regime with sublinear tests."
+    },
+    {
+      "page": 14,
+      "text": "A. Martinsson. Optimal schemes for combinatorial query problems with integer feedback. arXiv:2203.09496v4, 2023."
+    },
+    {
+      "page": 14,
+      "text": "G. Koshevoy and K. Mosler. Zonoid Trimming for Multivariate Distributions. Annals of Statistics 25(5), 1998–2017, 1997."
+    },
+    {
+      "page": 14,
+      "text": "J. Duchi. Statistics and Information Theory. Lecture notes, November 18, 2025."
+    },
+    {
+      "page": 15,
+      "text": "S. Csörgő. Rates of uniform convergence for the empirical characteristic function. Acta Sci. Math. 48, 97–102, 1985."
+    },
+    {
+      "page": 15,
+      "text": "B. A. Myers. The information advantage of adaptive linear experiments. Zenodo, 2026."
+    },
+    {
+      "page": 15,
+      "text": "C. Aksoylar and V. Saligrama. Information-Theoretic Bounds for Adaptive Sparse Recovery. 2014."
+    },
+    {
+      "page": 15,
+      "text": "D. Russo and J. Zou. Controlling Bias in Adaptive Data Analysis Using Information Theory. AISTATS 2016."
+    },
+    {
+      "page": 15,
+      "text": "Y. Bu, S. Zou and V. V. Veeravalli. Tightening Mutual Information Based Bounds on Generalization Error. IEEE Journal on Selected Areas in Information Theory, 2020."
+    },
+    {
+      "page": 15,
+      "text": "C. Jung, K. Ligett, S. Neel, A. Roth, S. Sharifi-Malvajerdi and M. Shenfeld. A New Analysis of Differential Privacy’s Generalization Guarantees. arXiv:1909.03577."
+    },
+    {
+      "page": 15,
+      "text": "M. Shenfeld and K. Ligett. Generalization in the Face of Adaptivity: A Bayesian Perspective. NeurIPS 2023."
+    },
+    {
+      "page": 15,
+      "text": "T. Steinke and L. Zakynthinou. Reasoning about generalization via conditional mutual information. COLT 2020."
+    },
+    {
+      "page": 15,
+      "text": "Z. He. The sharp leading constant for adaptive binary coin weighing. WRS-P004575- v1, 2026."
+    },
+    {
+      "page": 15,
+      "text": "B. A. Myers. Sharp universal history counts for adaptive linear measurements. Zenodo, 2026."
+    },
+    {
+      "page": 15,
+      "text": "T. Blumensath and M. E. Davies. Sampling theorems for signals from the union of finite-dimensional linear subspaces. IEEE Trans. Inf. Theory, 2009."
+    },
+    {
+      "page": 15,
+      "text": "Fixed-source testable and selective learning. Preprint record 10.5281/zenodo.25644140 (withdrawn) and accompanying precision notes."
+    },
+    {
+      "page": 15,
+      "text": "J. Scarlett and V. Cevher. Phase Transitions in the Pooled Data Problem. NeurIPS 2017."
+    },
+    {
+      "page": 15,
+      "text": "J. Karhumäki, A. Saarela, and L. Q. Zamboni. On a generalization of Abelian equivalence and complexity of infinite words. Journal of Combinatorial Theory, Series A, 2013."
+    },
+    {
+      "page": 15,
+      "text": "W. Hoeffding. Probability inequalities for sums of bounded random variables. Journal of the American Statistical Association, 58(301):13–30, 1963."
+    },
+    {
+      "page": 15,
+      "text": "S. Marcovich and E. Yaakobi. Reconstruction of strings from their substrings spectrum. IEEE Transactions on Information Theory, 67(7), 2021."
+    }
+  ],
+  "25784196": [
+    {
+      "page": 34,
+      "text": "O. Aichholzer, F. Aurenhammer and H. Krasser. Enumerating order types for small point sets with applications. Order 19 (2002), 265–281. doi:10.1023/A:1021231927255."
+    },
+    {
+      "page": 34,
+      "text": "O. Aichholzer, Y. Higashikawa, J. Orthaber, D. Perz, B. Vogtenhuber and A. Weinberger. Minimum-weight outerplane Laman graphs. WALCOM, 2026. doi:10.1007/978-981-95-7127-7_2."
+    },
+    {
+      "page": 34,
+      "text": "D. Avis, N. Katoh, M. Ohsaki, I. Streinu and S. Tanigawa. Enumerating constrained non-crossing minimally rigid frameworks. arXiv:math/0608102."
+    },
+    {
+      "page": 34,
+      "text": "H. L. Bodlaender, M. Cygan, S. Kratsch and J. Nederlof. Solving weighted and counting variants of connectivity problems parameterized by treewidth deterministically in single exponential time. arXiv:1211.1505."
+    },
+    {
+      "page": 34,
+      "text": "J. Cano and J. Le Ny. Ranging-based localizability optimization for mobile robotic networks. arXiv:2202.00756."
+    },
+    {
+      "page": 34,
+      "text": "M. Singh and W. Xie. Approximation algorithms for D-optimal design. arXiv:1802. 08372."
+    },
+    {
+      "page": 34,
+      "text": "F. Eisenbrand, M. Haeberle and N. Singer. An improved bound on sums of square roots via the subspace theorem. SoCG, LIPIcs 293 (2024), 54:1–54:8. doi:10.4230/LIPIcs.SoCG.2024.54."
+    },
+    {
+      "page": 34,
+      "text": "D. Eppstein. k-best enumeration. 2014. arXiv:1412.5075."
+    },
+    {
+      "page": 34,
+      "text": "F. V. Fomin, D. Lokshtanov, F. Panolan and S. Saurabh. Efficient computation of representative sets with applications in parameterized and exact algorithms. arXiv:1304.4626."
+    },
+    {
+      "page": 34,
+      "text": "R. Gurjar, K. Rothmund and T. Thierauf. 2D minimal graph rigidity is in NC for onecrossing-minor-free graphs. STACS, LIPIcs 364 (2026), 49:1–49:22. doi:10.4230/LIPIcs.STACS.2026.49."
+    },
+    {
+      "page": 34,
+      "text": "R. Haas, D. Orden, G. Rote, F. Santos, B. Servatius, H. Servatius, D. Souvaine, I. Streinu and W. Whiteley. Planar minimally rigid graphs and pseudo-triangulations. arXiv:math/ 0307347."
+    },
+    {
+      "page": 34,
+      "text": "Y. Higashikawa, K. Iida and T. Shiota. A reverse search algorithm for computing minimum-weight plane Laman graphs. CCCG, 2026, 278–284."
+    },
+    {
+      "page": 34,
+      "text": "Y. Higashikawa, S. Namura and T. Shiota. An XP algorithm for Euclidean minimumweight plane Laman graphs. CCCG, 2026, 271–277."
+    },
+    {
+      "page": 34,
+      "text": "M. Hoffmann and Y. Okamoto. The minimum weight triangulation problem with few inner points. Computational Geometry 34 (2006), 149–158."
+    },
+    {
+      "page": 34,
+      "text": "T. B. Hughes. Extending minimum tours to plane Laman graphs under strict uncrossing and subtour exactness. Preprint, 2026. doi:10.5281/zenodo.25707715."
+    },
+    {
+      "page": 34,
+      "text": "T. K. Dey, M. B. Dillencourt, S. K. Ghosh and J. M. Cahill. Triangulating with high connectivity. Computational Geometry 8 (1997), 39–56. doi:10.1016/S0925-7721(96)00003-X."
+    },
+    {
+      "page": 35,
+      "text": "H. Fuchs, Z. M. Kedem and S. P. Uselton. Optimal surface reconstruction from planar contours. Communications of the ACM 20 (1977), 693–702. doi:10.1145/359842.359846."
+    },
+    {
+      "page": 35,
+      "text": "C. Király and A. Mihálykó. Globally rigid augmentation of rigid graphs. SIAM Journal on Discrete Mathematics 36 (2022), 2473–2496. doi:10.1137/21M1432417."
+    },
+    {
+      "page": 35,
+      "text": "B. Hendrickson. Conditions for unique graph realizations. SIAM Journal on Computing 21 (1992), 65–84. doi:10.1137/0221008."
+    },
+    {
+      "page": 35,
+      "text": "B. Jackson and T. Jordán. Connected rigidity matroids and unique realizations of graphs. Journal of Combinatorial Theory, Series B 94 (2005), 1–29. doi:10.1016/j.jctb.2004.11.002."
+    },
+    {
+      "page": 35,
+      "text": "T. Jordán. Minimum size highly redundantly rigid graphs in the plane. Graphs and Combinatorics 37 (2021), 1415–1431. doi:10.1007/s00373-021-02327-4."
+    },
+    {
+      "page": 35,
+      "text": "T. Jordán and S. Villányi. Globally linked pairs and cheapest globally rigid supergraphs. SIAM Journal on Discrete Mathematics 39 (2025), 1520–1544. doi:10.1137/24M1639671."
+    },
+    {
+      "page": 35,
+      "text": "D. Marx and T. Miltzow. Peeling and nibbling the cactus. Subexponential-time algorithms for counting triangulations and related problems. SoCG, 2016. arXiv:1603.07340."
+    },
+    {
+      "page": 35,
+      "text": "G. L. Miller. Finding small simple cycle separators for 2-connected planar graphs. Journal of Computer and System Sciences 32 (1986), 265–279. doi:10.1016/0022-0000(86)90030-9."
+    },
+    {
+      "page": 35,
+      "text": "G. Laman. On graphs and rigidity of plane skeletal structures. Journal of Engineering Mathematics 4 (1970), 331–340. doi:10.1007/BF01534980."
+    },
+    {
+      "page": 35,
+      "text": "D. Marx, G. S. Sankar and P. Schepper. Anti-Factor is FPT parameterized by treewidth and list size (but counting is hard). IPEC, LIPIcs 249 (2022), 22:1–22:23. doi:10.4230/LIPIcs.IPEC.2022.22."
+    },
+    {
+      "page": 35,
+      "text": "M. Sharir and A. Sheffer. Counting triangulations of planar point sets. arXiv:0911.3352."
+    }
+  ],
+  "25758569": [
+    {
+      "page": 8,
+      "text": "Jack Edmonds and Richard M. Karp. Theoretical improvements in algorithmic efficiency for network flow problems. Journal of the ACM 19(2), 248–264, 1972. doi:10.1145/321694.321699."
+    },
+    {
+      "page": 8,
+      "text": "Alexander Hall and Christos Papadimitriou. Approximating the distortion. In AP- PROX/RANDOM, LNCS 3624, 111–122, 2005. doi:10.1007/11538462_10."
+    },
+    {
+      "page": 8,
+      "text": "Tom He. The complexity of one-dimensional Gromov–Wasserstein transport. 2026. Hexagon 2612.05866v1."
+    },
+    {
+      "page": 8,
+      "text": "Alexander O. Ivanov and Alexey A. Tuzhilin. Gromov–Hausdorff distance, irreducible correspondences, Steiner problem, and minimal fillings. 2016. arXiv:1604.06116."
+    },
+    {
+      "page": 8,
+      "text": "Sushovan Majhi. A constant-factor approximation of the Gromov–Hausdorff distance in the plane. 2026. arXiv:2606.17051v2."
+    },
+    {
+      "page": 8,
+      "text": "Sushovan Majhi, Jeffrey Vitter, and Carola Wenk. Approximating Gromov–Hausdorff distance in Euclidean space. Computational Geometry 116, 102034, 2024. doi:10.1016/j.comgeo.2023.102034. Full version arXiv:1912.13008v3."
+    },
+    {
+      "page": 8,
+      "text": "Facundo Mémoli. Gromov–Wasserstein distances and the metric approach to object matching. Foundations of Computational Mathematics 11, 417–487, 2011. doi:10.1007/s10208-011-9093-5."
+    }
+  ],
+  "25758586": [
+    {
+      "page": 11,
+      "text": "Federico Ardila and Sara Billey. Flag arrangements and triangulations of products of simplices. Advances in Mathematics 214, 495–524, 2007. arXiv:math/0605598, Section 2."
+    },
+    {
+      "page": 11,
+      "text": "Leonard Asimow and Ben Roth. The rigidity of graphs. Transactions of the American Mathematical Society 245, 279–289, 1978. doi:10.1090/S0002-9947-1978-0511410-9."
+    },
+    {
+      "page": 11,
+      "text": "David Beers, Heather A. Harrington, Jacob Leygonie, Uzu Lim, and Louis Theran. Fibers of point cloud persistence. 2024. arXiv:2411.08201v1, especially Section 7, Lemma 64 and Conjecture 66."
+    },
+    {
+      "page": 11,
+      "text": "James Cruickshank, Fatemeh Mohammadi, Anthony Nixon, and Shin-ichi Tanigawa. Identifiability of points and rigidity of hypergraphs under algebraic constraints. Journal of the London Mathematical Society 114(1), e70633, 2026. doi:10.1112/jlms.70633."
+    },
+    {
+      "page": 12,
+      "text": "Louis Theran. Problems on circumsphere rigidity. In Theory and Algorithms in Graph Rigidity and Algebraic Statistics, NII Shonan Meeting Report 211, p. 17, meeting of September 2024. Meeting report."
+    }
+  ],
+  "25758585": [
+    {
+      "page": 14,
+      "text": "Marcos Cossarini. Discrete surfaces with length and area and minimal fillings of the circle. 2020. arXiv:2009.02415, Section 11.4."
+    },
+    {
+      "page": 14,
+      "text": "Vincent Delecroix, Oscar Fontaine, and Arnaud de Mesmay. On the size of k-irreducible triangulations. In SoCG, LIPIcs 367, 38:1–38:16, 2026. doi:10.4230/LIPIcs.SoCG.2026.38. Full version arXiv:2603.20030v2."
+    },
+    {
+      "page": 14,
+      "text": "Steve Fisk and Bojan Mohar. Surface triangulations with isometric boundary. Discrete Mathematics 134, 49–62, 1994. doi:10.1016/0012-365X(93)E0059-D."
+    },
+    {
+      "page": 14,
+      "text": "Tobias Fritz. Velocity polytopes of periodic graphs and a no-go theorem for digital physics. Discrete Mathematics 313(12), 1289–1301, 2013. doi:10.1016/j.disc.2013.02.010. See also the historical note in arXiv:1109.1963v3."
+    },
+    {
+      "page": 14,
+      "text": "Sergei Ivanov. Filling minimality of Finslerian 2-discs. Proceedings of the Steklov Institute of Mathematics 273(1), 176–190, 2011. doi:10.1134/S0081543811040079. See arXiv:0910.2257v2, Section 3."
+    },
+    {
+      "page": 14,
+      "text": "Serge Lawrencenko. Irreducible triangulations of a torus. Ukrain. Geom. Sb. 30, 52–62, 1987."
+    },
+    {
+      "page": 14,
+      "text": "Sebastian Melzer. k-irreducible triangulations of 2-manifolds. Doctoral dissertation, Technische Universität Dresden, 2019. German National Library, especially pp. 72 and 93–96."
+    },
+    {
+      "page": 14,
+      "text": "Thom Sulanke. Irreducible triangulations of low genus surfaces. 2006. arXiv:math/0606690, Table 1."
+    }
+  ],
+  "25758592": [
+    {
+      "page": 10,
+      "text": "T. J. Richardson. Approximation of planar convex sets from hyperplane probes. Discrete & Computational Geometry 18(2), 151–177, 1997. doi:10.1007/PL00009313."
+    },
+    {
+      "page": 10,
+      "text": "Günter Rote. The convergence rate of the Sandwich algorithm for approximating convex functions. Computing 48, 337–361, 1992. doi:10.1007/BF02238642."
+    },
+    {
+      "page": 10,
+      "text": "Thomas Schibler, Jie Xue, and Jiumu Zhu. Approximating convex hulls via range queries. In 42nd International Symposium on Computational Geometry, LIPIcs 367, 89:1–89:15, 2026. doi:10.4230/LIPIcs.SoCG.2026.89. Full version arXiv:2603.20943v1, Theorems 30 and 33."
+    },
+    {
+      "page": 10,
+      "text": "Max Simchowitz, Kevin Jamieson, Jordan W. Suchow, and Thomas L. Griffiths. Adaptive sampling for convex regression. 2018. arXiv:1808.04523."
+    }
+  ],
+  "25758571": [
+    {
+      "page": 9,
+      "text": "Subhransu S. Bhattacharjee, Dylan Campbell, and Rahul Shome. Globally optimal correspondence-free planar point set alignment. arXiv:2610.10408v2, 2026. The full matrix conjecture appears in Appendix F.8.1. Earlier version arXiv:2610.10408v1, under the title Rubix: Global Correspondence-Free Point Set Alignment through Assignment Geometry, Appendix B.3.1."
+    },
+    {
+      "page": 9,
+      "text": "Kshitij Gajjar and Jaikumar Radhakrishnan. Parametric shortest paths in planar graphs. In 60th IEEE Symposium on Foundations of Computer Science, 876–895, 2019. doi:10.1109/FOCS.2019.00057. Full version arXiv:1811.05115v3, Appendices B and C."
+    },
+    {
+      "page": 9,
+      "text": "Pavel Hrubeš and Amir Yehudayoff. Shadows of Newton polytopes. In Computational Complexity Conference, LIPIcs 200, 9:1–9:23, 2021. doi:10.4230/LIPIcs.CCC.2021.9."
+    },
+    {
+      "page": 9,
+      "text": "Clément Soubrier, Geoffrey Woollard, Andrew Warren, and Khanh Dao Duc. Beyond Procrustes distances: A multilinear Gromov–Wasserstein distance capturing chirality. 2026. arXiv:2608.27774."
+    }
+  ],
+  "25758556": [
+    {
+      "page": 8,
+      "text": "Anders Björner and Gil Kalai. An extended Euler–Poincaré theorem. Acta Mathematica 161, 279–303, 1988. doi:10.1007/BF02392300."
+    },
+    {
+      "page": 8,
+      "text": "Jiun Cho and Hubert Wagner. Counting configurations in cubical geometry. In 38th Canadian Conference on Computational Geometry, 250–257, 2026. Conference proceedings, Conjecture 1 on p. 255."
+    },
+    {
+      "page": 8,
+      "text": "Pimeng Dai and Li Yu. On simplicial complexes with extremal total Betti number and total bigraded Betti number. 2024. arXiv:2407.19423."
+    },
+    {
+      "page": 8,
+      "text": "Robin Forman. A user’s guide to discrete Morse theory. Séminaire Lotharingien de Combinatoire 48, B48c, 2002."
+    },
+    {
+      "page": 8,
+      "text": "Vanessa Robins, Peter John Wood, and Adrian P. Sheppard. Theory and algorithms for constructing discrete Morse complexes from grayscale digital images. IEEE Transactions on Pattern Analysis and Machine Intelligence 33(8), 1646–1658, 2011. doi:10.1109/TPAMI.2011.95."
+    },
+    {
+      "page": 8,
+      "text": "Hubert Wagner. Slice, simplify and stitch: Topology-preserving simplification scheme for massive voxel data. In SoCG, LIPIcs 258, 60:1–60:16, 2023. doi:10.4230/LIPIcs.SoCG.2023.60."
+    }
+  ],
+  "25714556": [
+    {
+      "page": 17,
+      "text": "J. Bochnak, M. Coste, and M.-F. Roy. Real Algebraic Geometry. Springer, 1998, Chapter 2."
+    },
+    {
+      "page": 17,
+      "text": "N. Dym and S. J. Gortler. Low-dimensional invariant embeddings for universal geometric learning. Foundations of Computational Mathematics. doi:10.1007/s10208-024-09641-2. Theorem numbering follows arXiv:2205.02956."
+    },
+    {
+      "page": 17,
+      "text": "J. Heintz. Definability and fast quantifier elimination in algebraically closed fields. Theoretical Computer Science 24, 239–277, 1983. doi:10.1016/0304-3975(83)90002-6."
+    },
+    {
+      "page": 17,
+      "text": "J. Heintz and C. P. Schnorr. Testing polynomials which are easy to compute. Proceedings of the 12th ACM Symposium on Theory of Computing, 262–272, 1980."
+    },
+    {
+      "page": 17,
+      "text": "Á. Kurusa. Visual distinguishability of segments. International Electronic Journal of Geometry 6(1), 56–67, 2013."
+    },
+    {
+      "page": 17,
+      "text": "Á. Kurusa. Finding needles in a haystack. Discrete & Computational Geometry 65, 470– 475, 2021. doi:10.1007/s00454-020-00217-9."
+    },
+    {
+      "page": 17,
+      "text": "J. T. Schwartz. Fast probabilistic algorithms for verification of polynomial identities. Journal of the ACM 27(4), 701–717, 1980. doi:10.1145/322217.322225."
+    }
+  ],
+  "25714558": [
+    {
+      "page": 15,
+      "text": "A. Bobenko and I. Izmestiev. Alexandrov’s theorem, weighted Delaunay triangulations, and mixed volumes. Ann. Inst. Fourier 58, 447–505, 2008. Author PDF."
+    },
+    {
+      "page": 15,
+      "text": "S. Dowdall. Dilatation versus self-intersection number for point-pushing pseudo-Anosov homeomorphisms. Journal of Topology, 2011. arXiv:1004.3936."
+    },
+    {
+      "page": 15,
+      "text": "T. Horiyama and W. Shoji. Edge Unfoldings of Platonic Solids Never Overlap. CCCG, 65–70, 2011. Proceedings PDF."
+    },
+    {
+      "page": 15,
+      "text": "J. Milnor. On Lattès Maps. Stony Brook IMS preprint 2004/01. Primary PDF, §4."
+    },
+    {
+      "page": 16,
+      "text": "MIT CompGeom Group, H. A. Akitaya, E. D. Demaine, F. Frei, S. Langerman, A. Lubiw, J. O’Rourke. Overlapping Unfoldings of Cones and Convex Polyhedra. CCCG 2026. arXiv:2607.09606."
+    },
+    {
+      "page": 16,
+      "text": "J. O’Rourke. On Flat Polyhedra deriving from Alexandrov’s Theorem. Author PDF, 2018."
+    },
+    {
+      "page": 16,
+      "text": "W. P. Thurston. Shapes of polyhedra and triangulations of the sphere. Geometry & Topology Monographs 1, 511–549, 1998. arXiv:math/9801088."
+    },
+    {
+      "page": 16,
+      "text": "L. Zawallich and R. Pajarola. Unfolding via mesh approximation using surface flows. Computer Graphics Forum 43(2), e15031, 2024. doi:10.1111/cgf.15031."
+    }
+  ],
+  "25714559": [
+    {
+      "page": 27,
+      "text": "R. J. Adler and J. E. Taylor. Random Fields and Geometry. Springer, 2007, §12.2."
+    },
+    {
+      "page": 27,
+      "text": "J. Cui, K. Xu, E. d’Eon, and W. Jarosz. Gaussian process implicit surfaces as participating media: realization-free rendering from level-crossing statistics. arXiv:2609.14695v1, 2026."
+    },
+    {
+      "page": 27,
+      "text": "N. Feldheim, O. Feldheim, and S. Muirhead. Persistence and entropic repulsion of stationary Gaussian fields with spectral singularity at the origin. arXiv:2605.20587v1, 2026."
+    },
+    {
+      "page": 27,
+      "text": "B. Genest and D. Coeurjolly. Uncertainty-aware geometry processing on Gaussian Process Implicit Surfaces. ACM Transactions on Graphics 45(4), 2026. doi:10.1145/3811280."
+    },
+    {
+      "page": 27,
+      "text": "Z. He. Persistence, conditional means and fixed-origin collapse under weak spectral assumptions. Zenodo, version 1.0, 2026."
+    },
+    {
+      "page": 27,
+      "text": "E. Heitz, J. Dupuy, C. Crassin, and C. Dachsbacher. The SGGX microflake distribution. ACM Transactions on Graphics 34(4), 2015. doi:10.1145/2766988."
+    },
+    {
+      "page": 27,
+      "text": "M. A. Klatt, M. Hörmann, and K. Mecke. Characterization of anisotropic Gaussian random fields by Minkowski tensors. Journal of Statistical Mechanics: Theory and Experiment 2022(4), 043301, 2022. doi:10.1088/1742-5468/ac5dc1."
+    },
+    {
+      "page": 27,
+      "text": "L. Mathis and M. Stecconi. Expectation of a random submanifold: the zonoid section. Annales Henri Lebesgue 7, 2024, Remark 6.4. doi:10.5802/ahl.214."
+    },
+    {
+      "page": 27,
+      "text": "G. Menon. Gaussian processes, the isometric embedding problem and turbulence. Technical report, 2020, §8."
+    },
+    {
+      "page": 28,
+      "text": "J. Nash. C 1 isometric imbeddings. Annals of Mathematics 60, 383–396, 1954."
+    },
+    {
+      "page": 28,
+      "text": "J. Nash. The imbedding problem for Riemannian manifolds. Annals of Mathematics 63(1), 20–63, 1956. doi:10.2307/1969989."
+    },
+    {
+      "page": 28,
+      "text": "R. L. Plackett. A reduction formula for normal multivariate integrals. Biometrika 41, 351–360, 1954. doi:10.1093/biomet/41.3-4.351."
+    },
+    {
+      "page": 28,
+      "text": "D. Seyb. Unbiased direct transmittance estimation for Gaussian process implicit surfaces. arXiv:2612.37980, 2026."
+    },
+    {
+      "page": 28,
+      "text": "D. Seyb, E. d’Eon, B. Bitterli, and W. Jarosz. From microfacets to participating media: a unified theory of light transport with stochastic geometry. ACM Transactions on Graphics 43(4), article 112, 2024. doi:10.1145/3658121."
+    },
+    {
+      "page": 28,
+      "text": "D. Slepian. The one-sided barrier problem for Gaussian noise. Bell System Technical Journal 41(2), 463–501, 1962. doi:10.1002/j.1538-7305.1962.tb02419.x."
+    },
+    {
+      "page": 28,
+      "text": "J. M. Sullivan. Curves of finite total curvature. arXiv:math/0606007v2, 2007, §5."
+    }
+  ],
+  "25714562": [
+    {
+      "page": 13,
+      "text": "E. D. Demaine, J. Diomidova, N. Jacobus, L. Kryger, M. T. Parker, M. Tardibuono, R. Uehara, and H. A. Zhang. Polyomino Nets Covering Three Different Boxes of Area 106 and Related Results. Proc. 38th Canadian Conference on Computational Geometry, 143–152, 2026. Section numbers refer to arXiv:2608.19910v2, 21 August 2026."
+    },
+    {
+      "page": 13,
+      "text": "L. Qian, E. Wang, B. Subercaseaux, and M. J. H. Heule. Unfolding Boxes with Local Constraints. Proc. CADE 30, LNCS 15943:736–754, 2025. https://arxiv.org/abs/2506.01079."
+    },
+    {
+      "page": 13,
+      "text": "R. Tadaki. How Many Ways Can a Net Fold into the Same Box? Exact Values for Small Boxes by SAT Solving. Zenodo, 24 October 2026."
+    },
+    {
+      "page": 13,
+      "text": "J. Mitani and R. Uehara. Polygons folding to plural incongruent orthogonal boxes. Proc. CCCG, 39–42, 2008."
+    },
+    {
+      "page": 13,
+      "text": "Z. Abel, E. D. Demaine, M. L. Demaine, H. Matsui, G. Rote, and R. Uehara. Common developments of several different orthogonal boxes. Proc. CCCG, 77–82, 2011."
+    },
+    {
+      "page": 13,
+      "text": "D. Xu, T. Horiyama, T. Shirakawa, and R. Uehara. Common developments of three incongruent boxes of area 30. Computational Geometry, 64:1–12, 2017."
+    },
+    {
+      "page": 13,
+      "text": "E. D. Demaine, T. Shirakawa, C. Silverstein, R. Silverstein, M. Tardibuono, and R. Uehara. Polyominoes Folding into Four and Five Distinct Boxes. arXiv:2611.04246v1, 2026."
+    },
+    {
+      "page": 13,
+      "text": "Z. He. Exact geometric net counts for rectangular orthotopes. WRS-P006174, version 1, 10 December 2026."
+    }
+  ],
+  "25714442": [
+    {
+      "page": 18,
+      "text": "K. Adiprasito and B. Benedetti. Collapsibility of CAT(0) spaces. Geometriae Dedicata, 206:181–199, 2020."
+    },
+    {
+      "page": 18,
+      "text": "J. Brandts, S. Korotov, M. Křížek, and J. Šolc. On nonobtuse simplicial partitions. SIAM Review, 51(2):317–335, 2009."
+    },
+    {
+      "page": 18,
+      "text": "H. S. M. Coxeter. Regular Polytopes. Third edition, Dover, 1973."
+    },
+    {
+      "page": 18,
+      "text": "P.-P. Dechant. Platonic solids generate their four-dimensional analogues. Acta Crystallographica A, 69(6):592–602, 2013."
+    },
+    {
+      "page": 18,
+      "text": "J.-i. Itoh and H. Maehara. On triangulations of the surface of a cube into planar acute triangles. Ryukyu Mathematical Journal, 21:15–22, 2008."
+    },
+    {
+      "page": 18,
+      "text": "E. Kopczyński, I. Pak, and P. Przytycki. Acute triangulations of polyhedra and Rn . Combinatorica, 32(1):85–110, 2012."
+    },
+    {
+      "page": 18,
+      "text": "M. Křížek. There is no face-to-face partition of R5 into acute simplices. Discrete & Computational Geometry, 36:381–390, 2006."
+    },
+    {
+      "page": 18,
+      "text": "M. Křížek. Erratum to: There is no face-to-face partition of R5 into acute simplices. Discrete & Computational Geometry, 44:484–485, 2010."
+    },
+    {
+      "page": 18,
+      "text": "N. C. Leung and V. Reiner. The signature of a toric variety. Duke Mathematical Journal, 111(2):253–286, 2002."
+    },
+    {
+      "page": 18,
+      "text": "H. Maehara. On a proper acute triangulation of a polyhedral surface. Discrete Mathematics, 311(17):1903–1909, 2011."
+    },
+    {
+      "page": 18,
+      "text": "E. VanderZee, A. N. Hirani, V. Zharnitsky, and D. Guoy. A dihedral acute triangulation of the cube. Computational Geometry, 43(5):445–452, 2010."
+    }
+  ],
+  "25697122": [
+    {
+      "page": 16,
+      "text": "M. Azaola and F. Santos. The graph of triangulations of a point configuration with d + 4 vertices is 3-connected. Discrete & Computational Geometry 23, 489–536, 2000. doi:10.1007/s004540010013."
+    },
+    {
+      "page": 17,
+      "text": "J. Bokowski and J. Richter. On the finding of final polynomials. European Journal of Combinatorics 11, 21–34, 1990. doi:10.1016/S0195-6698(13)80052-2."
+    },
+    {
+      "page": 17,
+      "text": "J. A. De Loera, J. Rambau and F. Santos. Triangulations. Structures for Algorithms and Applications. Algorithms and Computation in Mathematics 25, Springer, 2010. doi:10.1007/978-3-642-12971-1."
+    },
+    {
+      "page": 17,
+      "text": "L. Finschi and K. Fukuda. Combinatorial generation of small point configurations and hyperplane arrangements. In Discrete and Computational Geometry. The Goodman– Pollack Festschrift, 425–440, Springer, 2003. Author PDF."
+    },
+    {
+      "page": 17,
+      "text": "O. Fujino and H. Sato. Projectivization of complete toric threefolds and flip graphs of tetrahedralizations. Preprint, 2026. arXiv:2612.36123."
+    },
+    {
+      "page": 17,
+      "text": "O. Fujino and H. Sato. A disconnected flip graph for 31 points in R4 via toric fivefolds. Preprint, 2026. arXiv:2612.36749."
+    },
+    {
+      "page": 17,
+      "text": "M. Khoury. Flip graphs for eight points in three dimensions are connected. Preprint, version 2, 29 November 2026. arXiv:2609.14797v2."
+    },
+    {
+      "page": 17,
+      "text": "L. Pournin and T. M. Liebling. Constrained paths in the flip-graph of regular triangulations. Computational Geometry 37, 134–140, 2007. doi:10.1016/j.comgeo.2006.07.001."
+    },
+    {
+      "page": 17,
+      "text": "F. Santos. Geometric bistellar flips. The setting, the context and a construction. Proceedings of the International Congress of Mathematicians, Madrid, vol. III, 931–962, 2006. arXiv:math/0601746."
+    },
+    {
+      "page": 17,
+      "text": "The Open Problems Project. Problem 28. Flip graph connectivity in 3D. Problem statement and history."
+    }
+  ],
+  "25697099": [
+    {
+      "page": 23,
+      "text": "J. Bochnak, M. Coste, and M.-F. Roy. Real Algebraic Geometry. Springer, 1998, §2.6."
+    },
+    {
+      "page": 23,
+      "text": "P. Dulio, R. J. Gardner, and C. Peri. Discrete point X-rays. SIAM Journal on Discrete Mathematics 20(1), 171–188, 2006. doi:10.1137/040621375."
+    },
+    {
+      "page": 23,
+      "text": "M. Gaillard, B. Benes, M. C. Tross, and J. C. Schnable. Multi-view triangulation without correspondences. Computers and Electronics in Agriculture 206, 107688, 2023. doi:10.1016/j.compag.2023.107688."
+    },
+    {
+      "page": 23,
+      "text": "R. J. Gardner and P. Gritzmann. Discrete tomography: determination of finite sets by X-rays. Transactions of the American Mathematical Society 349, 2271–2295, 1997."
+    },
+    {
+      "page": 23,
+      "text": "L. Hajdu and R. Tijdeman. Algebraic aspects of discrete tomography. Journal für die reine und angewandte Mathematik 534, 119–128, 2001. doi:10.1515/crll.2001.037."
+    },
+    {
+      "page": 23,
+      "text": "L. Peng, B. Wang, and M. Tsakiris. Homomorphic sensing: sparsity and noise. ICML, PMLR 139, 8464–8475, 2021."
+    },
+    {
+      "page": 23,
+      "text": "M. Tsakiris and L. Peng. Homomorphic sensing. ICML, PMLR 97, 6335–6344, 2019."
+    },
+    {
+      "page": 23,
+      "text": "A. Wagner. Algebraic relations and triangulation of unlabeled image points. arXiv:1707.08722, 2017."
+    }
+  ],
+  "25690263": [
+    {
+      "page": 10,
+      "text": "K. Bringmann, S. Cabello, and M. T. M. Emmerich. Maximum volume subset selection for anchored boxes. In 33rd International Symposium on Computational Geometry, LIPIcs 77, 22:1–22:15, 2017."
+    },
+    {
+      "page": 10,
+      "text": "B. Burton, S. Cabello, S. Kratsch, and W. Pettersson. The parameterized complexity of finding a 2-sphere in a simplicial complex. SIAM Journal on Discrete Mathematics, 33:2092–2110, 2019."
+    },
+    {
+      "page": 10,
+      "text": "A. Choudhary and A. Ghosh. Delaunay simplices in diagonally distorted lattices. Computational Geometry, 81:33–44, 2019. Author version, arXiv:1804.07024v2."
+    },
+    {
+      "page": 10,
+      "text": "H. Edelsbrunner and M. Kerber. Covering and packing with spheres by diagonal distortion in Rn . In Rainbow of Computer Science, LNCS 6570, 20–35, 2011. Author version."
+    },
+    {
+      "page": 10,
+      "text": "H. Edelsbrunner and M. Kerber. Dual complexes of cubical subdivisions of Rn . Discrete & Computational Geometry, 47:393–414, 2012."
+    },
+    {
+      "page": 10,
+      "text": "M. Lhuillier. 2-manifold tests for 3D Delaunay triangulation-based surface reconstruction. Journal of Mathematical Imaging and Vision, 51:98–105, 2015."
+    },
+    {
+      "page": 10,
+      "text": "M. Lhuillier. Overview of shelling for 2-manifold surface reconstruction based on 3D Delaunay triangulation. Journal of Mathematical Imaging and Vision, 59:318–340, 2017. Author version with Appendix G."
+    },
+    {
+      "page": 10,
+      "text": "M. Lhuillier. Surface reconstruction from a sparse point cloud by enforcing visibility consistency and topology constraints. Computer Vision and Image Understanding, 175:52–71, 2018. Author version with Appendix E."
+    },
+    {
+      "page": 10,
+      "text": "M. Lhuillier and S. Yu. Manifold surface reconstruction of an environment from sparse Structure-from-Motion data. Computer Vision and Image Understanding, 117(11):1628–1644, 2013."
+    },
+    {
+      "page": 11,
+      "text": "P. Paták and M. Tancer. Shellability is hard even for balls. In 55th Annual ACM Symposium on Theory of Computing, 1271–1284, 2023. Full version, arXiv:2211.07978v2, 2024."
+    },
+    {
+      "page": 11,
+      "text": "G. M. Ziegler. Shelling polyhedral 3-balls and 4-polytopes. Discrete & Computational Geometry, 19:159–174, 1998."
+    }
+  ],
+  "25690080": [
+    {
+      "page": 9,
+      "text": "S. Arya. Binary space partitions for axis-parallel line segments: size-height tradeoffs. Information Processing Letters 84 (2002), 201–206."
+    },
+    {
+      "page": 9,
+      "text": "M. de Berg, M. de Groot and M. H. Overmars. New results on binary space partitions in the plane. Computational Geometry 8 (1997), 317–333."
+    },
+    {
+      "page": 9,
+      "text": "M. de Berg and A. Khosravi. Optimal binary space partitions for segments in the plane. International Journal of Computational Geometry & Applications 22 (2012), 187–205."
+    },
+    {
+      "page": 9,
+      "text": "The Open Problems Project. Problem 14: Binary Space Partition Size."
+    },
+    {
+      "page": 9,
+      "text": "M. S. Paterson and F. F. Yao. Efficient binary space partitions for hidden-surface removal and solid modeling. Discrete & Computational Geometry 5 (1990), 485–503."
+    },
+    {
+      "page": 9,
+      "text": "C. D. Tóth. A note on binary plane partitions. Discrete & Computational Geometry 30 (2003), 3–16."
+    },
+    {
+      "page": 9,
+      "text": "C. D. Tóth. Binary space partitions: Recent developments. In Combinatorial and Computational Geometry, MSRI Publications 52 (2005), 529–556."
+    },
+    {
+      "page": 9,
+      "text": "C. D. Tóth. Binary plane partitions for disjoint line segments. Discrete & Computational Geometry 45 (2011), 617–646."
+    }
   ]
 }

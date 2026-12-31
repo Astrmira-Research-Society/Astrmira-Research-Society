@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{transform:rotate(0deg)}50%{transform:rotate(18deg)}100%{transform:rotate(0deg)}}
+:is(#preview,#play):target~.plate .m0{animation:m0 9s ease-in-out 0s infinite}
+@keyframes m1{0%{transform:rotate(0deg)}50%{transform:rotate(-18deg)}100%{transform:rotate(0deg)}}
+:is(#preview,#play):target~.plate .m1{animation:m1 9s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="120" cy="75" rx="19" ry="19" class="f" opacity="0.65" stroke-width="0.85"/><ellipse cx="120" cy="75" rx="37" ry="37" class="f" opacity="0.65" stroke-width="0.85"/><ellipse cx="120" cy="75" rx="55" ry="55" class="f" opacity="0.65" stroke-width="0.85"/><g transform="rotate(-27 120 75)"><g class="m0" style="transform-origin:120px 75px"><ellipse cx="120" cy="75" rx="96" ry="10" class="i" opacity="0.86"/><ellipse cx="120" cy="75" rx="96" ry="20" class="i" opacity="0.86"/><ellipse cx="120" cy="75" rx="96" ry="30" class="i" opacity="0.86"/><path d="M120,75 24,75" class="g" stroke-width="1.4"/><circle cx="24" cy="75" r="3" class="g" stroke="none" fill="currentColor"/><path d="M120,75 216,75" class="g" stroke-width="1.4"/><circle cx="216" cy="75" r="3" class="g" stroke="none" fill="currentColor"/></g></g><g transform="rotate(27 120 75)"><g class="m1" style="transform-origin:120px 75px"><ellipse cx="120" cy="75" rx="96" ry="10" class="i" opacity="0.86"/><ellipse cx="120" cy="75" rx="96" ry="20" class="i" opacity="0.86"/><ellipse cx="120" cy="75" rx="96" ry="30" class="i" opacity="0.86"/></g></g><ellipse cx="120" cy="75" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="120" cy="75" r="3" class="g" stroke="none" fill="currentColor"/>
+</g>
+</svg>

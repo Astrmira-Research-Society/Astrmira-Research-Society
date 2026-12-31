@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s ease-in-out -1.5s infinite}
+@keyframes m2{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m2{animation:m2 6s ease-in-out -3s infinite}
+@keyframes m3{0%{opacity:0}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:0}}
+:is(#preview,#play):target~.plate .m3{animation:m3 6s ease-in-out -4.5s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M17,35 86.02,46.9" class="f" opacity="0.75" stroke-width="0.95"/><path d="M17,35 183.6,55.23" class="f" opacity="0.75" stroke-width="0.95"/><path d="M17,35 145.52,113.54" class="f" opacity="0.75" stroke-width="0.95"/><g class="m0" opacity="1"><path d="M17,35 75,45" class="g" stroke-width="1.6"/><path d="M17,35 157,52" class="g" stroke-width="1.6"/><path d="M17,35 125,101" class="g" stroke-width="1.6"/></g><path d="M56,126 78.61,29.61" class="f" opacity="0.75" stroke-width="0.95"/><path d="M56,126 176.19,37.94" class="f" opacity="0.75" stroke-width="0.95"/><path d="M56,126 138.11,96.25" class="f" opacity="0.75" stroke-width="0.95"/><g class="m1" opacity="0"><path d="M56,126 75,45" class="g" stroke-width="1.6"/><path d="M56,126 157,52" class="g" stroke-width="1.6"/><path d="M56,126 125,101" class="g" stroke-width="1.6"/></g><path d="M207,118 49.92,31.13" class="f" opacity="0.75" stroke-width="0.95"/><path d="M207,118 147.5,39.46" class="f" opacity="0.75" stroke-width="0.95"/><path d="M207,118 109.42,97.77" class="f" opacity="0.75" stroke-width="0.95"/><g class="m2" opacity="0"><path d="M207,118 75,45" class="g" stroke-width="1.6"/><path d="M207,118 157,52" class="g" stroke-width="1.6"/><path d="M207,118 125,101" class="g" stroke-width="1.6"/></g><path d="M221,19 47.26,49.94" class="f" opacity="0.75" stroke-width="0.95"/><path d="M221,19 144.84,58.27" class="f" opacity="0.75" stroke-width="0.95"/><path d="M221,19 106.76,116.58" class="f" opacity="0.75" stroke-width="0.95"/><g class="m3" opacity="0"><path d="M221,19 75,45" class="g" stroke-width="1.6"/><path d="M221,19 157,52" class="g" stroke-width="1.6"/><path d="M221,19 125,101" class="g" stroke-width="1.6"/></g><path d="M17,35h0M56,126h0M207,118h0M221,19h0" class="i" stroke-width="6"/><ellipse cx="75" cy="45" rx="5.6" ry="5.6" class="i" opacity="0.8"/><circle cx="75" cy="45" r="2.6" class="i" stroke="none" fill="currentColor"/><ellipse cx="157" cy="52" rx="5.6" ry="5.6" class="i" opacity="0.8"/><circle cx="157" cy="52" r="2.6" class="i" stroke="none" fill="currentColor"/><ellipse cx="125" cy="101" rx="5.6" ry="5.6" class="i" opacity="0.8"/><circle cx="125" cy="101" r="2.6" class="i" stroke="none" fill="currentColor"/>
+</g>
+</svg>

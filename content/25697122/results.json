@@ -1,0 +1,37 @@
+[
+  {
+    "id": "connected",
+    "title": "Thirty-four flips suffice on nine sites",
+    "statement": "A computer-assisted proof connects any two tetrahedralizations using all nine fixed sites in three dimensions when no four are coplanar. It uses at most 34 geometric 2 ↔ 3 flips without changing the vertices.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "pivot",
+    "title": "A certified hull pivot lies within three steps",
+    "statement": "Five or more hull vertices guarantee an immediately certified pivot. With four hull vertices the computer-assisted enumeration of compatible stars and determinant signs proves that at most three preparation flips suffice.",
+    "source": "Theorem 8",
+    "page": 7
+  },
+  {
+    "id": "smaller",
+    "title": "Seven and eight sites have exact worst diameters",
+    "statement": "For the full flip graphs on seven and eight sites in general position, the maximum diameters are seven and thirteen respectively.",
+    "source": "Theorem 9",
+    "page": 8
+  },
+  {
+    "id": "gap",
+    "title": "The worst nine-site diameter is between 21 and 34",
+    "statement": "An integer configuration attains diameter 21. A count of tetrahedra avoiding a pivot gives the upper bound of 34, leaving the exact maximum open.",
+    "source": "Theorem 13",
+    "page": 13
+  },
+  {
+    "id": "sharp-pivot",
+    "title": "Three preparation steps can be necessary",
+    "statement": "Two integer examples have distance exactly three from the set of states admitting the certified pivot. This establishes sharpness for that local test.",
+    "source": "Proposition 14",
+    "page": 14
+  }
+]

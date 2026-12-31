@@ -1,0 +1,37 @@
+[
+  {
+    "id": "regular",
+    "title": "Only regular simplices and the 600-cell survive",
+    "statement": "Among regular convex Euclidean polytopes in dimension at least four, these are exactly the ones admitting acute triangulations, even allowing boundary and interior Steiner points. This excludes the 16-, 24- and 120-cells.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "simple",
+    "title": "A classification for simple and edge-neighborly polytopes",
+    "statement": "In dimension at least four, a simple or edge-neighborly convex polytope admits an acute triangulation exactly when it is already an acute simplex.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "budget",
+    "title": "Boundary subdivisions consume a geometric budget",
+    "statement": "An incidence identity controls subdivision using the original faces and dihedral angles. A new vertex in an open original edge costs at least five units and one in an open ridge costs at least nine.",
+    "source": "Theorem 3",
+    "page": 3
+  },
+  {
+    "id": "apex",
+    "title": "The 600-cell admits a full region of cone points",
+    "statement": "Every acute triangulation cones the original boundary to one interior point. Exactly 2,400 irredundant strict linear inequalities describe the permitted apex positions.",
+    "source": "Theorem 13",
+    "page": 10
+  },
+  {
+    "id": "cube",
+    "title": "A cubic facet imposes a separate obstruction",
+    "statement": "Any acute triangulation of a Euclidean three-cube needs at least 174 tetrahedra. In four dimensions a single Euclidean cubic facet forces a budget of at least 402.",
+    "source": "Theorem 16",
+    "page": 12
+  }
+]

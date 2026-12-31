@@ -1,0 +1,44 @@
+[
+  {
+    "id": "spectrum",
+    "title": "Thickness two is the only missing positive integer",
+    "statement": "For tree cuts allowed to cross faces, counting only interior layers, the finite maxima are one and all integers at least three. Thickness three and seven require five vertices. Tetrahedra realize every other attainable value, including unbounded thickness.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "arc",
+    "title": "One arc can visit the vertices in a prescribed order",
+    "statement": "Compatible developing paths can be realized together. Restricting the cut to a simple polygonal arc through the vertices in any prescribed order leaves the maximum thickness unchanged.",
+    "source": "Corollary 3",
+    "page": 3
+  },
+  {
+    "id": "degree",
+    "title": "Holonomy determines the layer count",
+    "statement": "For discrete affine holonomy the maximum equals a covering degree, the area of the polyhedron divided by the area of the quotient. Nondiscrete holonomy gives unbounded multiplicity.",
+    "source": "Proposition 4",
+    "page": 3
+  },
+  {
+    "id": "similarities",
+    "title": "Only finitely many shapes have a given finite thickness above one",
+    "statement": "A permutation test lists the possible shapes up to similarity at a fixed finite value greater than one. Two triangular caps joined by a cylinder provide the large degrees.",
+    "source": "§3, finite test",
+    "page": 5
+  },
+  {
+    "id": "twists",
+    "title": "Rational twists separate finite and infinite thickness",
+    "statement": "In a tetrahedral family with fixed area and four fixed cone angles, thickness is finite exactly for rational twists among the admissible parameters. An arithmetic formula gives the finite value.",
+    "source": "Theorem 12",
+    "page": 12
+  },
+  {
+    "id": "stretches",
+    "title": "Finite thickness is exceptional under stretching",
+    "statement": "Thickness is lower semicontinuous under Hausdorff convergence. Every polyhedron has an axis for which at most seven positive stretch factors give finite thickness.",
+    "source": "Theorem 13",
+    "page": 13
+  }
+]

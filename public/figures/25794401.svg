@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{stroke-dashoffset:0}50%{stroke-dashoffset:-100}100%{stroke-dashoffset:-201}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M44,50 138,50" class="i" opacity="0.82" stroke-width="1.3"/><path d="M44,127 138,127" class="i" opacity="0.82" stroke-width="1.3"/><path d="M101,21 195,21" class="i" opacity="0.82" stroke-width="1.3"/><path d="M101,98 195,98" class="i" opacity="0.82" stroke-width="1.3"/><path d="M44,50 44,127" class="i" opacity="0.82" stroke-width="1.3"/><path d="M138,50 138,127" class="i" opacity="0.82" stroke-width="1.3"/><path d="M101,21 101,98" class="i" opacity="0.82" stroke-width="1.3"/><path d="M195,21 195,98" class="i" opacity="0.82" stroke-width="1.3"/><path d="M44,50 101,21" class="i" opacity="0.82" stroke-width="1.3"/><path d="M138,50 195,21" class="i" opacity="0.82" stroke-width="1.3"/><path d="M44,127 101,98" class="i" opacity="0.82" stroke-width="1.3"/><path d="M138,127 195,98" class="i" opacity="0.82" stroke-width="1.3"/><path d="M44,50h0M138,50h0M44,127h0M138,127h0M101,21h0M195,21h0M101,98h0M195,98h0" class="i" stroke-width="6"/><g class="m0" stroke-dasharray="100 101"><path d="M138,50 44,50 44,127 101,98 101,21 195,21" class="g" stroke-width="2.2" pathLength="100"/></g><ellipse cx="138" cy="50" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="138" cy="50" r="3" class="g" stroke="none" fill="currentColor"/><ellipse cx="101" cy="98" rx="6" ry="6" class="g" opacity="0.8"/><circle cx="101" cy="98" r="3" class="g" stroke="none" fill="currentColor"/>
+</g>
+</svg>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "individual",
+    "title": "An address can be safe alone and incompatible with others",
+    "statement": "At one ring, 299 of 300 remeshed FAUST edits admit a repair. Of the 95 requiring writes, 33 allow each address to be retained in some repair, although no repair retains the whole table.",
+    "source": "Abstract and §1",
+    "page": 1
+  },
+  {
+    "id": "thresholds",
+    "title": "The area price of protecting each address",
+    "statement": "At fixed tolerance and locks, two passes over the compiled choice graph give the minimum written area compatible with keeping each address. A group can fail a joint retention test even when all its members pass separately.",
+    "source": "Theorem 3 and Supplement S2",
+    "page": 4
+  },
+  {
+    "id": "shared",
+    "title": "One permission can serve several addresses",
+    "statement": "Shared exceptions to a patch index can be optimized by charging for each opened region once. Minimizing exceptions for a fully retained table already realizes Set Cover after one angle-improving flip, even with a common path decomposition of width four.",
+    "source": "§4, Theorem 5 and Supplement S3",
+    "page": 5
+  },
+  {
+    "id": "gap",
+    "title": "What a larger patch can actually save",
+    "statement": "Moving to two rings makes 600 of 642 previously compulsory writes avoidable one at a time. Choosing one repair per edit saves at most 543 of those writes. Minimizing area instead saves 542.",
+    "source": "§6 and Supplement S11",
+    "page": 7
+  },
+  {
+    "id": "reach",
+    "title": "Local flips can impose distant conflicts",
+    "statement": "With one protected address and bounded degree, a final flip can force many distant writes while leaving each avoidable separately. The construction encodes simultaneous budgets on the entries that stay and allows zero writes at one extra ring.",
+    "source": "Theorem 6 and Supplement S4",
+    "page": 8
+  }
+]
