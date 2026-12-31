@@ -1,9 +1,16 @@
 [
   {
     "id": "sparse-extremum",
-    "group": "Extremal counts",
-    "title": "Which regular graphs maximize the number of factors?",
-    "statement": "For sufficiently large d and 1 ≤ min(k,d−k) ≤ d^(1/200), the number of spanning k-factors of a simple d-regular graph, raised to the reciprocal of its order, is at most the corresponding value for K(d,d). Equality holds exactly for disjoint unions of K(d,d), with no restriction on the order relative to d.",
+    "group": "The maximum and its stability",
+    "title": "The extremal graph is the same for every nontrivial factor degree",
+    "statement": "For all sufficiently large d, every simple d-regular graph on N vertices has at most Fₖ(K(d,d))^(N/(2d)) spanning k-regular subgraphs, simultaneously for every 1 ≤ k < d. Equality holds exactly for disjoint unions of K(d,d). There is no upper limit on N relative to d.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "stability-penalty",
+    "title": "An exponential penalty for vertices outside complete blocks",
+    "statement": "If D vertices lie outside components isomorphic to K(d,d), the ratio to the complete-block bound is at most exp(−c D log(d)/d^(5/2)) for an absolute c > 0. The same penalty works across the full range of k at sufficiently large d.",
     "source": "Theorem 1",
     "page": 1
   },
@@ -11,71 +18,107 @@
     "id": "two-factors",
     "title": "The two-factor upper bound in large even degree",
     "statement": "Taking k = 2 gives a sharp upper bound on spanning collections of disjoint cycles in every sufficiently large even degree. Each collection counts once regardless of its decompositions into matchings.",
-    "source": "Theorem 1, k = 2",
-    "page": 1
+    "source": "Theorem 1 and §1, k = 2",
+    "page": 2
   },
   {
     "id": "centre",
     "title": "An exact bound at half degree for every even d",
     "statement": "For k = d/2 the complete bipartite bound holds without a large-degree assumption. Conjugation pairs the middle elementary symmetric polynomial with itself in a Fourier integral, and the bipartite double cover extends the inequality to general hosts.",
-    "source": "§1, The centre by a different argument",
+    "source": "§1.2, The centre by a different argument",
     "page": 2
+  },
+  {
+    "id": "simple-reflection",
+    "title": "Repairing the graph while retaining the boundary information",
+    "statement": "Reflecting copies of the complement of selected squares and matching their boundary records yields a regular comparison graph. Avoiding parallel edges costs a subexponential factor in the number of copies, even when multiple groups share endpoints.",
+    "source": "§2.1, Reflection produces a simple graph",
+    "page": 3
+  },
+  {
+    "id": "second-count",
+    "group": "The next two distinct counts",
+    "title": "A single nonbipartite switch gives the runner-up",
+    "statement": "Fix A > 0, take sufficiently large d, let 2d divide N ≥ 2d and assume 1 ≤ min(k,d−k) ≤ A√log d. With p = min(k,d−k)/d the second largest normalized count is (1−p)² + p² + 2p(1−p)/(d−1)². The unique defect up to isomorphism replaces two disjoint edges within one block by edges joining the exposed vertices on each side.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "third-count",
+    "title": "The best bipartite defect comes third overall",
+    "statement": "Under the same divisibility and small-target assumptions with N ≥ 4d, the third distinct normalized count is (1−p)² + p². It is the second largest among bipartite hosts. Its unique defect switches one edge from each of two different blocks.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "edit-localization",
+    "title": "A near-maximal count forces a unique block partition",
+    "statement": "For fixed A and L and sufficiently large d with k ≤ A√log d, a bipartite board at normalized count at least 1−Lk/d has a unique partition into paired d by d squares with at most ⌊L⌋ exterior edges. In particular the size of either side is divisible by d.",
+    "source": "Lemma 3 and §3.1",
+    "page": 7
+  },
+  {
+    "id": "edge-covariance",
+    "title": "The gap between the two switches is twice a covariance",
+    "statement": "In a uniformly sampled factor of a complete block, two disjoint edge indicators have covariance p(1−p)/(d−1)². Twice that quantity is the exact normalized advantage of switching within a block over switching between blocks.",
+    "source": "§3.2",
+    "page": 8
   },
   {
     "id": "defect-cost",
     "title": "Distinguishing a single faulty block in a large graph",
     "statement": "The sparse comparison charges omissions inside nearly complete rectangles, exceptional vertices and imbalance across block boundaries. Keeping the second-order cancellation in the local estimates controls the sum uniformly in the number of blocks.",
-    "source": "§2",
-    "page": 2
+    "source": "§4, Sparse targets and the cost of crossing a block",
+    "page": 8
   },
   {
     "id": "sharp-correction",
     "group": "Entropy at positive density",
     "title": "The sharp correction to the Bethe count",
     "statement": "For simple d-regular bipartite graphs with k/d bounded away from zero and one, the log number of spanning k-factors per vertex exceeds the Bethe prediction by at most (1/2 + o(1)) log(d)/d uniformly over hosts and admissible densities.",
-    "source": "Theorem 2, (F1)",
-    "page": 13
+    "source": "Corollary 4, (F1)",
+    "page": 19
   },
   {
     "id": "complete-extremizer",
     "title": "Complete bipartite graphs attain the leading constant",
     "statement": "For K(d,d) and α = k/d, the excess is [log d + ½ log(2πα(1−α)) − ½ + o(1)]/(2d). The leading coefficient is attained even along oscillating interior density sequences.",
-    "source": "Theorem 2, (F2) and §9",
-    "page": 13
+    "source": "Corollary 4, (F2) and §11",
+    "page": 19
   },
   {
     "id": "capacity-bound",
     "title": "The lower estimate at the prescribed density",
     "statement": "A central-mass bound for independent Bernoulli variables with integer mean yields the capacity comparison. Extracting the balanced coefficient of the product of elementary symmetric polynomials counts simple spanning k-factors and gives the lower Bethe estimate.",
-    "source": "§4, (F3)–(F5)",
-    "page": 14
+    "source": "§6, (F3)–(F5)",
+    "page": 20
   },
   {
     "id": "entropy-identity",
     "title": "Exactly what the product prediction loses",
     "statement": "The correction decomposes into the expected logarithmic gain from conditioning each predicted star on its required total, less the relative entropy of the true conditional law against that predictor, summed per vertex.",
-    "source": "§5.1",
-    "page": 16
+    "source": "§7.1",
+    "page": 22
   },
   {
     "id": "same-mean",
     "title": "Equal predicted totals can conceal different lattice probabilities",
     "statement": "Among the 90 two-factors of K(4,4), after two left neighbourhoods are revealed, three types of history yield predictors with mean two but probabilities 1, 1/2 or 3/8 of hitting two.",
-    "source": "Example 2",
-    "page": 16
+    "source": "Example 5",
+    "page": 23
   },
   {
     "id": "residual-window",
     "title": "The final exposures without an independence assumption",
     "statement": "A relative entropy comparison on a random restriction controls the small residual window. The single-choice contribution is tied to having no later neighbour, even though several residual decisions can be dependent.",
-    "source": "§6",
-    "page": 17
+    "source": "§8",
+    "page": 23
   },
   {
     "id": "tilted-predictor",
     "title": "Recovering the constant away from half density",
     "statement": "An exponential tilt centers the lattice sum at the required total and pays for the linear mean-displacement term in the variance comparison. Summing the remaining corrections in the large window supplies the harmonic contribution.",
-    "source": "§§7–8",
-    "page": 19
+    "source": "§§9–10",
+    "page": 25
   }
 ]

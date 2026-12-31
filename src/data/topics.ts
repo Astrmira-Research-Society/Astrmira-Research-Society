@@ -49,8 +49,8 @@ export const topics = {
   },
   regret: {
     field: 'cs',
-    title: 'Minimax regret',
-    introduction: 'When a choice must come before the loss is known, how small can the worst shortfall be? In online learning, even the choice of what to measure matters. A derivative and a loss value can reveal different features of the same curve.',
+    title: 'Minimax regret and sequential decisions',
+    introduction: 'How small can the worst shortfall be when a choice comes before the loss is known? In online learning, a derivative and a loss value reveal different features of the same curve. When the state of the world changes, the last observation can also tell us when to look again.',
   },
   quant: {
     field: 'cs',

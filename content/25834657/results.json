@@ -1,0 +1,65 @@
+[
+  {
+    "id": "adaptive",
+    "title": "The leading price of adaptive checks",
+    "statement": "A hidden bit flips each period with probability p. A report costing λ is correct with probability (1+r)/2. For fixed 0 < r < 1 and λ > 0, the minimum long-run average of prediction errors and checking costs with adaptive timing is √(2λp)/r + O(p log(1/p)) as p vanishes.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "precommitted",
+    "title": "Precommitting to a schedule incurs a logarithmic premium",
+    "statement": "Even with randomized schedules and unrestricted filtering, timing independent of previous reports gives optimal average cost asymptotic to √(λp log(1/p)/D), where D = r log((1+r)/(1−r)). This makes the ratio to the adaptive cost unbounded.",
+    "source": "Theorem 1 and §3",
+    "page": 1
+  },
+  {
+    "id": "immediate-use",
+    "title": "Immediate access to a purchased report preserves both leading terms",
+    "statement": "Changing the prediction order so that the observer can use the current answer immediately changes the limiting average cost by at most p. The two sharp leading terms therefore persist.",
+    "source": "§1, following Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "batch-schedule",
+    "title": "A matching schedule buys reports in bursts",
+    "statement": "A precommitted observer can attain the leading constant by buying a batch at the end of each period and reversing only after sufficient cumulative evidence against the current estimate. The number of reports per batch is asymptotic to log(1/p)/(2D).",
+    "source": "§3.2",
+    "page": 4
+  },
+  {
+    "id": "finite-gap",
+    "title": "An explicit separation at a fixed flip probability",
+    "statement": "For λ = 1, r = 1/2 and p = 10⁻⁶ the exhibited adaptive policy costs less than 0.002911, while every precommitted schedule costs more than 0.003512. The adaptive check sequence stops on confirmation or enough accumulated disagreement.",
+    "source": "§3.3, equations (4)–(5)",
+    "page": 4
+  },
+  {
+    "id": "quality",
+    "title": "When visible report quality removes the timing advantage",
+    "statement": "Suppose independent report error probabilities are revealed before purchase. If the best reliability stays below one, it replaces r in the leading constants. With arbitrarily reliable reports the adaptive cost is asymptotic to √(2λp). A positive probability of a perfect report gives the same leading cost without using previous answers to choose times.",
+    "source": "Theorem 2",
+    "page": 5
+  },
+  {
+    "id": "staircase",
+    "title": "A staircase in the cost of ignoring answers when scheduling",
+    "statement": "If the probability of a report error rate at most x is x^(γ+o(1)) near zero with positive noninteger γ, the optimal cost without answer-dependent timing is asymptotic to √(2λp⌈γ⌉). Both observers may use the revealed qualities.",
+    "source": "Theorem 2, noninteger exponents",
+    "page": 5
+  },
+  {
+    "id": "critical-step",
+    "title": "A critical quality distribution gives a strictly intermediate cost",
+    "statement": "At a positive integer exponent m, the ratio of the quality distribution function to xᵐ selects step m when it diverges and step m+1 when it vanishes. For a finite positive limit the normalized lower and upper limits lie strictly between the adjacent steps.",
+    "source": "Theorem 2, integer exponents",
+    "page": 5
+  },
+  {
+    "id": "handover",
+    "title": "Timing and inference in a fixed-budget handover experiment",
+    "statement": "With 28 checks per simulated CIFAR-100 handover history, the age-specific planner reduced sign error by 2.732 percentage points and raised accuracy by 1.018 points relative to planning without margins in paired continuations. Exchanging schedules and inference rules attributed more of the improvement to when checks were purchased.",
+    "source": "§5 and Table 2",
+    "page": 8
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "chirp-degeneracy",
+    "title": "One chirp mass can straddle a component-mass threshold",
+    "statement": "At a detector-frame chirp mass of 1.30 solar masses, the implied primary is 1.49 solar masses for an equal-mass pair and 2.14 for mass ratio 1/2. This allows a search template to cross a primary-mass boundary while closely matching the injected chirp mass.",
+    "source": "§1, equation (1)",
+    "page": 1
+  },
+  {
+    "id": "assignment",
+    "title": "Nearly all positive-spin passes cross the two-solar-mass threshold in two searches",
+    "statement": "The O3-derived chirp window runs from 1.21673 to 1.46508 detector-frame solar masses, approximately. Of 1,562 O4 injections in the window with both components below two and effective spin at least 0.10, 312 passed at least one search. MBTA returned a primary at or above two for 289 of its 289 passes and PyCBC for 287 of 288. The sets overlap.",
+    "source": "§3 and Table 1",
+    "page": 3
+  },
+  {
+    "id": "error-scale",
+    "title": "Primary mass shifts by tens of percent at small chirp error",
+    "statement": "Among the positive-spin crossings, the median absolute fractional chirp-mass error was 0.0364% for MBTA and 0.0205% for PyCBC. The corresponding median primary-mass errors were 28.764% and 23.052%. These measurements concern detection templates for simulated sources in observational noise.",
+    "source": "Table 2",
+    "page": 3
+  },
+  {
+    "id": "paired-recovery",
+    "title": "The relative spin contrast peaks inside the predicted window",
+    "statement": "In a separate near-threshold sample including nonpasses, the adjusted positive-minus-small spin contrast in mean MBTA and PyCBC recovery relative to GstLAL was 5.98 percentage points in the window, versus 0.06 below and 1.60 above. The middle-window contrast was positive even though each search recovered a smaller fraction in the positive-spin group.",
+    "source": "§4, Figure 2 and Table 3",
+    "page": 4
+  },
+  {
+    "id": "empirical-corner",
+    "title": "A secondary mass near 0.95 moves the apparent GstLAL corner",
+    "statement": "For positive-spin GstLAL passes in the window, the three-solar-mass crossing rate was 2/68 below the diagnostic chirp mass of 1.42425416 and 27/27 above it. The split was examined after the main outcomes and does not establish an exact template-bank floor.",
+    "source": "§5, post hoc checks",
+    "page": 4
+  },
+  {
+    "id": "selection",
+    "title": "A downstream trigger cut can remove almost every detected injection",
+    "statement": "In the positive-spin assignment sample, a hypothetical cut below two solar masses on the returned primary retains none of the 289 MBTA passes and one of 288 PyCBC passes. All pass the same cut on injected masses. Selection calculations must account for the returned label conditional on detection and for overlap between pipelines.",
+    "source": "§6",
+    "page": 5
+  }
+]

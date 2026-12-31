@@ -315,6 +315,7 @@
     "Poisson approximation": null,
     "Poisson cluster processes": null,
     "Poisson fluctuations": null,
+    "Poisson point processes": null,
     "Post correspondence problem": "Q798572",
     "Posterior stability": null,
     "Potts model": "Q7235385",
@@ -444,6 +445,7 @@
     "Upper critical dimension": null,
     "Variance bounds": null,
     "Variational principle": "Q745215",
+    "Vlasov–Maxwell–Landau equations": null,
     "Vlasov–Maxwell–Landau system": null,
     "Von Neumann entropy": "Q6961323",
     "WASP-12 b": null,
@@ -457,6 +459,8 @@
     "Zero-free regions": null,
     "Zero-sum theory": null,
     "absolute and relative approximations": null,
+    "active sensing": null,
+    "adaptive sampling": "Q4680762",
     "adaptive threshold tests": null,
     "additive combinatorics": "Q56313053",
     "affine transformations": "Q382497",
@@ -497,9 +501,11 @@
     "character sums": "Q5073749",
     "charged-current interactions": null,
     "checksum": "Q218341",
+    "chirp mass": "Q16916558",
     "code completion": null,
     "coefficient inequalities": null,
     "combinatorial degenerations": null,
+    "compact binaries": null,
     "complete caps": null,
     "computability theory": "Q818930",
     "computational complexity": "Q5157286",
@@ -528,6 +534,7 @@
     "cumulants": "Q746007",
     "cutpoint isolation": null,
     "cycle factors": null,
+    "cyclotron resonance": null,
     "data systems": "Q76221",
     "database correctness": null,
     "database testing": "Q5227414",
@@ -596,6 +603,7 @@
     "graph matching": null,
     "graph reconstruction": null,
     "gravitational lens degeneracies": null,
+    "gravitational waves": "Q190035",
     "gravitational-wave background": null,
     "halfspaces": null,
     "hidden Markov models": "Q176769",
@@ -717,6 +725,7 @@
     "quantum correlations": "Q7269027",
     "quantum entanglement": "Q215675",
     "quantum error correction": "Q1536431",
+    "quantum ferromagnetism": null,
     "quasielastic scattering": "Q7269496",
     "radial stability": null,
     "radial velocities": "Q240105",
@@ -747,6 +756,7 @@
     "representation learning": null,
     "reproducibility": "Q1425625",
     "residual entropy": null,
+    "resistance forms": null,
     "response spectra": null,
     "restricted coefficients": null,
     "reversible Markov chains": null,
@@ -757,11 +767,13 @@
     "runtime monitoring": null,
     "sandwiching polynomials": null,
     "scaling limits": null,
+    "selection effects": null,
     "self-avoiding walks": "Q7448025",
     "self-intersection time": null,
     "self-similar sets": null,
     "semidefinite programming": "Q2269096",
     "semigroup membership": null,
+    "sequential decision making": "Q55643366",
     "set-membership recovery": null,
     "shallow-cell complexity": null,
     "sign descent": null,
@@ -1240,6 +1252,13 @@
       "de": "Intervallarithmetik",
       "ru": "Интервальная арифметика"
     },
+    "Q16916558": {
+      "en": "Chirp mass",
+      "zh": "啁啾質量",
+      "fr": "Masse chirp",
+      "es": "masa de chirrido",
+      "it": "Massa di Chirp"
+    },
     "Q170008": {
       "en": "arithmetic progression",
       "zh": "等差数列",
@@ -1450,6 +1469,24 @@
       "id": "feromagnetisme",
       "tr": "ferromıknatıslık",
       "vi": "sắt từ"
+    },
+    "Q190035": {
+      "en": "gravitational wave",
+      "zh": "引力波",
+      "zh-hant": "重力波",
+      "ja": "重力波",
+      "ko": "중력파",
+      "fr": "onde gravitationnelle",
+      "de": "Gravitationswelle",
+      "es": "onda gravitacional",
+      "pt": "radiação gravitacional",
+      "it": "onda gravitazionale",
+      "ru": "гравитационная волна",
+      "ar": "موجة تثاقلية",
+      "hi": "गुरुत्वीय तरंग",
+      "id": "gelombang gravitasi",
+      "tr": "kütle çekimsel dalga",
+      "vi": "sóng hấp dẫn"
     },
     "Q192161": {
       "en": "formal language",
@@ -2175,6 +2212,11 @@
       "ar": "تباين الخواص",
       "tr": "Anizotropi"
     },
+    "Q4680762": {
+      "en": "adaptive sampling",
+      "ja": "適応的サンプリング",
+      "ar": "أخذ العينات التكيفية"
+    },
     "Q474715": {
       "en": "partially ordered set",
       "zh": "偏序集合",
@@ -2338,6 +2380,10 @@
       "es": "termodinámica estocástica",
       "it": "Termodinamica stocastica",
       "ar": "ديناميكا حرارية احتمالية"
+    },
+    "Q55643366": {
+      "en": "sequential decision making",
+      "de": "Sequentielle Entscheidung"
     },
     "Q5597086": {
       "en": "graph enumeration",

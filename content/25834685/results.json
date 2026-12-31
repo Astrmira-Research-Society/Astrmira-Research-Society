@@ -1,0 +1,51 @@
+[
+  {
+    "id": "off-resonance",
+    "title": "Quadratic density dependence away from cyclotron harmonics",
+    "statement": "For a transverse wave propagating perpendicular to the guide field at fixed nonresonant wave number, the positive vacuum frequency shifts by order at most δ and the amplitude-loss coefficient is asymptotic to a positive constant times δ². The reciprocal collision coefficients are fixed as the relative density δ vanishes.",
+    "source": "Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "bright-splitting",
+    "title": "At resonance both bright branches lose energy at first order in density",
+    "statement": "At a harmonic of just one species, the two frequencies separate by 2σ√δ to leading order at zero detuning, where σ is the polarization-dependent coupling strength. Each branch has leading amplitude-loss coefficient δD*/2, with D* the reference loss of the resonant particle mode.",
+    "source": "Theorem 1 and equation (1)",
+    "page": 3
+  },
+  {
+    "id": "detuning",
+    "title": "Detuning redistributes a fixed leading loss between the branches",
+    "statement": "For detuning divided by √δ tending to Δ, the scaled frequency shifts are (Δ ± √(Δ² + 4σ²))/2. At shift r the scaled loss is D* σ²/(r² + σ²). The two contributions sum to D* as the particle component passes from one branch to the other.",
+    "source": "Equation (1) and Figure 1",
+    "page": 1
+  },
+  {
+    "id": "matching",
+    "title": "How the field-dominated branch leaves the crossing",
+    "statement": "When detuning d tends to zero but its magnitude is large compared with √δ, the field-dominated amplitude loss is asymptotic to δ²σ²D*/d². This links the first-order resonant scale to the off-resonant quadratic law.",
+    "source": "Theorem 1, outer detuning regime",
+    "page": 3
+  },
+  {
+    "id": "infinite-multiplicity",
+    "title": "Isolating two modes inside an infinitely degenerate harmonic",
+    "statement": "A finite-rank coupling selects a single resonant kinetic direction for each polarization. A reduction uniform in the moving wave number separates the two coupled modes from the remaining harmonic subspace.",
+    "source": "§§3.1–3.2",
+    "page": 4
+  },
+  {
+    "id": "polarization",
+    "title": "Ordinary and extraordinary waves have different resonance widths",
+    "statement": "The two squared oscillator strengths have explicit modified Bessel formulas. For harmonic number N and small thermal parameter x the ordinary strength squared scales as xᴺ and the extraordinary one as x^(N−1). Both are strictly positive.",
+    "source": "§4, equation (5)",
+    "page": 5
+  },
+  {
+    "id": "wave-envelope",
+    "title": "A self-consistent wave realizes the predicted decay",
+    "statement": "At fixed density and suitably small initial amplitude of order at most ν², selected Vlasov–Maxwell–Landau solutions follow the damped collisionless mode with normalized error O(ν) on each fixed interval of collision time νt. The amplitude decays at rate λ and the quadratic envelope at twice that rate. The estimate does not take density and collision strength to zero together.",
+    "source": "Proposition 2 and §5",
+    "page": 5
+  }
+]

@@ -1,0 +1,169 @@
+<h2 data-at="0.4207" data-num="1" data-page="1" id="sec-1">Which mass did the search recover?</h2>
+<p id="para-1">A template in a compact-binary search serves first to find a signal. Its parameters may then be used to classify the trigger, select follow-up or construct a sample. These uses put different demands on the same template. Consider a source with detector-frame chirp mass <span class="math inline">\mathcal M=1.30\,M_\odot</span>. At equal masses its primary is <span class="math inline">1.49\,M_\odot</span>. At mass ratio <span class="math inline">q=1/2</span> the same chirp mass gives a primary of <span class="math inline">2.14\,M_\odot</span>. Both labels can be consistent with the best constrained combination of masses in the inspiral.</p>
+<p id="para-2">In what follows, masses are in detector-frame solar units, <span class="math inline">m_1\ge m_2</span> and <span class="math inline">q=m_2/m_1</span>. Elementary inversion gives <span class="math display" data-at="0.5764" data-eq="1" data-page="1" id="eq-1">\mathcal M=\frac{(m_1m_2)^{3/5}}{(m_1+m_2)^{1/5}},\quad
+ m_1=\mathcal M(1+q)^{1/5}q^{-3/5},\quad
+ \left.\frac{d\log m_1}{d\log q}\right|_{\mathcal M}
+ =-\frac{3+2q}{5(1+q)} .</span> A shift toward smaller <span class="math inline">q</span> therefore raises <span class="math inline">m_1</span> along a contour of constant chirp mass. If a bank permits a wider spin range above a primary threshold <span class="math inline">m_*</span> and has a secondary floor <span class="math inline">m_{\min}</span>, the smallest chirp mass in that region is <span class="math inline">\mathcal M(m_*,m_{\min})</span>. This follows from strict monotonicity in each mass. Phase agreement makes such a region potentially useful to a spinning signal with smaller true component masses.</p>
+<p id="para-3">Spin-dependent sensitivity has been studied in neutron-star searches [<a href="#cite.brown">1</a>]. Wang and Nitz [<a href="#cite.wang">2</a>, Fig. 2] already identified a feature near <span class="math inline">1.2\,M_\odot</span> in fitting factors for a different bank. Bank placement and low-latency source classification are developed in [<a href="#cite.sakon">3</a>, <a href="#cite.villa">4</a>]. We examine the actual template assignments in the public injection tables and compare different searches on the same simulated signals. The lower corner alone cannot explain the differences between searches.</p>
+<figure data-at="0.0963" data-page="2" id="figure-1"><img alt="O4 searches assign primary masses above two solar masses to many simulated systems below the threshold." height="526" loading="lazy" src="/papers/25834669/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>O4 template assignments for simulated binaries with both injected detector masses below two. Each panel includes only passes of the indicated search. The grey band spans the two corners fixed from O3. Horizontal lines mark the primary thresholds tested in each search. The dotted line in the GstLAL panel is an exploratory refinement. The same injection can appear in several panels.</figcaption></figure>
+<h2 data-at="0.7745" data-num="2" data-page="1" id="sec-2">Two tests fixed from O3</h2>
+<p id="para-4">The dedicated O3 injection set [<a href="#cite.o3">5</a>] suggested examining <span class="math display">L=\mathcal M(2,1)=1.216728684,\qquad U=\mathcal M(3,1)=1.465078026 .</span> In an exploratory sample near threshold, the change from small to positive effective spin in the MBTA minus GstLAL recovery fraction was about 16.9 percentage points between these corners. It was close to <span class="math inline">-1</span> point on each flank. O3 exploration included public detector-state and data-quality cuts. We carried the two numbers <span class="math inline">L,U</span> and directional predictions to a later run. We did not transfer a fitted effect size.</p>
+<p id="para-5">The analysis plan and extraction code were committed before examining the O4 outcomes, after consulting public bank descriptions and data documentation. The supplement includes the dated plan. This was an internal temporal holdout. We used the GWTC-5.0 O4a and O4b sensitivity release, version 1 [<a href="#cite.o4">6</a>, <a href="#cite.essick">7</a>]. For a given search a pass means reported false alarm rate below one per year. An infinite default is a nonpass. We define <span class="math display">\chi_{\rm eff}=\frac{m_1\chi_{1z}+m_2\chi_{2z}}{m_1+m_2}.</span> The positive, small and negative groups satisfy <span class="math inline">\chi_{\rm eff}\ge0.10</span>, <span class="math inline">|\chi_{\rm eff}|\le0.05</span> and <span class="math inline">\chi_{\rm eff}\le-0.10</span>, respectively. Intervening values do not enter these contrasts. Small net spin permits individually large spins.</p>
+<p id="para-6"><strong>Assignment conditional on detection.</strong> We use <span class="math inline">L\le\mathcal M&lt;U</span>, both components below two and no threshold on reference signal-to-noise ratio (SNR). With a tilde denoting the returned template and <span class="math inline">D_j</span> the pass indicator of search <span class="math inline">j</span>, estimate the fraction <span class="math display" data-at="0.6356" data-eq="2" data-page="2" id="eq-2">\Pr(\widetilde m_{1,j}\ge m_{*,j}\mid D_j=1,\ m_1&lt;2,\ L\le\mathcal M&lt;U,\ \text{spin group}).</span> We use <span class="math inline">m_{*,j}=2</span> for MBTA and PyCBC and <span class="math inline">3</span> for GstLAL. The prediction was a higher crossing fraction in the positive group than in the small group for MBTA and PyCBC, with much smaller fractional errors in chirp mass than in primary mass.</p>
+<p id="para-7"><strong>Recovery on a common denominator.</strong> For the second test take <span class="math inline">\mathcal M&lt;1.73</span> and <span class="math inline">5\le\min(\rho_H,\rho_L)&lt;8</span>, with <span class="math inline">\rho_H,\rho_L</span> the optimal SNRs in the Hanford and Livingston reference noise curves. Here there is no upper cut on the injected primary and we include nonpasses. Write <span class="math inline">M,P,G</span> for MBTA, PyCBC and GstLAL indicators on the same campaign row. Define <span class="math inline">Y=(M+P)/2-G</span>. The prediction was a larger positive-minus-small difference in <span class="math inline">Y</span> between the corners than on either flank. Thus we can detect a difference in response to spin even when all three recovery fractions decrease.</p>
+<p id="para-8"><strong>Release accounting.</strong> The file contains 2,959,534 stored rows. We used half-open GPS intervals <span class="math inline">[1368975618,1389456018)</span> and <span class="math inline">[1396969218,1422118818)</span>. This retains 1,310,230 and 1,632,316 rows, respectively. The remaining 16,988 lie after the stated O4b end. Among 16,688 rows below the chirp limit, 114 are outside the intervals and none passes. All low-chirp rows carry the waveform label IMRPhenomXPHM. All primary-comparison passes have reported masses. We used the stored campaign trials at eligible times, including times of incomplete network operation. They represent the release’s simulation distribution and prescreen. We apply no population weights.</p>
+<h2 data-at="0.1889" data-num="3" data-page="3" id="sec-3">Migration across the primary threshold</h2>
+<p id="para-9">Of the 3,999 injections in the assignment window, 988 belong to the small-spin group, 1,562 to the positive group and 645 to the negative group. Table <a href="#table-1">1</a> shows the three conditional fractions. Among the positive group, 265 passed both MBTA and PyCBC, 93 passed all three searches and 1,250 failed all three. The numerators in the table thus count overlapping sets.</p>
+<figure data-at="0.2941" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Primary crossings among passes. The last two columns split the positive group by observing period. The higher cutoff in the GstLAL row is intentional.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Search</th>
+<th style="text-align: center;"><span class="math inline">m_*</span></th>
+<th style="text-align: right;">Small</th>
+<th style="text-align: right;">Positive</th>
+<th style="text-align: right;">Negative</th>
+<th style="text-align: right;">O4a positive</th>
+<th style="text-align: right;">O4b positive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">MBTA</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: right;">55/211</td>
+<td style="text-align: right;">289/289</td>
+<td style="text-align: right;">103/106</td>
+<td style="text-align: right;">140/140</td>
+<td style="text-align: right;">149/149</td>
+</tr>
+<tr>
+<td style="text-align: left;">PyCBC</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: right;">2/219</td>
+<td style="text-align: right;">287/288</td>
+<td style="text-align: right;">91/99</td>
+<td style="text-align: right;">149/149</td>
+<td style="text-align: right;">138/139</td>
+</tr>
+<tr>
+<td style="text-align: left;">GstLAL</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: right;">1/220</td>
+<td style="text-align: right;">29/95</td>
+<td style="text-align: right;">3/81</td>
+<td style="text-align: right;">16/50</td>
+<td style="text-align: right;">13/45</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-10">Every positive-group MBTA and PyCBC crossing has a returned primary spin projection of magnitude above 0.05. All 29 corresponding GstLAL crossings have returned effective spin magnitude above 0.05. The small-spin comparison distinguishes the first two pipelines particularly well. MBTA crosses in about a quarter of its small-spin passes, PyCBC in fewer than one per cent. A common nominal threshold does not determine which eligible template wins.</p>
+<figure data-at="0.5145" data-page="3" id="table-2"><figcaption><strong>Table 2. </strong>Positive-group crossings only. Errors are medians of eventwise absolute fractional errors. The time column gives the largest absolute offset.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Search</th>
+<th style="text-align: right;">Median <span class="math inline">q</span></th>
+<th style="text-align: right;">Median <span class="math inline">\widetilde q</span></th>
+<th style="text-align: right;"><span class="math inline">m_1</span> error</th>
+<th style="text-align: right;"><span class="math inline">\mathcal M</span> error</th>
+<th style="text-align: right;">Time (ms)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">MBTA</td>
+<td style="text-align: right;">0.834</td>
+<td style="text-align: right;">0.500</td>
+<td style="text-align: right;">28.764%</td>
+<td style="text-align: right;">0.0364%</td>
+<td style="text-align: right;">27.6</td>
+</tr>
+<tr>
+<td style="text-align: left;">PyCBC</td>
+<td style="text-align: right;">0.833</td>
+<td style="text-align: right;">0.543</td>
+<td style="text-align: right;">23.052%</td>
+<td style="text-align: right;">0.0205%</td>
+<td style="text-align: right;">22.5</td>
+</tr>
+<tr>
+<td style="text-align: left;">GstLAL</td>
+<td style="text-align: right;">0.864</td>
+<td style="text-align: right;">0.316</td>
+<td style="text-align: right;">69.080%</td>
+<td style="text-align: right;">0.0749%</td>
+<td style="text-align: right;">23.1</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-11">Figure <a href="#figure-1">1</a> shows the migration in the full set of low-mass passes. The direction of the shift in Table <a href="#table-2">2</a> is the one predicted by (<a href="#eq-1">1</a>). For example, replacing <span class="math inline">q=0.834</span> by <span class="math inline">0.500</span> at fixed chirp mass increases the primary by about 30 per cent. The exact eventwise diagnostic is <span class="math display">\log\frac{\widetilde m_1}{m_1}=
+ \log\frac{\widetilde{\mathcal M}}{\mathcal M}
+ +\frac15\log\frac{1+\widetilde q}{1+q}
+ -\frac35\log\frac{\widetilde q}{q}.</span> This separates motion across chirp contours from motion along them without constructing a second template bank.</p>
+<h2 data-at="0.8038" data-num="4" data-page="3" id="sec-4">Relative sensitivity in the same chirp interval</h2>
+<p id="para-12">Let <span class="math inline">s_i</span> indicate positive rather than small spin. Stratify on observing period, louder detector, half-unit bins of the lower reference SNR and two-unit bins of the higher SNR, pooled from 24 upward. Write <span class="math inline">n_{cg}</span> for counts in stratum <span class="math inline">c</span> and group <span class="math inline">g</span>. On common support the adjusted contrast is <span class="math display">\widehat\Delta=\frac{\sum_c w_c(\bar Y_{c1}-\bar Y_{c0})}{\sum_c w_c},
+ \qquad w_c=\frac{n_{c0}n_{c1}}{n_{c0}+n_{c1}} .</span> Equivalently regress <span class="math inline">Y</span> on <span class="math inline">s</span> with stratum intercepts. With <span class="math inline">x_i=s_i-\bar s_{c(i)}</span> and residuals <span class="math inline">e_i</span>, we report the scale <span class="math inline">\{\sum_d(\sum_{i\in d}x_i e_i)^2\}^{1/2}/\sum_i x_i^2</span> using contiguous 86,400-second blocks starting at the earliest low-chirp timestamp. This describes variation conditional on the fitted comparison. It cannot account for a different bank, a different source population or a new observing run.</p>
+<figure data-at="0.2474" data-page="4" id="figure-2"><img alt="Contrast in paired recovery in the predicted chirp interval and the adjacent intervals." height="570" loading="lazy" src="/papers/25834669/figure-2.png" width="1550"/><figcaption><strong>Figure 2. </strong>Positive-minus-small difference in the paired recovery outcome <span class="math inline">Y</span>, in percentage points. Bars show one GPS-day cluster scale. Each period is analysed separately as well as jointly.</figcaption></figure>
+<figure data-at="0.4795" data-page="4" id="table-3"><figcaption><strong>Table 3. </strong>Near-threshold comparison in O4. Counts give small and positive groups. All differences are in percentage points. Parentheses give the day scale.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Chirp range</th>
+<th style="text-align: right;">Raw</th>
+<th style="text-align: right;">Overlap</th>
+<th style="text-align: right;">Raw <span class="math inline">\Delta Y</span></th>
+<th style="text-align: right;"><span class="math inline">\Delta(M-G)</span></th>
+<th style="text-align: right;"><span class="math inline">\Delta(P-G)</span></th>
+<th style="text-align: right;"><span class="math inline">\widehat\Delta</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Below <span class="math inline">L</span></td>
+<td style="text-align: right;">490/820</td>
+<td style="text-align: right;">483/789</td>
+<td style="text-align: right;">0.24</td>
+<td style="text-align: right;"><span class="math inline">-0.39</span></td>
+<td style="text-align: right;">0.51</td>
+<td style="text-align: right;">0.06 (0.57)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">[L,U)</span></td>
+<td style="text-align: right;">681/1121</td>
+<td style="text-align: right;">668/1094</td>
+<td style="text-align: right;">6.46</td>
+<td style="text-align: right;">6.03</td>
+<td style="text-align: right;">5.93</td>
+<td style="text-align: right;">5.98 (0.83)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="math inline">[U,1.73)</span></td>
+<td style="text-align: right;">1002/1676</td>
+<td style="text-align: right;">992/1660</td>
+<td style="text-align: right;">1.74</td>
+<td style="text-align: right;">1.32</td>
+<td style="text-align: right;">1.89</td>
+<td style="text-align: right;">1.60 (0.59)</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-13">The adjusted middle contrast is 6.85 points in O4a and 5.30 in O4b. Both constituents give the same ordering in the combined sample. In the middle interval the individual changes for GstLAL, MBTA and PyCBC are <span class="math inline">-8.21</span>, <span class="math inline">-2.18</span> and <span class="math inline">-2.28</span> points. The union changes by <span class="math inline">-3.50</span> points. The relative advantage in Figure <a href="#figure-2">2</a> therefore coexists with fewer recoveries in the positive group for every individual search. The corresponding negative-minus-small contrasts in <span class="math inline">Y</span> are 0.08, 1.38 and 0.74 points from low to high chirp mass.</p>
+<h2 data-at="0.7291" data-num="5" data-page="4" id="sec-5">Where the corner approximation breaks</h2>
+<p id="para-14">The following checks were chosen after observing the main outcomes. Requiring both spin magnitudes to be at most 0.4 leaves 348 positive trials in the window, with 66/66 and 71/72 crossings for MBTA and PyCBC. Restricting <span class="math inline">m_1&lt;1.8</span> gives 203/203 and 201/201, while <span class="math inline">q&gt;0.85</span> gives 129/129 and 127/127. Requiring both reference SNRs to reach eight gives 216/216 and 216/217. At a false alarm rate below 0.01 per year the corresponding counts are 243/243 and 227/228.</p>
+<p id="para-15">GstLAL provides a way to examine the assumed secondary floor. Returned secondaries for high-primary templates reach 0.95124. The corner <span class="math inline">C=\mathcal M(3,0.95)=1.42425416</span> lies inside the original window. Among positive-group GstLAL passes the crossings split as 2/68 below <span class="math inline">C</span> and 27/27 above it, within that window. The latter subset divides into 15/15 and 12/12 by run. The smallest true chirp mass of a crossing is 1.42399. Such leakage is possible because template and injected chirp masses differ. The value 0.95 is an empirical diagnostic, not an inferred exact minimum of the bank.</p>
+<p id="para-16">At the lower corner, below <span class="math inline">L</span> the MBTA and PyCBC positive crossing fractions are 4/67 and 2/129. On <span class="math inline">[L,C)</span> they rise to 250/250 and 252/253. These changes suggest comparing returned mass ratios directly around a bank boundary before treating a threshold in trigger mass as a threshold in source mass.</p>
+<h2 data-at="0.2211" data-num="6" data-page="5" id="sec-6">A selection calculation</h2>
+<p id="para-17">If a downstream analysis retains only triggers below a primary threshold, its inclusion probability at injected parameters <span class="math inline">\theta</span> factorizes as <span class="math display">\Pr(D_j=1\mid\theta)\,
+ \Pr(\widetilde m_{1,j}&lt;m_{*,j}\mid D_j=1,\theta).</span> The second term can dominate. In the positive O4 assignment sample a hypothetical below-two rule on MBTA labels retains zero of the 289 passes, while a rule on injected masses retains all of them. The corresponding PyCBC numbers are one and 288. An injection study of that downstream rule must replay the label cut on the returned template. For a union of pipelines it must also preserve the association between triggers from the same injection.</p>
+<p id="para-18">These results concern simulated sources in observational noise. The bank geometry explains how the assignment is possible. Quantifying its causal contribution relative to ranking and other search choices would require controlled searches on common strain. A posterior inferred later from the strain is a separate object. No stellar equation of state or cosmological shift is estimated here.</p>
+<p id="para-19"><strong>Data and analysis.</strong> The archived plan, extraction scripts, reduced tables and figure code accompany this paper. The strain-search results are from the public LVK release [<a href="#cite.o4">6</a>]. The two comparisons were fixed in research records <code>efd1b909f5</code> and <code>c90aa6f83d</code> before inspecting the O4 recovery outcomes.</p>
+<p id="para-20"><strong>Author information.</strong> Both authors are co-founders of Astrmira Tech. The work was conducted at Astrmira Research Society. Generative AI assisted with literature searches, mathematical derivations, data analysis, verification code, figure preparation, and writing and polishing the manuscript. The authors take responsibility for the text and results.</p>
+<h2 data-at="0.6278" data-page="5" id="references">References</h2>
+<p class="bib" data-at="0.6278" data-page="5" id="cite.brown"><strong>[1] </strong>D. A. Brown et al. Detecting binary neutron star systems with spin in advanced gravitational-wave detectors. <a href="https://arxiv.org/abs/1207.6406" rel="noopener" target="_blank">arXiv:1207.6406</a>.</p>
+<p class="bib" data-at="0.6627" data-page="5" id="cite.wang"><strong>[2] </strong>Y.-F. Wang and A. H. Nitz. Targeted search for gravitational waves from highly spinning light compact binaries. <a href="https://arxiv.org/abs/2308.16173" rel="noopener" target="_blank">arXiv:2308.16173</a>.</p>
+<p class="bib" data-at="0.6976" data-page="5" id="cite.sakon"><strong>[3] </strong>S. Sakon et al. Template bank for compact binary mergers in the fourth observing run of Advanced LIGO, Advanced Virgo, and KAGRA. <a href="https://arxiv.org/abs/2211.16674" rel="noopener" target="_blank">arXiv:2211.16674</a>.</p>
+<p class="bib" data-at="0.7349" data-page="5" id="cite.villa"><strong>[4] </strong>V. Villa-Ortega, T. Dent and A. Curiel Barroso. Astrophysical source classification and distance estimation for PyCBC Live. <a href="https://arxiv.org/abs/2203.10080" rel="noopener" target="_blank">arXiv:2203.10080</a>.</p>
+<p class="bib" data-at="0.7698" data-page="5" id="cite.o3"><strong>[5] </strong>LIGO Scientific, Virgo and KAGRA Collaborations. O3 binary neutron star injection data. <a href="https://doi.org/10.5281/zenodo.7890437" rel="noopener" target="_blank">doi:10.5281/zenodo.7890437</a>.</p>
+<p class="bib" data-at="0.8023" data-page="5" id="cite.o4"><strong>[6] </strong>LIGO Scientific, Virgo and KAGRA Collaborations. GWTC-5.0 O4a+b search sensitivity estimates, version 1. <a href="https://doi.org/10.5281/zenodo.19500064" rel="noopener" target="_blank">doi:10.5281/zenodo.19500064</a>.</p>
+<p class="bib" data-at="0.8381" data-page="5" id="cite.essick"><strong>[7] </strong>R. Essick et al. Compact binary coalescence sensitivity estimates with injection campaigns during the LIGO–Virgo–KAGRA Collaborations’ fourth observing run. <a href="https://arxiv.org/abs/2508.10638" rel="noopener" target="_blank">arXiv:2508.10638</a>.</p>

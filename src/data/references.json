@@ -8563,43 +8563,51 @@
   ],
   "25721012": [
     {
-      "page": 21,
+      "page": 27,
+      "text": "X. Cao and W. Xiao. Extremal counts of regular factors in regular graphs. doi:10.5281/zenodo.25759945."
+    },
+    {
+      "page": 27,
       "text": "H. Lee. A counting version of Petersen’s 2-factor theorem. arXiv:2610.10424."
     },
     {
-      "page": 22,
+      "page": 27,
       "text": "P. Csikvári and A. Imolay. Covers, orientations and factors. arXiv:1905.06678."
     },
     {
-      "page": 22,
+      "page": 27,
+      "text": "M. Isaev and B. D. McKay. Asymptotic enumeration of graph factors by cumulant expansion. arXiv:2508.18731."
+    },
+    {
+      "page": 27,
       "text": "C. Greenhill, B. D. McKay and X. Wang. Asymptotic enumeration of sparse 0–1 matrices with irregular row and column sums. J. Combin. Theory Ser. A 113 (2006), 291–324."
     },
     {
-      "page": 22,
+      "page": 27,
       "text": "L. M. Brégman. Some properties of nonnegative matrices and their permanents. Soviet Math. Dokl. 14 (1973), 945–949."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "A. Schrijver. Counting 1-factors in regular bipartite graphs. J. Combin. Theory Ser. B 72 (1998), 122–135."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "E. R. Canfield and B. D. McKay. Asymptotic enumeration of dense 0-1 matrices with equal row sums and equal column sums. Electron. J. Combin. 12 (2005), (R29). Theorem 1."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "W. Hoeffding. On the distribution of the number of successes in independent trials. Ann. Math. Statist. 27 (1956), 713–721."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "L. Gurvits and J. Leake. Counting matchings via capacity preserving operators. arXiv:1804.04351."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "M. Hasheminezhad, M. Isaev, B. D. McKay and R.-R. Zhang. On Pauling’s residual entropy estimate for regular graphs with growing degree. arXiv:2509.20671."
     },
     {
-      "page": 22,
+      "page": 28,
       "text": "X. Cao and W. Xiao. Extremal Eulerian orientations and the error in Pauling’s estimate. doi:10.5281/zenodo.25628520."
     }
   ],
@@ -9017,6 +9025,136 @@
     {
       "page": 6,
       "text": "Z. Zhou, P. Mertikopoulos, N. Bambos, S. Boyd and P. Glynn. On the convergence of mirror descent beyond stochastic convex programming. arXiv:1706.05681."
+    }
+  ],
+  "25834629": [
+    {
+      "page": 7,
+      "text": "T. D. Lee and C. N. Yang. Statistical theory of equations of state and phase transitions. II. Lattice gas and Ising model. Phys. Rev. 87 (1952), 410–419."
+    },
+    {
+      "page": 7,
+      "text": "R. Juhász, I. A. Kovács and F. Iglói. Random transverse-field Ising chain with long-range interactions. arXiv:1405.3517."
+    },
+    {
+      "page": 7,
+      "text": "J. Fröhlich and P.-F. Rodriguez. Some applications of the Lee–Yang theorem. arXiv:1205.6643."
+    },
+    {
+      "page": 7,
+      "text": "D. G. Kelly and S. Sherman. General Griffiths’ inequalities on correlations in Ising ferromagnets. J. Math. Phys. 9 (1968), 466–484."
+    },
+    {
+      "page": 7,
+      "text": "C. M. Fortuin, P. W. Kasteleyn and J. Ginibre. Correlation inequalities on some partially ordered sets. Commun. Math. Phys. 22 (1971), 89–103."
+    }
+  ],
+  "25834657": [
+    {
+      "page": 8,
+      "text": "V. Krishnamurthy. When to look at a noisy Markov chain in sequential decision making if measurements are costly? arXiv:1208.3291."
+    },
+    {
+      "page": 8,
+      "text": "D. S. Zois and U. Mitra. Nonlinear POMDPs for active state tracking with sensing costs. arXiv:1405.5892."
+    },
+    {
+      "page": 8,
+      "text": "C. Nair, E. Ordentlich and T. Weissman. Asymptotic filtering and entropy rate for a hidden Markov process in the rare transitions regime. Author manuscript."
+    },
+    {
+      "page": 8,
+      "text": "A. Krizhevsky. Learning multiple layers of features from tiny images. University of Toronto, 2009."
+    }
+  ],
+  "25834669": [
+    {
+      "page": 5,
+      "text": "D. A. Brown et al. Detecting binary neutron star systems with spin in advanced gravitational-wave detectors. arXiv:1207.6406."
+    },
+    {
+      "page": 5,
+      "text": "Y.-F. Wang and A. H. Nitz. Targeted search for gravitational waves from highly spinning light compact binaries. arXiv:2308.16173."
+    },
+    {
+      "page": 5,
+      "text": "S. Sakon et al. Template bank for compact binary mergers in the fourth observing run of Advanced LIGO, Advanced Virgo, and KAGRA. arXiv:2211.16674."
+    },
+    {
+      "page": 5,
+      "text": "V. Villa-Ortega, T. Dent and A. Curiel Barroso. Astrophysical source classification and distance estimation for PyCBC Live. arXiv:2203.10080."
+    },
+    {
+      "page": 5,
+      "text": "LIGO Scientific, Virgo and KAGRA Collaborations. O3 binary neutron star injection data. doi:10.5281/zenodo.7890437."
+    },
+    {
+      "page": 5,
+      "text": "LIGO Scientific, Virgo and KAGRA Collaborations. GWTC-5.0 O4a+b search sensitivity estimates, version 1. doi:10.5281/zenodo.19500064."
+    },
+    {
+      "page": 5,
+      "text": "R. Essick et al. Compact binary coalescence sensitivity estimates with injection campaigns during the LIGO–Virgo–KAGRA Collaborations’ fourth observing run. arXiv:2508.10638."
+    }
+  ],
+  "25834676": [
+    {
+      "page": 7,
+      "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
+    },
+    {
+      "page": 7,
+      "text": "X. Cao and W. Xiao. Random walk on critical FK–Ising clusters in dimensions five and above. doi:10.5281/zenodo.25791152."
+    },
+    {
+      "page": 7,
+      "text": "X. Cao and W. Xiao. Brownian motion and the microscopic clock of critical Ising paths. doi:10.5281/zenodo.25721008."
+    },
+    {
+      "page": 7,
+      "text": "M. Cabezas, D. Croydon and A. Fribergh. Scaling limits of random walks on critical percolation clusters. arXiv:2612.14042."
+    },
+    {
+      "page": 7,
+      "text": "D. A. Croydon. Scaling limits of stochastic processes associated with resistance forms. arXiv:1609.05666."
+    },
+    {
+      "page": 7,
+      "text": "D. A. Croydon, B. M. Hambly and T. Kumagai. Time-changes of stochastic processes associated with resistance forms. arXiv:1609.02120."
+    },
+    {
+      "page": 7,
+      "text": "G. Ben Arous, M. Cabezas, J. Černý and R. Royfman. Randomly trapped random walks. arXiv:1302.7227."
+    },
+    {
+      "page": 7,
+      "text": "G. Ben Arous, M. Cabezas and A. Fribergh. Backbone scaling limits for random walks on random critical trees. arXiv:1705.05883."
+    },
+    {
+      "page": 7,
+      "text": "T. Duquesne and J.-F. Le Gall. Probabilistic and fractal aspects of Lévy trees. arXiv:math/0501079."
+    }
+  ],
+  "25834685": [
+    {
+      "page": 6,
+      "text": "T. H. Stix. Waves in Plasmas. American Institute of Physics, 1992."
+    },
+    {
+      "page": 6,
+      "text": "J. Bedrossian and F. Wang. The linearized Vlasov and Vlasov–Fokker–Planck equations in a uniform magnetic field. arXiv:1805.10756."
+    },
+    {
+      "page": 6,
+      "text": "R. Jorge, B. J. Frei and P. Ricci. Nonlinear gyrokinetic Coulomb collision operator. arXiv:1906.03252."
+    },
+    {
+      "page": 6,
+      "text": "R. Jorge et al. Linear theory of electron-plasma waves at arbitrary collisionality. arXiv:1811.12855."
+    },
+    {
+      "page": 6,
+      "text": "J. De Vadder, J. De Jonghe and R. Keppens. Collisional damping of wave modes in ion-electron plasmas. arXiv:2405.11565."
     }
   ]
 }

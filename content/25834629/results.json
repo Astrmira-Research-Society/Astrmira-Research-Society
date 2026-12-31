@@ -1,0 +1,51 @@
+[
+  {
+    "id": "periodicity",
+    "title": "An arbitrarily small effective transverse field destroys every period",
+    "statement": "For a unit-intensity Poisson ferromagnet with positive power-law interactions of exponent α > d, the even extension of the limiting expected Lee–Yang zero measure has period π/S and mass one per period when Γ = 0. For every Γ > 0 it has no finite positive period. Frequencies use the field coordinate t = u/S.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "density",
+    "title": "The mean density survives the loss of periodicity",
+    "statement": "The expected number of positive imaginary zeros per unit volume up to height R grows as (S/π)R in the limiting measure, for both static and quantum spins. A transform of this measure at positive real fields is determined by the pressure derivative.",
+    "source": "Theorem 1 and §3",
+    "page": 2
+  },
+  {
+    "id": "saturation",
+    "title": "A real-field test for a period of the complex zeros",
+    "statement": "In the Poisson model the magnetization deficit satisfies u²(1−P′(u)) → Γ²/2 as u grows. A periodic zero measure would force exponentially fast saturation. This distinguishes the two cases even though they have the same asymptotic zero density.",
+    "source": "§2, equation (2) and §3",
+    "page": 3
+  },
+  {
+    "id": "pressure",
+    "title": "A pressure limit despite arbitrarily close pairs",
+    "statement": "The relative energy convention makes cross-box interactions nonnegative. Tiling and a one-spin comparison yield a finite pressure on the real axis and control magnetization without requiring a finite mean for the singular coupling at short distances.",
+    "source": "§2, Pressure and the cost of flipping a spin",
+    "page": 2
+  },
+  {
+    "id": "lattice-limit",
+    "title": "Taking the thermodynamic limit before dilution",
+    "statement": "For the stated random transverse-field lattice model, take infinite volume first, then let the pin density p vanish with βp^(α/d) → B and βgₚ → γ. The normalized relative log partition function tends to the Poisson pressure with coupling BcS² and transverse field γκ. The expected zero measures converge in the same order of limits.",
+    "source": "Theorem 2",
+    "page": 4
+  },
+  {
+    "id": "dressed-spin",
+    "title": "Two different single-pin quantities set the continuum parameters",
+    "statement": "The single-pin longitudinal profile has summable mass S greater than one. The overlap κ of the fast-spin ground states for opposite pin signs lies strictly between zero and one. They respectively rescale the longitudinal response and the quantum flip amplitude.",
+    "source": "§4.1",
+    "page": 4
+  },
+  {
+    "id": "boundary-cost",
+    "title": "A squared spatial tail controls time-dependent pins",
+    "statement": "Restoring interactions between boxes gives a boundary term and two distinct tail terms. For a pin that changes sign in imaginary time, the comparison uses the squared spatial decay, giving a term of order β(1+m)^(d−2α) at shell width m.",
+    "source": "§5, equation (3)",
+    "page": 5
+  }
+]

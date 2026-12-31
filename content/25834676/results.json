@@ -1,0 +1,58 @@
+[
+  {
+    "id": "joint-limit",
+    "title": "The full walk and its trace converge together",
+    "statement": "In dimensions d ≥ 7, under the stated marked geometric estimates for the point-conditioned FK–Ising cluster, the rate-one walk, occupation clock, trace and inverse clock converge jointly under the law averaging over cluster and walk. The limiting walk is a diffusion on a spatial real tree. Keeping only time on the source component gives reflected Brownian motion along the limiting ray.",
+    "source": "Theorem 1 and §2",
+    "page": 2
+  },
+  {
+    "id": "two-scales",
+    "title": "Different time scales for the walk and the spine",
+    "statement": "With resistance scale r = R²a_R and mass scale m = r², the full walk runs on time scale rm and the trace on scale m. The occupation coordinate converges locally uniformly, while the inverse clock uses the M1 topology to retain jumps from excursions.",
+    "source": "§1.1 and Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "transport",
+    "title": "Moving a measure controls its occupation clock",
+    "statement": "Under the stated resistance-space bounds, a coupling moving common mass M by distance at most δ bounds the expected squared maximum difference of the two occupation functionals up to fixed time T by C M²(√δ + δ), uniformly over starting points. This allows approximation without a uniform local-time hypothesis.",
+    "source": "Lemma 3",
+    "page": 4
+  },
+  {
+    "id": "branch-admittance",
+    "title": "A finite branch constant despite infinite mean mass",
+    "statement": "Integrating the branch admittance at Laplace parameter λ over the excursion intensity gives C* λ^(2/3) with 0 < C* < ∞. A bound using low-level mass and the number of subtrees reaching level one supplies an integrable majorant where the full branch mass fails.",
+    "source": "§4.1, equation (3)",
+    "page": 6
+  },
+  {
+    "id": "inverse-tail",
+    "title": "The inverse clock has a two-thirds tail",
+    "statement": "In the continuum model, at each fixed positive trace time s the probability that the elapsed physical time exceeds t is asymptotic to C* s t^(−2/3) divided by a_D Γ(1/3), where a_D is the density of the trace measure along the ray. This tail averages over both the tree and the particle.",
+    "source": "Theorem 2 and §4.2",
+    "page": 3
+  },
+  {
+    "id": "height-tail",
+    "title": "Doubling the target height quadruples the tail constant",
+    "statement": "For the first time at which the limiting walk reaches a fixed height H on the ray, the annealed upper tail is asymptotic to C* H² t^(−2/3) divided by 2Γ(1/3). The quadratic dependence comes from the mean passage time of the reflected trace.",
+    "source": "Theorem 2 and §4.2",
+    "page": 3
+  },
+  {
+    "id": "bridge-target",
+    "title": "Normalized passage times converge but high moments diverge",
+    "statement": "For the first downstream bridge entry at scaled resistance distance at least H, the discrete hitting time divided by the full time scale converges in distribution to the continuum passage time. Every normalized moment of order at least 2/3 diverges. The argument does not assert uniform tail estimates at growing times.",
+    "source": "§5, A discrete target",
+    "page": 7
+  },
+  {
+    "id": "six-dimensional",
+    "title": "What carries over along six-dimensional subsequences",
+    "statement": "In dimension six the occupation transport argument applies along retained joint geometric subsequences, with mass scale R⁴/√log(2+R) and operational time scale r_R R². Two-sided tail bounds need additional branch assumptions. Uniqueness of the limiting tree law and the exact constants remain open.",
+    "source": "§5, The marginal dimension",
+    "page": 7
+  }
+]

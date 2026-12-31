@@ -1,5 +1,398 @@
 [
   {
+    "id": "25721012",
+    "topic": "graphs",
+    "date": "2026-12-31",
+    "original": "Which regular graphs have the most regular factors?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834511",
+    "family": "10.5281/zenodo.25721011",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834511",
+    "license": "cc-by-4.0",
+    "abstract": "For all sufficiently large d, disjoint copies of K_{d,d} maximize the number of spanning k-regular subgraphs per vertex, simultaneously for 1 ≤ k < d. We give an exponential penalty in the number of vertices outside such components. For small k we also determine the next two distinct counts at divisible orders. The best defect in a simple graph breaks bipartiteness. Its advantage over the best bipartite defect is exactly twice a two-edge covariance on a single complete board.",
+    "keywords": [
+      "regular factors",
+      "bipartite graphs",
+      "entropy bounds",
+      "Bethe approximation",
+      "asymptotic enumeration",
+      "extremal graph theory",
+      "two-factors",
+      "regular graphs",
+      "entropy"
+    ],
+    "versions": [
+      {
+        "title": "Which regular graphs have the most regular factors?",
+        "doi": "10.5281/zenodo.25834511",
+        "date": "2026-12-31",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25834511"
+      },
+      {
+        "title": "Extremal counts of regular factors in regular graphs",
+        "doi": "10.5281/zenodo.25759945",
+        "date": "2026-12-29",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25759945"
+      },
+      {
+        "title": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
+        "doi": "10.5281/zenodo.25721012",
+        "date": "2026-12-28",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25721012"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "regular-factor-entropy-v3-checks.zip",
+        "url": "https://zenodo.org/records/25834511/files/regular-factor-entropy-v3-checks.zip"
+      },
+      {
+        "name": "regular-factor-entropy-v3-source.zip",
+        "url": "https://zenodo.org/records/25834511/files/regular-factor-entropy-v3-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628520"
+      }
+    ],
+    "pages": 28,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25834629",
+    "topic": "ising",
+    "date": "2026-12-31",
+    "original": "The loss of Lee–Yang periodicity in a dilute quantum ferromagnet",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834629",
+    "family": "10.5281/zenodo.25834628",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834629",
+    "license": "cc-by-4.0",
+    "abstract": "The imaginary zeros of a classical Ising partition function repeat because the total spin has lattice support. We study what remains of this periodicity when a vanishing density of quantum spins retains a finite flip amplitude on the thermal scale. The limiting expected zero measure has the same mean density with or without these flips. It has a period in the static limit and no finite positive period as soon as the effective transverse field is nonzero. The distinction follows from an exact algebraic saturation deficit for a quantum ferromagnet on Poisson points. We derive the continuum description by taking the thermodynamic limit before dilution. A relative partition function controls arbitrarily close pairs, and a squared spatial tail controls a spin that changes sign in imaginary time.",
+    "keywords": [
+      "Lee–Yang zeros",
+      "quantum Ising model",
+      "Poisson point processes",
+      "quantum ferromagnetism"
+    ],
+    "versions": [
+      {
+        "title": "The loss of Lee–Yang periodicity in a dilute quantum ferromagnet",
+        "doi": "10.5281/zenodo.25834629",
+        "date": "2026-12-31",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25834629"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "quantum-poisson-zeros-source.zip",
+        "url": "https://zenodo.org/records/25834629/files/quantum-poisson-zeros-source.zip"
+      },
+      {
+        "name": "quantum-poisson-zeros-checks.zip",
+        "url": "https://zenodo.org/records/25834629/files/quantum-poisson-zeros-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 7,
+    "html": true
+  },
+  {
+    "id": "25834657",
+    "topic": "regret",
+    "date": "2026-12-31",
+    "original": "The price of checking a changing world",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834657",
+    "family": "10.5281/zenodo.25834656",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834657",
+    "license": "cc-by-4.0",
+    "abstract": "A binary state changes with probability p each period. An observer predicts it repeatedly and pays for occasional noisy reports. How much is it worth to let the last answer decide the time of the next question? For fixed noise, the optimal average cost is of order √p with this freedom and √(p log(1/p)) without it. We obtain both constants, allowing arbitrary randomized schedules and unrestricted filtering. When the quality of the next report is visible for free, the distinction can disappear. A power law of exponent γ near perfect quality yields a staircase of costs indexed by ⌈γ⌉, with strictly intermediate behaviour at a critical integer exponent. A finite-budget experiment illustrates a related decision in sequential classification.",
+    "keywords": [
+      "adaptive sampling",
+      "hidden Markov models",
+      "sequential decision making",
+      "active sensing"
+    ],
+    "versions": [
+      {
+        "title": "The price of checking a changing world",
+        "doi": "10.5281/zenodo.25834657",
+        "date": "2026-12-31",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25834657"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "price-of-checking-source.zip",
+        "url": "https://zenodo.org/records/25834657/files/price-of-checking-source.zip"
+      },
+      {
+        "name": "price-of-checking-checks.zip",
+        "url": "https://zenodo.org/records/25834657/files/price-of-checking-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 8,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25834669",
+    "topic": "astro",
+    "date": "2026-12-31",
+    "original": "Small chirp-mass errors, large component-mass shifts in gravitational-wave searches",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834669",
+    "family": "10.5281/zenodo.25834668",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834669",
+    "license": "cc-by-4.0",
+    "abstract": "A search can recover the chirp mass of a compact binary to well within one part in a thousand while assigning its primary to a different mass range. We tested two predictions from O3 on public O4a and O4b injections. Of 1,562 positive-effective-spin signals with both detector-frame components below 2 M☉ in a specified chirp window, 312 passed at least one of three searches. Among its own passes, MBTA returned a primary of at least 2 M☉ in 289 of 289 cases and PyCBC in 287 of 288. For these crossings the median absolute fractional errors were respectively 0.0364 and 0.0205 per cent in chirp mass, but 28.8 and 23.1 per cent in primary mass. A separate paired comparison near the detection threshold showed a 5.98 percentage point spin contrast in relative recovery in the predicted window, compared with 0.06 and 1.60 points on its flanks. These measurements characterize the template selected by each search. They suggest a direct diagnostic for analyses that use a trigger's mass label as a selection variable.",
+    "keywords": [
+      "gravitational waves",
+      "chirp mass",
+      "compact binaries",
+      "selection effects"
+    ],
+    "versions": [
+      {
+        "title": "Small chirp-mass errors, large component-mass shifts in gravitational-wave searches",
+        "doi": "10.5281/zenodo.25834669",
+        "date": "2026-12-31",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25834669"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "chirp-mass-migration-checks.zip",
+        "url": "https://zenodo.org/records/25834669/files/chirp-mass-migration-checks.zip"
+      },
+      {
+        "name": "chirp-mass-migration-source.zip",
+        "url": "https://zenodo.org/records/25834669/files/chirp-mass-migration-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.7890437"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.19500064"
+      }
+    ],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25834676",
+    "topic": "fk",
+    "date": "2026-12-31",
+    "original": "Random walk on high-dimensional FK–Ising incipient clusters",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834676",
+    "family": "10.5281/zenodo.25834675",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834676",
+    "license": "cc-by-4.0",
+    "abstract": "Follow a rate-one random walk on the point-conditioned FK–Ising cluster and erase the time it spends away from the positive component of the conditioning current. Above dimension six, the two paths converge together to a diffusion on a spatial real tree and its reflected Brownian trace on the infinite ray. We give a transport estimate for the occupation functional which avoids a uniform local-time hypothesis. The inverse clock has an annealed tail asymptotic to a constant times t^(−2/3), as does the time to reach a fixed height on the ray. The second constant is exactly quadratic in height. The geometric inputs are stated separately from the clock argument. At dimension six we describe the conclusions on retained geometric subsequences.",
+    "keywords": [
+      "FK–Ising model",
+      "random walks",
+      "incipient infinite cluster",
+      "resistance forms"
+    ],
+    "versions": [
+      {
+        "title": "Random walk on high-dimensional FK–Ising incipient clusters",
+        "doi": "10.5281/zenodo.25834676",
+        "date": "2026-12-31",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25834676"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-spine-clock-checks.zip",
+        "url": "https://zenodo.org/records/25834676/files/fk-spine-clock-checks.zip"
+      },
+      {
+        "name": "fk-spine-clock-source.zip",
+        "url": "https://zenodo.org/records/25834676/files/fk-spine-clock-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25791152"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25721008"
+      }
+    ],
+    "pages": 7,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25834685",
+    "topic": "kinetics",
+    "date": "2026-12-31",
+    "original": "Cyclotron resonance changes the density scaling of Coulomb damping",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25834685",
+    "family": "10.5281/zenodo.25834684",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25834685",
+    "license": "cc-by-4.0",
+    "abstract": "A transverse vacuum wave in a dilute magnetized plasma has a small kinetic component. Away from cyclotron harmonics this gives a Coulomb loss coefficient of order density squared. At a single-species resonance two bright modes split on the square-root density scale, and each loses energy at first order in density. For perpendicular propagation we derive the detuning curve for both polarizations and compute the oscillator strengths. A finite-rank reduction isolates the two modes inside a cluster of infinite multiplicity. We relate the resulting quadratic forms to the envelope of selected self-consistent Vlasov–Maxwell–Landau waves on finite collision times, taking the weak-collision limit at fixed density. The density powers refer to fixed reciprocal collision coefficients.",
+    "keywords": [
+      "plasma physics",
+      "cyclotron resonance",
+      "Coulomb collisions",
+      "Vlasov–Maxwell–Landau equations"
+    ],
+    "versions": [
+      {
+        "title": "Cyclotron resonance changes the density scaling of Coulomb damping",
+        "doi": "10.5281/zenodo.25834685",
+        "date": "2026-12-31",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25834685"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "cyclotron-damping-checks.zip",
+        "url": "https://zenodo.org/records/25834685/files/cyclotron-damping-checks.zip"
+      },
+      {
+        "name": "cyclotron-damping-source.zip",
+        "url": "https://zenodo.org/records/25834685/files/cyclotron-damping-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true
+  },
+  {
     "id": "25327137",
     "topic": "logic",
     "date": "2026-12-31",
@@ -1046,82 +1439,6 @@
     ],
     "pages": 5,
     "html": true
-  },
-  {
-    "id": "25721012",
-    "topic": "graphs",
-    "date": "2026-12-29",
-    "original": "Extremal counts of regular factors in regular graphs",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25759945",
-    "family": "10.5281/zenodo.25721011",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25759945",
-    "license": "cc-by-4.0",
-    "abstract": "Which d-regular graphs have the most spanning k-regular subgraphs? For all sufficiently large d and 1 ≤ min(k,d−k) ≤ d^(1/200) we prove that the number per vertex, on the geometric scale, is maximised precisely by unions of K_{d,d}. In particular this answers the upper-bound question for two-factors in all sufficiently large even degrees. A Fourier argument gives the sharp bound at k = d/2 for every even degree. For all densities bounded away from zero and one we identify the sharp leading entropy correction in bipartite graphs. The sparse proof compares almost complete rectangles to the price of balancing their boundaries, retaining terms that disappear in the entropy limit.",
-    "keywords": [
-      "regular factors",
-      "bipartite graphs",
-      "entropy bounds",
-      "Bethe approximation",
-      "asymptotic enumeration",
-      "extremal graph theory",
-      "two-factors",
-      "regular graphs",
-      "entropy"
-    ],
-    "versions": [
-      {
-        "title": "Extremal counts of regular factors in regular graphs",
-        "doi": "10.5281/zenodo.25759945",
-        "date": "2026-12-29",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25759945"
-      },
-      {
-        "title": "The Sharp Entropy Correction for Regular Factors of Bipartite Graphs",
-        "doi": "10.5281/zenodo.25721012",
-        "date": "2026-12-28",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25721012"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "regular-factor-entropy-v2-checks.zip",
-        "url": "https://zenodo.org/records/25759945/files/regular-factor-entropy-v2-checks.zip"
-      },
-      {
-        "name": "regular-factor-entropy-v2-source.zip",
-        "url": "https://zenodo.org/records/25759945/files/regular-factor-entropy-v2-source.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25628520"
-      }
-    ],
-    "pages": 22,
-    "html": true,
-    "form": "study"
   },
   {
     "id": "25759402",
