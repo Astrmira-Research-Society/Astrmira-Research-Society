@@ -1,0 +1,104 @@
+<h2 data-at="0.2915" data-num="1" data-page="1" id="sec-1">A return to two Type II stars</h2>
+<p id="para-1">An unresolved band of stellar variability can change its appearance from one observing run to the next. Peaks exchange prominence as modes beat against one another. The strength integrated across the whole band is a different observable. Does the band itself return when the star is observed years later?</p>
+<p id="para-2">Antoci et al. [<a href="#cite.antoci">1</a>] identified dense, ridge-like concentrations of frequencies in A and F stars and investigated combinations, rotation and high-degree modes. Two of their Type II stars have similar TESS magnitudes, 7.79 and 7.87, and are both listed as Am. Their published agglomerated regions differ considerably. HD 27079 (TIC 7597696) occupies <span class="math inline">5.78</span>–<span class="math inline">12.60</span> cycles per day. HD 27230 (TIC 179033962) occupies <span class="math inline">10</span>–<span class="math inline">15</span> cycles per day and has spectroscopic and astrometric indications of binarity. We retain the two boundaries from their Table 6 throughout.</p>
+<p id="para-3">Both objects have two-minute photometry from TESS [<a href="#cite.ricker">2</a>] in Sectors 4, 5, 31 and 32, the observations listed in the earlier study. The same two objects were observed again in Sectors 106 and 107. The additional seasons allow a paired comparison without choosing a new band around the strongest recent peak. We compare each star with its own earlier record. The two were studied as individual cases and do not supply a population frequency of fading.</p>
+<figure data-at="0.0587" data-page="2" id="figure-1"><img alt="Frequency ridges and their measured strength in six TESS sectors for HD 27079 and HD 27230." height="927" loading="lazy" src="/papers/25872950/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>The same frequency intervals through six TESS sectors. Left, signed parity cross power smoothed over 0.50 cycles per day for display, with the published band shaded. The upper panel uses SAP. The lower uses PDCSAP because Sector 4 has strong low-frequency power in SAP. Right, whole-sector band rms for SAP (diamonds) and PDCSAP (crosses), with individual SAP five-day windows as small circles. Each row has its own scale.</figcaption></figure>
+<h2 data-at="0.5138" data-num="2" data-page="1" id="sec-2">Photometric measurements</h2>
+<p id="para-4">We retrieved the twelve SPOC light curves from the public TESS archive. In each file we keep cadences with zero quality flags and finite time, simple aperture photometry (SAP) and pre-search data conditioning flux (PDCSAP). The two reductions use the same exposures. They test sensitivity to processing. The recent targets share camera 4 and CCD 2 in Sector 106. In Sector 107 both are on camera 3, on CCDs 3 and 4 respectively.</p>
+<p id="para-5"><strong>A common spectral estimator.</strong> Within each interval we partition the data by parity of the original cadence number. For each parity <span class="math inline">p</span> divide flux by its median and subtract one. Set <span class="math inline">u=(t-t_{\min})/(t_{\max}-t_{\min})</span> on the combined window, using barycentric times in days, and <span class="math inline">w=\sin^2(\pi u)</span>. Fit a quadratic in <span class="math inline">u</span> by minimizing the sum of squared residuals after multiplying by <span class="math inline">w</span>. For residuals <span class="math inline">r_j</span> define <span class="math display">F_p(f)=\frac{\sum_{j\in p} w_j r_j e^{-2\pi i f t_j}}{(\sum_{j\in p}w_j^2)^{1/2}},
+ \quad C(f)=\frac{4}{720}\operatorname{Re}\left[F_0(f)\overline{F_1(f)}\right].</span> Each parity samples nominally 360 times a day. The factor <span class="math inline">2/360</span> uses a one-sided spectrum. A common time origin cancels. Independent zero-mean residual noise across the halves would contribute zero in expectation. Pointing and common trends can remain coherent.</p>
+<p id="para-6">We integrate <span class="math inline">C</span> by the trapezoid rule on a grid spaced by <span class="math inline">0.02</span> cycles per day including both band endpoints. For integral <span class="math inline">I</span> the reported signed rms is <span class="math inline">10^3\operatorname{sgn}(I)\sqrt{|I|}</span> in parts per thousand (ppt). We retain negative contributions. The display smoothing in Fig. <a href="#figure-1">1</a> never enters the integral. This is a finite-window statistic of aperture flux. Unequal masks and unresolved coherent signals affect its size.</p>
+<figure data-at="0.0587" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Common estimator on full sectors. <span class="math inline">N</span> counts retained cadences. Columns within each star use identical time selections. All strengths in ppt.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: center;">Year</th>
+<th style="text-align: center;">Sector</th>
+<th style="text-align: right;">HD 27079 <span class="math inline">N</span></th>
+<th style="text-align: right;">HD 27079 SAP</th>
+<th style="text-align: right;">HD 27079 PDCSAP</th>
+<th style="text-align: right;">HD 27230 <span class="math inline">N</span></th>
+<th style="text-align: right;">HD 27230 SAP</th>
+<th style="text-align: right;">HD 27230 PDCSAP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">2018</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: right;">14975</td>
+<td style="text-align: right;">1.454</td>
+<td style="text-align: right;">1.434</td>
+<td style="text-align: right;">14684</td>
+<td style="text-align: right;">1.181</td>
+<td style="text-align: right;">.629</td>
+</tr>
+<tr>
+<td style="text-align: center;">2018</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: right;">17267</td>
+<td style="text-align: right;">1.671</td>
+<td style="text-align: right;">1.667</td>
+<td style="text-align: right;">17238</td>
+<td style="text-align: right;">.655</td>
+<td style="text-align: right;">.653</td>
+</tr>
+<tr>
+<td style="text-align: center;">2020</td>
+<td style="text-align: center;">31</td>
+<td style="text-align: right;">16729</td>
+<td style="text-align: right;">1.521</td>
+<td style="text-align: right;">1.516</td>
+<td style="text-align: right;">16514</td>
+<td style="text-align: right;">1.133</td>
+<td style="text-align: right;">1.132</td>
+</tr>
+<tr>
+<td style="text-align: center;">2020</td>
+<td style="text-align: center;">32</td>
+<td style="text-align: right;">17620</td>
+<td style="text-align: right;">1.378</td>
+<td style="text-align: right;">1.371</td>
+<td style="text-align: right;">17527</td>
+<td style="text-align: right;">.812</td>
+<td style="text-align: right;">.817</td>
+</tr>
+<tr>
+<td style="text-align: center;">2026</td>
+<td style="text-align: center;">106</td>
+<td style="text-align: right;">12693</td>
+<td style="text-align: right;">1.309</td>
+<td style="text-align: right;">1.305</td>
+<td style="text-align: right;">12694</td>
+<td style="text-align: right;">.177</td>
+<td style="text-align: right;">.173</td>
+</tr>
+<tr>
+<td style="text-align: center;">2026</td>
+<td style="text-align: center;">107</td>
+<td style="text-align: right;">14568</td>
+<td style="text-align: right;">1.411</td>
+<td style="text-align: right;">1.418</td>
+<td style="text-align: right;">14567</td>
+<td style="text-align: right;">.135</td>
+<td style="text-align: right;">.136</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-7"><strong>Windows of equal duration.</strong> Beginning at the first good cadence, we partition each sector into successive five-day windows and require 2,880 of 3,600 nominal cadences. This keeps fifteen historical and seven later windows per star. We repeat with a 2.5-day offset to examine placement. For this second choice only three recent windows survive per star. This matched analysis was made after examining the two stars separately. It is a sensitivity analysis of an observed contrast.</p>
+<h2 data-at="0.4869" data-num="3" data-page="2" id="sec-3">A persistent ridge and a weaker one</h2>
+<p id="para-8">For HD 27079 the historical SAP windows span <span class="math inline">0.968</span>–<span class="math inline">1.776</span> ppt. The later windows span <span class="math inline">0.960</span>–<span class="math inline">2.249</span> ppt. The medians are 1.348 and 1.444. Moving the window origin gives 1.450 and 1.374, reversing the small median difference. Thus the band remains strong while the direction of a small secular change is unresolved.</p>
+<p id="para-9">For HD 27230 the corresponding historical interval is <span class="math inline">0.381</span>–<span class="math inline">1.232</span> ppt, compared with <span class="math inline">0.104</span>–<span class="math inline">0.183</span> ppt later. The median ratio is <span class="math inline">0.121/0.606\simeq0.20</span>. With the shifted origin the historical and later intervals are <span class="math inline">0.481</span>–<span class="math inline">1.563</span> and <span class="math inline">0.131</span>–<span class="math inline">0.142</span> ppt. The standard PDCSAP windows give <span class="math inline">0.381</span>–<span class="math inline">1.237</span> and <span class="math inline">0.106</span>–<span class="math inline">0.187</span> ppt. The order persists across both reductions and both choices of time origin.</p>
+<p id="para-10">The full-sector SAP and PDCSAP values for HD 27230 disagree markedly in Sector 4 (Table <a href="#table-1">1</a>). Low-frequency SAP power in this sector makes the integral sensitive to spectral leakage. Dropping Sector 4 entirely leaves the smallest historical whole-sector SAP value at <span class="math inline">.655</span> ppt and the largest later value at <span class="math inline">.177</span> ppt. The corresponding five-day ranges remain disjoint. In the simultaneous Sector 106 pointing the HD 27079 ridge is strong on the same detector, disfavoring a uniform detector-wide suppression of both bands.</p>
+<h2 data-at="0.7026" data-num="4" data-page="2" id="sec-4">Independent choices of window and basis</h2>
+<p id="para-11"><strong>Local fits for HD 27230.</strong> A separate measurement splits the first orbital interval at its temporal midpoint, using the largest gap to separate orbits. We require a span of at least 4.5 days per half and coverage of at least 70%. Sector 4 fails with 3.79 days per half and is excluded from this fit. We regress each parity on a constant, a slope and sines and cosines at <span class="math inline">10.1+0.2j</span> cycles per day, <span class="math inline">0\le j&lt;25</span>. Evaluate both oscillatory fits on the common times, remove their affine projections and take the signed square root of their mean product. We also fit the adjacent 5–10 and 15–20 bands separately as controls.</p>
+<p id="para-12">The six historical half-windows in Sectors 5, 31 and 32 span <span class="math inline">.371</span>–<span class="math inline">1.306</span> ppt across both reductions. The four later halves span <span class="math inline">.131</span>–<span class="math inline">.167</span> ppt. Correlations of the two fitted parity waveforms are <span class="math inline">.974</span>–<span class="math inline">.997</span> historically and <span class="math inline">.805</span>–<span class="math inline">.872</span> later. The residual variability is measurable. The historical SAP adjacent-band values are below <span class="math inline">.065</span> ppt.</p>
+<p id="para-13">We delete historical cadences according to each of the four recent half-window masks, at offsets of 0, 120 and 240 cadences. These 72 comparisons reuse the same six historical halves. Modified SAP strengths range from <span class="math inline">.913</span> to <span class="math inline">1.178</span> times the original half-window values and exceed the corresponding later measurements by factors of at least 2.28. This directly tests the loss of sampling coverage on the observed older signal. It leaves changes in the source or in coherent interference possible.</p>
+<p id="para-14"><strong>Pixel check for HD 27079.</strong> For Sectors 31, 32, 106 and 107, summing the calibrated target pixels inside the pipeline aperture reproduces SAP with relative rms discrepancies below <span class="math inline">4\times10^{-8}</span>. A separate error-weighted, tapered analysis of the interior <span class="math inline">5.98</span>–<span class="math inline">12.40</span> band gives late equivalent sinusoid amplitudes of <span class="math inline">1.91</span> and <span class="math inline">2.07</span> ppt against <span class="math inline">2.15</span> and <span class="math inline">1.94</span> ppt historically. These values use injected sinusoid response normalization. They differ in convention from the rms in Table <a href="#table-1">1</a>. The pixel test checks the photometric extraction, while unresolved blends remain possible.</p>
+<h2 data-at="0.4038" data-num="5" data-page="3" id="sec-5">What a further season could distinguish</h2>
+<p id="para-15">A persistent integrated band can be populated by changing peaks. Likewise, low power in two adjacent sectors does not establish a monotone decline over eight years. The two visits in 2026 find HD 27230 in a weak state and HD 27079 in the range of its earlier variability. Any explanation based solely on interference must account for the suppression over multiple short windows as well as a whole season. Spectroscopic monitoring of HD 27230 could test whether recurrence of the strong state is associated with binary phase. A new pair of light curves with both targets on the same detector would offer a direct check of the contrast measured in Sector 106.</p>
+<p id="para-16"><strong>Data availability and acknowledgments.</strong> This study uses public observations obtained by the NASA TESS mission, funded by the NASA Science Mission Directorate, distributed through MAST. Our accompanying analysis package provides the twelve product identifiers, retrieval and measurement code, per-window results and ancillary measurements. Photometry is available from the <a href="https://archive.stsci.edu/missions-and-data/tess" rel="noopener" target="_blank">TESS archive</a> (<a href="https://doi.org/10.17909/t9-nmc8-f686" rel="noopener" target="_blank">10.17909/t9-nmc8-f686</a>).</p>
+<p id="para-17"><em>Disclosures.</em> OpenAI Codex assisted with analysis, code, figures, literature searches and writing. The authors take responsibility for the results and text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.6785" data-page="3" id="references">References</h2>
+<p class="bib" data-at="0.6785" data-page="3" id="cite.antoci"><strong>[1] </strong>V. Antoci et al. Wildly Oscillating Stars – Unexplained dense ridge-like frequency agglomerations in A and F type pulsators. A&amp;A (2026). <a href="https://doi.org/10.1051/0004-6361/202660809" rel="noopener" target="_blank">doi:10.1051/0004-6361/202660809</a>.</p>
+<p class="bib" data-at="0.7157" data-page="3" id="cite.ricker"><strong>[2] </strong>G. R. Ricker et al. Transiting Exoplanet Survey Satellite (TESS). J. Astron. Telesc. Instrum. Syst. 1, 014003 (2015).</p>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<style><![CDATA[
+.plate{--i:#173f56;--f:#50778e;--g:#99552a}.i{color:var(--i)}.f{color:var(--f)}.g{color:var(--g)}
+:is(#cover,#preview):target~.plate{--i:#304c5e;--f:#557284;--g:#816851}
+@media(prefers-color-scheme:dark){:is(#cover,#preview):target~.plate{--i:#b7ccda;--f:#90abbe;--g:#d2bfa4}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes m0{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m0{animation:m0 6s ease-in-out 0s infinite}
+@keyframes m1{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m1{animation:m1 6s ease-in-out -0.85s infinite}
+@keyframes m2{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m2{animation:m2 6s ease-in-out -1.7s infinite}
+@keyframes m3{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m3{animation:m3 6s ease-in-out -2.55s infinite}
+@keyframes m4{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m4{animation:m4 6s ease-in-out -3.4s infinite}
+@keyframes m5{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m5{animation:m5 6s ease-in-out -4.25s infinite}
+@keyframes m6{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m6{animation:m6 6s ease-in-out -5.1s infinite}
+@keyframes m7{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m7{animation:m7 6s ease-in-out 0s infinite}
+@keyframes m8{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m8{animation:m8 6s ease-in-out 0s infinite}
+@keyframes m9{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m9{animation:m9 6s ease-in-out 0s infinite}
+@keyframes m10{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m10{animation:m10 6s ease-in-out 0s infinite}
+@keyframes m11{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m11{animation:m11 6s ease-in-out 0s infinite}
+@keyframes m12{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m12{animation:m12 6s ease-in-out 0s infinite}
+@keyframes m13{0%{opacity:1}25%{opacity:1}50%{opacity:0}75%{opacity:0}100%{opacity:1}}
+:is(#preview,#play):target~.plate .m13{animation:m13 6s ease-in-out 0s infinite}
+}
+]]></style>
+<g id="cover"/><g id="preview"/><g id="play"/>
+<g class="plate" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60,76 60,31" class="f" stroke-width="1.1"/><path d="M60,76 95.18,47.94" class="f" stroke-width="1.1"/><path d="M60,76 103.87,86.01" class="f" stroke-width="1.1"/><path d="M60,76 79.52,116.54" class="f" stroke-width="1.1"/><path d="M60,76 40.48,116.54" class="f" stroke-width="1.1"/><path d="M60,76 16.13,86.01" class="f" stroke-width="1.1"/><path d="M60,76 24.82,47.94" class="f" stroke-width="1.1"/><ellipse cx="60" cy="76" rx="6.7" ry="6.7" class="i" opacity="0.8"/><circle cx="60" cy="76" r="3.7" class="i" stroke="none" fill="currentColor"/><ellipse cx="60" cy="31" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m0" opacity="1"><circle cx="60" cy="31" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="95.18" cy="47.94" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m1" opacity="0"><circle cx="95.18" cy="47.94" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="103.87" cy="86.01" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m2" opacity="1"><circle cx="103.87" cy="86.01" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="79.52" cy="116.54" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m3" opacity="0"><circle cx="79.52" cy="116.54" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="40.48" cy="116.54" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m4" opacity="0"><circle cx="40.48" cy="116.54" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="16.13" cy="86.01" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m5" opacity="1"><circle cx="16.13" cy="86.01" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="24.82" cy="47.94" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m6" opacity="0"><circle cx="24.82" cy="47.94" r="3.7" class="g" stroke="none" fill="currentColor"/></g><path d="M120,18 120,132" class="f" opacity="0.5" stroke-width="0.8" stroke-dasharray="2 4"/><path d="M180,76 180,31" class="f" stroke-width="1.1"/><path d="M180,76 215.18,47.94" class="f" stroke-width="1.1"/><path d="M180,76 223.87,86.01" class="f" stroke-width="1.1"/><path d="M180,76 199.52,116.54" class="f" stroke-width="1.1"/><path d="M180,76 160.48,116.54" class="f" stroke-width="1.1"/><path d="M180,76 136.13,86.01" class="f" stroke-width="1.1"/><path d="M180,76 144.82,47.94" class="f" stroke-width="1.1"/><ellipse cx="180" cy="76" rx="6.7" ry="6.7" class="i" opacity="0.8"/><circle cx="180" cy="76" r="3.7" class="i" stroke="none" fill="currentColor"/><ellipse cx="180" cy="31" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m7" opacity="1"><circle cx="180" cy="31" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="215.18" cy="47.94" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m8" opacity="1"><circle cx="215.18" cy="47.94" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="223.87" cy="86.01" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m9" opacity="1"><circle cx="223.87" cy="86.01" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="199.52" cy="116.54" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m10" opacity="1"><circle cx="199.52" cy="116.54" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="160.48" cy="116.54" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m11" opacity="1"><circle cx="160.48" cy="116.54" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="136.13" cy="86.01" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m12" opacity="1"><circle cx="136.13" cy="86.01" r="3.7" class="g" stroke="none" fill="currentColor"/></g><ellipse cx="144.82" cy="47.94" rx="5.1" ry="5.1" class="i" stroke-width="1.35"/><g class="m13" opacity="1"><circle cx="144.82" cy="47.94" r="3.7" class="g" stroke="none" fill="currentColor"/></g>
+</g>
+</svg>

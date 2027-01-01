@@ -1,0 +1,259 @@
+<h2 data-at="0.3506" data-num="1" data-page="1" id="sec-1">One reader, two neighbors</h2>
+<p id="para-1">A language service encounters a worked solution, a review and an answer to a user. Learning from the solution may help answer the user while actively hurting the review. A longer memory makes both effects possible. Can the reader price a handoff from observations it would have received anyway?</p>
+<p id="para-2">Consider two ways to process a text. Each may learn within the text, and each begins a new text afresh. The service controls the relative weight given to the two readers. Even this single choice distinguishes three questions. How much would a connection have been worth? When is there any information left that could improve a decision? Can a predictor extract this information before the next text has been scored?</p>
+<p id="para-3">We give exact answers to the first two questions and study the third on a fixed stream. Dynamic evaluation adapts a model during use [<a href="#cite.krause">3</a>]. Amortized context memory supplies access to earlier documents [<a href="#cite.a240304317">1</a>]. We focus on the value of carrying a particular state across a boundary. Classical expert tracking [<a href="#cite.hw">4</a>] motivates a mixture over memory durations. We compare this approach with learning from the errors of the handoff itself.</p>
+<h2 data-at="0.5724" data-num="2" data-page="1" id="sec-2">The value of a connection</h2>
+<p id="para-4">For document <span class="math inline">i</span>, let <span class="math inline">a_i,b_i</span> be log probabilities assigned by the readers, conditional on any supplied prefix. They are sums of the sequential log probabilities of the actual tokens. Both readers always see the same observed history. Write <span class="math inline">h_i=(a_i-b_i)/2</span> and <span class="math inline">d_i=\tanh h_i</span>. A signed share <span class="math inline">u</span> gives the first reader prior mass <span class="math inline">(1+u)/2</span>. Updating the posterior within a document makes its probability the mixture of the two whole-document probabilities, by telescoping the predictive normalizers. Relative to equal shares, its log gain is <span class="math display" data-at="0.7015" data-eq="1" data-page="1" id="eq-1">\log\frac{(1+u)e^{a_i}+(1-u)e^{b_i}}{e^{a_i}+e^{b_i}}=\log(1+u d_i).</span> Common base log probabilities cancel. We assume positive likelihoods.</p>
+<div class="statement" data-at="0.7582" data-page="1" id="theorem-1"><p id="para-5"><strong>Proposition 1</strong>. For a group <span class="math inline">G</span> initialized at equal shares, carrying the entire posterior rather than restarting on each document gains <span class="math display">D(G)=\log\cosh\left(\sum_{i\in G}h_i\right)-\sum_{i\in G}\log\cosh h_i .</span> Joining groups of half log ratios <span class="math inline">s,t</span> adds <span class="math inline">\log(1+\tanh s\,\tanh t)</span>.</p></div>
+
+<p id="para-6"><em>Proof.</em> A shared latent reader gives log probability <span class="math inline">\sum_i(a_i+b_i)/2+\log\cosh(\sum_i h_i)</span>. Subtract the singleton values. The addition law of <span class="math inline">\cosh</span> gives the join formula. <span class="math inline">\square</span></p>
+<p id="para-7">Order within a fixed group cannot affect this total. The composition of the group can. For example, two large opposite log ratios can incur an arbitrarily large penalty while a single successful join earns at most <span class="math inline">\log 2</span>. Under independent draws with <span class="math inline">\mathbb Ed_i=0</span>, the next expected join gain is nonpositive by concavity. Even a matching source label offers no guarantee.</p>
+<p id="para-8"><strong>What identical first predictions hide.</strong> Let a latent prior weight <span class="math inline">Z\in[0,1]</span> have mean <span class="math inline">p</span> and variance <span class="math inline">V</span>. The predictive likelihood of every prefix of the first document equals that from the deterministic weight <span class="math inline">p</span>, by linearity. If the final likelihoods are <span class="math inline">A,B</span>, the updated mean is <span class="math display">p'=p+\frac{V(A-B)}{pA+(1-p)B}
+    =p+\frac{V}{p(1-p)}\left(\frac{pA}{pA+(1-p)B}-p\right).</span> This follows by expanding <span class="math inline">\mathbb E[Z(ZA+(1-Z)B)]</span>. For <span class="math inline">0&lt;p&lt;1</span> the multiplier ranges from zero to one. The same predictions throughout a document are consistent with any amount of inheritance on the next.</p>
+<h2 data-at="0.2908" data-num="3" data-page="2" id="sec-3">Learning from unclaimed gain</h2>
+<p id="para-9">At the beginning of a segment an existing rule outputs <span class="math inline">b</span>, with <span class="math inline">|b|&lt;1</span>. A second rule can change it to <span class="math inline">b'=b+(1-|b|)u</span> with <span class="math inline">|u|\le1</span>. Define <span class="math display">r=\frac{(1-|b|)d}{1+bd}.</span> Since <span class="math inline">1+bd\ge 1-|b|</span>, <span class="math inline">|r|\le1</span>. Subtraction in (<a href="#eq-1">1</a>) gives the exact additional log gain <span class="math inline">\log(1+ur)</span>. The second learner therefore receives feedback of the same form as the first. No extra prediction of the tokens is needed if both likelihoods were recorded.</p>
+<div class="statement" data-at="0.4351" data-page="2" id="theorem-2"><p id="para-10"><strong>Theorem 2</strong>. Let <span class="math inline">\mathcal F</span> contain the information available when choosing <span class="math inline">u</span> and let <span class="math inline">m=\mathbb E[r\mid\mathcal F]</span>. A strictly positive expected improvement on a set of positive probability is possible exactly when <span class="math inline">\Pr(|m|&gt;0)&gt;0</span>. Taking <span class="math inline">u=m</span> yields conditional expected improvement at least <span class="math inline">m^2/2</span>.</p></div>
+
+<p id="para-11"><em>Proof.</em> If <span class="math inline">m=0</span>, conditional Jensen gives the upper bound zero. For the converse, interpolate the concave function <span class="math inline">v\mapsto\log(1+mv)</span> between <span class="math inline">-1</span> and <span class="math inline">1</span> from below. Taking expectations gives <span class="math display">\tfrac12(1+m)\log(1+m)+\tfrac12(1-m)\log(1-m)\ge m^2/2.</span> The left side and its derivative vanish at zero and its second derivative is <span class="math inline">1/(1-m^2)</span>. At an endpoint <span class="math inline">r</span> is conditionally constant. <span class="math inline">\square</span></p>
+<p id="para-12">To credit a new signal, one must also measure how well <span class="math inline">r</span> can be predicted without it. Repeated application of the identity does not create information. The theorem prices decisions on exogenous streams, where changing the answer leaves subsequent observations available.</p>
+<h2 data-at="0.655" data-num="4" data-page="2" id="sec-4">Holding documents fixed</h2>
+<p id="para-13">We use Pythia-70M at step 143,000 [<a href="#cite.a230401373">2</a>] with frozen backbone and two fixed pairs of within-document readers. There are 96 groups of 16 documents each from HelpSteer2, IMDb, GSM8K and SciQ, and 29 groups from multilingual OASST1. We supply three tokens and score 192 per document, for 1,268,736 targets. A worked solution is scored as text. The unit in all tables is <span class="math inline">10^{-6}</span> nat per target, with positive values indicating savings.</p>
+<p id="para-14"><strong>Producing and reusing likelihoods.</strong> Each pair consists of the two subtrees of an already fitted binary mixture. Leaves reweight a common predictive distribution <span class="math inline">q</span> by a linear function <span class="math inline">1+\theta^\top x_j</span> of five token features, with <span class="math inline">\sum_jq_jx_j=0</span>. Features come from five fitted squared responses to previously seen token addresses, normalized by <span class="math inline">\sqrt{1+\|f\|^2}</span>, centered under <span class="math inline">q</span> and uniformly scaled to norm at most <span class="math inline">.95</span>. A node averages its children’s predictive probabilities, updates shares by Bayes’ rule and restarts at its own period. The two trees use unequal or symmetric initial splits. The root handoff alone changes across regroupings. Our reproducible experimental interface starts at the released paired document scores. These suffice to test every grouping claim independently of the underlying reader construction.</p>
+<figure data-at="0.0655" data-page="3" id="figure-1"><img alt="Heatmap of mean log-score savings from sharing information across pairs of documents from different sources." height="708" loading="lazy" src="/papers/25872934/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>Mean savings for all distinct two-document pairs, normalized by the combined 384 targets. Blue favors sharing. Each cell averages all possible pairings of the indicated sources, excluding self-pairs. Scales are specific to each panel.</figcaption></figure>
+<p id="para-15"><strong>All pairs.</strong> Figure <a href="#figure-1">1</a> evaluates all <span class="math inline">\binom{6608}{2}=21{,}829{,}528</span> pairs per reader family by (<a href="#eq-1">1</a>). With unequal splits, GSM8K and HelpSteer2 gain <span class="math inline">80.7</span> together, whereas GSM8K and IMDb lose <span class="math inline">501.9</span>. Two OASST1 documents lose <span class="math inline">131.4</span> on average. The signs of all fifteen distinct source combinations agree across the two trees. The pairings share documents extensively. Their means describe the collection exactly.</p>
+<figure data-at="0.4562" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>A fixed group of 16 inherits across every internal boundary. The middle rows independently permute within source and shuffle whole blocks. Adjacent blocks can share a source.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Arrangement</th>
+<th style="text-align: right;">Unequal</th>
+<th style="text-align: right;">Symmetric</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Original groups</td>
+<td style="text-align: right;">383.04</td>
+<td style="text-align: right;">267.93</td>
+</tr>
+<tr>
+<td style="text-align: left;">One block of 16</td>
+<td style="text-align: right;">361.29</td>
+<td style="text-align: right;">235.94</td>
+</tr>
+<tr>
+<td style="text-align: left;">Two blocks of 8</td>
+<td style="text-align: right;"><span class="math inline">-77.19</span></td>
+<td style="text-align: right;"><span class="math inline">-137.57</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Four blocks of 4</td>
+<td style="text-align: right;"><span class="math inline">-316.48</span></td>
+<td style="text-align: right;"><span class="math inline">-327.96</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Eight blocks of 2</td>
+<td style="text-align: right;"><span class="math inline">-469.95</span></td>
+<td style="text-align: right;"><span class="math inline">-439.65</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Sixteen singletons</td>
+<td style="text-align: right;"><span class="math inline">-531.53</span></td>
+<td style="text-align: right;"><span class="math inline">-490.57</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Global shuffle</td>
+<td style="text-align: right;"><span class="math inline">-535.67</span></td>
+<td style="text-align: right;"><span class="math inline">-500.08</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-16">Table <a href="#table-1">1</a> extends the calculation to sixteen documents. Each randomized condition averages eight reorderings of the same observations. The two opposite effects persist at this scale. While the net gain is small relative to the backbone loss of about <span class="math inline">3.39</span> nats per token, every likelihood used in the comparison is held fixed.</p>
+<h2 data-at="0.7183" data-num="5" data-page="3" id="sec-5">A decision before the next segment</h2>
+<p id="para-17">We partition each article into twelve segments of sixteen targets. Let <span class="math inline">d</span> be the segment likelihood contrast. At each position an online reader initializes <span class="math inline">H=2I</span>, <span class="math inline">s=0</span> and sets <span class="math inline">b=\operatorname{clip}_{[-.98,.98]}(f^\top H^{-1}s)</span>. After observing the segment it adds <span class="math inline">d^2ff^\top</span> to <span class="math inline">H</span> and <span class="math inline">df</span> to <span class="math inline">s</span>. This minimizes the accumulated quadratic approximation to negative log score about zero, with ridge regularization. Each position learns from previous articles. The twelve inputs are a constant, the current within-document posterior contrast, and the sums and sums of squares of the five observed features through the previous segment. If <span class="math inline">t</span> targets have arrived, their scales are <span class="math inline">4/\sqrt{\max(1,t)}</span> and <span class="math inline">18/\max(1,t)</span>.</p>
+<p id="para-18">We compare with 25 experts carrying across documents. Seven reset on dyadic calendars from one to 64, six use dyadic windows through 32, five use quarter-strength evidence through 16, and seven shrink the posterior contrast by factors <span class="math inline">.25,.5,.75,.875,.9375,.96875,1</span>. Bayesian averaging from a uniform prior loses at most <span class="math inline">\log25</span> nats overall against the best fixed expert by the mixture likelihood bound. Calendars include the true group size. A joint reader adds this expert opinion to the online fit. Segment length was chosen during development.</p>
+<div class="data-table" id="table-2"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Block length</th>
+<th style="text-align: right;">Carry 16</th>
+<th style="text-align: right;">Experts</th>
+<th style="text-align: right;">Reader</th>
+<th style="text-align: right;">Joint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;"><span class="math inline">-531.5</span></td>
+<td style="text-align: right;"><span class="math inline">-2.3</span></td>
+<td style="text-align: right;">354.2</td>
+<td style="text-align: right;">354.2</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: right;"><span class="math inline">-316.5</span></td>
+<td style="text-align: right;">155.5</td>
+<td style="text-align: right;">354.8</td>
+<td style="text-align: right;">411.7</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: right;"><span class="math inline">-77.2</span></td>
+<td style="text-align: right;">265.6</td>
+<td style="text-align: right;">355.2</td>
+<td style="text-align: right;">473.9</td>
+</tr>
+<tr>
+<td style="text-align: left;">16</td>
+<td style="text-align: right;">361.3</td>
+<td style="text-align: right;">358.7</td>
+<td style="text-align: right;">358.2</td>
+<td style="text-align: right;">545.0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Geometric, mean 6</td>
+<td style="text-align: right;"><span class="math inline">-128.6</span></td>
+<td style="text-align: right;">174.2</td>
+<td style="text-align: right;">356.4</td>
+<td style="text-align: right;">413.9</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-19">The calendar is competitive on long source runs. The reader’s return varies much less. On length 16 the two separately save nearly the same amount, yet combining them recovers another 186 micro-nats. This indicates a cost to reducing the decision to a single memory lifetime.</p>
+<p id="para-20"><strong>How much can the opening tell us?</strong> On singleton blocks we concatenate the first three input embeddings and normalize the 1,536-vector <span class="math inline">a</span>. A zero-initialized vector <span class="math inline">w</span> produces <span class="math inline">u=\tanh(w^\top a)</span> once at entry. At the end of the document we update <span class="math inline">w</span> by <span class="math inline">.125a(\tanh h-u)</span>. We give the segment learner <span class="math inline">(f,uf)</span>. This exploratory comparison keeps all other segment observations fixed.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Prefix treatment</th>
+<th style="text-align: right;">Unequal</th>
+<th style="text-align: right;">Symmetric</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">No prefix feature</td>
+<td style="text-align: right;">354.24</td>
+<td style="text-align: right;">272.08</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add <span class="math inline">u</span> only</td>
+<td style="text-align: right;">410.72</td>
+<td style="text-align: right;">317.10</td>
+</tr>
+<tr>
+<td style="text-align: left;">Include interactions</td>
+<td style="text-align: right;">418.60</td>
+<td style="text-align: right;">324.19</td>
+</tr>
+<tr>
+<td style="text-align: left;">Permute prefixes within source</td>
+<td style="text-align: right;">405.22</td>
+<td style="text-align: right;">308.56</td>
+</tr>
+<tr>
+<td style="text-align: left;">Randomize sign</td>
+<td style="text-align: right;">344.94</td>
+<td style="text-align: right;">264.07</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-21">The interaction fit beats both the scalar addition and the within-source shuffle on all eight orders for both trees. Yet most of the gain survives the shuffle. Matching source, style or language appears to account for much of what the three tokens reveal. On the unequal tree the combined non-GSM8K return moves from <span class="math inline">-29.95</span> to <span class="math inline">37.94</span>. This matters because the original aggregate improvement was concentrated in worked solutions.</p>
+<h2 data-at="0.5494" data-num="6" data-page="4" id="sec-6">An example can teach the reader and judge it differently</h2>
+<p id="para-22">An example influences both a fitted predictor and the process that chooses among predictors. We separate these routes on the same singleton-block streams, now pooling positions and refitting after each complete block of 64 articles. The different update interval and regularization make this a separate experiment.</p>
+<p id="para-23"><strong>A representation available before the answer.</strong> To the twelve original features we add ten diagnostic scalars. These are the first two empirical moments of past loss, the fraction of repeats, the first two moments of past predictive entropy, average top probability, average mass assigned to seen tokens, and three quantities available before the next token (entropy, largest log probability and log mass on unseen tokens). Empty histories give zeros for the first seven. We additionally normalize each available final-layer 512-dimensional representation, average these through the query predicting the first token of the segment, and normalize the result. This gives 534 features. No target inside that segment enters its starting representation.</p>
+<p id="para-24">Pool all earlier complete blocks in the normal equations and let the ridge range over <span class="math inline">10^j</span> for <span class="math inline">-3\le j\le2</span> and <span class="math inline">3\cdot10^j</span> for <span class="math inline">-3\le j\le1</span>. Average the eleven predictions starting at equal weight, multiplying weights after each segment by the corresponding likelihood. On the natural sequence of updates, the mixture loses at most <span class="math inline">\log 11</span> nats relative to the best fixed ridge in hindsight. The previous-document control borrows a representation from the last text of the same source at the same position, using zero for the first such text.</p>
+<div class="data-table" id="table-4"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Feature set</th>
+<th style="text-align: right;">Unequal</th>
+<th style="text-align: right;">Symmetric</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Twelve features</td>
+<td style="text-align: right;">366.38</td>
+<td style="text-align: right;">295.99</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add diagnostics</td>
+<td style="text-align: right;">467.11</td>
+<td style="text-align: right;">391.01</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add diagnostics and first query only</td>
+<td style="text-align: right;">514.43</td>
+<td style="text-align: right;">430.97</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add diagnostics and borrowed representation</td>
+<td style="text-align: right;">617.53</td>
+<td style="text-align: right;">517.08</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add diagnostics and current representation</td>
+<td style="text-align: right;">647.44</td>
+<td style="text-align: right;">551.92</td>
+</tr>
+<tr>
+<td style="text-align: left;">Add diagnostics and explicit source label</td>
+<td style="text-align: right;">743.45</td>
+<td style="text-align: right;">641.74</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-25">The current representation beats a borrowed one on every order in both families. A supplied corpus label beats even the 534-feature reader. These comparisons measure predictive information with different acquisition costs.</p>
+<p id="para-26"><strong>Which observations should count?</strong> Take the unequal tree and score only IMDb. In the table, All includes GSM8K and Rest excludes it. We independently choose the stream writing the deployed normal equations, the stream writing the eleven predictors whose returns update the mixture weights, and the segments counted toward those weights. Apply the resulting weights to corresponding ridge values of the deployed fit. The earlier guarantee need not hold when the two sets of predictors differ.</p>
+<div class="data-table" id="table-5"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Deployed fit</th>
+<th style="text-align: left;">Scored fit</th>
+<th style="text-align: left;">Scoring examples</th>
+<th style="text-align: right;">IMDb gain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">601.08</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">509.50</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">637.68</td>
+</tr>
+<tr>
+<td style="text-align: left;">All</td>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">All</td>
+<td style="text-align: right;">399.24</td>
+</tr>
+<tr>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: left;">Rest</td>
+<td style="text-align: right;">633.42</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-27">Removing worked solutions from the two fits while continuing to score them seems to cost <span class="math inline">91.57</span> micro-nats per review token. Holding the scored fit fixed at all data reverses the interpretation. Adding the solutions to the deployed fit costs <span class="math inline">36.61</span>, with the same sign on all eight orders. Changing the scored fit first had gained <span class="math inline">128.18</span>. In the other order, the intermediate value is <span class="math inline">399.24</span>, revealing a substantial interaction. Removing the solutions from all three roles even improves on the original full stream. In the symmetric tree the latter advantage is <span class="math inline">22.12</span> micro-nats. The same source can influence which rule is trusted and what that rule knows in opposite directions.</p>
+<h2 data-at="0.5494" data-num="7" data-page="5" id="sec-7">Which information should persist?</h2>
+<p id="para-28">The group calculation can be done retrospectively. The reader, in contrast, must predict whether a connection will help before it sees the missing half of the likelihood ratio. Keeping these questions separate exposes a practical choice. A service may retain evidence about how to use a document’s opening while clearing the accumulated preference for a particular reader. The observed reversals support evaluating both choices on streams with realistic changes of source. A fresh source family would test how much of the learned decision survives a change of style.</p>
+<p id="para-29"><em>Disclosures.</em> OpenAI Codex assisted with analysis, code, figures, literature searches and writing. The authors take responsibility for the results and text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.7475" data-page="5" id="references">References</h2>
+<p class="bib" data-at="0.7475" data-page="5" id="cite.a240304317"><strong>[1] </strong>Jihoon Tack et al. Online Adaptation of Language Models with a Memory of Amortized Contexts. <a href="https://arxiv.org/abs/2403.04317" rel="noopener" target="_blank">arXiv:2403.04317</a> (2024).</p>
+<p class="bib" data-at="0.787" data-page="5" id="cite.a230401373"><strong>[2] </strong>Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. <a href="https://arxiv.org/abs/2304.01373" rel="noopener" target="_blank">arXiv:2304.01373</a> (2023).</p>
+<p class="bib" data-at="0.8247" data-page="5" id="cite.krause"><strong>[3] </strong>B. Krause et al. Dynamic evaluation of neural sequence models. ICML (2018).</p>
+<p class="bib" data-at="0.849" data-page="5" id="cite.hw"><strong>[4] </strong>M. Herbster and M. Warmuth. Tracking the best expert. Machine Learning 32 (1998), 151–178.</p>

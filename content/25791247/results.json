@@ -47,5 +47,34 @@
     "statement": "For sufficiently small fixed exponential tilts by energy profiles the limiting spin law is unchanged and the white noise gains the corresponding deterministic mean. If the susceptibility diverges the conclusion extends to every fixed tilt vector.",
     "source": "§5",
     "page": 5
+  },
+  {
+    "id": "conditional-noise",
+    "title": "White noise persists after the total current is revealed",
+    "statement": "For two independent sourceless currents, condition on their full sum M. The normalized difference of their parity fields has conditional characteristic functions converging in L¹ to those of standard white noise. The convergence holds against any uniformly bounded sequence of observables of M.",
+    "source": "Theorem 6.1",
+    "page": 5,
+    "group": "Conditioning on the sum of two currents"
+  },
+  {
+    "id": "cut-classes",
+    "title": "Two-edge cuts determine the conditional variance",
+    "statement": "Only edges with odd total multiplicity contribute. Two distinct such edges have identical signs exactly when they form a two-edge cut in the positive support. Otherwise they are conditionally orthogonal. Summing squared class weights gives the conditional variance.",
+    "source": "§6.1, equation (5)",
+    "page": 6
+  },
+  {
+    "id": "higher-cuts",
+    "title": "Two colors control the number of larger cuts",
+    "statement": "The expected number of ordered triples of distinct odd edges in one sign class is O(R⁶). For each fixed even p ≥ 4 the expected number of all-odd minimal cuts of size p in the window is O_p(R^(2p)). The proof allocates sources between two colors.",
+    "source": "Lemma 6.2",
+    "page": 7
+  },
+  {
+    "id": "self-averaging",
+    "title": "The weighted cut statistic becomes deterministic",
+    "statement": "The conditional variance for a test g converges in L¹ to the integral of g². At finite susceptibility the diagonal term matters. When susceptibility diverges, off-diagonal class weights alone determine the limiting variance.",
+    "source": "§6.3 and Theorem 6.1",
+    "page": 9
   }
 ]

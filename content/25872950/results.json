@@ -1,0 +1,44 @@
+[
+  {
+    "id": "matched-bands",
+    "title": "A common measurement follows the original frequency bands",
+    "statement": "The paper follows HD 27079 and HD 27230 through TESS sectors 4, 5, 31, 32, 106 and 107. A cadence-parity cross-power estimator measures the original bands on twelve light curves without recentering them on later peaks.",
+    "source": "§§1–2",
+    "page": 1
+  },
+  {
+    "id": "persistent",
+    "title": "HD 27079 retains a strong ridge",
+    "statement": "The median five-day SAP band rms changed from 1.348 to 1.444 parts per thousand. Shifting the window origin reversed the small difference. The measurements support persistence but do not settle the direction of a secular trend.",
+    "source": "§3, HD 27079",
+    "page": 2
+  },
+  {
+    "id": "weak",
+    "title": "HD 27230 falls to about one fifth of its historical median",
+    "statement": "The median five-day band rms fell from 0.606 to 0.121 parts per thousand. Every qualifying later window fell below every historical window in both photometric reductions and for both window origins.",
+    "source": "§3, HD 27230",
+    "page": 2
+  },
+  {
+    "id": "residual",
+    "title": "A weaker signal remains measurable",
+    "statement": "Local sinusoidal fits to HD 27230 give later half-window strengths of 0.131–0.167 parts per thousand against 0.371–1.306 in the six historical halves tested. Correlations between the two fitted cadence-parity waveforms remain positive in the later observations.",
+    "source": "§4, local fits",
+    "page": 2
+  },
+  {
+    "id": "coverage",
+    "title": "Recent cadence masks do not reproduce the observed weakening",
+    "statement": "Applying four recent half-window masks at three offsets to six historical halves gives 72 comparisons. Modified historical strengths remain at least 2.28 times the corresponding later measurements. The comparisons reuse historical data.",
+    "source": "§4, cadence deletion",
+    "page": 2
+  },
+  {
+    "id": "pixel-check",
+    "title": "A pixel-level check supports the persistent aperture signal",
+    "statement": "For HD 27079, summing calibrated aperture pixels in four sectors reproduces SAP to relative rms below 4 × 10⁻⁸. Stable integrated power can still contain changing peaks, and two adjacent weak sectors for HD 27230 do not establish monotone fading.",
+    "source": "§§4–5",
+    "page": 3
+  }
+]

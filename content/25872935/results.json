@@ -1,0 +1,51 @@
+[
+  {
+    "id": "timing",
+    "title": "Clearing momentum changes sign within eight batches",
+    "statement": "Across 24 paired curricula in five language-model configurations, clearing the first moment at the domain switch improved online destination loss in all 120 comparisons. Clearing it eight batches later hurt in 117. At that later cut, deleting only the inherited part helped in 118.",
+    "source": "§1 and Figure 1",
+    "page": 1
+  },
+  {
+    "id": "decomposition",
+    "title": "The inherited part can be removed with one saved moment",
+    "statement": "At first-moment decay 0.9, the contribution from the switch is 0.43046721 times the saved moment eight batches later. Subtracting it preserves the contributions of the new gradients, the step counter and the second moment. It cannot undo earlier changes to the training path.",
+    "source": "§2",
+    "page": 2
+  },
+  {
+    "id": "paired",
+    "title": "The three effects occur together on the same runs",
+    "statement": "The two reset effects and the improvement from selective deletion occurred jointly in 115 paired runs. Twenty of the 24 curricula exhibited all three in every configuration.",
+    "source": "§3, Table 1",
+    "page": 3
+  },
+  {
+    "id": "tradeoff",
+    "title": "The new gradients help the destination at a cost to the source",
+    "statement": "Once inherited momentum was removed, retaining the new contribution instead of clearing everything helped the destination test in 118 comparisons and hurt the source test in all 120. Both online and held-out destination losses improved in 116 cases.",
+    "source": "§3, destination and source tests",
+    "page": 3
+  },
+  {
+    "id": "preferences",
+    "title": "Keeping everything can be preferable at intermediate weights",
+    "statement": "For the early Pythia checkpoint, weighting source and destination test losses leads successively to selective deletion, retention and full reset as the source weight rises. At the two late representations selective deletion beats retention on both mean tests.",
+    "source": "§3, three-action comparison",
+    "page": 4
+  },
+  {
+    "id": "feedback",
+    "title": "Gradient replay separates the direct change from its later effects",
+    "statement": "Crossing initial optimizer states with subsequent gradient sequences separates the fixed-gradient and feedback terms. In the reported boundary reset the feedback term favored resetting in 22 courses. At the later cut feedback offset much of the source benefit of clearing.",
+    "source": "§4, Table 2",
+    "page": 4
+  },
+  {
+    "id": "interaction",
+    "title": "Similar endpoints can hide incompatible gradient histories",
+    "statement": "In the same-domain control the natural endpoints differed by just 0.00009 nat on average. Each direction of the gradient-sequence exchange raised loss in all 24 cases, with mean increases of 0.03071 and 0.02398 nat.",
+    "source": "§4, same-domain replay",
+    "page": 4
+  }
+]

@@ -1,5 +1,644 @@
 [
   {
+    "id": "25872935",
+    "topic": "learning",
+    "date": "2027-01-02",
+    "original": "Which Gradients Should Adam Forget After a Domain Shift?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25872935",
+    "family": "10.5281/zenodo.25872932",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872935",
+    "license": "cc-by-4.0",
+    "abstract": "A model trained on A has taken eight updates on B. Its momentum still contains a known fraction of the first domain. We remove that contribution, clear the entire first moment, or keep both parts. Across 24 paired curricula in five language-model configurations, clearing at the switch improves online loss on B in all 120 comparisons. Eight batches later it hurts in 117. At that later checkpoint, removing just the contribution inherited from A improves online loss in 118. Keeping the new contribution instead of clearing both improves the new-domain test in 118 cases and hurts the old-domain test in all 120. Crossed gradient replays separate the effect of the initial optimizer state from changes in the gradients that it subsequently encounters. The cost of retaining a gradient depends on which data produced it and which data arrive next.",
+    "keywords": [
+      "continual learning",
+      "AdamW",
+      "domain shift",
+      "optimizer momentum",
+      "Adam",
+      "first moment",
+      "catastrophic forgetting",
+      "language models",
+      "gradient replay"
+    ],
+    "versions": [
+      {
+        "title": "Which Gradients Should Adam Forget After a Domain Shift?",
+        "doi": "10.5281/zenodo.25872935",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872935"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "adam-domain-memory-source.zip",
+        "url": "https://zenodo.org/records/25872935/files/adam-domain-memory-source.zip"
+      },
+      {
+        "name": "adam-domain-memory-checks.zip",
+        "url": "https://zenodo.org/records/25872935/files/adam-domain-memory-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25872936",
+    "topic": "learning",
+    "date": "2027-01-02",
+    "original": "When Projecting an Adam Step Turns Descent into Ascent",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25872936",
+    "family": "10.5281/zenodo.25872933",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872936",
+    "license": "cc-by-4.0",
+    "abstract": "Take an Adam step and project it orthogonally onto the space of permissible updates. Which linear constraints guarantee a descent direction from empty history? Exactly those whose normals span disjoint signed blocks of constant magnitude. For every other constraint space, a feasible rank-one least-squares problem makes the projected iteration increase the loss at every step, for arbitrary moment decays and positive step sizes. For a symmetric soft filter the exact range endpoints of relative first-step work are the outer Gershgorin bounds. We derive two remedies and compare them on constrained key updates in a language model.",
+    "keywords": [
+      "adaptive optimization",
+      "projected gradient methods",
+      "continual learning",
+      "Adam",
+      "AdamW",
+      "gradient projection",
+      "Gershgorin bounds",
+      "least squares",
+      "descent direction"
+    ],
+    "versions": [
+      {
+        "title": "When Projecting an Adam Step Turns Descent into Ascent",
+        "doi": "10.5281/zenodo.25872936",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872936"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "projected-adam-checks.zip",
+        "url": "https://zenodo.org/records/25872936/files/projected-adam-checks.zip"
+      },
+      {
+        "name": "projected-adam-source.zip",
+        "url": "https://zenodo.org/records/25872936/files/projected-adam-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25872934",
+    "topic": "learning",
+    "date": "2027-01-02",
+    "original": "When Should a Language Model Carry Learning Across Documents?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25872934",
+    "family": "10.5281/zenodo.25872931",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872934",
+    "license": "cc-by-4.0",
+    "abstract": "We study an online predictor with two causal ways to read each document. Moving the posterior from one document to the next has an exact log-score value. It is symmetric in their evidence even though the implementation is causal. On 6,608 texts scored with a frozen language model, keeping the same articles and changing their neighbors turns an average saving of 383 micro-nats per token into a cost of 536. An exhaustive two-document calculation finds both helpful cross-corpus pairs and harmful within-corpus pairs. We derive a residual feedback variable whose conditional mean characterizes the value of a further symmetric adjustment. Crossing the data used to fit predictors with the data used to select them reverses the apparent value of worked solutions for movie reviews. A small online reader uses past observations and three opening tokens to predict which history to trust. On interleaved text, much of the prefix benefit survives a within-source permutation.",
+    "keywords": [
+      "online learning",
+      "language models",
+      "memory",
+      "transfer learning",
+      "logarithmic scoring rule",
+      "posterior predictive distribution",
+      "cross-document learning",
+      "online prediction"
+    ],
+    "versions": [
+      {
+        "title": "When Should a Language Model Carry Learning Across Documents?",
+        "doi": "10.5281/zenodo.25872934",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872934"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "document-inheritance-source.zip",
+        "url": "https://zenodo.org/records/25872934/files/document-inheritance-source.zip"
+      },
+      {
+        "name": "document-inheritance-checks.zip",
+        "url": "https://zenodo.org/records/25872934/files/document-inheritance-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25791247",
+    "topic": "ising",
+    "date": "2027-01-02",
+    "original": "Energy White Noise and Double-Current Geometry in the Four-Dimensional Ising Model",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25872796",
+    "family": "10.5281/zenodo.25791246",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872796",
+    "license": "cc-by-4.0",
+    "abstract": "For the nearest-neighbour Ising model at criticality in four dimensions we prove that the centred energy field, normalized by the square root of the truncated energy susceptibility as well as by volume, converges to white noise. In every joint scaling limit this noise is independent of the spin field. We further show that after conditioning two sourceless currents on their sum, the normalized difference of their parity fields converges to white noise. Its conditional variance is a sum over two-edge cuts. A two-colour allocation of sources keeps higher cuts summable. No asymptotic equivalent for the specific heat is required. A splitting inequality turns the third cumulant of the energy into a triangle of two-point functions. For independence we decrease the couplings locally. The spin field remains Gaussian under the resulting one-sided exponential tilts, which forces the limiting joint law to factor.",
+    "keywords": [
+      "four-dimensional Ising model",
+      "energy field",
+      "white noise",
+      "scaling limits",
+      "spin correlations",
+      "random currents",
+      "double currents",
+      "two-edge cuts",
+      "conditional central limit theorem",
+      "Ising energy susceptibility"
+    ],
+    "versions": [
+      {
+        "title": "Energy White Noise and Double-Current Geometry in the Four-Dimensional Ising Model",
+        "doi": "10.5281/zenodo.25872796",
+        "date": "2027-01-02",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25872796"
+      },
+      {
+        "title": "Energy White Noise and Spin–Energy Independence in the Four-Dimensional Ising Model",
+        "doi": "10.5281/zenodo.25791247",
+        "date": "2026-12-30",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25791247"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "ising-energy-noise-v2-source.zip",
+        "url": "https://zenodo.org/records/25872796/files/ising-energy-noise-v2-source.zip"
+      },
+      {
+        "name": "ising-energy-noise-v2-checks.zip",
+        "url": "https://zenodo.org/records/25872796/files/ising-energy-noise-v2-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 9,
+    "html": true
+  },
+  {
+    "id": "25872948",
+    "topic": "channels",
+    "date": "2027-01-02",
+    "original": "The Low-Temperature Cost of Detecting a Local Many-Body Interaction",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25872948",
+    "family": "10.5281/zenodo.25872944",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872948",
+    "license": "cc-by-4.0",
+    "abstract": "How many equilibrium samples detect a change of strength on one marked set of k sites? For a repulsive hard-core hopping chain with open ends and positive one-particle gap g = B − 2t, the answer has activation energy kg. We prove a lower bound against collective measurements on whole Gibbs states and a matching logarithmic upper bound using one local occupation projector. The estimates hold uniformly once the chain contains a sufficiently large fixed interval around the mark. With coherent local preparation and short-time evolution, a bounded number of trials suffices. The proof uses ordered thermal paths to make a hole in the interacting system and insert an excitation with nearly minimal energy.",
+    "keywords": [
+      "quantum Hamiltonian learning",
+      "Gibbs states",
+      "quantum hypothesis testing",
+      "low temperature",
+      "hard-core hopping",
+      "activation energy",
+      "sample complexity",
+      "collective measurements"
+    ],
+    "versions": [
+      {
+        "title": "The Low-Temperature Cost of Detecting a Local Many-Body Interaction",
+        "doi": "10.5281/zenodo.25872948",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872948"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "thermal-activation-source.zip",
+        "url": "https://zenodo.org/records/25872948/files/thermal-activation-source.zip"
+      },
+      {
+        "name": "thermal-activation-checks.zip",
+        "url": "https://zenodo.org/records/25872948/files/thermal-activation-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 5,
+    "html": true
+  },
+  {
+    "id": "25872949",
+    "topic": "learning",
+    "date": "2027-01-02",
+    "original": "What Does a BF16 Checkpoint Forget About Its Next Update?",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": [
+          "Astrmira Research Society",
+          "Astrmira Tech."
+        ]
+      }
+    ],
+    "doi": "10.5281/zenodo.25872949",
+    "family": "10.5281/zenodo.25872945",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872949",
+    "license": "cc-by-4.0",
+    "abstract": "A checkpoint contains the visible weights, both AdamW moments and the step counter. We give it the entire visible training trajectory as well. Can it predict the next visible update? A coordinatewise construction on Pythia-70M gives at least 2^48656 possible next BF16 tensors on each of 24 destination batches, even given the incoming gradient, when the original FP32 master is unknown. We then ask how much of that hidden information matters for adaptation. Across 672 continuations, placing the master at the displayed values adds 0.04952 nats per token after a domain switch. Sampling inside the same rounding cells without saving any residual bits reduces the excess to 0.00040. We distinguish replay of a particular trajectory from recovery of the ability to take small steps.",
+    "keywords": [
+      "mixed precision training",
+      "BF16",
+      "checkpointing",
+      "AdamW",
+      "bfloat16",
+      "FP32 master weights",
+      "rounding error",
+      "reproducibility",
+      "domain shift"
+    ],
+    "versions": [
+      {
+        "title": "What Does a BF16 Checkpoint Forget About Its Next Update?",
+        "doi": "10.5281/zenodo.25872949",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872949"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "bf16-restart-checks.zip",
+        "url": "https://zenodo.org/records/25872949/files/bf16-restart-checks.zip"
+      },
+      {
+        "name": "bf16-restart-source.zip",
+        "url": "https://zenodo.org/records/25872949/files/bf16-restart-source.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 4,
+    "html": true
+  },
+  {
+    "id": "25872947",
+    "topic": "probability",
+    "date": "2027-01-02",
+    "original": "Reconstruction on Trees with Uninformative Edges",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25872947",
+    "family": "10.5281/zenodo.25872943",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872947",
+    "license": "cc-by-4.0",
+    "abstract": "A binary parent can choose the dependence of its children while leaving each child individually fair. For the choice between independent signs and a single shared sign, reconstruction from noiseless leaves is possible exactly from arity seven onwards. At seven, three fixed-length bits per message are necessary and sufficient for a common encoder within each level using private randomness. The proof includes finite rational certificates. When the sibling laws can be designed, we obtain the sharp one-level variation bound at arbitrary child reliabilities. Four children are necessary and sufficient for persistent information under small positive leaf noise, and one bit per message suffices.",
+    "keywords": [
+      "reconstruction on trees",
+      "information theory",
+      "belief propagation",
+      "communication complexity",
+      "broadcasting on trees",
+      "sibling dependence",
+      "binary symmetric channels",
+      "total variation distance"
+    ],
+    "versions": [
+      {
+        "title": "Reconstruction on Trees with Uninformative Edges",
+        "doi": "10.5281/zenodo.25872947",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872947"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "relational-reconstruction-source.zip",
+        "url": "https://zenodo.org/records/25872947/files/relational-reconstruction-source.zip"
+      },
+      {
+        "name": "relational-reconstruction-checks.zip",
+        "url": "https://zenodo.org/records/25872947/files/relational-reconstruction-checks.zip"
+      }
+    ],
+    "relations": [],
+    "pages": 6,
+    "html": true,
+    "form": "study"
+  },
+  {
+    "id": "25872950",
+    "topic": "astro",
+    "date": "2027-01-02",
+    "original": "Persistent and Fading Frequency Ridges in Two Wildly Oscillating Stars",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25872950",
+    "family": "10.5281/zenodo.25872946",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872950",
+    "license": "cc-by-4.0",
+    "abstract": "The dense frequency groups of two Type II pulsators were recorded by TESS in 2018 and 2020. We follow both targets into Sectors 106 and 107 in 2026, measuring power in the frequency intervals of the original classification. The HD 27079 aperture retains a prominent ridge. Its five-day median band rms changes from 1.35 to 1.44 parts per thousand. In HD 27230 the median falls from 0.61 to 0.12 parts per thousand. Every qualifying later window of HD 27230 falls below every historical window, including after a change of window origin or photometric reduction. We obtain the contrast with a common estimator on twelve light curves and check it with cadence deletion and local sinusoidal fits. These two targets offer a test of explanations for a dense ridge that preserve its strength across observing seasons.",
+    "keywords": [
+      "TESS",
+      "stellar pulsations",
+      "asteroseismology",
+      "HD 27079",
+      "HD 27230",
+      "stellar variability",
+      "Type II pulsators",
+      "time series",
+      "photometry",
+      "Transiting Exoplanet Survey Satellite"
+    ],
+    "versions": [
+      {
+        "title": "Persistent and Fading Frequency Ridges in Two Wildly Oscillating Stars",
+        "doi": "10.5281/zenodo.25872950",
+        "date": "2027-01-02",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25872950"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "tess-ridges-checks.zip",
+        "url": "https://zenodo.org/records/25872950/files/tess-ridges-checks.zip"
+      },
+      {
+        "name": "tess-ridges-source.zip",
+        "url": "https://zenodo.org/records/25872950/files/tess-ridges-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.1051/0004-6361/202660809"
+      }
+    ],
+    "pages": 3,
+    "html": true
+  },
+  {
+    "id": "25759031",
+    "topic": "fk",
+    "date": "2027-01-02",
+    "original": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
+    "authors": [
+      {
+        "name": "Xu Cao",
+        "family": "Cao",
+        "given": "Xu",
+        "orcid": "0009-0003-3054-2054",
+        "member": "xu-cao",
+        "affiliation": "Astrmira Research Society"
+      },
+      {
+        "name": "Wenxuan Xiao",
+        "family": "Xiao",
+        "given": "Wenxuan",
+        "orcid": "0009-0003-3363-0391",
+        "affiliation": "Astrmira Research Society"
+      }
+    ],
+    "doi": "10.5281/zenodo.25872801",
+    "family": "10.5281/zenodo.25759030",
+    "source": "Zenodo",
+    "sourceUrl": "https://zenodo.org/records/25872801",
+    "license": "cc-by-4.0",
+    "abstract": "What does a walk see on the incipient infinite cluster of FK–Ising? Above dimension six we obtain the Alexander–Orbach spectral dimension 4/3 and Euclidean exit exponent six. At six, the mean return probability is t^(−2/3)(log t)^(−1/18+o(1)) and the exit scale is R⁶(log R)^(−5/6+o(1)) in every fixed positive moment. At five we prove recurrence and almost sure lower exponents 3/2 for resistance and 5 for exit time. The quenched return probability is at least t^(−7/10−o(1)). A marked-cluster estimate transfers thin-shell bounds to the point law, and a mass transport turns a single wired shell into a bound on early exits from many starting vertices. We work on the full point-conditioned cluster. The proofs use three different features of its geometry: serial cut edges at five, the resistance lost to bypasses at six, and positive density of separating edges along the source path above six.",
+    "keywords": [
+      "FK–Ising",
+      "Alexander–Orbach conjecture",
+      "random walks",
+      "spectral dimension",
+      "incipient infinite cluster",
+      "effective resistance",
+      "logarithmic corrections",
+      "mass transport",
+      "annulus crossing",
+      "recurrence",
+      "exit times"
+    ],
+    "versions": [
+      {
+        "title": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
+        "doi": "10.5281/zenodo.25872801",
+        "date": "2027-01-02",
+        "version": "3.0",
+        "url": "https://zenodo.org/records/25872801"
+      },
+      {
+        "title": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
+        "doi": "10.5281/zenodo.25791152",
+        "date": "2026-12-30",
+        "version": "2.0",
+        "url": "https://zenodo.org/records/25791152"
+      },
+      {
+        "title": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
+        "doi": "10.5281/zenodo.25759031",
+        "date": "2026-12-29",
+        "version": "1.0",
+        "url": "https://zenodo.org/records/25759031"
+      }
+    ],
+    "also": [],
+    "resources": [
+      {
+        "name": "fk-iic-walk-v3-checks.zip",
+        "url": "https://zenodo.org/records/25872801/files/fk-iic-walk-v3-checks.zip"
+      },
+      {
+        "name": "fk-iic-walk-v3-source.zip",
+        "url": "https://zenodo.org/records/25872801/files/fk-iic-walk-v3-source.zip"
+      }
+    ],
+    "relations": [
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25721008"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25720947"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25628828"
+      },
+      {
+        "kind": "cites",
+        "id": "10.5281/zenodo.25667206"
+      }
+    ],
+    "pages": 17,
+    "html": true,
+    "form": "study"
+  },
+  {
     "id": "25843354",
     "topic": "learning",
     "date": "2027-01-01",
@@ -3168,151 +3807,6 @@
     ],
     "relations": [],
     "pages": 10,
-    "html": true,
-    "form": "study"
-  },
-  {
-    "id": "25791247",
-    "topic": "ising",
-    "date": "2026-12-30",
-    "original": "Energy White Noise and Spin–Energy Independence in the Four-Dimensional Ising Model",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25791247",
-    "family": "10.5281/zenodo.25791246",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25791247",
-    "license": "cc-by-4.0",
-    "abstract": "For the nearest-neighbour Ising model at criticality in four dimensions we prove that the centred energy field, normalized by the square root of the truncated energy susceptibility as well as by volume, converges to white noise. In every joint scaling limit this noise is independent of the spin field. No asymptotic equivalent for the specific heat is required. A splitting inequality turns the third cumulant of the energy into a triangle of two-point functions. For independence we decrease the couplings locally. The spin field remains Gaussian under the resulting one-sided exponential tilts, which forces the limiting joint law to factor.",
-    "keywords": [
-      "four-dimensional Ising model",
-      "energy field",
-      "white noise",
-      "scaling limits",
-      "spin correlations"
-    ],
-    "versions": [
-      {
-        "title": "Energy White Noise and Spin–Energy Independence in the Four-Dimensional Ising Model",
-        "doi": "10.5281/zenodo.25791247",
-        "date": "2026-12-30",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25791247"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "ising-energy-noise-checks.zip",
-        "url": "https://zenodo.org/records/25791247/files/ising-energy-noise-checks.zip"
-      },
-      {
-        "name": "ising-energy-noise-source.zip",
-        "url": "https://zenodo.org/records/25791247/files/ising-energy-noise-source.zip"
-      }
-    ],
-    "relations": [],
-    "pages": 5,
-    "html": true
-  },
-  {
-    "id": "25759031",
-    "topic": "fk",
-    "date": "2026-12-30",
-    "original": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
-    "authors": [
-      {
-        "name": "Xu Cao",
-        "family": "Cao",
-        "given": "Xu",
-        "orcid": "0009-0003-3054-2054",
-        "member": "xu-cao",
-        "affiliation": "Astrmira Research Society"
-      },
-      {
-        "name": "Wenxuan Xiao",
-        "family": "Xiao",
-        "given": "Wenxuan",
-        "orcid": "0009-0003-3363-0391",
-        "affiliation": "Astrmira Research Society"
-      }
-    ],
-    "doi": "10.5281/zenodo.25791152",
-    "family": "10.5281/zenodo.25759030",
-    "source": "Zenodo",
-    "sourceUrl": "https://zenodo.org/records/25791152",
-    "license": "cc-by-4.0",
-    "abstract": "What does a walk see on the incipient infinite cluster of FK–Ising? Above dimension six we obtain the Alexander–Orbach spectral dimension 4/3 and Euclidean exit exponent six. At six, the mean return probability is t^(−2/3)(log t)^(−1/18+o(1)) and the exit scale is R⁶(log R)^(−5/6+o(1)) in every fixed positive moment. At five we prove recurrence and an almost sure lower resistance exponent of 3/2. We work on the full point-conditioned cluster. The proofs use three different features of its geometry: serial cut edges at five, the resistance lost to bypasses at six, and positive density of separating edges along the source path above six.",
-    "keywords": [
-      "FK–Ising",
-      "Alexander–Orbach conjecture",
-      "random walks",
-      "spectral dimension",
-      "incipient infinite cluster",
-      "effective resistance",
-      "logarithmic corrections"
-    ],
-    "versions": [
-      {
-        "title": "Random Walk on Critical FK–Ising Clusters in Dimensions Five and Above",
-        "doi": "10.5281/zenodo.25791152",
-        "date": "2026-12-30",
-        "version": "2.0",
-        "url": "https://zenodo.org/records/25791152"
-      },
-      {
-        "title": "The Alexander–Orbach law for the FK–Ising incipient infinite cluster above six dimensions",
-        "doi": "10.5281/zenodo.25759031",
-        "date": "2026-12-29",
-        "version": "1.0",
-        "url": "https://zenodo.org/records/25759031"
-      }
-    ],
-    "also": [],
-    "resources": [
-      {
-        "name": "fk-iic-walk-v2-source.zip",
-        "url": "https://zenodo.org/records/25791152/files/fk-iic-walk-v2-source.zip"
-      },
-      {
-        "name": "fk-iic-walk-v2-checks.zip",
-        "url": "https://zenodo.org/records/25791152/files/fk-iic-walk-v2-checks.zip"
-      }
-    ],
-    "relations": [
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25721008"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25720947"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25628828"
-      },
-      {
-        "kind": "cites",
-        "id": "10.5281/zenodo.25667206"
-      }
-    ],
-    "pages": 13,
     "html": true,
     "form": "study"
   },

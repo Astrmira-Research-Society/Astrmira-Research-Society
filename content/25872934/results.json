@@ -1,0 +1,58 @@
+[
+  {
+    "id": "joining",
+    "title": "The value of joining two histories is symmetric",
+    "statement": "For two causal readers starting at equal shares, joining groups with half log-likelihood ratios s and t adds log(1 + tanh(s)tanh(t)) to the log score. The total for a fixed group depends on its membership and is invariant to internal order.",
+    "source": "Proposition 1",
+    "page": 1
+  },
+  {
+    "id": "asymmetry",
+    "title": "Savings are bounded while penalties can be arbitrarily large",
+    "statement": "A successful join earns at most log 2. Strong opposite evidence can incur unbounded losses. For independent draws with zero-mean evidence contrast the next expected join gain is nonpositive.",
+    "source": "§2",
+    "page": 2
+  },
+  {
+    "id": "prior",
+    "title": "Identical first predictions allow different levels of inheritance",
+    "statement": "For a random initial reader weight of mean p, the posterior shift is the ordinary two-reader shift multiplied by the prior variance divided by p(1−p). For 0 < p < 1 this factor can range from zero to one at the same initial prediction.",
+    "source": "§2, latent weights",
+    "page": 2
+  },
+  {
+    "id": "residual",
+    "title": "Residual feedback characterizes when a further adjustment helps",
+    "statement": "On an exogenous stream, a symmetric adjustment can improve expected log score exactly when the residual’s conditional mean m is nonzero with positive probability. Choosing adjustment m earns conditional expected gain at least m²/2 using already recorded likelihoods.",
+    "source": "Theorem 2",
+    "page": 2
+  },
+  {
+    "id": "pairs",
+    "title": "Shared corpus labels do not determine the sign of transfer",
+    "statement": "The exhaustive comparison covers 21,829,528 distinct pairs of 6,608 texts per reader family. Under unequal splits, GSM8K and HelpSteer2 benefited together while two OASST1 documents lost on average. The fifteen source-pair signs agreed between the two families.",
+    "source": "§4, Figure 1",
+    "page": 3
+  },
+  {
+    "id": "neighbors",
+    "title": "Reordering the same articles reverses mean savings",
+    "statement": "With the frozen model and unequal reader split, original groups saved 383.04 micro-nats per token while a global shuffle cost 535.67. The likelihoods stayed fixed and the randomized comparisons averaged eight orderings.",
+    "source": "Table 1",
+    "page": 3
+  },
+  {
+    "id": "prefix",
+    "title": "A three-token signal retains much of its benefit after shuffling",
+    "statement": "On singleton blocks, adding opening-token interactions raised the unequal-split reader’s savings from 354.24 to 418.60 micro-nats per token. Permuting prefixes within source still yielded 405.22, limiting the gain attributable to the specific document pairing.",
+    "source": "§5, prefix experiment",
+    "page": 4
+  },
+  {
+    "id": "worked-solutions",
+    "title": "Separating fitting from scoring reverses a transfer conclusion",
+    "statement": "Removing worked solutions from both fits appeared to cost 91.57 micro-nats per IMDb token. Holding the scored fit fixed, adding solutions to the deployed fit instead cost 36.61, with that sign on all eight orders.",
+    "source": "§6, crossed fits",
+    "page": 5
+  }
+]

@@ -41,14 +41,14 @@
     "title": "A logarithmic correction to the mean return probability",
     "statement": "For the constant-speed walk on the full point-conditioned cluster in dimension six, the return probability averaged over environments is t^(−2/3) (log t)^(−1/18 + o(1)). The estimate controls the contribution from unusually sparse environments.",
     "source": "Theorem 1.2 and §7.3",
-    "page": 1
+    "page": 2
   },
   {
     "id": "six-exit",
     "title": "The six-dimensional exit scale holds in every fixed positive moment",
     "statement": "For each fixed q > 0, the qth root of the qth moment of the constant-speed exit time from a box of radius R is R⁶ (log R)^(−5/6 + o(1)). The corresponding radial resistance scale is R² (log R)^(−1/3 + o(1)).",
     "source": "Theorem 1.2 and §7.2",
-    "page": 1
+    "page": 2
   },
   {
     "id": "six-dimensional-recurrence",
@@ -78,5 +78,40 @@
     "statement": "In dimension five, with probability bounded below uniformly in scale, a wired annulus has connected boundaries and at least cR^(3/2) individual separating edges. A logarithmic mixing bound controls the dependence between widely separated scales.",
     "source": "Lemma 8.1 and §8",
     "page": 12
+  },
+  {
+    "id": "marked-mass",
+    "title": "The full five-dimensional point cluster has volume exponent 7/2",
+    "statement": "Counting every cluster vertex inside radius r, even when its connecting path leaves the box, gives V_r = r^(7/2+o(1)) almost surely. A marked-cluster estimate controls its mean and bounds the lower tail at fraction u by C exp(−c u^(−2/5)).",
+    "source": "Proposition 9.1",
+    "page": 13
+  },
+  {
+    "id": "transport",
+    "title": "One wired shell controls early exits from many starting sites",
+    "statement": "The reversible-mass-weighted sum of probabilities of reaching a disjoint electrode by time t is at most t times the capacity between the electrodes. Mass transport converts the resulting many-start bound to a statement about the root under point conditioning.",
+    "source": "§9.2, equations (9)–(10)",
+    "page": 14
+  },
+  {
+    "id": "five-exit",
+    "title": "The almost-sure exit-time exponent is at least five",
+    "statement": "For almost every five-dimensional point-conditioned environment, the walk almost surely takes at least R^(5−o(1)) to leave the radius-R box. Its maximum displacement has upper exponent at most 1/5. These are one-sided estimates.",
+    "source": "Theorem 9.2",
+    "page": 15
+  },
+  {
+    "id": "five-return",
+    "title": "Return probability admits a quenched lower bound",
+    "statement": "In the same environments the return probability is at least t^(−7/10−o(1)). The exit and return bounds extend from the rate-one walk to the edge-rate clock and to discrete time, with even discrete times for returns.",
+    "source": "Theorem 9.2, return bound",
+    "page": 15
+  },
+  {
+    "id": "tightness",
+    "title": "The maximum displacement is tight on the t^(1/5) scale",
+    "statement": "Under the joint law of cluster and walk, the maximum displacement divided by t^(1/5) is tight for either continuous clock. The stated uniform fractional-moment bounds would additionally require a polynomial improvement in the shell failure estimate.",
+    "source": "Proposition 9.3",
+    "page": 16
   }
 ]

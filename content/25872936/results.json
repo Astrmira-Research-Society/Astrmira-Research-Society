@@ -1,0 +1,58 @@
+[
+  {
+    "id": "safe-subspaces",
+    "title": "Exactly which orthogonal projections preserve first-step descent",
+    "statement": "For bias-corrected Adam with empty moments and positive stabilizer outside the square root, projecting only the proposal gives nonnegative work for every gradient exactly when the constraint normals admit a disjoint-support basis of constant magnitude within each block. Work is then positive whenever the feasible gradient is nonzero.",
+    "source": "Theorem 1",
+    "page": 2
+  },
+  {
+    "id": "reversal",
+    "title": "Every unsafe subspace allows exact reversal at any positive scale",
+    "statement": "If the condition fails, for each α > 0 a gradient exists for which the projected first update is α times the nonzero projected gradient, pointing directly uphill.",
+    "source": "Proposition 2",
+    "page": 2
+  },
+  {
+    "id": "persistent",
+    "title": "One feasible quadratic can force ascent at every step",
+    "statement": "For each unsafe constraint space and stabilizer there is a rank-one convex least-squares problem with feasible minimum zero. Starting from the origin, projected Adam strictly increases the loss at every step for all allowed constant moment decays and positive step sizes. A divergent sum of step sizes forces divergent loss.",
+    "source": "Theorem 3",
+    "page": 3
+  },
+  {
+    "id": "filters",
+    "title": "The outer Gershgorin bounds are exact work endpoints",
+    "statement": "For a fixed symmetric filter, the infimum and supremum of first-step work relative to unfiltered Adam equal the smallest diagonal-minus-row-radius and largest diagonal-plus-row-radius values. Positive definiteness alone is insufficient.",
+    "source": "Theorem 4",
+    "page": 3
+  },
+  {
+    "id": "strength",
+    "title": "A sharp uniform strength for damping one direction",
+    "statement": "For the filter I − λuuᵀ with u a unit vector, the lower endpoint equals 1 − λ‖u‖∞‖u‖₁. The largest safe strength uniformly over directions in dimension d is 2/(1 + √d).",
+    "source": "§3, rank-one filters",
+    "page": 3
+  },
+  {
+    "id": "repairs",
+    "title": "Two changes restore a descending first direction",
+    "statement": "One remedy projects the input to both moment recurrences as well as the proposal. The other minimizes a quadratic model in the feasible space using Adam’s own inverse scale. Both give strict first-step descent for nonzero feasible gradient.",
+    "source": "§4",
+    "page": 4
+  },
+  {
+    "id": "rotation",
+    "title": "A small surviving gradient makes reversals common under rotation",
+    "statement": "In the empty-history, zero-stabilizer limit under Haar rotation, if the surviving gradient fraction is κ/√d, the reversal probability tends to the standard normal CDF at −κ√(2/(π−2)).",
+    "source": "§4, rotated bases",
+    "page": 4
+  },
+  {
+    "id": "key-updates",
+    "title": "Local reversals can coexist with an improving full update",
+    "statement": "In the late Pythia-70M test, final projection reversed work on about 14.1% of tested key columns while all eight complete updates improved loss. At matched displacement the two-sided repair increased the mean current-batch loss reduction from 0.01477 to 0.02591 nats.",
+    "source": "§4 and Table 1",
+    "page": 5
+  }
+]

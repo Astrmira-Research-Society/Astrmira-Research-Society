@@ -1,0 +1,44 @@
+[
+  {
+    "id": "activation",
+    "title": "A marked k-site interaction costs k times the one-particle gap",
+    "statement": "For the open repulsive hard-core hopping chain with gap g = B − 2t > 0, the passive sample count for distinguishing two fixed strengths with both errors at most 1/4 satisfies log N/β → kg along exhausting intervals. The lower bound allows joint measurements of all Gibbs copies.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "response",
+    "title": "The occupation signal and its sensitivity share an exponent",
+    "statement": "Ordered path deletion and insertion bound both the probability of simultaneous occupation of the marked sites and its negative derivative in the interaction strength. Both have activation exponent kg uniformly once a sufficiently large fixed neighborhood is present.",
+    "source": "§2, thermal paths",
+    "page": 2
+  },
+  {
+    "id": "local",
+    "title": "One local projector attains the collective exponent",
+    "statement": "Repeated measurement of the marked occupation projector matches the logarithmic rate of the lower bound for unrestricted collective tests. The neighborhood needed for the upper bound can depend on the requested accuracy in the exponent.",
+    "source": "§3, proof of Theorem 1",
+    "page": 3
+  },
+  {
+    "id": "estimation",
+    "title": "Fixed-resolution estimation has the same activation energy",
+    "statement": "For an unknown strength in the specified interval and any fixed resolution below half its width, uniform estimation with failure probability at most 1/4 has activation energy kg along exhausting intervals.",
+    "source": "Corollary 2",
+    "page": 3
+  },
+  {
+    "id": "finite-size",
+    "title": "A fixed chain has its own finite-volume activation cost",
+    "statement": "On a fixed interval the occupation exponent is the lowest energy in the k-particle sector. This distinguishes cooling a single finite chain from taking increasingly large intervals around the marked set.",
+    "source": "§3, fixed intervals",
+    "page": 4
+  },
+  {
+    "id": "active",
+    "title": "Local coherent preparation removes the exponential sampling cost",
+    "statement": "With state replacement on the marked set and a fixed buffer, short evolution and a local binary measurement distinguish the strengths in a bounded number of fresh trials uniformly in volume and temperature. An experiment confined to sectors with fewer than k particles cannot distinguish them.",
+    "source": "Proposition 3",
+    "page": 5
+  }
+]

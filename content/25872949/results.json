@@ -1,0 +1,51 @@
+[
+  {
+    "id": "intervals",
+    "title": "A visible training history restricts each master coordinate to an interval",
+    "statement": "For exact master arithmetic, visible-dependent gradients and positive decay factors, intersecting each affine update of the previous interval with the observed BF16 rounding cell gives exactly the feasible set. A next coordinate is determined only when its whole image rounds identically.",
+    "source": "Proposition 1",
+    "page": 2
+  },
+  {
+    "id": "splicing",
+    "title": "Bitwise matching histories can branch into exponentially many next updates",
+    "statement": "For the tested coordinatewise FP32 update, verified alternative coordinates can be combined independently. If ℓ coordinate pairs give different next visible values under the same gradient, at least 2^ℓ next visible tensors are possible. A hidden global master-norm dependency would require an extra constraint.",
+    "source": "Lemma 2",
+    "page": 2
+  },
+  {
+    "id": "work",
+    "title": "The ambiguity has an exact first-order cost",
+    "statement": "Given a clipped gradient, the width of the possible work interval for the constructed pairs is the sum of absolute coordinate gradients times their next-value gaps. The endpoints describe possible states and would require lookahead to select for a particular future gradient.",
+    "source": "§2, first-order work",
+    "page": 2
+  },
+  {
+    "id": "pythia",
+    "title": "The observed trajectory still allows at least 2^48,656 successors",
+    "statement": "After 32 Pythia-70M steps the construction retained between 1,976,887 and 2,455,607 independently variable master coordinates. At least 48,656 separated on each of the 24 destination batches even with the visible history, optimizer state except the master, and incoming gradient supplied.",
+    "source": "§3 and Figure 1",
+    "page": 3
+  },
+  {
+    "id": "phase",
+    "title": "A random position within a cell can transmit a small update",
+    "statement": "On a uniform continuous rounding grid, a uniform initial offset gives a visible displacement whose expectation equals the fixed requested displacement. A centered restart instead gives zero for requests smaller than half a cell. The calculation does not assume that all FP32 cells have uniform spacing.",
+    "source": "§4, random phase",
+    "page": 3
+  },
+  {
+    "id": "restart",
+    "title": "Adaptation can nearly recover without exact replay",
+    "statement": "Across the 672-continuation experiment, zeroing the master residual cost 0.049523 nats per token on destination batches 2–16 relative to native continuation. Sampling within the observed cells with no residual bits reduced that excess to 0.000396. Such starts need not reproduce the earlier history.",
+    "source": "§4 and Table 1",
+    "page": 3
+  },
+  {
+    "id": "one-bit",
+    "title": "How a saved bit is decoded matters",
+    "statement": "At the same one-bit budget, restoring the bin midpoint cost 0.019464 more nats per token on the new domain than sampling within the bin. The direction agreed in all twelve reciprocal pairs.",
+    "source": "§4, one-bit comparison",
+    "page": 3
+  }
+]

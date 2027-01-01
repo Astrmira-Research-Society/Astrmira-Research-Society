@@ -8613,43 +8613,47 @@
   ],
   "25759031": [
     {
-      "page": 13,
+      "page": 17,
       "text": "S. Alexander and R. Orbach. Density of states on fractals: fractons. J. Physique Lett. 43 (1982), L625–L631."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "G. Kozma and A. Nachmias. The Alexander–Orbach conjecture holds in high dimensions. arXiv:0806.1442."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "R. Panis. The incipient infinite cluster of the FK-Ising model in dimensions d\\ge3 and the susceptibility of the high-dimensional Ising model. arXiv:2406.15243."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "D. van Engelenburg, C. Garban, R. Panis and F. Severo. One-arm exponents of the high-dimensional Ising model. arXiv:2510.23423."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "X. Cao and W. Xiao. Brownian motion and the microscopic clock of critical Ising paths. doi:10.5281/zenodo.25721008."
     },
     {
-      "page": 13,
+      "page": 17,
+      "text": "X. Li, W. Mei and A. Xia. Scaling relations for the three-dimensional Ising model. arXiv:2612.27027v2."
+    },
+    {
+      "page": 17,
       "text": "X. Cao and W. Xiao. One arm and the near-critical cluster law in five-dimensional FK–Ising. doi:10.5281/zenodo.25720947."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "X. Cao and W. Xiao. Critical FK–Ising in six dimensions: Arms, capacity and spanning clusters. doi:10.5281/zenodo.25628828."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "X. Cao and W. Xiao. Conformal geometry of critical FK–Ising clusters in six dimensions. doi:10.5281/zenodo.25667206."
     },
     {
-      "page": 13,
+      "page": 17,
       "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. arXiv:1912.07973."
     }
   ],
@@ -8811,35 +8815,35 @@
   ],
   "25791247": [
     {
-      "page": 5,
+      "page": 9,
       "text": "M. Aizenman and H. Duminil-Copin. Marginal triviality of the scaling limits of critical 4D Ising and \\phi^4_4 models. Ann. of Math. 194 (2021), 163–235. arXiv:1912.07973."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "F. Camia, J. Jiang and C. M. Newman. Erratum to: Monotonicity of Ursell functions in the Ising model. arXiv:2611.09151."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "H. Duminil-Copin and R. Panis. New lower bounds for the (near) critical Ising and \\varphi^4 models’ two-point functions. arXiv:2404.05700."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "R. G. Edwards and A. D. Sokal. Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm. Phys. Rev. D 38 (1988), 2009–2012."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "D. G. Kelly and S. Sherman. General Griffiths’ inequalities on correlations in Ising ferromagnets. J. Math. Phys. 9 (1968), 466–484."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "V. P. Leonov and A. N. Shiryaev. On a method of calculation of semi-invariants. Theory Probab. Appl. 4 (1959), 319–329."
     },
     {
-      "page": 5,
+      "page": 9,
       "text": "C. M. Newman. Normal fluctuations and the FKG inequalities. Comm. Math. Phys. 74 (1980), 119–128."
     }
   ],
@@ -10851,6 +10855,136 @@
     {
       "page": 12,
       "text": "J. L. Lebowitz. GHS and other inequalities. Comm. Math. Phys. 35 (1974), 87–92."
+    }
+  ],
+  "25872935": [
+    {
+      "page": 5,
+      "text": "Valeria Ruscio, Seth Nabarro, Keiran Thompson. A Step Towards Forgetting: Optimiser History and the Loss of Answer Mass. arXiv:2610.03940 (2026)."
+    },
+    {
+      "page": 5,
+      "text": "Yanxi Xu, Geng-Ming Jiang. When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches. arXiv:2612.10927 (2026)."
+    },
+    {
+      "page": 5,
+      "text": "Adam Ibrahim et al. Simple and Scalable Strategies to Continually Pre-train Large Language Models. arXiv:2403.08763 (2024)."
+    },
+    {
+      "page": 5,
+      "text": "Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. arXiv:2304.01373 (2023)."
+    },
+    {
+      "page": 5,
+      "text": "Ilya Loshchilov, Frank Hutter. Decoupled Weight Decay Regularization. arXiv:1711.05101 (2017)."
+    }
+  ],
+  "25872936": [
+    {
+      "page": 5,
+      "text": "Shipeng Wang, Xiaorong Li, Jian Sun, Zongben Xu. Training Networks in Null Space of Feature Covariance for Continual Learning. arXiv:2103.07113 (2021)."
+    },
+    {
+      "page": 5,
+      "text": "Zhiyong Jin. What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models. arXiv:2612.31557 (2026)."
+    },
+    {
+      "page": 5,
+      "text": "Yuelin Hu et al. Hidden Failure Modes of Gradient Modification under Adam in Continual Learning, and Adaptive Decoupled Moment Routing as a Repair. arXiv:2604.22407 (2026)."
+    },
+    {
+      "page": 5,
+      "text": "Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. arXiv:2304.01373 (2023)."
+    },
+    {
+      "page": 5,
+      "text": "E. Nijholt, N. Sieben and J. W. Swift. Invariant synchrony and anti-synchrony subspaces of weighted networks. arXiv:2206.00094 (2022)."
+    },
+    {
+      "page": 5,
+      "text": "D. Kingma and J. Ba. Adam: A method for stochastic optimization. ICLR (2015)."
+    },
+    {
+      "page": 5,
+      "text": "S. Reddi, S. Kale and S. Kumar. On the convergence of Adam and beyond. ICLR (2018)."
+    }
+  ],
+  "25872934": [
+    {
+      "page": 5,
+      "text": "Jihoon Tack et al. Online Adaptation of Language Models with a Memory of Amortized Contexts. arXiv:2403.04317 (2024)."
+    },
+    {
+      "page": 5,
+      "text": "Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. arXiv:2304.01373 (2023)."
+    },
+    {
+      "page": 5,
+      "text": "B. Krause et al. Dynamic evaluation of neural sequence models. ICML (2018)."
+    },
+    {
+      "page": 5,
+      "text": "M. Herbster and M. Warmuth. Tracking the best expert. Machine Learning 32 (1998), 151–178."
+    }
+  ],
+  "25872948": [
+    {
+      "page": 5,
+      "text": "Jeongwan Haah, Robin Kothari, Ewin Tang. Optimal learning of quantum Hamiltonians from high-temperature Gibbs states. arXiv:2108.04842 (2021)."
+    },
+    {
+      "page": 5,
+      "text": "Zhengfeng Ji, Weiliang Wang. Volume-Independent Strong Convexity of Quantum Log-Partition Functions. arXiv:2612.44463 (2026)."
+    },
+    {
+      "page": 5,
+      "text": "A. Anshu, S. Arunachalam, T. Kuwahara and M. Soleimanifar. Sample-efficient learning of interacting quantum systems. Nature Physics 17 (2021), 931–935."
+    }
+  ],
+  "25872949": [
+    {
+      "page": 4,
+      "text": "Ilya Loshchilov, Frank Hutter. Decoupled Weight Decay Regularization. arXiv:1711.05101 (2017)."
+    },
+    {
+      "page": 4,
+      "text": "Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. arXiv:2304.01373 (2023)."
+    },
+    {
+      "page": 4,
+      "text": "Andrew Gao, William Gao. bf16 Rounding Silently Discards Most RL Policy Updates: A Hidden Training-Inference Mismatch and an Unbiased One-Line Fix. arXiv:2610.41073 (2026)."
+    },
+    {
+      "page": 4,
+      "text": "Chuyue Wang, Shi Wang. Draw Once: Coupled Stochastic Rounding for RL Post-Training. arXiv:2611.39082 (2026)."
+    },
+    {
+      "page": 4,
+      "text": "P. Micikevicius et al. Mixed precision training. ICLR (2018)."
+    }
+  ],
+  "25872947": [
+    {
+      "page": 6,
+      "text": "Yuzhou Gu. Exact reconstruction thresholds on hypertrees over a symmetric binary alphabet. arXiv:2606.21699 (2026)."
+    },
+    {
+      "page": 6,
+      "text": "Y. Gu and Y. Polyanskiy. Weak recovery threshold for the hypergraph stochastic block model. PMLR 195 (2023)."
+    },
+    {
+      "page": 6,
+      "text": "V. Jain, F. Koehler, J. Liu and E. Mossel. Accuracy-memory tradeoffs and phase transitions in belief propagation. COLT (2019), 1756–1771."
+    }
+  ],
+  "25872950": [
+    {
+      "page": 3,
+      "text": "V. Antoci et al. Wildly Oscillating Stars – Unexplained dense ridge-like frequency agglomerations in A and F type pulsators. A&A (2026). doi:10.1051/0004-6361/202660809."
+    },
+    {
+      "page": 3,
+      "text": "G. R. Ricker et al. Transiting Exoplanet Survey Satellite (TESS). J. Astron. Telesc. Instrum. Syst. 1, 014003 (2015)."
     }
   ]
 }

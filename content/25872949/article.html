@@ -1,0 +1,130 @@
+<h2 data-at="0.3413" data-num="1" data-page="1" id="sec-1">A checkpoint has two users</h2>
+<p id="para-1">One user wants to replay yesterday’s training job. A second wants to adapt its output to a new corpus. Both have a BF16 export and the optimizer slots, but lack the FP32 master weights used for training. The obvious reconstruction, widening the export to single precision, starts both users at exactly the right predictions. It also puts every weight close to the middle of a rounding cell.</p>
+<p id="para-2">Mixed-precision training keeps a high-precision copy to accumulate small changes [<a href="#cite.mic">5</a>]. Export rounding can hide much of an update [<a href="#cite.a261041073">3</a>], and coupling rounding choices across exports can reduce disagreement [<a href="#cite.a261139082">4</a>]. We study the inverse operation. Given the exported tensor, which higher-precision states could have produced its history? If the goal is continued learning, how should a new master be initialized?</p>
+<figure data-at="0.5176" data-page="1" id="figure-1"><img alt="Ambiguous master coordinates after observed steps and paired losses following each BF16 restart." height="544" loading="lazy" src="/papers/25872949/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>Left, mean number of coordinates with a second verified master value after observing all visible steps up to the cut. Right, 24 paired losses per restart, relative to the native state. Parentheses give retained bits per coordinate. Bars mark means. The two panels test different requirements.</figcaption></figure>
+<h2 data-at="0.8093" data-num="2" data-page="1" id="sec-2">A set of possible masters</h2>
+<p id="para-3">Write <span class="math inline">B_t=Q(W_t)</span> for round-to-nearest-even conversion to BF16. Forward and backward arithmetic use the widened <span class="math inline">B_t</span>. All nonmaster state at the cut is supplied. Gradients, including clipping, depend on visible weights and the shared inputs. In exact master arithmetic a coordinate of AdamW [<a href="#cite.a171105101">1</a>] has update <span class="math inline">w_{i+1}=\gamma_iw_i+d_i</span>, where <span class="math inline">\gamma_i&gt;0</span> is the decay factor and the displacement is fixed by the supplied moments and gradients.</p>
+<div class="statement" data-at="0.1347" data-page="2" id="theorem-1"><p id="para-4"><strong>Proposition 1</strong>. Given a consistent visible history and the optimizer inputs, the exact feasible set at step <span class="math inline">t</span> is the product of coordinate intervals computed from <span class="math display">I_0=Q^{-1}(B_0),\qquad
+ I_{i+1}=Q^{-1}(B_{i+1})\cap(\gamma_i I_i+d_i).</span> The next displayed coordinate is determined precisely when the next affine image lies in one rounding cell, with the appropriate endpoint convention.</p></div>
+
+<p id="para-5"><em>Proof.</em> The image contains every possible successor. Conversely every point in it has a predecessor in the current interval. Intersecting with the prescribed cell imposes exactly the observation. All choices have the same gradients and moment updates by induction, so coordinate choices can be made jointly. <span class="math inline">\square</span></p>
+<p id="para-6"><strong>A discrete lower bound.</strong> FP32 arithmetic rounds during the update itself. To avoid interpolating across unavailable values, start two real masters, the native tensor and the widened initial BF16 tensor. Apply the native clipped gradient to both through the same fused AdamW implementation. Keep a coordinate eligible only while its entire visible history agrees bitwise. At time <span class="math inline">T</span> discard also those whose final masters coincide.</p>
+<div class="statement" data-at="0.3938" data-page="2" id="theorem-2"><p id="para-7"><strong>Lemma 2</strong>. If <span class="math inline">k</span> coordinates survive, at least <span class="math inline">2^k</span> distinct final masters yield this history. If <span class="math inline">\ell</span> of those pairs produce different visible outputs on the next shared update, at least <span class="math inline">2^\ell</span> distinct next visible tensors are attainable.</p></div>
+
+<p id="para-8"><em>Proof.</em> Select the second initial value on any subset of the surviving coordinates. At each step the visible tensor matches the reference. The gradients and all global clipping factors consequently match. Each coordinate follows its selected arithmetic path because the master update after clipping is coordinatewise. This proves the first assertion and permits independent choices on the <span class="math inline">\ell</span> separating coordinates for the second. <span class="math inline">\square</span></p>
+<p id="para-9">If an optimizer also reads an unobserved global master norm this splicing argument needs a further constraint. A known original master and deterministic execution would of course give a single path.</p>
+<p id="para-10">For an incoming clipped gradient <span class="math inline">g</span> let <span class="math inline">b_i^-,b_i^+</span> be the smaller and larger of the two next visible values at each surviving site, equal elsewhere. The range of achievable first-order work <span class="math inline">-g^\top(B_{T+1}-B_T)</span> has width <span class="math inline">\sum_i |g_i|(b_i^+-b_i^-)</span>. Endpoints are attained by choosing each sign separately. This is an information measurement. Choosing the best initial state with knowledge of a future gradient would entail lookahead.</p>
+<h2 data-at="0.6593" data-num="3" data-page="2" id="sec-3">How much ambiguity survives training?</h2>
+<p id="para-11">We use Pythia-70M at step 143,000 [<a href="#cite.a230401373">2</a>], with reciprocal query/key balancing on unrotated coordinates. Vocabulary embeddings and output weights are frozen. There are 18,915,328 trainable scalars. We round the master for each read and compute the network and gradients in FP32. We use fused AdamW, rate <span class="math inline">2\cdot10^{-5}</span>, moment decays <span class="math inline">.9,.99</span>, stabilizer <span class="math inline">10^{-8}</span>, weight decay <span class="math inline">.01</span> and unit global clipping. This isolates weight storage from low-precision activation arithmetic.</p>
+<p id="para-12">The four domains are WikiText, IMDb, SciQ and GSM8K text. We use two histories per ordered pair of different domains. After 32 batches of four rows with 64 targets per row in <span class="math inline">A</span>, we branch to sixteen further batches in <span class="math inline">A</span> or <span class="math inline">B</span>. The course material overlaps our work on momentum at domain switches. Here all optimizer slots are held fixed at restart.</p>
+<p id="para-13">After 32 steps the number of independent alternative coordinates ranges from 1,976,887 to 2,455,607. A replay from a spliced initial state checked visible tensors, gradients, norms, losses and final optimizer state. At the next step an average of 55,019 coordinates separate on <span class="math inline">B</span> and 55,377 on <span class="math inline">A</span>. The smallest count on <span class="math inline">B</span> is 48,656. The norm of the difference between the two endpoint tensors averages about 55% of the native visible step on either future. The work range relative to native work averages 19.86% on <span class="math inline">B</span> and 19.65% on <span class="math inline">A</span>. A long observation record can still leave meaningful latitude.</p>
+<h2 data-at="0.146" data-num="4" data-page="3" id="sec-4">Recovering sensitivity</h2>
+<p id="para-14">A separate intervention holds the current observation fixed and changes the location in each cell. We now allow starts that need not reproduce earlier training. Order FP32 values by their numerical rank. For a displayed normal BF16 value away from saturation the low-rank offsets extend to <span class="math inline">\pm32768</span> for an even last bit and <span class="math inline">\pm32767</span> for an odd bit. At exceptional cells use the literal preimage and preserve signed zeros. For <span class="math inline">M</span> ranks starting at zero, store the bin <span class="math inline">\lfloor 2^b r/M\rfloor</span> of the original rank <span class="math inline">r</span>. Restore the discrete midpoint of the bin or sample a rank within it using a fixed-seed 24-bit uniform integer scaled to the bin size. With <span class="math inline">b=0</span> the sampler needs only the displayed weight.</p>
+<p id="para-15"><strong>Why a random phase helps.</strong> For a uniform continuous grid of width <span class="math inline">h</span>, place the master uniformly in the cell of <span class="math inline">B</span> and request displacement <span class="math inline">z</span>. Write <span class="math inline">z/h=m+\theta</span> with integer <span class="math inline">m</span> and <span class="math inline">\theta\in[0,1)</span>. The next visible displacement is <span class="math inline">mh</span> or <span class="math inline">(m+1)h</span> with probabilities <span class="math inline">1-\theta,\theta</span>, by lengths of the two preimages. Its mean is <span class="math inline">z</span> and variance <span class="math inline">h^2\theta(1-\theta)</span>. A centered restart gives zero for <span class="math inline">|z|&lt;h/2</span>. The identity is for a fixed request and equal grid spacing. Binade boundaries, finite ranks, decay and subsequent gradients are handled empirically.</p>
+<figure data-at="0.4025" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Mean restart effects. Step, work and reread refer to the first destination batch. The final columns report loss minus native on batches 2–16.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Reconstruction</th>
+<th style="text-align: right;">Visible step</th>
+<th style="text-align: right;">Work ratio</th>
+<th style="text-align: right;">Reread gain</th>
+<th style="text-align: right;">Stay in <span class="math inline">A</span></th>
+<th style="text-align: right;">Switch to <span class="math inline">B</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Native</td>
+<td style="text-align: right;">.12423</td>
+<td style="text-align: right;">1.0015</td>
+<td style="text-align: right;">.12210</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">Zero residual</td>
+<td style="text-align: right;">.00789</td>
+<td style="text-align: right;">.1395</td>
+<td style="text-align: right;">.01782</td>
+<td style="text-align: right;">.005075</td>
+<td style="text-align: right;">.049523</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 bit, midpoint</td>
+<td style="text-align: right;">.01472</td>
+<td style="text-align: right;">.2603</td>
+<td style="text-align: right;">.03309</td>
+<td style="text-align: right;">.002391</td>
+<td style="text-align: right;">.019815</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 bit, sample</td>
+<td style="text-align: right;">.10281</td>
+<td style="text-align: right;">1.0001</td>
+<td style="text-align: right;">.12200</td>
+<td style="text-align: right;"><span class="math inline">-.000019</span></td>
+<td style="text-align: right;">.000351</td>
+</tr>
+<tr>
+<td style="text-align: left;">4 bits, midpoint</td>
+<td style="text-align: right;">.07302</td>
+<td style="text-align: right;">.9185</td>
+<td style="text-align: right;">.11268</td>
+<td style="text-align: right;">.000018</td>
+<td style="text-align: right;">.000639</td>
+</tr>
+<tr>
+<td style="text-align: left;">4 bits, sample</td>
+<td style="text-align: right;">.10393</td>
+<td style="text-align: right;">.9999</td>
+<td style="text-align: right;">.12196</td>
+<td style="text-align: right;"><span class="math inline">-.000033</span></td>
+<td style="text-align: right;">.000238</td>
+</tr>
+<tr>
+<td style="text-align: left;">8 bits, sample</td>
+<td style="text-align: right;">.11553</td>
+<td style="text-align: right;">1.0014</td>
+<td style="text-align: right;">.12208</td>
+<td style="text-align: right;"><span class="math inline">-.000015</span></td>
+<td style="text-align: right;">.000072</td>
+</tr>
+<tr>
+<td style="text-align: left;">0 bits, sample</td>
+<td style="text-align: right;">.10275</td>
+<td style="text-align: right;">1.0006</td>
+<td style="text-align: right;">.12204</td>
+<td style="text-align: right;"><span class="math inline">-.000011</span></td>
+<td style="text-align: right;">.000396</td>
+</tr>
+<tr>
+<td style="text-align: left;">Peer phase</td>
+<td style="text-align: right;">.12551</td>
+<td style="text-align: right;">1.0028</td>
+<td style="text-align: right;">.12226</td>
+<td style="text-align: right;">.000003</td>
+<td style="text-align: right;">.000114</td>
+</tr>
+<tr>
+<td style="text-align: left;">Initial phase</td>
+<td style="text-align: right;">.51057</td>
+<td style="text-align: right;">1.4306</td>
+<td style="text-align: right;">.17026</td>
+<td style="text-align: right;"><span class="math inline">-.000401</span></td>
+<td style="text-align: right;"><span class="math inline">-.003144</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-16">We run fourteen choices on both futures of each history, giving 672 continuations. The table shows ten, with all choices in the accompanying records. Work ratio divides realized work by that of the continuous request. Reread gain is the reduction on the batch just trained. The first pre-update loss agrees across choices. Peer phase uses the offset from another history. Initial phase uses the offset before warmup. To account for reciprocal transfers we average histories <span class="math inline">i</span> and <span class="math inline">i+12</span> before computing standard errors across twelve pairs.</p>
+<p id="para-17">At one bit, midpoint restoration costs <span class="math inline">.019464</span> more than sampling in the same bin on <span class="math inline">B</span> (standard error <span class="math inline">.004631</span>, all twelve pairs). Sampling without any bits costs <span class="math inline">.000396</span> relative to native (standard error <span class="math inline">.000126</span>). It recovers most of the mean adaptation lost by zeroing the residual. It also moves the terminal held-out losses by <span class="math inline">-.000529</span> on <span class="math inline">A</span> and <span class="math inline">+.000636</span> on <span class="math inline">B</span>. Quality depends on the future of interest.</p>
+<p id="para-18">The initial-phase intervention goes further and improves mean destination loss by <span class="math inline">.003144</span> (standard error <span class="math inline">.000817</span>). Its first visible step is over four times the native length. The table therefore gives little reason to identify that gain with preservation of earlier experience. It suggests a distinct use of phase as a control over effective step size.</p>
+<h2 data-at="0.0818" data-num="5" data-page="4" id="sec-5">What to save</h2>
+<p id="para-19">For exact replay the observation alone is inadequate. For short adaptation a sampler recovers useful response without reproducing the historical residual. Storing BF16 instead of a full FP32 master would remove 37,830,656 bytes from this parameter payload, assuming no other copy is needed. This is a representation calculation. Adam slots still occupy space and expansion requires an FP32 master during the resumed run. A storage policy would also need to account for checkpoint bandwidth, other architectures and longer training horizons. In this experiment, how the decoder spends a bit matters more than whether it has that bit.</p>
+<p id="para-20"><em>Disclosures.</em> OpenAI Codex assisted with analysis, code, figures, literature searches and writing. The authors take responsibility for the results and text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.3005" data-page="4" id="references">References</h2>
+<p class="bib" data-at="0.3005" data-page="4" id="cite.a171105101"><strong>[1] </strong>Ilya Loshchilov, Frank Hutter. Decoupled Weight Decay Regularization. <a href="https://arxiv.org/abs/1711.05101" rel="noopener" target="_blank">arXiv:1711.05101</a> (2017).</p>
+<p class="bib" data-at="0.3273" data-page="4" id="cite.a230401373"><strong>[2] </strong>Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. <a href="https://arxiv.org/abs/2304.01373" rel="noopener" target="_blank">arXiv:2304.01373</a> (2023).</p>
+<p class="bib" data-at="0.365" data-page="4" id="cite.a261041073"><strong>[3] </strong>Andrew Gao, William Gao. bf16 Rounding Silently Discards Most RL Policy Updates: A Hidden Training-Inference Mismatch and an Unbiased One-Line Fix. <a href="https://arxiv.org/abs/2610.41073" rel="noopener" target="_blank">arXiv:2610.41073</a> (2026).</p>
+<p class="bib" data-at="0.4027" data-page="4" id="cite.a261139082"><strong>[4] </strong>Chuyue Wang, Shi Wang. Draw Once: Coupled Stochastic Rounding for RL Post-Training. <a href="https://arxiv.org/abs/2611.39082" rel="noopener" target="_blank">arXiv:2611.39082</a> (2026).</p>
+<p class="bib" data-at="0.4405" data-page="4" id="cite.mic"><strong>[5] </strong>P. Micikevicius et al. Mixed precision training. ICLR (2018).</p>

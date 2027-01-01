@@ -1,0 +1,58 @@
+[
+  {
+    "id": "arity",
+    "title": "Seven children are necessary and sufficient for the fixed sibling laws",
+    "statement": "When the parent chooses between independent fair signs and a single shared fair sign, no individual child reveals the parent. At arity at most six, even complete noiseless leaf observations lose the signal with depth. From seven onward an eight-symbol protocol keeps total variation at least 0.83099 at every height.",
+    "source": "Theorem 1",
+    "page": 1
+  },
+  {
+    "id": "bits",
+    "title": "Three fixed-length bits per message are optimal at seven",
+    "statement": "With a common stochastic encoder within each level and private randomness, at most four symbols cannot sustain positive variation at arity seven, even with unrestricted final decoding. Eight symbols suffice. This determines the minimum fixed bit width.",
+    "source": "Theorem 1, message width",
+    "page": 1
+  },
+  {
+    "id": "contraction",
+    "title": "A quadratic contraction finishes the impossibility proof at six",
+    "statement": "For child experiment distance d, one level gives distance at most 1 + (1−d)^n − 2(1−d/2)^n, bounded by binom(n,2)d². At arity six a rational upper iteration enters the strict contraction region below 1/15.",
+    "source": "Lemma 2 and §3",
+    "page": 2
+  },
+  {
+    "id": "compression",
+    "title": "Four-output encoders reduce to ordered posterior partitions",
+    "statement": "Every compression to at most four outputs is dominated by an experiment formed by four consecutive quantile intervals represented by their means. This reduces the encoder comparison to a family of ordered cuts, including randomized encoders.",
+    "source": "Lemma 3 and §4",
+    "page": 3
+  },
+  {
+    "id": "certificate",
+    "title": "A finite certificate excludes two-bit common encoders",
+    "statement": "The paper reports checking 5,059,009 regions and bounding the distance at level 88 below 1/21. The one-level contraction then forces decay. The argument uses the supplied rational table and verifier.",
+    "source": "§4, certificate verification",
+    "page": 4
+  },
+  {
+    "id": "partition",
+    "title": "The best one-step relation splits the children into two groups",
+    "statement": "With sibling laws and channels free to vary at fixed child distances, maximize over bipartitions the product of the two groups’ reveal probabilities. Each group contributes one minus the product of its children’s non-reveal probabilities. The resulting bound is attained.",
+    "source": "Theorem 4",
+    "page": 4
+  },
+  {
+    "id": "noise",
+    "title": "Four children suffice under small leaf noise if the relation is designed",
+    "statement": "With independent leaf flips of fixed probability between zero and one half, three children cannot sustain reconstruction. At four a one-bit construction works for flip probability below 1/20. This threshold concerns designed sibling laws.",
+    "source": "Corollary 5",
+    "page": 5
+  },
+  {
+    "id": "prediction",
+    "title": "A report can help predict a second child without helping on the first",
+    "statement": "In the fresh-sibling experiment an old report has zero predictive value for the first record alone. Its squared-error benefit for predicting a selected event of the second record after the first tends to zero at six and remains approximately 0.02396 under the stationary eight-symbol channel.",
+    "source": "§6",
+    "page": 5
+  }
+]

@@ -1,0 +1,164 @@
+<h2 data-at="0.3273" data-num="1" data-page="1" id="sec-1">Eight batches apart</h2>
+<p id="para-1">A model moves from encyclopedic paragraphs to movie reviews. Should it bring its momentum along? At the end of the first corpus the choice is simple. By the time an operator notices a change in the data, a reset discards some of the adaptation that the operator hoped to accelerate.</p>
+<p id="para-2">We save a single copy of the first moment at the switch. Eight batches later we subtract its surviving contribution and continue training. A second branch removes the whole first moment. Their difference measures the value of retaining the momentum accumulated in the new domain when the inherited component has been removed in both.</p>
+<figure data-at="0.4901" data-page="1" id="figure-1"><img alt="Loss after resetting Adam momentum at different cuts and the tradeoff between the two domains." height="713" loading="lazy" src="/papers/25872935/figure-1.png" width="1550"/><figcaption><strong>Figure 1. </strong>At left, all three treatments are measured against ordinary continuation at the corresponding cut. At right, both branches start eight batches into <span class="math inline">B</span>. Each coordinate compares final tests after 16 more updates. The clustering by model is especially visible in the cost to <span class="math inline">A</span>.</figcaption></figure>
+<p id="para-3">Figure <a href="#figure-1">1</a> shows a sign change in five configurations. The switch-time benefit is substantial. The late benefit of removing the old contribution alone is smaller and surprisingly consistent. Comparing the late interventions directly reveals a larger effect. The new contribution helps on the destination and imposes a cost on the source.</p>
+<p id="para-4"><strong>Relation to earlier interventions.</strong> Learning-rate schedules and replay affect continual pretraining at the level of entire stages [<a href="#cite.a240308763">3</a>]. Ruscio, Nabarro and Thompson [<a href="#cite.a261003940">1</a>] separate the age components of Adam history and measure loss of old answer mass under norm-matched resets. Xu and Jiang [<a href="#cite.a261210927">2</a>] investigate stale momentum in Muon at data switches. We use the age expansion to construct paired, source-specific continuations of AdamW. Our primary endpoint is the next sixteen batches of full-vocabulary prediction on the destination. We also cross the gradient sequences of the two resulting trajectories. A decomposition of one step leaves open how the model will respond to its own intervention.</p>
+<h2 data-at="0.286" data-num="2" data-page="2" id="sec-2">Deleting a source from an optimizer</h2>
+<p id="para-5">Let <span class="math inline">g_i</span> be the clipped gradient presented to AdamW [<a href="#cite.a171105101">5</a>] on batch <span class="math inline">i</span> after the switch. With <span class="math inline">\beta=.9</span>, the uncorrected first moment after <span class="math inline">j</span> batches is <span class="math display">m_j=\underbrace{\beta^j m_A}_{a_j}
+       +\underbrace{(1-\beta)\sum_{i=1}^j\beta^{j-i}g_i}_{b_j}.</span> In particular <span class="math inline">a_8=.43046721m_A</span>. We branch an uninterrupted trajectory at <span class="math inline">j=0,8</span>. At the later cut the three initial first moments are <span class="math inline">a_j+b_j</span>, zero and <span class="math inline">b_j</span>. Subtraction removes direct linear carryover. The gradients used to form <span class="math inline">b_j</span>, the weights and the second moments all reflect the original history.</p>
+<p id="para-6">The next batch and second-moment update are common. Write <span class="math inline">D</span> for the resulting bias-corrected Adam diagonal inverse scale and <span class="math inline">h</span> for the new step count. Before length matching, removing <span class="math inline">a_j</span> changes the parameter proposal by exactly <span class="math display">\Delta_{\rm remove}-\Delta_{\rm keep}
+   =\frac{\eta\beta}{1-\beta^h}D a_j</span> in real arithmetic. Decoupled decay cancels. Thus even the sign of the local loss change depends on a weighted inner product. A large remaining coefficient need not imply a useful displacement.</p>
+<p id="para-7"><strong>Continuation protocol.</strong> Each edited branch takes a first step whose realized global parameter displacement matches the length of the ordinary step to relative error below <span class="math inline">10^{-4}</span> in the transfer experiment. This compares directions including their interaction with decay. Subsequent steps use the common base rate. We preserve the step counter and second moment. Each model continues on the same ordered suffix for sixteen updates. Online loss averages pre-update next-token losses, including the common first batch. Held-out tests use the final parameters. The windows starting at zero and eight overlap by eight batches. All late interventions share the natural history to the cut.</p>
+<p id="para-8"><strong>Models and material.</strong> We use Pythia-70M [<a href="#cite.a230401373">4</a>] at steps 10,000 and 143,000, DistilGPT2 and SmolLM2-135M. For both Pythia checkpoints we balance queries and keys by reciprocal headwise rescaling on the unrotated coordinates and remove the constant key offset there. A fifth configuration keeps the original late Pythia coordinates. Attention subtracts a common first key. We use single precision with TF32 off, no dropout, AdamW at <span class="math inline">2\cdot10^{-5}</span>, decays <span class="math inline">(.9,.99)</span>, stabilizer <span class="math inline">10^{-8}</span>, weight decay <span class="math inline">.01</span> and global gradient clipping at one. We train the blocks and final normalization with vocabulary and position embeddings fixed.</p>
+<p id="para-9">We draw from WikiText, IMDb, SciQ support paragraphs and GSM8K answers. A row must have 65 ordinary tokens under each tokenizer. We exclude repeated 65-token prefixes under any of them. We select 2,496 training and 384 test rows per domain. Each ordered pair of distinct domains appears twice. Each course uses 64 batches in <span class="math inline">A</span>, 24 available batches in <span class="math inline">B</span>, and a separate 16-batch continuation in <span class="math inline">A</span>. Batches have four rows with 64 targets each. Each domain contributes sixteen test rows per course. Configurations share source rows, which may cover different text spans after tokenization. We compare within each configuration. The 24 courses are the replication units across models.</p>
+<h2 data-at="0.2662" data-num="3" data-page="3" id="sec-3">The three signs</h2>
+<figure data-at="0.3114" data-page="3" id="table-1"><figcaption><strong>Table 1. </strong>Online loss change in <span class="math inline">B</span> in thousandths of a nat per token. Parentheses give improvements out of 24. The last column counts courses with all three signs <span class="math inline">(-,+,-)</span>.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;"></th>
+<th style="text-align: right;">Clear at 0</th>
+<th style="text-align: right;">Clear at 8</th>
+<th style="text-align: right;">Remove <span class="math inline">A</span> at 8</th>
+<th style="text-align: right;">Joint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pythia late, balanced</td>
+<td style="text-align: right;"><span class="math inline">-23.51</span> (24)</td>
+<td style="text-align: right;"><span class="math inline">35.58</span> (1)</td>
+<td style="text-align: right;"><span class="math inline">-2.93</span> (24)</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pythia late, original</td>
+<td style="text-align: right;"><span class="math inline">-22.26</span> (24)</td>
+<td style="text-align: right;"><span class="math inline">35.17</span> (2)</td>
+<td style="text-align: right;"><span class="math inline">-3.60</span> (23)</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pythia early, balanced</td>
+<td style="text-align: right;"><span class="math inline">-11.34</span> (24)</td>
+<td style="text-align: right;"><span class="math inline">50.27</span> (0)</td>
+<td style="text-align: right;"><span class="math inline">-1.51</span> (24)</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td style="text-align: left;">DistilGPT2</td>
+<td style="text-align: right;"><span class="math inline">-10.74</span> (24)</td>
+<td style="text-align: right;"><span class="math inline">38.98</span> (0)</td>
+<td style="text-align: right;"><span class="math inline">-1.09</span> (23)</td>
+<td style="text-align: right;">23</td>
+</tr>
+<tr>
+<td style="text-align: left;">SmolLM2</td>
+<td style="text-align: right;"><span class="math inline">-4.92</span> (24)</td>
+<td style="text-align: right;"><span class="math inline">28.60</span> (0)</td>
+<td style="text-align: right;"><span class="math inline">-.97</span> (24)</td>
+<td style="text-align: right;">24</td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-10">All three signs occur together on 115 paired runs. Twenty of the 24 courses exhibit them in every configuration. Even the least consistent ordered domain pair has eight of ten. The corresponding signs hold on the destination test in 101 runs, with 99 satisfying both criteria.</p>
+<p id="para-11"><strong>The price of keeping <span class="math inline">b_8</span>.</strong> Compare <span class="math inline">b_8</span> with zero after removing <span class="math inline">a_8</span>. In the order of Table <a href="#table-1">1</a> the mean changes on the destination test are <span class="math inline">-27.96,-28.45,-51.09,-34.94,-32.94</span> in the same units. The source costs are <span class="math inline">112.70,121.57,31.04,47.50,4.97</span>. Every comparison pays a source cost. In 116 cases both online and held-out destination losses improve. Two more improve on each metric alone.</p>
+<p id="para-12"><strong>A decision with a third option.</strong> A pairwise comparison can omit the best action. Suppose the objective is mean <span class="math inline">L_B+\lambda L_A</span> on the terminal tests with <span class="math inline">\lambda\ge0</span>. Subtract the same keep baseline from all three actions. For action <span class="math inline">j</span>, let <span class="math inline">a_j,b_j</span> be its average changes on the two tests. The empirical optimum follows the lower envelope of the lines <span class="math inline">b_j+\lambda a_j</span> and zero. A crossing between two lines is relevant only when both lie below the third.</p>
+<div class="data-table" id="table-3"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Configuration</th>
+<th style="text-align: right;">First switch</th>
+<th style="text-align: right;">Second switch</th>
+<th style="text-align: left;">Optimal actions as <span class="math inline">\lambda</span> rises</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pythia late, balanced</td>
+<td style="text-align: right;">.248</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;">Remove <span class="math inline">A</span>, clear</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pythia late, original</td>
+<td style="text-align: right;">.234</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: left;">Remove <span class="math inline">A</span>, clear</td>
+</tr>
+<tr>
+<td style="text-align: left;">Pythia early, balanced</td>
+<td style="text-align: right;">.519</td>
+<td style="text-align: right;">1.741</td>
+<td style="text-align: left;">Remove <span class="math inline">A</span>, keep, clear</td>
+</tr>
+<tr>
+<td style="text-align: left;">DistilGPT2</td>
+<td style="text-align: right;">.528</td>
+<td style="text-align: right;">.743</td>
+<td style="text-align: left;">Remove <span class="math inline">A</span>, keep, clear</td>
+</tr>
+<tr>
+<td style="text-align: left;">SmolLM2</td>
+<td style="text-align: right;">.322</td>
+<td style="text-align: right;">14.805</td>
+<td style="text-align: left;">Remove <span class="math inline">A</span>, keep, clear</td>
+</tr>
+</tbody>
+</table></div>
+<p id="para-13">The difference between the early and late Pythia checkpoints is qualitative. At both late representations removing the old contribution improves both mean tests over keeping everything. At the early checkpoint its 1.26 millinat destination benefit costs 2.43 millinats at the source. Keeping everything is then preferable for an intermediate range of preferences. For equal weights the empirical optimum is to keep in early Pythia and SmolLM2, and to clear in the other three configurations. These breakpoints summarize the observed means. In particular the upper SmolLM2 breakpoint is sensitive to a small source denominator.</p>
+<p id="para-14">The resulting policy classes are concrete. If the only objective is immediate adaptation to the next domain, the selective action wins on all five mean destination tests. If the operator also values later access to <span class="math inline">A</span>, even knowing the boundary exactly does not settle which action to take.</p>
+<h2 data-at="0.2352" data-num="4" data-page="4" id="sec-4">Replaying a different future</h2>
+<p id="para-15">After one update the branches encounter different gradients. We investigate this feedback in a separate panel of 24 late balanced Pythia histories. Starting from a common cut, run both trajectories, recording the clipped gradients. Let <span class="math inline">L_{ij}</span> be terminal test loss from initial state <span class="math inline">i</span> replaying sequence <span class="math inline">j</span>, with 0 for keeping and 1 for editing. In each replay we recompute both moments, weight decay and parameter writes. The diagonal reproduces the states of the natural runs bit for bit. The off-diagonal cells are interventions on optimizer inputs. <span class="math display">\begin{aligned}
+ D&amp;=((L_{10}-L_{00})+(L_{11}-L_{01}))/2,\\
+ F&amp;=((L_{01}-L_{00})+(L_{11}-L_{10}))/2 .
+\end{aligned}</span> Averaging over the two orders of substitution gives <span class="math inline">D+F=L_{11}-L_{00}</span>. <span class="math inline">D</span> changes only the starting state within each contrast, <span class="math inline">F</span> only the gradient sequence. This allocation divides any interaction equally.</p>
+<figure data-at="0.4977" data-page="4" id="table-2"><figcaption><strong>Table 2. </strong>Source-test change under crossed replay, in thousandths of a nat. The last column reports the natural destination-test change. All runs continue on <span class="math inline">B</span>.</figcaption><div class="data-table" style="margin: 0"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Edit</th>
+<th style="text-align: right;">Fixed gradients <span class="math inline">D</span></th>
+<th style="text-align: right;">Feedback <span class="math inline">F</span></th>
+<th style="text-align: right;">Total on <span class="math inline">A</span></th>
+<th style="text-align: right;">Total on <span class="math inline">B</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Clear at 0</td>
+<td style="text-align: right;"><span class="math inline">-.203</span></td>
+<td style="text-align: right;"><span class="math inline">-17.792</span></td>
+<td style="text-align: right;"><span class="math inline">-17.995</span></td>
+<td style="text-align: right;"><span class="math inline">-13.815</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Clear at 8</td>
+<td style="text-align: right;"><span class="math inline">-305.922</span></td>
+<td style="text-align: right;"><span class="math inline">187.426</span></td>
+<td style="text-align: right;"><span class="math inline">-118.496</span></td>
+<td style="text-align: right;"><span class="math inline">29.158</span></td>
+</tr>
+<tr>
+<td style="text-align: left;">Remove <span class="math inline">A</span> at 8</td>
+<td style="text-align: right;"><span class="math inline">-8.830</span></td>
+<td style="text-align: right;"><span class="math inline">-2.589</span></td>
+<td style="text-align: right;"><span class="math inline">-11.419</span></td>
+<td style="text-align: right;"><span class="math inline">-2.561</span></td>
+</tr>
+</tbody>
+</table></div></figure>
+
+<p id="para-16">At the boundary the small average direct term has paired standard error <span class="math inline">5.021</span>. The feedback term has standard error <span class="math inline">3.109</span> and favors the reset in 22 courses. At steps 1, 4, 8 and 16 its means are <span class="math inline">0,-.423,-3.795,-17.792</span>. Eight batches into the new task, the direct benefit to the source of erasing everything is large and subsequent feedback offsets much of it.</p>
+<p id="para-17">The interaction can itself matter. When the continuation stays in <span class="math inline">A</span> at the boundary, the natural endpoints differ on <span class="math inline">A</span> by only <span class="math inline">.00009</span> nat on average. Feeding the other sequence into the retained state raises loss by <span class="math inline">.03071</span> and the reverse transplant raises it by <span class="math inline">.02398</span>, each in all 24 cases. Similar endpoints can be reached through histories that work poorly in each other’s place.</p>
+<h2 data-at="0.7974" data-num="5" data-page="4" id="sec-5">Using the switch</h2>
+<p id="para-18">A known switch gives a practical way to keep an option open. Store <span class="math inline">m_A</span> once and decay its coefficient with the ordinary clock. If intervention is delayed, the new contribution can still be preserved without a second optimization run. The memory cost is one first-moment tensor while this option is held. Inferring a switch from the stream would incur additional errors in locating it.</p>
+<p id="para-19">At the boundary, clearing helps online adaptation in every course, yet its average effect on the source test changes sign across configurations. After eight batches, choosing which term to remove produces a clear trade-off. Evaluating a reset at just one time and on just one corpus would miss both facts.</p>
+<p id="para-20"><strong>Data.</strong> The archive contains paired paths, tests, displacement checks, replay contrasts and figure code. Our mixed-precision restart experiments reuse course material. Here the intervention changes the first moment at fixed weights.</p>
+<p id="para-21"><em>Disclosures.</em> OpenAI Codex assisted with analysis, code, figures, literature searches and writing. The authors take responsibility for the results and text. Both authors are co-founders of Astrmira Tech.</p>
+<h2 data-at="0.3423" data-page="5" id="references">References</h2>
+<p class="bib" data-at="0.3423" data-page="5" id="cite.a261003940"><strong>[1] </strong>Valeria Ruscio, Seth Nabarro, Keiran Thompson. A Step Towards Forgetting: Optimiser History and the Loss of Answer Mass. <a href="https://arxiv.org/abs/2610.03940" rel="noopener" target="_blank">arXiv:2610.03940</a> (2026).</p>
+<p class="bib" data-at="0.387" data-page="5" id="cite.a261210927"><strong>[2] </strong>Yanxi Xu, Geng-Ming Jiang. When Momentum Becomes Stale: Avoidable Forgetting in Muon at Language Model Data Switches. <a href="https://arxiv.org/abs/2612.10927" rel="noopener" target="_blank">arXiv:2612.10927</a> (2026).</p>
+<p class="bib" data-at="0.4285" data-page="5" id="cite.a240308763"><strong>[3] </strong>Adam Ibrahim et al. Simple and Scalable Strategies to Continually Pre-train Large Language Models. <a href="https://arxiv.org/abs/2403.08763" rel="noopener" target="_blank">arXiv:2403.08763</a> (2024).</p>
+<p class="bib" data-at="0.47" data-page="5" id="cite.a230401373"><strong>[4] </strong>Stella Biderman et al. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. <a href="https://arxiv.org/abs/2304.01373" rel="noopener" target="_blank">arXiv:2304.01373</a> (2023).</p>
+<p class="bib" data-at="0.5115" data-page="5" id="cite.a171105101"><strong>[5] </strong>Ilya Loshchilov, Frank Hutter. Decoupled Weight Decay Regularization. <a href="https://arxiv.org/abs/1711.05101" rel="noopener" target="_blank">arXiv:1711.05101</a> (2017).</p>
